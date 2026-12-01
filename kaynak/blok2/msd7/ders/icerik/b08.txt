@@ -1,0 +1,140 @@
+# 8 | Bağırsak protozoonları: tek hücreli, ama kalabalık bir aile | b8
+@KANCA 1993 baharında Milwaukee'de binlerce kişi aynı anda sulu ishale yakalandı. Şehrin güney su arıtma tesisinde 23 Mart'tan 9 Nisan'a kadar arıtılmış suyun bulanıklığı artmıştı; tesis 9 Nisan'da kapatıldı. Laboratuvarlarda *Cryptosporidium* saptama hızı 100 kattan fazla artmıştı; ortanca hastalık süresi 9 gün, günlük en yüksek dışkılama sayısının ortancası 12 idi ve yaklaşık **403 000 kişinin** bu salgına bağlı sulu ishal geçirdiği tahmin edildi {MacKenzie ve ark., 1994} [[O]]. Ookistler şehrin arıtma sisteminin filtrelerinden geçmişti. Peki klor neden kurtarmadı? Çünkü bu parazitin ookistleri klora çok dayanıklıdır: laboratuvarda 80 ppm klor, ookistlerin yüzde 90'ını öldürmek için yaklaşık 90 dakika gerektirmiştir {Korich ve ark., 1990} [[O]]. Bu bölüm, tek hücreli ama sınav için çok kalabalık olan bağırsak protozoonlarını anlatıyor: kim hasta eder, kim zararsızdır, hangisi hangi boyayla görünür ve hangisini hangi ilaç öldürür.
+@HEDEF Protozoonları dört ana gruba (amip, kamçılı, kirpikli, koksidyum) ayırabilmek ve kist ile trofozoit farkını açıklayabilmek ;; *Entamoeba histolytica*, *E. dispar* ve *E. coli*'yi kist çekirdek sayısı ve patojeniteyle ayırt edebilmek ;; Amipli dizanteri ve karaciğer apsesinin patogenezini adım adım anlatabilmek ;; *Giardia*'nın yağlı ishali nasıl yaptığını ve tanı yöntemlerini söyleyebilmek ;; *Cryptosporidium*, *Cyclospora* ve *Cystoisospora*'yı boyut ve klinik ipuçlarıyla ayırabilmek; modifiye asite dirençli boyayı açıklayabilmek ;; *Balantidium coli*'nin ve apatojen protozoonların (*Chilomastix*, *Dientamoeba*, *T. hominis*) ayırt edici özelliklerini bilmek ;; Her protozoon için tanı örneğini ve ilk tedavi seçeneğini eşleştirebilmek
+@KAVRAMLAR
+Protozoon | Tek hücreli, çekirdekli (ökaryot) canlı. Bakteri değildir: hücre duvarı yoktur, antibiyotiklerin çoğuna yanıt vermez, özel antiparaziter ilaç ister.
+Trofozoit | Parazitin **beslenen, çoğalan, hareketli** evresi. Çevrede kırılgandır; sulu (ishalli) dışkıda görülür.
+Kist | Parazitin **dayanıklı, bulaştırıcı** evresi; bir tür zırhlı uyku tulumu. Kuruluğa, soğuğa ve dezenfektanlara dayanır; şekilli (katı) dışkıda görülür.
+Ookist | Koksidyum parazitlerin (*Cryptosporidium*, *Cyclospora*, *Cystoisospora*) cinsel çoğalma sonrası oluşan dayanıklı, bulaştırıcı kistidir; içinde sporozoitler taşır.
+Ekskistasyon | Kistin ince bağırsakta açılıp içindeki parazitlerin (trofozoitlerin) serbest kalması.
+Komensal, apatojen | Komensal: konakta yaşayıp ona zarar vermeyen organizma. Apatojen: hastalık yapmayan tür. Bağırsakta apatojen birçok amip ve kamçılı vardır; ayırmanın amacı gereksiz tedaviyi önlemektir.
+Asite dirençli boyama (ARB, Kinyoun) | Boyayı asitli alkolle yıkasanız bile bırakmayan yapıları kırmızı gösteren boyama (5.2). Koksidyum ookistleri bu özelliği taşır; **modifiye** Kinyoun-Ziehl-Neelsen dışkı yaymasında kullanılır.
+Steatore | Yağın emilememesi nedeniyle dışkıda yağ artışı: kötü kokulu, yağlı, yüzen dışkı.
+Dizanteri | Kanlı-mukuslu ishal, kramp ve tenesmus (6.7); amip ve *Balantidium* da yapabilir.
+Seroloji | Hastanın kanındaki parazite karşı antikorların aranması. Bağırsak dışı yayılımı olan amiplerde (karaciğer apsesi) değerlidir.
+@/KAVRAMLAR
+
+## 8.1 Protozoonlar: dört grup, iki evre
+Bağırsaktaki protozoonlar hareket biçimlerine ve üreme yapılarına göre beş büyük gruba ayrılır (Şekil 8.1). Her grubun bir **ana ipucu** vardır:
+@SEKIL protozoon_agaci | Şekil 8.1 Bağırsak protozoonlarının grupları. Kırmızı nokta hastalık yapanları, noktasız kutular apatojen komensalleri gösterir.
+- **Amipler** (*Entamoeba*): yalancı ayakla (pseudopod) hareket eder. Tek hastalık yapanı *E. histolytica*'dır.
+- **Kamçılılar** (*Giardia*, *Dientamoeba*, *Chilomastix*, *Trichomonas hominis*): kamçıyla hareket eder. *Giardia* hastalık yapar; *Chilomastix* ve *T. hominis* apatojendir.
+- **Kirpikliler/silyalılar** (*Balantidium coli*): vücudu kirpikle kaplıdır; tek patojen silyalıdır.
+- **Koksidyumlar** (*Cryptosporidium*, *Cyclospora*, *Cystoisospora*): *Apicomplexa* (sporozoa) grubundandır; **ookist** yapar; ookistler **asite dirençli (ARB) boyayla** kırmızı boyanır.
+- **Mikrosporidyalar** (*Enterocytozoon*, *Encephalitozoon*, *Vittaforma*): çok küçük sporlu, bugün mantar sayılan, bağışıklığı baskılı hastalarda ishal yapan parazitler.
+Sınavda tuzak olarak, **protozoon olmayan** *Strongyloides stercoralis* “sporozoa arasında yer almaz” sorusunun cevabıdır: *Strongyloides* nematoddur (Bölüm 9).
+Her protozoonun iki evresi vardır ve bunu bilmek tanıyı da bulaşmayı da çözer. **Trofozoit** parazitin etkin evresidir: beslenir, çoğalır, hareket eder; ama çevrede kırılgandır, bu yüzden bulaştırmaz ve mikroskopta ancak **taze, sulu** dışkıda görülür. **Kist** ise parazitin dayanıklı kabuğudur: kuruluğa, soğuğa, mide asidine ve dezenfektanlara dayanır, suda ve toprakta aylarca yaşar; **bulaştıran evre kisttir** ve **şekilli (katı)** dışkıda görülür. Giardia'da hasta ishalli dışkısında trofozoit, sağlam kişinin katı dışkısında kist saçabilir; bu yüzden hem trofozoit hem kist nativ incelemede görülen yapılardır.
+
+## 8.2 Entamoeba türleri: kim zararlı, kim zararsız?
+Dışkıda birkaç tür amip bulunabilir, ama yalnız biri hastalık yapar. Bu yüzden **ayırmak** önemlidir:
+| Tür | Patojen mi? | Kist çekirdek sayısı | Akılda kalacak özellik
+|% 18 14 17 51
+| ***E. histolytica*** | **Evet** (invaziv) | **4** | Trofozoit eritrosit yutar; kist 10-20 µm
+| ***E. dispar*** | **Hayır** | 4 | *E. histolytica* ile mikroskopide **ayırt edilemez;** enfeksiyonların büyük çoğunluğunu oluşturur
+| ***E. coli*** | Hayır (komensal) | **8** | **En sık bulunan amiptir;** kisti sekiz çekirdekli
+|= Dışkıda bulunan başlıca *Entamoeba* türleri.
+Amiplerden hangisinin hasta ettiğini sormak neden bu kadar zordur? Çünkü *E. histolytica* ve *E. dispar* mikroskopide **birbirinin aynısıdır;** aralarındaki fark yalnızca moleküler ve antijenik yöntemlerle gösterilir. Bu yüzden dışkıda kist bulunması tek başına “amipli enfeksiyon, tedavi edin” demek değildir. Brumpt 1925'te iki morfolojik olarak aynı türün (biri invaziv, biri değil) varlığını öne sürdü; Diamond ve Clark 1993'te biyokimyasal, immünolojik ve genetik verilerle bu görüşü kanıtlayıp invaziv parazite *E. histolytica* adını koruyarak noninvaziv olanı *E. dispar* olarak ayırdı {Diamond ve Clark, 1993} [[O]]. Böylece eski “*E. histolytica* yalnızca %10'unda hastalık yapar” bilmecesi çözüldü: enfeksiyonların büyük bölümü zaten zararsız *E. dispar*'dı. Eski WHO raporlarındaki “yılda 50 milyon enfeksiyon” sayısı bu yüzden bugün küçültülerek yorumlanır: sınav metnine göre bu enfeksiyonların yaklaşık %90'ı apatojen *E. dispar*'dır.
+*E. histolytica*'yı *E. dispar*'dan ayırmak için dışkı antijen testi (galaktoz lektin), PCR ve karaciğer apsesinde **seroloji** kullanılır; *E. dispar* hem mikroskopide hem antijenik olarak *E. histolytica*'ya çok yakın olduğundan bazı serolojik/antijen testlerde çapraz reaksiyon verebilir; bu yüzden türü ayıran özgül test (galaktoz lektin antijeni, PCR) gerekir.
+Ayırmanın bir de pratik yolu **kistteki çekirdek sayısıdır:** *E. histolytica* kisti **dört,** *E. coli* kisti **sekiz** çekirdeklidir. *E. coli* en sık rastlanan amiptir ama apatojendir; dışkıda bulunması tedavi gerektirmez.
+
+## 8.3 Entamoeba histolytica: amipli dizanteri ve karaciğer apsesi
+### Yaşam döngüsü: kist yutulur, trofozoit çıkar
+@SEKIL ameba_dongusu | Şekil 8.2 *E. histolytica*: kist yutulur, ince bağırsakta açılır, trofozoitler kolona yerleşir; çoğu kişide lümende kalır, bir kısmında dokuya girer.
+1. **Kist ağızdan alınır** (kirli su, çiğ sebze, kirli eller). Mide asidine dayanıklıdır.
+2. **İnce bağırsakta ekskistasyon:** kist açılır; her kistten sekiz küçük trofozoit çıkar.
+3. **Trofozoitler kalın bağırsağa** (çoğunlukla çekum ve çıkan kolon) yerleşir ve çoğalır.
+4. Çoğu kişide trofozoit **lümende** kalır (komensal gibi), sonra kist yapar ve kist dışkıyla atılır.
+5. **Bir kısmında dokuya girer:** hastalığın başladığı yer burasıdır.
+**Bulaştırıcılık** neden asemptomatik kişide en yüksektir? Çünkü hasta kişide trofozoit atılır ve çevrede çabuk ölür; **kisti atanlar ise sağlıklı görünen taşıyıcılardır** ve günlerce bulaştırırlar. Trofozoit çevrede dayanıksız, kist dayanıklıdır; bu yüzden “*E. histolytica* trofozoiti çevresel koşullara çok dayanıklıdır” ifadesi yanlıştır.
+### Patogenez: şişe şeklindeki ülser
+Dokuya giren trofozoit, bağırsağın bir tür **eritici asit/enzim atölyesi** gibi çalışır:
+1. Yüzeyindeki **lektin** (Gal/GalNAc) ile kolon epiteline ve mukusa yapışır.
+2. **Histolitik enzimler** (kollajenaz, proteazlar; sınav metinlerinde nöraminidaz da sayılır) mukozayı ve bağ dokusunu eritir; **amebapor** hücre zarında delik açar.
+3. Konak hücreleri ve **nötrofiller** lizise uğrar; iltihap hücresi yıkımı doku hasarını büyütür.
+4. Trofozoit mukozayı aşıp **submukozaya** iner ve orada yanlara yayılır. Sonuç, **dar ağızlı, geniş tabanlı “şişe” ülserdir.**
+5. Ülser damarı aşındırırsa kanlı-mukuslu ishal olur; ülserler birleşirse geniş nekroz, **perforasyon** ve **peritonit** gelişebilir. Bazı hastada kolonda iltihaplı kitle (ameboma) oluşur.
+6. Trofozoit **portal ven** yoluyla **karaciğere** ulaşır ve **amipli karaciğer apsesi** yapar: genellikle tek, sağ lobda, “hamsi ezmesi” benzeri kırmızı-kahverengi cerahatle dolu; ateş ve sağ üst kadran ağrısı. Karaciğer apsesi **erkeklerde** kadınlardan daha sık görülür.
+**Klinik:** *E. histolytica* enfeksiyonlarının büyük kısmı **asemptomatiktir** (en sık klinik tablo). Semptomatik olanlarda **amipli kolit/dizanteri:** günde birçok kez, ama her seferinde az miktarda dışkı, kramp, tenesmus, çoğunlukla **ateşsiz;** dışkıda bol eritrosit, az lökosit (bakteriyel dizanteriden farkı) ve kültürde bakteri üremez (örneğin “alt kadran ağrısı, sık ama az miktarda dışkı, bol eritrosit, kültür negatif” → *E. histolytica*).
+**Tanı:** Dışkıda **taze** örnekte hareketli trofozoit (içinde **yutulmuş eritrosit** görülmesi *E. histolytica*'yı düşündürür) ve kist; dizanteri dışkısında trofozoit, taşıyıcının şekilli dışkısında **kist** bulunur (taşıyıcı dışkısında trofozoit aramak yanlıştır). Dışkı antijen testi ya da PCR *E. histolytica*'yı *E. dispar*'dan ayırır. **Karaciğer apsesinde** dışkı çoğu kez negatiftir; görüntüleme (ultrasonografi/BT) ve **seroloji** tanıyı koydurur.
+**Tedavi:** Dokuya yayılmış hastalıkta (dizanteri, karaciğer apsesi) **metronidazol** (ya da tinidazol) kullanılır; ardından lümendeki kistleri temizlemek için **lümen etkili ajan** (örneğin paromomisin) eklenir. Asemptomatik *E. histolytica* taşıyıcısı da lümen ajanıyla tedavi edilir.
+?? ***E. histolytica*: kist 4 çekirdek, trofozoit eritrosit yutar, şişe ülser, dizanteri + karaciğer apsesi (erkek > kadın), metronidazol + lümen ajanı. *E. dispar* mikroskopide aynı ama apatojen; *E. coli* kist 8 çekirdek.**
+
+## 8.4 Giardia intestinalis: emici diskle tutunan kamçılı
+***Giardia intestinalis*** (*G. lamblia*, *G. duodenalis*) bir kamçılıdır ve dünya genelinde en sık görülen bağırsak protozoonlarındandır. Trofozoiti **armut ya da yaprak biçimli**dir, iki çekirdeği (gözlük gibi görünür), dört çift kamçısı ve karın yüzünde **emici diski** vardır; hareketi “düşen yaprak”a benzer. Kisti oval, dört çekirdeklidir ve soğuk suda aylarca canlı kalır.
+**Bulaşma:** kist-kontamine su (dere, kuyu suyu), kirli eller, kreş, yurt ve seyahat. Enfektif doz düşüktür; onlarca kist yeter.
+### Patogenez: lümende kalan, ama emilimi bozan parazit
+*Giardia* **invaziv değildir;** mukozayı yıkmaz ve kana geçmez. Hastalığı şöyle yapar:
+1. İnce bağırsağın üst bölümünde (duodenum ve jejunum) trofozoit **emici diskiyle** enterositin fırça kenarına yapışır.
+2. Çok sayıda trofozoit mukoza yüzeyini kaplar; **mikrovilluslar kısalır ve düzleşir,** disakkaridazlar azalır (laktoz intoleransı gelişebilir).
+3. Safra tuzları parazit tarafından tutulabilir ve yağın misel oluşturup emilmesi bozulur.
+4. Sonuç **yağ ve yağda çözünen vitaminlerin** (A, D, E, K) **emilim bozukluğudur:** **steatore.**
+**Klinik:** Kuluçka 1-2 hafta sürer. Şişkinlik, gaz, karın krampı, bulantı ve **kötü kokulu, yağlı, yüzen dışkı;** ateş yoktur, dışkıda kan ve lökosit yoktur. Hastalık haftalar sürebilir (kronik giardiyaz) ve kilo kaybına yol açabilir; IgA eksikliği ve hipogamaglobulinemisi olanlarda daha ağırdır. *Giardia* karaciğere yerleşip **bağırsak dışı kronik enfeksiyon yapmaz** (“safra yoluyla karaciğere yerleşerek ekstraintestinal kronik enfeksiyon yapar” ifadesi yanlıştır); safra yollarında ve kese ile ilişkili yakınmalar yağ malabsorpsiyonu ve vitamin eksikliği çerçevesinde değerlendirilir.
+**Tanı:** Dışkıda **trofozoit** (sulu dışkıda) ve **kist** (şekilli dışkıda) nativ incelemede görülür; atım aralıklıdır, bu yüzden üç farklı gün örnek alınır. En duyarlı testler **dışkı antijen testi** ve PCR'dir. Dışkı tekrar tekrar negatif olduğu halde klinik şüphe sürüyorsa, ince bağırsaktan örnek almak için **string test** (yutturulan, ucunda ağırlık olan ipli kapsül; iplikteki duodenal sıvıdan trofozoit bulunur), duodenum aspirasyonu ya da biyopsi yapılır.
+**Tedavi:** metronidazol, tinidazol (tek doz) ya da nitazoksanid.
+@KLINIK Sınav vakasını tanıyın | **Kötü kokulu, yağlı dışkı (steatore); mikroskopide kamçılarıyla hareket eden, armut/yaprak biçimli tek hücreli → *Giardia intestinalis*.** İpuçları: emici disk, 2 çekirdek, trofozoit ve kist ; **String test** yöntemiyle alınan örnekte tanımlanan parazit → *Giardia* ;; *Giardia* ishali kansız ve lökositsizdir; bağırsak dışına yayılmaz
+
+## 8.5 Cryptosporidium: klora dirençli, bağırsak yüzeyinde saklanan parazit
+***Cryptosporidium*** (*C. parvum* ve *C. hominis*), koksidyum grubundan, **ookist** yapan bir parazittir; ookisti 4-6 µm gibi çok küçüktür (Şekil 8.3). İnsan, sığır (özellikle buzağı) ve diğer hayvanlar bağırsağında yaşar.
+**Bulaşma ve neden salgın yapar?** Ookist **dışkıyla atıldığında zaten bulaştırıcıdır** (olgunlaşması için dış ortamda beklemek gerekmez), enfektif doz çok düşüktür (onlarca ookist) ve ookist **dezenfektanlara çok dayanıklıdır.** Klor, tek başına ookistleri etkili biçimde öldürmez: laboratuvarda %90 inaktivasyon için 80 ppm klor yaklaşık 90 dakika gerektirmiş; ozon ve klor dioksit klordan daha etkili bulunmuş ve yazarlar içme suyunda dezenfektanların tek başına ookistleri öldürmesinin beklenmemesi gerektiğini bildirmiştir {Korich ve ark., 1990} [[O]]. Bu yüzden **filtre** ve fiziksel ayırma (UV, çok katlı filtrasyon) suyun güvenliği için şarttır. Milwaukee salgını ookistlerin bir su arıtma tesisinin filtre sisteminden geçmesiyle çıkmıştır {MacKenzie ve ark., 1994} [[O]]. **Topluma açık yüzme havuzları** da klora dayanıklılık nedeniyle tek kaynaklı gastroenterit salgınlarının tipik nedenidir: havuz dezenfeksiyonunda sorun olduğunda hasta kişiler havuza ookist bırakır ve havuz klora rağmen bulaşma kaynağı olur.
+**Patogenez:** Ookist yutulur ve ince bağırsakta **sporozoitler** açığa çıkar. Sporozoit enterosite girer, ama hücrenin sitoplazmasına gömülmez: konak hücre zarının **hemen altında, ama sitoplazmanın dışında** (**intrasellüler ama ekstrasitoplazmik**) bir koruyucu keseciğin içinde çoğalır. Bu konum parazitin hem konağın savunmasından hem de ilaçlardan korunmasını sağlar. Mukoza hasarı, mikrovillus kaybı ve sıvı salgısı sulu ishali açıklar. Parazit **makrofajlarla derin dokulara yayılmaz** ve sistemik tutulum yapmaz; yüzeyde kalır.
+**Klinik:** Bağışıklığı normal kişide 1-2 hafta süren **sulu ishal,** karın krampı, bulantı, ateş ve kusma görülür (Milwaukee'de laboratuvarca doğrulanan 285 hastada sulu ishal %93, kramp %84, ateş %57, kusma %48) {MacKenzie ve ark., 1994} [[O]]. **AIDS** ve diğer ağır bağışıklık baskısında ise ishal **kronik, ağır ve kolera benzeri** olur (günde litrelerce), malabsorpsiyon, kilo kaybı ve safra yollarının tutulumu eklenir.
+**Tanı:** Dışkı yaymasına **modifiye asite dirençli (Kinyoun) boyama** uygulanır: 4-6 µm, yuvarlak, kırmızı boyanan ookistler görülür. Antijen testi ve PCR de kullanılır.
+**Tedavi:** Bağışıklığı normal kişide sıvı desteği; **nitazoksanid** düşünülür. AIDS'te asıl tedavi **antiretroviral tedavi** ile bağışıklığın düzelmesidir.
+@SEKIL ookist_boyut | Şekil 8.3 ARB (+) ookistler boyutlarıyla ayırt edilir: Cryptosporidium en küçük, Cystoisospora en büyük ookisttir.
+@KLINIK Sınav vakalarını tanıyın | **AIDS'li hastada geçmeyen ishal; dışkıda modifiye Kinyoun-Ziehl-Neelsen boyamada kırmızı ookist → *Cryptosporidium parvum*** ;; **Yüzme havuzu dezenfeksiyonunda sorun; tek kaynaklı gastroenterit salgını → *Cryptosporidium*** ;; “İntrasellüler ama ekstrasitoplazmik, lümen epitel zarının hemen altında yerleşen, konak savunmasından korunan” parazit → *Cryptosporidium* ;; “Ookistlerin enfekte ettiği makrofajlar paraziti derin dokulara yayar” ifadesi **yanlıştır**
+
+## 8.6 Cyclospora, Cystoisospora ve mikrosporidyalar
+Bu üç grup da bağışıklığı baskılı hastada kronik ishal yapar ve **ookist boyutu, klinik ipucu ve ilaç** ile ayırt edilir.
+| Parazit | Ookist | Boyama | Klinik ve ipucu | Tedavi
+|% 19 19 15 30 17
+| ***Cyclospora cayetanensis*** | **8-10 µm,** yuvarlak; dışkıda olgunlaşmamış, dışarıda olgunlaşır | ARB **değişken** (bazı ookistler boyanmaz); **UV ışığında mavi floresan** | Mevsimsel salgınlar; ithal taze ürün (ahududu, fesleğen, marul); uzayan sulu ishal, yorgunluk, kilo kaybı; bağışıklığı baskılı hastada da görülür | **Trimetoprim-sülfametoksazol**
+| ***Cystoisospora belli*** (*Isospora belli*) | **20-33 × 10-19 µm,** oval; **2 sporokist** içerir (her biri 4 sporozoit) | ARB (+) | Bağışıklığı baskılı hastada (AIDS) uzayan ishal; **periferik eozinofili** görülebilir | **Trimetoprim-sülfametoksazol**
+| **Mikrosporidyalar** (*Enterocytozoon*, *Encephalitozoon*) | Çok küçük sporlar (1-3 µm) | Modifiye trikrom, kalkofluor | AIDS'te kronik ishal; *Vittaforma corneae* **keratit, üveit, kornea ülseri** yapar | Albendazol (*Encephalitozoon*), fumagillin
+|= Cyclospora, Cystoisospora ve mikrosporidyaların karşılaştırması.
+Üçünü ayırmak için ookist boyutuna bakın: 4-6 µm *Cryptosporidium*, 8-10 µm *Cyclospora*, 20 µm'nin üzerinde ve iki sporokistli olan *Cystoisospora* (Şekil 8.3). “ARB ile boyanan, yaklaşık 25 µm uzunluğunda, 15 µm genişliğinde, ovoid, içinde sporokistler ve ookistler bulunan” parazit *Cystoisospora (Isospora) belli*'dir. Mikrosporidyalar bugün **mantar** sayılsa da sınavda “sporozoon” denerek sorulabilir.
+@DIKKAT Sınav anahtarı | 2023-24 sınavında “böbrek nakli yapılan, bağışıklığı baskılı, ishalli hastada en çok görülen protozoon” sorusunun anahtarı ***Cyclospora cayetanensis***'tir. Bağışıklığı baskılı hastada ishal yapan koksidyumlar *Cryptosporidium*, *Cyclospora* ve *Cystoisospora*'dır; AIDS'te en sık *Cryptosporidium* bulunur. Soruda *Cryptosporidium* seçeneği yoksa anahtara uyun ;; “Gaytadan asite dirençli boyamayla tanı konan gastroenterit etkeni” sorusunda *Cyclospora* (ve *Cryptosporidium*, *Cystoisospora*) cevaptır; *Giardia* ve *E. histolytica* ARB ile değil trikrom/nativ yöntemle aranır
+
+## 8.7 Balantidium coli: kirpikli ve domuzdan gelen
+***Balantidium coli***, insanda hastalık yapan **tek silyalı** (kirpikli) protozoondur ve **en büyük** bağırsak protozoonudur (trofozoit 50-100 µm; kist 40-60 µm). Trofozoit vücudu kirpiklerle kaplıdır ve mikroskopta dönerek hızla hareket eder; içinde böbrek biçimli büyük bir çekirdek (makronükleus) taşır.
+**Rezervuarı domuzdur;** insan kirli su ya da domuz dışkısıyla bulaşmış besinden kist alır. Kolonda trofozoit mukozayı işgal eder ve amipli kolite benzer ülserler yapar: hafif ishaldan **şiddetli dizanteriye,** hatta **perforasyon ve peritonite** kadar uzanan bir spektrum. Tanı dışkıda silyalı trofozoit görülmesiyle konur. **Tedavi:** tetrasiklin (ya da doksisiklin); alternatif metronidazol.
+?? **Kirpikli = *Balantidium coli*. Domuz + dizanteri/peritonit = *Balantidium coli*. En büyük bağırsak protozoonu; makronükleus böbrek biçimli.**
+
+## 8.8 Apatojen ve ishal yapmayan protozoonlar
+Dışkıda bulunan protozoonların bir bölümü **zararsızdır;** onları bilmek gereksiz tedaviyi önler ve sınavda sık gelir:
+- ***Chilomastix mesnili*:** Armut biçimli kamçılı; gövdesi boyunca uzanan **spiral bir yarık (oluk)** vardır; kisti **limon biçimlidir.** Apatojendir; ishal yapması beklenmez.
+- ***Dientamoeba fragilis*:** Adına rağmen amip değil kamçılıdır (trikomonad); trofozoiti iki çekirdeklidir; klasik bilgiye göre **kist evresi yoktur** (dışkıda yalnız trofozoit görülür). Bazı hastalarda karın ağrısı ve ishal ile ilişkilendirilir.
+- ***Trichomonas hominis*** (*Pentatrichomonas hominis*): Bağırsağın zararsız kamçılısıdır; **akut ishal yapmaz.** (*T. vaginalis* genital, *T. tenax* ağız organizmasıdır.)
+- ***E. coli, Endolimax nana, Iodamoeba bütschlii:*** Zararsız amipler.
+Bu kategoride kilit ipuçları şunlardır: “spiral yarık, ishal yapmaz” → *Chilomastix*; “kisti yok” → *Dientamoeba*; “ishal etkeni olarak değerlendirilmez” → *Trichomonas*.
+
+## 8.9 Tanı ve tedavi: bir bakışta
+| Ne görüyorsunuz? | Tanı | İlk tedavi
+|% 52 22 26
+| Taze dışkıda **eritrosit yutmuş hareketli trofozoit**; şişe ülser; dizanteri; kistte 4 çekirdek | ***E. histolytica*** | **Metronidazol** (ya da tinidazol) + lümen ajanı (paromomisin)
+| **Armut biçimli, 2 çekirdek, emici disk;** yağlı dışkı; string testte trofozoit | ***Giardia*** | Metronidazol, tinidazol, nitazoksanid
+| **ARB (+) 4-6 µm ookist;** AIDS, havuz, su salgını | ***Cryptosporidium*** | Nitazoksanid; AIDS'te antiretroviral tedavi
+| **ARB (±) 8-10 µm ookist;** UV'de mavi; ithal taze ürün | ***Cyclospora*** | Trimetoprim-sülfametoksazol
+| **ARB (+) 20-33 µm, 2 sporokistli ookist;** AIDS, eozinofili | ***Cystoisospora*** | Trimetoprim-sülfametoksazol
+| **Silyalı, büyük** trofozoit; domuz; dizanteri | ***Balantidium*** | Tetrasiklin (ya da doksisiklin); alternatif metronidazol
+| Spiral yarık; limon biçimli kist | *Chilomastix* (apatojen) | Tedavi gerekmez
+| Yalnız trofozoit, 2 çekirdek, kist yok | *Dientamoeba* | Gerekirse metronidazol ya da paromomisin
+|= Bağırsak protozoonları: bulgu, tanı, ilk tedavi (ayrıntı 11. bölümde).
+@MIT
+“Dışkıda *Entamoeba* kisti gördüm; amipli hastalıktır.” | *E. histolytica* ve *E. dispar* mikroskopide **aynıdır;** *E. coli* de kist yapar. Tür ayrımı antijen testi/PCR ile yapılır; asemptomatik *E. dispar* tedavi gerektirmez.
+“*E. histolytica* taşıyıcısı dışkısıyla trofozoit atar.” | Taşıyıcı **kist** atar; trofozoit dizanteri dışkısında görülür ve çevrede dayanıksızdır.
+“Amipli karaciğer apsesi kadınlarda daha sık görülür.” | **Erkeklerde** daha sık görülür.
+“*Giardia* karaciğere yerleşir ve bağırsak dışı kronik enfeksiyon yapar.” | Yapmaz; ince bağırsakta kalır, yağ malabsorpsiyonuna yol açar.
+“Klor havuz suyunda *Cryptosporidium*'u öldürür.” | Ookistler klora **çok dayanıklıdır;** havuz salgınlarının nedeni budur.
+“*Cryptosporidium* makrofajlarla derin dokulara yayılır.” | Yayılmaz; **ekstrasitoplazmik** ama yüzeyel yerleşir.
+“*Dientamoeba* amip olduğu için kist yapar.” | Kamçılıdır ve klasik bilgiye göre **kisti yoktur.**
+@/MIT
+@OZET
+- **Trofozoit** = etkin, kırılgan, sulu dışkıda; **kist** = dayanıklı, bulaştırıcı, şekilli dışkıda; **ookist** = koksidyum kisti, **ARB (+).**
+- ***E. histolytica*:** kist 4 çekirdek; trofozoit eritrosit yutar; kollajenaz ve histolitik enzimler → şişe ülser; kolit/dizanteri + karaciğer apsesi (erkek); çoğu asemptomatik; bulaştırıcı = taşıyıcı; tedavi metronidazol + lümen ajanı. ***E. dispar*** mikroskopide aynı ama apatojen; ***E. coli*** kist 8 çekirdek, apatojen.
+- ***Giardia*:** emici disk, 2 çekirdek, steatore, ateşsiz-kansız; tanı trofozoit/kist, antijen, **string test**; tedavi metronidazol/tinidazol.
+- ***Cryptosporidium*:** ookist 4-6 µm, klora dirençli, **havuz ve su salgınları** (Milwaukee), AIDS'te kronik ishal; **intrasellüler-ekstrasitoplazmik;** tanı ARB; yayılmaz; tedavi nitazoksanid/ART.
+- ***Cyclospora*** (8-10 µm, ARB değişken, UV mavi, TMP-SMX) ve ***Cystoisospora*** (20-33 µm, 2 sporokist, eozinofili, TMP-SMX); **mikrosporidyalar** (küçük spor; *Vittaforma* keratit).
+- ***Balantidium coli*:** tek silyalı, en büyük, domuz, dizanteri/peritonit; tetrasiklin.
+- **Apatojenler:** *Chilomastix* (spiral yarık, limon kist), *T. hominis*, *E. coli*; *Dientamoeba* kistsiz kamçılı. *Strongyloides* sporozoa değil, nematoddur.
+@/OZET
+@SORULAR
