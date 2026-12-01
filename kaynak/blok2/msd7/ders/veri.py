@@ -12,7 +12,13 @@ KUME = {a["sorular"][0]: a["sorular"] for a in AT}          # kume anahtari -> k
 def yil(k): return k.rsplit("-", 1)[0]
 def no(k): return k.rsplit("-", 1)[1]
 def kisa(k): return f"{yil(k)} S{no(k)}"
-def temiz(t): return re.sub(r"\s+", " ", t.replace("^\\circ", "°").replace("^circ", "°").replace("$", "")).strip()
+_SUB = str.maketrans("0123456789", "₀₁₂₃₄₅₆₇₈₉")
+_SUP = str.maketrans("0123456789+-", "⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻")
+def temiz(t):
+    t = t.replace("^\\circ", "°").replace("^circ", "°").replace("$", "")
+    t = re.sub(r"_\{?(\d+)\}?", lambda m: m.group(1).translate(_SUB), t)
+    t = re.sub(r"\^\{?([0-9+\-]+)\}?", lambda m: m.group(1).translate(_SUP), t)
+    return re.sub(r"\s+", " ", t).strip()
 def norm(t): return re.sub(r"[^a-zçğıöşü0-9]", "", t.lower())
 def dogru_metin(q, c=None):
     c = c or q["cevap"]

@@ -1,0 +1,225 @@
+# 5 | Laboratuvarın dili: bakteriyi nasıl tanırız? | b5
+@KANCA “Yirmi soru” oyununu bilirsiniz: aklınızdan bir nesne tutarsınız, karşınızdaki yalnızca “evet” ya da “hayır” cevabı alan sorular sorar ve yirmi soruda nesneyi bulur. Bunun matematiği şaşırtıcıdır: her cevap seçenekleri yarıya indirirse yirmi soru, 2²⁰ ≈ bir milyondan fazla ihtimali birbirinden ayırır. Mikrobiyoloji laboratuvarı bir bakteriyi tam böyle tanır. Bölüm 4'te kolonun mililitresinde 10¹¹–10¹² bakteri bulunduğunu gördük; hastalığı yapan bakteri bu kalabalığın içinde küçük bir azınlıktır ve zararsız akrabalarıyla mikroskopta aynı görünür. Laboratuvar bakteriye bir ad vermez; ona sırayla basit sorular sorar: “Gram boyayı tutuyor musun? Laktozu kullanıyor musun? Hareket ediyor musun?” Bu bölüm bu soruların listesini ve her cevabın ne anlama geldiğini anlatıyor. Bunu bilmeden sonraki bölümlerdeki her bakterinin “tanı” satırı ezber olur; bildiğinizde ise bir mantık zincirine dönüşür.
+@HEDEF Dışkı örneğinden etkene giden basamakları (zenginleştirme, seçici-ayırt edici besiyeri, biyokimyasal test, antiserum) sıralayabilmek ;; Gram boyamanın neden iki renk verdiğini hücre duvarı farkıyla açıklayabilmek ;; Laktoz fermentasyonunun besiyerinde nasıl göründüğünü ve neden patojenleri florada öne çıkardığını anlatabilmek ;; Oksidaz, katalaz, üreaz, indol, sitrat, H₂S ve hareket testlerinin ne sorduğunu ve hangi bakterinin nasıl yanıt verdiğini söyleyebilmek ;; Enterobacteriaceae ailesinin özelliklerini ve ishal etkenlerinden hangilerinin bu aileden olmadığını sayabilmek ;; Bir etken için doğru zenginleştirme ve seçici besiyerini eşleştirebilmek ;; Bir TSI tüpünü ve bir dışkı kültürü sonucunu yorumlayıp “Salmonella araştırılır / Shigella araştırılır / üremedi” kararını verebilmek
+@KAVRAMLAR
+Kültür, besiyeri | Bakterinin laboratuvarda üretildiği besleyici ortam. Sıvı olursa buyyon (*broth*), katı olursa agar denir. Kültür, bu ortamda bakteri üretme işleminin adıdır.
+Agar, koloni | Agar, besiyerini katılaştıran yosun kökenli bir jeldir. Tek bir bakteri agar yüzeyinde çoğalınca gözle görülür küçük bir yığın yapar: koloni. Her koloni tek bir hücrenin soyudur; renginden ve şeklinden ilk ipucu alınır.
+Zenginleştirme (çoğaltıcı) besiyeri | Sıvı besiyeri; hedef bakterinin sayısını artırır, rakip florayı baskılar. Hedef bakteri azsa önce bu yapılır.
+Seçici besiyeri | İçine konan maddelerle (safra tuzu, boya, antibiyotik) istenmeyen bakterilerin ürememesini sağlar: “yalnızca davetliler girer”.
+Ayırt edici (diferansiyel) besiyeri | Üreyen bakterilerin, bir şekeri kullanıp kullanmadıkları gibi özelliklerine göre farklı renk ya da görünüm vermesini sağlar: “herkes girer ama kıyafetinden tanınır”. Çoğu besiyeri hem seçici hem ayırt edicidir.
+Biyokimyasal test | Bakteriye “şu enzimin var mı, şu şekeri kullanabilir misin?” diye sormak. Cevap çoğunlukla bir renk değişimidir. “Pozitif” aranan özelliğin görülmesi, “negatif” görülmemesidir.
+Gram pozitif, Gram negatif | Gram boyamada mor boyanan bakteri pozitif, pembe-kırmızı boyanan negatiftir. Fark, hücre duvarının yapısındandır (5.2).
+Peptidoglikan | Bakteri hücre duvarının iskeleti olan, ağ örgüsü gibi bir polimer. İnsan hücrelerinde bulunmaz.
+Fermentasyon, pH göstergesi | Fermentasyon, oksijensiz ortamda şekerden enerji elde etmektir; yan ürün asittir (bazen gaz da). pH göstergesi, ortam asitleşince ya da alkalileşince rengi değişen bir boyadır; asit oluşumunu gözle görmemizi sağlar.
+Antiserum, aglütinasyon | Antiserum, belirli bir antijene karşı antikor taşıyan serumdur. Antikor, kendi antijenini taşıyan bakteriyi bulunca bakterileri topaklar (aglütinasyon); bu lam üzerinde gözle görülür. Tür ve serotip doğrulamasında kullanılır.
+Fakültatif anaerop, mikroaerofil | Fakültatif anaerop, oksijenli ya da oksijensiz ortamda yaşayabilen bakteridir. Mikroaerofil, az oksijen (yaklaşık %5) isteyen, havadaki %21'de üreyemeyen bakteridir.
+@/KAVRAMLAR
+
+## 5.1 Mantık: dört basamaklı bir elek
+Dışkı örneği laboratuvara geldiğinde içinde yüz milyarlarca bakteri vardır ve çoğu zararsızdır. Hastalığı yapan bakteri bu kalabalığın küçük bir azınlığı olabilir. Üstelik enterik patojenlerin çoğu (*Salmonella*, *Shigella*, *E. coli*, *Yersinia*) mikroskopta normal florayla aynıdır: hepsi Gram negatif çomaktır. Bu yüzden laboratuvar bakterinin **görünüşüne** değil **yapabildiklerine** bakar ve bunu dört basamakta yapar:
+1. **Zenginleştirme.** Hedef bakteri azsa önce sıvı bir besiyerinde çoğaltılır; besiyerindeki maddeler rakip florayı baskılar. Amaç, samanlıktaki iğneyi çoğaltmak ve samanı azaltmaktır.
+2. **Seçici-ayırt edici katı besiyeri.** Örnek agar tabağa yayılır. Seçici maddeler florayı eler; ayırt edici özellik (örneğin laktoz kullanımı) şüpheli kolonileri renkle öne çıkarır.
+3. **Biyokimyasal testler.** Şüpheli koloniye bir dizi “evet/hayır” sorusu sorulur (oksidaz, üreaz, TSI, hareket, sitrat…). Cevaplar kimliği birkaç adaya indirir.
+4. **Antijenik doğrulama.** Son kararı antiserum verir: bakteri tür ve serotip düzeyinde topaklanıyorsa kimlik kesinleşir.
+@SEKIL huni | Şekil 5.1 Dört basamaklı eleme. Her basamak tek bir soru sorar ve şüphelilerin bir kısmını eler; hiçbiri tek başına kesin kimlik vermez.
+Hiçbir basamak tek başına yeterli değildir. “Laktoz negatif” yalnızca “*Salmonella*, *Shigella* ya da *Yersinia* olabilir” demektir; ama dört-beş cevap birlikte okunduğunda olasılık tek etkene iner. Bu bölümün geri kalanı bu cevapların her birini ayrı ayrı anlatır, 5.8'de de bunları tek bir hastada birleştiririz.
+İki pratik kural sınavda da, kliniğte de işe yarar. **Birincisi örneğin zamanı:** dışkı taze ve mümkünse antibiyotikten önce alınmalı, birkaç saat içinde ekilmelidir; *Shigella* ortam pH'sındaki ve bekleme süresindeki değişime çok duyarlıdır ve çabuk ölür, bu yüzden bekleyecek örnek bir **taşıma besiyerine** (bakteriyi çoğaltmadan canlı tutan, tamponlu bir ortam; örneğin Cary-Blair) konur. **İkincisi kültürden önce bir bakıdır:** dışkıda lökosit bakmak (1.6) iltihaplı ishali (*Shigella*, *Salmonella*, *Campylobacter*) iltihapsız toksin ishalinden ayırır ve kültürün neye yönelik kurulacağına karar vermeyi kolaylaştırır.
+
+## 5.2 Gram boyama: hücre duvarına bakan iki renkli göz
+Hans Christian Gram, 1884'te akciğer dokusundaki bakterileri doku hücrelerinden ayırmak için bir boyama yöntemi yayımladı; bakterileri “pozitif” ve “negatif” diye ikiye bölen kullanım, bu yöntemin sonradan görülen bir yararı oldu {Bartholomew ve Mittwer, 1952} {Austrian, 1960} [[D]]. Bugün hâlâ mikrobiyolojinin ilk basamağıdır, çünkü bakterinin **hücre duvarı yapısını** gösterir ve bu yapı antibiyotik seçiminden toksin tipine kadar pek çok şeyi belirler.
+Yöntemin dört adımı vardır; mantığını bilirseniz sırasını da unutmazsınız:
+1. **Kristal viyole (mor boya):** Tüm bakteriler mora boyanır.
+2. **İyot:** Boyayla birleşip büyük bir kompleks yapar; boya hücrenin içinde “kilitlenir”.
+3. **Alkol (renk giderici):** Belirleyici adım budur. **Kalın** peptidoglikan tabakası alkolle büzülür, gözenekleri kapanır ve mor kompleks içeride kalır. **İnce** peptidoglikanlı bakteride ise alkol dış zarın lipitlerini de eritir; kompleks dışarı akar ve hücre renksiz kalır.
+4. **Safranin (pembe-kırmızı karşı boya):** Renksiz kalan bakteriler pembeye boyanır.
+@SEKIL gram | Şekil 5.2 Gram boyama: kalın duvarlı bakteri boyayı tutar (mor), ince duvarlı bakteri alkolle boyayı bırakır (pembe).
+Benzetme yapalım: mor mürekkeple dolu iki kap düşünün; biri kalın duvarlı bir testi, öteki ince ağlı bir elek. Alkolle yıkadığınızda testideki mürekkep kalır, elekten akıp gider. Testi Gram pozitiftir, elek (dış zarıyla birlikte) Gram negatiftir.
+| Özellik | Gram pozitif | Gram negatif
+|% 20 38 42
+| Peptidoglikan | **Kalın**, çok katlı | **İnce**, tek-iki katlı
+| Dış zar | Yok | **Var;** LPS (lipopolisakkarit, endotoksin) taşır
+| Alkolden sonra | Boyayı tutar → **mor** | Boyayı bırakır → **pembe**
+| İshal etkenlerinden örnekler | *S. aureus*, *Bacillus*, *Clostridium*, *Listeria* | Enterobacteriaceae, *Vibrio*, *Campylobacter*, *Aeromonas*
+| Başlıca zehir türü | Salgılanan **ekzotoksin** | **Endotoksin** (LPS'nin lipit A bölümü) ve ekzotoksin
+|= Gram pozitif ve negatif bakteriler arasındaki farklar. Endotoksin ve ekzotoksin ayrımını Bölüm 7'de ayrıntılı göreceğiz.
+@BIL Gram'ın yöntemi sınıflama için değildi | Gram, bakteri sınıflamak istemiyordu. Hedefi, akciğer dokusu kesitinde bakterileri doku hücrelerinin çekirdeğinden ayırt etmekti; bazı bakterilerin boyayı tutup bazılarının bırakması, bu çalışmada fark edilen bir yan bulguydu {Bartholomew ve Mittwer, 1952} {Austrian, 1960} [[D]]. Yüz kırk yıl sonra bu tesadüf, bakteriyi antibiyotik ve toksin tipiyle ilişkilendiren ilk sorudur.
+Dışkıdan hazırlanan yaymada Gram boyama ishal etkenini çoğu zaman göstermez; çünkü florada da bol Gram negatif çomak vardır. Yine de işe yaradığı iki durum vardır: virgül biçimli **Vibrio** ve “martı kanadı” ya da S biçimli **Campylobacter**. Kistler ve ookistler gibi protozoon yapıları ise başka bir boyayla, **asite dirençli (Kinyoun, Ziehl-Neelsen) boyayla** görülür; asite dirençli demek, boyayı asitli alkolle bile bırakmamak demektir (Bölüm 8).
+
+## 5.3 Oksijen ve şeker: bakteri nasıl “nefes alır”, besiyeri neden renk değiştirir?
+Laboratuvarın iki büyük sorusu vardır: “Hangi havada yaşıyorsun?” ve “Hangi şekeri kullanıyorsun?”. Birincisi bakteriyi **nasıl üreteceğimizi**, ikincisi **neyle ayıracağımızı** belirler.
+### Oksijenle ilişki
+Oksijen hücre için hem gerekli hem zehirlidir: kullanıldığında zehirli yan ürünler (peroksit, süperoksit) oluşur. Bunları yok eden enzimleri (katalaz, süperoksit dismutaz) olmayan bakteri oksijenli ortamda ölür. Böylece dört grup ortaya çıkar:
+| Grup | Oksijenle ilişki | İshaldeki örnekler | Laboratuvar sonucu
+|% 18 30 26 26
+| **Zorunlu aerop** | Oksijensiz yaşayamaz | *Pseudomonas* | Havada ürer
+| **Fakültatif anaerop** | İkisinde de yaşar | **Enterobacteriaceae**, *Vibrio*, *S. aureus*, *Listeria* | Rutin etüvde ürer
+| **Mikroaerofil** | Az oksijen (~%5) ister, havada ölür | ***Campylobacter***, *H. pylori* | Oksijeni azaltılmış kavanozda, **42 °C**'de (*Campylobacter*) üretilir
+| **Zorunlu anaerop** | Oksijen zehirlidir | ***Clostridium*** (*C. perfringens*, *C. botulinum*, *C. difficile*) | Oksijensiz (anaerop) ortam gerekir
+|= Oksijen gereksinimine göre bakteri grupları.
+@BIL Campylobacter neden 42 °C'de üretilir? | Tavuk ve diğer kümes hayvanlarının vücut sıcaklığı yaklaşık 41–42 °C'dir ve *Campylobacter jejuni*'nin doğal evi kuş bağırsağıdır. Bu bakteri bu yüzden 42 °C'de rahat ürer; 25 °C'de ise üremez. Etüv sıcaklığının 42 °C'ye ayarlanması, mikroaerofil atmosfer ve antibiyotikli besiyeriyle birlikte seçiciliği sağlar; ayrıca 25 ve 42 °C'de üreme farkı, tanımlama testlerinden biridir (6.10).
+### Şeker kullanımı: laktoz fermentasyonu
+Bakteri bir şekeri **fermente ettiğinde** (oksijensiz yakarak enerji aldığında) ortaya asit çıkar; asit ortamın pH'sını düşürür; besiyerindeki **pH göstergesi** bu asidi renge çevirir. Böylece gözümüzle göremediğimiz kimyayı rengi görerek okuruz.
+Laktoz için bakterinin iki şeye sahip olması gerekir: laktozu hücreye sokan bir taşıyıcıya (permeaz) ve laktozu glukoz ile galaktoza kesen **β-galaktozidaz** enzimine. İkisi de varsa bakteri **laktoz pozitiftir** (LF); yoksa **laktoz negatiftir** (LN).
+Bu ayrım neden bu kadar önemli? Çünkü bağırsak florasının baskın üyelerinden *E. coli* ve *Klebsiella*, *Enterobacter* laktoz pozitiftir; oysa klasik enterik patojenler **(*Salmonella*, *Shigella*, *Yersinia*) laktoz negatiftir**. Laktozlu ayırt edici besiyeri kalabalığın çoğunu pembe ya da mor kolonilerle bir yana çeker, renksiz koloniler “şüpheli” diye öne çıkar. Yani laktoz, florayla patojeni ayıran ilk filtredir.
+Kuralın istisnaları vardır ve sınav bunları sever. ***E. coli* O157:H7 (EHEC) laktoz pozitiftir** (MacConkey'de pembedir); onu ayıran, sorbitolü fermente edememesidir (5.6). *Shigella sonnei* laktozu yavaş (günler içinde) fermente edebilir, yani “*Shigella* = laktoz negatif” kuralı ilk 24 saat için geçerlidir.
+
+## 5.4 Enzim testleri: bakteriye “bunu yapabiliyor musun?” demek
+Enzim, bakterinin yapabildiği bir iştir; enzim testi, o işi yapıp yapamadığını renkle gösteren bir tepkimedir. Her testi şu üç soruyla öğrenin: **Ne soruyor? Pozitif olunca ne görürüm? İshal etkenlerinden kim pozitif?**
+| Test | Ne soruyor? | Pozitif sonuç | İshal etkenlerinden pozitifler
+|% 12 34 20 34
+| **Oksidaz** | Elektron taşıma zincirinde sitokrom c oksidaz enzimi var mı? (Ayraç enzim varsa mora döner.) | Saniyeler içinde mor renk | ***Vibrio, Campylobacter, Aeromonas***. **Enterobacteriaceae negatif**
+| **Katalaz** | Hidrojen peroksiti (H<sub>2</sub>O<sub>2</sub>) su ve oksijene parçalayan katalaz var mı? | H<sub>2</sub>O<sub>2</sub> damlatınca anında köpürme (oksijen kabarcığı) | Enterobacteriaceae, *S. aureus*, *Campylobacter*, *Listeria*; anaerop *Clostridium* negatif
+| **Üreaz** | Üreyi amonyak ve CO<sub>2</sub>'e parçalayan enzim var mı? (Amonyak pH'ı yükseltir.) | Besiyeri sarıdan pembe-kırmızıya döner | ***Yersinia enterocolitica, Proteus***, *H. pylori*, *Klebsiella* (yavaş). *Salmonella*, *Shigella*, *E. coli*, *Vibrio*, *Campylobacter* **negatif**
+| **İndol** | Triptofanı parçalayan triptofanaz var mı? Ürün indoldür. | Kovacs ayracıyla kırmızı halka | *E. coli*, *V. cholerae*; *Salmonella* negatif; *Shigella* değişken
+| **Sitrat** (Simmons) | Sitratı tek karbon kaynağı olarak kullanabilir mi? Kullanırsa ortam alkali olur. | Yeşilden **Prusya mavisine** | Çoğu *Salmonella* (*S.* Typhi ve Paratyphi A negatif); *E. coli* ve *Shigella* negatif
+| **H<sub>2</sub>S** | Kükürtlü bileşiklerden H<sub>2</sub>S yapıyor mu? H<sub>2</sub>S demirle birleşip siyah demir sülfür oluşturur. | **Siyah** renk (TSI dibi; HE, XLD ve SS'de siyah merkez) | Çoğu *Salmonella*, *Proteus*; ***Shigella* negatif**
+| **Hareket** | Kamçısı var mı, hareket ediyor mu? Yarı katı besiyerinde hareketli bakteri çizgiden yayılır. | Çizginin çevresinde **bulanıklık** (MİO, SIM) | *Salmonella*, *E. coli*, *Vibrio*; ***Shigella* hareketsiz**; *Yersinia* 22-25 °C'de hareketli, 37 °C'de değil
+| **Hippurat hidrolizi** | Hippürik asidi parçalayan enzim var mı? | Ninhidrinle mor renk | *C. jejuni* (pozitif); *C. coli* negatif
+|= Enzim testleri: ne sorulur, nasıl okunur, kim pozitif.
+Yedi testin yedi ayrı hikâyesi var gibi görünür ama sınav aslında iki pratik soru sorar:
+**1) Oksidaz kimi ayırır?** Enterobacteriaceae oksidaz **negatiftir**; *Vibrio*, *Campylobacter*, *Aeromonas* **pozitiftir**. Gram negatif bir basili aileye yerleştiren ilk adım budur (5.5).
+**2) *Salmonella* ile *Shigella*'yı ne ayırır?** İkisi de laktoz negatiftir, ikisi de Gram negatif çomaktır; bu yüzden ayıran testlerin hangisi olduğunu bilmek gerekir:
+| Test | *Salmonella* | *Shigella* | Ayırır mı?
+|% 28 24 24 24
+| Hareket | + | − | **Evet**
+| H<sub>2</sub>S | + (çoğu) | − | **Evet**
+| TSI'de gaz | + (çoğu) | − | **Evet**
+| Sitrat | + (çoğu) | − | **Evet**
+| Laktoz | − | − | Hayır
+| Üreaz | − | − | Hayır
+| Oksidaz | − | − | Hayır
+| Katalaz | + | + | Hayır
+|= *Salmonella*–*Shigella* ayrımında hangi test işe yarar, hangisi yaramaz?
+?? **Hareket, H₂S, gaz, sitrat: *Salmonella* (+), *Shigella* (−) → ayırır. Laktoz, üreaz, oksidaz, katalaz: ikisinde aynı → ayırmaz.** Üreaz pozitif çıkan laktoz negatif koloni ne *Salmonella* ne *Shigella*'dır: *Proteus* ya da *Yersinia* düşünülür.
+Bugün birçok laboratuvar kolonileri doğrudan kütle spektrometresiyle (MALDI-TOF) tanıyor; bu bölümdeki mantık yine de her tanı testinin arkasındadır ve sınav bu mantığı sorar.
+
+## 5.5 Enterobacteriaceae: büyük bir ailenin ortak kimliği
+**Enterobacteriaceae**, bağırsakta yaşayan Gram negatif çomaklar ailesidir; ishal, tifo ve dizanteri etkenlerinin birçoğu bu ailedendir. Aileyi tanımlayan beş özellik vardır ve hepsini birlikte bilmek, “aileden olmayanı” bulmayı kolaylaştırır:
+1. **Gram negatif çomak** (basil), sporsuz.
+2. **Fakültatif anaerop:** havada da havasız ortamda da ürer.
+3. **Glukozu fermente eder** (asit, çoğu zaman gaz).
+4. **Oksidaz negatiftir.**
+5. Katalaz pozitiftir; nitratı nitrite indirger.
+Ailenin ishal yapan başlıca üyeleri *Escherichia coli*, *Salmonella*, *Shigella* ve *Yersinia*'dır; *Klebsiella*, *Proteus*, *Enterobacter* ve *Citrobacter* de aynı aileden fakat çoğu kez florada yaşayan ya da fırsatçı bakterilerdir.
+**Aileden olmayanlar** ise iki gruba ayrılır:
+| Bakteri | Neden aile dışı? | Ayırt edici özellik
+|% 24 36 40
+| *Vibrio cholerae* | Gram negatif ama **oksidaz pozitif**, eğik (virgül) çomak | Alkali ortamı sever, TCBS'de sarı
+| *Campylobacter* | Gram negatif, **oksidaz pozitif**, kıvrık; fermentatif değil | Mikroaerofil, 42 °C
+| *Aeromonas* | Gram negatif, **oksidaz pozitif** | Tatlı suda yaşar
+| *C. perfringens*, *C. botulinum*, *C. difficile* | **Gram pozitif**, sporlu, zorunlu anaerop | Spor yapar
+| *Bacillus cereus*, *S. aureus*, *Listeria* | **Gram pozitif** | Toksin ya da fırsatçı enfeksiyon
+|= Aile dışında kalan ishal etkenleri.
+Birazdan göreceğimiz yol haritası, bu testlerin zincir hâlinde nasıl çalıştığını özetler: önce Gram boyama, sonra oksidaz, sonra laktoz, sonra üreaz ve son olarak *Salmonella*/*Shigella* ayırıcıları.
+@SEKIL lab_agaci | Şekil 5.3 Gram negatif basilden etkene giden karar ağacı. Her kutu bir “evet/hayır” sorusudur; sağdaki panel *Salmonella*–*Shigella* ayrımını özetler.
+?? **Gram negatif basil + oksidaz (−) → Enterobacteriaceae. Oksidaz (+) → *Vibrio, Campylobacter, Aeromonas*. Gram pozitif sporlu anaerop → *Clostridium* (aile dışı).**
+
+## 5.6 Besiyerleri: hangi etken için hangi tuzak?
+Besiyerini bir **tuzağa** benzetin: her tuzak belirli bir hayvan için kurulur ve onu belirli bir işaretle (renk, görünüm) ele verir. Sınavın en çok sorduğu şey “hangi etken, hangi besiyeri”dir. Önce etkene göre tek bakışlık eşleşmeyi öğrenin:
+| Etken | Zenginleştirme (sıvı) | Seçici-ayırt edici (katı)
+|% 20 32 48
+| ***Salmonella*** | Selenit F, tetratiyonat, GN | MacConkey/EMB, SS, DCA, HE, XLD; ***S.* Typhi için bizmut sülfit**
+| ***Shigella*** | GN buyyonu | MacConkey/EMB, SS, DCA, HE, XLD (bizmut sülfit değil)
+| ***Vibrio*** | **Alkali peptonlu su (APS)** | **TCBS**
+| ***Campylobacter*** | Campy-tiyoglikolat (antibiyotikli) | **Skirrow** (42 °C, mikroaerofil)
+| ***Yersinia*** | **Soğuk zenginleştirme** (4 °C) | **CIN**
+| **EHEC O157:H7** | (gerekmez) | **SMAC** (sorbitol MacConkey)
+|= Etken-besiyeri eşleşmesi. Katı besiyerinde ilk satırdaki MacConkey ve EMB genel amaçlıdır, tüm Enterobacteriaceae'yı gösterir.
+### Zenginleştirme besiyerleri (sıvı) nasıl çalışır?
+Zenginleştirme besiyerlerinin tek işi **hedefi çoğaltıp rakibi baskılamaktır**; üzerinde koloni görmezsiniz, bulanıklık görürsünüz ve bundan sonra katı besiyerine pasaj yapılır.
+- **Selenit F:** Selenit, florada çok olan bakteriler için zehirlidir; *Salmonella* ise üremeye devam eder.
+- **Tetratiyonat:** Tetratiyonatı kullanabilen bakteriler (başta *Salmonella*, ama *Proteus* da) ürer; safra tuzları ve boya florayı baskılar.
+- **Gram negatif (GN) buyyonu:** Gram pozitifleri baskılar ve *Salmonella* ile *Shigella*'yı destekler.
+- **Alkali peptonlu su (APS):** pH'ı yaklaşık 8,5-9 olan bu ortamda *Vibrio* kolayca ürer, flora çoğunlukla üreyemez. Birkaç saat bekletilip TCBS'ye pasajlanır; çok bekletilirse flora da çoğalır.
+- **Campy-tiyoglikolat:** Antibiyotikli, düşük oksijenli sıvı ortam; *Campylobacter* içindir (*Salmonella* için değildir).
+- **Soğuk zenginleştirme:** *Yersinia enterocolitica* buzdolabı sıcaklığında (4 °C) üreyebilir. Örnek tamponlu tuzlu suda 4 °C'de haftalarca bekletilir; soğukta ürenler öne geçer. (APS ile karıştırmayın: APS *Vibrio* içindir, soğuk zenginleştirme *Yersinia* içindir.)
+### Katı seçici-ayırt edici besiyerleri nasıl çalışır?
+| Besiyeri | Hedef | Seçicilik ve görünüm
+|% 16 22 62
+| **MacConkey** | Enterobacteriaceae (genel) | Safra tuzu ve kristal viyole Gram pozitifleri baskılar. Laktoz + nötral kırmızı: **laktoz (+) → pembe-kırmızı; laktoz (−) → renksiz**
+| **EMB** (eozin-metilen mavisi) | Enterobacteriaceae (genel) | Boyalar Gram pozitifleri baskılar. **Laktoz (+) → koyu mor-siyah, güçlü fermente eden *E. coli* → metalik yeşil parlama; laktoz (−) → şeffaf**
+| **SS** (*Salmonella–Shigella*) | *Salmonella*, *Shigella* | Daha seçici (safra tuzu, parlak yeşil). Laktoz (−) → renksiz; **H<sub>2</sub>S (+) → siyah merkezli** (*Salmonella*)
+| **DCA** (deoksikolat sitrat agar) | *Salmonella*, *Shigella* | SS'ye benzer, **katı** seçici-ayırt edici besiyeridir; **çoğaltıcı değildir**
+| **HE** (Hektoen enterik) | *Salmonella*, *Shigella* | Üç şeker (laktoz, sükroz, salisin) ve H<sub>2</sub>S göstergesi: ***Salmonella* mavi-yeşil, siyah merkezli; *Shigella* yeşil, nemli**; laktoz/sükroz (+) → sarı-turuncu
+| **XLD** | *Salmonella*, *Shigella* | Ksiloz, lisin ve deoksikolat: ***Salmonella* kırmızı, siyah merkezli; *Shigella* kırmızı**; laktoz (+) → sarı
+| **Bizmut sülfit** | ***S.* Typhi** (Salmonella) | Bizmut sülfit ve parlak yeşil florayı baskılar; H<sub>2</sub>S üreten *Salmonella* **siyah, metalik parlak** koloni yapar. *Shigella* için kullanılmaz
+| **TCBS** | ***Vibrio*** | pH 8,6, safra, tiyosülfat ve sükroz. ***V. cholerae* sarı** (sükroz +), *V. parahaemolyticus* yeşil-mavi (sükroz −)
+| **CIN** (sefsulodin-irgasan-novobiyosin) | ***Yersinia*** | Antibiyotikler florayı baskılar; *Yersinia* mannitolü fermente eder → ortası koyu kırmızı, çevresi saydam **“boğa gözü”** koloni
+| **SMAC** (sorbitol MacConkey) | **EHEC O157:H7** | Laktozun yerine sorbitol: çoğu *E. coli* sorbitolü fermente eder (pembe); **O157:H7 etmez → renksiz koloni**
+| **Skirrow** | ***Campylobacter*** | Vankomisin, polimiksin B, trimetoprim içeren kanlı agar; 42 °C'de mikroaerofil ortamda ürer
+|= Katı seçici-ayırt edici besiyerleri.
+Besiyerinin adından işlevini çıkarabilirsiniz: **TCBS = Vibrio'nun tuzağı**, **CIN = Yersinia**, **Skirrow = Campylobacter**, **SMAC = EHEC**, **bizmut sülfit = Typhi**; “*Salmonella–Shigella*” çifti için **SS, HE, XLD, DCA**; MacConkey ve EMB ise herkesi gösterip laktozla ayırır.
+### Hangi hastada hangi besiyeri?
+Rutin dışkı kültüründe her besiyeri her hastaya ekilmez; klinik tablo hangi tuzağın kurulacağını belirler:
+| Klinik tablo | Düşünülen etkenler | Eklenen/çıkarılan besiyeri
+|% 28 30 42
+| **Kanlı (inflamatuvar) ishal** | *Shigella*, *Salmonella*, *Campylobacter*, EHEC, *Yersinia* | MacConkey/EMB + HE/XLD/SS + **SMAC** + **Skirrow** (+ CIN). **TCBS ve APS şart değildir**
+| **Pirinç suyu gibi sulu ishal, deniz ürünü, kolera bölgesi** | *V. cholerae*, *V. parahaemolyticus* | **APS + TCBS**
+| **Antibiyotik sonrası ishal** | *C. difficile* | Kültür değil, **dışkıda toksin** (7. bölüm)
+| **Çocukta kanlı ishal, ardından idrar azalması** | EHEC (HÜS) | **SMAC + Shiga toksin** (6.8)
+|= Klinik tabloya göre besiyeri seçimi.
+@DIKKAT Besiyeri sorularının sık tuzakları | **Kanlı ishalde** TCBS ve APS ekimi şart değildir (kolera kansız, sulu ishal yapar) ;; **Campy-tiyoglikolat** *Campylobacter* içindir; *Salmonella* için değildir ;; **DCA** katı besiyeridir, “çoğaltıcı” değildir (çoğaltıcılar: selenit F, tetratiyonat, GN, APS) ;; **CIN** *Yersinia* içindir (*Shigella*'ya değil); **Skirrow** *Campylobacter* içindir; **Bizmut sülfit** *Salmonella* içindir (*Shigella*'ya değil) ;; **SS agar** *Salmonella/Shigella* içindir; EHEC için SMAC kullanılır ;; **Alkali peptonlu su** *Vibrio* içindir; *Yersinia* için gereken soğuk zenginleştirmedir
+
+## 5.7 TSI: bir tüpte üç şekerli bilmece
+**TSI (üç şekerli demirli besiyeri)** tek bir tüpte dört soru birden sorar: *Glukozu fermente ediyor mu? Laktozu ya da sükrozu fermente ediyor mu? Gaz yapıyor mu? H<sub>2</sub>S yapıyor mu?* Tüp, yatık bir yüzey ve dik bir dip olacak biçimde katılaştırılır; içinde **%0,1 glukoz, %1 laktoz, %1 sükroz**, fenol kırmızısı (asitte sarı, alkalide kırmızı) ve H<sub>2</sub>S için demir tuzu vardır.
+Okumanın mantığı tek bir bilgiye dayanır: **glukoz azdır (%0,1), laktoz ve sükroz boldur (%1 + %1).** Adım adım:
+1. **Yalnız glukozu fermente eden bakteri** (örneğin *Shigella*): Önce tüm tüpte glukozdan asit çıkar, tüp sarıya döner. Glukoz birkaç saatte biter. Havayla temas eden yatık yüzeyde bakteri ardından peptonu (proteini) yakmaya başlar; bu **amonyak** çıkarır ve asidi nötrleştirip yüzeyi alkali yapar: yüzey **kırmızı**. Havasız dipte aynı işlem zayıf kalır, asit korunur: dip **sarı**. Sonuç: **yatık kırmızı / dip sarı** (K/A).
+2. **Laktoz ya da sükrozu da fermente eden bakteri** (örneğin *E. coli*): Glukoz biter ama yakıtı hâlâ boldur; asit üretimi sürer ve amonyağı bastırır. Hem yüzey hem dip **sarı** (A/A).
+3. **Hiçbir şekeri fermente etmeyen bakteri** (örneğin *Pseudomonas*): Peptonu yakıp tüm tüpü alkali yapar; **K/K** (kırmızı/kırmızı, değişmez).
+4. **H<sub>2</sub>S** yapan bakteri tiyosülfattan H<sub>2</sub>S üretir; H<sub>2</sub>S demirle birleşir ve dipte **siyah** demir sülfür çıkar.
+5. **Gaz** (CO<sub>2</sub>, H<sub>2</sub>) besiyerini yarar, **kabarcık** ya da çatlak görülür.
+@SEKIL tsi_tupleri | Şekil 5.4 TSI tüpleri. Sarı = asit (fermentasyon), kırmızı = alkali, siyah = H₂S, kabarcık = gaz.
+Okuma zamanı kritik olduğundan tüp **18-24 saat** arasında okunur. Erken bakılırsa K/A tüp A/A görünebilir (glukozdan çıkan asit henüz nötrleşmemiştir); çok geç bakılırsa A/A tüp yüzeyde alkaliye dönmüş olabilir.
+| Bakteri | Yatık / dip | H<sub>2</sub>S | Gaz
+|% 34 24 21 21
+| *E. coli* (laktoz +) | A / A (sarı / sarı) | − | +
+| ***Salmonella*** (çoğu) | **K / A** | **+** | **+**
+| ***S.* Typhi** | K / A | **az (+)** | −
+| ***S.* Paratyphi A** | K / A | **−** | +
+| ***Shigella*** | **K / A** | **−** | **−**
+| *Pseudomonas* | K / K | − | −
+|= TSI'de tipik sonuçlar.
+Burada sınavın iki sevdiği çıkarım vardır. **“Dip sarı, yatık kırmızı, H₂S negatif, gaz yok” profili *Shigella*'dır** (*Salmonella* H₂S ya da gaz yapar). **TSI ve Hektoen'de H₂S yapmayan *Salmonella* ise *S.* Paratyphi A'dır;** *S.* Typhi çok az H₂S yapar ama gaz yapmaz.
+?? **TSI: dip = glukoz; yatık da sarıysa laktoz/sükroz. *Shigella*: K/A, H₂S −, gaz −. *Salmonella*: K/A, H₂S +, gaz +. *S.* Typhi: H₂S az, gaz yok. *S.* Paratyphi A: H₂S yok.**
+
+## 5.8 Dışkı kültürü yol haritası ve sonucu okumak
+Şimdiye kadar öğrendiklerimizi, laboratuvarın gerçekte izlediği sırayla birleştirelim:
+1. **Direkt bakı:** Dışkıda lökosit ve eritrosit var mı (1.6)?
+2. **Ekim:** Genel besiyeri (MacConkey/EMB), seçici besiyeri (HE/XLD/SS), zenginleştirme (selenit F ya da GN) ve klinik tabloya göre SMAC, Skirrow, TCBS/APS, CIN. Etüvde 18-24 saat.
+3. **Okuma:** Laktoz pozitif (pembe, metalik parlak) koloniler çoğunlukla normal flora olan *E. coli*'dir ve bırakılır. **Laktoz negatif (renksiz) koloniler** seçilir.
+4. **Testler:** Oksidaz (Enterobacteriaceae mi?), TSI, üreaz, MİO (hareket, indol), sitrat.
+5. **Doğrulama:** Antiserumla aglütinasyon (*Salmonella* için O, H, Vi; *Shigella* için grup antiserumları; EHEC için O157 ve H7).
+6. **Rapor.** Laboratuvar aradığını ve bulamadığını raporlar: “*Salmonella–Shigella* üremedi” demek, **yalnız bu ikisinin üremediğini** söyler; “patojen bakteri üremedi” demek, aranmayan etkenler için yanlış bir güven verir.
+Bu mantığı sınavdaki kültür vakalarına uygulayın:
+| Besiyeri ve test sonuçları | Yorum | İşlem
+|% 52 22 26
+| EMB'de **laktoz (+)** (koyu, metalik parlak) | Büyük olasılıkla *E. coli* (flora) | “*Salmonella*–*Shigella* üremedi”
+| EMB'de şeffaf (laktoz −), HE'de yeşil siyah merkezli, **TSI K/A, H<sub>2</sub>S (+), üreaz (−)** | ***Salmonella*** | Biyokimyasal ve **antijenik** (O, H, Vi) testlerle tür/serotip belirle
+| EMB'de şeffaf (laktoz −), **H<sub>2</sub>S (−), gaz (−), hareketsiz, üreaz (−)** | ***Shigella*** | Grup antiserumuyla doğrula
+| Şeffaf (laktoz −) ama **üreaz (+)** | *Proteus* ya da *Yersinia* | “*Salmonella*–*Shigella* üremedi”; *Yersinia* düşünülüyorsa CIN
+| **Laktoz (+) ve üreaz (+)** | *Salmonella*/*Shigella* değil | “*Salmonella*–*Shigella* üremedi”
+| SMAC'ta **renksiz** koloni | EHEC O157:H7 şüphesi | O157 ve H7 antiserumu, Shiga toksin
+| **Oksidaz (+)** | *Vibrio*, *Aeromonas*, *Campylobacter* | TCBS/APS ya da Skirrow
+|= Dışkı kültürü sonuçlarını yorumlama.
+?? **Sıra: Gram → oksidaz → laktoz → üreaz → (hareket, H₂S, gaz, sitrat) → antiserum.**
+Moleküler yöntemler de rutine girdi: tek bir dışkı örneğinde onlarca etkeni birden arayan çoklu PCR panelleri hızlı sonuç verir; ancak antibiyotik duyarlılığı için ve salgın izleminde yine kültür gerekir. Dışkı testlerinin kimlere istenmesi gerektiği (ateş, kanlı-mukuslu dışkı, şiddetli karın ağrısı, sepsis bulguları, bağışıklığı baskılanmış hasta, salgın) de kılavuzlarda tarif edilmiştir {Shane ve ark., 2017} [[K]].
+@KLINIK Laboratuvara ne söylemelisiniz? | Rutin dışkı kültürü yalnızca *Salmonella*, *Shigella* ve çoğu merkezde *Campylobacter* arar; **kanlı ishal, deniz ürünü, çocukta HÜS şüphesi ya da *Yersinia* şüphesi** gibi ayrıntıları istekte yazın ki SMAC, TCBS/APS, CIN ve Skirrow ekilsin ;; **Antibiyotik sonrası ishalde** dışkı kültürü değil *C. difficile* toksini/antijeni/PCR istenir ;; **Örneği bekletmeyin;** *Shigella* ölür, taşıma besiyeri kullanın ;; **Kültür negatif** olması enfeksiyon yok demek değildir: toksin kaynaklı (*S. aureus*, *B. cereus*, *C. perfringens*), viral ve paraziter ishaller başka testlerle bulunur
+@MIT
+“Gram negatif çomak demek Enterobacteriaceae demektir.” | *Vibrio*, *Campylobacter* ve *Aeromonas* da Gram negatiftir ama **oksidaz pozitiftir ve bu aileden değildir.**
+“Üreaz *Salmonella*'yı *Shigella*'dan ayırır.” | İkisi de üreaz **negatiftir.** Ayıran testler: hareket, H₂S, gaz, sitrat. Üreaz pozitif çıkıyorsa etken ikisi de değildir (*Proteus*, *Yersinia*).
+“TSI'de dibin sarı olması laktoz fermentasyonu demektir.” | Dip yalnızca **glukoz** fermentasyonunu gösterir. Laktoz ya da sükroz için **yatık yüzey de** sarı olmalıdır (A/A).
+“EHEC O157:H7 laktoz negatiftir.” | **Laktoz pozitiftir** (MacConkey'de pembe). Onu ayıran sorbitolü fermente edememesidir: SMAC'ta renksiz koloni.
+“Kanlı ishalde her besiyeri ekilir.” | **TCBS ve APS** (*Vibrio*) kanlı ishalde şart değildir; kolera kansız, sulu ishal yapar.
+“Gram boyama dışkıda ishal etkenini gösterir.” | Floranın çoğu Gram negatif çomak olduğu için **çoğunlukla göstermez;** *Vibrio* (virgül) ve *Campylobacter* (martı kanadı) istisnadır.
+@/MIT
+@OZET
+- Laboratuvar bakteriyi **görünüşüne değil yapabildiklerine** göre tanır; sıra: **zenginleştirme → seçici-ayırt edici besiyeri → biyokimyasal testler → antiserum.**
+- **Gram pozitif** = kalın peptidoglikan, boyayı tutar (mor). **Gram negatif** = ince peptidoglikan + **dış zar (LPS, endotoksin)**, boyayı bırakır (pembe).
+- **Laktoz:** flora (*E. coli*) pozitif; *Salmonella*, *Shigella*, *Yersinia* negatif. **EHEC O157 laktoz pozitiftir** fakat **sorbitol negatiftir (SMAC'ta renksiz).**
+- **Oksidaz:** Enterobacteriaceae (−); *Vibrio*, *Campylobacter*, *Aeromonas* (+). **Üreaz (+):** *Proteus*, *Yersinia enterocolitica*, *H. pylori*.
+- ***Salmonella*–*Shigella* ayrımı:** hareket, H₂S, gaz, sitrat (*Salmonella* +, *Shigella* −). Laktoz, üreaz, oksidaz, katalaz ayırmaz.
+- **TSI:** dip = glukoz, yatık = laktoz/sükroz. *Shigella* K/A, H₂S ve gaz yok; *Salmonella* K/A, H₂S + gaz +; *S.* Typhi H₂S az, gaz yok; *S.* Paratyphi A H₂S yok.
+- **Besiyeri eşleşmesi:** selenit F/tetratiyonat → *Salmonella*; GN → *Salmonella* + *Shigella*; **APS ve TCBS → *Vibrio***; **CIN → *Yersinia*** (soğuk zenginleştirme); **Skirrow → *Campylobacter*** (42 °C, mikroaerofil); **SMAC → EHEC**; **bizmut sülfit → *S.* Typhi**; HE/XLD/SS/DCA → *Salmonella–Shigella*. **DCA çoğaltıcı değil, katı besiyeridir.**
+- **Kanlı ishalde** TCBS/APS şart değil; laktoz (+) ve üreaz (+) koloni *Salmonella*/*Shigella* değildir → “*Salmonella–Shigella* üremedi”.
+@/OZET
+@SORULAR

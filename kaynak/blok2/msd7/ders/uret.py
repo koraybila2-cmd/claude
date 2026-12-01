@@ -201,7 +201,7 @@ def parse(lines, ctx, hedef_bolum=None):
                 flow += [PageBreak(), TocPara(title, key)]
             continue
         if s.startswith("?? "):
-            flush(); flow.append(ezber(s[3:])); continue
+            flush(); flow.append(KeepTogether([ezber(s[3:])])); continue
         if s.startswith("@"):
             flush()
             m = re.match(r"@(\w+)\s*(.*)", s); ad, rest = m.group(1), m.group(2)
@@ -219,15 +219,15 @@ def parse(lines, ctx, hedef_bolum=None):
                     satirlar.append((t, d))
                 flow.append(kavram_tablosu(satirlar, rest or "Başlamadan önce: bu bölümün kavramları"))
             elif ad == "BIL":
-                t, d = [x.strip() for x in rest.split("|", 1)]; flow.append(ilginc(t, d))
+                t, d = [x.strip() for x in rest.split("|", 1)]; flow.append(KeepTogether([ilginc(t, d)])); flow.append(Spacer(1, 4))
             elif ad == "KLINIK":
-                t, d = [x.strip() for x in rest.split("|", 1)]; flow.append(klinik(t, parcala(d)))
+                t, d = [x.strip() for x in rest.split("|", 1)]; flow.append(KeepTogether([klinik(t, parcala(d))])); flow.append(Spacer(1, 4))
             elif ad == "DIKKAT":
-                t, d = [x.strip() for x in rest.split("|", 1)]; flow.append(dikkat(t, parcala(d)))
+                t, d = [x.strip() for x in rest.split("|", 1)]; flow.append(KeepTogether([dikkat(t, parcala(d))])); flow.append(Spacer(1, 4))
             elif ad == "AKILDA":
-                t, d = [x.strip() for x in rest.split("|", 1)]; flow.append(akilda(t, d))
+                t, d = [x.strip() for x in rest.split("|", 1)]; flow.append(KeepTogether([akilda(t, d)])); flow.append(Spacer(1, 4))
             elif ad == "MIT":
-                sat = blok("MIT"); flow.append(mit_gercek([[x.strip() for x in l.split("|", 1)] for l in sat]))
+                sat = blok("MIT"); flow.append(KeepTogether([mit_gercek([[x.strip() for x in l.split("|", 1)] for l in sat])])); flow.append(Spacer(1, 4))
             elif ad == "OZET":
                 sat = blok("OZET"); items = [l.strip()[2:] for l in sat if l.strip().startswith("- ")]
                 if chap and chap != "*": ctx.ozet[int(chap)] = items
@@ -256,9 +256,13 @@ def parse(lines, ctx, hedef_bolum=None):
                     pr = [float(x) for x in l[2:].split()]; widths = [CW * x / sum(pr) for x in pr]; continue
                 rows.append([c.strip() for c in l.strip("|").split("|")])
             hdr, body = rows[0], rows[1:]
-            flow.append(table(hdr, body, widths=widths))
-            if kap: flow.append(caption(kap))
-            else: flow.append(Spacer(1, 4))
+            tb = table(hdr, body, widths=widths)
+            if len(body) <= 9:
+                flow.append(KeepTogether([tb] + ([caption(kap)] if kap else []))); flow.append(Spacer(1, 4))
+            else:
+                flow.append(tb)
+                if kap: flow.append(caption(kap))
+                else: flow.append(Spacer(1, 4))
             continue
         if s.startswith("- "):
             if liste and liste[0] != "b": flush()
