@@ -1,0 +1,146 @@
+# 2 | Dehidratasyon: şekerli tuzlu su neden hayat kurtarır? | b2
+@KANCA 1978'de The Lancet, ağızdan sıvı tedavisini anlatan başyazısına şiirsel bir ad verdi: “Şekerli ve tuzlu su” {Lancet, 1978}. Başyazının, bağırsakta glukoz ve sodyum taşınmasının eşleşmesinin keşfini “bu yüzyılın belki de en önemli tıbbi ilerlemesi” diye nitelediği sıkça aktarılır [[U]]. Abartı mı? Rakamlara bakalım: 5 yaş altı çocuklarda ishal ölümleri 1980'de yılda tahmini 4,6 milyondan 2000'e gelindiğinde yaklaşık 1,5 milyona indi ve ağızdan sıvı tedavisinin yaygınlaştığı ülkelerde ölümlerdeki düşüş bunu izledi {Victora ve ark., 2000} [[O]]. Bu bölüm, bir bardak suya benzeyen bu tedavinin neden işe yaradığını, nasıl hazırlanıp verildiğini ve ne zaman yetmediğini anlatıyor.
+@HEDEF Vücut suyunun odalarını ve bebeğin neden erişkinden çabuk dehidrate olduğunu açıklayabilmek ;; Dehidratasyonun nedenlerini sayabilmek ve ters çevrilmiş (dehidratasyon yapmayan) mekanizmaları ayırt edebilmek ;; Klinik bulgulardan dehidratasyon derecesini belirleyebilmek ;; İzonatremik, hiponatremik ve hipernatremik dehidratasyonu ve sodyumun neden yavaş düzeltildiğini açıklayabilmek ;; ORS'yi doğru hazırlayıp doğru miktarda verebilmek, damar yolu tedavisinin ilkelerini sayabilmek
+@KAVRAMLAR
+Hücre içi / hücre dışı sıvı | Vücut suyunun hücrelerin içinde (ICF) ve dışında (ECF) bulunan iki bölümü. Hücre dışı sıvı da ikiye ayrılır: damar içindeki **plazma** ve hücreler arasındaki boşlukta bulunan **interstisyel sıvı**.
+Serum sodyumu | Kandaki sodyum derişimi; normali yaklaşık 135-145 mEq/L (litrede miliekivalan: iyon sayısının ölçüsü). Sodyum, suyun hangi yöne akacağını belirleyen ana iyondur.
+Ozmolalite, tonisite | Ozmolalite: bir sıvıdaki çözünmüş parçacık yoğunluğu. Tonisite: o sıvının hücreyi şişirip şişirmediği. **İzotonik** sıvı hücreyle aynı yoğunluktadır (hücre değişmez); **hipotonik** daha seyrektir (hücre şişer); **hipertonik** daha yoğundur (hücre büzülür).
+İnsensibl kayıp | Fark edilmeden, deri ve solunum yoluyla kaybedilen su (terleme dışında). Ateş ve hızlı solunumla artar.
+ADH | Antidiüretik hormon (vazopressin). Böbreğe “suyu geri emip tut” komutu verir; artarsa su tutulur, azalırsa su kaybedilir.
+Solüt, ozmotik diürez | Solüt: çözünmüş madde (üre, sodyum, glukoz). Böbrek atması gereken her solütle birlikte biraz suyu da atar; idrarda solüt çoksa idrar hacmi artar (ozmotik diürez).
+Turgor | Deri kıvrımını çimdikleyip bıraktığınızda kıvrımın eski hâline dönme hızı; dehidratasyonda yavaşlar.
+Fontanel | Bebeğin kafatasında henüz kapanmamış yumuşak bölge (ön bıngıldak); dehidratasyonda çöker.
+Kapiller dolum zamanı | Tırnak yatağına basıp bıraktığınızda rengin geri dönme süresi (normal 2 saniyeden kısa). Dolaşımın hızlı bir göstergesidir.
+Taşikardi, hipotansiyon, oligüri | Sırasıyla kalp hızının artması, kan basıncının düşmesi, idrarın azalması (çocukta saatte 1 ml/kg'ın altı).
+*Cutis marmorata* | Dolaşım bozulduğunda derinin mermer gibi alacalı görünmesi.
+ORS | Oral rehidratasyon solüsyonu: glukoz ve tuzu doğru oranda içeren, ağızdan verilen özel sıvı.
+Bolus, idame | Bolus: kısa sürede hızlı verilen sıvı. İdame: vücudun günlük gereksinimini karşılayan sıvı.
+@/KAVRAMLAR
+
+## 2.1 Vücuttaki sıvı odaları
+Dehidratasyonu anlamak için önce suyun vücutta nerede durduğunu bilmek gerekir. Erişkinde vücut ağırlığının yaklaşık **%60'ı sudur.** Bu suyu üç oda gibi düşünebilirsiniz. Bir apartman hayal edin: daireler **hücre içi sıvıdır** (suyun üçte ikisi, ağırlığın yaklaşık %40'ı). Dairelerin dışındaki koridorlar **interstisyumdur**, yani hücreler arasındaki boşluktaki sıvı (yaklaşık %15). Koridorlara su taşıyan ana borular ise **plazmadır**, yani damarların içindeki sıvı (yaklaşık %5). Koridorlar ve borular birlikte **hücre dışı sıvıyı** oluşturur (yaklaşık %20).
+İki oda arasındaki sınırı hücre zarı çizer. Su bu zardan serbestçe geçer, ama sodyum geçmez: sodyum pompalarla hücrenin dışında tutulur. Bu yüzden **hücre dışındaki sodyum derişimi, suyun hücre içine mi dışına mı akacağını belirler** (ozmoz). Dışarıda sodyum yükselirse hücrenin içinden su dışarı çıkar ve hücre büzülür; sodyum düşerse su içeri girer ve hücre şişer. Bu, 2.5'te dehidratasyonun üç tipini anlamanın anahtarı olacak; şimdilik şunu aklınızda tutun: *sodyum, suyun yönünü çeken şeydir.*
+Peki ishalde kaybedilen su hangi odadan çıkar? Önce **hücre dışından:** bağırsağa salgılanan ve dışkıyla atılan sıvı koridorlardan ve borulardan gelir (Bölüm 1.2). Hücre içi sıvı ancak hücre dışının ozmotik dengesi bozulduğunda devreye girer.
+
+## 2.2 Bebek neden çabuk kurur?
+Aynı miktarda sıvı kaybı bebekte erişkine göre çok daha tehlikelidir. Önce şekle bakın: yaşla birlikte hücre dışı odanın payı küçülür.
+@SEKIL sivi_odalari | Şekil 2.1 Yenidoğanda ağırlığın yaklaşık %40'ı hücre dışı sıvıdır; erişkinde %20. Kaybedilen ilk oda olan hücre dışı sıvı bebekte hem daha büyük hem de çok daha hızlı boşalır.
+1. **Kayıp odası büyük ve hızlı yenilenir.** Hücre dışı sıvı bebekte ağırlığın büyük bir payıdır ve standart pediatri kaynaklarına göre bunun yaklaşık yarısı her gün değişir (erişkinde yaklaşık yedide biri). Yani bebeğin su dengesi çok daha dar bir marjda yürür; bir-iki gün yeterince su alamayan ya da kaybeden bebek hızla açığa düşer.
+2. **Yüzey alanı ağırlığa göre büyüktür.** Küçük bir cismin ağırlığına göre yüzeyi büyüktür (bir küp şekerin kilo başına yüzeyi, bir çuval şekerinkinden çok fazladır). Deri ve solunum yoluyla fark edilmeden kaybedilen su (insensibl kayıp) bu yüzden kilo başına erişkinin birkaç katıdır; ateş, hızlı solunum ve sıcak ortam bunu daha da artırır.
+3. **Böbrek idrarı yoğunlaştıramaz.** Erişkin böbreği çok yoğun idrar yapabilir; yenidoğanın böbreği bunun yaklaşık yarısını yapabilir. Yani bebek su kaybını idrarı koyulaştırarak telafi edemez.
+4. **Susuzluğunu söyleyemez, suya kendisi ulaşamaz.** Alımı tümüyle bakım verene bağlıdır.
+5. **Metabolik hızı yüksektir.** Kilo başına daha çok ısı ve atık üretir; bu atıkları atmak için de daha çok su gerekir.
+Yaşlıda tablo başka nedenlerle kırılgandır: vücut suyu azalmıştır, susama duyusu körelmiştir, böbreğin yoğunlaştırma gücü azalmıştır, diüretik gibi ilaçlar ve eşlik eden hastalıklar kaybı artırır.
+
+## 2.3 Dehidratasyonun nedenleri
+**Dehidratasyon**, kaybedilen su ve elektrolitin alınandan fazla olmasıdır. Mantık iki satıra sığar: ya **alım azalmıştır** ya da **kayıp artmıştır.** Nedenleri bu iki başlık altında toplayalım ve her birinin neden dehidratasyon yaptığını görelim.
+| Mekanizma | Örnekler | Neden dehidratasyon yapar?
+| **Yetersiz alım** | emzirme ya da beslenme sorunu, kusma, ağız içi yaralar, bilinç bozukluğu, susama duyusunun körelmesi | Kayıplar sürerken yerine konmaz
+| **Bağırsaktan kayıp** | **akut gastroenterit (en sık neden)**, kusma, fistül, ileostomi | Salgılanan 7 litrelik sıvı geri emilemez (Bölüm 1.2)
+| **Böbrekten kayıp** | **böbrek solüt yükünün artması**, **ADH'nin azalması**, diüretikler, böbreğin yoğunlaştıramaması | Böbrek aşırı su atar (aşağıya bakın)
+| **İnsensibl kaybın artması** | ateş, sıcak ortam, hızlı solunum, yanık | Deri ve solunumdan buharlaşan su artar
+| **Üçüncü boşluğa kaçış** | ileus, peritonit, sepsis, pankreatit | Sıvı vücuttan çıkmaz ama dolaşımda değildir; damar içi hacim azalır
+|= Dehidratasyonun nedenleri.
+Tabloda iki satır ayrıntı ister, çünkü sınavın en sevdiği “ters çevrilmiş şık”lar buradan çıkar.
+**ADH neden önemli?** ADH, böbreğin toplayıcı kanallarına su geçirgenliği kazandırarak suyun geri emilmesini sağlar. ADH **arttığında** su tutulur: bu dehidratasyon değil, tersine sıvı fazlalığı ve hiponatremi yapar. Dehidratasyon yapan ADH'nin **azalmasıdır** (diabetes insipidus: böbrek suyu tutamaz ve çok seyreltik idrar atar).
+**Solüt yükü neden önemli?** Böbrek atması gereken her solüt (üre, sodyum, glukoz) için bir miktar su harcar. Aşırı yoğun hazırlanmış mama ya da diyabette idrarda glukoz çoksa, bu solütü atmak için idrar hacmi artar (**ozmotik diürez**) ve vücut su kaybeder. Solüt yükü **azalırsa** idrar hacmi düşer ve su kazanılır: bu dehidratasyon yapmaz.
+@DIKKAT Bu başlığın tuzakları | Dehidratasyon etiyolojisinde **yer almayanlar**, nedenlerin ters çevrilmiş hâlleridir: **ADH artışı**, **solüt yükünün azalması**, insensibl kaybın **azalması** ;; Dehidratasyon yapanlar: ADH **azalması**, solüt yükü **artışı**, insensibl kayıp **artışı**, akut gastroenterit, yetersiz alım ;; Bir yılın sorusunda şık metni “insensibl kayıplarda (solunum ve deri yoluyla)” diye eksik yazılmıştır; asıl ifade “…artma/azalma” biçimindedir, anahtar o yıl C'yi işaretlemiştir
+
+## 2.4 Dehidratasyonun derecesi: bulgular neden bu sırayla çıkar?
+Dehidratasyonun derecesi, **kaybedilen sıvının vücut ağırlığına oranıdır.** En doğru ölçü, hastalık öncesi ağırlıkla şimdiki ağırlığın farkıdır; ama bu çoğu zaman bilinmez, bu yüzden derece **klinik bulgulardan** tahmin edilir. Hesabı kolaylaştıran bir kural: bir kilogram yaklaşık bir litreye eşittir; 10 kg'lık bebekte %10 dehidratasyon, yaklaşık 1 litrelik açık demektir.
+Bulguların sırası bir tesadüf değil, vücudun savunma stratejisinin sonucudur. Vücut **önce damar içini (plazmayı) korur;** çünkü kalbe ve beyne giden kan akışı hayatidir. Bunun için hücreler arası boşluktan (interstisyum) sıvıyı damara çeker. Sonuç: ilk bulgular interstisyumun boşalmasından gelir (kuru mukoza, azalmış turgor, çökük göz ve fontanel). Damar içi hacim ancak savunma yetmediğinde düşer; o zaman vücut ikinci savunmaya geçer: kalp hızlanır (taşikardi), deri ve ekstremite damarları daralır (soğuk, alacalı deri), böbrek suyu tutmaya çalışır (idrar azalır). Bu da yetmezse en son kan basıncı düşer ve bilinç bozulur. Yani **kan basıncı düşüklüğü geç ve kötü bir belirtidir.**
+| Bulgu | Hafif (%3-5) | Orta (%6-9) | Ağır (≥ %10)
+| Genel durum, bilinç | iyi, uyanık | huzursuz, huysuz | **letarjik, komatöz**
+| Susuzluk | hafif artmış | belirgin, hevesle içer | belirgin artmış **ya da içemez**
+| Kalp hızı, nabız | normal | artmış | çok hızlı; nabız zayıf ya da alınamaz
+| Kan basıncı | normal | normal, ortostatik düşme | **normal ya da düşük**
+| Deri turgoru | normal | azalmış | çok azalmış
+| Fontanel, göz küreleri | normal | çökük | belirgin çökük
+| Gözyaşı, ağız mukozası | var, nemli | azalmış, kuru | yok, çok kuru
+| Kapiller dolum | < 2 sn | 2-3 sn | > 3 sn
+| Ekstremiteler | sıcak | serin | **soğuk, alacalı (*cutis marmorata*)**
+| İdrar | normal ya da hafif azalmış | azalmış, koyu | **< 0,5-1 ml/kg/saat**, anüri
+|= Klinik bulgulara göre dehidratasyon derecesi. Bebeklerde yüzdeler daha yüksek tutulur (hafif ~%5, orta ~%10, ağır ~%15).
+?? **Ağır dehidratasyon = “Dolaşım + Beyin + Böbrek”:** kan basıncı düşük ya da normal, soğuk ve alacalı deri (*cutis marmorata*), letarji ya da koma, idrar saatte 0,5-1 ml/kg'ın altı → **%10 ve üzeri,** damar yolu gerekir. Soru bu vaka kalıbıyla her yıl gelir.
+@DIKKAT Derece belirleyen ve belirlemeyen bulgular | **Dışkının kıvamı** dehidratasyon derecesini belirlemede kullanılmaz: ishalin tipini gösterir, kaybın miktarını göstermez ;; Kullanılanlar: susuzluk hissi, bilinç durumu, gözyaşı, deri turgoru, fontanel ve göz, nabız, kapiller dolum, postural (ortostatik) hipotansiyon, idrar miktarı
+
+## 2.5 Sodyuma göre dehidratasyon tipleri
+Dehidratasyonda yalnız “ne kadar” değil, “hangi bileşimde” kaybedildiği de önemlidir; çünkü serum sodyumu, suyun hücre içi ile hücre dışı arasında nasıl dağılacağını belirler (2.1). Üç tip vardır:
+@SEKIL dehidratasyon_tip | Şekil 2.2 Sodyum, suyun yönünü çeker: düşükse su hücreye girer, yüksekse hücreden çıkar.
+### İzonatremik (izotonik) dehidratasyon, Na⁺ 130-150
+En sık tiptir (%70-80). Su ve tuz birbirine yakın oranlarda kaybedilir; hücre dışı sıvının yoğunluğu değişmez, bu yüzden hücre içinden dışına su geçmez. Kayıp yalnızca hücre dışı odayı küçültür ve bulgular 2.4'teki tabloya uyar.
+### Hiponatremik (hipotonik) dehidratasyon, Na⁺ < 130
+Tuz, sudan **daha çok** kaybedilmiştir (ya da kayıp sürerken hasta sade su, şekerli çay gibi tuzsuz sıvı içmiştir). Hücre dışı sıvı seyrelir; su, ozmozla **hücre dışından hücre içine kaçar.** Sonuç: hücre dışı oda, kaybedilenden de fazla küçülür. Bu yüzden dolaşım bulguları ve **şok bu tipte erken** ortaya çıkar; aynı yüzde kayıpta hasta daha ağır görünür. Hücre içine giren su beyin hücrelerini de şişirir (baş ağrısı, bulantı, letarji; Na⁺ < 120'de nöbet). Tedavide hacim izotonik sıvıyla yerine konur, sodyum **yavaş** yükseltilir (günde 10-12 mEq/L'yi aşmamalı). Çünkü beyin hücreleri düşük sodyuma uyum sağlamak için içlerinden madde atıp küçülmüştür; sodyum hızla yükseltilirse hücreler aşırı büzülür ve özellikle pons bölgesinde miyelin zarar görür (**osmotik demiyelinizasyon**, santral pontin miyelinoliz).
+### Hipernatremik (hipertonik) dehidratasyon, Na⁺ > 150
+Su, tuzdan **daha çok** kaybedilmiştir (ya da aşırı tuzlu bir sıvı verilmiştir: yanlış hazırlanmış mama, hatalı ORS). Hücre dışı sıvı yoğunlaşır; su **hücre içinden dışına çıkar.** Hücre dışı oda bu sayede görece korunur, bu yüzden **dolaşım bulguları geç çıkar ve tablo olduğundan hafif görünür;** deride hamur kıvamı hissi tipiktir. Asıl zarar beyindedir: beyin hücreleri büzülür, bebek irritabl, keskin sesle ağlayan, kas tonusu artmış, bazen nöbetli olur; büzülen beyin zarlardan uzaklaştıkça damarlar yırtılıp kanama ve ven trombozu gelişebilir.
+**Tedavideki en kritik nokta hızdır.** Beyin hücreleri hipertonik ortama dayanmak için içlerinde “koruyucu” ozmotik maddeler (idiyojenik ozmoller) biriktirmiştir. Sıvı hızla verilirse dışarıdaki yoğunluk aniden düşer, hücre içindeki bu maddeler suyu hücreye çeker ve **beyin ödemi** gelişir. Bu yüzden hipernatremik dehidratasyonda açık **48 saate yayılarak** kapatılır; sodyum günde 10-12 mEq/L'den hızlı düşürülmez.
+?? **Hiponatremik:** şok erken, düzeltme yavaş (pontin miyelinoliz). **Hipernatremik:** bulgular geç ve aldatıcı, düzeltme 48 saate yayılır (beyin ödemi).
+
+## 2.6 Ağızdan sıvı tedavisi (ORS)
+### Neden işe yarar?
+Bölüm 1.3'ü hatırlayın: kolera ve benzeri toksinler cAMP'yi yükseltir, NHE3'ü susturur ve CFTR'yi açar; ama **SGLT1'e dokunamaz.** Lümende glukoz varsa bu turnike, iki sodyumu bir glukozla birlikte hücreye alıp suyu da peşinden çekmeye devam eder. Dolayısıyla ishal sürerken bile bağırsak, doğru bileşimli bir sıvıdan su emebilir. Sıvıyı ağızdan verebildiğiniz sürece damar yoluna gerek kalmayabilir.
+Oran kritiktir. Glukoz ile sodyum yaklaşık **1:1 molar oranda** olmalıdır. Glukoz fazlaysa (meyve suyu, kola, şekerli çay) emilemeyen şeker lümende kalır ve ozmotik olarak su çeker: ishal artar. Tuz fazlaysa hipernatremi gelişir. **Evde tartıyla ORS hazırlamak bu yüzden doğru değildir;** oranlar kaçar. Hazır paket kullanılır.
+### Formülün gelişimi
+**Ozmolarite**, litredeki toplam çözünmüş parçacık sayısıdır. ORS plazmadan çok daha yoğunsa (hiperozmolar), kendisi suyu lümene çekebilir. Bu yüzden 2002'den sonra DSÖ **düşük ozmolar** formüle geçti:
+| | Eski DSÖ ORS | Düşük ozmolar ORS (güncel)
+| Sodyum | 90 mmol/L | **75 mmol/L**
+| Klor | 80 mmol/L | 65 mmol/L
+| Glukoz | 111 mmol/L | **75 mmol/L**
+| Potasyum | 20 mmol/L | 20 mmol/L
+| Sitrat | 10 mmol/L | 10 mmol/L
+| **Toplam ozmolarite** | **311 mOsm/L** | **245 mOsm/L**
+| 1 litre için ağırlık | NaCl 3,5 g + NaHCO₃ 2,5 g + KCl 1,5 g + glukoz 20 g | NaCl 2,6 g + sitrat 2,9 g + KCl 1,5 g + glukoz 13,5 g
+|= ORS formülleri. Potasyum ishalle kaybedilen iyonu, sitrat/bikarbonat asidozu karşılar.
+Çocuklarda yapılan 15 randomize çalışmanın (2.397 hasta) birleştirildiği bir sistematik derlemede, düşük ozmolar ORS ile plansız damar yolu ihtiyacı azaldı (OR 0,61), dışkı hacmi düştü ve kusma azaldı (OR 0,71) {Hahn ve ark., 2001} [[Y]].
+### Hazırlama
+@SEKIL ors_hazirlama | Şekil 2.3 ORS hazırlama. Kaynatma, paket eklenmeden önce yapılır; sonra asla.
+Adımlar: eller yıkanır; **1 litre (yaklaşık 5 su bardağı) kaynamış ve soğumuş su** temiz bir kaba konur; **bir paket ORS tozu** eklenip temiz kaşıkla tamamen eriyene kadar karıştırılır; kabın ağzı kapatılıp serin bir yerde saklanır; **24 saat sonra artan dökülür.** En sık sorulan hata, “paketi suya ekledikten sonra 10 dakika kaynatmak”tır: kaynatma suyun bir kısmını buharlaştırır, karışımı yoğunlaştırır ve hipernatremi riski doğurur.
+### Kimlere verilir, kimlere verilmez?
+**Verilir:** bilinci açık ve yutabilen herkese; **yenidoğan dahil her yaşa** (düşük doğum ağırlıklılar da); **etiyolojiden bağımsız** her ishale (kolera, viral, bakteriyel); serum sodyumu **115-165 mEq/L** aralığındaki hipo- ve hipernatremilerde; ateşli çocuğa (**ateş kontrendikasyon değildir**, ateş sıvı gereksinimini artırır); kusan çocuğa küçük, sık yudumlarla.
+**Verilmez (damar yolu gerekir):** şok ve ağır dehidratasyonun ilk evresi, bilinç bozukluğu ve yutma güçlüğü, ileus, dinmeyen şiddetli kusma, glukoz malabsorbsiyonu (nadir).
+### Ne kadar verilir?
+@SEKIL dehidratasyon_plan | Şekil 2.4 Dereceye göre ilk adım.
+**Rehidratasyon evresi** (var olan açığın kapatılması): hafif dehidratasyonda **50 ml/kg**, orta dehidratasyonda **100 ml/kg** ORS, **4-6 saatte** küçük yudumlarla içirilir (sınav kaynaklarındaki değerler; DSÖ'nün güncel planında “biraz dehidratasyon” için 4 saatte 75 ml/kg önerilir {WHO, 2005} [[U]]). **İdame evresi:** devam eden kayıplar her sulu dışkıdan sonra yerine konur (2 yaş altı 50-100 ml, 2-10 yaş 100-200 ml). **Dehidrate olmayan** bebeğe rehidratasyon için ORS gerekmez, çünkü kapatılacak bir açık yoktur; ishal sürdükçe kayıpları önlemek için verilir. Beslenme ve emzirme kesilmez; çocuklarda çinko eklenir (Bölüm 1.12).
+
+## 2.7 Damar yolu tedavisi ve başarı ölçütleri
+Şok, ağır dehidratasyon, bilinç bozukluğu, dinmeyen kusma ve ağızdan tedavinin başarısız olduğu durumlarda damar yolu gerekir. Sırasıyla:
+1. **Hızlı dolum (bolus):** izotonik sıvı (serum fizyolojik ya da Ringer laktat) **20 ml/kg**, 20-30 dakikada. Dolaşım düzelene dek tekrarlanabilir. Hipotonik sıvı bu aşamada kullanılmaz; damar içinde kalmaz ve hiponatremi yapar.
+2. **Açığın kalanı:** hesaplanan açıktan verilen bolus düşülür, kalan izonatremik ve hiponatremik dehidratasyonda **24 saate**, **hipernatremikte 48 saate** yayılır (2.5).
+3. **İdame sıvısı eklenir.** Günlük gereksinim, vücut ağırlığıyla doğrusal artmaz; kilo başına gereksinim büyüdükçe azalır, çünkü metabolik hız ağırlıkla orantılı artmaz. Bunu özetleyen **Holliday-Segar kuralı** {Holliday ve Segar, 1957} [[D]]: ilk 10 kg için kg başına 100 ml, sonraki 10 kg için 50 ml, 20 kg üstü her kg için 20 ml.
+4. **Devam eden kayıplar** ayrıca eklenir; **potasyum**, hasta idrar yapmaya başladıktan sonra sıvıya katılır (anürikte potasyum verilmez).
+@AKILDA Çalışılmış örnek | 10 kg'lık bebek, **%10 dehidratasyon.** Açık: 10 kg × %10 = **1 litre (1000 ml).** İlk bolus: 20 ml/kg × 10 = **200 ml.** Kalan açık: 800 ml. İdame: ilk 10 kg için 100 ml/kg × 10 = **1000 ml/gün.** İlk 24 saatte toplam: 800 + 1000 = **1800 ml**, yani saatte yaklaşık 75 ml. Hipernatremik olsaydı aynı kalan açık 48 saate yayılırdı.
+### Tedavinin başarılı olduğu nasıl anlaşılır?
+Tek bir ölçüte bakılmaz; şu bulguların **birlikte** düzelmesi aranır. Her birinin bir nedeni vardır:
+- **Vital bulgular stabil:** dolaşım hacmi yerine gelmiştir.
+- **Fizyolojik oligüri kaybolmuş, idrar dansitesi düşmüştür:** böbrek perfüzyonu bozulunca böbrek suyu tutar (az ve koyu idrar); perfüzyon düzelince bu savunma gevşer, idrar artar ve seyrelir.
+- **İshal sürse bile kilo alımı vardır:** alınan sıvı kaybı aşmıştır.
+- **Metabolik asidoz düzelmiştir:** doku perfüzyonu düzelince laktat üretimi azalır.
+- **BUN ve kreatinin normale dönmüştür:** dehidratasyonla yükselen (prerenal) değerler geriler.
+
+## 2.8 Komplikasyonlar
+- **Hipernatremide hızlı düzeltme → beyin ödemi, nöbet.** **Hiponatremide hızlı düzeltme → osmotik demiyelinizasyon** (2.5).
+- **Aşırı sıvı yüklenmesi:** özellikle kalp ve böbrek hastalarında ödem, akciğer ödemi.
+- **Hipokalemi:** ishalle kaybedilen potasyum yerine konmazsa kas güçsüzlüğü, ileus, aritmi.
+- **Hipoglisemi:** uzun süre beslenemeyen küçük bebekte; glukozlu sıvı gerekir.
+- **Prerenal akut böbrek hasarı:** dehidratasyonun böbreğe giden kanı azaltmasıyla; sıvı yerine konunca çoğu kez düzelir.
+
+@MIT
+Dehidrate olmayan bebeğe de “rehidratasyon” için ORS verilir. | Kapatılacak açık yoktur; ishal sürdükçe kayıp kadar ORS verilir (önleyici).
+Şekerli çay ya da kola ORS yerine geçer. | Fazla şeker ozmotik ishali artırır; oran 1:1 glukoz-sodyum olmalıdır.
+ORS kaynatılırsa daha güvenli olur. | Paket eklendikten sonra kaynatmak karışımı yoğunlaştırır; önce kaynat, soğut, sonra ekle.
+Ateşli çocuğa ORS verilmez. | Ateş kontrendikasyon değildir; sıvı gereksinimini artırır.
+Evde tuz, şeker ve soda tartılarak ORS hazırlanır. | Oranlar kaçar; hazır paket kullanılır.
+Kan basıncı düşmeden dehidratasyon ağır sayılmaz. | Kan basıncı geç düşer; soğuk-alacalı deri, letarji ve oligüri ağır dehidratasyonu gösterir.
+@/MIT
+@KLINIK Ağır dehidratasyonu yakalamak | Kısa sürede kilo kaybı, çökük fontanel ve göz, gözyaşsız ağlama ;; Kapiller dolumun 3 saniyeden uzun olması, soğuk ve alacalı ekstremite ;; Letarji, komaya doğru bilinç değişikliği ;; Saatlerdir idrar yapmama ;; Ağızdan içememe ya da dinmeyen kusma: damar yolu zamanı
+@OZET
+- Vücut suyunun yaklaşık üçte ikisi hücre içi, üçte biri hücre dışıdır; bebekte hücre dışı pay büyüktür ve çok hızlı değişir. İnsensibl kayıp kilo başına büyüktür, böbrek yoğunlaştıramaz: bebek çabuk dehidrate olur.
+- Nedenler: yetersiz alım, gastroenterit, solüt yükü **artışı**, ADH **azalması**, insensibl kayıp **artışı**, üçüncü boşluk. ADH artışı ve solüt yükü azalması dehidratasyon yapmaz.
+- Bulgular sırayla çıkar: önce interstisyum (turgor, mukoza, fontanel, göz), en son dolaşım (taşikardi, soğuk-alacalı deri, hipotansiyon, letarji, oligüri). Son grup → ağır (≥ %10). Dışkı kıvamı derece belirlemez.
+- İzonatremik en sık; hiponatremikte şok erken ve düzeltme yavaş (pontin miyelinoliz); hipernatremikte bulgular geç ve aldatıcı, açık 48 saatte kapatılır (beyin ödemi).
+- ORS, SGLT1 üzerinden çalışır; glukoz:sodyum 1:1, düşük ozmolar formül (245 mOsm/L). Önce kaynat, soğut, sonra paketi ekle; 24 saatte tazele; evde formül hazırlama.
+- ORS yenidoğan dahil herkese, her ishale, Na⁺ 115-165 aralığında verilir; ateş engel değildir. Şok, bilinç bozukluğu, ileus ve dinmeyen kusmada damar yolu.
+- Rehidratasyon: hafif 50, orta 100 ml/kg, 4-6 saatte; her sulu dışkıdan sonra kayıp kadar ORS. Damar yolunda önce 20 ml/kg izotonik bolus, sonra açık + idame (Holliday-Segar); potasyum idrar çıkınca.
+- Başarı ölçütleri: stabil vital bulgular, oligürinin kalkması ve idrar dansitesinin düşmesi, ishale rağmen kilo alımı, asidozun ve BUN-kreatininin düzelmesi.
+@/OZET
+@SORULAR

@@ -1,0 +1,119 @@
+# 4 | Bağırsak mikrobiyotası: içimizdeki ikinci kalabalık | b4
+@KANCA Uzun yıllar boyunca ders kitapları, vücudumuzdaki bakteri sayısının kendi hücre sayımızın on katı olduğunu yazdı. 2016'da yapılan yeniden hesap bu oranı çürüttü: 70 kg'lık “referans erkek”te yaklaşık 3,8 × 10¹³ bakteri ve yaklaşık 3,0 × 10¹³ insan hücresi var; yani sayıca baş başayız, bakterilerin toplam kütlesi ise yalnızca 0,2 kg civarında {Sender ve ark., 2016} [[O]]. Bu kadar küçük bir kütlenin bağışıklığımızı eğittiğini, bağırsak hücrelerini beslediğini ve bir bakterinin yerleşmesine izin verip vermediğini düşünün. Bu bölüm, bu kalabalığın ne yaptığını anlatıyor.
+@HEDEF Mikrobiyota ve mikrobiyom terimlerini ve sindirim kanalında bakteri yoğunluğunun neden değiştiğini açıklayabilmek ;; Dört büyük bakteri şubesini ve yaşa göre değişimini (anne sütü, ek gıda, erişkin) anlatabilmek ;; Kısa zincirli yağ asitlerinin nasıl oluştuğunu ve dört işlevini sayabilmek ;; Kolonizasyon direncini ve antibiyotiğin bunu nasıl bozduğunu açıklayabilmek ;; Mikrobiyotanın bağışıklığı nasıl eğittiğini bildiğiniz bakteri-işlev eşleşmeleriyle anlatabilmek ;; *H. pylori*'nin MALT lenfomayla ilişkisini açıklayabilmek
+@KAVRAMLAR
+Mikrobiyota, mikrobiyom | Mikrobiyota, bir bölgede (örneğin bağırsakta) yaşayan mikroorganizma topluluğunun kendisidir. Mikrobiyom, bu topluluğun genlerinin tümüdür.
+Flora | Mikrobiyotanın eski adı; aynı anlamda kullanılır.
+Şube (filum), cins, tür | Canlıların sınıflama basamakları, büyükten küçüğe. Şube en geniştir (örneğin *Firmicutes*); cins daha dardır (*Lactobacillus*); tür en dardır (*L. rhamnosus*). Sınav hem şube hem cins düzeyinde sorar.
+Anaerop | Oksijensiz ortamda yaşayan (ya da yalnızca oksijensiz ortamda yaşayabilen) bakteri. Kolonun içi oksijensizdir; flora büyük ölçüde anaeroptur.
+Fermentasyon | Oksijen olmadan şekerlerin parçalanıp enerji ve yan ürünlerin (asit, gaz) elde edilmesi.
+Lif, dirençli nişasta | İnce bağırsakta sindirilemeyen, kolona ulaşan karbonhidratlar. İnsan enzimleri onları parçalayamaz; kolon bakterileri parçalar.
+Kısa zincirli yağ asidi (SCFA) | Bakterilerin lifi fermente ederken ürettiği küçük yağ asitleri: asetat, propiyonat ve **bütirat**.
+Prebiyotik, probiyotik, sinbiyotik | Prebiyotik: yararlı bakterileri besleyen sindirilemeyen madde. Probiyotik: yeterli miktarda alındığında yarar sağlayan canlı mikroorganizma. Sinbiyotik: ikisinin birlikte verilmesi.
+Disbiyoz | Mikrobiyota dengesinin bozulması (çeşitlilik azalır, zararlı bakteriler artar).
+Kolonizasyon direnci | Yerleşik florayı, yeni gelen patojenin yerleşmesini engelleme gücü.
+Dendritik hücre, tolerans | Dendritik hücre, bağışıklığa “bu tehlikeli mi?” diye bilgi sunan hücredir. Tolerans, bağışıklığın zararsız şeylere (kendi bakterilerimiz, besin) saldırmamasıdır.
+Düzenleyici T hücresi (Treg) | Bağışıklık yanıtını dizginleyen T hücreleri; iltihabı bastırır, toleransı sürdürür.
+NF-κB | Hücre içinde iltihap genlerini açan bir “anahtar”. İnaktive edilirse iltihap baskılanır.
+Safra asidi (primer, sekonder) | Karaciğerin yaptığı safra asitleri **primerdir**; bağırsak bakterileri bunları **sekonder** safra asitlerine çevirir.
+MALT | Mukoza ile ilişkili lenfoid doku: mukozada yer alan bağışıklık hücresi birikimi. Midede normalde yoktur.
+@/KAVRAMLAR
+
+## 4.1 Mikrobiyota nedir, ne kadar?
+**Mikrobiyota**, vücudun bir bölgesinde yaşayan mikroorganizma topluluğunun kendisidir; **mikrobiyom** ise bu topluluğun genlerinin tümüdür. İnsan bağırsağında yaşayan bakteri sayısı (yaklaşık 4 × 10¹³) kendi hücre sayımızla aynı büyüklük düzeyindedir {Sender ve ark., 2016} [[O]]. Bakterilerin yanında arkeler, mantarlar (*Candida*), virüsler (çoğu bakteri virüsü olan fajlar) ve bazı protozoonlar da bu topluluğun parçasıdır.
+Bu kalabalığa bir şehir gibi bakın: yerleşik “vatandaşlar” (flora) şehrin kaynaklarını (besin, yer) kullanır, kuralları (bağışıklık) belirler ve dışarıdan gelen “yabancıların” (patojen) yerleşmesine izin vermez. Şehir düzeni bozulduğunda, örneğin antibiyotikle vatandaşların çoğu öldüğünde, boşalan yere en önce yabancılar yerleşir.
+
+## 4.2 Sindirim kanalında bakteri nerede, ne kadar?
+Bakteriler sindirim kanalı boyunca eşit dağılmaz; bu dağılımı belirleyen şey, **o bölgenin bakteriye ne kadar uygun olduğudur:**
+@SEKIL bakteri_yogunluk | Şekil 4.1 Yoğunluk mideden kolona doğru on milyar kat artar. Belirleyici etkenler: asit, safra, geçiş hızı ve oksijen.
+- **Mide:** güçlü asit ve hızlı geçiş bakterileri uzak tutar (mililitrede yaklaşık 10¹-10³).
+- **Duodenum ve jejunum:** safra, pankreas enzimleri ve hızlı peristaltizm yoğunluğu düşük tutar (10³-10⁴).
+- **İleum:** asit ve safra etkisi azalır, yoğunluk artar (10⁶-10⁸).
+- **Kolon:** geçiş yavaştır, ortam oksijensizdir ve yağlı-karbonhidratlı artıklar boldur; yoğunluk 10¹¹-10¹² düzeyine çıkar. Bakterilerin çoğu zorunlu anaeroptur.
+
+## 4.3 Baskın topluluklar: dört şube
+Bakteriler sınıflama basamaklarıyla adlandırılır: **şube** (en geniş), **cins**, **tür** (en dar). Erişkin kolonunda ağırlığın büyük bölümünü dört büyük şube oluşturur. Bunları işlevleriyle birlikte öğrenmek en kolay yoldur:
+| Şube | Öne çıkan üyeleri | Akılda tutulacak özellik
+|% 17 38 45
+| **Firmicutes** | *Clostridium* kümeleri, *Faecalibacterium*, *Ruminococcus*, *Lactobacillus* | **Erişkinde baskın;** **bütiratın başlıca kaynağı**
+| **Bacteroidetes** | *Bacteroides*, *Prevotella* | Erişkinde ikinci büyük grup; karmaşık karbonhidrat ve ksenobiyotik metabolizması
+| **Actinobacteria** | *Bifidobacterium* | **Yalnız anne sütü alan bebekte baskın**
+| **Proteobacteria** | *E. coli* ve diğer Enterobacteriaceae | Normalde az; **artışı disbiyozun göstergesi**
+|= Bağırsak mikrobiyotasının dört baskın şubesi.
+?? **Bütirat → Firmicutes. Anne sütü → Bifidobacterium (Actinobacteria). Erişkin → Firmicutes + Bacteroidetes. Proteobacteria artışı → disbiyoz.**
+
+## 4.4 Yaşam boyu gelişim: bebekten erişkine
+Mikrobiyota statik değildir; yaşam boyunca belirli bir sırayla kurulur.
+1. **Doğum:** Bebek doğmadan hemen önce bağırsağı neredeyse steril. İlk kolonizasyonu **doğum biçimi** belirler: vajinal doğumda bebek annenin vajinal ve bağırsak florasıyla (*Lactobacillus*, *Bacteroides*, *E. coli*) karşılaşır; sezaryende ilk koloni ağırlıkla deri ve çevre bakterileridir.
+2. **Süt çağı:** **Yalnız anne sütü alan bebekte *Bifidobacterium* baskındır.** Bunun nedeni anne sütündeki **insan sütü oligosakkaritleridir (HMO):** bebeğin kendisinin sindiremediği, ama *Bifidobacterium* ve *Bacteroides*'in sindirebildiği karmaşık şekerler. Bu şekerler sindirilmeden bağırsağın alt kısmına ulaşır ve orada bu bakteriler tarafından kullanılır {Marcobal ve Sonnenburg, 2012} [[O]]. HMO'lar ilk olarak “bifidus faktörü” diye, yani yararlı bakteriyi besleyen bir **prebiyotik** olarak keşfedildi; ayrıca patojenlerin tutunmasını engelleyen “tuzak reseptörler” gibi de çalışabildikleri ileri sürülmektedir, ama bu bulguların çoğu laboratuvar ve hayvan çalışmalarına dayanır {Bode, 2012} [[O]]. Yani anne sütü bebeği beslerken aynı zamanda bebeğin bakterisini de besler.
+3. **Ek gıdaya geçiş (6-24 ay):** Katı ve çeşitli besinlerle, özellikle lif girişiyle, **Firmicutes ve Bacteroidetes** öne geçer. Flora 2-3 yaşında erişkine benzeyen kararlı bir yapıya ulaşır.
+4. **Erişkin:** Bileşim kişiye özgü ve görece kararlıdır; diyet, ilaç (özellikle antibiyotik), hastalık ve stresle dalgalanır.
+5. **Yaşlılık:** Çeşitlilik azalır, *Bifidobacterium* düşer, Proteobacteria ve fırsatçılar artar.
+@DIKKAT Bu başlığın tuzakları | “Anne sütü alan bebekte baskın olan” sorusu hem şube (*Actinobacteria*) hem cins (*Bifidobacterium*) düzeyinde sorulur; şık **“Bifidobacteria”** diye yazıldığında doğru yanıt odur (*Firmicutes* ve *Bacteroides* erişkinde baskındır) ;; “*Firmicutes* hangi dönemde baskındır?” → erişkin
+
+## 4.5 Kısa zincirli yağ asitleri: lifin sağlığa dönüşümü
+Mikrobiyotanın konağa en önemli katkısı buradan gelir. İnce bağırsakta sindirilemeyen **lif** ve dirençli nişasta kolona ulaşır. İnsan enzimleri bunları parçalayamaz; ama kolonun anaerop bakterileri **fermente ederek** kısa zincirli yağ asitlerine (SCFA) çevirir: asetat, propiyonat ve **bütirat.**
+@SEKIL scfa | Şekil 4.2 Lif → bakteri → SCFA → dört işlev. Antibiyotik zinciri baştan keserse sonuç *C. difficile* kolonizasyonudur.
+Her birinin kendi görevi vardır. **Bütirat, kolonositin (kolon epitel hücresinin) başlıca yakıtıdır:** insan kolonundan alınan, izole epitel hücrelerinde, tek yakıt olarak sunulduğunda bütirat oksijen tüketiminin yaklaşık dörtte üçünden sorumluydu {Roediger, 1980} [[D]]. Yani kolon epiteli enerjisini kandan değil, **lümendeki bakterilerin yaptığı bütiratla karşılar.** Propiyonat karaciğere gider ve glukoz yapımında kullanılır; asetat dolaşıma geçip dokularda kullanılır.
+SCFA'ların dört temel etkisi:
+1. **Epiteli besler ve bariyeri güçlendirir** (bütirat).
+2. **Lümeni asitleştirir (pH düşer)** ve böylece patojenlerin yerleşmesini zorlaştırır.
+3. **Bağışıklığı dengeler.** Farelerde bütiratın, kolonda düzenleyici T hücrelerinin (Treg) farklılaşmasını uyardığı gösterilmiştir {Furusawa ve ark., 2013} [[O]]; yani bağışıklığın kendi bakterilerine saldırmamayı öğrenmesine yardım eder.
+4. **Bağışıklığı aktif tutar:** SCFA, bağışıklık sisteminin uyanık kalması ve kendi bakterilerine toleransın sürmesinde **en önemli kimyasal aracıdır.**
+?? **Bütirat = kolonositin yakıtı + bariyer + patojene kapalı kapı + Treg.** SCFA'yı üreten bakteriler ağırlıkla Firmicutes şubesindedir.
+
+## 4.6 Diğer metabolik katkılar
+- **Vitamin üretimi:** K vitamini ve B grubu vitaminler. Uzun süreli geniş spektrumlu antibiyotikte K vitamini eksikliğine bağlı kanama eğiliminin nedeni budur.
+- **Safra asidi dönüşümü:** Bakteriler primer safra asitlerini sekonder safra asitlerine çevirir; bu dönüşüm 4.7'de patojene karşı korumada rol oynar.
+- **Ksenobiyotik metabolizması:** Ksenobiyotik, vücuda dışarıdan giren, besin olmayan yabancı maddelerdir (ilaçlar, katkı maddeleri). Bağırsak bakterileri bunların bir kısmını dönüştürür. *Bifidobacterium* türleri **linoleik asidin konjugasyonunda** öne çıkar ve konjuge linoleik asit üretimi bu bakterilerle ilişkilendirilir.
+- **Oksalat yıkımı:** *Oxalobacter formigenes* diyetteki oksalatı parçalar; yokluğu kalsiyum oksalat böbrek taşı riskini artırır.
+
+## 4.7 Kolonizasyon direnci: patojene karşı koruma
+Sağlam mikrobiyota, patojenin yerleşmesini birkaç yoldan engeller; buna **kolonizasyon direnci** denir:
+1. **Besin ve yer için rekabet:** Yerleşik bakteriler besini ve tutunma bölgelerini doldurmuştur; gelen patojene yer kalmaz.
+2. **Kimyasal savaş:** Bakteriyosinler (bakterilerin birbirine karşı ürettiği öldürücü peptitler) ve SCFA'ların yarattığı asidik ortam.
+3. **Safra asidi dönüşümü:** Sekonder safra asitleri *C. difficile* sporlarının çimlenmesini baskılar. Farelerde antibiyotikle bu dönüşümü yapan bakterilerin (*Clostridium scindens* gibi, safra asidini dönüştüren bir bağırsak bakterisi) kaybı, *C. difficile* enfeksiyonuna yatkınlıkla ilişkiliydi; bu bakterinin verilmesi ise sekonder safra asitleri yoluyla direnci artırdı {Buffie ve ark., 2015} [[O]].
+4. **Bağışıklığın uyanık tutulması:** Flora, salgısal IgA ve antimikrobiyal peptit yapımını sürekli uyarır.
+5. **Mukus tabakasının bakımı:** Bütirat mukus yapımını destekler; kalın mukus patojenin epitele ulaşmasını engeller.
+@DIKKAT Bu başlığın klasik sorusu | **Diyetle bol kısa zincirli yağ asidi verilmesi *Clostridioides difficile*'nin kolonizasyonunu önler.** Asidik ortam ve sağlam safra asidi dönüşümü bu bakteriyi dışarıda tutar.
+
+## 4.8 Mikrobiyota bağışıklığı nasıl eğitir?
+Bağırsak, vücudun en büyük bağışıklık organıdır ve her gün trilyonlarca bakteri ile sayısız besin maddesiyle karşılaşır. Bunların her birine iltihapla yanıt verseydi, bağırsak sürekli iltihaplı olurdu. Bağışıklık sistemini bir **bekçi köpeğine** benzetin: yavru köpek, evdekilere havlamamayı öğrenmeli, yabancıya havlamalı. Bu **eğitimi** mikrobiyota verir. Eğitimin sonucu **toleranstır**; eğitimsiz yetişen (mikropsuz) hayvanlarda bağışıklık yapıları az gelişmiş ve düzenleyici hücreler azdır.
+Sınavda belirli bakterilerin belirli eğitim işleriyle eşleştirilmesi istenir. Her eşleşmenin kısa bir mantığı vardır:
+| Bakteri / madde | İşlevi | Akılda tutma
+| ***Lactobacillus* türleri** | **Dendritik hücre toleransının** oluşması | Dendritik hücreleri “zararsıza ses çıkarma” yönünde eğitir
+| ***E. coli*** (flora suşları) metabolitleri | Epitelde **NF-κB'yi inaktive etmek** | İltihap anahtarını kapatır; tolerans sürer
+| ***Bacteroides thetaiotaomicron*** | **Peristaltizmi ve glikozilasyonu artırarak bariyerin olgunlaşması** | Epitel yüzeyini “olgun” hâle getirir
+| ***Bifidobacterium*** | Linoleik asidin konjugasyonu | Ksenobiyotik metabolizması (4.6)
+| **Kısa zincirli yağ asitleri** | Bağışıklığın aktif kalması ve toleransın sürmesinde **en önemli kimyasal** | Treg'i uyarır (4.5)
+|= Mikrobiyota-bağışıklık eşleşmeleri.
+**Hijyen hipotezi** bu eğitimin eksikliğini sorar: çocuklukta mikrobiyal çeşitlilik azalırsa, bağışıklığın ayarı bozulup alerji, astım ve otoimmün hastalık riski artabilir. Bu henüz kesin kanıtlanmış bir sonuç değil, çalışılan bir hipotezdir.
+
+## 4.9 Disbiyoz, probiyotik ve dışkı mikrobiyota nakli
+**Disbiyoz**, mikrobiyotanın bileşim ve işlev dengesinin bozulmasıdır. En sık nedeni **geniş spektrumlu antibiyotiklerdir.** *C. difficile* kolitinin zinciri bunun klasik örneğidir (ayrıntısı Bölüm 7): (1) antibiyotik yerleşik anaerop florayı öldürür; (2) SCFA üretimi düşer, safra asidi dönüşümü bozulur; (3) rekabet ortadan kalktığı için *C. difficile* sporları çimlenip çoğalır ve toksin üretir.
+Mikrobiyotayı onarmak için üç yol vardır: **Probiyotik** (*Lactobacillus rhamnosus* GG, *Saccharomyces boulardii*) akut viral ishalin süresini kısaltabilir, antibiyotikle ilişkili ishali azaltabilir; etkisi suşa özgüdür ve **bağışıklığı ağır baskılı hastalarda** bakteriyemi ya da fungemi riski taşır. **Prebiyotik** (inülin, anne sütü oligosakkaritleri) yararlı bakteriyi besler. **Dışkı mikrobiyota nakli (FMT)**, sağlıklı vericinin dışkı florasını hastaya aktarmaktır.
+@BIL Dışkının tedavi olduğu çalışma | Tekrarlayan *C. difficile* enfeksiyonunda yapılan randomize bir çalışmada, nazoduodenal tüple verici dışkısı infüzyonu alan 16 hastanın 13'ünde (%81) ishal ilk infüzyondan sonra düzeldi; yalnız vankomisin alan 13 hastanın 4'ünde (%31), vankomisin ve bağırsak yıkaması alanların 3'ünde (%23) düzeldi. Çalışma, ara analizde bu fark nedeniyle erken durduruldu {van Nood ve ark., 2013} [[O]]. Bağırsağı, kaybolan bakteri topluluğuyla “yeniden döşemek”, antibiyotikten daha etkili olabiliyordu.
+
+## 4.10 Helicobacter pylori ve MALT lenfoma
+*Helicobacter pylori*, mide mukozasını kalıcı olarak kolonize eden kıvrık, Gram negatif, mikroaerofilik (az oksijen seven), güçlü **üreaz pozitif** bir bakteridir. Üreaz, mide suyundaki üreyi amonyağa çevirerek çevresinde asidi nötralize eden bir bulut oluşturur; bakteri midenin asidinde böyle hayatta kalır. Bu özellik tanıda da kullanılır (üre nefes testi). Virülans faktörlerinden **CagA**, tip 4 sekresyon sistemiyle epitel hücresine enjekte edilir (Bölüm 7). *H. pylori* kronik gastrit, peptik ülser ve mide adenokarsinomu yapar; ayrıca **mide MALT lenfoması** yapar.
+**MALT lenfomanın gelişimi,** bir bakterinin kanseri nasıl sürüklediğinin klasik örneğidir. Mide normalde organize lenfoid doku içermez. *H. pylori*'nin yıllarca süren kronik iltihabı mukozada **mukoza ile ilişkili lenfoid doku (MALT)** birikmesine yol açar. Bu dokuda sürekli antijen uyarısıyla çoğalan B hücreleri zamanla bağımsız bir klon hâline gelip düşük dereceli bir lenfoma oluşturur. Erken evrede bu lenfoma hâlâ bakteri uyarısına bağımlı olduğu için, bakterinin yok edilmesi tümörü geriletebilir: ilk küçük çalışmada *H. pylori* eradike edilen 6 hastanın 5'inde lenfoma biyopsilerde kayboldu {Wotherspoon ve ark., 1993} [[D]]. Antibiyotikle tedavi edilebilen ender kanserlerden biridir.
+?? **Gastrit zemininde gelişen MALT lenfoma = *Helicobacter pylori*;** tedavi eradikasyondur.
+
+@MIT
+Vücuttaki bakteri sayısı hücre sayımızın on katıdır. | Yeni hesaba göre yaklaşık eşittir (≈ 1:1); bakterilerin toplam kütlesi ~0,2 kg'dır.
+Yalnız anne sütü alan bebekte baskın bakteri *Firmicutes*'tir. | *Bifidobacterium* (Actinobacteria) baskındır; *Firmicutes* erişkinde baskındır.
+Probiyotikler herkes için zararsızdır. | Bağışıklığı ağır baskılı hastada bakteriyemi ya da fungemi yapabilir.
+Kolon epiteli enerjisini kandan alır. | Başlıca yakıtı, lümende bakterilerin yaptığı bütirattır.
+Antibiyotik yalnız hedef bakteriyi öldürür. | Yerleşik florayı da kırar; kolonizasyon direnci düşer, *C. difficile* kolaylaşır.
+@/MIT
+@KLINIK Antibiyotik sonrası ishal | Son bir ayda antibiyotik + sulu ya da kanlı ishal, karın ağrısı, ateş, lökositoz: *C. difficile* düşünülür ;; Tanı için dışkıda toksin ya da NAAT (kültür değil), tedavi için sorumlu antibiyotiğin kesilmesi ;; Tekrarlayan olgularda dışkı mikrobiyota nakli seçeneği
+@OZET
+- Kolonda 10¹¹-10¹² bakteri/g; çoğu zorunlu anaerop. Erişkinde Firmicutes + Bacteroidetes baskın; Proteobacteria artışı disbiyoz göstergesi. Bakteri sayısı insan hücresi sayısıyla yaklaşık eşittir.
+- Yalnız anne sütü alan bebekte **Bifidobacterium** baskındır; anne sütü oligosakkaritleri (doğal prebiyotik) onu seçici besler.
+- Lif → SCFA (asetat, propiyonat, **bütirat**). Bütirat kolonositin yakıtıdır, bariyeri güçlendirir, lümeni asitleştirir, Treg'i uyarır. Bütirat üreticileri Firmicutes'tir.
+- SCFA bolluğu ***C. difficile* kolonizasyonunu önler;** antibiyotik sonrası SCFA ve sekonder safra asitlerinin azalması bu bakteriyi çoğaltır.
+- Eşleşmeler: *Lactobacillus* → dendritik hücre toleransı; *E. coli* → NF-κB inaktivasyonu; *B. thetaiotaomicron* → peristaltizm ve glikozilasyonla bariyer olgunlaşması; *Bifidobacterium* → linoleik asit konjugasyonu; SCFA → toleransın en önemli kimyasalı.
+- Probiyotik canlı mikroorganizma, prebiyotik onları besleyen lif, sinbiyotik ikisi birlikte; tekrarlayan *C. difficile*'de dışkı nakli yüksek başarılıdır.
+- *H. pylori*: üreaz pozitif, CagA'yı tip 4 sekresyonla aktarır; gastrit, ülser, mide kanseri ve **MALT lenfoma** yapar; erken MALT lenfoma eradikasyonla geriler.
+@/OZET
+@SORULAR
