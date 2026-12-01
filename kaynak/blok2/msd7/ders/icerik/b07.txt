@@ -1,0 +1,188 @@
+# 7 | Toksin kaynaklı ishaller: zehir yemekte mi, bağırsakta mı? | b7
+@KANCA Bir yaşından küçük bebeğe bal verilmemesi gerektiği söylenir; peki neden? Bal yetişkin için zararsızdır, ama 1970'lerde Kaliforniya'da yapılan bir incelemede bebek botulizmi nedeniyle hastaneye yatan 41 çocuğun 12'sine (%29) hastalıktan önce bal yedirilmişti. İncelenen 90 bal örneğinin 9'unda (%10) *Clostridium botulinum* sporu bulundu, ama hiçbirinde hazır toksin yoktu {Arnon ve ark., 1979} [[O]]. Bu ayrıntı çok önemlidir: balda zehir yok, spor var. Bebeğin bağırsağında spor çimleniyor ve toksini **orada** yapıyor. Aynı bakteri bir yemeğe toksinini **önceden** yaparak da (konserve botulizmi), hastanın bağırsağında yaparak da (bebek botulizmi) hastalık çıkarabilir. Bu bölümün sorusu tam olarak budur: **toksin yemeğe girmeden mi yapılıyor, yoksa bağırsakta mı?** Cevap kuluçka süresini, ateşi, tedaviyi ve hangi bakteriyi düşüneceğinizi belirler.
+@HEDEF Toksin ve endotoksin farkını, A-B toksin yapısını ve “önceden yapılmış toksin” ile “bağırsakta yapılan toksin” ayrımını açıklayabilmek ;; Kolera toksininin etki mekanizmasını adım adım anlatabilmek ve neden ORS'nin kolerada işe yaradığını söyleyebilmek ;; *S. aureus*, *B. cereus* ve *C. perfringens* besin zehirlenmelerini kuluçka süresi ve klinikle ayırt edebilmek ;; Botulinum toksininin sinapsta ne yaptığını, üç botulizm biçimini ve tedavisini bilmek ;; *C. difficile* enfeksiyonunun patogenezini, tanısını ve tedavisini (nüks dâhil) anlatabilmek ;; *Vibrio vulnificus*, *V. parahaemolyticus* ve *Aeromonas*'ı ayırt edebilmek ;; *Listeria monocytogenes*'in soğukta üremesini, hücre içi yaşamını, risk gruplarını ve tedavisini anlatabilmek
+@KAVRAMLAR
+Toksin | Bakterinin yaptığı, konağa zarar veren zehir. **Ekzotoksin** bakterinin dışarı saldığı proteindir; **endotoksin** Gram negatif bakterinin dış zarındaki LPS'dir (lipit A, 6.3).
+Enterotoksin, sitotoksin, nörotoksin | Etkisine göre toksin adları: enterotoksin bağırsakta sıvı salgısını artırır; sitotoksin hücreyi öldürür; nörotoksin sinir iletimini bozar.
+A-B toksin | İki parçalı toksin: **B** parçası hücre yüzeyindeki reseptöre bağlanır (“anahtar”), **A** parçası içeri girip işi yapan enzimdir (“zehir”).
+Besin zehirlenmesi (entoksikasyon) | Besinde bakterinin **önceden yaptığı** toksinin yutulmasıyla gelişen hastalık. Kuluçka kısadır (saatler); bakterinin canlı olması gerekmez.
+Toksikoenfeksiyon | Canlı bakterinin yutulup bağırsakta çoğalarak toksin yapmasıyla gelişen hastalık. Kuluçka daha uzundur.
+Spor | Bazı bakterilerin (*Clostridium*, *Bacillus*) kötü koşullarda oluşturduğu, kaynatmaya, kurumaya ve asite dayanıklı dinlenme biçimi. Uygun ortamda tekrar çimlenip çoğalır.
+Anaerop, aerotolerant | Anaerop oksijensiz ortamda yaşar (5.3). *C. perfringens* oksijene kısmen tahammül eder.
+Süperantijen | Çok sayıda T hücresini birden uyaran, aşırı sitokin salınımı yaptıran toksin.
+Kolonizasyon direnci, disbiyoz | Normal florayı yeni gelen bakteriyi engelleme gücü; bozulması disbiyozdur (Bölüm 4).
+Psödomembran | Kolon yüzeyine yapışmış sarı-beyaz plaklar (nötrofil, fibrin, mukus, ölü hücre). *C. difficile* kolitinin klasik görünümü.
+Psikrotrof | Buzdolabı sıcaklığında (4 °C) üreyebilen bakteri (*Listeria*, *Yersinia*).
+Fakültatif hücre içi bakteri | Hücre dışında da içinde de yaşayabilen bakteri; konak hücreye girer ve savunmadan saklanır.
+@/KAVRAMLAR
+
+## 7.1 Toksin mantığı: ekzotoksin, endotoksin ve toksin nerede yapılıyor?
+Bir bakteri iki şekilde zehir taşır. **Ekzotoksin**, canlı bakterinin dışarıya saldığı proteindir; çok özgül çalışır (sinapsı, adenilat siklazı, ribozomu hedefler) ve hem Gram pozitif hem Gram negatif bakteri yapar. **Endotoksin** ise Gram negatif bakterinin dış zarındaki LPS'dir; bakteri ölünce ya da bölünürken açığa çıkar ve ateş, şok gibi genel bir yanıt doğurur (6.3).
+| Özellik | Ekzotoksin | Endotoksin
+|% 18 41 41
+| **Ne?** | Bakterinin saldığı **protein** | LPS'nin **lipit A** bölümü (dış zarın parçası)
+| **Kim yapar?** | Gram pozitif ve Gram negatif | **Yalnız Gram negatif**
+| **Isı** | Çoğu ısıya duyarlı. **İstisna:** *S. aureus* enterotoksini, *B. cereus* emetik toksini, ETEC ST | Isıya dayanıklı
+| **Etki** | Çok özgül (sinaps, cAMP, ribozom) | Genel: ateş, lökopeni, hipotansiyon, şok
+| **Gücü** | Çok yüksek (botulinum en güçlü) | Daha düşük; dolaşıma çok girerse şok
+| **Toksoid aşı** | Yapılabilir (tetanoz, difteri) | Yapılamaz
+|= Ekzotoksin ve endotoksinin karşılaştırması.
+Çoğu ekzotoksin **A-B** yapısındadır: B parçası hücre yüzeyinde bir reseptör bulur ve toksini içeri taşır, A parçası enzim olarak asıl zararı verir. Kolera toksini ve Shiga toksin A-B<sub>5</sub> yapılıdır (bir A, beş B); botulinum toksininde ağır zincir bağlanmayı, hafif zincir enzimi (çinko endopeptidaz) taşır.
+Bu bölümde sorunun cevabı tek bir çerçeveden çıkar: **toksin nerede yapılıyor?**
+@SEKIL toksin_nerede | Şekil 7.1 Toksinin yapıldığı yere göre besin zehirlenmesi (sol) ve bağırsakta toksin üreten enfeksiyonlar (sağ). Süreler tipik kuluçka aralıklarıdır.
+**Önceden yapılmış toksin** durumunda bakteri besinde çoğalır, toksini orada üretir ve siz hazır toksini yersiniz. Bakteri bağırsağa yerleşmesine gerek kalmadan hastalık hızla (1-6 saat) başlar; ateş yoktur çünkü bağırsağa bakteri işgali yoktur. **Bağırsakta yapılan toksin** durumunda önce canlı bakteri yutulur, bağırsağa yerleşir, sonra toksin üretir; bu zaman alır (8 saat ve üstü). Soru “önceden oluşmuş toksinle gastroenterit yapmayan hangisi?” diye sorulursa cevap **bağırsakta toksin üretenlerdir:** örneğin *C. difficile*, çünkü *C. difficile* toksinlerini besinde değil, kolonda üretir.
+### Salgı sistemleri: toksin hücreye nasıl ulaşır?
+Bazı bakteriler toksini dışarı salgılamak yerine hücreye doğrudan **enjekte eder.** Bunu yapan iğne benzeri yapılara **salgı sistemi** denir.
+- **Tip III salgı sistemi (T3SS):** *Salmonella*, *Shigella*, EPEC/EHEC ve *Yersinia*'nın konak hücreye protein enjekte eden sistemi (6.3).
+- **Tip IV salgı sistemi (T4SS):** *Helicobacter pylori* bu sistemle **CagA** proteinini mide epitel hücresine enjekte eder (4.10).
+- **Kolera toksini ise enjekte edilmez:** dışarı salgılanır, hücre yüzeyindeki GM1 reseptörüne bağlanır ve hücreye endositozla girer (7.2).
+@DIKKAT Anahtar tartışması | 2021-22 sınavında “hangi enteropatojen tip 4 salgı sistemiyle etki yapar?” sorusunun kayıtlı anahtarı “*Vibrio cholerae*” olarak görünmektedir. Standart bilgiye göre tip 4 salgı sistemini kullanan ve ishal/gastrit çerçevesine uyan etken ***H. pylori***'dir. *V. cholerae*'de “tip IV” denince akla gelen yapı, tutunmayı sağlayan **TCP** (toksinle birlikte düzenlenen pilus; bir tip IV pilustur) olabilir ve soru bu kavram karışıklığından doğmuş olabilir; ancak bu, bir salgı sistemi değildir ;; Şıklarda *H. pylori* varsa onu seçin; yalnızca *V. cholerae* gibi seçenekler varsa anahtarın ne dediğini bilin, ama mantığı karıştırmayın
+
+## 7.2 Kolera: Vibrio cholerae
+**Kolera**, *Vibrio cholerae*'nin O1 ya da O139 serogrubunun yaptığı, kansız, ateşsiz ve belirgin kramp ağrısı olmayan sulu ishalle seyreden akut sekretuvar ishaldir. Yedinci pandemi 1961'de başlamıştır; her yıl 3-5 milyon kişiyi etkiler ve yaklaşık 120 000 ölüme yol açar {Harris ve ark., 2012} [[O]].
+### Bakteriyi tanıyalım
+*V. cholerae* Gram negatif, **virgül biçimli** çomaktır ve bir ucundaki **tek kamçıyla** hızlı hareket eder (karanlık alan mikroskobunda “yıldız kayması”). **Enterobacteriaceae ailesinden değildir:** **oksidaz pozitiftir** (5.4, 5.5), katalaz pozitiftir. **Alkali ortamı sever** (APS'de zenginleştirilir, TCBS'de sükrozu fermente edip **sarı** koloni yapar; 5.6). Üremek için **az miktarda tuz (sodyum)** ister ama %6-8 gibi yüksek tuzda üremez. Mide asidine **duyarlıdır;** bu yüzden hastalık yapabilmesi için yüksek sayıda bakteri (yaklaşık 10<sup>8</sup>) gerekir; mide asidi azalmışsa (aklorhidri, antiasit, mide ameliyatı) çok daha az bakteri yeter. **Kan dolaşımına geçmez,** bağırsak lümeninde kalır (non-invaziv). “100 bakteriyle kolera gelişir” ifadesi yanlıştır; böyle düşük doz *Shigella*'ya özgüdür (6.7).
+Serogrup **O1** iki biyotipe (klasik, El Tor) ve üç serotipe (Inaba, Ogawa, Hikojima) ayrılır; **O139** ise 1992'de Hindistan ve Bangladeş'te çıkan, kolera toksini yapan bir başka serogruptur. Sınavda “O1 ve O139 kolera toksini ile salgın yapar” ifadesi doğrudur.
+### Toksin ne yapar? Adım adım
+Kolera toksininin etkisini mekanizmasıyla bilmek, hem sınav hem klinik için en değerli bilgidir. Şekil 7.2'yi 1.3'te gördüğünüz enterosit şemasıyla birlikte düşünün:
+1. Bakteri ince bağırsağa yerleşir ve **kolera toksinini** (A-B<sub>5</sub>) salgılar.
+2. **B<sub>5</sub> kısmı** (beş B alt birimi) enterosit yüzeyindeki **GM1 gangliyozidine** bağlanır.
+3. Toksin hücreye alınır; **A1** (enzim) parçası serbest kalır.
+4. A1, **Gsα** proteinini **ADP-ribozile eder;** Gsα bu işlemle “açık” konumda kilitlenir ve kapanamaz {Cassel ve Pfeuffer, 1978} [[O]].
+5. Gsα adenilat siklazı sürekli çalıştırır; **cAMP** hücre içinde aşırı yükselir.
+6. cAMP, PKA'yı etkinleştirir; PKA **CFTR** klor kanalını açar (lümene klorür atılır) ve **NHE3**'ü kapatır (sodyum emilimi durur).
+7. Klorürü sodyum, sodyumu da su izler: **pirinç suyuna benzeyen, kansız, bol, sulu ishal.**
+@SEKIL kolera_toksin | Şekil 7.2 Kolera toksini: GM1'e bağlanır, Gsα'yı kilitler, cAMP yükselir, CFTR açılır; sonuç sulu ishaldir.
+Mekanizmadan iki klinik sonuç doğar. **Birincisi,** hücre ölmez; yalnızca bir anahtar açık kalır. Bu yüzden mukoza sağlamdır, kan ve lökosit yoktur. **İkincisi,** glukoz-sodyum taşıyıcısı (SGLT1) bozulmaz; **glukozlu ağızdan sıvı (ORS)** sodyum ve suyu emdirmeyi sürdürür; bu yüzden ORS kolerada bile hayat kurtarır (2.6) {Hirschhorn ve ark., 1968} [[O]].
+**Klinik.** Kuluçka birkaç saatten 5 güne kadar değişir (çoğu kez 1-3 gün). Ağrısız, ani başlayan sulu ishal saatte litrelerle ölçülebilecek hacme çıkar; kusma eşlik eder; ateş yoktur. Dehidratasyon (2.4) saatler içinde gelişir. Etkili sıvı tedavisi ölüm oranını %50'nin üzerinden %0,2'nin altına indirir; orta ve ağır dehidratasyonda antibiyotik (örneğin tek doz doksisiklin ya da azitromisin; yerel dirence göre) ishalin hacmini ve süresini yaklaşık yarıya indirir {Harris ve ark., 2012} [[O]]. Önleme temiz su ve sanitasyondur; ağızdan iki kolera aşısı vardır (3.9) {Harris ve ark., 2012} [[O]].
+@KLINIK Kolerada sınav özeti | **Oksidaz (+), Gram negatif virgül, tek kamçı, APS ve TCBS (sarı koloni), enterotoksin → cAMP ↑, kansız sulu ishal, kan dolaşımına geçmez, Enterobacteriaceae değildir** ;; Yanlış ifadeler: “Enterobacteriaceae ailesindendir”, “mide asidine dayanıklıdır, 100 bakteriyle kolera olur”, “invaziv bakteridir, kanlı ishal yapar” ;; Kanlı ishalde TCBS/APS ekimi şart değildir (5.6)
+
+## 7.3 Staphylococcus aureus: kremalı pasta ve ani kusma
+***S. aureus*** Gram pozitif, kümeler yapan kok (üzüm salkımı) bakteridir. Besin zehirlenmesindeki rolü, **toksinini besinde önceden yapması** ve bu toksinin **ısıya dayanıklı** olmasıdır.
+Zincirin halkalarını sırayla izleyin:
+1. **Kaynak insandır:** Bakteri burun deliğinde, ciltte, yaralarda ve ellerde taşınır; yiyeceği hazırlayan kişi besini bulaştırır.
+2. **Besin neden kremalı pasta, jambon, salata?** *S. aureus*, tuzu ve şekeri başka bakterilerden daha iyi tolere eder; jambon (tuz), kremalı pasta (şeker, krema), patates/tavuk salatası ve süt ürünleri onun için uygun yerdir. Rakip florası olmayan bu besinlerde baskın çıkar.
+3. **Bekleme:** Besin oda sıcaklığında kalırsa bakteri çoğalır ve **enterotoksini** (süperantijen) üretir.
+4. **Pişirme/ısıtma:** Bakteriyi öldürür ama toksini yok etmez (toksin kaynatmaya, mide asidine ve sindirim enzimlerine dayanıklıdır). Yani besin ısıtılsa da zehirli kalır.
+5. **Yeme:** Toksin bağırsak sinirlerini uyarır; bu uyarı beyindeki kusma merkezine ulaşır ve **ani, şiddetli kusma** başlar. İshal ikincildir ve hafiftir.
+**Klinik:** Kuluçka kısadır, **1-6 saat** (çoğu kez 2-4 saat). Bulantı, tekrarlayan kusma, karın krampı; **ateş yok;** dışkıda genellikle lökosit görülmez; hastalık 24-48 saatte kendiliğinden geçer. **Tedavi** sıvı desteğidir; antibiyotik gerekmez. Aynı besini yiyen birkaç kişide aynı anda hastalık görülmesi ortak kaynaklı besin zehirlenmesinin işaretidir.
+@KLINIK Sınav vakasını tanıyın | **Yaş pastasını yedikten bir saat sonra günde 7-8 kez kusma, sonra 1-2 kez ishal; aynı pastayı yiyen arkadaşta da aynı tablo → *S. aureus*.** İpuçları: çok kısa kuluçka, ani kusma, ortak yenen kremalı besin, ateş yok ;; Soruda dışkıda birkaç lökosit verilmiş olsa bile tanı değişmez: *S. aureus* invaziv değildir ve belirleyici olan kuluçka süresiyle kusmadır
+
+## 7.4 Bacillus cereus: pilavın iki yüzü
+***B. cereus*** Gram pozitif, sporlu, toprak ve tahılda yaşayan çomaktır. **Sporları pişirmede ölmez.** Pişirilmiş pirinç oda sıcaklığında bekletilirse sporlar çimlenir, bakteri çoğalır ve toksin yapar. Aynı bakteri iki ayrı toksinle iki ayrı hastalık yapar:
+| | Emetik (kusturan) tip | Diyare (ishal) tipi
+|% 17 41 42
+| **Kuluçka** | **1-6 saat** | **8-16 saat**
+| **Toksin** | **Cereulide:** besinde **önceden** yapılmış; ısıya ve asite dayanıklı | **Enterotoksinler** (HBL, Nhe): ince bağırsakta yapılır; ısıya duyarlı
+| **Klinik** | Bulantı ve kusma; ishal az (*S. aureus*'a benzer) | Sulu ishal ve karın krampı; kusma az (*C. perfringens*'e benzer)
+| **Besin** | **Pirinç** (kızarmış pilav), makarna, nişastalı yemek | Et, sebze, sos, çorba, süt ürünleri
+| **Ortak** | **Ateş yok, dışkıda lökosit yok;** 24 saat içinde kendiliğinden geçer | Tedavi sıvı desteğidir
+|= *B. cereus* iki sendromu.
+Neden kızarmış pilav klasiktir? Pirinç topluca pişirilip soğutulmadan bekletilir (sporlar çimlenir); sonra yeniden ısıtılıp kızartılır: bakteri ölür, ama önceden yapılmış **cereulide** kalır. Bu yüzden emetik tip, ısıtma ile bile engellenemez.
+Her iki toksin de bağırsağa **sekretuvar** etki yapar ve mukozayı işgal etmez; bu yüzden hastada ateş ve dışkıda lökosit beklenmez. Sınavda “sekretuvar toksin ve emetik toksini olan, ateşsiz, çok sulu ve lökositsiz ishal yapan etken” cümlesi *B. cereus*'u tarif eder.
+?? **Pirinç/pilav + 1-6 saat + kusma = *B. cereus* (emetik). Et/sebze/sos + 8-16 saat + sulu ishal = *B. cereus* (diyare) ya da *C. perfringens*.**
+
+## 7.5 Clostridium perfringens: kantin salgını
+***C. perfringens*** Gram pozitif, kalın, **hareketsiz**, sporlu, anaerop (oksijene kısmen tahammül eder) bir çomaktır; *Enterobacteriaceae* ailesinden değildir. Besin zehirlenmesini **tip A** suşları yapar. Kuluçka **8-16 saattir.**
+Mekanizmayı şöyle okuyun:
+1. **Büyük kazanda pişirilen** et, tavuk ya da sos (kantin, okul, hastane, düğün yemeği) yavaş soğutulur ve beklemeye bırakılır.
+2. **Sporlar pişirmede sağ kalır.** Oksijeni az olan et ve sos içinde sporlar çimlenir; bakteri çok hızlı çoğalır.
+3. Hastalık için **çok sayıda canlı bakteri** yutulmalıdır; yeniden ısıtma çoğunu öldürmediyse bakteriler ince bağırsağa ulaşır.
+4. İnce bağırsakta bakteri **sporlanırken enterotoksinini** (CPE) salar; toksin hücre zarında gözenekler açıp sıkı bağlantıları bozar. Böylece sıvı lümene çıkar.
+**Klinik:** sulu ishal ve belirgin karın krampı; kusma ve ateş az ya da yoktur; hastalık 24 saatte geçer. **Tedavi** destek tedavisidir. *C. perfringens* başka tablolara da yol açar: yaralarda **gaz gangreni** (α-toksin) ve **tip C** suşlarla nekrotizan enterit.
+
+## 7.6 Clostridium botulinum: sinapsı susturan toksin
+***C. botulinum*** Gram pozitif, sporlu, zorunlu anaerop çomaktır. Yaptığı **botulinum toksini** bilinen en güçlü biyolojik toksindir ve bu özelliği nedeniyle biyolojik silah olarak da ele alınmıştır {Arnon ve ark., 2001} [[K]]. Bakteriyi ilk kez Belçikalı bakteriyolog van Ermengem 1897'de bir botulizm salgınının ardından tanımladı {van Ermengem, 1897 (1979)} [[D]].
+### Toksin sinapsta ne yapar? Adım adım
+1. Toksin kana geçer ve **kolinerjik sinir terminaline** (otonom sinir uçları ve nöromüsküler kavşak) bağlanır, hücreye girer.
+2. Toksinin **hafif zinciri** (çinko içeren bir endopeptidaz) **SNARE proteinlerini** (SNAP-25, VAMP) keser. SNARE'ler, asetilkolin dolu veziküllerin sinir ucu zarına “yapışıp” içeriğini boşaltmasını sağlayan kancalardır.
+3. Veziküller zarla kaynaşamaz; **asetilkolin sinaptik aralığa salınmaz.**
+4. Kas uyarılmaz: **inen, simetrik, gevşek (flask) felç.** Duyu ve bilinç etkilenmez; **ateş yoktur.**
+@SEKIL botulinum_zinciri | Şekil 7.3 Botulinum toksini: üç giriş yolu, kana geçiş, SNARE kesilmesi ve gevşek felç.
+Felç **aşağı doğru iner:** önce kranyal sinirler etkilenir (çift görme, pitoz, ağız kuruluğu, konuşma ve yutma güçlüğü), sonra gövde ve kollar, en son solunum kasları {Arnon ve ark., 2001} [[K]]. Bu, ayaklardan **yukarı** çıkan Guillain-Barré sendromunun (6.10) tersidir.
+### Üç hâl
+| Biçim | Toksin nasıl oluşur? | Kuluçka ve klinik | Kaynak
+|% 16 28 32 24
+| **Besin botulizmi** | Toksin **besinde önceden** yapılmıştır | **12-72 saat;** inen felç (ishal olmayabilir) {Arnon ve ark., 2001} [[K]] | Konserve, evde hazırlanan sebze, tuzlanmış/fermente balık ve et
+| **Bebek botulizmi** | Sporlar bebeğin **bağırsağında çimlenir,** toksin orada yapılır | Kabızlık (ilk bulgu), zayıf emme, yutma güçlüğü, hipotoni (“gevşek bebek”), zayıf ağlama | **Bal,** toz ve toprak; çoğunlukla 1 yaş altı
+| **Yara botulizmi** | Sporlar yarada çimlenir | Besin botulizmi gibi inen felç | Enjeksiyonla ilaç kullanımı, kontamine yaralar
+|= Botulizmin üç biçimi.
+Bebek botulizminin neden yalnız bebekte görüldüğünü **kolonizasyon direnci** açıklar (4.7): erişkinde olgun bağırsak florası sporun çimlenmesini ve kolonizasyonunu engeller; bebeğin florası henüz olgun değildir. Bu nedenle “bal bebeklere verilmemelidir”; bal, bu sporları taşıyan, **kaçınılabilir** bir kaynaktır {Arnon ve ark., 1979} [[O]].
+**Tanı** klinikle konur ve **toksinin gösterilmesiyle** doğrulanır (serumda ya da dışkıda). **Tedavi:** antitoksin, mikrobiyolojik doğrulamayı **beklemeden** verilir; haftalar-aylar sürebilen solunum desteği gerekebilir {Arnon ve ark., 2001} [[K]]. Bebekte insan kaynaklı **botulizm immün globülini** kullanılır. Yara botulizminde ayrıca yaranın temizlenmesi ve antibiyotik gerekir. Aminoglikozidler nöromüsküler iletiyi bozabileceğinden kaçınılır.
+@KLINIK Sınav vakasını tanıyın | **1 yaşında bebek, bal yedikten sonra kabızlık, hipotoni, emme ve yutma güçlüğü → bebek botulizmi (*C. botulinum*).** Toksin bağırsakta yapılır; bal sporu taşır, toksini değil ;; “*C. botulinum* toksini sinaptik aralıkta ve nöromüsküler kavşakta **asetilkolin salınımını engeller**” ifadesi doğrudur; “psödomembranöz kolit, ağızdan vankomisin” *C. difficile*'ye aittir
+@BIL Aynı toksin ilaç da | Botulinum toksini tıpta çok düşük dozlarda, aşırı çalışan kasları geçici olarak felç etmek için kullanılır (kas distonileri, bazı baş ağrıları ve estetik uygulamalar). Aynı mekanizma, asetilkolin salınımını engellemek, burada tedavi edicidir; dozu hesaplı olduğu için sistemik felç olmaz.
+
+## 7.7 Clostridioides (Clostridium) difficile: antibiyotiğin bedeli
+***C. difficile*** Gram pozitif, sporlu, zorunlu anaerop çomaktır. Sağlık hizmetiyle ilişkili ishalin en önemli nedenidir ve ABD'de erişkinlerde sağlık hizmeti ilişkili enfeksiyonların en sık saptanan nedenidir; hipervirülan ribotip 027 suşu ayrıca bilinir {McDonald ve ark., 2018} [[K]]. Bu bakteri besin zehirlenmesi yapmaz; hastalığı, **antibiyotik sonrası bozulan flora** sayesinde ortaya çıkar. Zinciri adım adım izleyelim:
+1. **Antibiyotik** (klindamisin, sefalosporin, florokinolon gibi geniş etkili ilaçlar) bağırsak florasını yok eder. Bu, **kolonizasyon direncinin** (4.7) kaybı ve **sekonder safra asidi** üretiminin durması demektir; sekonder safra asitleri *C. difficile* sporunun çimlenmesini engeller {Buffie ve ark., 2015} [[O]].
+2. **Spor alınır.** Hastane ortamı, eller ve yüzeyler spor taşır; sporlar mide asidine dayanıklıdır, alkol bazlı el antiseptiklerine de.
+3. **Spor ince bağırsakta çimlenir,** bakteri kolonda çoğalır ve **toksin A** (enterotoksin) ile **toksin B**'yi (sitotoksin) üretir. (Hipervirülan suşlar ayrıca “ikili toksin” taşır ve daha çok toksin üretir.)
+4. Toksinler konak hücresinin **Rho GTPazlarını** etkisizleştirir: aktin iskeleti çöker, hücre yuvarlanır, sıkı bağlantılar açılır ve hücre ölür.
+5. **İltihap:** nötrofiller akar; nötrofil, fibrin, mukus ve ölü hücrelerden oluşan sarı-beyaz **psödomembranlar** kolon yüzeyine yapışır: **psödomembranöz kolit.**
+**Klinik:** antibiyotik başladıktan günler-haftalar sonra (bırakıldıktan sonra da) sulu ishal, karın krampı, ateş ve belirgin **lökositoz;** dışkıda lökosit görülür. Ağır olgularda lökosit ≥15 000/mm<sup>3</sup> ya da kreatinin >1,5 mg/dL bulunur; **fulminan** olguda hipotansiyon, ileus ve toksik megakolon gelişir {McDonald ve ark., 2018} [[K]].
+**Tanı:** Dışkıda **toksin A/B** gösterilmesi (EIA) ya da toksin genini gösteren **NAAT/PCR;** sıklıkla **GDH antijeni** taramayla birlikte kullanılır. Rutin dışkı kültürü ve anaerop besiyerine ekim bu tanıda **yapılmaz;** sınav sorusunda “bu hastanın tanısı için hangisini yapmazsınız?” → *anaerop besiyerine ekim.* Şekilli (formed) dışkıda test yapılmaz.
+**Tedavi:** Mümkünse tetikleyici antibiyotiği kesmek; ilk epizodda **fidaksomisin** (tercih edilen) ya da **ağızdan vankomisin** (125 mg günde 4 kez, 10 gün); **metronidazol** ilk seçenek değildir, yalnızca diğerleri bulunamazsa hafif olguda kullanılır {Johnson ve ark., 2021} [[K]]. Fulminan olguda yüksek doz vankomisin ile venöz metronidazol ve cerrahi değerlendirme gerekir. **Nüks** sık görülür; nükste fidaksomisin ya da vankomisin (azalan/aralıklı doz) kullanılır; toksin B'ye karşı monoklonal antikor (bezlotoksumab) kılavuzda nüks riski yüksek olanlarda ek tedavi olarak yer alır {Johnson ve ark., 2021} [[K]]. Tekrarlayan olgularda **dışkı mikrobiyota nakli** (4.9) randomize çalışmada tek başına vankomisinden çok daha etkilidir: 16 hastanın 13'ü (%81) nakille düzelirken yalnız vankomisinle 13 hastanın 4'ü (%31) düzelmiştir {van Nood ve ark., 2013} [[O]].
+**Önleme:** Sporlar alkole dirençlidir; bu yüzden hastane salgınında **sabun ve suyla el yıkama,** temas önlemleri ve sporisidal yüzey temizliği gerekir.
+@DIKKAT Sınavın sevdiği ifadeler | “*C. difficile* **bilinen en güçlü toksini** üretir” → **yanlış** (en güçlü toksin botulinumdur) ;; “*C. difficile* **Gram negatif** sporlu anaeroptur” → **yanlış** (Gram pozitiftir) ;; “*C. difficile* **önceden oluşmuş** enterotoksinlerle gastroenterit yapar” → **yanlış** (toksini bağırsakta üretir) ;; “**Pirinç ve makarna** ile görülür” → *B. cereus*'a aittir ;; Doğru ifadeler: antibiyotik ilişkili psödomembranöz kolit; kramp, lökositoz ve ateş; tanı dışkıda toksin gösterilmesiyle konur
+
+## 7.8 Suyla ilgili Vibrio ve Aeromonas: yara ve deniz ürünü
+Su ve deniz ürünleriyle temas, kolera dışında da üç sınav bakterisi doğurur:
+| Bakteri | Su ortamı | Nasıl hasta eder? | Klinik ve ipucu
+|% 17 18 30 35
+| ***Vibrio parahaemolyticus*** | Tuzlu deniz suyu (**halofil:** tuza bağımlı) | **Çiğ ya da az pişmiş deniz ürünü** yenir | Kusma, kramp ve sulu ishal; kendiliğinden geçer. TCBS'de **yeşil** koloni
+| ***Vibrio vulnificus*** | Deniz ve acı su | Deniz suyunda kanayan yara ya da çiğ istiridye | **Yara:** ağrı, ödem, bül ve hızla ilerleyen selülit/nekroz; **septisemi:** karaciğer hastası, demir yükü fazla kişide ağır ve çoğu kez ölümcül
+| ***Aeromonas hydrophila*** | **Tatlı su** (göl, nehir, kuyu) | Suyla temas eden yara; kontamine su ve besin | Yara selüliti, gastroenterit (özellikle çocuk). **Oksidaz (+),** hareketli, fakültatif anaerop; **%6 NaCl'de iyi üremez**
+|= Suyla ilişkili Vibrio ve Aeromonas enfeksiyonları.
+*V. vulnificus* neden karaciğer hastasında ve demir yükü fazla olanda tehlikelidir? *Yersinia* gibi (6.9) **demir seven** bir bakteridir; sirozda ve hemokromatozda kandaki serbest demir arttığı için bakteri hızla çoğalır. Bu yüzden karaciğer hastalarına çiğ istiridye ve deniz suyuyla yara temasından kaçınmaları söylenir. Tedavide doksisiklin ile seftriakson ya da florokinolon ve cerrahi temizleme (debridman) birlikte kullanılır.
+*Aeromonas*'ı kolera ve *Vibrio*'dan ayıran en iyi ipucu **tuz** ilişkisidir: *V. parahaemolyticus* tuza bağımlıdır ve yüksek tuzda üreyebilir; *Aeromonas* tatlı su bakterisidir ve %6 NaCl'de iyi üremez. Oksidaz pozitifliği nedeniyle *Aeromonas* Enterobacteriaceae'dan ayrılır (5.5).
+@DIKKAT Yara vakası ve anahtar | “12 yaşında çocuk nehirde oynarken ayağını kesti; 3 gün sonra yarada ağrı, ödem, cerahat” sorusu üç ayrı yılda çıkmış ve anahtar her seferinde ***V. vulnificus*** olmuştur. Tatlı su ağırlıklı öğretide aynı tabloyu *Aeromonas hydrophila* da yapar; şıklarda ikisi birlikte varsa sınav kalıbında anahtarın *V. vulnificus* olduğunu hatırlayın, ama klinik mantığı bilin: **tuzlu/acı su, deniz ürünü ve karaciğer hastası → *V. vulnificus;* tatlı su → *Aeromonas*** ;; “*Aeromonas hydrophila* **%6 NaCl'lü besiyerinde iyi üreyen** bakteridir” ifadesi yanlıştır; “fakültatif anaerop, oksidaz pozitif, hareketli Gram negatif basil, suyla temas eden yaralarda selülite neden olur” ifadeleri doğrudur
+
+## 7.9 Listeria monocytogenes: buzdolabının kaçamadığı bakteri
+***Listeria monocytogenes*** Gram pozitif, kısa, hareketli, **sporsuz** bir çomaktır; kanlı agarda **β-hemoliz** yapar. Buzdolabı çoğu bakterinin üremesini durdurur ama **Listeria buzdolabı sıcaklığında (4 °C) bile ürer** (psikrotrof); bu yüzden soğuk zincirde bekleyen hazır gıdalar onun için bir deposudur.
+**Kaynaklar:** pastörize edilmemiş süt ve yumuşak peynir, hazır et ürünleri (sosis, jambon), füme balık, soğuk salata, kontamine sebze. Bakteri toprakta ve hayvan bağırsağında yaşar. Isıya duyarlıdır; pastörizasyon ve yemeği iyi ısıtmak öldürür.
+### Hücre içi yaşam: neden bağışıklığı baskılanmış kişide ağır?
+*Listeria* **fakültatif hücre içi** bir bakteridir:
+1. Bakteri bağırsakta **internalin** proteiniyle epitel hücresinin E-kaderinine bağlanarak hücreye girer.
+2. Fagozomdan **listeriolizin O** ile kaçar ve sitoplazmada çoğalır.
+3. Konak aktinini kullanarak “kuyruk” (aktin kuyruğu) oluşturur ve **hücreden hücreye** geçer; böylece antikorlardan ve kandaki savunmadan saklanır.
+4. Kana geçer; **plasenta** ve **kan-beyin bariyerini** aşabilir.
+Hücre içindeki bakteriyi **hücresel bağışıklık** (T hücreleri) temizler; bu yüzden risk grupları hücresel bağışıklığı zayıf olanlardır: **gebeler, yenidoğanlar, yaşlılar, steroid alanlar, organ nakli ve kanser hastaları.**
+**Klinik tablolar:**
+- **Febril gastroenterit** (sağlıklı kişi): kontamine besinden yaklaşık bir gün sonra ateş ve sulu ishal; kendiliğinden geçer.
+- **Bakteriyemi ve menenjit:** yenidoğan, yaşlı ve bağışıklığı baskılanmış kişide.
+- **Gebelik:** Anne çoğu zaman grip benzeri hafif bir hastalık geçirir; ama bakteri plasentadan fetüse geçip düşük, ölü doğum, erken doğum ve yenidoğan sepsisi/menenjitine yol açabilir {Mylonakis ve ark., 2002} [[O]].
+**Tanı:** Kan ya da BOS kültürü. **Rutin dışkı kültürü** (*Salmonella*, *Shigella*, *Campylobacter*) *Listeria*'yı aramaz; bu üç etken negatif çıkan, buzdolabında bekleyen çiğ sütten sonra ateşli ishalli hastada *Listeria* düşünülür ve laboratuvara bildirilir (5.6). **Tedavi:** **ampisilin** (ağır olguda gentamisinle); sefalosporinler *Listeria*'ya **etkisizdir;** penisilin alerjisinde trimetoprim-sülfametoksazol seçilir.
+@KLINIK Sınav vakalarını tanıyın | **Buzdolabında üreyebilen, intestinal ve ekstraintestinal enfeksiyon yapan, yenidoğan menenjiti etkeni → *Listeria monocytogenes*** ;; **İnek sütünü buzdolabında saklayıp içen hastada karın ağrısı, ishal ve ateş; rutin dışkı kültüründe *Salmonella*, *Shigella*, *Campylobacter* üremiyor → *Listeria*** ;; Gebe kadında grip benzeri ateş, ardından düşük ya da yenidoğanda sepsis/menenjit → *Listeria*; tedavi **ampisilin**
+### Besin zehirlenmesi etkenleri tek tabloda
+| Etken | Toksin / mekanizma | Kuluçka | Klinik | Tipik besin
+|% 17 28 14 22 19
+| ***S. aureus*** | Hazır, ısıya dayanıklı enterotoksin | **1-6 saat** | Ani kusma; ishal az | Kremalı pasta, salata, jambon
+| ***B. cereus*** (emetik) | Hazır **cereulide** | **1-6 saat** | Kusma | Pirinç, pilav
+| ***B. cereus*** (diyare) | Bağırsakta enterotoksin | **8-16 saat** | Sulu ishal, kramp | Et, sebze, sos
+| ***C. perfringens*** | Bağırsakta (sporlanırken) enterotoksin | **8-16 saat** | Sulu ishal, kramp | Bekletilmiş et, sos
+| ***C. botulinum*** | Hazır nörotoksin | **12-72 saat** | İnen gevşek felç | Konserve, ev yapımı
+| ***V. cholerae*** | Bağırsakta kolera toksini | Saat-5 gün | Pirinç suyu gibi ishal | Su, deniz ürünü
+| ***V. parahaemolyticus*** | Bağırsakta toksin; halofil | Saatler-günler | Sulu ishal | Çiğ deniz ürünü
+| ***C. difficile*** | Bağırsakta toksin A/B | Antibiyotik sonrası | Kolit, lökositoz | Hastane
+| ***Listeria*** | Hücre içi, invaziv | ~1 gün (ishal); haftalar (invaziv) | Ateşli ishal; sepsis, menenjit | Süt, peynir, hazır et
+|= Besin kaynaklı toksin ve toksin-benzeri hastalıklar.
+@MIT
+“Pişirmek yemeğin toksinini yok eder.” | **Bazı** toksinler (*S. aureus* enterotoksini, *B. cereus* cereulide) ısıya dayanıklıdır ve pişirmeyle kalır. Botulinum toksini ısıya duyarlıdır, ama sporu dayanıklıdır.
+“*C. difficile* hazır toksinle gastroenterit yapar.” | Toksinini **bağırsakta** üretir; hazır toksin grubuna girmez. Antibiyotik ve bozulmuş flora gerekir.
+“Bal bebeğe zararsızdır.” | Bal *C. botulinum* sporu taşıyabilir; bebek bağırsağında spor çimlenip toksin yapar (bebek botulizmi).
+“Kolera kansız ve bağırsağa invaziftir.” | Kolera **invaziv değildir;** toksinle sulu, kansız ishal yapar; bakteri kana geçmez.
+“*Listeria* buzdolabında üreyemez.” | Soğukta (4 °C) **ürer;** buzdolabı onu durdurmaz.
+“*Listeria* enfeksiyonunda sefalosporin kullanılır.” | Sefalosporinler *Listeria*'ya etkisizdir; **ampisilin** seçilir.
+“Botulizm yukarı doğru çıkan felç yapar.” | **Aşağı inen,** simetrik, gevşek felç yapar; Guillain-Barré ise yukarı çıkar.
+@/MIT
+@OZET
+- **Toksin nerede yapılıyor?** *Önceden:* *S. aureus* (1-6 saat, kusma), *B. cereus* emetik (1-6 saat, pirinç), *C. botulinum* (12-72 saat, felç). *Bağırsakta:* kolera, ETEC, *C. perfringens* (8-16 saat), *B. cereus* diyare (8-16 saat), *C. difficile*, bebek botulizmi.
+- **Ekzotoksin** = protein, Gram + ve −, çoğu ısıya duyarlı (istisna: *S. aureus* enterotoksini, *B. cereus* cereulide, ETEC ST). **Endotoksin** = LPS lipit A, yalnız Gram −. **A-B toksin:** B bağlar, A zehirler.
+- **Kolera:** oksidaz (+) virgül, Enterobacteriaceae değil, asite duyarlı (yüksek doz), GM1 → Gsα ADP-ribozilasyonu → cAMP ↑ → CFTR açık → pirinç suyu ishal; kansız, ateşsiz; ORS işe yarar; antibiyotik ishali yarıya indirir.
+- ***S. aureus*:** kremalı/tuzlu besin, hazır ısıya dayanıklı enterotoksin, 1-6 saat, ani kusma, ateş yok. ***B. cereus*:** pirinç → emetik (cereulide); et/sos → diyare tipi. ***C. perfringens*:** kantin, bekletilmiş et, sporlanırken enterotoksin, 8-16 saat.
+- **Botulizm:** nörotoksin SNARE'i keser → asetilkolin salınmaz → inen gevşek felç; besin (12-72 saat), **bebek (bal; kabızlık, hipotoni)**, yara; antitoksin + solunum desteği.
+- ***C. difficile*:** antibiyotik → flora bozulur → spor çimlenir → toksin A/B → psödomembranöz kolit; Gram +, sporlu anaerop; tanı toksin/NAAT (kültür değil); tedavi fidaksomisin ya da vankomisin (metronidazol ilk seçenek değil); nükste FMT.
+- ***V. vulnificus*:** yara + deniz suyu, karaciğer/demir yükü; ***Aeromonas*:** tatlı su, oksidaz (+), %6 NaCl'de üremez; ***V. parahaemolyticus*:** çiğ deniz ürünü, halofil, TCBS yeşil.
+- ***Listeria*:** psikrotrof, aktin kuyruğuyla hücre içi yayılım, gebe-yenidoğan-yaşlı-immünbaskı; menenjit; tedavi **ampisilin** (sefalosporin değil).
+@/OZET
+@SORULAR
