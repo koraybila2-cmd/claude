@@ -1,0 +1,116 @@
+# 9 | Bağırsak nematodları: toprak kurtları ve kendini yenileyen Strongyloides | b9
+@KANCA İkinci Dünya Savaşı'nda Tayland-Birmanya demiryolunda çalıştırılan İngiliz savaş esirlerinden yıllar sonra birçoğu tropik hastalık taramasından geçirildi. Savaştan ortalama 30 yıl sonra taranan 602 eski esirin 88'inde (%15) *Strongyloides stercoralis* bulundu; en sık belirti ayrı ayrı bağırsak yakınması değil, ciltte hızla ilerleyen kaşıntılı bir iz (larva currens, %84) idi {Gill ve Bell, 1979} [[D]]. Daha geniş bir seride 1968-2002 arasında kayıtları taranan 2072 eski esirin 248'inde (%12) strongiloidiyaz saptandı; Burma demiryolunda tutulanlarda oran %16 idi {Gill ve ark., 2004} [[O]]. Bu insanlar parazitle onlarca yıl önce karşılaşmıştı. Ortada yeniden bulaşma da yoktu; peki parazit nasıl sürüyordu? Çünkü *Strongyloides* kendi larvalarını insanın içinde yeniden enfektif hale getirir: **otoenfeksiyon.** Bu bölümün konusu olan nematodların her birinin “yumurtası mı larvası mı bulaştırıyor, toprak gerekli mi, akciğerden geçiyor mu?” sorusu, hem tanıyı hem tedaviyi hem de sınav sorusunu çözer.
+@HEDEF Nematod (yuvarlak kurt), yumurta, larva ve enfektif evre kavramlarını ayırt edebilmek; geohelmint ile *Enterobius*'u karşılaştırabilmek ;; *Ascaris*, *Trichuris*, *Enterobius*, kancalı kurtlar ve *Strongyloides* için bulaş formunu, giriş yolunu ve larva göçünü eşleştirebilmek ;; Akciğer evresinin (Löffler) neden olduğunu ve hangi nematodda bulunmadığını açıklayabilmek ;; Kancalı kurtların neden anemi yaptığını anlatabilmek ;; *Strongyloides*'in serbest yaşam, otoenfeksiyon ve hiperenfeksiyon döngülerini çizebilmek ;; *Enterobius* tanısında selofan bant yönteminin mantığını ve ailenin neden tedavi edildiğini söyleyebilmek ;; Her nematod için tanı örneğini ve ilk ilaç seçeneğini söyleyebilmek
+@KAVRAMLAR
+Helmint, nematod | Helmint, solucan türü çok hücreli parazitlerin genel adıdır. **Nematodlar** (yuvarlak kurtlar) silindir biçimli, ayrı eşeyli (dişi-erkek ayrı), sindirim kanalı olan helmintlerdir.
+Yumurta, larva, erişkin | Dişi solucan yumurta bırakır; yumurtadan **larva** çıkar; larva birkaç kez deri değiştirerek **erişkine** dönüşür.
+Enfektif evre | Konağa girip hastalık başlatabilen evre. Bazı nematodlarda **embriyonlu yumurta** (içinde larva taşıyan yumurta), bazılarında **filariform larva** enfektiftir.
+Rabditiform, filariform larva | Rabditiform: kısa, kalın ağızlı, beslenen, genellikle dışkıda görülen larva. Filariform: uzun, ince, cilde girebilen **bulaştırıcı** larva.
+Geohelmint (toprak kökenli helmint) | Yumurta ya da larvasının, enfektif olmak için **toprakta** olgunlaşması gereken helmint: *Ascaris*, *Trichuris*, kancalı kurtlar, *Strongyloides*.
+Larva göçü | Larvanın bağırsaktan çıkıp kan yoluyla karaciğere ve akciğere gittiği, sonra yutularak bağırsağa döndüğü yolculuk. Akciğer evresinde öksürük, hırıltı ve **eozinofili** yapar (Löffler sendromu).
+Eozinofili | Kanda eozinofil (parazit ve alerjide artan akyuvar) sayısının artması. Dokuya yayılan helmintlerde tipiktir.
+Otoenfeksiyon, hiperenfeksiyon | Parazitin, konak dışına çıkmadan kendi larvalarıyla aynı konağı yeniden enfekte etmesi. Hiperenfeksiyon, bu döngünün bağışıklık baskısında kontrolden çıkıp yaygın larva yükü yapmasıdır.
+Selofan bant (Graham) yöntemi | Sabah, yıkanmadan önce anüs çevresine yapıştırılan şeffaf bandın lama çevrilip mikroskopta yumurta aranmasıdır.
+@/KAVRAMLAR
+
+## 9.1 Nematodları karşılaştırmanın anahtarı: üç soru
+Beş bağırsak nematodunu karıştırmamak için her birine aynı üç soruyu sorun:
+1. **Hangi evre bulaştırır ve nereden girer?** (embriyonlu yumurta, ağızdan mı; filariform larva, deriden mi?)
+2. **Toprak gerekli mi?** (yumurta ya da larva toprakta olgunlaşmak zorunda mı?)
+3. **Larva göçü var mı?** (akciğerden geçiyor mu?)
+| Nematod | Enfektif evre ve giriş | Toprak gerekli mi? | Larva göçü
+|% 22 31 23 24
+| ***Ascaris lumbricoides*** | **Embriyonlu yumurta;** ağızdan | **Evet** (2-3 hafta) | **Var** (akciğer)
+| ***Trichuris trichiura*** | **Embriyonlu yumurta;** ağızdan | **Evet** | **Yok**
+| ***Enterobius vermicularis*** | **Embriyonlu (döllenmiş) yumurta;** ağızdan | **Hayır;** kişiden kişiye | **Yok**
+| **Kancalı kurtlar** (*Ancylostoma*, *Necator*) | **Filariform larva;** deriden | **Evet** | **Var** (akciğer)
+| ***Strongyloides stercoralis*** | **Filariform larva;** deriden (ve otoenfeksiyon) | Gerekmez (serbest yaşam da var) | **Var** (akciğer)
+|= Bağırsak nematodlarının üç soruyla karşılaştırılması.
+**Neden böyle?** Yumurtası yutulanlarda (*Ascaris*, *Trichuris*, *Enterobius*) larva bağırsakta yumurtadan çıkar. *Enterobius* yumurtaları anüs çevresinde birkaç saatte enfektif olur; bu yüzden toprak beklemek gerekmez. *Trichuris* yumurtalarından çıkan larva doğrudan kalın bağırsak mukozasına yerleştiği için **larva göçü yoktur.** Deriden girenler (kancalı kurtlar, *Strongyloides*) ise kana karışmak zorundadır; kan onları akciğere götürür.
+**Larva göçünün sonucu: Löffler sendromu.** Larvalar akciğerden geçerken alveol duvarını yırtar; öksürük, hırıltı, ateşsiz ya da hafif ateşli akciğer infiltrasyonu ve eozinofili görülür. Bu tablo *Ascaris*, kancalı kurtlar ve *Strongyloides* enfeksiyonunun erken döneminde ortaya çıkar; *Trichuris* ve *Enterobius*'ta olmaz.
+?? **Yumurta yutulur: *Ascaris*, *Trichuris*, *Enterobius*. Larva deriden girer: kancalı kurtlar, *Strongyloides*. Toprak gerekmez: *Enterobius*. Larva göçü olmayan: *Trichuris* (ve *Enterobius*).**
+
+## 9.2 Ascaris lumbricoides: insan bağırsağının en uzun nematodu
+***Ascaris lumbricoides*** (askaris, “yuvarlak kurt”) insan bağırsağında yaşayan en uzun nematoddur: dişisi 20-35 cm'ye ulaşır. Dünyada en sık görülen helmint enfeksiyonlarından biridir; sıcak, nemli bölgelerde, tuvalet ve el hijyeninin yetersiz olduğu yerlerde yaygındır.
+**Yaşam döngüsü, adım adım:**
+1. Dişi solucan günde yüz binlerce yumurta bırakır; yumurtalar dışkıyla toprağa karışır.
+2. Toprakta, sıcak ve nemde yaklaşık **2-3 haftada** yumurtanın içinde larva olgunlaşır. **Embriyonlu yumurta enfektiftir;** yeni atılmış yumurta bulaştırmaz.
+3. Yumurta **ağızdan** (kirli el, çiğ sebze, toprak) alınır.
+4. İnce bağırsakta yumurtadan larva çıkar, bağırsak duvarını geçer ve **portal ven** yoluyla karaciğere, oradan sağ kalbe ve **akciğere** gider.
+5. Larva alveolde büyür, bronş ağacında yukarı çıkar, **öksürülüp yutulur** ve ince bağırsakta 2-3 ayda erişkin olur.
+**Klinik:** Akciğer evresinde öksürük ve eozinofili (Löffler); bağırsak evresinde çoğu kişi asemptomatiktir. Solucan yükü yüksek çocuklarda **bağırsak tıkanıklığı** (ileus), nadiren volvulus ya da perforasyon olur. Solucan safra ve pankreas yollarına yol bulursa **biliyer kolik, kolanjit ya da pankreatit** yapabilir. Kronik yük, besin kaybı ve **büyüme geriliğine** katkıda bulunur.
+**Tanı:** Dışkıda yumurta; bazen dışkıyla ya da ağızdan çıkan erişkin solucan. **Tedavi:** tek doz albendazol, mebendazol ya da pirantel pamoat; tek dozda yaklaşık cure oranları sırasıyla %88, %95 ve %88'dir {Keiser ve Utzinger, 2008} [[Y]].
+@DIKKAT Tuzak ifadeler | “*Ascaris* enfestasyonunda tercih edilen ilaç” sorusunun anahtarı **pirantel pamoat** olmuştur (albendazol ve mebendazol de etkilidir; 11.2) ;; “*Ascaris*, iyi pişmemiş sığır eti yiyenlerde gelişir” → **yanlış** (bu, *Taenia saginata*'dır; *Ascaris* **embriyonlu yumurtanın yutulmasıyla** bulaşır) ;; Bulaştırıcı form: **embriyonlu yumurta**; “insan bağırsağındaki en uzun nematod” = ***Ascaris lumbricoides***
+
+## 9.3 Trichuris trichiura: kırbaç kurdu
+***Trichuris trichiura*** (kırbaç kurdu), 3-5 cm uzunluğunda, **ön üçte ikisi ince, arka bölümü kalın** bir solucandır; adı kırbaca benzemesinden gelir. İnce ön kısmını **kalın bağırsak (çekum, kolon) mukozasına** gömer, kalın arka ucu lümende bırakır.
+**Yumurtası** limona ya da fıçıya benzer: iki ucunda **tıkaç** (mukus tıkacı) vardır. Toprakta 2-4 haftada **embriyonlu yumurta** olur; yutulduğunda larva ince bağırsakta çıkar ve doğrudan kalın bağırsağa yerleşir; **akciğer göçü yapmaz.**
+**Klinik:** Hafif yükte asemptomatiktir. **Ağır yükte** (özellikle malnütrisyonlu çocuklarda) kronik kanlı-mukuslu ishal (Trichuris dizanteri sendromu), **rektum prolapsusu** (rektumun anüsten dışarı çıkması), demir eksikliği anemisi ve büyüme geriliği görülür; mukozaya gömülü solucanlar kolonu hasarlar ve ıkınmaya yol açar.
+**Tanı:** Dışkıda **limon biçimli** yumurta. (Selofan bant yöntemi **tercih edilmez;** o *Enterobius* içindir.) **Tedavi:** albendazol ya da mebendazol; ama **tek doz yetersizdir:** tek dozda albendazolun cure oranı %28, mebendazolunki %36 bulunmuştur ve yazarlar *Trichuris* için yeni ilaçlara ihtiyaç olduğunu belirtmiştir {Keiser ve Utzinger, 2008} [[Y]]. Bu yüzden çok günlü kürler ya da kombinasyonlar kullanılır.
+@KLINIK Sınav özeti | **Limona benzeyen yumurtası olan, rektum mukozasına yerleşip rektum prolapsusu yapan helmint → *Trichuris trichiura*** ;; “Larva göçü olmayan nematod” → ***Trichuris*** ;; “*Trichuris* tanısında selofan bant yöntemi tercih edilir” → **yanlış** (selofan bant, *Enterobius* içindir; *Trichuris* tanısı dışkı yumurtasıyladır)
+
+## 9.4 Enterobius vermicularis: kıl kurdu, aileyi saran parazit
+***Enterobius vermicularis*** (oksiyür, kıl kurdu) dünyada çocuklarda en sık görülen helmint enfeksiyonudur ve nematodlar arasında **toprak gerektirmeyen, doğrudan kişiden kişiye bulaşan** tek örnektir. Dişi solucan 8-13 mm uzunluğunda beyaz bir iplik gibidir.
+**Yaşam döngüsü ve neden aile salgını yapar?**
+1. Erişkinler **çekum ve apendiks çevresinde** yaşar; **gece** gravid dişiler anüsten dışarı çıkar ve perianal deriye yumurta bırakır.
+2. Yumurtalar **birkaç saat içinde** içlerinde larva geliştirerek enfektif (**embriyonlu, döllenmiş**) olur; toprağa gerek kalmaz.
+3. Anüs çevresindeki yoğun **kaşıntı** nedeniyle çocuk kaşır; yumurtalar tırnak altına, ellere geçer ve **ağıza** alınır (**otoenfeksiyon**).
+4. Aynı yumurtalar çarşaf, iç çamaşırı, oyuncak ve ev tozuna bulaşarak **aileye ve kreşe** yayılır. Bulaşma **artropodlarla (sinek, pire) olmaz;** yalnızca kişiden kişiye, yumurta yoluyla olur.
+5. Yutulan yumurtadan larva ince bağırsakta çıkar; **larva göçü yoktur;** erişkin bağırsakta olgunlaşır.
+**Klinik:** Anüs çevresinde, özellikle geceleri **kaşıntı** (pruritus ani); huzursuzluk ve uyku bozukluğu; kızlarda vulvovajinit; nadiren apandisit. Eozinofili beklenmez, çünkü larva dokuya göç etmez.
+**Tanı:** Yumurtalar **gece** bırakıldığı için dışkıda çoğu zaman bulunmaz. Sabah, yıkanmadan önce anüs çevresine yapıştırılan **selofan bant** (Graham) lama çevrilir ve mikroskopta, bir yanı düz “D” biçimli yumurta aranır. Bazen anüste erişkin solucan gözle de görülür.
+**Tedavi ve önleme:** mebendazol, albendazol ya da pirantel pamoat; **tek doz verilir ve yeniden enfeksiyon yüzünden 2 hafta sonra tekrarlanır.** Aynı evde yaşayanlar da tedavi edilir; çarşaf-iç çamaşırı sıcak suda yıkanır, tırnak kısa tutulur, el yıkanır.
+@KLINIK Sınav özeti | **Toprak zorunlu olmayan, insandan insana doğrudan bulaşan nematod → *Enterobius vermicularis*** ;; ***Enterobius*'un enfektif dönemi: döllenmiş (embriyonlu) yumurta** ;; “*Enterobius* artropodlar aracılığıyla bulaşır” → **yanlış** ;; **Geceleri artan anal kaşıntı olan baba, 6 yaşındaki oğlunda da benzer yakınma → *Enterobius*; tek doz ve aile tedavisi; mekanizması nikotinik reseptör uyarısı ve spastik felç olan ilaç → pirantel pamoat** ;; **7 yaşında erkek çocukta *Enterobius* tanısı konduysa tedavide mebendazol** (11.2)
+
+## 9.5 Kancalı kurtlar: Ancylostoma duodenale ve Necator americanus
+Kancalı kurtlar (*hookworm*) nematodlar arasında **kan emerek anemi yapan** gruptur: *Ancylostoma duodenale* (Eski Dünya) ve *Necator americanus* (Amerika, Afrika). Ağızlarında dişli ya da kesici plakalarla donanmış bir “ağız kapsülü” vardır.
+**Yaşam döngüsü:**
+1. Yumurtalar dışkıyla toprağa karışır; sıcak ve nemli toprakta yumurtadan **rabditiform,** sonra **filariform** larva gelişir.
+2. **Filariform larva çıplak ayak derisinden** içeri girer; giriş yerinde kaşıntılı döküntü yapar (“yer kaşıntısı”, *ground itch*).
+3. Larva kanla **akciğere** gider, bronşlardan çıkıp yutulur (**larva göçü**).
+4. İnce bağırsakta **ağız kapsülüyle mukozaya tutunur ve kan emer.**
+**Neden anemi?** Her solucan mukozada küçük ülserler açar ve kanamayı artıran maddeler salgılar; solucan sürekli kan emdiği ve sürekli yeni bölgelere geçtiği için **kronik, gizli bağırsak kanaması** olur. Sonuçta **demir eksikliği anemisi** (hipokrom mikrositer), albümin kaybı ve çocukta büyüme-gelişme geriliği ortaya çıkar. *A. duodenale* daha çok kan kaybettirir. Beslenme yetersizliği olan çocukta bu kayıp **derin anemiye** yol açar.
+**Tanı:** Dışkıda, ince kabuklu, oval, genellikle 4-8 hücreli aşamada **yumurta.** Bekletilmiş dışkıda yumurtadan çıkan rabditiform larva *Strongyloides* ile karışabilir.
+**Tedavi:** **albendazol** (tek doz cure oranı %72; mebendazol %15, pirantel pamoat %31) {Keiser ve Utzinger, 2008} [[Y]]; **demir** takviyesi ve beslenme desteği.
+@KLINIK Sınav vakasını tanıyın | **Malnütrisyonlu 8 yaşındaki çocuk, derin anemi ve karın ağrısı, dışkıda nematod yumurtası → *Necator americanus* (kancalı kurt)** ;; “Anemi yapan helmint” → kancalı kurt; **eşleştirme:** anemi + deriden giriş + larva göçü + albendazol
+
+## 9.6 Strongyloides stercoralis: kendini yenileyen parazit
+*Strongyloides stercoralis* bağırsak nematodları arasında **benzersizdir:** tamamlanması için konak dışına çıkması gerekmeden aynı konakta yeniden enfeksiyon yapabilir (**otoenfeksiyon**) ve böylece enfeksiyon konakta süresiz sürebilir {Keiser ve Nutman, 2004} [[O]]. Ayrıca toprakta **serbest yaşam döngüsü** de vardır.
+@SEKIL strongyloides_dongu | Şekil 9.1 *Strongyloides*: deriden giriş, akciğer ve bağırsak yolculuğu; dışkıda rabditiform larva; toprakta serbest yaşam ve bağırsakta otoenfeksiyon.
+Döngüyü adım adım izleyin:
+1. **Filariform larva** (bulaştırıcı larva) topraktan **deriden** girer (çıplak ayak).
+2. Kanla **akciğere** gider; alveolden çıkar, **trakeaya** tırmanır ve yutulur.
+3. **İnce bağırsakta** (duodenum, jejunum) dişi erişkin mukozaya gömülür; **eşeysiz (partenogenezle)** çoğalır ve yumurta bırakır.
+4. Yumurta **mukozada** hemen açılır; bu yüzden **dışkıda yumurta değil, rabditiform larva** görülür.
+5. Rabditiform larva iki yoldan biriyle devam eder: **a)** dışkıyla toprağa karışır, **serbest erişkin erkek ve dişiye** dönüşür, yumurta bırakır ve yeni filariform larvalar çıkarır (serbest yaşam döngüsü); **b)** bağırsakta ya da anüs çevresinde **filariform** larvaya dönüşür ve **bağırsak duvarından ya da perianal deriden yeniden girer: otoenfeksiyon.**
+**Kronik klinik:** Çoğu hasta asemptomatiktir ya da hafif karın ağrısı, ishal, kabızlık ve **eozinofili** vardır. Perianal bölgede ya da gövdede hızla ilerleyen, kaşıntılı, kırmızı bir iz (**larva currens**) tipiktir; savaş esirlerinde bu belirti hastaların %70-84'ünde, eozinofili %66'sında görülmüştür {Gill ve ark., 2004} [[O]].
+**Hiperenfeksiyon ve yaygın enfeksiyon:** Bağışıklık baskısında otoenfeksiyon döngüsü hızlanır; filariform larvalar dışkıda ve balgamda çoğalır, akciğere ve diğer organlara yayılır. Bağırsak kanaması, solunum yetmezliği ve çoğu zaman **bağırsak bakterilerinin** neden olduğu **sepsis ya da menenjit** eşlik eder {Keiser ve Nutman, 2004} [[O]]. Hiperenfeksiyonu özellikle **glukokortikoid tedavisi** ve **HTLV-1 enfeksiyonu** tetikler; hematolojik maligniteler, malnütrisyon ve AIDS'te de bildirilmiştir {Keiser ve Nutman, 2004} [[O]]. Larva bağırsağı geçerken yanında enterik bakterileri de taşıdığı için kanser tedavisi gören, balgam ve dışkıda rabditiform larva saptanan, pnömoni ve menenjiti olan hasta klasik *Strongyloides* hiperenfeksiyonudur.
+**Tanı:** Dışkıda larva (tekrarlayan örneklerle; duyarlılığı düşüktür), dışkı kültürü, **seroloji** (savaş esirlerinde %64 pozitif) ve hiperenfeksiyonda balgamda larva {Gill ve ark., 2004} [[O]]. **Tedavi:** **ivermektin.** Randomize çalışmaların meta-analizinde ivermektin albendazole göre daha çok kişiyi kür etmiştir (RR 1,79; %95 GA 1,55-2,08); tiyabendazolle kür oranı benzerdir (RR 1,07), ama yan etkiler ivermektinde daha azdır (RR 0,31) {Henriquez-Camacho ve ark., 2016} [[Y]]. Ayrıca bağışıklığı baskılanacak, steroid başlanacak ve riskli bölgelerle bağlantılı kişide **önceden taramak ve tedavi etmek** önerilir.
+@KLINIK Sınav vakalarını tanıyın | **“Otoenfeksiyon yapma özelliği nedeniyle AIDS'li ya da immünosupresif ilaç kullananlarda sık rastlanan nematod” → *Strongyloides stercoralis*** ;; **“Bulaş yolu ve formu” → deri – filariform larva** ;; “Serbest yaşam biçimi olan nematod” → *Strongyloides stercoralis* ;; **“Kanser tedavisi gören hastada pnömoni + menenjit; balgam ve dışkıda rabditiform larva” → *Strongyloides* hiperenfeksiyonu** ;; **“Pirantel pamoat etkisizdir” → *Strongyloides*** (11.2)
+### Beş nematod tek tabloda
+| Nematod | Bulaş | Tanı | Klinik anahtar | İlk ilaç
+|% 18 18 20 26 18
+| ***Ascaris*** | Embriyonlu yumurta (ağız) | Dışkıda yumurta | En uzun nematod; Löffler; ileus; safra yolu | Albendazol, mebendazol, pirantel
+| ***Trichuris*** | Embriyonlu yumurta (ağız) | Dışkıda **limon** yumurta | Rektum prolapsusu; larva göçü yok | Albendazol, mebendazol (çok günlü)
+| ***Enterobius*** | Embriyonlu yumurta; kişiden kişiye | **Selofan bant** | Gece perianal kaşıntı; aile tedavisi | Mebendazol, albendazol, pirantel (2 doz)
+| **Kancalı kurtlar** | Filariform larva (deri) | Dışkıda yumurta | Demir eksikliği anemisi | **Albendazol**
+| ***Strongyloides*** | Filariform larva (deri); otoenfeksiyon | Dışkıda **rabditiform larva** | Larva currens; hiperenfeksiyon | **İvermektin**
+|= Bağırsak nematodlarının özeti.
+@MIT
+“*Enterobius* toprakta olgunlaşır.” | Toprak **gerekmez;** yumurtalar anüs çevresinde birkaç saatte enfektif olur ve kişiden kişiye bulaşır.
+“*Enterobius* sineklerle ya da pirelerle bulaşır.” | **Artropodlar aracılığıyla bulaşmaz;** bulaşma yumurtayla, el ve eşya yoluyladır.
+“*Trichuris*'te de larva akciğerden geçer.” | **Geçmez;** doğrudan kalın bağırsağa yerleşir.
+“*Ascaris* iyi pişmemiş sığır etiyle bulaşır.” | Embriyonlu yumurtayla bulaşır; sığır eti *T. saginata* içindir.
+“*Strongyloides* dışkıda yumurtayla tanınır.” | Yumurta mukozada çıkar; dışkıda **rabditiform larva** aranır.
+“Anemi yapan nematod *Ascaris*'tir.” | Anemi yapan **kancalı kurttur** (*Necator*, *Ancylostoma*).
+“Hiperenfeksiyon yalnızca AIDS'te olur.” | En özgül tetikleyiciler **steroid** ve **HTLV-1;** kanser, malnütrisyon ve nakilde de görülür.
+@/MIT
+@OZET
+- **Üç soru:** Enfektif evre ve giriş? Toprak gerekli mi? Larva göçü var mı? **Yumurta yutulur:** *Ascaris*, *Trichuris*, *Enterobius*. **Deriden larva girer:** kancalı kurtlar, *Strongyloides*.
+- ***Ascaris*:** en uzun nematod, embriyonlu yumurta, karaciğer-akciğer göçü (Löffler), ileus/safra yolu; tek doz albendazol/mebendazol/pirantel.
+- ***Trichuris*:** limon yumurta, kalın bağırsak, **larva göçü yok,** rektum prolapsusu; tek doz yetersiz.
+- ***Enterobius*:** toprak yok, embriyonlu yumurta, gece perianal kaşıntı, **selofan bant,** tek doz + 2 hafta sonra tekrar, aile tedavisi, artropod yok.
+- **Kancalı kurtlar:** deriden filariform larva, akciğer göçü, kan emme → demir eksikliği anemisi; albendazol (%72) > pirantel > mebendazol.
+- ***Strongyloides*:** serbest yaşam + otoenfeksiyon; dışkıda rabditiform larva; steroid/HTLV-1 → hiperenfeksiyon (sepsis, menenjit); ivermektin (albendazolden üstün).
+@/OZET
+@SORULAR
