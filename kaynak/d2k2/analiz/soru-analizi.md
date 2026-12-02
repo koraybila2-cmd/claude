@@ -164,3 +164,20 @@ Kaynak sunumlar (Drive): 1 Kalp ve dolaşım histolojisi (21 MB), 2 Kalp ve dama
 # Kitap 3 kısaltılmış baskı (2025-2026 eklendi)
 - 2025-2026 histoloji-embriyoloji S1-S8: S1 timpanik membran (B6), S2 tip I-II = Derl S30 ile aynı (B4, birleştirildi), S3 respiratuar bronşiyol düz kas (B4), S4 nöral krest ameloblast (B6), S5 sinüzoidde perisit yanlış (B1), S6 timus endoderm (B3), S7 kalp gelişimi sol boynuz (B2), S8 γδ T (B3).
 - Çıkarılanlar: yeni yazılmış sorular, sunumdaki alıştırma soruları, deneme sınavı, soru gelmeyen alt konular. 56 → 30 sayfa.
+
+# Kitap 5 — Fizyoloji
+
+## Kaynaklar
+- Sunumlar: (1) Bölüm 9-10 kalp kası ve ritmik uyarılma, (2) Bölüm 11 EKG, (3) Bölüm 20 kalp debisi, (4) Bölüm 15-16 damarlar ve mikrodolaşım, (5) Bölüm 21 egzersiz ve koroner, (6) Bölüm 19 arter basıncının uzun süreli kontrolü, (7) pulmoner dolaşım, (8) ventilasyon, (9) O₂-CO₂ taşınması, (10) solunumun kontrolü.
+- Sorular: Derleme S1-23, 2023-2024 fizyoloji S1-21, 2024-2025 fizyoloji (20 tekil + eksik "dinlenme" sorusu), 2025-2026 fizyoloji S1-22 (S20 kayıtta yok), 2025-2026 fizyoloji uygulama S1-10. Toplam 95 kayıt, 59 tekil kart.
+
+## Bölümlere dağılım (Derl, 23-24, 24-25, 25-26, 25-26 uyg)
+- B1 kalp kası 9,3,5,8,0 · B2 EKG 2,1,1,0,6 · B3 damarlar 4,5,5,4,0 · B4 debi-basınç 1,0,1,2,0 · B5 pulmoner 1,6,3,3,0 · B6 ventilasyon 1,2,1,0,4 · B7 gazlar 3,2,3,4,0 · B8 kontrol 2,2,1,0,0.
+
+## Kayıt sorunları ve kararlar
+- Derl S20 kayıtta 5 mmHg işaretli; doğru 64 mmHg (sunum s.3).
+- Derl S12 (ACh/NO): E ve C ikisi de doğru; E işaretlendi.
+- Uyg S3 (EKG aralıkları): "PT segmenti" diye ölçüt yok; ST segmenti 0,26-0,28 yanlış kabul edildi (E), föy tablosu doğrulanamadı.
+- 23-24 S5 (pulmoner kapiller) ve S19 (plevra) eksik/karışık toplanmış; B ve A verildi.
+- 23-24 S1 (vazokonstriktör ton) şıksız: 0,5-2 uyarı/sn. 24-25 CO₂ adaptasyonu şıksız: II ve III.
+- Sunumda olmayıp Guyton'dan cevaplananlar: vazomotor merkez, NE-α, vazokonstriktör ton, nörojenik şok, arter hacmi 700/500 (s.5 eğrisinde), apnöstik merkez, tampon.

@@ -1,0 +1,21 @@
+<svg viewBox="0 0 660 230" width="100%" style="display:block" role="img" aria-label="Normal elektrokardiyogram: P dalgası, QRS kompleksi, T dalgası, PR ve QT aralıkları">
+  <defs><marker id="ekg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--color-neutral-700)"/></marker><marker id="ekgc" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--color-accent-700)"/></marker><marker id="ekgm" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--color-accent-2-900)"/></marker></defs>
+  <path d="M40.0,150.0 L65.8,150.0 Q91.6,127.6 117.3,150.0 L143.1,150.0 L149.6,157.0 L168.9,62.5 L188.2,171.0 L197.9,150.0 L252.7,150.0 C284.9,146.5 297.8,111.5 323.6,122.0 C342.9,132.5 355.8,150.0 375.1,150.0 L620.0,150.0" fill="none" stroke="var(--color-neutral-700)" stroke-width="2.2"/>
+  <text x="91.6" y="119.6" text-anchor="middle" font-family="var(--font-body)" font-size="12.5" font-weight="700" font-style="normal" fill="var(--color-text)" xml:space="preserve">P</text>
+  <text x="168.9" y="54.5" text-anchor="middle" font-family="var(--font-body)" font-size="12.5" font-weight="700" font-style="normal" fill="var(--color-text)" xml:space="preserve">R</text>
+  <text x="139.9" y="173.0" text-anchor="middle" font-family="var(--font-body)" font-size="12.5" font-weight="700" font-style="normal" fill="var(--color-text)" xml:space="preserve">Q</text>
+  <text x="191.4" y="187.0" text-anchor="middle" font-family="var(--font-body)" font-size="12.5" font-weight="700" font-style="normal" fill="var(--color-text)" xml:space="preserve">S</text>
+  <text x="313.9" y="103.5" text-anchor="middle" font-family="var(--font-body)" font-size="12.5" font-weight="700" font-style="normal" fill="var(--color-text)" xml:space="preserve">T</text>
+  <line x1="65.77777777777777" y1="185" x2="149.55555555555554" y2="185" stroke="var(--color-accent-700)" stroke-width="1.2" marker-end="url(#ekgc)"/>
+  <line x1="149.55555555555554" y1="185" x2="65.77777777777777" y2="185" stroke="var(--color-accent-700)" stroke-width="1.2" marker-end="url(#ekgc)"/>
+  <text x="107.7" y="199.0" text-anchor="middle" font-family="var(--font-body)" font-size="10.5" font-weight="700" font-style="normal" fill="var(--color-accent-700)" xml:space="preserve">PR ≈ 0,16 sn</text>
+  <line x1="149.55555555555554" y1="212" x2="368.6666666666667" y2="212" stroke="var(--color-accent-2-900)" stroke-width="1.2" marker-end="url(#ekgm)"/>
+  <line x1="368.6666666666667" y1="212" x2="149.55555555555554" y2="212" stroke="var(--color-accent-2-900)" stroke-width="1.2" marker-end="url(#ekgm)"/>
+  <text x="259.1" y="226.0" text-anchor="middle" font-family="var(--font-body)" font-size="10.5" font-weight="700" font-style="normal" fill="var(--color-accent-2-900)" xml:space="preserve">QT ≈ 0,35 sn</text>
+  <text x="439.6" y="40.0" text-anchor="start" font-family="var(--font-body)" font-size="11" font-weight="400" font-style="normal" fill="var(--color-text)" xml:space="preserve">P: atriyum depolarizasyonu</text>
+  <text x="439.6" y="58.0" text-anchor="start" font-family="var(--font-body)" font-size="11" font-weight="400" font-style="normal" fill="var(--color-text)" xml:space="preserve">QRS: ventrikül depolarizasyonu</text>
+  <text x="439.6" y="76.0" text-anchor="start" font-family="var(--font-body)" font-size="11" font-weight="400" font-style="normal" fill="var(--color-text)" xml:space="preserve">T: ventrikül repolarizasyonu</text>
+  <text x="439.6" y="94.0" text-anchor="start" font-family="var(--font-body)" font-size="10.5" font-weight="400" font-style="normal" fill="var(--color-neutral-700)" xml:space="preserve">(depolarizasyonun sona ermesi)</text>
+  <text x="439.6" y="120.0" text-anchor="start" font-family="var(--font-body)" font-size="11" font-weight="400" font-style="normal" fill="var(--color-text)" xml:space="preserve">QT: ventrikül depolarizasyonu +</text>
+  <text x="439.6" y="136.0" text-anchor="start" font-family="var(--font-body)" font-size="11" font-weight="400" font-style="normal" fill="var(--color-text)" xml:space="preserve">repolarizasyonu = ventrikül kasılması</text>
+</svg>
