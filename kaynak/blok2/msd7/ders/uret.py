@@ -74,17 +74,18 @@ def bolum_ayak(n):
 
 def bolum_bar_grafigi(adlar):
     """Tum bolumlerin soru sayisi: yatay cubuklar."""
-    satir = 17; w = CW; sol = 190; h = satir * len(adlar) + 4
+    satir = 14.5; w = CW; sol = 168; h = satir * len(adlar) + 4
     d = Drawing(w, h)
     sayilar = [veri.ayak_bolum(n)[1] for n in range(1, len(adlar) + 1)]
     mx = max(sayilar + [1])
     for i, n in enumerate(range(1, len(adlar) + 1)):
         y = h - (i + 1) * satir + 2
         c = sayilar[i]
-        d.add(String(sol - 8, y + 4, f"{n}  {adlar[n]}", fontName="Sans", fontSize=8.4, fillColor=INK, textAnchor="end"))
+        kisa = adlar[n].split(":")[0].split("?")[0].strip()
+        d.add(String(sol - 8, y + 3.4, f"{n}  {kisa}", fontName="Sans", fontSize=8.2, fillColor=INK, textAnchor="end"))
         bw = (w - sol - 36) * c / mx
-        d.add(Rect(sol, y, bw, 11, fillColor=TEAL, strokeColor=None, rx=2, ry=2))
-        d.add(String(sol + bw + 5, y + 2.6, str(c), fontName="Sans-Sb", fontSize=8.6, fillColor=INK))
+        d.add(Rect(sol, y, bw, 10, fillColor=TEAL, strokeColor=None, rx=2, ry=2))
+        d.add(String(sol + bw + 5, y + 2.2, str(c), fontName="Sans-Sb", fontSize=8.4, fillColor=INK))
     return d
 
 # ====================================================================== soru kartlari
@@ -130,7 +131,7 @@ def kart(k):
            ("LINEBEFORE", (0, 0), (0, -1), 3, ACC if n >= 3 else TEAL), ("LEFTPADDING", (0, 0), (-1, -1), 11), ("RIGHTPADDING", (0, 0), (-1, -1), 10),
            ("TOPPADDING", (0, 0), (-1, -1), 2.2), ("BOTTOMPADDING", (0, 0), (-1, -1), 2.2),
            ("TOPPADDING", (0, 0), (-1, 0), 7), ("BOTTOMPADDING", (0, m - 1), (-1, m - 1), 7),
-           ("NOSPLIT", (0, 0), (-1, min(3, m - 1)))]
+           ("NOSPLIT", (0, 0), (-1, -1))]
     t.setStyle(TableStyle(sty))
     t.spaceAfter = 7
     return t
@@ -189,7 +190,8 @@ def parse(lines, ctx, hedef_bolum=None):
             sid, title = m.groups(); ctx.baslik[sid] = title
             flow.append(TocPara2(f"{sid} {title}", "s" + sid.replace(".", "_")))
             counts, nsoru, nfark, en = veri.ayak(sid)
-            flow.append(ayak_kutusu(counts, nsoru, nfark, en)); continue
+            fk = ayak_kutusu(counts, nsoru, nfark, en); fk.keepWithNext = 1
+            flow.append(fk); continue
         if s.startswith("# "):
             flush()
             num, title, key = [x.strip() for x in s[2:].split("|")]
@@ -240,7 +242,7 @@ def parse(lines, ctx, hedef_bolum=None):
             elif ad == "SORULAR":
                 flow += sorular_bolumu(int(chap), ctx)
             elif ad == "BOLUMGRAFIK":
-                flow.append(bolum_bar_grafigi(ctx.bolum_adlari or BOLUM_ADLARI)); flow.append(Spacer(1, 6))
+                flow.append(bolum_bar_grafigi(ctx.bolum_adlari or BOLUM_ADLARI))
             elif ad == "SAYFA": flow.append(PageBreak())
             elif ad == "BOSLUK": flow.append(Spacer(1, float(rest or 6)))
             else:
@@ -321,6 +323,14 @@ class Doc(BaseDocTemplate):
 def oku(ad):
     return open(os.path.join(ICERIK, ad), encoding="utf-8").read().split("\n")
 
+def bolum_adlarini_oku(ctx):
+    for n in range(1, NBOLUM + 1):
+        yol = os.path.join(ICERIK, f"b{n:02d}.txt")
+        if os.path.exists(yol):
+            ilk = open(yol, encoding="utf-8").readline().strip()
+            m = re.match(r"#\s+(\d+)\s*\|\s*(.+?)\s*\|\s*\S+$", ilk)
+            if m: ctx.bolum_adlari[int(m.group(1))] = m.group(2)
+
 def main():
     t0 = time.time()
     args = sys.argv[1:]
@@ -328,6 +338,7 @@ def main():
     if "--bolum" in args:
         secili = [int(x) for x in args[args.index("--bolum") + 1:] if x.isdigit()]
     ctx = Ctx()
+    bolum_adlarini_oku(ctx)
     for p in veri.dogrula(): ctx.sorun.append("veri: " + p)
     story = [NextPageTemplate("main"), PageBreak()]
     tam = secili is None

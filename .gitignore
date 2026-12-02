@@ -2,3 +2,7 @@
 # Video ciktilari repoya girmez
 video/**/*.mp4
 video/**/ses/
+
+# Python önbelleği
+__pycache__/
+*.pyc
