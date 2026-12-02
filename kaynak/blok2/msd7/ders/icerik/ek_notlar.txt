@@ -1,0 +1,38 @@
+# * | Notlar: sunumlar, sınav anahtarı ve kapsam | notlar
+### Sunum ve sınav içeriği ile güncel bilgi arasındaki farklar
+| Konu | Sunumlarda ya da sınavda | Bu notta | Gerekçe
+|% 17 31 24 28
+| Bildirim sistemi | Sınav eski **A-D gruplarını** soruyor (sindirim sistemi yerleşimli protozoonlar → **Grup D**) | Hem eski gruplar hem **2019'dan beri geçerli grupsuz liste** (2.2, 2.3) | Yönetmeliğin Ek-I listesi 4/5/2019 tarihli değişiklikle gruplamayı kaldırdı ve 22/4/2020'de yeniden düzenlendi. Sınav sorusu eski sisteme göre cevaplanır
+| ***Strongyloides*** tedavisi | Nematod sunumunda: tiyabendazol, pirvinyum, albendazol | **İvermektin** ilk seçenek (1.7) | Randomize çalışmaların meta-analizinde ivermektin albendazolden daha çok kür sağlar; tiyabendazol kadar etkili ve daha az yan etkilidir
+| ***Fasciola hepatica*** tedavisi | Sestod-trematod sunumunda: bitionol, emetin, dehidroemetin, klorokin | **Triklabendazol** ilk seçenek; bitionol alternatif (1.8) | Güncel öneri; prazikuantel *F. hepatica*'ya etkisizdir
+|= Sunum ve sınav içeriği ile güncel bilginin farkı.
+### Sınav anahtarında dikkat çeken kayıtlar
+Aşağıdaki sorularda sınav sistemindeki kayıt eksik ya da standart bilgiyle çelişkili görünmektedir. Not bu sorularda kayıtlı anahtarı ve standart bilgiyi birlikte verir.
+| Soru | Kayıt | Standart bilgi ve nottaki yeri
+|% 22 22 56
+| 2021-22 S3 (*Ascaris* tedavisi) | “Pirantel pamoat” | Güncel kılavuzlar ilk seçenek olarak tek doz albendazol ya da mebendazol önerir; pirantel pamoat da etkilidir ve gebede güvenlidir. Sınavda anahtar pirantel olduğundan bu kalıp ezberlenir (1.7)
+| 2024-25 S2 (kuluçka süreleri) | A şıkkı (“16 saatten az”) | İnvaziv ve bağırsakta çoğalan bakterilerde kuluçka 16 saatten uzundur; diğer şıklar açıkça yanlış olduğundan A işaretlenir (3.3)
+| 2024-25 S13 (ağır dehidratasyon) | Soru metni yok | Öteki yıllardaki aynı vaka: cevap **%10 ve üzeri, ağır dehidratasyon** (3.2)
+| 2024-25 S17 (besin enfeksiyonu ve entoksikasyonu) | C şıkkı (şıklar okunamıyor) | Önermelere göre doğru cevap II ve III'tür (1.3)
+|= Kayıt sorunları olan sorular.
+### Sunumlarda yer almayan çıkmış sorular
+Gönderilen ders sunumları şunlardı: ishal (Ergin), gastroenterit etkenleri (Kaleli), bağırsak helmintleri (nematodlar), sestod ve trematodlar, sindirim sistemi protozoonları ve antihelmintik ilaçlar. Bu nottaki şeritler yalnız bulaş, klinik ipucu, tedavi, bildirim ve sıvı tedavisini ölçen **200 soruyu (122 farklı soru)** sayar; laboratuvar, morfoloji ve patogenez soruları ders kitabındadır. Her başlığın şeridindeki **SUNUM** satırı o başlığın sunumda olup olmadığını gösterir.
+| Bölüm | Sunumda var | Kısmen | Sunumda yok | Sunum okunamadı
+|% 40 15 15 15 15
+| 1 Etkenler | 84 | 48 | – | –
+| 2 Bildirim | – | – | 15 | –
+| 3 Akut ishal | 20 | – | 22 | 9
+| 4 Damar yolu sıvısı | – | – | 2 | –
+| **Toplam** | **104** | **48** | **39** | **9**
+|= Bu nota eşlenen 200 sorunun sunum kapsamına göre dağılımı.
+- **Sunumda yok (39 soru):** Bölüm 2'nin tamamı: eski bildirim grupları ve salgında müdahaleler (15 soru; kaynağa yönelik müdahaleler **7×**, karantina **6×**); dehidratasyonun derecelendirilmesi (3.2, 7 soru); ORS'nin hazırlanması, kimlere verildiği ve miktarları (3.5, 14 soru; ORS miktarları **6×**); dışkıda parazit incelemesi endikasyonları (3.4, 1 soru); damar yolu tedavisinde başarı ölçütleri (4.5, 2 soru). Bu başlıklar standart bilgi ve çıkmış sorularla yazıldı.
+- **Sunumda kısmen (48 soru):** Bölüm 1'de bulaş yolları ve su-besin kaynaklı hastalıkların ortak özellikleri (1.1, 14), invaziv bakteriler (1.2, 7), toksinle çalışan bakteriler (1.3, 21), virüsler (1.4, 5) ve mantarlar (1.5, 1). İshal sunumu bunları yalnız liste, tablo ya da ipucu düzeyinde verir; mantarlar yalnız ad olarak geçer.
+- **Sunum okunamadı (9 soru):** antibiyotik kararı (3.7). İshal sunumunda antibiyotik kararı yoktur; Kaleli sunumunun tedavi kısmı okunamadığı için konunun orada anlatılıp anlatılmadığı bilinmiyor. Ders kitabında bu soruların çoğu yalnız ishal sunumuna bakılarak “sunumda yok” diye etiketlenmişti; doğru etiket “okunamadı”dır.
+### Sınırlılıklar
+- **Okunamayan sunum:** Kaleli sunumunun (gastroenterit etkenleri) yalnız *Salmonella* biyokimyasal testlerine kadar olan kısmı okunabildi. Bakteri tabloları ve antibiyotik kararı standart bilgi ve çıkmış sorularla yazıldı; sunumun vurguladığı ek ayrıntılar eksik kalmış olabilir.
+- **Mantarlar:** Sunumlarda yalnız ad listesi olarak geçer; 1.5 standart bilgi ve literatürle yazıldı. Mantar gastroenteriti, bağışıklığı baskılanmış hasta dışında nadirdir.
+- **Bildirim listesi:** 2.3'teki liste, Bulaşıcı Hastalıkların Sürveyans ve Kontrol Esasları Yönetmeliği Ek-I'in 4/5/2019 ve 22/4/2020 değişiklikleriyle düzenlenmiş hâlidir. Liste yeniden değişebilir; bildirim yapılırken güncel mevzuata bakılmalıdır.
+- **Doz ve hızlar:** Sıvı hızları ve ilaç dozları DSÖ, Amerikan Pediatri Akademisi ve İngiltere ulusal (NICE) kılavuzlarına göre verildi; uygulamada güncel yerel kılavuz ve prospektüsle kontrol edilmelidir.
+- **Kanca:** Bölüm 3'ün başındaki 1971 kolera salgını sayıları (%3,6 ile %20-30) farklı kamplardan gelen gözlemsel verilerdir; randomize bir karşılaştırma değildir.
+- **Soru kümeleri:** Bu nota yalnız bulaş, klinik ipucu, tedavi, bildirim ve sıvı tedavisini ölçen kümeler eşlendi; kümelerin başlıklara atanması yazar yargısıdır.
+- Bu not bir çalışma materyalidir; tanı ve tedavide klinik karar yerine geçmez.

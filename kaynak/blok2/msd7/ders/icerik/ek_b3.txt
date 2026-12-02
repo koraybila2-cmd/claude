@@ -1,0 +1,156 @@
+# 3 | Akut ishal: hastaya adım adım yaklaşım | g3
+@KANCA 1971'de Bangladeş bağımsızlık savaşı sırasında Hindistan'daki mülteci kamplarında kolera patladı. Damar yolu sıvısı ve onu verecek sağlık çalışanı yetmiyordu. Bongaon'daki tedavi merkezinde Dilip Mahalanabis'in ekibi damar yolu sıvısını yalnız en ağır hastalara ayırdı; ötekilere paketlenmiş tuz ve glukozu suda eritip içirtti ve içirme işini hastaların yakınlarına öğretti. Merkeze yatan 3.700'ü aşkın hastada ölüm oranı %3,6'da kaldı; yalnız damar yolu sıvısına dayanan kamplarda ise %20-30'u buluyordu. Akut ishal tedavisinin özü o günden beri değişmedi: **önce kaybedileni yerine koy;** etkeni bulmak ve öldürmek, yalnız gereken hastada ikinci adımdır.
+@HEDEF Akut, persistan ve kronik ishali ayırıp akut ishalin enfeksiyöz nedenlerini sayabilmek ;; Dehidratasyonu klinik bulgulara göre derecelendirip uygun tedavi planını seçebilmek ;; Öykü, kuluçka süresi ve dışkı görünümüyle etkeni daraltabilmek ;; Hangi hastada tetkik ve hangi hastada antibiyotik gerektiğini gerekçesiyle söyleyebilmek ;; ORS'yi doğru hazırlatıp doğru miktarda içirebilmek; beslenme, çinko ve semptomatik ilaçları doğru kullanabilmek
+@KAVRAMLAR
+İshal | Günde 3 ya da daha çok sulu veya yumuşak dışkılama, ya da kişinin olağan alışkanlığına göre dışkı sayısında ve sulanmasında belirgin artış. Sık ama şekilli dışkı ve anne sütü alan bebeğin yumuşak dışkısı ishal değildir.
+Dizanteri | Kanlı ve mukuslu, az miktarda, sık dışkılama; genellikle ateş ve karın ağrısıyla. Kalın bağırsak iltihabını gösterir.
+Tenezm | Sık ve ağrılı dışkılama hissi; hasta tuvaletten sonra da boşalamadığını, rahatlayamadığını hisseder. Rektum iltihabının belirtisidir.
+Dehidratasyon | Vücudun su ve tuz kaybetmesi; derecesi, kaybedilen sıvının vücut ağırlığına oranıyla anlatılır.
+ORS (ağızdan sıvı tedavi çözeltisi) | Glukoz ve tuzların belirli oranda karıştırıldığı içecek. Glukoz sodyumu, sodyum da suyu bağırsaktan kana taşır.
+Ampirik tedavi | Etken henüz belli değilken, en olası etkenlere göre başlanan tedavi.
+Antimotilite ilacı | Bağırsak hareketlerini yavaşlatan ilaç (loperamid gibi).
+@/KAVRAMLAR
+### Yaklaşımın haritası
+Akut ishalli her hastada aynı dört soru aynı sırayla sorulur. Sıra önemlidir: ilk soru hayati olandır ve cevabı dakikalar içinde verilmelidir; etken sorusu bekleyebilir.
+@SEKIL akut_ishal_akis | Şekil 3.1 Akut ishalli hastaya yaklaşım: dört soru, dört karar.
+
+## 3.1 Tanım: hangi ishal “akut”tır?
+İshal süresine göre üçe ayrılır: **akut ishal en çok 14 gün sürer;** **14-30 gün sürene persistan (uzamış),** **30 günden uzun sürene kronik ishal** denir. Bu ayrım etkeni tahmin etmeyi sağlar: akut ishallerin çok büyük kısmı enfeksiyondur ve kendiliğinden geçer; persistan ishalde parazitler (*Giardia*, *Cryptosporidium*, *Cyclospora*) ve bağışıklık baskısı akla gelir; kronik ishalde ise enfeksiyon dışı nedenler (çölyak, inflamatuvar bağırsak hastalığı, emilim bozuklukları) ağırlık kazanır.
+==**Tenezm,** sık ve ağrılı dışkılama hissidir; hasta tuvaletten sonra boşalamadığını, rahatlayamadığını hisseder.== Rektumun iltihabını gösterir ve dizanteriye (*Shigella*, amip) eşlik eder.
+Süre aynı zamanda bazı etkenleri dışlar. ==***Mycobacterium tuberculosis*** **akut enfeksiyöz ishal etkeni değildir;** bağırsak tüberkülozu haftalar ve aylar süren kronik ishal yapar.== ==Tersine, ***B. cereus*** **besin zehirlenmesi uzamış ishal yapmaz:** saatler içinde başlar ve bir günde geçer.==
+
+## 3.2 İlk soru: hasta ne kadar kurudu?
+Akut ishalde ölümün nedeni mikrop değil, **dehidratasyondur.** Bu yüzden ilk iş, kaybın büyüklüğünü klinik bulgularla tahmin etmektir. Vücut önce damar içini korur: hücreler arası boşluktan damara sıvı çeker. İlk bulgular bu boşluğun boşalmasından gelir (kuru mukoza, azalmış turgor, çökük göz). Damar içi hacim düşünce kalp hızlanır, deri damarları daralır, böbrek suyu tutar; en son kan basıncı düşer ve bilinç bozulur. **Düşük kan basıncı geç ve kötü bir belirtidir.**
+| Bulgu | Hafif (%3-5) | Orta (%6-9) | Ağır (≥ %10)
+|% 22 24 26 28
+| Genel durum, bilinç | İyi, uyanık | Huzursuz, huysuz | **Letarjik ya da komada**
+| Susuzluk | Hafif | Belirgin, hevesle içer | Çok belirgin **ya da içemez**
+| Nabız | Normal | Hızlı | Çok hızlı, zayıf ya da alınamıyor
+| Kan basıncı | Normal | Normal, ayağa kalkınca düşer | **Normal ya da düşük**
+| Deri turgoru, göz | Normal | Turgor azalmış, gözler çökük | Deri kıvrımı çok yavaş düzelir, gözler belirgin çökük
+| Gözyaşı, ağız | Var, nemli | Azalmış, kuru | Yok, çok kuru
+| Kapiller dolum | 2 saniyeden kısa | 2-3 saniye | 3 saniyeden uzun
+| Ekstremiteler | Sıcak | Serin | **Soğuk, alacalı (*cutis marmorata*)**
+| İdrar | Normal ya da hafif azalmış | Azalmış, koyu | **Saatte 0,5-1 ml/kg'ın altında,** anüri
+|= Dehidratasyonun klinik derecelendirilmesi. Bebeklerde yüzdeler daha yüksek tutulur (hafif ~%5, orta ~%10, ağır ~%15).
+?? ==**Ağır dehidratasyon kalıbı:** kan basıncı düşük ya da normal, deri soğuk ve alacalı, hasta letarjik ya da komada, idrar saatte 0,5-1 ml/kg'ın altında → **%10 ve üzeri, ağır dehidratasyon;** damar yolu gerekir.==
+@DIKKAT Dereceyi belirleyen ve belirlemeyen bulgular | **Dışkının kıvamı** dehidratasyon derecesini belirlemede kullanılmaz: ishalin tipini gösterir, kaybın miktarını göstermez ;; ==Dereceyi belirleyenler: susuzluk hissi, bilinç durumu, gözyaşı, deri turgoru, fontanel ve göz küreleri, nabız, kapiller dolum, postural (ortostatik) hipotansiyon, idrar miktarı==
+Derece, tedavi planını belirler. Dünya Sağlık Örgütü (DSÖ) bunları üç planla anlatır: **Plan A** (dehidratasyon yok): evde, her dışkıdan sonra ORS ve beslenmeye devam. **Plan B** (hafif-orta, DSÖ'nün diliyle “biraz dehidratasyon”): sağlık kuruluşunda gözlem altında 4-6 saatte ORS (3.5). **Plan C** (ağır): hemen damar yolu (Bölüm 4).
+==**Hazır toksinle besin zehirlenmesinde** (*S. aureus*, *B. cereus*) tablo ne kadar gürültülü olursa olsun tedavi aynı mantıktadır: **hastanın hemodinamik durumu belirlenerek sıvı açığı karşılanır.**== Antibiyotik, dışkı kültürü sonucunu beklemek ya da ampirik siprofloksasin ve seftriakson gereksizdir; ortada öldürülecek bakteri yoktur ve tablo 24 saatte geçer.
+
+## 3.3 İkinci soru: etken ne olabilir?
+Etkeni daraltmak için önce **iki ana tipi** ayırın. Ayrım, dışkıda lökosit olup olmadığına, ateşe ve dışkının görünümüne dayanır; çünkü lökosit ancak bağırsak duvarında iltihap varsa dışkıya geçer.
+| | İnflamatuvar olmayan (sulu, sekretuvar) | İnflamatuvar (invaziv ya da sitotoksik)
+|% 20 40 40
+| Mekanizma | Enterotoksin hücreye sıvı salgılatır ya da virüs emilimi bozar; duvar sağlamdır | Mikrop duvara girer ya da hücreyi öldüren toksin salgılar
+| Yer | İnce bağırsak: bol, sulu, seyrek dışkı | Kalın bağırsak: az miktarda, sık, kanlı-mukuslu dışkı; tenezm
+| Ateş | Yok ya da hafif | Sık ve yüksek
+| Dışkıda lökosit | Yok | Var (amipte eritrosit bol, lökosit görece az)
+| Etkenler | *V. cholerae*, ETEC, *S. aureus*, *B. cereus*, *C. perfringens*, virüsler, *Giardia*, *Cryptosporidium* | *Shigella*, EIEC, *Salmonella*, *Campylobacter*, *Yersinia*, EHEC, *C. difficile*, *E. histolytica*
+|= İshalin iki ana tipi.
+@KLINIK Sınavdaki kalıplar | ==İnflamatuvar ishal yapmayanlar: ***V. cholerae*, ETEC, *S. aureus*, *B. cereus*, *C. perfringens*,** ayrıca *Giardia* ve virüsler== ;; ==Dışkıda lökosit görülenler: ***Shigella*, EIEC, *Salmonella*, *Yersinia*, *C. difficile*, *Campylobacter*, EHEC, *E. histolytica***== ;; Ateş, karın ağrısı ve dışkıda bol lökosit → **invaziv (inflamatuvar) ishal** ;; ==ETEC lökosit yapmaz: enterotoksinlerinden **LT cAMP'yi, ST cGMP'yi** artırır; *Campylobacter*, *Shigella*, *Salmonella* ve *Yersinia* lökosit yapar== ;; ==***B. cereus*** **invaziv değildir;** enterotoksinle sekretuvar ishal yapar (kusma tipinin toksini hazırdır, ishal tipininki bağırsakta yapılır); dışkıda lökosit ve eritrosit tablosu yapmaz== ;; ==Kanlı ishalde ***Giardia*** **düşünülmez:** mukozaya tutunur ama invazyon yapmaz; yağlı, kötü kokulu, sulu ishal yapar==
+### Kuluçka süresi bir saattir
+Hasta “ne zaman, ne yedin?” sorusuna cevap verebiliyorsa, belirtilerin başlamasına kadar geçen süre etkenin türünü söyler. Mantık basittir: hazır toksin hiç beklemeden etki eder; bakterinin bağırsakta çoğalması ise zaman alır.
+| Kuluçka | Mantık | Düşünülecekler
+|% 18 40 42
+| ==**1-6 saat**== | ==Besinle hazır toksin yenmiştir== | ==*S. aureus*, *B. cereus* (kusma tipi); ayrıca kimyasal ve mantar zehirlenmeleri==
+| **8-16 saat** | Sporlar bağırsakta toksin üretir | *C. perfringens*, *B. cereus* (ishal tipi)
+| ==**16 saatten uzun**== | ==Bakteri bağırsakta çoğalır ya da duvara girer== | ==*Salmonella*, *Shigella*, *Campylobacter*, EHEC, ETEC, *Yersinia*, *Vibrio*, norovirüs (12-48 saat)==
+| **Bir haftadan uzun** | Parazit ya da sistemik enfeksiyon | *Giardia*, *Cyclospora*, *Cryptosporidium*; tifo (1-3 hafta)
+|= Kuluçka süresine göre etken.
+### Öykü ve dışkının dili
+Öyküde sorulacaklar etkenin kapısını açar: aynı yemeği yiyenlerde benzer belirti (ortak kaynak, salgın), seyahat (ETEC, *Shigella*, tifo, *Giardia*), son bir ayda antibiyotik ya da hastane yatışı (*C. difficile*), çiğ ya da az pişmiş et, tavuk, yumurta, süt, deniz ürünü, kuyu ya da dere suyu, havuz (*Cryptosporidium*), kreş, hayvan teması, bağışıklık baskısı, cinsel öykü.
+==Dışkının görünümü de bir dildir: **köpüklü, ekşi kokulu dışkı karbonhidrat emilim bozukluğunu** (örneğin gastroenterit sonrası laktaz eksikliği) gösterir; **pirinç suyu** görünümü kolera ve ETEC'i; yağlı, parlak, suda yüzen, çok kötü kokulu dışkı *Giardia*'yı; ahududu jölesi görünümü amipli dizanteriyi düşündürür.== **Aynı anda birçok kişide ishal ortak bir kaynağı** (su ya da besin) ve salgını gösterir.
+@KLINIK Kırmızı bayraklar: bu hasta “sıradan ishal” değildir | Kanlı dışkı, 38,5 °C ve üstünde ateş, şiddetli ya da yerleşmiş karın ağrısı (apandisit, invajinasyon) ;; Sepsis bulguları, bilinç değişikliği, ağır dehidratasyon, idrar çıkışının azalması (HÜS?) ;; 3 aydan küçük bebek, 70 yaş üstü, bağışıklığı baskılı hasta ;; 7 günü aşan ishal, son bir ayda antibiyotik ya da hastane yatışı ;; Aynı kaynaktan çok sayıda hasta (salgın; bildirim gerekir)
+
+## 3.4 Hangi hastada tetkik?
+Akut sulu ishallerin çoğu birkaç günde kendiliğinden geçer ve **tetkik gerektirmez;** dışkı kültürü sonucu geldiğinde hasta çoğu zaman iyileşmiştir. Tetkik, sonucu tedaviyi ya da halk sağlığı önlemini değiştirecek hastada istenir.
+| Tetkik | Ne zaman istenir?
+|% 28 72
+| Dışkıda lökosit ve eritrosit | İnflamatuvar ishalden şüphelenildiğinde; hızlı ve ucuz bir yönlendirici
+| Dışkı kültürü ya da çoklu PCR paneli | Kanlı ishal, ateş, ağır tablo ya da sepsis, bağışıklık baskısı, 7 günü aşan ishal, salgın incelemesi, besin çalışanı gibi riskli meslek
+| *C. difficile* toksini ya da toksin geni | Son 3 ayda antibiyotik kullanımı ya da hastanede başlayan ishal (24 saatte 3 ya da daha çok sulu dışkı)
+| ==Dışkıda parazit incelemesi== | ==7 günü aşan ishal, gelişmekte olan ülkelere seyahat sonrası ishal, bağışıklık yetmezliğinde (AIDS) uzayan ishal, kreş ve su kaynaklı salgın; dışkıda kan olup lökositin az olması (amip)==
+| Kan kültürü | 3 aydan küçük bebek, sepsis bulguları, enterik ateş (tifo) şüphesi, bağışıklık baskısı
+| Kan elektrolitleri, glukoz, BUN, kreatinin, kan gazı | Ağır dehidratasyon, damar yolu tedavisi, bilinç değişikliği; tam kan sayımı ve kreatinin HÜS şüphesinde
+|= Akut ishalde tetkik endikasyonları.
+==**Dışkıda parazit incelemesi** şu durumlarda istenir: **7 günü aşan ishal,** gelişmekte olan ülkelere **seyahat sonrası** ishal, **bağışıklık yetmezliğinde uzayan ishal** (AIDS'te *Cryptosporidium* gibi), **kreş ve su kaynaklı salgınlar.**== Akut sulu ishalin ilk günlerinde rutin parazit incelemesi gereksizdir, çünkü parazitler genellikle uzayan ishal yapar.
+
+## 3.5 ORS: şekerli tuzlu su neden işe yarar?
+Kolera toksini ve benzerleri bağırsak hücresinde sodyum emen başlıca kanalı susturur, klor salgılayan kanalı açar; ama **glukozla birlikte sodyum taşıyan kanalı (SGLT1) bozamaz.** Lümende glukoz varsa bu taşıyıcı, her glukozla birlikte iki sodyumu hücreye alır; su da sodyumun peşinden gelir. Bu yüzden ishal sürerken bile bağırsak, doğru bileşimli bir sıvıdan su emebilir. Bir benzetmeyle: toksin binanın ana kapılarını kilitlemiştir, ama glukoz servis kapısının anahtarıdır.
+Oran kritiktir: glukoz ve sodyum yaklaşık **1:1 molar** oranda olmalıdır. Şeker fazlaysa (meyve suyu, kola, şekerli çay) emilemeyen şeker lümende kalıp suyu çeker ve ishali artırır; tuz fazlaysa hipernatremi gelişir. ==**Evde tartıyla ORS hazırlamak bu yüzden doğru değildir:** oranlar kaçar; hazır paket kullanılır.== 2002'den beri DSÖ'nün önerdiği **düşük ozmolar ORS,** litrede 75 mmol sodyum, 75 mmol glukoz, 20 mmol potasyum, 65 mmol klor ve 10 mmol sitrat içerir (toplam 245 mOsm/L); eski formüle (311 mOsm/L) göre dışkı hacmini, kusmayı ve plansız damar yolu ihtiyacını azaltır.
+@BIL “Yüzyılın belki de en önemli tıbbi ilerlemesi” | Bağırsakta glukoz ile sodyumun birlikte emildiğinin ve bunun kolerada bile bozulmadığının anlaşılması, 1978'de *The Lancet* dergisinin başyazısında “bu yüzyılın belki de en önemli tıbbi ilerlemesi” diye nitelendi. Bir paket tuz ve şekerin değeri, damar yolu, steril sıvı ve eğitimli personel gerektirmemesindedir: tedaviyi hastanın yakını evde verebilir.
+### Hazırlama
+Eller yıkanır; **1 litre kaynamış ve soğumuş su** temiz bir kaba konur; **bir paket ORS** eklenip tamamen eriyene kadar karıştırılır; kap kapatılıp serin yerde saklanır; **24 saat sonra artan dökülür.** ==**ORS paketi suya eklendikten sonra kaynatılmaz:** kaynatma suyun bir kısmını buharlaştırır, karışımı yoğunlaştırır ve hipernatremi riski doğurur.== Su önce kaynatılır, soğutulur, sonra paket eklenir.
+### Kimlere verilir, kimlere verilmez?
+==ORS **bilinci açık ve ağızdan aldığını yutabilen herkese** verilir: **yenidoğan dahil her yaşa** (düşük doğum ağırlıklılar da), **etiyolojiden bağımsız olarak her ishale** (kolera, viral, bakteriyel), serum sodyumu **115-165 mEq/L** arasındaki hiponatremi ve hipernatremilere.== **Ateş kontrendikasyon değildir;** ateş sıvı gereksinimini artırır. Kusan çocuğa küçük ve sık yudumlarla verilir.
+**Verilmez (damar yolu gerekir):** şok ve ağır dehidratasyonun ilk evresi, bilinç bozukluğu ve yutma güçlüğü, ileus ve akut karın, dinmeyen şiddetli kusma, glukoz emilim bozukluğu (nadir).
+### Ne kadar verilir?
+Miktar, dehidratasyonun derecesine ve hastanın kilosuna göre hesaplanır; ishal sürdükçe her dışkıdan sonra kayıp kadar ORS ayrıca eklenir.
+| Durum | Miktar | Nasıl?
+|% 26 34 40
+| **Dehidratasyon yok** | Rehidratasyon gerekmez; yalnız kayıp kadar | Her sulu dışkıdan sonra: 2 yaş altı 50-100 ml, 2-10 yaş 100-200 ml, büyük çocuk ve erişkin istediği kadar
+| **Hafif dehidratasyon** | **50 ml/kg** | **4-6 saatte**, kaşıkla ya da yudum yudum
+| **Orta dehidratasyon** | **100 ml/kg** | **4-6 saatte**; DSÖ'nün güncel planında “biraz dehidratasyon” için 4 saatte 75 ml/kg
+| **Ağır dehidratasyon** | Önce damar yolu | Hasta içebilir olunca saatte 5 ml/kg ORS eklenir (4.3)
+|= ORS miktarları. Rehidratasyondan sonra idame evresine geçilir; kayıplar her dışkıdan sonra yerine konur.
+==**Rehidratasyon evresinde** var olan açık kapatılır: **hafif dehidratasyonda 50 ml/kg, orta dehidratasyonda 100 ml/kg ORS 4-6 saatte** içirilir.== **Dehidrate olmayan bebeğe rehidratasyon için ORS gerekmez,** çünkü kapatılacak bir açık yoktur; ishal sürdükçe kayıpları önlemek için verilir. Kusma varsa her 1-2 dakikada bir çay kaşığı (5 ml) verilir, kusarsa 10 dakika beklenip daha yavaş devam edilir; kusmaların çoğu sıvı alındıkça azalır. Ağızdan içemeyen orta dehidratasyonlu çocukta ORS **nazogastrik sondayla** verilebilir; damar yolu kadar etkilidir.
+@MIT
+ORS kaynatılırsa daha temiz ve güvenli olur. | Paket eklendikten sonra kaynatmak karışımı yoğunlaştırır; önce su kaynatılır ve soğutulur, sonra paket eklenir.
+Ateşli çocuğa ORS verilmez. | Ateş kontrendikasyon değildir; ateş sıvı gereksinimini artırır.
+Kola, meyve suyu ya da şekerli çay ORS yerine geçer. | Fazla şeker ozmotik olarak su çeker ve ishali artırır; sodyumları da yetersizdir.
+Yenidoğana ORS verilmez. | Yenidoğan ve düşük doğum ağırlıklı bebek dahil her yaşa verilebilir.
+@/MIT
+
+## 3.6 Beslenme, çinko ve probiyotik
+**Beslenme kesilmez.** Aç bırakılan bağırsakta mukozanın yenilenmesi için gereken besin eksik kalır ve iyileşme gecikir. Emzirme hiç kesilmeden sürdürülür; rehidratasyon biter bitmez (genellikle 4-6 saat içinde) yaşa uygun normal beslenmeye dönülür. Laktozsuz mama rutin olarak gerekmez; ağır ya da uzayan ishalde geçici laktoz intoleransı gelişirse düşünülür. Şekerli içecekler ve hazır meyve suları ozmotik etkileri nedeniyle önerilmez.
+**Çinko:** DSÖ ve UNICEF, ishalli çocuğa **6 aydan küçükse günde 10 mg, 6 ay ve üstündeyse günde 20 mg çinkoyu 10-14 gün** önerir. Çinko ishalin süresini ve şiddetini azaltır ve sonraki 2-3 ayda yeni ishal ataklarını önler; etki en çok çinko eksikliği ve beslenme bozukluğunun yaygın olduğu toplumlarda gösterilmiştir. İyi beslenen çocuklarda rutin kullanımı tartışmalıdır.
+**Probiyotikler:** *Lactobacillus rhamnosus* GG ve *Saccharomyces boulardii* bazı çalışmalarda viral ishali yaklaşık bir gün kısalttı. Ama 2018'de yayımlanan iki büyük çocuk çalışmasında, acil servise başvuran ishalli çocuklarda probiyotiğin yararı gösterilmedi. Sonuç: etkisi varsa da küçüktür, ishalin temel tedavisi değildir. Bağışıklığı ağır baskılanmış hastada ve santral kateteri olanlarda, kana geçme riski nedeniyle kullanılmaz.
+
+## 3.7 Üçüncü soru: antibiyotik gerekli mi?
+Akut ishallerin çoğu viral ya da kendiliğinden geçen bakteriyel ishaldir; **çoğunda antibiyotik gerekmez.** ==Gereksiz antibiyotik zarar verir: normal florayı bozup *C. difficile*'ye zemin hazırlar; dirençli bakterileri seçer; **tifo dışı *Salmonella*'da taşıyıcılığı uzatır;** EHEC'te Shiga toksini salınımını artırarak HÜS riskini yükseltebilir.== Antibiyotik, yararının zararından açıkça büyük olduğu hastalara saklanır.
+**Ampirik antibiyotik gerektiren durumlar** (hepsinde gerekçe, bakteriyeminin ya da komplikasyonun bu hastada tehlikeli olmasıdır):
+1. **Son bir ayda antibiyotik kullanmış** ya da kullanırken ishali başlamış hasta: *C. difficile* düşünülür.
+2. **Protez** taşıyan hasta (kalp kapağı, damar grefti, eklem protezi): bakteriyemi protezi enfekte edebilir.
+3. Yakın zamanda **yurt dışı seyahat** öyküsü olan ve **ateşi 38,5 °C'yi aşan** ya da **sepsis bulguları** gösteren hasta: enterik ateş düşünülür.
+4. **Bağışıklığı baskılanmış** hastada ağır ya da kanlı ishal; bakteriyel etken düşünülen **3 aydan küçük bebek.**
+5. Genel durumu bozuk, ateşli dizanteri (*Shigella* düşünülen) ve ağır tablo.
+6. 50 yaş üstünde damar hastalığı ya da anevrizma riski olan hastada *Salmonella*: damar duvarına yerleşip endovasküler enfeksiyon yapabilir.
+?? ==**Antibiyotik endikasyonu “APS-B”:** **A**ntibiyotik öyküsü (son 1 ay) · **P**rotez · **S**eyahat + yüksek ateş ya da sepsis · **B**ağışıklık baskısı.== Yaş tek başına endikasyon değildir (“35 yaş üstü” şıkkı yanlıştır).
+==**Antibiyotik verilmeyen ya da verilmeyebilen durumlar:** genel durumu iyi hastada hafif *Salmonella*, *Shigella* ve *C. jejuni* ishali (özellikle **tifo dışı *Salmonella***); **viral gastroenteritler;** **EHEC O157;** hazır toksinle besin zehirlenmesi; kanlı ishali olan hastanın **belirtisiz temaslıları** (yalnız enfeksiyon kontrol önlemleri uygulanır); rutin turist ishali profilaksisi.== ==**Salgında ilk izole edilen bakterilerin antibiyotik duyarlılığı, sonraki hastaların tedavisini yönlendirir.**== Bağırsak hareketini yavaşlatan ilaçlar inflamatuvar ishalde kontrendikedir (3.8).
+==**Tifo dışı *Salmonella*'da** antibiyotik, bakteriyeminin tehlikeli olacağı hastalara verilir: **aort anevrizması, protez (kalça protezi gibi), inflamatuvar bağırsak hastalığı, AIDS** ve diğer bağışıklık baskıları, orak hücre hastalığı, 3 aydan küçük ve 50 yaş üstü damar hastası.== **Kronik hepatit B enfeksiyonu tek başına antibiyotik gerektirmez.**
+==Sağlıklı erişkinde antibiyotiğin açıkça yararlı olduğu bir tablo, **ağır turist ishalidir;** en sık etkeni **enterotoksijenik *E. coli*** (ETEC) olduğundan, ETEC ishali bu soruların cevabıdır.== Tifo dışı *Salmonella* ve EHEC'te ise sağlıklı erişkinde antibiyotik önerilmez.
+| Durum | Ampirik seçim | Not
+|% 30 30 40
+| Erişkin, ateşli kanlı ishal | Siprofloksasin ya da azitromisin | Bölgesel direnç ve seyahat yerine göre seçilir
+| Güney ve Güneydoğu Asya seyahati sonrası | Azitromisin | Bu bölgelerde kinolon direnci yüksektir
+| Çocukta dizanteri | Azitromisin; ağırsa seftriakson | DSÖ kanlı ishalli çocukta *Shigella*'yı varsayarak antibiyotik önerir
+| 3 aydan küçük bebek, sepsis, enterik ateş şüphesi | Seftriakson | Kan ve dışkı kültürü alındıktan sonra
+| *C. difficile* şüphesi | Tetikleyen antibiyotiği kes; fidaksomisin ya da ağızdan vankomisin | Ağızdan metronidazol yalnız bu ilaçlara ulaşılamıyorsa
+| Etken belli olunca | Duyarlılığa göre daralt | EHEC çıkarsa antibiyotik kesilir
+|= Ampirik antibiyotik seçimi. Kültür sonucu gelince tedavi etkene göre düzenlenir.
+
+## 3.8 Semptomatik ilaçlar: ne zaman yardım eder, ne zaman zarar verir?
+**Loperamid** (opioid yapılı, barsak hareketini yavaşlatır) erişkinde ateşsiz, kansız sulu ishalde (örneğin turist ishali) dışkı sayısını azaltır. Ama **ateşli, kanlı ya da inflamatuvar ishalde ve *C. difficile* şüphesinde kontrendikedir:** invaziv mikrobun ve toksinin bağırsakta kalış süresini uzatır; toksik megakolon ve HÜS riskini artırabilir. Çocuklarda (18 yaş altı) akut ishalde kullanılmaz.
+**Rasekadotril** barsak hareketini etkilemeden salgıyı azaltır (enkefalinaz inhibitörü); çocuklarda da kullanılabilir. **Bizmut subsalisilat** erişkin turist ishalinde ılımlı yararlıdır; salisilat içerdiği için çocuklarda kullanılmaz, dili ve dışkıyı siyaha boyar.
+**Ondansetron:** kusan çocukta ağızdan tek doz, ORS'nin içilebilmesini kolaylaştırır ve damar yolu ve yatış ihtiyacını azaltır (6 aydan büyük çocuklarda çalışılmıştır). Metoklopramid ve diğer antiemetikler çocukta yan etkileri nedeniyle önerilmez.
+**Önerilmeyenler:** kaolin-pektin ve aktif kömür (dışkıyı şekillendirir ama kaybı azaltmaz), antikolinerjikler, çocukta loperamid, gereksiz antibiyotik.
+
+## 3.9 Dördüncü soru: yatış, izolasyon ve korunma
+**Yatış gerektiren durumlar:** şok ya da ağır dehidratasyon; ORS'yi içemeyen (inatçı kusma) ya da ORS'ye rağmen kötüleşen hasta; bilinç değişikliği ya da nöbet; cerrahi karın şüphesi (apandisit, invajinasyon); ağır elektrolit bozukluğu; HÜS bulguları; ateşli ya da ağır görünen 3 aydan küçük bebek; ağır malnütrisyon; ileri yaş ve ciddi eşlik eden hastalık; evde bakımı ve izlemi sağlanamayacak hasta.
+**Hastanede bulaşı önlemek:** standart önlemlere **temas önlemleri** eklenir (eldiven, önlük, mümkünse tek kişilik oda ve ayrı tuvalet); özellikle *C. difficile*, norovirüs, rotavirüs, bez kullanan ya da tuvaletini kontrol edemeyen hastada ve salgında. *C. difficile* sporları ve norovirüs alkollü el antiseptiğine dayanıklıdır: **eller sabun ve suyla yıkanır,** yüzeyler klorlu temizleyiciyle silinir.
+**İşten ve okuldan uzak durma:** ishalli besin çalışanı, sağlık çalışanı ve kreş çocuğu, ishal ve kusma geçtikten sonra **48 saat** daha işe ya da kreşe dönmez. *S.* Typhi, *Shigella* ve STEC gibi etkenlerde besin çalışanının işe dönmesi için yerel kurala göre dışkı kontrol kültürleri istenir. Besin yoluyla salgınlarda en sık suçlananlar norovirüs, hepatit A, *Shigella*, STEC, *S.* Typhi ve tifo dışı *Salmonella*'dır.
+@KLINIK Güvenli besin için DSÖ'nün beş anahtarı | **Temiz tut:** elleri, yüzeyleri, mutfak gereçlerini ;; **Çiğ ile pişmişi ayır:** çiğ et, tavuk ve deniz ürününü ayrı bıçak ve tahtada işle ;; **İyice pişir:** et, tavuk, yumurta ve deniz ürününü içi tam pişene kadar ;; **Güvenli sıcaklıkta sakla:** pişmiş yemeği oda ısısında 2 saatten fazla bekletme; 5 °C altında ya da 60 °C üstünde tut ;; **Güvenli su ve hammadde kullan:** gerekirse suyu kaynat, meyve ve sebzeyi yıka; seyahatte kural: “pişir, kaynat, soy ya da unut”
+**Aşılar:** rotavirüs (ağızdan, bebeklikte), tifo (enjeksiyonla ya da ağızdan; endemik bölgeye seyahatte), kolera (ağızdan; salgın ve seyahatte), hepatit A. Emzirme, güvenli su, sanitasyon ve el yıkama ise aşıların yapamadığını yapar: bütün dışkı-ağız etkenlerine birden karşı korur.
+@OZET
+- Akut ishal en çok 14 gün, persistan 14-30 gün, kronik 30 günden uzun sürer. Tenezm: sık, ağrılı dışkılama hissi; tuvaletten sonra boşalamama. Tüberküloz akut ishal yapmaz; *B. cereus* ishali uzamaz.
+- İlk soru dehidratasyondur: **ağır (%10 ve üzeri) = düşük ya da normal kan basıncı, soğuk alacalı deri, letarji-koma, idrar saatte 0,5-1 ml/kg'ın altı.** Dışkı kıvamı dereceyi belirlemez.
+- Hazır toksinli besin zehirlenmesinde tedavi: hemodinamik durum belirlenerek sıvı açığının karşılanması; antibiyotik yok.
+- **İnflamatuvar olmayan:** *V. cholerae*, ETEC, *S. aureus*, *B. cereus*, *C. perfringens*, virüsler, *Giardia*. **İnflamatuvar:** *Shigella*, EIEC, *Salmonella*, *Campylobacter*, *Yersinia*, EHEC, *C. difficile*, *E. histolytica*.
+- Kuluçka: 1-6 saat hazır toksin; 8-16 saat *C. perfringens*, *B. cereus* ishal tipi; 16 saatten uzun invaziv ya da bağırsakta çoğalan bakteri. Köpüklü dışkı karbonhidrat emilim bozukluğu; pirinç suyu kolera; aynı anda çok kişi ortak kaynak.
+- Parazit incelemesi: 7 günü aşan ishal, seyahat, AIDS'te uzayan ishal, kreş ve su salgını.
+- **ORS:** 1 L kaynamış-soğumuş su + 1 paket, sonra kaynatılmaz, 24 saatte artan dökülür; evde tartıyla hazırlanmaz. Bilinci açık herkese, yenidoğana da, her ishale, Na 115-165 mEq/L'de; ateş kontrendikasyon değildir. Hafif 50 ml/kg, orta 100 ml/kg 4-6 saatte; dehidrate olmayana rehidratasyon için gerekmez.
+- Beslenme kesilmez; çinko 6 ay altı 10 mg, üstü 20 mg/gün, 10-14 gün. Probiyotiğin etkisi küçüktür.
+- **Antibiyotik (APS-B):** son 1 ayda antibiyotik, protez, seyahat + 38,5 °C ya da sepsis, bağışıklık baskısı. Verilmez: hafif *Salmonella*, viral, EHEC, belirtisiz temaslı. Salgında ilk izolatın duyarlılığı yol gösterir. Tifo dışı *Salmonella*'da anevrizma, protez, İBH ve AIDS antibiyotik gerektirir; kronik hepatit B gerektirmez.
+- Loperamid ateşli, kanlı ve inflamatuvar ishalde ve çocukta verilmez; kusan çocukta tek doz ondansetron. Besin çalışanı belirtiler geçtikten 48 saat sonra işe döner.
+@/OZET

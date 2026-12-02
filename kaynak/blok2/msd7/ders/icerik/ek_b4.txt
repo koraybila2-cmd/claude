@@ -1,0 +1,122 @@
+# 4 | Damar yolu sıvısı: ne, ne kadar, ne hızla? | g4
+@KANCA Bir şişe serum fizyolojik ile bir şişe %5 dekstroz rafta yan yana durur; ikisi de berrak ve zararsız görünür. Ama ağır dehidratasyonlu bir bebeğe hızla verildiklerinde biri dolaşımı kurtarır, öteki beyni şişirebilir. Damar yolu tedavisinin üç sorusu vardır: **hangi sıvı, ne kadar, ne hızla?** Bu bölüm üçüne de cevabın nedenini anlatıyor.
+@HEDEF Damar yolu tedavisinin endikasyonlarını ve ORS'ye göre yerini söyleyebilmek ;; Sıvıları içeriklerine göre ayırıp bolus, açık ve idame için doğru sıvıyı seçebilmek ;; DSÖ Plan C'yi ve bolus-açık-idame hesabını yapabilmek ;; Serum sodyumuna göre hızı ayarlayıp potasyum, glukoz ve bikarbonatı doğru kullanabilmek ;; Tedavinin başarısını ve komplikasyonlarını izleyebilmek
+@KAVRAMLAR
+Kristaloid | Su ve elektrolit (gerekirse glukoz) içeren berrak damar yolu sıvısı: serum fizyolojik, Ringer laktat, dekstrozlu sıvılar. Dehidratasyonun tedavisi kristaloidlerle yapılır.
+Kolloid | Büyük molekül (albümin, nişasta) içeren sıvı. İshale bağlı dehidratasyonda yeri yoktur.
+Tonisite | Bir sıvının hücre hacmine etkisi. İzotonik sıvı hücreyi şişirmez ve büzmez; hipotonik sıvı suyu hücreye sokar (beyin ödemi riski); hipertonik sıvı hücreden su çeker.
+İzotonik sıvı | Sodyumu plazmaya yakın sıvı (%0,9 NaCl, Ringer laktat). Hücreye girmez; damar içinde ve hücreler arasında kalır, dolaşımı doldurur.
+Dengeli kristaloid | Klor oranı plazmaya yakın, tampon (laktat, asetat) içeren izotonik sıvı (Ringer laktat, Plasma-Lyte). Büyük hacimde verildiğinde asidoz yapmaz.
+Bolus | Kısa sürede (dakikalar) verilen belirli miktarda sıvı; dolaşımı hızla düzeltmek için.
+Açık (defisit) | Kaybedilmiş sıvı miktarı: vücut ağırlığı × dehidratasyon yüzdesi (1 kg = yaklaşık 1 litre).
+İdame | Vücudun günlük olağan su ve elektrolit gereksinimi (idrar, ter, solunum kayıpları).
+mEq (miliekivalan) | Elektrolit miktarını elektrik yüküne göre anlatan birim; sodyum, potasyum ve klor gibi tek değerlikli iyonlarda mmol ile aynıdır.
+@/KAVRAMLAR
+
+## 4.1 Ne zaman damar yolu?
+Ağızdan tedavi mümkünse her zaman ilk tercihtir: daha ucuzdur, daha güvenlidir, ağrısızdır ve aile tarafından evde sürdürülebilir. Hafif ve orta dehidratasyonda ORS, damar yolu kadar etkilidir. Damar yolu, ağız yolunun **yetmediği ya da kullanılamadığı** durumlara saklanır.
+| Durum | Neden damar yolu?
+|% 38 62
+| Şok ya da ağır dehidratasyon (≥ %10) | Kayıp, bağırsağın emebileceğinden hızlı kapatılmalıdır; dolaşım dakikalar içinde düzelmelidir
+| Bilinç bozukluğu, yutma güçlüğü | Ağızdan verilen sıvı solunum yoluna kaçabilir
+| Dinmeyen kusma; ORS'ye ve nazogastrik denemeye rağmen kötüleşme | Sıvı bağırsağa ulaşmıyor ya da kayıp alımı aşıyor
+| İleus, akut karın şüphesi | Bağırsak sıvıyı taşıyamaz ve ememez
+| Ağır elektrolit bozukluğu (sodyum 115-165 mEq/L dışında, belirtili hipokalemi), ağır asidoz | Değerlerin ölçülerek ve denetimli düzeltilmesi gerekir
+| Çok yüksek dışkı hacmi (ağır kolera) | ORS kaybı yetişemez; damar yolu ORS ile birlikte sürer
+|= Damar yolu tedavisinin endikasyonları.
+@AKILDA Damar yolu ile ORS rakip değildir | Ağır dehidratasyonda damar yolu dolaşımı kurtarır; hasta içebilir hâle gelir gelmez **ORS eklenir** ve damar yolu azaltılarak kesilir. Orta dehidratasyonda içemeyen çocukta önce **nazogastrik sondayla ORS** denenir; damar yolu kadar etkilidir ve daha az komplikasyonludur.
+
+## 4.2 Hangi sıvı?
+Damar yoluna verilen sıvının vücutta nereye gideceğini **sodyumu** belirler. Su hücre zarlarından serbestçe geçer, sodyum ise hücre dışında kalır. Sodyumu plazmaya yakın (izotonik) bir sıvı hücre dışında kalır ve yaklaşık dörtte biri damar içinde kalarak dolaşımı doldurur. Sodyumsuz bir sıvı ise (%5 dekstroz) glukoz yakıldıktan sonra **serbest su** gibi davranır: vücut suyunun her bölmesine dağılır, damar içinde ancak çok azı kalır ve hücreleri, beyin hücreleri dahil, şişirir. Bu yüzden **dolaşımı düzeltmek için yalnız izotonik sıvı kullanılır.**
+| Sıvı | Na⁺ | K⁺ | Cl⁻ | Tampon | mOsm/L | Ne için?
+|% 23 8 7 8 14 10 30
+| **%0,9 NaCl** (serum fizyolojik) | 154 | 0 | 154 | – | 308 | Bolus ve açık; büyük hacimde klor yükü → hiperkloremik asidoz
+| **Ringer laktat** | 130 | 4 | 109 | Laktat 28 | 273 | Bolus ve açık; DSÖ Plan C'nin sıvısı; dengeli
+| **Plasma-Lyte** (dengeli) | 140 | 5 | 98 | Asetat 27, glukonat 23 | 294 | Bolus ve açık; büyük hacimde tercih edilebilir
+| **%5 dekstroz** | 0 | 0 | 0 | – | 278 | Tek başına dehidratasyonda **kullanılmaz;** bolus olarak asla
+| **%0,9 NaCl + %5 dekstroz** | 154 | 0 | 154 | – | 586* | İzotonik idame (KCl eklenerek)
+| **%0,45 NaCl + %5 dekstroz** | 77 | 0 | 77 | – | 432* | Hipernatremide yavaş düzeltme; bazı idame protokolleri
+| **%3 NaCl** | 513 | 0 | 513 | – | 1026 | Yalnız nöbet gibi belirti veren ağır hiponatremide
+|= Damar yolu sıvılarının bileşimi (mEq/L). * Glukoz kısa sürede yakıldığı için bu sıvıların vücuttaki etkisi, glukozsuz karşılıklarınınkine (izotonik ya da yarı izotonik) eşittir.
+Seçimin mantığı şöyle özetlenebilir:
+- **Bolus ve açık için izotonik sıvı:** serum fizyolojik ya da Ringer laktat. Erişkinde ve büyük hacim gerektiğinde dengeli kristaloid (Ringer laktat) tercih edilir; çok miktarda serum fizyolojik, klor yükü nedeniyle asidozu ağırlaştırabilir. Ringer laktattaki laktat karaciğerde bikarbonata dönüşerek asidozun düzelmesine katkı yapar.
+- **İdame için de izotonik sıvı:** Amerikan Pediatri Akademisi'nin 2018 kılavuzu, 28 gün-18 yaş arasındaki çocuklarda idame sıvısının **izotonik** olmasını (uygun potasyum ve dekstrozla) önerir. Eskiden kullanılan hipotonik idame sıvıları (%0,2-0,45 NaCl), hasta çocukta ADH'nin artmasıyla birlikte **hastanede gelişen hiponatremiye** ve beyin ödemine yol açabildiği için terk edildi.
+- **Dekstroz idame sıvısındadır, bolusta değil:** glukoz açlıkta hipoglisemiyi ve ketozu önler; ama bolusta glukozlu sıvı verilmez, çünkü yükselen kan şekeri idrarla su kaybettirir (ozmotik diürez).
+- **Kolloid** (albümin, nişasta) ishale bağlı dehidratasyonda kullanılmaz.
+
+## 4.3 Ne kadar, ne hızla?
+İki yaklaşım vardır ve ikisi de aynı fizyolojiye dayanır: **önce dolaşımı hızla doldur, sonra kalan açığı ve günlük ihtiyacı daha yavaş ver.**
+### DSÖ Plan C: ağır dehidratasyonda (her yaşta)
+DSÖ'nün planı, kaynakları kısıtlı ortamlarda da uygulanabilen, sıvının **toplam 100 ml/kg Ringer laktat** (yoksa serum fizyolojik) olarak verildiği bir şemadır. Süre yaşa göre değişir, çünkü küçük bebeğin kalbi ve böbreği hızlı yüklenmeye daha az dayanıklıdır.
+@SEKIL plan_c | Şekil 4.1 DSÖ Plan C: ağır dehidratasyonda toplam 100 ml/kg Ringer laktat.
+| Yaş | İlk 30 ml/kg | Sonraki 70 ml/kg | Yeniden değerlendirme
+|% 22 22 22 34
+| **12 aydan küçük** | 1 saatte | 5 saatte | 6. saatte
+| **12 ay ve üstü** (erişkin dahil) | 30 dakikada | 2,5 saatte | 3. saatte
+|= DSÖ Plan C. İlk 30 ml/kg'dan sonra radyal nabız hâlâ zayıf ya da alınamıyorsa bu miktar bir kez daha verilir.
+Hasta her 15-30 dakikada değerlendirilir; dolaşım düzelmiyorsa damla hızı artırılır. Hasta içebilir hâle gelince (bebekte genellikle 3-4, çocukta 1-2 saat sonra) **saatte yaklaşık 5 ml/kg ORS** başlanır. Süre sonunda hasta yeniden derecelendirilir ve duruma göre Plan A, B ya da C ile devam edilir. **Damar yolu 30 dakika içinde açılamıyorsa** sıvı nazogastrik sondayla ORS olarak verilir: **saatte 20 ml/kg, 6 saat** (toplam 120 ml/kg).
+### Hastane pratiği: bolus, açık ve idame
+Pediatri servislerinde aynı mantık dört adıma bölünür:
+1. **Bolus (canlandırma):** izotonik sıvı (serum fizyolojik ya da Ringer laktat) **20 ml/kg, 20-30 dakikada;** şokta daha hızlı (5-10 dakikada). Her bolustan sonra nabız, kapiller dolum, bilinç ve kan basıncı yeniden değerlendirilir; gerekirse tekrarlanır. 40-60 ml/kg'a rağmen şok sürüyorsa başka bir neden (sepsis, kanama, kalp yetmezliği) düşünülür ve yoğun bakım istenir.
+2. **Açığın kalanı:** açık (ml) = **ağırlık (kg) × dehidratasyon yüzdesi × 10.** Verilen bolus bundan düşülür. Kalan açık, izonatremik ve hiponatremik dehidratasyonda **24 saatte** (klasik olarak yarısı ilk 8 saatte, yarısı sonraki 16 saatte), **hipernatremik dehidratasyonda 48 saatte** verilir.
+3. **İdame sıvısı eklenir.** Günlük gereksinim kiloyla doğrusal artmaz; kilo başına gereksinim vücut büyüdükçe azalır, çünkü metabolik hız ağırlıktan daha yavaş artar. Bunu özetleyen **Holliday-Segar kuralı:** ilk 10 kg için günde kg başına 100 ml, sonraki 10 kg için 50 ml, 20 kg'ın üstündeki her kg için 20 ml. Saatlik karşılığı **“4-2-1” kuralıdır:** ilk 10 kg için kg başına saatte 4 ml, sonraki 10 kg için 2 ml, kalan her kg için 1 ml.
+4. **Devam eden kayıplar** (ishal, kusma) ölçülerek ya da tahminle ayrıca eklenir; mümkünse ORS ile karşılanır.
+@AKILDA Çalışılmış örnek: 15 kg, %10 dehidratasyon, sodyum normal | **Açık:** 15 × 10 × 10 = **1500 ml.** **Bolus:** 20 ml/kg × 15 = **300 ml** (30 dakikada). **Kalan açık:** 1500 − 300 = **1200 ml.** **İdame:** (10 × 100) + (5 × 50) = **1250 ml/gün.** **İlk 8 saat:** açığın yarısı 600 ml + idamenin 8 saatlik payı ~415 ml = ~1015 ml, yani **saatte ~127 ml.** **Sonraki 16 saat:** 600 ml + ~835 ml = ~1435 ml, yani **saatte ~90 ml.** Hasta hipernatremik olsaydı aynı kalan açık 48 saate yayılırdı.
+@BIL İlk damar yolu sıvısı da koleraya verildi | 1831'de genç hekim William O'Shaughnessy, kolera hastalarının kanında su ve tuzun azaldığını gösterip bunların damara geri verilmesini önerdi. 1832'de İskoç hekim Thomas Latta bunu ilk kez uyguladı: ölmek üzere olan yaşlı bir kadın, damarına verilen birkaç litre tuzlu suyla gözle görülür biçimde canlandı. Ama ishal sürdüğü hâlde sıvı tekrarlanmayınca hasta birkaç saat sonra kaybedildi. Ders bugün de geçerlidir: **sıvı, kayıp sürdükçe verilmeye devam eder;** devam eden kayıplar hesaba ayrıca eklenir.
+### Erişkinde
+Erişkinde de ilke aynıdır. İngiltere'nin ulusal kılavuzu (NICE), hacim açığı olan hastada **500 ml kristaloidin** (sodyumu 130-154 mmol/L) **15 dakikadan kısa sürede** verilmesini, ardından yeniden değerlendirilmesini ve gerekirse **toplam 2000 ml'ye kadar** tekrarlanmasını önerir. Ağır kolera gibi büyük kayıplarda DSÖ Plan C erişkine de uygulanır. Günlük idame ihtiyacı yaklaşık **25-30 ml/kg su,** kg başına yaklaşık 1 mmol sodyum, potasyum ve klor ile günde 50-100 g glukozdur. Kalp ya da böbrek yetmezliği olan ve yaşlı hastada boluslar küçültülür (örneğin 250 ml) ve her birinden sonra akciğer dinlenir.
+
+## 4.4 Sodyum, potasyum, glukoz ve bikarbonat
+Dehidratasyonda kaybedilen su ve sodyumun oranı her zaman aynı değildir; bu yüzden tedaviye başlarken **serum sodyumu ölçülür.** Sodyum bozukluğunun tehlikesi, düzeltmenin hızındadır: beyin hücreleri, kronik değişen sodyuma birkaç günde uyum sağlar; değeri hızla geri çevirmek bu uyumu bozar.
+| Tip | Serum Na⁺ | Kalan açık | Dikkat
+|% 18 16 22 44
+| **İzonatremik** (en sık) | 130-150 mEq/L | 24 saatte | Standart yaklaşım
+| **Hiponatremik** | 130 mEq/L'nin altı | 24 saatte | Sodyum **24 saatte 8-10 mEq/L'den fazla yükseltilmez** (osmotik demiyelinizasyon). Nöbet varsa %3 NaCl (çocukta 2 ml/kg, en çok 100 ml) 10-15 dakikada, gerekirse tekrar
+| **Hipernatremik** | 150 mEq/L'nin üstü | **48 saatte** | Sodyum **saatte 0,5 mEq/L, günde 10-12 mEq/L'den hızlı düşürülmez** (beyin ödemi, nöbet). Şokta önce izotonik bolus; sonra glukozlu %0,45-0,9 NaCl; sodyum 2-4 saatte bir ölçülür
+|= Serum sodyumuna göre damar yolu tedavisi.
+**Hipernatremide neden yavaş?** Sodyum günlerce yüksek kaldığında beyin hücreleri büzüşmemek için içlerinde ozmotik maddeler biriktirir. Plazma sodyumu hızla düşürülürse bu maddelerle dolu hücreler suyu hızla içine çeker ve beyin şişer. **Hiponatremide** ise tersi olur: beyin hücreleri bu maddeleri atmıştır; sodyumun hızla yükselmesi hücreleri büzüştürür ve sinir liflerinin kılıfı (miyelin) zarar görür.
+- **Potasyum:** ishalle bol potasyum kaybedilir, ama potasyum ancak **hasta idrar yaptıktan sonra** sıvıya eklenir (anürik hastada yükselip kalbi durdurabilir). Genellikle **20 mEq/L** eklenir; periferik damar yolundan **40 mEq/L'yi** ve çocukta **saatte 0,5 mEq/kg'ı** aşmaz (erişkinde periferik yoldan saatte en çok 10 mEq). Potasyum asla damara hızla (puşe) verilmez.
+- **Glukoz:** idame sıvısı %5 dekstroz içerir. Hipoglisemi (bilinç değişikliği, uzun açlık, malnütrisyon, küçük bebek) varsa çocukta **%10 dekstroz 2-5 ml/kg** verilir ve kan şekeri izlenir.
+- **Bikarbonat:** **rutin verilmez.** İshaldeki metabolik asidoz, dolaşım düzelince kendiliğinden düzelir: dokular yeniden oksijen alır, laktat yakılır, böbrek asidi atar; Ringer laktatın laktatı da bikarbonata dönüşür. Bikarbonat yalnız çok ağır ve inatçı asidozda, uzman kararıyla düşünülür.
+
+## 4.5 İzlem: tedavinin başarılı olduğu nasıl anlaşılır?
+Damar yolu tedavisi “sıvıyı tak ve unut” işi değildir. İlk saatlerde hasta sık değerlendirilir: nabız, solunum, kan basıncı, kapiller dolum, bilinç, **idrar çıkışı** (hedef: çocukta saatte en az 1 ml/kg, erişkinde 0,5 ml/kg), aldığı ve çıkardığı sıvı ile **tartı.** Ağır hastada serum sodyumu, potasyumu, glukozu, BUN, kreatinin ve kan gazı başlangıçta ve sonra 4-6 saatte bir (hipernatremide 2-4 saatte bir) ölçülür.
+**Başarı tek bir ölçütle değil, şu bulguların birlikte düzelmesiyle anlaşılır.** Her birinin bir nedeni vardır:
+- **Vital bulgular stabil:** dolaşım hacmi yerine gelmiştir.
+- **Fizyolojik oligüri kaybolmuş, idrar dansitesi düşmüştür:** böbrek perfüzyonu bozulunca böbrek suyu tutar (az ve koyu idrar); perfüzyon düzelince bu savunma gevşer, idrar artar ve seyrelir.
+- **Metabolik asidoz düzelmiştir:** doku perfüzyonu düzelince laktat üretimi azalır.
+- **BUN ve kreatinin normale dönmüştür:** dehidratasyonla yükselen (prerenal) değerler geriler.
+- **İshal sürse bile kilo alımı vardır:** alınan sıvı kaybı aşmıştır.
+?? ==**Damar yolu tedavisinde başarı = hepsi:** vital bulgular stabil, oligüri kaybolmuş ve idrar dansitesi düşmüş, asidoz düzelmiş, BUN ve kreatinin normal, ishale rağmen kilo alımı.==
+
+## 4.6 Komplikasyonlar ve ORS'ye geçiş
+Damar yolu tedavisinin komplikasyonlarının çoğu önlenebilir; çoğunun nedeni, sıvının türünün, miktarının ya da hızının hastaya uymamasıdır.
+| Komplikasyon | Nasıl olur? | Nasıl önlenir?
+|% 24 38 38
+| Sıvı yüklenmesi | Çok hızlı ya da çok fazla sıvı; özellikle kalp ve böbrek hastasında, ağır malnütrisyonda | Göz kapağında ödem, solunum hızında artış, akciğerde raller, karaciğer büyümesi izlenir; sıvı yavaşlatılır
+| Hiponatremi | Hipotonik sıvı + artmış ADH | İdame sıvısı izotonik seçilir; sodyum ölçülür
+| Beyin ödemi, nöbet | Hipernatreminin hızlı düzeltilmesi | Açık 48 saate yayılır; sodyum düşüşü sınırlanır
+| Osmotik demiyelinizasyon | Kronik hiponatreminin hızlı düzeltilmesi | Günlük artış 8-10 mEq/L ile sınırlanır
+| Hiperkloremik asidoz | Büyük hacim serum fizyolojik | Dengeli kristaloid (Ringer laktat)
+| Hipokalemi | Potasyum kaybının yerine konmaması | İdrar çıkınca potasyum eklenir; ORS'ye erken geçilir
+| Hipoglisemi | Uzun açlık, küçük bebek, malnütrisyon | İdame sıvısında dekstroz; erken beslenme
+| Flebit, damar dışına kaçış, kateter enfeksiyonu | Damar yolunun kendisi | Damar yolu her gün kontrol edilir; gerekmeyince çıkarılır
+|= Damar yolu tedavisinin komplikasyonları.
+**ORS'ye geçiş:** hasta içebilir hâle gelir gelmez ORS başlanır, beslenmeye dönülür ve damar yolu azaltılarak kesilir. Damar yolunu gereğinden uzun tutmak, yalnız komplikasyon riskini uzatır.
+@KLINIK Dikkatli olunacak hastalar | **Ağır malnütrisyonlu çocuk:** kalbi zayıftır, fazla sodyumu ve sıvıyı kaldıramaz. DSÖ, damar yolunu **yalnız şokta** önerir: glukozlu yarı izotonik sıvı (örneğin %5 dekstrozlu Ringer laktat) **15 ml/kg, 1 saatte;** nabız ve solunum 5-10 dakikada bir izlenir. Düzelme varsa aynı miktar bir saat daha verilir, sonra ağızdan ya da sondayla malnütrisyon için hazırlanmış ORS'ye (ReSoMal) geçilir; düzelme yoksa septik şok düşünülür ve kan verilir ;; **Kalp ya da böbrek yetmezliği, ileri yaş:** küçük boluslar, her bolustan sonra akciğer dinlenir ve oksijen satürasyonuna bakılır ;; **Hipernatremik bebek:** deri hamur gibi hissedilir ve dehidratasyon olduğundan hafif görünür; açık 48 saatte, sodyum sık ölçülerek kapatılır
+@MIT
+Şokta hızlı etki için %5 dekstroz verilir. | Sodyumsuz sıvı damar içinde kalmaz, hücreleri şişirir; bolus yalnız izotonik sıvıyla yapılır.
+Potasyum dehidratasyonun ilk dakikasından eklenmelidir. | Önce idrar çıkışı görülmelidir; anürik hastada potasyum ölümcül yükselebilir.
+Asidozu düzeltmek için bikarbonat şarttır. | Dolaşım düzelince asidoz kendiliğinden düzelir; bikarbonat rutin verilmez.
+Hipernatremide sodyumu hızla normale indirmek iyidir. | Hızlı düşüş beyin ödemi ve nöbet yapar; açık 48 saatte kapatılır.
+@/MIT
+@OZET
+- Damar yolu, ağız yolunun yetmediği ya da kullanılamadığı hastaya saklanır: şok, ağır dehidratasyon, bilinç bozukluğu, dinmeyen kusma, ileus, ağır elektrolit bozukluğu. Hasta içebilir olunca ORS'ye geçilir.
+- Dolaşımı düzeltmek için **yalnız izotonik sıvı** (serum fizyolojik, Ringer laktat); %5 dekstroz bolus olarak asla. İdame de izotonik ve dekstrozludur (AAP 2018).
+- **DSÖ Plan C:** 100 ml/kg Ringer laktat; 12 ay altı 30 ml/kg 1 saatte + 70 ml/kg 5 saatte; 12 ay ve üstü 30 ml/kg 30 dakikada + 70 ml/kg 2,5 saatte. Damar yolu yoksa nazogastrik ORS 20 ml/kg/saat, 6 saat.
+- **Hastane pratiği:** 20 ml/kg izotonik bolus → açık (kg × % × 10) eksi bolus 24 saatte (hipernatremide 48 saatte) → Holliday-Segar idame (100/50/20 ml/kg/gün; 4-2-1 ml/kg/saat) → devam eden kayıplar.
+- Erişkinde 500 ml kristaloid 15 dakikada, yeniden değerlendirme, 2 litreye kadar tekrar; idame 25-30 ml/kg/gün.
+- Hiponatremide Na 24 saatte 8-10 mEq/L'den, hipernatremide günde 10-12 mEq/L'den hızlı değiştirilmez. Potasyum idrar çıkınca, 20 mEq/L; bikarbonat rutin verilmez.
+- **Başarı:** vital bulgular stabil, oligüri kaybolmuş ve idrar dansitesi düşmüş, asidoz düzelmiş, BUN ve kreatinin normal, ishale rağmen kilo alımı.
+- Ağır malnütrisyonda damar yolu yalnız şokta, 15 ml/kg/saat; kalp ve böbrek hastasında küçük boluslar.
+@/OZET

@@ -1,0 +1,46 @@
+## 1
+Q: John Snow 1854'te kolera mikrobunu bilmeden salgını nasıl durdurdu? Bu, su ve besinle bulaşan hastalıklarda müdahalenin en etkili hedefi hakkında ne söyler?
+A: Ölümleri haritaya işleyip ortak su kaynağını (Broad Street pompası) buldu ve pompanın kolunu söktürdü. Su ve besinle bulaşan hastalıklarda zincirin en zayıf halkası **bulaşma yoludur;** suyu ve besini güvenli hâle getirmek etkeni tanımadan da salgını durdurur (1.1).
+Q: Aynı düğünde yemek yiyenlerden bir grup 2-3 saat içinde kusmayla, öbür grup 1-2 gün sonra ateşli ishalle başvuruyor. Mekanizmalar ve olası etkenler nedir; antibiyotik açısından fark var mı?
+A: Kısa kuluçka ve kusma: besinde **hazır toksin** (entoksikasyon; *S. aureus*, *B. cereus* emetik tip); tedavi sıvıdır, antibiyotik işe yaramaz. Uzun kuluçka ve ateş: bağırsakta çoğalan ya da invaziv bakteri (besin enfeksiyonu; *Salmonella*, *Campylobacter*); çoğu yine destek tedavisiyle geçer, antibiyotik yalnız seçilmiş hastaya verilir (1.3, 3.7).
+Q: Kanlı ishalin ardından anemi, trombositopeni ve böbrek yetmezliği gelişen çocukta hangi etken düşünülür? Neden antibiyotik ve ishal kesici verilmez?
+A: EHEC (O157:H7, Shiga toksini) ve hemolitik üremik sendrom. Antibiyotik bakteriyi parçalayıp toksin salınımını artırabilir; ishal kesici toksinin bağırsakta kalış süresini uzatır. İkisi de HÜS riskini artırabilir (1.2).
+Q: *E. histolytica* kistini yutanların çoğu neden hastalanmaz? İnvaziv amibiyazda neden metronidazolden sonra ikinci bir ilaç verilir?
+A: Enfeksiyonun çoğu belirtisizdir; ama belirtisiz taşıyıcı dışkısıyla kist çıkararak hastalığı bulaştırır. Metronidazol dokudaki trofozoiti öldürür, bağırsak lümenindeki kistlere yetersiz kalır; bu yüzden ardından paromomisin gibi bir lümen ilacı verilir (1.6).
+Q: Pirantel pamoat hangi solucanlarda etkili, hangilerinde etkisizdir? *Strongyloides*'te neden ivermektin seçilir?
+A: Nikotinik agonisttir, solucanda spastik felç yapar; *Ascaris*, *Enterobius* ve kancalı kurtta etkili, *Strongyloides* ve *Trichuris*'te etkisizdir. *Strongyloides* otoenfeksiyonla yıllarca sürer ve bağışıklığı baskılanan hastada hiperenfeksiyon yapar; ivermektin en yüksek kür oranını sağlar (1.7, 1.8).
+Q: Megaloblastik anemi yapan helmint hangisidir, nasıl bulaşır ve nasıl tedavi edilir?
+A: *Diphyllobothrium latum;* iyi pişmemiş tatlı su balığıyla bulaşır ve B<sub>12</sub> vitaminini bağırsakta tüketir. Tedavi prazikuantel (ya da niklozamid) ve gerekirse B<sub>12</sub> desteğidir (1.8).
+## 2
+Q: Bildirim ile ihbar arasındaki fark nedir?
+A: Bildirim, hekimin ve sağlık kuruluşunun bildirimi zorunlu hastalığı yönetmelikte belirtilen yol ve sürede sağlık otoritesine iletmesidir. İhbar, Umumi Hıfzıssıhha Kanunu'na göre hekim bulunmayan yerlerde aile reisi, okul ya da otel yöneticisi, muhtar gibi kişilerin de şüpheli durumu haber vermesidir (2.1).
+Q: Sınavın sorduğu eski sistemde bildirimi zorunlu, sindirim sistemine yerleşen protozoon enfeksiyonları hangi gruptaydı? Bu grup neyi anlatıyordu?
+A: **Grup D:** etkeni laboratuvarda saptanınca bildirilen hastalıklar. Gastroenterit etkenleri: *Campylobacter*, *Cryptosporidium*, *E. histolytica*, EHEC, *Giardia*, *Listeria*, tifo dışı *Salmonella*, *Shigella* (2.2).
+Q: Bugünkü listede ayrı adla bulunmayan bir etkenle (örneğin *C. perfringens*) gelen besin zehirlenmesi nasıl bildirilir?
+A: “Akut barsak enfeksiyonu” başlığıyla. Vaka tanımı: son 14 günde, günde 3 ya da daha fazla yumuşak, sulu ya da kanlı dışkı ile birlikte bulantı, kusma, ateş, karın ağrısı, tenezm ya da (çocuk ve yaşlıda) dehidratasyondan en az biri (2.3).
+Q: Su kaynaklı bir salgında şu müdahaleleri enfeksiyon zincirinin halkalarına göre sınıflayın: filyasyon, suyun klorlanması, karantina, hastanın ayrılması, kemoprofilaksi, sağlık eğitimi.
+A: **Kaynağa yönelik:** filyasyon, ayırma (izolasyon), tedavi, sağlık eğitimi. **Bulaşma yoluna yönelik:** suyun dezenfeksiyonu, gıda sanitasyonu. **Sağlam kişiye yönelik:** karantina, aşı, kemoprofilaksi (2.4).
+Q: Ayırma (izolasyon) ile karantina arasındaki fark nedir?
+A: Ayırma hastayı hedefler ve kaynağa yönelik bir müdahaledir. Karantina hastalanmamış temaslıyı hedefler, sağlam kişiye yönelik bir müdahaledir ve hastalığın en uzun kuluçka süresi boyunca sürer (2.4).
+## 3
+Q: Dehidratasyonun derecesine karar verirken neden dışkı kıvamı kullanılmaz? Ağır dehidratasyonun bulgu kalıbı nedir?
+A: Kıvam, vücuttaki açığı değil dışkının su içeriğini gösterir; derece hastanın kendisindeki bulgularla belirlenir. Ağır (%10 ve üzeri): düşük ya da normal kan basıncı, soğuk ve alacalı deri, letarji ya da koma, idrar saatte 0,5-1 ml/kg'ın altında (3.2).
+Q: ORS kolera gibi sekretuvar ishalde bile neden işe yarar? Kola ya da meyve suyu neden ORS yerine geçmez?
+A: Bağırsaktaki glukoz-sodyum taşıyıcısı (SGLT1) toksinden etkilenmez; glukoz ve sodyumu birlikte taşır, su da sodyumun peşinden emilir. Şekeri fazla, sodyumu az içeceklerde emilemeyen şeker lümende kalıp suyu çeker ve ishali artırır (3.5).
+Q: Orta dehidratasyonlu 10 kg'lık çocuğa ne kadar ORS, ne sürede verilir? Paket nasıl hazırlanır?
+A: 100 ml/kg = 1000 ml, 4-6 saatte (DSÖ'nün güncel Plan B'sinde 4 saatte 75 ml/kg). 1 litre kaynamış ve soğumuş suya 1 paket eklenir; paket eklendikten sonra kaynatılmaz; 24 saatte artan dökülür (3.5).
+Q: Hangi akut ishalli hastaya ampirik antibiyotik verilir? Sağlıklı erişkinde hafif tifo dışı *Salmonella* ishalinde neden verilmez?
+A: Son bir ayda antibiyotik öyküsü (*C. difficile*), protez, seyahat sonrası yüksek ateş ya da sepsis, bağışıklık baskısı (“APS-B”); ayrıca ateşli dizanteri ve ağır tablo. Tifo dışı *Salmonella*'da antibiyotik hastalığı kısaltmaz, taşıyıcılığı uzatır; yalnız anevrizma, protez, İBH ve AIDS gibi risk gruplarında verilir (3.7).
+Q: İshalli bir besin çalışanı ne zaman işine dönebilir? Neden?
+A: İshal ve kusma geçtikten 48 saat sonra. Bulaştırıcılık belirtiler geçtikten sonra da kısa bir süre sürer; *S.* Typhi, *Shigella* ve STEC gibi etkenlerde yerel kurala göre dışkı kontrolü de istenebilir (3.9).
+## 4
+Q: Şoktaki bir bebeğe neden %5 dekstroz değil serum fizyolojik ya da Ringer laktat verilir?
+A: Dekstrozun glukozu yakıldıktan sonra geriye serbest su kalır; vücut suyunun her bölmesine dağılır, damar içinde çok azı kalır ve hücreleri (beyin dahil) şişirir. İzotonik sıvı hücre dışında kalır ve dolaşımı doldurur (4.2).
+Q: Ağır dehidratasyonlu, 8 aylık, 8 kg'lık bebeğe DSÖ Plan C'ye göre ne kadar sıvı, ne hızla verilir?
+A: Toplam 100 ml/kg = 800 ml Ringer laktat: ilk 30 ml/kg (240 ml) 1 saatte, sonraki 70 ml/kg (560 ml) 5 saatte. Radyal nabız zayıf kalırsa ilk 30 ml/kg bir kez tekrarlanır; içebilince saatte ~5 ml/kg ORS eklenir; 6. saatte yeniden değerlendirilir (4.3).
+Q: 20 kg'lık bir çocuğun günlük idame sıvısını Holliday-Segar kuralıyla hesaplayın. Saatlik hız nedir?
+A: (10 × 100) + (10 × 50) = 1500 ml/gün; “4-2-1” kuralıyla (10 × 4) + (10 × 2) = 60 ml/saat (4.3).
+Q: Hipernatremik dehidratasyonda açık neden 48 saatte kapatılır? Potasyum ne zaman eklenir?
+A: Beyin hücreleri yüksek sodyuma uyum sağlamak için ozmotik madde biriktirmiştir; sodyum hızla düşerse su hücreye girer, beyin ödemi ve nöbet gelişir. Sodyum günde 10-12 mEq/L'den hızlı düşürülmez. Potasyum hasta idrar yaptıktan sonra, genellikle 20 mEq/L olarak eklenir (4.4).
+Q: Damar yolu tedavisinin başarılı olduğunu hangi bulgular gösterir?
+A: Vital bulgular stabil; fizyolojik oligüri kaybolmuş ve idrar dansitesi düşmüş; metabolik asidoz düzelmiş; BUN ve kreatinin normale dönmüş; ishal sürse bile kilo alımı var (4.5).

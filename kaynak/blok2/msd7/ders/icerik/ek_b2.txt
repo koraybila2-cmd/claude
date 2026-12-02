@@ -1,0 +1,83 @@
+# 2 | Bildirim: hangi gastroenterit devlete haber verilir? | g2
+@KANCA Bir aile hekimi aynı hafta içinde aynı mahalleden üç kanlı ishalli çocuk görür; mahallenin öbür ucundaki hastane de iki yaşlı hasta yatırır. Her olgu kendi başına sıradan bir ishaldir. Ama beşi de aynı çeşmeden su içiyorsa ortada bir salgın vardır ve bunu ancak olguları **tek bir yerde toplayan** biri fark edebilir. Bildirim sistemi, birbirinden habersiz binlerce hekimin gözlemini bu tek yerde birleştiren mekanizmadır.
+@HEDEF Bildirim, ihbar ve sürveyans kavramlarını ayırabilmek ;; Sınavın sorduğu eski A-D gruplarını ve her gruptaki gastroenterit etkenlerini sayabilmek ;; 2019'dan beri geçerli listede bildirimi zorunlu gastroenterit etkenlerini sayabilmek ;; Bildirimden sonra yapılanları (filyasyon, ayırma, karantina) enfeksiyon zincirinin halkalarıyla eşleştirebilmek
+@KAVRAMLAR
+Sürveyans | Bir hastalığa ait verilerin sürekli ve düzenli toplanması, çözümlenmesi ve sonuçların karar verecek kişilere iletilmesi. Amaç, salgını erken fark edip önlem almaktır.
+Bildirim | Hekimin ve sağlık kuruluşunun, listedeki bir hastalığın olgusunu standart vaka tanımına göre resmî yoldan sağlık otoritesine iletmesi.
+İhbar | Bulaşıcı bir hastalıktan şüphelenen herkesin (yalnız sağlık çalışanının değil) durumu sağlık otoritesine haber vermesi.
+Vaka tanımı | Bir olgunun “şüpheli”, “olası” ya da “kesin” sayılması için gereken klinik ve laboratuvar ölçütleri. Herkesin aynı şeyi bildirmesini sağlar.
+Sentinel sürveyans | Bütün kurumlar yerine seçilmiş bazı merkezlerden veri toplanması. Nadir görülen ya da ancak uzman merkezde tanınabilen hastalıklar için kullanılır.
+Filyasyon | Hastalığın kaynağını ve hastayla temas edenleri araştırma: “kimden aldı, kime verdi?” sorusunun cevabı.
+Ayırma (izolasyon) | Hastanın, bulaştırıcı olduğu süre boyunca başkalarından ayrı tutulması.
+Karantina | Hastalanmamış ama bulaşa maruz kalmış (temaslı) sağlam kişinin, hastalığın en uzun kuluçka süresi boyunca hareketinin kısıtlanıp izlenmesi.
+@/KAVRAMLAR
+
+## 2.1 Bildirim ve ihbar: neden ve kim?
+Bildirim bir bürokrasi değil, **salgın alarmıdır.** Bir ishal salgını tek bir hekimin gözünden kaçar, çünkü her hekim olguların yalnız birkaçını görür. Olgular aynı merkezde toplanınca bir mahalledeki kümelenme, bir şebeke hattı ya da bir lokanta ortaya çıkar. Bildirilmeyen olgu araştırılamaz; bu yüzden bildirim, **filyasyonun ve salgın incelemesinin başlangıç noktasıdır.**
+Türkiye'de bu yükümlülüğün iki dayanağı vardır. 1930 tarihli **Umumi Hıfzıssıhha Kanunu,** bulaşıcı hastalıktan şüphelenen hekimin yanı sıra, hekim bulunmayan yerlerde aile reisi, okul ve otel yöneticisi, muhtar gibi kişilerin de durumu sağlık otoritesine haber vermesini (**ihbar**) zorunlu kılar. **Bulaşıcı Hastalıkların Sürveyans ve Kontrol Esasları Yönetmeliği** ise hangi hastalıkların, hangi vaka tanımıyla, kimin tarafından ve nasıl **bildirileceğini** düzenler. Kamu ya da özel ayırmaksızın bütün sağlık kuruluşları ve laboratuvarlar bildirimle yükümlüdür.
+Bildirim **kesin tanıyı beklemez.** Yönetmeliğin ekindeki standart vaka tanımları her hastalık için “şüpheli”, “olası” ve “kesin” vakayı tarif eder; hekim, hastası bu tanımlardan birine uyduğu anda bildirir. Laboratuvar sonucu geldikçe sınıflama güncellenir.
+@AKILDA Tek olgu bile salgın sayılabilir | Bazı hastalıklarda **tek bir olgu** salgın incelemesini başlatır: **kolera, besin kaynaklı botulizm, tifo** ve ülkede görülmeyen hastalıklar. Botulizmde aynı konserveyi yiyen herkes risk altındadır; koleranın tek olgusu kirlenmiş bir su kaynağının işaretidir.
+
+## 2.2 Sınavın sorduğu sistem: A, B, C ve D grupları
+2005'ten 2019'a kadar uygulanan sistemde bildirimi zorunlu hastalıklar, **bildirimin nereden yapılacağına ve hastalığın niteliğine göre** dört gruba ayrılmıştı. Bu sistem 2019'da değişti, ama sınav soruları hâlâ bu gruplarla gelir; bu yüzden ikisini de bilmek gerekir.
+| Grup | Mantığı | Gastroenteritle ilgili olanlar
+|% 9 45 46
+| **A** | Birinci basamaktan itibaren **bütün sağlık kuruluşlarından** olgu bazında bildirim; ülkede sık ya da önemli hastalıklar | **Akut kanlı ishal**, **kolera**, **tifo**, **akut viral hepatitler** (A ve E dahil); ayrıca besinle de bulaşan bruselloz ve şarbon
+| **B** | Ülkede hiç ya da uzun süredir görülmeyen hastalıklar; şüpheli tek olgu bile en hızlı yoldan Sağlık Bakanlığı'na **hemen ihbar** edilir | Gastroenterit etkeni yok (çiçek, sarı humma, veba, epidemik tifüs)
+| **C** | İkinci basamak ve üstündeki seçilmiş merkezlerden, **sentinel** sürveyansla izlenenler | **Ekinokokkoz**, şistozomiyaz, toksoplazmoz, tularemi
+| **D** | **Laboratuvarın bildirdiği enfeksiyon etkenleri:** etken laboratuvarda tanımlanınca bildirilir | ***Campylobacter jejuni***, ***Cryptosporidium***, ***Entamoeba histolytica***, **EHEC**, ***Giardia intestinalis***, ***Listeria monocytogenes***, **tifo dışı *Salmonella***, ***Shigella***; ayrıca *Chlamydia trachomatis*
+|= 2005-2019 bildirim sistemi. Grup D'deki dokuz etkenin sekizi gastroenterit etkenidir.
+Grup D'nin mantığı önemlidir: bu etkenler klinik tabloyla değil, ancak **laboratuvarda** tanımlanabilir. Kanlı ishalli bir hastayı gören hekim onu Grup A'dan “akut kanlı ishal” olarak bildirirdi; dışkı kültüründe *Shigella* üreten laboratuvar ise aynı olguyu Grup D'den bildirirdi. Böylece hem sendrom (klinik) hem etken (laboratuvar) izlenirdi. ==**Bildirimi zorunlu, sindirim sistemi yerleşimli protozoon enfeksiyonları** (*E. histolytica*, *Giardia*, *Cryptosporidium*) **Grup D'dedir.**==
+?? **Grup D = laboratuvar bildirir, sekiz bağırsak etkeni:** iki protozoon kisti (*Giardia*, *E. histolytica*), bir ookist (*Cryptosporidium*), beş bakteri (*Campylobacter*, EHEC, *Listeria*, tifo dışı *Salmonella*, *Shigella*). Tifo ve kolera ise Grup A'dadır.
+
+## 2.3 Bugünkü liste (2019'dan beri)
+4 Mayıs 2019'da yönetmeliğin eki değiştirildi: gruplar kaldırıldı, yerine **tek bir alfabetik liste** geldi (2020'de COVID-19 eklenince 81 madde oldu). Yeni listede sendromlar ve etkenler yan yana durur. Eski “akut kanlı ishal” sendromunun yerini, kanlı olsun olmasın bulaşıcı ishallerin hepsini kapsayan **“akut barsak enfeksiyonu”** aldı. Eski Grup D'nin bağırsak etkenlerinin hepsi listede kaldı; eski listede bulunmayan norovirüs, rotavirüs, *C. difficile*, *Yersinia* ve besin kaynaklı botulizm de eklendi.
+| Bugünkü listede | Not
+|% 52 48
+| **Akut barsak enfeksiyonu** | Etkeni belirlenmemiş bulaşıcı ishal ve gastroenteritler (sendrom bildirimi)
+| ***Campylobacter*** **enfeksiyonu** (*C. jejuni*, *C. coli*) | Eski Grup D
+| ***Clostridium difficile*** **enfeksiyonu** | Eski listede yoktu
+| ***Cryptosporidium*** **enfeksiyonu** | Eski Grup D
+| ***Entamoeba histolytica*** (amipli dizanteri etkeni olarak) | Eski Grup D
+| ***Escherichia coli*** **enfeksiyonu** (VTEC, STEC, EHEC) | Eski Grup D (EHEC)
+| ***Giardia intestinalis*** **enfeksiyonu** | Eski Grup D
+| **Kolera** | Eski Grup A
+| ***Listeria monocytogenes*** **enfeksiyonu** | Eski Grup D
+| **Norovirüs enfeksiyonu** | Eski listede yoktu
+| **Rotavirüs enfeksiyonu** | Eski listede yoktu
+| ***Salmonella*** **enfeksiyonu** (tifo dışı) | Eski Grup D
+| ***Salmonella*** **Typhi enfeksiyonu** (tifo, enterik ateş) | Eski Grup A
+| ***Shigella*** **enfeksiyonu** | Eski Grup D
+| ***Yersinia*** **enfeksiyonu** | Eski listede yoktu
+| **Botulizm,** besin kaynaklı | Eski listede yoktu
+|= Bugünkü listede (Ek-I, 2019) gastroenterit yapan hastalık ve etkenler.
+Listede ishal yapmayan ama **aynı yolla, su ve besinle bulaşan** hastalıklar da vardır: **hepatit A** ve **hepatit E** (dışkı-ağız), **bruselloz** (çiğ süt ve peynir), **ekinokokkoz** (köpek dışkısıyla kirlenen su ve sebze), **toksoplazmoz** (çiğ et, kedi dışkısı), **trişinelloz** (domuz eti), **tularemi** (kirli su), **şarbon** (hasta hayvan eti).
+### “Akut barsak enfeksiyonu” vaka tanımı
+Yönetmeliğin ekindeki standart tanıma göre akut barsak enfeksiyonu, **son 14 gün içinde günde 3 ya da daha çok yumuşak, sulu ya da kanlı dışkılama** ile birlikte şu belirtilerden **en az birinin** bulunmasıdır: bulantı, kusma, ateş, karın ağrısı, tenezm, çocuklarda ve yaşlılarda dehidratasyon. 14 günden uzun süren ishal bu kapsama girmez. Laboratuvar ölçütü aranmaz: **klinik tanıma uyan olgu kesin vakadır** ve bildirilir. Etken daha sonra laboratuvarda tanımlanırsa (örneğin *Shigella*) o etkenin adıyla ayrıca bildirilir.
+@DIKKAT Sınavda iki sistemi karıştırmayın | Soru “hangi grupta?” diye soruyorsa eski sistem kastedilmektedir: **sindirim sistemi protozoonları ve tifo dışı *Salmonella*, *Shigella*, *Campylobacter*, EHEC, *Listeria* → Grup D;** kolera, tifo, akut kanlı ishal → Grup A; ekinokokkoz → Grup C ;; Bugün grup yoktur; norovirüs, rotavirüs, *C. difficile* ve *Yersinia* yalnız yeni listede vardır
+
+## 2.4 Bildirimden sonra: filyasyon, ayırma, karantina
+Bildirim yapıldıktan sonra sağlık otoritesi zinciri kırmak için harekete geçer. Her müdahale zincirin bir halkasına yöneliktir; sınav soruları da müdahaleleri bu halkalara göre sınıflandırmanızı ister.
+| Hedef halka | Müdahale | Ne yapılır?
+|% 20 30 50
+| ==**Kaynak** (hasta, taşıyıcı)== | ==**Filyasyon, ayırma, tedavi, sağlık eğitimi**== | ==Kaynak ve temaslılar araştırılır; hasta bulaştırıcı olduğu sürece ayrı tutulur ve tedavi edilir; hasta ve ailesine el yıkama, tuvalet ve mutfak hijyeni öğretilir==
+| ==**Bulaşma yolu** (su, besin)== | ==**Suların dezenfeksiyonu, gıda sanitasyonu**== | ==Şebeke klorlanır, kaynak kapatılır ya da kaynatma önerilir; şüpheli besin toplatılır, mutfak denetlenir==
+| ==**Sağlam kişi** (temaslı)== | ==**Karantina, aşılama, koruyucu ilaç** (kemoprofilaksi)== | ==Temaslı en uzun kuluçka süresince izlenir; aşısı olan hastalıklarda (tifo, kolera, hepatit A) aşı yapılır==
+|= Su ve besinle bulaşan hastalıklarda müdahalelerin halkalara göre sınıflandırılması.
+**Ayırma ile karantinayı karıştırmayın:** ayırma (izolasyon) **hastayı** hedefler ve kaynağa yönelik bir müdahaledir; karantina ise **hastalanmamış temaslıyı** hedefler ve sağlam kişiye yönelik bir müdahaledir. Filyasyon da kaynağa yöneliktir: amacı kaynağı ve temaslıları bulmaktır.
+Akut ishal salgınında pratikte en etkili adım bulaşma yolunu kesmektir (1.1). Hasta besin çalışanının işten uzaklaştırılması ise hem kaynağa hem bulaşma yoluna yönelik bir önlemdir (3.9).
+@BIL Tifo Mary | 1900'lerin başında New York'ta aşçılık yapan Mary Mallon hiç hastalanmadı, ama dışkısıyla *S.* Typhi saçan **belirtisiz bir taşıyıcıydı.** Çalıştığı evlerde en az 51 kişi tifoya yakalandı, üçü öldü. Bir yazlık evdeki salgını araştıran George Soper, olguların ortak noktasını izleyerek kaynağa ulaştı ve Mallon zorla ayrıldı; ayrılmaya uymayıp yeniden aşçılığa dönünce yeni salgınlara yol açtı ve hayatının yaklaşık 26 yılını zorunlu ayrılmada geçirdi. Hikâye, bildirimin ve filyasyonun neden işe yaradığını, besin çalışanına neden ayrı kurallar konduğunu bugün hâlâ en iyi anlatan örnektir.
+@MIT
+Bildirim için laboratuvar tanısı beklenir. | Vaka tanımına uyan şüpheli ve olası olgular da bildirilir; bildirim kesin tanıyı beklemez.
+Karantina hastaya uygulanır. | Hastaya uygulanan ayırmadır (izolasyon); karantina hastalanmamış temaslıya uygulanır.
+Tek olgu salgın sayılmaz. | Kolera ve besin kaynaklı botulizm gibi hastalıklarda tek olgu bile salgın incelemesi başlatır.
+Sınavda bugünkü listeye göre cevap verilir. | “Hangi grupta?” diye soran sorular 2005-2019 arasındaki eski A-D sistemine göredir; bugünkü listede grup yoktur.
+@/MIT
+@OZET
+- Bildirim salgın alarmıdır; bildirilmeyen olgu araştırılamaz. İhbar herkesin, bildirim sağlık kuruluşunun yükümlülüğüdür; bildirim için kesin tanı beklenmez.
+- **Eski sistem (sınavın sorduğu):** A bütün kurumlar (akut kanlı ishal, kolera, tifo, viral hepatitler); B ülkede görülmeyenler, hemen ihbar; C sentinel (ekinokokkoz); **D laboratuvar etkenleri: *Campylobacter*, *Cryptosporidium*, *E. histolytica*, EHEC, *Giardia*, *Listeria*, tifo dışı *Salmonella*, *Shigella*.**
+- **GİS yerleşimli bildirimi zorunlu protozoon enfeksiyonları Grup D'dedir.**
+- **Bugünkü liste (2019):** grup yok; akut barsak enfeksiyonu, *Campylobacter*, *C. difficile*, *Cryptosporidium*, *E. histolytica*, STEC/EHEC, *Giardia*, kolera, *Listeria*, norovirüs, rotavirüs, *Salmonella*, tifo, *Shigella*, *Yersinia*, besin kaynaklı botulizm.
+- Akut barsak enfeksiyonu: son 14 günde günde 3 ya da daha çok yumuşak, sulu ya da kanlı dışkı + bulantı, kusma, ateş, karın ağrısı, tenezm ya da dehidratasyondan biri.
+- **Kaynağa yönelik:** filyasyon, ayırma, tedavi, sağlık eğitimi. **Bulaşma yoluna:** suların dezenfeksiyonu, gıda sanitasyonu. **Sağlam kişiye:** karantina, aşı, kemoprofilaksi.
+@/OZET
