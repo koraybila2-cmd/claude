@@ -28,7 +28,7 @@ def pdf():
     t0 = time.time()
     import uret, sekil_ek  # noqa: F401  (sekil_ek: şekilleri sekil.FIG'e kaydeder)
     from yazi import ST, Paragraph, Spacer
-    from reportlab.platypus import NextPageTemplate, PageBreak, KeepTogether, CondPageBreak, Table
+    from reportlab.platypus import NextPageTemplate, PageBreak, KeepTogether, CondPageBreak, Table, Flowable
     from reportlab.platypus.tableofcontents import TableOfContents
 
     uret.DOC_TITLE = "Gastroenterit"
@@ -55,15 +55,41 @@ def pdf():
         c.restoreState()
     uret.draw_page = draw_page
 
-    # Uzun tablolar (7 ve daha çok satır) bütün hâlde bir sonraki sayfaya atlayıp yarım boş sayfa bırakmasın:
-    # bölünebilir yapılır; sayfanın dibinde 7 cm'den az yer kaldıysa yeni sayfadan başlar (başlık satırı tekrarlanır).
+    # Bölünebilir tablo + altyazı: tablo sayfalar arasında bölünse de altyazı son parçayla aynı sayfada kalır
+    # (tablo tam sığıp altyazı tek başına yeni sayfaya düşmesin).
+    class TabloKap(Flowable):
+        def __init__(self, tb, kap):
+            Flowable.__init__(self); self.tb, self.kap = tb, kap
+        def wrap(self, aW, aH):
+            _, self._th = self.tb.wrap(aW, aH)
+            _, self._kh = self.kap.wrap(aW, aH)
+            self._ara = max(self.tb.getSpaceAfter(), self.kap.getSpaceBefore())
+            self.width, self.height = aW, self._th + self._ara + self._kh
+            return self.width, self.height
+        def split(self, aW, aH):
+            self.wrap(aW, aH)
+            parcalar = self.tb.split(aW, aH - self._ara - self._kh)
+            if len(parcalar) < 2:
+                return []
+            return [parcalar[0], TabloKap(parcalar[1], self.kap)]
+        def getSpaceBefore(self): return self.tb.getSpaceBefore()
+        def getSpaceAfter(self): return self.kap.getSpaceAfter()
+        def draw(self):
+            self.tb.drawOn(self.canv, 0, self._kh + self._ara)
+            self.kap.drawOn(self.canv, 0, 0)
+
+    # Uzun tablolar (6 ve daha çok satır) bütün hâlde bir sonraki sayfaya atlayıp yarım boş sayfa bırakmasın:
+    # bölünebilir yapılır; sayfanın dibinde 5 cm'den (kısa tabloda kendi boyundan) az yer kaldıysa yeni sayfadan
+    # başlar. Bölünen tablonun başlık satırı yeni sayfada tekrarlanır.
     def bolunebilir(flow):
         out = []
         for f in flow:
             if isinstance(f, KeepTogether) and f._content and isinstance(f._content[0], Table):
                 t = f._content[0]
-                if len(t._cellvalues[0]) >= 2 and len(t._cellvalues) - 1 >= 7:
-                    out += [CondPageBreak(7 * uret.cm)] + list(f._content)
+                if len(t._cellvalues[0]) >= 2 and len(t._cellvalues) - 1 >= 6:
+                    _, h = t.wrap(uret.CW, 10000)
+                    out.append(CondPageBreak(min(5 * uret.cm, h + 0.8 * uret.cm)))
+                    out.append(TabloKap(t, f._content[1]) if len(f._content) == 2 else t)
                     continue
             out.append(f)
         return out
@@ -79,7 +105,8 @@ def pdf():
                 while j < len(flow) and j - i <= 2 and isinstance(flow[j], Paragraph) and flow[j].style.name == "body":
                     j += 1
                 if j < len(flow) and isinstance(flow[j], KeepTogether):
-                    out.append(KeepTogether(flow[i:j + 1])); i = j + 1
+                    # iç içe KeepTogether her zaman sayfa kırdırır (iç wrap 0xffffff döner): içerik düzleştirilir
+                    out.append(KeepTogether(flow[i:j] + list(flow[j]._content))); i = j + 1
                     continue
             out.append(f); i += 1
         return out

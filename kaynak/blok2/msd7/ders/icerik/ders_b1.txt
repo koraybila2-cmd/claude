@@ -40,7 +40,7 @@ Gastroenterit etkenlerinin neredeyse hepsi aynı yolculuğu yapar: hasta ya da t
 Bu bakteriler bağırsak duvarına girer ya da hücreyi öldüren toksin salgılar. Duvar zedelenince savunma hücreleri olay yerine koşar; bunun izleri **ateş, karın ağrısı, kanlı-mukuslu dışkı ve dışkıda lökosittir.** Mikrobun bağırsakta çoğalıp duvara yerleşmesi zaman aldığı için kuluçka uzundur: genellikle 16 saatten uzun, çoğunlukla 1-3 gün.
 Tedavi kararı iki soruya dayanır. **Antibiyotik hastalığı kısaltıyor ve bulaşı azaltıyor mu?** *Shigella*'da ve tifoda evet. **Antibiyotik zarar verebilir mi?** EHEC'te Shiga toksini salınımını artırıp HÜS riskini yükseltebilir; tifo dışı *Salmonella*'da bakterinin dışkıyla atılma süresini uzatır.
 | Etken | Bulaş yolu ve kaynak | Tipik tablo | Tedavi yaklaşımı | Bildirim
-|% 14 23 25 27 11
+|% 16 22 25 26 11
 | *Salmonella* (tifo dışı) | Kümes hayvanı, yumurta, çiğ süt; sürüngen ve kaplumbağa teması; kuluçka 6-72 saat | Ateş, kramp, sulu bazen kanlı ishal; bakteriyemi ve damar (anevrizma) enfeksiyonu riski | Sıvı. Hafif olguda antibiyotik **verilmez** (taşıyıcılığı uzatır). Risk grubunda siprofloksasin, azitromisin ya da seftriakson | Var
 | *S.* Typhi ve Paratyphi | Yalnız insan: hasta ya da safra kesesinde taşıyıcı; kirli su ve besin; kuluçka 1-3 hafta | Basamak basamak yükselen ateş, göreli bradikardi, gövdede gül lekesi, dalak büyümesi; erişkinde kabızlık ishalden sık | Seftriakson ya da azitromisin; duyarlıysa siprofloksasin (direnç yaygın). Aşı var | Var (tifo)
 | *Shigella* | Kişiden kişiye (el); kreş; çok düşük enfektif doz; kirli su ve besin | Ateş, kramp, tenezm, az miktarda kanlı-mukuslu dışkı (dizanteri); *S. dysenteriae* tip 1'de HÜS | Antibiyotik süreyi ve bulaşı azaltır: azitromisin ya da siprofloksasin (duyarlılığa göre), ağırsa seftriakson | Var
@@ -58,7 +58,7 @@ Bu gruptaki bakteriler bağırsak duvarına girmez; **toksinleriyle** hastalık 
 Bu ayrım iki terime karşılık gelir: **besin entoksikasyonunda** (zehirlenme) hazır toksin yenir, kuluçka kısadır ve kusma ön plandadır; **besin enfeksiyonunda** canlı mikrop bağırsakta çoğalır, kuluçka uzundur ve ishal ön plandadır.
 
 | Etken | Bulaş yolu ve kaynak | Tipik tablo | Tedavi yaklaşımı | Bildirim
-|% 14 23 25 27 11
+|% 16 22 25 26 11
 | *S. aureus* (enterotoksin) | Elle hazırlanıp oda ısısında bekletilen kremalı pasta, mayonezli salata, jambon; toksin ısıya dayanıklıdır | 1-6 saatte şiddetli kusma, kramp; ateş yok; 24 saatte geçer | Sıvı; antibiyotik işe yaramaz | –
 | *B. cereus* | Kusma tipi: bekletilmiş pilav (hazır, ısıya dayanıklı toksin). İshal tipi: et, sebze, sos (toksin bağırsakta) | Kusma tipi 1-6 saatte kusma; ishal tipi 8-16 saatte sulu ishal; ateş yok; 24 saatte geçer | Sıvı; antibiyotik gerekmez | –
 | *C. perfringens* | Toplu yemekte büyük kapta pişirilip yavaş soğutulan et ve sos; sporları pişirmeye dayanır | 8-16 saatte sulu ishal ve kramp; kusma ve ateş nadir | Sıvı | –
@@ -74,7 +74,7 @@ Kolerada ölüm bakteriden değil, saatte litreyi bulabilen sıvı kaybından ol
 ## 1.4 Virüsler
 Çocuklarda akut gastroenteritin en sık nedeni virüslerdir. Virüs ince bağırsaktaki emici hücreleri bozar; sindirilemeyen şekerler bağırsakta kalıp suyu çeker. Bağırsak duvarına derin girmedikleri için dışkıda kan ve lökosit olmaz. Tablo tipiktir: **ani başlayan kusma, ardından sulu ishal ve hafif ateş.** Antibiyotik virüse etki etmez; tedavi sıvı ve beslenmedir.
 | Etken | Bulaş yolu ve kaynak | Tipik tablo | Tedavi ve korunma | Bildirim
-|% 14 23 25 27 11
+|% 16 22 25 26 11
 | Rotavirüs | Dışkı-ağız; oyuncak ve yüzeyler; kreş; ılıman iklimde kışın artar | 6 ay-2 yaş; ateş, kusma ve bol sulu ishal; bebeklerde ağır dehidratasyonun başlıca nedeni | ORS, beslenmenin sürdürülmesi, çinko; antibiyotik yok. Ağızdan canlı aşı | Var
 | Norovirüs | Dışkı-ağız, kusmuk damlacıkları, kirli yüzey; istiridye, salata, su; çok düşük enfektif doz | Her yaşta; 12-48 saatte başlayan **ani ve belirgin kusma** ile sulu ishal; 1-3 gün sürer; gemi, huzurevi ve hastane salgınları | Sıvı. Alkollü el antiseptiği zayıf etkilidir: eller sabun ve suyla yıkanır, yüzey klorla temizlenir | Var
 | Enterik adenovirüs (tip 40, 41) | Dışkı-ağız | 2 yaş altı; 1-2 hafta süren sulu ishal | Destek | –
@@ -95,7 +95,7 @@ Mukor grubu küfler prematüre ve ağır malnütrisyonlu çocukta bağırsak duv
 ## 1.6 Protozoonlar
 Protozoonlar tek hücreli parazitlerdir. **Trofozoit** beslenen ve çoğalan biçimdir, ama dış ortamda çabuk ölür; **kist** (kokside grubunda ookist) kalın duvarlı, dayanıklı ve bulaştırıcı biçimdir. Bulaş kistin yutulmasıyla olur. Kistler klora dayanabildiği için protozoonlar arıtılmış şebeke ve havuz suyuyla da salgın yapabilir. Protozoon ishali çoğu kez **uzar** (7 günü aşar).
 | Etken | Bulaş yolu ve kaynak | Tipik tablo | Tedavi | Bildirim
-|% 15 23 25 26 11
+|% 17 22 25 25 11
 | *Entamoeba histolytica* | Kist yutulması: kirli su ve besin, el; anal-oral temas. Bulaştıran çoğunlukla dışkısında kist taşıyan belirtisiz kişidir | En sık **belirtisiz enfeksiyon**; amipli dizanteri (az miktarda, sık, kanlı dışkı), karaciğer absesi | İnvaziv hastalıkta **metronidazol** (ya da tinidazol), ardından lümen ilacı (paromomisin); belirtisiz taşıyıcıda yalnız paromomisin | Var
 | *Giardia intestinalis* | Kist; kirli su (klora dayanıklı), kreş, kişiden kişiye; kamp ve dağ suyu | Yağlı, kötü kokulu, köpüklü ishal, şişkinlik, emilim bozukluğu; kanlı ishal yapmaz | Tinidazol (tek doz), metronidazol ya da nitazoksanid | Var
 | *Cryptosporidium* | Ookist dışkıyla atıldığında hemen bulaştırıcıdır; havuz ve şebeke suyu (klora dayanıklı), buzağı, kişiden kişiye | Sağlıklıda 1-2 hafta süren sulu ishal; AIDS'te kronik, ağır ishal | Sağlıklıda destek, gerekirse nitazoksanid; AIDS'te antiretroviral tedavi | Var
@@ -108,7 +108,7 @@ Protozoonlar tek hücreli parazitlerdir. **Trofozoit** beslenen ve çoğalan bi�
 Helmintler çok hücreli parazitlerdir ve protozoonlardan farklı olarak çoğu **insan vücudunda çoğalmaz:** bağırsaktaki solucan sayısı, alınan yumurta ya da larva sayısı kadardır. İstisnalar, kendi içinde yeniden enfeksiyon yapabilen *Strongyloides* ve *Hymenolepis nana*'dır. Helmintler ishalden çok karın ağrısı, kansızlık, beslenme bozukluğu ve **eozinofili** yapar.
 Bulaş üç yoldan olur: **yumurtanın yutulması** (*Ascaris*, *Trichuris*, *Enterobius*), **larvanın deriden girmesi** (kancalı kurtlar, *Strongyloides*) ve **ara konaktaki larvanın yenmesi** (tenyalar az pişmiş et ve balıkla, *Fasciola* ve *Fasciolopsis* su bitkileriyle). Tenyalarda akılda tutulacak kural: **eti yersen bağırsakta tenya, yumurtayı yutarsan dokuda kist** (*T. solium* yumurtasıyla sistiserkoz, *Echinococcus* yumurtasıyla kist hidatik).
 | Etken | Bulaş yolu | Tipik tablo | Tedavi | Bildirim
-|% 15 24 25 25 11
+|% 17 23 25 24 11
 | *Ascaris lumbricoides* | Topraktaki embriyonlu yumurtanın yutulması (gübrelenmiş sebze, kirli el) | Larvanın akciğerden geçişi (öksürük, eozinofili), karın ağrısı, bağırsak ve safra yolu tıkanması | Tek doz albendazol ya da mebendazol; pirantel pamoat | –
 | *Trichuris trichiura* | Topraktaki embriyonlu yumurta | Kanlı-mukuslu ishal, rektum sarkması, kansızlık | Albendazol ya da mebendazol (3 gün) | –
 | *Enterobius vermicularis* | **Kişiden kişiye:** perianal yumurta el-ağız yoluyla; çarşaf, giysi; toprak gerekmez | Gece artan anüs kaşıntısı; tanı selofan bantla | Mebendazol, albendazol ya da pirantel tek doz, 2 hafta sonra tekrar; aynı evdekiler de tedavi edilir | –
@@ -118,7 +118,7 @@ Bulaş üç yoldan olur: **yumurtanın yutulması** (*Ascaris*, *Trichuris*, *En
 |= Nematodlar (yuvarlak solucanlar). “–”: bildirim listesinde yok.
 
 | Etken | Bulaş yolu | Tipik tablo | Tedavi | Bildirim
-|% 15 24 25 25 11
+|% 17 23 25 24 11
 | *Taenia saginata* | Az pişmiş **sığır** eti | Hafif karın ağrısı; dışkıda ya da iç çamaşırında hareket eden halkalar | Prazikuantel ya da niklozamid tek doz | –
 | *Taenia solium* | Az pişmiş **domuz** eti → bağırsak tenyası; **yumurtanın** yutulması → sistiserkoz | Bağırsakta hafif; sistiserkozda beyinde kistler ve epilepsi | Bağırsakta prazikuantel ya da niklozamid; sistiserkozda albendazol (± prazikuantel), kortikosteroid ve nöbet ilacı | –
 | *Diphyllobothrium latum* | Çiğ ya da az pişmiş tatlı su balığı | B<sub>12</sub> eksikliğine bağlı megaloblastik anemi | Prazikuantel (ya da niklozamid) + B<sub>12</sub> | –
