@@ -1,0 +1,142 @@
+# 1 | Etkenler: kim, nereden bulaşır, nasıl tedavi edilir? | g1
+@KANCA 1854 yazında Londra'nın Soho semtinde kolera birkaç günde yüzlerce kişiyi öldürdü. Hekim John Snow ölümleri sokak haritasına işledi: olgular Broad Street'teki bir su pompasının çevresinde kümelenmişti; kendi kuyusunu kullanan bira fabrikası işçileri ise hastalanmamıştı. Snow pompanın kolunu söktürdü. Kolera mikrobu henüz bilinmiyordu; Snow mikrobu değil, **bulaş yolunu** hedef almıştı. Bu bölüm her etkeni üç soruyla tanıtır: nereden gelir, ne yapar, nasıl durdurulur?
+@KAVRAMLAR
+Dışkı-ağız yolu | Dışkıdaki mikrobun su, besin, el ya da eşyayla başka birinin ağzına ulaşması; ortak bulaş yolu.
+Enfektif doz | Hastalık için gereken en az mikrop sayısı; düşükse (*Shigella*, norovirüs) bulaş kolaydır.
+Taşıyıcı | Belirti göstermeden mikrobu dışkısıyla saçan, bu yüzden fark edilmeyen kişi.
+İnvaziv | Mikrobun bağırsak duvarına girip iltihap yapması: ateş, kanlı-mukuslu dışkı, dışkıda lökosit.
+Hazır toksin | Bakterinin besinin içinde ürettiği toksin. Belirti saatler içinde başlar; öldürülecek bakteri olmadığı için antibiyotik işe yaramaz.
+Kist, trofozoit | Trofozoit beslenip çoğalır, dışarıda çabuk ölür; dayanıklı kist ise bulaştırır.
+HÜS | Hemolitik üremik sendrom: Shiga toksininin küçük damarları bozmasıyla gelişen kansızlık, trombosit düşüklüğü ve akut böbrek yetmezliği.
+@/KAVRAMLAR
+### Beş grup tek bakışta
+Ayrıntıya girmeden önce haritanın tamamı: bu tablo, bölümdeki ayrıntılı tabloların özetidir.
+| Grup | Başlıca örnekler | Başlıca bulaş | Tipik tablo | Tedavinin ana ilkesi
+|% 13 24 20 21 22
+| Bakteriler | *Salmonella*, *Shigella*, *Campylobacter*, EHEC, *Yersinia*, kolera, ETEC, *S. aureus*, *B. cereus*, *C. difficile*, *Listeria* | Hayvansal besin, su, kişiden kişiye; *C. difficile* antibiyotikten sonra | İnvazivse ateşli, kanlı ishal; toksinle çalışıyorsa ateşsiz sulu ishal ya da kusma | Sıvı; antibiyotik yalnız seçilmiş etken ve hastada; EHEC'te verilmez
+| Virüsler | Rotavirüs, norovirüs, adenovirüs 40-41, astrovirüs | Kişiden kişiye, yüzey, kusmuk damlacığı, besin, su | Kusma ve sulu ishal, hafif ateş; dışkıda lökosit yok | Sıvı, beslenme, çinko; antibiyotik yok; rotavirüs aşısı
+| Mantarlar | *Candida*, mikrosporidyalar, *Histoplasma* | Çoğunlukla vücudun kendi florası ya da çevre; bağışıklık baskısı | Sağlıklıda nadir; antibiyotik alan, AIDS'li ya da yoğun bakım hastasında | Altta yatan durumun düzeltilmesi; antifungal ilaç
+| Protozoonlar | *E. histolytica*, *Giardia*, *Cryptosporidium*, *Cyclospora*, *Balantidium* | Kist ya da ookistle kirli su (klora dayanıklı), kişiden kişiye | Uzayan ishal, emilim bozukluğu, dizanteri | Metronidazol, tinidazol, nitazoksanid, TMP-SMX
+| Helmintler | *Ascaris*, *Enterobius*, kancalı kurt, *Strongyloides*, tenyalar, *Echinococcus*, *Fasciola* | Yumurta yutma (toprak, el), larvanın deriden girişi, az pişmiş et ve balık, su bitkisi | Karın ağrısı, kansızlık, eozinofili; ishal çoğunlukla hafif | Antihelmintik: benzimidazol, pirantel, ivermektin, prazikuantel
+|= Gastroenterit etkenlerinin beş grubu.
+
+## 1.1 Bulaş yolları: mikrop ağza nasıl ulaşır?
+Gastroenterit etkenlerinin neredeyse hepsi aynı yolculuğu yapar: hasta ya da taşıyıcının **dışkısıyla** çıkar, bir aracı (su, besin, el, eşya) kirletir ve bir başkasının **ağzına** ulaşır. Etkenler arasındaki fark, bu yolculukta hangi aracı kullandıkları ve kaç mikropla hastalık yapabildikleridir.
+| Bulaş yolu | Nasıl olur? | Tipik etkenler
+|% 15 35 50
+| Su | Kanalizasyonla kirlenen şebeke, kuyu, kaynak ve havuz suyu. Klor bakteri ve virüslerin çoğunu öldürür, ama bazı protozoon kistlerine etkisizdir | *V. cholerae*, *S.* Typhi, *Shigella*, *Campylobacter*, norovirüs, rotavirüs, hepatit A ve E, *Giardia*, *Cryptosporidium*, *E. histolytica*
+| Besin | Çiğ ya da az pişmiş hayvansal besin; pişmiş yemeğin oda ısısında bekletilmesi; elleri kirli besin çalışanı | *Salmonella* (yumurta, tavuk), *Campylobacter* (tavuk), EHEC (kıyma, çiğ süt), *Listeria* (peynir, şarküteri), *Vibrio* (deniz ürünü), *S. aureus*, *B. cereus*, *C. perfringens*, *C. botulinum*; tenyalar ve *Trichinella* (et, balık)
+| Kişiden kişiye | El, oyuncak, kapı kolu, kusmuk damlacıkları. Az sayıda mikrop yettiği için kalabalık ortamlarda (kreş, huzurevi, gemi, hastane) hızla yayılır | *Shigella*, norovirüs, rotavirüs, *C. difficile*, *Giardia*, *Cryptosporidium*, *Enterobius*, *H. nana*
+| Hayvan teması | Çiftlik hayvanı, evcil hayvan, sürüngen (kaplumbağa) | *Salmonella*, *Campylobacter*, EHEC (sığır), *Cryptosporidium* (buzağı), *Yersinia* ve *Balantidium* (domuz), *Echinococcus* (köpek)
+| Toprak ve deri | Topraktaki larva, yalınayak yürüyenin derisinden girer | Kancalı kurtlar, *Strongyloides*
+| Kan ve yara | Soğukta saklanan kanda bakteri çoğalır; deniz suyu yaraya bulaşır | *Yersinia enterocolitica* (transfüzyon), *V. vulnificus* (yara)
+| Cinsel temas | Anal-oral temas | *Shigella*, *Giardia*, *E. histolytica*, hepatit A
+|= Gastroenterit etkenlerinin bulaş yolları. Bir etken birden fazla yolu kullanabilir.
+**Kaç mikrop yeter?** Mide asidi, yutulan mikropların çoğunu öldüren bir süzgeçtir. Bu süzgeçten az sayıda mikropla geçebilenler (*Shigella* ve EHEC'te 10-100 bakteri, norovirüste onlarca virüs parçacığı, protozoon kistleri) elde kalan küçük bir kirlilikle bile bulaşır; kreşte, gemide, huzurevinde kişiden kişiye yayılır. Kolera vibriyonu ise mide asidine duyarlıdır ve yaklaşık 10<sup>8</sup> bakteri gerektirir; bu yüzden bol miktarda kirli su ya da besin gerekir.
+**Su ve besinle bulaşan hastalıklar** toplumda sürekli belli bir düzeyde bulunur (endemik) ve zaman zaman salgın yapar. Su kaynaklı salgınlar patlayıcıdır, çünkü aynı şebekeye bağlı yüzlerce kişi kirli suyu aynı gün içer. Bakteriyel olanlar yaz ve sonbaharda artar (rotavirüs ve norovirüs ise ılıman iklimde kışın tepe yapar). Bu hastalıklarda enfeksiyon zincirinin **en zayıf halkası bulaşma yoludur:** taşıyıcıların hepsini bulmak ya da herkesi aşılamak mümkün değildir, ama su ve besin birkaç noktadan (arıtma tesisi, şebeke, mutfak) denetlenebilir. Snow'un pompa kolu da tam olarak bunu yapmıştı.
+@BIL Klor her mikrobu öldürmez | 1993 baharında ABD'nin Milwaukee kentinde, arıtılmış şebeke suyunu içen yaklaşık **400 bin kişi** *Cryptosporidium* ishaline yakalandı. Su yasal klor düzeyine sahipti; ama *Cryptosporidium* ookisti klora günlerce dayanabilir. Bu tür etkenlere karşı suyun filtrelenmesi, ozon ya da ultraviyole ile arıtılması ya da kaynatılması gerekir.
+
+## 1.2 İnvaziv bakteriler: bağırsak duvarını işgal edenler
+Bu bakteriler bağırsak duvarına girer ya da hücreyi öldüren toksin salgılar. Duvar zedelenince savunma hücreleri olay yerine koşar; bunun izleri **ateş, karın ağrısı, kanlı-mukuslu dışkı ve dışkıda lökosittir.** Mikrobun bağırsakta çoğalıp duvara yerleşmesi zaman aldığı için kuluçka uzundur: genellikle 16 saatten uzun, çoğunlukla 1-3 gün.
+Tedavi kararı iki soruya dayanır. **Antibiyotik hastalığı kısaltıyor ve bulaşı azaltıyor mu?** *Shigella*'da ve tifoda evet. **Antibiyotik zarar verebilir mi?** EHEC'te Shiga toksini salınımını artırıp HÜS riskini yükseltebilir; tifo dışı *Salmonella*'da bakterinin dışkıyla atılma süresini uzatır.
+| Etken | Bulaş yolu ve kaynak | Tipik tablo | Tedavi yaklaşımı | Bildirim
+|% 14 23 25 27 11
+| *Salmonella* (tifo dışı) | Kümes hayvanı, yumurta, çiğ süt; sürüngen ve kaplumbağa teması; kuluçka 6-72 saat | Ateş, kramp, sulu bazen kanlı ishal; bakteriyemi ve damar (anevrizma) enfeksiyonu riski | Sıvı. Hafif olguda antibiyotik **verilmez** (taşıyıcılığı uzatır). Risk grubunda siprofloksasin, azitromisin ya da seftriakson | Var
+| *S.* Typhi ve Paratyphi | Yalnız insan: hasta ya da safra kesesinde taşıyıcı; kirli su ve besin; kuluçka 1-3 hafta | Basamak basamak yükselen ateş, göreli bradikardi, gövdede gül lekesi, dalak büyümesi; erişkinde kabızlık ishalden sık | Seftriakson ya da azitromisin; duyarlıysa siprofloksasin (direnç yaygın). Aşı var | Var (tifo)
+| *Shigella* | Kişiden kişiye (el); kreş; çok düşük enfektif doz; kirli su ve besin | Ateş, kramp, tenezm, az miktarda kanlı-mukuslu dışkı (dizanteri); *S. dysenteriae* tip 1'de HÜS | Antibiyotik süreyi ve bulaşı azaltır: azitromisin ya da siprofloksasin (duyarlılığa göre), ağırsa seftriakson | Var
+| EHEC (STEC) O157:H7 | Az pişmiş kıyma (hamburger), çiğ süt, filiz, yıkanmamış sebze; sığır dışkısı; kişiden kişiye | Ateşsiz ya da hafif ateşli **kanlı ishal**; yaklaşık bir hafta sonra HÜS (çocuklarda yaklaşık %15) | Yalnız destek: sıvı; HÜS için kan sayımı ve kreatinin izlemi. **Antibiyotik ve bağırsak hareketini yavaşlatan ilaç verilmez** | Var
+| EIEC | Kirli su ve besin | *Shigella*'ya benzer, genellikle daha hafif dizanteri | Destek; ağırsa *Shigella* gibi | –
+| *Campylobacter jejuni* | Az pişmiş tavuk (en sık), çiğ süt, kirli su, evcil hayvan; kuluçka 2-5 gün | Ateş, apandisiti taklit eden kramp, kanlı ishal; haftalar sonra Guillain-Barré sendromu, reaktif artrit | Çoğu kendiliğinden geçer; ağır, uzayan ya da bağışıklığı baskılı hastada azitromisin (kinolon direnci yüksek) | Var
+| *Yersinia enterocolitica* | Çiğ ya da az pişmiş domuz eti, çiğ süt, kirli su; buzdolabı ısısında ürer; kan transfüzyonu | Ateş, ishal, sağ alt kadran ağrısı (“yalancı apandisit”); reaktif artrit, eritema nodozum | Çoğu destek; ağır ve bakteriyemik olguda siprofloksasin, TMP-SMX ya da 3. kuşak sefalosporin | Var
+| *Listeria monocytogenes* | **Buzdolabında ürer:** pastörize edilmemiş süt ve peynir, şarküteri, füme balık, hazır salata | Sağlıklı kişide ateşli gastroenterit; gebe, yenidoğan, yaşlı ve bağışıklığı baskılıda bakteriyemi ve menenjit; gebede düşük, ölü doğum | İnvaziv hastalıkta **ampisilin** (± gentamisin); penisilin alerjisinde TMP-SMX. **Sefalosporinler etkisizdir** | Var
+|= İnvaziv bakteriler. Bildirim sütunu bugünkü listeye göredir; “–” ile gösterilenler ayrı adla bildirilmez, ishal tablosu “akut barsak enfeksiyonu” olarak bildirilir.
+
+## 1.3 Toksinle çalışan bakteriler ve su bakterileri
+Bu gruptaki bakteriler bağırsak duvarına girmez; **toksinleriyle** hastalık yapar. Tabloyu, toksinin **nerede** yapıldığı belirler:
+- **Hazır toksin:** bakteri besinin içinde çoğalıp toksinini orada üretmiştir (*S. aureus*, *B. cereus*'un kusma tipi, *C. botulinum*). Bağırsakta çoğalma gerekmediği için belirtiler **1-6 saatte** başlar (botulizmde 12-36 saatte); kusma ön plandadır, ateş olmaz ve **antibiyotik işe yaramaz.**
+- **Bağırsakta üretilen toksin:** canlı bakteri yutulur, bağırsakta çoğalır ve toksinini orada yapar (*V. cholerae*, ETEC, *C. perfringens*, *C. difficile*). Kuluçka daha uzundur; tablo genellikle **ateşsiz, bol sulu ishaldir.** İstisna *C. difficile*'dir: toksini kolonda iltihap yapar.
+Bu ayrım iki terime karşılık gelir: **besin entoksikasyonunda** (zehirlenme) hazır toksin yenir, kuluçka kısadır ve kusma ön plandadır; **besin enfeksiyonunda** canlı mikrop bağırsakta çoğalır, kuluçka uzundur ve ishal ön plandadır.
+
+| Etken | Bulaş yolu ve kaynak | Tipik tablo | Tedavi yaklaşımı | Bildirim
+|% 14 23 25 27 11
+| *S. aureus* (enterotoksin) | Elle hazırlanıp oda ısısında bekletilen kremalı pasta, mayonezli salata, jambon; toksin ısıya dayanıklıdır | 1-6 saatte şiddetli kusma, kramp; ateş yok; 24 saatte geçer | Sıvı; antibiyotik işe yaramaz | –
+| *B. cereus* | Kusma tipi: bekletilmiş pilav (hazır, ısıya dayanıklı toksin). İshal tipi: et, sebze, sos (toksin bağırsakta) | Kusma tipi 1-6 saatte kusma; ishal tipi 8-16 saatte sulu ishal; ateş yok; 24 saatte geçer | Sıvı; antibiyotik gerekmez | –
+| *C. perfringens* | Toplu yemekte büyük kapta pişirilip yavaş soğutulan et ve sos; sporları pişirmeye dayanır | 8-16 saatte sulu ishal ve kramp; kusma ve ateş nadir | Sıvı | –
+| *C. botulinum* | Ev yapımı az asitli konserve, kavurma, füme balık; bebekte bal ve toprak tozu; yara | Çift görme, yutma ve konuşma güçlüğü, yukarıdan aşağı inen simetrik gevşek felç; ateş yok, bilinç açık. Bebekte kabızlık, hipotoni, emme güçlüğü | **Hemen antitoksin** (bebekte insan kaynaklı botulizm immünglobulini) ve solunum desteği; bebekte antibiyotik verilmez | Var (besin kaynaklı)
+| *V. cholerae* O1 ve O139 | Kirli su, çiğ ya da az pişmiş deniz ürünü; yüksek enfektif doz | Ateşsiz, bol “pirinç suyu” ishal ve kusma; saatler içinde ağır dehidratasyon | Hızlı sıvı (ORS; ağırsa Ringer laktat) + antibiyotik: erişkinde tek doz doksisiklin, çocuk ve gebede azitromisin. Ağızdan aşı var | Var
+| ETEC | Kirli su ve besin; turist ishalinin en sık etkeni | Ateşsiz sulu ishal, kramp; 1-5 gün | Sıvı; ağır turist ishalinde tek doz azitromisin ya da rifaksimin; erişkinde loperamid eklenebilir | –
+| *C. difficile* | Antibiyotik kullanımı (klindamisin, kinolon, sefalosporin); hastane, huzurevi; sporlar el ve yüzeylerde aylarca yaşar | Antibiyotik sırasında ya da sonrasında sulu (bazen kanlı) ishal, ateş, lökositoz; psödomembranöz kolit, toksik megakolon | Tetikleyen antibiyotik kesilir; **fidaksomisin ya da ağızdan vankomisin**; tekrarlayanda dışkı mikrobiyota nakli. Temas izolasyonu; eller sabun ve suyla yıkanır | Var
+| Diğer *Vibrio*'lar, *Aeromonas* | *V. parahaemolyticus:* çiğ deniz ürünü. *V. vulnificus:* çiğ istiridye, deniz suyuyla temas eden yara. *Aeromonas:* tatlı su | Sulu, bazen kanlı ishal; *V. vulnificus* karaciğer hastasında sepsis ve hızla yayılan yara enfeksiyonu yapar | Çoğu destek; ağırsa doksisiklin (*V. vulnificus*'ta seftazidim ve cerrahi temizlik eklenir) | –
+|= Toksinle çalışan bakteriler ve su bakterileri. “–”: listede ayrı adla yok; ishal tablosu “akut barsak enfeksiyonu” olarak bildirilir.
+### Kolera: neden önce sıvı?
+Kolerada ölüm bakteriden değil, saatte litreyi bulabilen sıvı kaybından olur. Tedavisiz ağır kolerada ölüm oranı %50'yi aşabilir; kaybedilen sıvı zamanında yerine konursa %1'in altına iner. Antibiyotik ishalin süresini ve hacmini azaltır, bakterinin dışkıyla atılmasını kısaltır; ama rolü destekleyicidir: **önce sıvı.**
+
+## 1.4 Virüsler
+Çocuklarda akut gastroenteritin en sık nedeni virüslerdir. Virüs ince bağırsaktaki emici hücreleri bozar; sindirilemeyen şekerler bağırsakta kalıp suyu çeker. Bağırsak duvarına derin girmedikleri için dışkıda kan ve lökosit olmaz. Tablo tipiktir: **ani başlayan kusma, ardından sulu ishal ve hafif ateş.** Antibiyotik virüse etki etmez; tedavi sıvı ve beslenmedir.
+| Etken | Bulaş yolu ve kaynak | Tipik tablo | Tedavi ve korunma | Bildirim
+|% 14 23 25 27 11
+| Rotavirüs | Dışkı-ağız; oyuncak ve yüzeyler; kreş; ılıman iklimde kışın artar | 6 ay-2 yaş; ateş, kusma ve bol sulu ishal; bebeklerde ağır dehidratasyonun başlıca nedeni | ORS, beslenmenin sürdürülmesi, çinko; antibiyotik yok. Ağızdan canlı aşı | Var
+| Norovirüs | Dışkı-ağız, kusmuk damlacıkları, kirli yüzey; istiridye, salata, su; çok düşük enfektif doz | Her yaşta; 12-48 saatte başlayan **ani ve belirgin kusma** ile sulu ishal; 1-3 gün sürer; gemi, huzurevi ve hastane salgınları | Sıvı. Alkollü el antiseptiği zayıf etkilidir: eller sabun ve suyla yıkanır, yüzey klorla temizlenir | Var
+| Enterik adenovirüs (tip 40, 41) | Dışkı-ağız | 2 yaş altı; 1-2 hafta süren sulu ishal | Destek | –
+| Hepatit A ve E virüsleri | Kirli su ve besin (dışkı-ağız) | İshal değil, sarılıkla seyreden akut hepatit; hepatit E gebede ağır seyreder | Destek; hepatit A aşısı | Var
+|= Gastroenterit yapan virüsler. Hepatit A ve E ishal değil hepatit yapar; aynı yolla bulaştıkları için tabloya eklendi.
+
+## 1.5 Mantarlar
+Sağlıklı bir insanda mantarlar akut gastroenteritin önemli bir nedeni **değildir.** Bağırsaktaki *Candida* mayaları normal floranın parçasıdır ve bakteri florası onları baskı altında tutar. Mantarlar iki durumda önem kazanır: **flora bozulduğunda** (geniş spektrumlu antibiyotik) ve **bağışıklık çöktüğünde** (AIDS, organ nakli, kemoterapi, prematürite). Bu yüzden ishal mantara bağlanmadan önce bakteri, virüs, parazit ve *C. difficile* dışlanır.
+| Etken | Kaynak ve bulaş | Ne zaman düşünülür? | Tedavi
+|% 18 24 31 27
+| *Candida* türleri | Bağırsak florasının üyesi; antibiyotik bakterileri azaltınca aşırı çoğalır | Antibiyotik alan yaşlı ya da yoğun bakım hastasında, öteki etkenler negatifken sulu ishal (varlığı tartışmalıdır); bağışıklık baskısında özofajit | Gereksiz antibiyotiğin kesilmesi; seçilmiş olguda ağızdan nistatin; yaygın hastalıkta flukonazol ya da ekinokandin
+| Mikrosporidyalar | Sporun su, besin ya da kişiden kişiye yutulması; bugün mantarlarla akraba kabul edilir | AIDS'te kronik sulu ishal ve kilo kaybı | Bağışıklığın düzeltilmesi (antiretroviral tedavi); türe göre albendazol ya da fumagillin
+| *Histoplasma capsulatum* | Kuş ve yarasa dışkısıyla kirlenmiş topraktan solunan spor; bağırsağa kan yoluyla yayılır | AIDS'te yaygın hastalığın parçası: ishal, ateş, kilo kaybı | Amfoterisin B, ardından itrakonazol
+|= Sindirim sistemini tutan mantarlar. Hiçbiri bildirim listesinde yoktur.
+Mukor grubu küfler prematüre ve ağır malnütrisyonlu çocukta bağırsak duvarında doku ölümü ve delinme yapabilir. *Hansenula anomala* ve *Exophiala dermatitidis* gibi çevre mayalarının dışkıda bulunması ise ishal yaptıklarını kanıtlamaz.
+@KLINIK Mantar zehirlenmesi gastroenterit gibi başlar | Yabani mantar zehirlenmesi Türkiye'de özellikle ilkbahar ve sonbaharda sıktır ;; Belirtiler yedikten sonraki **ilk 6 saatte** başladıysa çoğunlukla bağırsağı tahriş eden türlerdir; destek tedavisiyle geçer ;; **6 saatten sonra** başladıysa *Amanita phalloides* gibi amatoksinli türler düşünülür: sulu ishal ve kusmanın ardından yalancı düzelme, 2-4. günde karaciğer yetmezliği. Erken aktif kömür, sıvı, silibinin ve N-asetilsistein verilir; ağır olgu karaciğer nakli yapılabilen merkeze sevk edilir
+
+## 1.6 Protozoonlar
+Protozoonlar tek hücreli parazitlerdir. **Trofozoit** beslenen ve çoğalan biçimdir, ama dış ortamda çabuk ölür; **kist** (kokside grubunda ookist) kalın duvarlı, dayanıklı ve bulaştırıcı biçimdir. Bulaş kistin yutulmasıyla olur. Kistler klora dayanabildiği için protozoonlar arıtılmış şebeke ve havuz suyuyla da salgın yapabilir. Protozoon ishali çoğu kez **uzar** (7 günü aşar).
+| Etken | Bulaş yolu ve kaynak | Tipik tablo | Tedavi | Bildirim
+|% 15 23 25 26 11
+| *Entamoeba histolytica* | Kist yutulması: kirli su ve besin, el; anal-oral temas. Bulaştıran çoğunlukla dışkısında kist taşıyan belirtisiz kişidir | En sık **belirtisiz enfeksiyon**; amipli dizanteri (az miktarda, sık, kanlı dışkı), karaciğer absesi | İnvaziv hastalıkta **metronidazol** (ya da tinidazol), ardından lümen ilacı (paromomisin); belirtisiz taşıyıcıda yalnız paromomisin | Var
+| *Giardia intestinalis* | Kist; kirli su (klora dayanıklı), kreş, kişiden kişiye; kamp ve dağ suyu | Yağlı, kötü kokulu, köpüklü ishal, şişkinlik, emilim bozukluğu; kanlı ishal yapmaz | Tinidazol (tek doz), metronidazol ya da nitazoksanid | Var
+| *Cryptosporidium* | Ookist dışkıyla atıldığında hemen bulaştırıcıdır; havuz ve şebeke suyu (klora dayanıklı), buzağı, kişiden kişiye | Sağlıklıda 1-2 hafta süren sulu ishal; AIDS'te kronik, ağır ishal | Sağlıklıda destek, gerekirse nitazoksanid; AIDS'te antiretroviral tedavi | Var
+| *Cyclospora cayetanensis* | Kirli su ve taze ürün (ahududu, fesleğen, marul); kişiden kişiye geçmez | Haftalarca süren sulu ishal, halsizlik | TMP-SMX | –
+| *Balantidium coli* | Domuz dışkısıyla kirlenen su ve besin; insanda hastalık yapan tek kirpikli | Dizanteri; bağırsak delinmesi | Tetrasiklin ya da metronidazol | –
+|= Bağırsak protozoonları.
+*E. histolytica* ile enfekte olanların çoğunda belirti olmaz; bu kişiler dışkılarıyla dayanıklı kist çıkarır ve hastalığı en çok onlar yayar. Bu yüzden belirtisiz taşıyıcı da tedavi edilir. İnvaziv hastalıkta metronidazol dokudaki trofozoiti öldürür ama bağırsaktaki kistlere yetersiz kalır; ardından paromomisin gibi bir **lümen ilacı** verilir. Mikroskopta *E. histolytica*'dan ayırt edilemeyen *E. dispar* ise hastalık yapmaz; ayırım dışkıda antijen ya da PCR ile yapılır. *E. dispar*, *E. coli*, *Endolimax nana* ve *Chilomastix mesnili* gibi apatojen amip ve kamçılılar tedavi gerektirmez; ama dışkıda görülmeleri, kişinin dışkıyla kirlenmiş su ya da besin aldığını gösterir.
+
+## 1.7 Helmintler (solucanlar) ve antiparaziter ilaçlar
+Helmintler çok hücreli parazitlerdir ve protozoonlardan farklı olarak çoğu **insan vücudunda çoğalmaz:** bağırsaktaki solucan sayısı, alınan yumurta ya da larva sayısı kadardır. İstisnalar, kendi içinde yeniden enfeksiyon yapabilen *Strongyloides* ve *Hymenolepis nana*'dır. Helmintler ishalden çok karın ağrısı, kansızlık, beslenme bozukluğu ve **eozinofili** yapar.
+Bulaş üç yoldan olur: **yumurtanın yutulması** (*Ascaris*, *Trichuris*, *Enterobius*), **larvanın deriden girmesi** (kancalı kurtlar, *Strongyloides*) ve **ara konaktaki larvanın yenmesi** (tenyalar az pişmiş et ve balıkla, *Fasciola* ve *Fasciolopsis* su bitkileriyle). Tenyalarda akılda tutulacak kural: **eti yersen bağırsakta tenya, yumurtayı yutarsan dokuda kist** (*T. solium* yumurtasıyla sistiserkoz, *Echinococcus* yumurtasıyla kist hidatik).
+| Etken | Bulaş yolu | Tipik tablo | Tedavi | Bildirim
+|% 15 24 25 25 11
+| *Ascaris lumbricoides* | Topraktaki embriyonlu yumurtanın yutulması (gübrelenmiş sebze, kirli el) | Larvanın akciğerden geçişi (öksürük, eozinofili), karın ağrısı, bağırsak ve safra yolu tıkanması | Tek doz albendazol ya da mebendazol; pirantel pamoat | –
+| *Trichuris trichiura* | Topraktaki embriyonlu yumurta | Kanlı-mukuslu ishal, rektum sarkması, kansızlık | Albendazol ya da mebendazol (3 gün) | –
+| *Enterobius vermicularis* | **Kişiden kişiye:** perianal yumurta el-ağız yoluyla; çarşaf, giysi; toprak gerekmez | Gece artan anüs kaşıntısı; tanı selofan bantla | Mebendazol, albendazol ya da pirantel tek doz, 2 hafta sonra tekrar; aynı evdekiler de tedavi edilir | –
+| Kancalı kurtlar (*Ancylostoma*, *Necator*) | Topraktaki larva **deriden** girer (yalınayak) | Demir eksikliği anemisi, malnütrisyon | Albendazol tek doz + demir | –
+| *Strongyloides stercoralis* | Topraktaki larva **deriden;** otoenfeksiyonla onlarca yıl sürer | Eozinofili, ishal; kortikosteroid alan ya da bağışıklığı baskılı hastada yaygın enfeksiyon, gram negatif sepsis | **İvermektin**; steroid başlanacak riskli hasta önceden taranır | –
+| *Trichinella spiralis* | Az pişmiş domuz ve yaban domuzu eti | İlk hafta ishal, sonra kas ağrısı, göz kapağında ödem, ateş, eozinofili | Albendazol + kortikosteroid | Var
+|= Nematodlar (yuvarlak solucanlar). “–”: bildirim listesinde yok.
+
+| Etken | Bulaş yolu | Tipik tablo | Tedavi | Bildirim
+|% 15 24 25 25 11
+| *Taenia saginata* | Az pişmiş **sığır** eti | Hafif karın ağrısı; dışkıda ya da iç çamaşırında hareket eden halkalar | Prazikuantel ya da niklozamid tek doz | –
+| *Taenia solium* | Az pişmiş **domuz** eti → bağırsak tenyası; **yumurtanın** yutulması → sistiserkoz | Bağırsakta hafif; sistiserkozda beyinde kistler ve epilepsi | Bağırsakta prazikuantel ya da niklozamid; sistiserkozda albendazol (± prazikuantel), kortikosteroid ve nöbet ilacı | –
+| *Diphyllobothrium latum* | Çiğ ya da az pişmiş tatlı su balığı | B<sub>12</sub> eksikliğine bağlı megaloblastik anemi | Prazikuantel (ya da niklozamid) + B<sub>12</sub> | –
+| *Echinococcus granulosus* | Köpek dışkısındaki yumurta: köpekle temas, kirli su, yıkanmamış sebze | Karaciğer ve akciğerde kist hidatik; kist yırtılırsa anafilaksi | Albendazol + cerrahi ya da perkütan tedavi; prazikuantel kiste etkisiz | Var
+| *Fasciolopsis buski* | Su bitkileri (su kestanesi) üzerindeki larva | Bağırsakta yerleşen en büyük trematod: ishal, ödem, eozinofili | Prazikuantel | –
+| *Fasciola hepatica* | Su teresi gibi su bitkileri | Karaciğer ve safra yolu: ateş, sağ üst kadran ağrısı, eozinofili | **Triklabendazol** | –
+|= Sestodlar (tenyalar) ve trematodlar (yaprak solucanlar).
+**İlaçlarda “etkisiz” listesi de önemlidir:** pirantel *Strongyloides* ve *Trichuris*'e, prazikuantel kist hidatik ve *Fasciola hepatica*'ya, metronidazol ise hiçbir helminte etki etmez. Albendazol hem yuvarlak solucanlara hem tenyalara etkilidir ve iyi emildiği için dokudaki hastalıkta (kist hidatik, sistiserkoz) tercih edilir.
+@MIT
+Kolera için birkaç yüz bakteri yeter. | Kolera vibriyonu mide asidine duyarlıdır; yaklaşık 10<sup>8</sup> bakteri gerekir. Çok düşük doz *Shigella*'ya özgüdür.
+Klorlanmış su her mikroba karşı güvenlidir. | *Cryptosporidium* ve *Giardia* kistleri klora dayanıklıdır; filtrasyon ya da kaynatma gerekir.
+Bozulmuş yemeği yeniden ısıtmak onu güvenli yapar. | *S. aureus* ve *B. cereus*'un kusma toksini ısıya dayanıklıdır: bakteri ölse de toksin kalır.
+Her antihelmintik her solucana etkilidir. | Pirantel *Strongyloides* ve *Trichuris*'e, prazikuantel kist hidatik ve *Fasciola hepatica*'ya etkisizdir.
+@/MIT
+@OZET
+- Ortak yol **dışkı-ağız**dır; araç su, besin, el, hayvan ya da topraktır. Su ve besin hastalıklarında zincirin **en zayıf halkası bulaşma yoludur.**
+- **İnvaziv bakteriler** ateş, kanlı-mukuslu dışkı ve lökosit yapar; *Shigella*'da ve tifoda antibiyotik verilir, EHEC'te ve hafif tifo dışı *Salmonella*'da verilmez.
+- **Toksinle çalışanlarda** hazır toksin 1-6 saatte kusma yapar, antibiyotik işe yaramaz; kolerada önce sıvı; *C. difficile*'de tetikleyen antibiyotik kesilir.
+- **Virüsler** çocukta en sık nedendir, antibiyotik verilmez. **Mantarlar** sağlıklıda nadirdir; antibiyotik alan ve bağışıklığı baskılı hastada düşünülür.
+- **Protozoonlar** klora dayanıklı kistlerle bulaşır, ishali uzatır (metronidazol, tinidazol, nitazoksanid). **Helmintlerde** albendazol geniş etkilidir; ivermektin *Strongyloides*'e, prazikuantel tenyalara, triklabendazol *F. hepatica*'ya.
+@/OZET
