@@ -1,16 +1,10 @@
-# * | Doğrulama notları ve sınırlılıklar | dogrulama
-### Kaynak doğrulaması nasıl yapıldı?
-Metinde atıf yapılan makale ve kılavuzların künyesi (yazar, yıl, başlık, dergi, cilt-sayfa, DOI ve PMID) PubMed kayıtlarıyla tek tek karşılaştırıldı (Kaynakça A). **Özeti PubMed'de bulunan** makalelerde sayısal değerler doğrudan özetten alındı: Milwaukee salgını, Washington hamburger salgını, Wong 2000, Freedman 2016, Gill 2004, Gill ve Bell 1979, Keiser-Utzinger 2008, Henriquez-Camacho 2016, Garcia 2004, Ndimubanzi 2010, Harris 2012, Arnon 1979 ve 2001, Korich 1990, Diamond ve Clark 1993, Yuki 2004, Robins-Browne ve Prpic 1985 gibi. **Özeti PubMed'de bulunmayan** kaynaklarda (Soper 1939, Marr 1999, Teicher 2023, Austrian 1960, Brenner 2000, van Ermengem 1897, White 2018, Mylonakis 2002 ve birkaç eski makale) yalnızca künye ve konu doğrulandı; metin bu kaynaklara yalnızca genel anlatı düzeyinde dayandırıldı, ayrıntılı rakam alınmadı.
-### Doğrulanamayan ya da ikincil aktarılan bilgiler [[U]]
-- **Lancet 1978 başyazısı** (Bölüm 2 kancası): Başyazının, glukoz-sodyum taşınmasının keşfini “bu yüzyılın belki de en önemli tıbbi ilerlemesi” diye nitelediği sıkça aktarılır; başyazının metnine doğrudan ulaşılamadığı için bu nitelendirme [[U]] ile işaretlendi.
-- **DSÖ 2005 el kitabı** (2.6): Orta dereceli (“biraz”) dehidratasyonda 4 saatte 75 ml/kg ORS önerisi ikincil aktarımla verildi {WHO, 2005} [[U]]; belge PubMed'de bulunmaz. Kitaptaki 50-100 ml/kg değerleri sınav kaynaklarındaki değerlerdir.
-- **Atıfsız genel bilgiler:** Bakteri ve parazitlerin ayırt edici özellikleri, besiyeri özellikleri, ilaç dozları ve mekanizmaları standart ders kitabı bilgisidir; belirli bir kitap sayfasına atıf yapılmamıştır. Dozları güncel yerel kılavuzla kontrol edin.
-### Ders sunumuyla güncel kaynak arasındaki çelişkiler
+# * | Notlar: sunumlar, sınav anahtarı ve kapsam | notlar
+### Sunumla güncel bilgi arasındaki çelişkiler
 | Konu | Sunumlarda | Kitapta | Gerekçe
 |% 17 33 22 28
 | ***Fasciola hepatica*** tedavisi | Sestod-trematod sunumunda: bitionol, emetin, dehidroemetin, klorokin. İlaçlar sunumunda: triklabendazol, bitionol, prazikuantel; bitionol triklabendazolün alternatifi | **Triklabendazol** ilk seçenek; bitionol alternatif; prazikuantel etkisiz (10.6, 11.3) | Güncel öneri; farmakoloji sunumuyla uyumlu. Mikrobiyoloji sunumundaki ilaçlar eskidir
-| ***Strongyloides*** tedavisi | Nematod sunumunda: tiyabendazol, pirvinyum, albendazol. İlaçlar sunumunda: tiyabendazolün en önemli endikasyonu strongiloidiyaz | **İvermektin** ilk seçenek (9.6, 11.2) | Randomize çalışmaların Cochrane meta-analizi: ivermektin albendazolden daha çok kür sağlar; tiyabendazolle kür benzerdir, yan etki daha azdır {Henriquez-Camacho ve ark., 2016} [[Y]]. Çıkmış sorularda bu karşılaştırma sorulmamıştır
-|= Sunum içeriği ile güncel kaynakların farkı.
+| ***Strongyloides*** tedavisi | Nematod sunumunda: tiyabendazol, pirvinyum, albendazol. İlaçlar sunumunda: tiyabendazolün en önemli endikasyonu strongiloidiyaz | **İvermektin** ilk seçenek (9.6, 11.2) | Randomize çalışmaların Cochrane meta-analizi: ivermektin albendazolden daha çok kür sağlar; tiyabendazolle kür benzerdir, yan etki daha azdır. Çıkmış sorularda bu karşılaştırma sorulmamıştır
+|= Sunum içeriği ile güncel bilginin farkı.
 ### Sınav anahtarında dikkat çeken kayıtlar
 Aşağıdaki sorularda sınav sistemindeki kayıt, eksik ya da standart bilgiyle çelişkili görünmektedir. Kitap bu sorularda hem kayıtlı anahtarı hem standart bilgiyi birlikte verir.
 | Soru | Kayıt | Standart bilgi ve kitaptaki yeri
@@ -23,14 +17,29 @@ Aşağıdaki sorularda sınav sistemindeki kayıt, eksik ya da standart bilgiyle
 | 2024-25 S17 (su-besin hastalıkları) | C şıkkı (şıklar okunamıyor) | Önermelere göre doğru cevap II ve III'tür (3.7)
 | 2024-25 S45 (endotoksin) | Boş | Şıklara göre *S.* Typhi (6.3)
 |= Kayıt sorunları olan sorular.
-### Kapsam: sunumlarda yer almayan çıkmış sorular
-Gönderilen ders sunumları şunlardı: ishal (mikrobiyolojik), gastroenterit etkenleri, bağırsak helmintleri, sestod ve trematodlar, sindirim sistemi protozoonları ve antihelmintik ilaçlar. Çıkmış soruların bir bölümü bu sunumların **kapsamı dışındadır** ve kitaba standart bilgiyle eklenmiştir:
-- **Bölüm 2** (dehidratasyon, ORS ve damar yolu tedavisi): 28 soru.
-- **Bölüm 3** (su-besin kaynaklı salgınlar, salgın incelemesi, içme suyu güvenliği, bildirim): 43 soru.
-- **Bölüm 4** (bağırsak mikrobiyotası): 14 soru.
-Bunlar 7 yılda çıkan 338 sorunun yaklaşık **dörtte biridir** (85 soru). Bölüm 1'in fizyoloji ve tedavi yönüyle ilgili kısımları da sunumlarda yalnızca kısmen yer alır.
+@SAYFA
+### Sunumlarda yer almayan çıkmış sorular
+Gönderilen ders sunumları şunlardı: ishal (Ergin), gastroenterit etkenleri (Kaleli), bağırsak helmintleri (nematodlar), sestod ve trematodlar, sindirim sistemi protozoonları ve antihelmintik ilaçlar. Her başlığın şeridindeki **SUNUM** satırı, o başlığın sunumda olup olmadığını gösterir. Tablo, 338 sorunun başlık düzeyindeki dağılımıdır; “sunumda yok” yalnız okunabilen sunumlar için geçerlidir.
+| Bölüm | Sunumda var | Kısmen | Sunumda yok | Sunum okunamadı
+|% 40 15 15 15 15
+| 1 İshal | 21 | 6 | 9 | –
+| 2 Dehidratasyon | – | – | 28 | –
+| 3 Salgınlar | – | 14 | 29 | –
+| 4 Mikrobiyota | 12 | – | 2 | –
+| 5 Laboratuvar | – | – | – | 30
+| 6 Enterik invaziv bakteriler | 13 | – | – | 18
+| 7 Toksin kaynaklı ishaller | 2 | 18 | – | –
+| 8 Protozoonlar | 45 | – | – | –
+| 9 Nematodlar | 31 | – | – | –
+| 10 Sestod ve trematodlar | 29 | 4 | – | –
+| 11 Antihelmintik ilaçlar | 27 | – | – | –
+| **Toplam** | **180** | **42** | **68** | **48**
+|= Soruların sunum kapsamına göre dağılımı.
+- **Sunumda yok (68 soru):** Bölüm 2'nin tamamı (dehidratasyon, ORS, damar yolu tedavisi: 28 soru); Bölüm 3'te enfeksiyon zinciri ve müdahaleler, içme suyu izlemi ve bildirim sistemi (29); Bölüm 1'de ishal tedavisi (9); Bölüm 4'te *H. pylori* ve MALT lenfoma (2). Bu başlıklar standart bilgi ve çıkmış sorularla yazıldı.
+- **Sunumda kısmen (42 soru):** Sunumda yalnız liste, tablo ya da özet düzeyinde geçer. Bölüm 3'te salgın terimleri, epidemiyolojik ipuçları ve toksin grupları (14); Bölüm 7'de toksinle çalışan bakteriler (ishal sunumunda yalnız toksin grubu ve kuluçka tablosu; 18); Bölüm 1'de virüs listesi ve epidemiyolojik ipuçları (6); *E. granulosus* (4; tedavisi ilaç sunumunda).
+- **Sunum okunamadı (48 soru):** Kaleli sunumu büyük dosya olduğundan yalnız *Salmonella* biyokimyasal testlerine kadar okunabildi. Bölüm 5 (30 soru) ile Bölüm 6'nın *Shigella*, *E. coli*, *Yersinia*, *Campylobacter* ve tedavi kararı başlıkları (18) bu sunumda olabilir.
 ### Sınırlılıklar
-- **Okunamayan sunum:** *Gastroenterit etkenleri* sunumu (Kaleli) büyük (>10 MB) olduğu için büyük ölçüde okunamadı. Bu sunumun kapsadığı laboratuvar ve bakteri konuları (Bölüm 5-7) standart bilgi ve çıkmış sorularla yazıldı; sunumun vurguladığı ek konular eksik kalmış olabilir.
-- **Taranmış sunum:** *Mikrobiyolojik ishal* sunumu (Ergin) görüntü olarak taranmıştı; içerik görüntüden okunup aktarıldı.
-- **Soru kümeleri:** 338 soru, aynı bilgiyi ölçenler birleştirilerek 230 kümeye ayrıldı; küme sınırları ve konu başlıklarına atama yazar yargısıdır. Bir kümenin tekrar sayısı, aynı bilginin kaç kez sorulduğunu gösterir.
-- Bu kitap bir çalışma materyalidir; tanı ve tedavide klinik karar yerine geçmez.
+- **Okunamayan sunum:** Kaleli sunumu (Bölüm 5-7) büyük ölçüde okunamadı; bu bölümler standart bilgi ve çıkmış sorularla yazıldı, sunumun vurguladığı ek konular eksik kalmış olabilir.
+- **Taranmış sunum:** *Mikrobiyolojik ishal* sunumu (Ergin) ekran fotoğrafı olarak geldi; slaytlar görüntüden okundu. Küçük yazılı tablolar kısmen okunaklıydı.
+- **Soru kümeleri:** 338 soru, aynı bilgiyi ölçenler birleştirilerek 230 kümeye ayrıldı; küme sınırları ve konu başlıklarına atama yazar yargısıdır.
+- Bu kitap bir çalışma materyalidir; doz ve tedavi ayrıntılarını güncel yerel kılavuzla kontrol edin; tanı ve tedavide klinik karar yerine geçmez.

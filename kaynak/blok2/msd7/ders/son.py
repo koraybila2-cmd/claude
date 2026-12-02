@@ -14,38 +14,6 @@ S("qs", parent=ST["q"], fontSize=10.8, leading=13.6, spaceAfter=2.4)
 def oku(ad):
     return open(os.path.join(ICERIK, ad), encoding="utf-8").read().split("\n")
 
-def _alan(satir):
-    return [x.strip() for x in satir.split("|")]
-
-def kaynakca_A_oku():
-    out = []
-    for l in oku("kaynakca_A.txt"):
-        if not l.strip() or l.startswith("#"): continue
-        f = (_alan(l) + [""] * 9)[:9]
-        out.append(dict(kisa=f[0], yaz=f[1], yil=f[2], baslik=f[3], dergi=f[4], cilt=f[5], doi=f[6], pmid=f[7], rozet=f[8]))
-    return out
-
-def kaynakca_B_oku():
-    out = []
-    for l in oku("kaynakca_B.txt"):
-        if not l.strip() or l.startswith("#"): continue
-        f = (_alan(l) + [""] * 3)[:3]
-        out.append(dict(kisa=f[0], kunye=f[1], not_=f[2]))
-    return out
-
-def _esc(t): return t.replace("&", "&amp;")
-
-def ref_satir(e):
-    """Kaynakca satiri: dogrudan nihai isaretleme (mk cikti + ham link etiketi)."""
-    bas = f'{e["yaz"]}. ({e["yil"]}). {e["baslik"]}. *{e["dergi"]}*'
-    if e["cilt"]: bas += f'. {e["cilt"]}'
-    s = mk(bas + ".")
-    if e["doi"]: s += f' <link href="https://doi.org/{e["doi"]}" color="{HEX(TEAL)}">doi:{e["doi"]}</link>.'
-    kuyruk = ""
-    if e["pmid"].isdigit(): kuyruk += f' PMID {e["pmid"]}.'
-    if e["rozet"]: kuyruk += f' [[{e["rozet"]}]]'
-    return s + mk(kuyruk)
-
 # ------------------------------------------------------------------ kendini test et
 def test_bolumu(ctx):
     out = [PageBreak(), Paragraph("SINAV ÖNCESİ", ST["h1num"]), TocPara("Kendini test et", "test"),
@@ -70,20 +38,6 @@ def test_bolumu(ctx):
         out.append(Spacer(1, 3))
     return out
 
-# ------------------------------------------------------------------ kaynakca
-def kaynakca(ctx):
-    out = [PageBreak(), Paragraph("KAYNAKÇA", ST["h1num"]), TocPara("Kaynakça", "kaynakca"),
-           P("Metindeki her {Yazar, Yıl} atfının karşılığı aşağıdadır. Rozet kanıt düzeyini gösterir: [[Y]] sistematik derleme ya da büyük çalışma; [[K]] kılavuz ya da uzlaşı; [[O]] kohort, kontrollü çalışma ya da deney; [[D]] vaka, küçük örneklem ya da tarihsel kaynak; [[U]] doğrulanamayan ya da ikincil aktarım. Künyeler PubMed (ABD Ulusal Tıp Kütüphanesi) kayıtlarıyla doğrulanmıştır; DOI bağlantıları tıklanabilir.")]
-    out.append(TocPara2("A) PubMed ile doğrulanmış makaleler ve kılavuzlar", "kaynakcaA"))
-    A = sorted(kaynakca_A_oku(), key=lambda e: tr_lower(e["yaz"].replace("[", "")))
-    out += [Paragraph(ref_satir(e), ST["ref"]) for e in A]
-    out.append(TocPara2("B) Ders sunumları ve ikincil kaynaklar", "kaynakcaB"))
-    for e in kaynakca_B_oku():
-        out.append(Paragraph(mk(e["kunye"] + (" *" + e["not_"] + "*" if e["not_"] else "")), ST["ref"]))
-    out.append(Spacer(1, 4))
-    out.append(P("Atıfsız verilen genel bilgiler (bakteri, parazit ve ilaç özellikleri) standart mikrobiyoloji, parazitoloji ve farmakoloji ders kitabı bilgisidir; belirli bir sayfaya atıf yapılmamıştır."))
-    return out
-
 # ------------------------------------------------------------------ ezber ozeti
 def ezber_ozeti(ctx):
     out = [PageBreak(), Paragraph("SON TEKRAR", ST["h1num"]), TocPara("Ezber özeti", "ezber"),
@@ -100,19 +54,9 @@ def ezber_ozeti(ctx):
                 out.append(Paragraph(mk(f"**{len(veri.KUME[k])}×** {e}"), ST["ezb"], bulletText="•"))
     return out
 
-# ------------------------------------------------------------------ atif dogrulamasi
-def atif_dogrula(ctx):
-    A = {e["kisa"] for e in kaynakca_A_oku()}
-    bilinen = A | {e["kisa"] for e in kaynakca_B_oku()}
-    kullan = {c.strip() for c in ctx.cites}
-    for c in sorted(kullan - bilinen): ctx.sorun.append(f"atif kaynakcada yok: {c}")
-    for c in sorted(A - kullan): ctx.sorun.append(f"kaynakcada var ama metinde atif yok: {c}")
-
 def parcalar(ctx, parse):
     out = []
     out += test_bolumu(ctx)
     out += parse(oku("dogrulama.txt"), ctx)
-    out += kaynakca(ctx)
     out += ezber_ozeti(ctx)
-    atif_dogrula(ctx)
     return out

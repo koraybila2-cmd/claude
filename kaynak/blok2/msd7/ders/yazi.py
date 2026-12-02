@@ -124,20 +124,23 @@ def badge(c, size=6.6):
     col, lab = BADGES[c]
     return f'<font name="Sans-Sb" size="{size}" color="white" backColor="{col}"> {lab} </font>'
 
-_STAR = re.compile(r"\*\*\*|\*\*|\*")
+HL_RENK = "#FBE7A1"      # "sinavda sorulan bilgi" vurgusu
+_STAR = re.compile(r"\*\*\*|\*\*|\*|==")
+_ACIK = {"b": "<b>", "i": "<i>", "hl": f'<font backColor="{HL_RENK}">'}
+_KAPA = {"b": "</b>", "i": "</i>", "hl": "</font>"}
 def md_satir(t):
-    """**kalin**, *italik*, ***ikisi*** -> <b>/<i>; yanlis ic ice gecmeyi (acik etiketleri kapatip yeniden acarak) duzeltir."""
+    """**kalin**, *italik*, ***ikisi***, ==vurgu== -> <b>/<i>/<font backColor>; yanlis ic ice gecmeyi duzeltir."""
     out = []; acik = []
     def kapat(tag):
         ust = []
         while acik and acik[-1] != tag:
-            x = acik.pop(); out.append(f"</{x}>"); ust.append(x)
+            x = acik.pop(); out.append(_KAPA[x]); ust.append(x)
         if acik:
-            acik.pop(); out.append(f"</{tag}>")
+            acik.pop(); out.append(_KAPA[tag])
         for x in reversed(ust):
-            acik.append(x); out.append(f"<{x}>")
+            acik.append(x); out.append(_ACIK[x])
     def ac(tag):
-        acik.append(tag); out.append(f"<{tag}>")
+        acik.append(tag); out.append(_ACIK[tag])
     pos = 0
     for m in _STAR.finditer(t):
         out.append(t[pos:m.start()]); pos = m.end(); k = m.group()
@@ -152,11 +155,13 @@ def md_satir(t):
                 ac("b"); ac("i")
         elif k == "**":
             kapat("b") if "b" in acik else ac("b")
+        elif k == "==":
+            kapat("hl") if "hl" in acik else ac("hl")
         else:
             kapat("i") if "i" in acik else ac("i")
     out.append(t[pos:])
     while acik:
-        x = acik.pop(); out.append(f"</{x}>")
+        x = acik.pop(); out.append(_KAPA[x])
     return "".join(out)
 
 def mk(t, kind="serif"):
@@ -299,17 +304,32 @@ def caption(t): return Paragraph(mk(t, "sans"), ST["cap"])
 YILS = ["2019-20", "2020-21", "2021-22", "2022-23", "2023-24", "2024-25", "2025-26"]
 def _yl(y): return y[2:4] + "-" + y[5:7]
 
-def ayak_kutusu(counts, nsoru, nfark, enfazla=0):
-    """counts: {yil: sayi}. Sol: ozet metin; sag: 7 yil sutunu."""
+SUNUM_RENK = {"var": "#2F6F73", "kismen": "#9A6F1D", "yok": "#6B6B6B", "okunamadi": "#6B6B6B"}
+def sunum_etiketi(sun):
+    """sun: (durum, etiket) -> seritte gosterilecek kisa, renkli HTML parcasi ('' = veri yok)."""
+    if not sun: return ""
+    d, et = sun
+    kisa = et.split(" (")[0]                       # parantez ici ayrinti yalniz 'kismen'de gosterilir
+    metin = {"var": f"Sunumda var · {kisa}", "kismen": f"Sunumda kısmen · {et}",
+             "yok": "Sunumda yok", "okunamadi": "Sunum okunamadı · Kaleli"}[d]
+    simge = {"var": "●", "kismen": "◐", "yok": "○", "okunamadi": "?"}[d]
+    return (f'<font name="Sans-Sb" size="6.8" color="{SUNUM_RENK[d]}">SUNUM</font> '
+            f'<font name="Sans" size="7.6" color="{SUNUM_RENK[d]}">{simge} {metin}</font>')
+
+def ayak_kutusu(counts, nsoru, nfark, enfazla=0, sunum=None):
+    """counts: {yil: sayi}. Sol: ozet metin + sunum etiketi; sag: 7 yil sutunu."""
     wl = 6.4 * cm
     wy = (CW - wl) / 7
+    etk = sunum_etiketi(sunum)
     if nsoru:
         ana = (f'<font name="Sans-Sb" size="6.8" color="{HEX(ACC)}">SINAVDA BU KONU</font><br/>'
                f'<font name="Sans" size="9.4" color="{HEX(INK)}">7 yılda <b>{nsoru} soru</b>'
-               f'<font size="8" color="{HEX(GREY)}"> · {nfark} farklı soru' + (f' · en sık {enfazla} kez' if enfazla > 1 else "") + "</font></font>")
+               f'<font size="8" color="{HEX(GREY)}"> · {nfark} farklı soru' + (f' · en sık {enfazla} kez' if enfazla > 1 else "") + "</font></font>"
+               + (f"<br/>{etk}" if etk else ""))
     else:
         ana = (f'<font name="Sans-Sb" size="6.8" color="{HEX(GREY)}">SINAVDA BU KONU</font>  '
-               f'<font name="Sans" size="8.4" color="{HEX(GREY)}">7 yılda soru çıkmadı; sonraki başlıkların temeli.</font>')
+               f'<font name="Sans" size="8.4" color="{HEX(GREY)}">7 yılda soru çıkmadı; sonraki başlıkların temeli.</font>'
+               + (f"<br/>{etk}" if etk else ""))
         t0 = Table([[Paragraph(fb(ana, "sans"), ParagraphStyle("ayak0", fontName="Sans", fontSize=8.4, leading=11))]], colWidths=[CW])
         t0.setStyle(TableStyle([("BACKGROUND", (0, 0), (-1, -1), colors.HexColor("#FAF8F4")), ("BOX", (0, 0), (-1, -1), 0.5, RULE),
                                 ("LEFTPADDING", (0, 0), (-1, -1), 8), ("TOPPADDING", (0, 0), (-1, -1), 3), ("BOTTOMPADDING", (0, 0), (-1, -1), 3.5)]))

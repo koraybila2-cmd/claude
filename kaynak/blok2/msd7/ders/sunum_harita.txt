@@ -1,0 +1,110 @@
+# Başlık → sunum kapsamı.   sid | durum | etiket
+# durum: var (içerik sunumda), kismen (sunumda kısaca/özet), yok (sunumda yok), okunamadi (sunum okunamadı)
+# Dayanak: S1 Ergin "Mikrobiyolojik ishal" (71 slayt fotoğrafı, görselden okundu); S2 Kaleli "Gastroenterit etkenleri"
+# (büyük dosya; yalnız Salmonella biyokimyasal testlerine kadar olan kısım okundu); S3-S6 metin (nematod, sestod-trematod,
+# protozoon, antihelmintik ilaç) anahtar sözcük denetimiyle.
+# ---- Bolum 1 (S1; 1.6 ve 1.8 icin S2 okunan kisim da)
+1.1 | yok | İshal sunumunda yok
+1.2 | yok | İshal sunumunda yok
+1.3 | yok | İshal sunumunda yok
+1.4 | var | İshal sunumu (tanım, Bristol)
+1.5 | var | İshal sunumu (mekanizmalar)
+1.6 | var | İshal ve Kaleli sunumu
+1.7 | var | İshal sunumu (kuluçka tablosu)
+1.8 | var | İshal ve Kaleli sunumu
+1.9 | var | İshal sunumu (epidemiyoloji)
+1.10 | kismen | İshal sunumu (yalnız virüs listesi)
+1.11 | kismen | İshal sunumu (epidemiyolojik ipuçları)
+1.12 | yok | İshal sunumunda yok
+1.13 | kismen | İshal sunumu (dirençli ishal)
+# ---- Bolum 2 (hicbir sunumda yok)
+2.1 | yok | Sunumda yok
+2.2 | yok | Sunumda yok
+2.3 | yok | Sunumda yok
+2.4 | yok | Sunumda yok
+2.5 | yok | Sunumda yok
+2.6 | yok | Sunumda yok
+2.7 | yok | Sunumda yok
+2.8 | yok | Sunumda yok
+# ---- Bolum 3 (S1'de yalniz salgin terimleri, ipuclari tablosu, salgin etken grafikleri)
+3.1 | kismen | İshal sunumu (salgın terimleri)
+3.2 | yok | Sunumda yok
+3.3 | yok | Sunumda yok
+3.4 | yok | Sunumda yok
+3.5 | kismen | İshal sunumu (epidemiyolojik ipuçları)
+3.6 | kismen | İshal sunumu (salgın grafikleri)
+3.7 | kismen | İshal sunumu (toksin grupları, kuluçka)
+3.8 | yok | Sunumda yok
+3.9 | yok | Sunumda yok
+3.10 | yok | Sunumda yok
+# ---- Bolum 4 (S1 slayt 21-34, 45, 66-68)
+4.1 | var | İshal sunumu (mikrobiyota)
+4.2 | var | İshal sunumu (mikrobiyota)
+4.3 | var | İshal sunumu (mikrobiyota)
+4.4 | var | İshal sunumu (mikrobiyota)
+4.5 | var | İshal sunumu (mikrobiyota)
+4.6 | var | İshal sunumu (mikrobiyota)
+4.7 | var | İshal sunumu (mikrobiyota)
+4.8 | var | İshal sunumu (mikrobiyota)
+4.9 | kismen | İshal sunumu (disbiyoz, probiyotik tablosu)
+4.10 | yok | Sunumda yok
+# ---- Bolum 5 (Kaleli sunumu okunamadi)
+5.1 | okunamadi | Kaleli sunumu okunamadı
+5.2 | okunamadi | Kaleli sunumu okunamadı
+5.3 | okunamadi | Kaleli sunumu okunamadı
+5.4 | okunamadi | Kaleli sunumu okunamadı
+5.5 | okunamadi | Kaleli sunumu okunamadı
+5.6 | okunamadi | Kaleli sunumu okunamadı
+5.7 | okunamadi | Kaleli sunumu okunamadı
+5.8 | okunamadi | Kaleli sunumu okunamadı
+# ---- Bolum 6 (Kaleli: Salmonella kismi okundu)
+6.1 | var | Kaleli sunumu (okunan kısım)
+6.2 | var | Kaleli sunumu (okunan kısım)
+6.3 | var | Kaleli sunumu (okunan kısım)
+6.4 | var | Kaleli sunumu (okunan kısım)
+6.5 | var | Kaleli sunumu (okunan kısım)
+6.6 | okunamadi | Kaleli sunumu okunamadı
+6.7 | okunamadi | Kaleli sunumu okunamadı
+6.8 | okunamadi | Kaleli sunumu okunamadı
+6.9 | okunamadi | Kaleli sunumu okunamadı
+6.10 | okunamadi | Kaleli sunumu okunamadı
+# ---- Bolum 7 (Kaleli: toksin giris kismi okundu; ayrintisi okunamadi; S1'de yalniz toksin gruplari ve kulucka tablosu)
+7.1 | var | Kaleli sunumu (okunan kısım)
+7.2 | kismen | İshal sunumu (yalnız toksin grubu); Kaleli okunamadı
+7.3 | kismen | İshal sunumu (yalnız toksin, kuluçka); Kaleli okunamadı
+7.4 | kismen | İshal sunumu (yalnız toksin, kuluçka); Kaleli okunamadı
+7.5 | kismen | İshal sunumu (yalnız toksin, kuluçka); Kaleli okunamadı
+7.6 | kismen | İshal sunumu (yalnız toksin grubu); Kaleli okunamadı
+7.7 | kismen | İshal sunumu (yalnız toksin, antibiyotik ishali); Kaleli okunamadı
+7.8 | kismen | İshal sunumu (yalnız kuluçka tablosu); Kaleli okunamadı
+7.9 | kismen | İshal sunumu (yalnız kuluçka tablosu); Kaleli okunamadı
+# ---- Bolum 8 (S5 protozoon sunumu; metinde anahtar sozcukler dogrulandi)
+8.1 | var | Protozoon sunumu
+8.2 | var | Protozoon sunumu
+8.3 | var | Protozoon sunumu
+8.4 | var | Protozoon sunumu
+8.5 | var | Protozoon sunumu
+8.6 | var | Protozoon sunumu
+8.7 | var | Protozoon sunumu
+8.8 | var | Protozoon sunumu
+8.9 | var | Protozoon sunumu
+# ---- Bolum 9 (S3 nematod sunumu)
+9.1 | var | Nematod sunumu
+9.2 | var | Nematod sunumu
+9.3 | var | Nematod sunumu
+9.4 | var | Nematod sunumu
+9.5 | var | Nematod sunumu
+9.6 | var | Nematod sunumu
+# ---- Bolum 10 (S4 sestod-trematod sunumu; Echinococcus yalniz tur listesinde)
+10.1 | var | Sestod-trematod sunumu
+10.2 | var | Sestod-trematod sunumu
+10.3 | var | Sestod-trematod sunumu
+10.4 | var | Sestod-trematod sunumu
+10.5 | kismen | Sestod sunumu (yalnız tür listesi); tedavisi ilaç sunumunda
+10.6 | var | Sestod-trematod sunumu
+# ---- Bolum 11 (S6 antihelmintik ilac sunumu)
+11.1 | var | İlaç sunumu
+11.2 | var | İlaç sunumu
+11.3 | var | İlaç sunumu
+11.4 | var | İlaç sunumu
+11.5 | var | İlaç sunumu

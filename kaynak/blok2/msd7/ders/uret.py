@@ -190,7 +190,7 @@ def parse(lines, ctx, hedef_bolum=None):
             sid, title = m.groups(); ctx.baslik[sid] = title
             flow.append(TocPara2(f"{sid} {title}", "s" + sid.replace(".", "_")))
             counts, nsoru, nfark, en = veri.ayak(sid)
-            fk = ayak_kutusu(counts, nsoru, nfark, en); fk.keepWithNext = 1
+            fk = ayak_kutusu(counts, nsoru, nfark, en, veri.sunum(sid)); fk.keepWithNext = 1
             flow.append(fk); continue
         if s.startswith("# "):
             flush()
@@ -305,6 +305,12 @@ def draw_page(c, doc):
     c.setStrokeColor(RULE); c.setLineWidth(0.5); c.line(LM, PH - 1.35 * cm, PW - RM, PH - 1.35 * cm)
     c.setFont("Sans", 7.8); c.setFillColor(GREY)
     c.drawString(LM, PH - 1.15 * cm, RUNNING); c.drawRightString(PW - RM, PH - 1.15 * cm, DATE)
+    # açıklama: sarı vurgu = çıkmış sorularda sorulan bilgi
+    etk = "çıkmış sorularda sorulan bilgi"
+    gen = pdfmetrics.stringWidth(etk, "Sans", 7.4)
+    x0 = PW / 2 - (22 + gen) / 2
+    c.setFillColor(colors.HexColor(HL_RENK)); c.rect(x0, PH - 1.2 * cm, 16, 8.2, stroke=0, fill=1)
+    c.setFillColor(GREY); c.setFont("Sans", 7.4); c.drawString(x0 + 22, PH - 1.15 * cm, etk)
     c.setFont("Sans-Md", 8.5); c.setFillColor(INK); c.drawCentredString(PW / 2, 1.1 * cm, str(doc.page))
     c.restoreState()
 

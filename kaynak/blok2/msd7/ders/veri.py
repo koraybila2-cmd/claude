@@ -50,6 +50,17 @@ if os.path.exists(_hp):
         HARITA[sid.strip()] = ks.split()
 BOLUM_OF = {k: sid for sid, ks in HARITA.items() for k in ks}
 
+# ---- sunum kapsami: sunum_harita.txt   "sid | durum | etiket"  (durum: var / kismen / yok / okunamadi)
+SUNUM = {}
+_sp = os.path.join(HERE, "sunum_harita.txt")
+if os.path.exists(_sp):
+    for l in open(_sp, encoding="utf-8"):
+        l = l.strip()
+        if not l or l.startswith("#"): continue
+        _sid, _d, _et = [x.strip() for x in l.split("|", 2)]
+        SUNUM[_sid] = (_d, _et)
+def sunum(sid): return SUNUM.get(sid)
+
 def sid_key(sid): return tuple(int(x) for x in sid.split("."))
 def dogrula():
     sorun = []

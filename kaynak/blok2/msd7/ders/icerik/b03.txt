@@ -1,5 +1,5 @@
 # 3 | Su ve besin kaynaklı salgınlar: zinciri nerede kırarsınız? | b3
-@KANCA 1850'lerin Londra'sında kolera, havadaki “kötü koku”dan (miyazma) bulaştığı sanılan bir hastalıktı. Hekim John Snow bunu kabul etmedi: ölümleri haritaya işledi, kuyu ve pompalarla ilişkilendirdi ve hastalığın suyla yayıldığını söyleyen tutarlı bir kuram geliştirdi; üstelik kuramının ardından önleme yönelik pratik öneriler de yayımladı {Cameron ve Jones, 1983} [[D]]. Broad Street pompası, epidemiyolojinin simgesi oldu. Bu bölüm, o kuramın bugünkü dilini kuruyor: bir salgında zincirin hangi halkasını kırmak en kolaydır ve nasıl?
+@KANCA 1850'lerin Londra'sında kolera, havadaki “kötü koku”dan (miyazma) bulaştığı sanılan bir hastalıktı. Hekim John Snow bunu kabul etmedi: ölümleri haritaya işledi, kuyu ve pompalarla ilişkilendirdi ve hastalığın suyla yayıldığını söyleyen tutarlı bir kuram geliştirdi; üstelik kuramının ardından önleme yönelik pratik öneriler de yayımladı. Broad Street pompası, epidemiyolojinin simgesi oldu. Bu bölüm, o kuramın bugünkü dilini kuruyor: bir salgında zincirin hangi halkasını kırmak en kolaydır ve nasıl?
 @HEDEF Sporadik, endemik, epidemik ve pandemik terimlerini ve atak hızı hesabını kullanabilmek ;; Enfeksiyon zincirinin üç halkasını ve su-besin hastalıklarında en zayıf halkanın neden bulaşma yolu olduğunu açıklayabilmek ;; Bir müdahalenin kaynağa, yola ya da sağlam kişiye yönelik olduğunu ayırt edebilmek (filyasyon, ayırma, karantina farkı) ;; Salgın eğrisinden salgının tipini okuyabilmek ;; Besin enfeksiyonu ile entoksikasyonu ayırt edebilmek ;; Kontrol izlemi ile denetleme izlemini ayırt edebilmek
 @KAVRAMLAR
 Bulaşıcı hastalık | Bir mikroorganizmanın bir kişiden başka birine (ya da hayvandan insana) geçmesiyle yayılan hastalık.
@@ -37,21 +37,21 @@ Bulaşıcı hastalığın ortaya çıkması için bir dizi halkanın arka arkaya
 Bir halkanın “zayıf” olması, **oraya yapılan müdahaleyle zincirin en kolay ve en etkili biçimde kırılması** demektir. Her hastalık grubunda bu halka farklıdır ve halk sağlığının temel stratejik kararı budur. Su ve besinle bulaşan hastalıklarda üç halkayı tartalım:
 - **Kaynağa ulaşmak zordur:** Hastalar bulunabilir, ama asıl rezervuar belirtisiz taşıyıcılardır ve hepsini bulmak olanaksızdır. Hayvan rezervuarı (kümes hayvanları, sığır, domuz) da ortadan kaldırılamaz.
 - **Sağlam kişiyi korumak sınırlıdır:** Bu gruptaki hastalıkların çoğu için etkili ve yaygın kullanılan bir aşı yoktur (tifo, kolera ve hepatit A aşıları vardır, ama rutin toplumsal kullanımı sınırlıdır).
-- **Bulaşma yolu ise tek bir noktadan denetlenebilir:** Şebeke suyunun klorlanması bir şehrin tamamını aynı anda korur; gıda denetimi, kanalizasyon altyapısı ve el hijyeni de aynı halkayı hedefler.
+- ==**Bulaşma yolu ise tek bir noktadan denetlenebilir:** Şebeke suyunun klorlanması bir şehrin tamamını aynı anda korur; gıda denetimi, kanalizasyon altyapısı ve el hijyeni de aynı halkayı hedefler.==
 Bu nedenle **su ve besinle bulaşan hastalıklarda enfeksiyon zincirinin en zayıf halkası bulaşma yoludur.** Karşılaştırma anlamayı kolaylaştırır: **havayla bulaşan** hastalıklarda (kızamık, suçiçeği) yolu denetlemek olanaksızdır; havayı klorlayamayız. Orada en zayıf halka **sağlam kişidir** ve mücadele aşılamaya dayanır.
 ?? **Su-besin hastalığında en zayıf halka = bulaşma yolu** (suyu klorla, besini denetle). Havayla bulaşanda = sağlam kişi (aşı).
 
 ## 3.4 Müdahaleler: hangi halkaya yönelik?
 Müdahalenin adı, hedef aldığı halkaya göre belirlenir. Aşağıdaki tabloyu Şekil 3.1 ile birlikte okuyun:
 | Halka | Müdahaleler | Ne yapar?
-| **Kaynağa yönelik** | **filyasyon**, ihbar, **ayırma (izolasyon)**, **tedavi**, taşıyıcı taraması, hasta ve taşıyıcıya **sağlık eğitimi**, taşıyıcıyı gıda işinden uzaklaştırma | Etkeni kaynağında yok eder ya da çevreye saçılmasını durdurur
-| **Bulaşma yoluna yönelik** | **suların dezenfeksiyonu**, **gıda sanitasyonu**, kanalizasyon yönetimi, sinekle mücadele, pastörizasyon, soğuk zincir | Etkenin kaynaktan sağlam kişiye ulaşmasını engeller
+| ==**Kaynağa yönelik**== | ==**filyasyon**, ihbar, **ayırma (izolasyon)**, **tedavi**, taşıyıcı taraması, hasta ve taşıyıcıya **sağlık eğitimi**, taşıyıcıyı gıda işinden uzaklaştırma== | ==Etkeni kaynağında yok eder ya da çevreye saçılmasını durdurur==
+| ==**Bulaşma yoluna yönelik**== | ==**suların dezenfeksiyonu**, **gıda sanitasyonu**, kanalizasyon yönetimi, sinekle mücadele, pastörizasyon, soğuk zincir== | ==Etkenin kaynaktan sağlam kişiye ulaşmasını engeller==
 | **Sağlam kişiye yönelik** | **karantina**, aşılama, kemoprofilaksi, beslenmenin iyileştirilmesi | Kişiyi dayanıklı kılar ya da maruziyetini önler
 |= Müdahalelerin halkalara göre dağılımı.
 Sınavın en çok karıştırdığı üç terimi, günlük bir örnekle ayıralım. Bir çocuk tifoya yakalandı:
 1. **Filyasyon:** “Bu çocuk tifoyu nereden aldı, kimlere bulaştırmış olabilir?” sorusuna yanıt arayan araştırma: evdeki içme suyu, aile, bakıcı, okul… Amaç **kaynağı ve temaslıları bulmaktır** → kaynağa yönelik.
 2. **Ayırma (izolasyon):** Çocuk bulaştırıcı olduğu sürece başkalarından ayrı tutulur. Hedef **hastadır** → kaynağa yönelik.
-3. **Karantina:** Çocukla temas etmiş, ama henüz hasta olmamış kardeşi, hastalığın en uzun kuluçka süresi boyunca gözlem altında tutulur; hastalanırsa erken yakalanır, hastalanmazsa süre sonunda serbest bırakılır. Hedef **sağlam kişidir** → sağlam kişiye yönelik.
+3. ==**Karantina:** Çocukla temas etmiş, ama henüz hasta olmamış kardeşi, hastalığın en uzun kuluçka süresi boyunca gözlem altında tutulur; hastalanırsa erken yakalanır, hastalanmazsa süre sonunda serbest bırakılır.== Hedef **sağlam kişidir** → sağlam kişiye yönelik.
 ?? **“FATS” kaynağa yöneliktir:** **F**ilyasyon, **A**yırma, **T**edavi, **S**ağlık eğitimi. **Su ve gıda** (dezenfeksiyon, sanitasyon) bulaşma yoluna; **karantina ve aşı** sağlam kişiye yöneliktir.
 
 ## 3.5 Su ve besinle bulaşan hastalıkların özellikleri
@@ -60,9 +60,9 @@ Bu gruba kolera, tifo ve paratifo, şigelloz, hepatit A ve E, amipli dizanteri, 
 2. **Genellikle endemiktirler.** Altyapı yetersizse toplumda sürekli bulunurlar; arka planda sürerler.
 3. **Sıklıkla epidemi yaparlar.** Ortak bir su ya da besin kaynağı kirlendiğinde o kaynağı kullanan herkes aynı anda maruz kalır.
 4. **Su kaynaklı olanlar patlayıcı tarzda salgın yapar.** Şebeke suyu binlerce kişiye aynı anda ulaştığı için olgular kısa sürede, birden yükselir. Besin kaynaklı salgınlar genellikle o besini yiyen sınırlı bir grupla kalır.
-5. **Yaz ve sonbaharda artarlar (mevsimsel farklılık gösterirler).** Sıcakta bakteriler besinde hızla çoğalır, su tüketimi ve dışarıda yemek yeme artar, sinekler çoğalır, düğün ve piknik gibi toplu yemekler sıklaşır, sağanak yağışlar kanalizasyonu taşırıp su kaynaklarını kirletir.
+5. **Yaz ve sonbaharda artarlar (mevsimsel farklılık gösterirler).** ==Sıcakta bakteriler besinde hızla çoğalır, su tüketimi ve dışarıda yemek yeme artar, sinekler çoğalır, düğün ve piknik gibi toplu yemekler sıklaşır, sağanak yağışlar kanalizasyonu taşırıp su kaynaklarını kirletir.==
 @DIKKAT Bu başlığın tuzakları | “Kış aylarında daha çok görülürler” ve “salgınlarında mevsimsel farklılık görülmez” ifadeleri **yanlıştır.** (Rotavirüs ve norovirüs birer kış etkenidir, ama bu, grubun genel özelliğini değiştirmez.) ;; Su kaynaklı salgın patlayıcıdır; besin kaynaklı salgın genellikle sınırlıdır
-?? **Su-besin hastalıkları “DEES-Y”:** **D**ışkı-ağız, **E**ndemik, **E**pidemi yapar, **S**u ise patlayıcı, **Y**azın artar.
+?? ==**Su-besin hastalıkları “DEES-Y”:** **D**ışkı-ağız, **E**ndemik, **E**pidemi yapar, **S**u ise patlayıcı, **Y**azın artar.==
 
 ## 3.6 Salgın incelemesi ve salgın eğrisi
 Bir salgın bildirildiğinde işler standart bir sırayla ilerler: (1) salgının varlığını doğrula (olgu sayısı gerçekten beklenenin üstünde mi, yoksa tanı ya da bildirim mi arttı); (2) tanıyı doğrula; (3) kişi, yer ve zaman ölçütleriyle olgu tanımı yapıp olguları say; (4) olguları kişi, yer ve zamana göre betimle; (5) hipotez kur (ortak kaynak nedir?); (6) hipotezi test et; (7) kontrol önlemlerini uygula; (8) sonuçları bildir.
@@ -90,8 +90,8 @@ Besin kaynaklı hastalıklar, hastalığı yapanın **canlı mikroorganizmanın 
 | Pişirmeyle önlenir mi? | **evet** (bakteri ölür) | **hayır:** *S. aureus* toksini ısıya dayanıklıdır
 | Örnek | *Salmonella*, *Shigella*, *Campylobacter*, EHEC, *Y. enterocolitica*, hepatit A, *Listeria* | *S. aureus*, *B. cereus* (kusma tipi), *C. botulinum*
 |= Besin enfeksiyonu ile entoksikasyonun karşılaştırması. *C. perfringens* ve *B. cereus*'un ishal tipi arada durur: bakteri canlı alınır ama hastalığı bağırsakta salınan toksinle yapar.
-Mantığı şudur: toksin besinde hazırsa, bakterinin hastanın içinde çoğalmasını beklemeye gerek kalmaz; belirtiler dakikalar-saatler içinde başlar ve toksin kusmayı tetikler. Canlı bakteri alındığında ise önce çoğalmak, bazen hücreye girmek gerekir; bu yüzden kuluçka uzar ve ishal baskın olur. **Entoksikasyonlar içinde kuluçkası en kısa olan *S. aureus*'tur;** botulizmde kuluçka daha uzundur (12-36 saat) ve tablo gastrointestinal değil nörolojiktir (Bölüm 7).
-?? **Entoksikasyon = Erken + Emezis** (kuluçka kısa, kusma önde). **Enfeksiyon = Geç + Gaita** (kuluçka uzun, ishal önde).
+==Mantığı şudur: toksin besinde hazırsa, bakterinin hastanın içinde çoğalmasını beklemeye gerek kalmaz; belirtiler dakikalar-saatler içinde başlar ve toksin kusmayı tetikler.== Canlı bakteri alındığında ise önce çoğalmak, bazen hücreye girmek gerekir; bu yüzden kuluçka uzar ve ishal baskın olur. **Entoksikasyonlar içinde kuluçkası en kısa olan *S. aureus*'tur;** botulizmde kuluçka daha uzundur (12-36 saat) ve tablo gastrointestinal değil nörolojiktir (Bölüm 7).
+?? ==**Entoksikasyon = Erken + Emezis** (kuluçka kısa, kusma önde).== **Enfeksiyon = Geç + Gaita** (kuluçka uzun, ishal önde).
 
 ## 3.8 Besin güvenliği: üç hata
 Besin kaynaklı hastalıkların çoğu üç hatadan doğar: **yetersiz pişirme, yanlış sıcaklıkta bekletme, çapraz bulaş.** Bunlara karşı pratik kurallar:
@@ -101,7 +101,7 @@ Besin kaynaklı hastalıkların çoğu üç hatadan doğar: **yetersiz pişirme,
 - **Pastörizasyon** sütteki *Brucella*, *Salmonella*, *Campylobacter* ve *Listeria*'yı öldürür; çiğ süt ve süt ürünlerinden kaçınılır.
 - Gıda işinde çalışanlarda **taşıyıcı taraması** yapılır, ishalli personel işten uzaklaştırılır.
 - Gıda denetiminin çerçevesi **HACCP**'tir: üretim zincirindeki kritik kontrol noktaları önceden belirlenir ve izlenir.
-@BIL Klor her mikropu öldürmez | İçme suyu klorlama programının temel dayanağı klordur; ama *Cryptosporidium* ookistleri klora çok dirençlidir. Laboratuvar çalışmasında ookistlerin yaklaşık %90'ını klorla inaktive etmek için 80 ppm klor ve yaklaşık 90 dakika gerekti; ozon ve klor dioksit ise çok daha etkiliydi {Korich ve ark., 1990} [[O]]. Bu yüzden klorlanmış şebekeler ve havuzlar bile *Cryptosporidium* salgınlarına açıktır (Bölüm 8).
+@BIL Klor her mikropu öldürmez | İçme suyu klorlama programının temel dayanağı klordur; ama *Cryptosporidium* ookistleri klora çok dirençlidir. Laboratuvar çalışmasında ookistlerin yaklaşık %90'ını klorla inaktive etmek için 80 ppm klor ve yaklaşık 90 dakika gerekti; ozon ve klor dioksit ise çok daha etkiliydi. Bu yüzden klorlanmış şebekeler ve havuzlar bile *Cryptosporidium* salgınlarına açıktır (Bölüm 8).
 
 ## 3.9 İçme suyunun güvenliği ve izlemler
 Güvenli su üç aşamada sağlanır: **kaynağın korunması** (kanalizasyon ve atıkların su kaynağından uzak tutulması), **arıtma** (çöktürme ve süzme) ve **dezenfeksiyon.** Klorlama en yaygın dezenfeksiyon yöntemidir: ucuzdur, kolay uygulanır ve suyun içinde **bakiye (artık) klor** bırakarak suyu şebeke boyunca korur; genel olarak şebeke ucunda yaklaşık 0,2-0,5 mg/L serbest bakiye klor hedeflenir (ülke yönetmeliklerine göre değişir). Suyun mikrobiyolojik güvenliği, patojenler tek tek aranarak değil, **indikatör organizmalarla** (*E. coli*, koliform bakteriler) denetlenir: bunların bulunması suya dışkı bulaştığını gösterir.
@@ -110,13 +110,13 @@ Güvenli su üç aşamada sağlanır: **kaynağın korunması** (kanalizasyon ve
 | | **Kontrol izlemi** | **Denetleme izlemi**
 | Sıklık | **sık aralarla** (rutin) | **belirli aralarla** (daha seyrek)
 | Kapsam | **yalnız belli başlı parametreler** | **tüm parametreler**
-| Örnek parametreler | koku, tat, renk, bulanıklık, pH, iletkenlik, **bakiye klor**, *E. coli*, koliform bakteri | mikrobiyolojik + kimyasal (ağır metaller, nitrat, pestisit) + indikatör + radyoaktivite
+| ==Örnek parametreler== | ==koku, tat, renk, bulanıklık, pH, iletkenlik, **bakiye klor**, *E. coli*, koliform bakteri== | ==mikrobiyolojik + kimyasal (ağır metaller, nitrat, pestisit) + indikatör + radyoaktivite==
 | Amaç | suyun o anki içilebilirliğini ve **dezenfeksiyonun çalıştığını** hızla göstermek | suyun yönetmelikteki **bütün değerlere uygunluğunu** belgelemek
 |= Kontrol izlemi ile denetleme izlemi. “Sık + belli başlı parametre” = kontrol; “belirli aralarla + tüm parametre” = denetleme.
 ?? **Kontrol = Kısa liste, Kısa aralık; Denetleme = Dört dörtlük, tüm parametreler.** Soruyu okurken “tüm” mü “belli başlı” mı dediğine ve “sık” mı “belirli aralarla” mı dediğine bakın.
 
 ## 3.10 Bildirim sistemi
-Bulaşıcı hastalıkların izlenebilmesi için bildirimi zorunlu hastalıklar listesi vardır ve bu liste gruplara ayrılmıştır. Bildirim, filyasyonun ve salgın incelemesinin başlangıç noktasıdır: bildirilmeyen olgu araştırılamaz. **Bildirimi zorunlu, sindirim sistemi yerleşimli protozoon enfeksiyonları (amibiyaz, giardiyaz gibi) Grup D'de** yer alır.
+Bulaşıcı hastalıkların izlenebilmesi için bildirimi zorunlu hastalıklar listesi vardır ve bu liste gruplara ayrılmıştır. Bildirim, filyasyonun ve salgın incelemesinin başlangıç noktasıdır: bildirilmeyen olgu araştırılamaz. ==**Bildirimi zorunlu, sindirim sistemi yerleşimli protozoon enfeksiyonları (amibiyaz, giardiyaz gibi) Grup D'de** yer alır.==
 
 @MIT
 Su-besin hastalıkları kış aylarında artar. | Yaz ve sonbaharda artarlar; sıcak, toplu yemekler ve kirlenme nedenleridir.
