@@ -1,0 +1,18 @@
+# 1 | İshal: bağırsak neden “taşar”? | c1
+@KANCA İki ishalli hasta: birine yalnız su ve tuz yeter, ötekine antibiyotik gerekir. Farkı ishalin şiddeti değil, etkenin ne olduğu ve bağırsakta ne yaptığı belirler. || Bölüm 1 · Tedavi kararı
+@KAVRAMLAR
+Gastroenterit | Mide ve bağırsak iç yüzünün iltihabı; başlıca belirtileri ishal, bulantı-kusma ve karın ağrısıdır.
+Antibakteriyel | Yalnız bakterileri öldüren ya da üremesini durduran ilaç (siprofloksasin, azitromisin, doksisiklin). Virüse etki etmez.
+Antimikrobiyal | Bakteri, parazit, mantar ve virüs ilaçlarının ortak adı; metronidazol gibi antiparaziter ilaçlar da bu gruptadır.
+Kendini sınırlayan hastalık | Tedavi edilmese de birkaç gün içinde kendiliğinden geçen hastalık. Akut ishalin çoğu böyledir.
+Hemolitik üremik sendrom (HÜS) | Shiga toksininin küçük damarları hasarlamasıyla gelişen üçlü: hemolitik anemi, trombositopeni ve akut böbrek yetmezliği.
+@/KAVRAMLAR
+## 1.12 Tedavi: önce sıvı, sonra gerekirse antibiyotik
+Akut ishalin çoğu birkaç günde kendiliğinden geçer. Hastayı tehlikeye sokan mikrobun kendisi değil, kaybedilen su ve tuzdur. Bu yüzden ==her ishalde ilk tedavi sıvı-elektrolit açığını kapatmaktır==: ağızdan içebilene ORS, içemeyene ya da ağır dehidrate hastaya damar yolu (Bölüm 2).
+Antibiyotik kararı için üç soru sorulur:
+1. **Etken bakteri mi?** ==Virüslere (rotavirüs, norovirüs, enterovirüs) antibakteriyel verilmez==; tedavi yalnız sıvıdır. Parazitler (*Giardia*, *E. histolytica*) antibakteriyel değil, metronidazol gibi antiparaziter ilaç alır.
+2. **Antibiyotik hastalığı kısaltıyor mu?** Kolera (doksisiklin, azitromisin), şigelloz, ağır *Campylobacter* ishali ve *C. difficile* (ağızdan vankomisin ya da fidaksomisin) tedavi edilir. ==Seyahat ishalinde (ETEC) antibiyotik süreyi kısaltır.==
+3. **Antibiyotik zarar verir mi?** ==EHEC'te antibiyotik, ölen bakteriden Shiga toksini salınımını artırıp HÜS riskini yükseltir.== ==Tifo dışı *Salmonella* gastroenteritinde antibiyotik iyileşmeyi hızlandırmaz, taşıyıcılığı uzatır==; yalnız bebek, yaşlı, bağışıklığı baskılanmış ya da damar protezi taşıyan hastaya verilir.
+Antibiyotiğin açıkça gerektiği durumlar ise sınavda ayrı sorulur: ==yakın zamanda antibiyotik kullanmış hastada *C. difficile* şüphesi, protez taşıyıcılığı, seyahat sonrası yüksek ateş ve sepsis bulguları==. Hazır toksinle gelen besin zehirlenmesinde antibiyotiğin yeri yoktur; bu durum Bölüm 7.3'te 2. soruyla birlikte ele alınır.
+@DIKKAT “Antibakteriyel” tuzağı | Şıklarda bir parazit (*Giardia*) ve bir virüs birlikte olabilir. Antibakteriyel ilaç ikisine de etmez; ama *Giardia* yine de ilaçla tedavi edilir (metronidazol). “Tedavi gerekmeyen” etken virüstür.
+@SORU 2025-26-4 | Antibakteriyel tedavi gerekmeyen gastroenterit etkeni → enterovirüsler

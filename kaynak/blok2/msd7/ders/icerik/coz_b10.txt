@@ -1,0 +1,28 @@
+# 10 | Sestodlar ve trematodlar: şerit ve yassı solucanlar | c10
+@KANCA Çiğ sığır etinden şerit solucan, çiğ balıktan B₁₂ eksikliği, su teresinden karaciğer kurdu: yassı solucanların hepsi başka bir yemekle gelir ve başka bir organa yerleşir. Yumurtanın biçimi ve yenen besin, çoğu zaman tanıyı tek başına koyar. || Bölüm 10 · Sestod ve trematodlar
+@KAVRAMLAR
+Sestod | Şerit solucan; yassı, halkalı (proglottid) gövdeli bağırsak paraziti (*Taenia*, *Diphyllobothrium*, *Hymenolepis*, *Echinococcus*).
+Trematod | Yaprak biçimli yassı solucan (*Fasciola*, *Fasciolopsis*, *Clonorchis*, *Schistosoma*).
+Ara konak | Parazitin larva evresini geçirdiği canlı: sığır (*T. saginata*), domuz (*T. solium*), balık (*D. latum*), su bitkisi (*Fasciola*, *Fasciolopsis*).
+Operkulum | Bazı helmint yumurtalarında bulunan kapakçık. *D. latum* yumurtası operkulumludur (kapaklı).
+Kist hidatik | *Echinococcus granulosus* larvasının karaciğer ve akciğerde oluşturduğu içi sıvı dolu kist.
+Sistiserkoid | *Hymenolepis nana*'nın ara konakta (pire) oluşan larva evresi.
+@/KAVRAMLAR
+## 10.2 Taenia saginata: sığır tenyası
+*Taenia saginata* ==çiğ/az pişmiş sığır etiyle== bulaşır; dışkıda hareketli beyaz halkalar (proglottid) görülür. Kasap gibi çiğ sığır eti tadan kişide tipiktir. Lümendeki erişkin tenyanın tedavisinde ==prazikuantel== (ya da niklozamid) kullanılır. Prazikuantelin mekanizması sınavda tarif edilir: ==hücreye kalsiyum (Ca²⁺) girişini artırıp tegümenti bozarak spastik felç== yapar. Çeldiriciler nematod/filarya ilaçlarıdır: piperazin ve ivermektin flask felç yapan nematod ilaçları, levamizol nematod, bitionol trematod ilacıdır.
+@SORU 2025-26-16 | Çiğ sığır eti + proglottid + Ca²⁺/spastik felç mekanizması → prazikuantel
+## 10.3 Diphyllobothrium latum: balık tenyası
+*Diphyllobothrium latum* ==çiğ/az pişmiş balıkla== bulaşır. İki ayırt edici özelliği vardır: ==dışkıda kapaklı (operkulumlu) yumurta== ve ==B₁₂ vitaminini bağırsakta tüketerek megaloblastik (pernisiyöz benzeri) anemi== yapması. "Uzakdoğu yemekleri / çiğ balık" öyküsü ve kapaklı yumurta bu tenyayı gösterir.
+@SORU 2025-26-27 | Megaloblastik anemi yapan helmint → Diphyllobothrium latum
+@SORU 2025-26-32 | Uzakdoğu/çiğ balık + kapaklı yumurta → Diphyllobothrium latum
+## 10.4 Hymenolepis nana: cüce tenya
+*Hymenolepis nana* (cüce tenya) en küçük insan tenyasıdır. ==Yumurtası pire gibi bir ara konakta sistiserkoid larvaya dönüşür; bu pirenin yutulmasıyla== bağırsakta erişkin olur (yumurtayla ara konaksız, doğrudan da bulaşabilir). Çeldiriciler etle (*T. saginata* sığır, *T. solium* domuz, *D. latum* balık) ya da su bitkisiyle (*Fasciola*) bulaşır.
+@SORU 2025-26-25 | Yumurtası pirede sistiserkoid olup pireyle bulaşan → Hymenolepis nana
+## 10.5 Echinococcus granulosus: kist hidatik
+*Echinococcus granulosus*'un larvası insanda ==karaciğer ve akciğerde kist hidatik== yapar; köpek ara/son konak, insan rastlantısal ara konaktır. Doku içindeki kistin tedavisinde ==iyi emilen, lipofilik albendazol== kullanılır (gerekirse cerrahi/PAIR ile birlikte). Çeldiriciler başka parazitlerin ilaçlarıdır: levamizol ve piperazin nematod, oksamnikin şistozomiyaz, metrifonat *S. haematobium* ilacıdır.
+@SORU 2025-26-17 | Kist hidatik (Echinococcus larvası) tedavisi → albendazol
+## 10.6 Trematodlar: Fasciolopsis buski ve Fasciola hepatica
+Trematodlar yerleştikleri organa göre ayrılır. ==*Fasciolopsis buski* bağırsağa yerleşen dev bir trematoddur==; su bitkileriyle bulaşır, ==karın ağrısı, ishal, ödem ve eozinofili== yapar, ==tanı dışkıda (en büyük helmint) yumurtasının görülmesiyle== konur. Çeldiriciler karaciğer/safra yolu trematodudur (*Fasciola*, *Clonorchis*, *Opisthorchis*); *Trichuris* ise bir nematoddur.
+@SORU 2025-26-21 | Bağırsak yerleşimli, ödem-eozinofili yapan trematod → Fasciolopsis buski
+*Fasciola hepatica* ise su teresiyle bulaşıp safra yollarına yerleşir; kırsalda yaşayan, sağ üst kadran ağrısı, ateş ve ürtiker olan hastada düşünülür. ==Hem erken hem geç döneminde ilk tercih triklabendazoldür== (bitionol alternatif). Prazikuantel *Fasciola*'da zayıftır; niklozamid ve mebendazol sestod/nematod, pirantel nematod ilacıdır.
+@SORU 2025-26-19 | Su teresi + safra yolu + Fasciola hepatica tedavisi → triklabendazol

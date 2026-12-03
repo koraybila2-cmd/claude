@@ -1,0 +1,26 @@
+# 11 | Antihelmintik ilaçlar: solucanı hangi noktadan vurmalı? | c11
+@KANCA Solucanı öldürmenin iki yolu var: ya kaslarını kasıp kilitlemek (spastik felç), ya da tümüyle gevşetip bağırsağın onu dışarı atmasını sağlamak (flask felç). İki zıt mekanizmayı karıştırmak, sınavın en sevdiği tuzaktır. || Bölüm 11 · Antihelmintik ilaçlar
+@KAVRAMLAR
+Spastik felç | Kasın kasılı kalması. Pirantel ve prazikuantel bunu yapar; kurt kasılıp tutunamaz.
+Flask (gevşek) felç | Kasın gevşeyip felç olması. Piperazin ve ivermektin bunu yapar; kurt gevşer, bağırsak onu atar.
+Mikrotübül | Hücre iskeletinin boru biçimli yapısı. Benzimidazoller (albendazol, mebendazol) sentezini bozar.
+GABA | İnhibitör (baskılayıcı) sinir ileticisi. Piperazin ve ivermektin GABA/klor kanalı yoluyla kası gevşetir.
+Kolinesteraz | Asetilkolini yıkan enzim. İnhibe edilirse asetilkolin birikir, kas kasılır (metrifonat).
+@/KAVRAMLAR
+## 11.1 İlaç-mekanizma eşleşmeleri
+Antihelmintikler etki noktalarıyla ezberlenir; sınav bir eşleşmeyi bozup yanlışı sordurur:
+| İlaç | Mekanizma | Felç türü
+|% 30 48 22
+| ==Albendazol, mebendazol== | ==mikrotübül sentezini bozar== | –
+| ==Pirantel pamoat== | ==antikolinesteraz + nikotinik uyarı== | ==spastik==
+| ==Prazikuantel== | ==hücreye Ca²⁺ girişini artırır== | ==spastik==
+| ==Piperazin== | ==GABA agonisti, klor kanalını açar== | ==flask==
+| ==İvermektin== | ==GABA aracılı iletimi uyarır== | ==flask==
+| ==Niklozamid== | ==anaerobik metabolizmayı (oksidatif fosforilasyon) engeller== | –
+|= Antihelmintik ilaçların etki mekanizmaları.
+Bu yılki yanlış eşleşme ==“prazikuantel – potasyum geçirgenliğini azaltarak flask felç”ti==. Doğrusu: prazikuantel ==kalsiyum (Ca²⁺) girişini artırıp spastik felç== yapar. Öteki eşleşmeler (albendazol-mikrotübül, piperazin-GABA, niklozamid-anaerobik metabolizma, ivermektin-GABA/flask) doğrudur.
+@SORU 2025-26-18 | Yanlış ilaç-mekanizma eşleşmesi → "prazikuantel - K⁺ azaltarak flask felç"
+## 11.3 Sestod ve trematodlara etkili ilaçlar
+Trematod tedavisinde birkaç ilke sınavda sorulur: ==şistozomiyazda prazikuantel, metrifonat ve oksamnikin==; ==metrifonat kolinesterazı inhibe edip felç yapar== (ve *S. haematobium*'a etkilidir); ==bitionol mitokondriyal solunumu engeller, *Fasciola*'da (triklabendazolün alternatifi olarak) kullanılır==; ==prazikuantel *Paragonimus*'ta ilk tercihtir.==
+İvermektin bir **nematod/filarya** ilacıdır: ==trematodda kullanılmaz ve ağızdan verilir.== Bu yüzden bu yılki yanlış ifade ==“ivermektin trematodda sık kullanılır, sadece parenteral uygulanır”== idi — iki yönüyle de yanlıştır.
+@SORU 2025-26-20 | Trematod ilaçları için yanlış ifade → "ivermektin trematodda sık kullanılır, sadece parenteral"

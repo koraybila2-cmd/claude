@@ -1,0 +1,27 @@
+# * | Bu kitap nasıl okunur? | giris
+@KANCA Bu yılın 49 sorusundan 20'si önceki altı sınavda aynen sorulmuştu, 7'sinin kökü aynıydı ama başka bir şık doğru kabul edildi. Kalan 22 soru yeni bir kalıpla geldi; yine de hepsinin bilgisi önceki yıllarda bir biçimde soruldu. || MSD-7 · 2019-20 ile 2025-26 arasındaki yedi sınavın karşılaştırması
+Bu kitap MSD-7'nin **2025-26 sınavındaki 49 soruyu** çözümleriyle verir (kaynak dosyada 8. soru yok). Sorular sınav sırasıyla değil, **ders kitabının bölüm sırasıyla** dizilmiştir: aynı konudaki sorular yan yana gelir ve her sorunun önünde onu çözmek için gereken **özet konu anlatımı** bulunur. Sınav sırasına göre dizin bu bölümün sonundadır; dizindeki sayfa numarasına tıklayınca soruya gidilir.
+### Bir konu nasıl dizildi?
+1. **Başlık ve şerit.** “Sınavda bu konu” şeridi, konudan 7 yılda kaç soru çıktığını ve yıllara dağılımını gösterir. Şeridin **SUNUM** satırı konunun ders sunumlarında olup olmadığını söyler: var, kısmen, yok ya da okunamadı. Bölüm başındaki çubuk grafik bütün bölümün 7 yıllık soru sayısıdır.
+2. **Özet anlatım.** Soruyu çözmek için gereken bilgi, konuyu ilk kez gören biri düşünülerek yazıldı. Her bölüm “Başlamadan önce” kavram tablosuyla açılır. ==Sarı vurgulu== yerler 7 yılın çıkmış sorularında sorulan bilgidir.
+3. **Soru kartı.** Sorunun kökü ve şıkları. Doğru şık koyu yeşil-mavi yazılır ve ✓ ile işaretlidir. Kartın başındaki rozet sorunun kaç kez sorulduğunu gösterir.
+4. **Çözüm.** Doğru cevabın gerekçesi ve her çeldiricinin neden yanlış olduğu.
+5. **Geçmişte benzer sorular.** Önceki altı sınavda (2019-20 → 2024-25) bu soruya benzeyen sorular, doğru cevaplarıyla birlikte. Kökü bu yılınkiyle neredeyse aynı olanlar tabloda tek satırda, “ne değişti?” notuyla verilir. Ötekiler kökü ve şıklarıyla tam yazılır; o yılın doğru şıkkı ✓ ile işaretlidir.
+### Rozetler ve etiketler
+| Rozet ya da etiket | Anlamı
+|% 28 72
+| **7 YILDA n KEZ** | Aynı soru (aynı kök, aynı doğru bilgi) yedi sınavın n'sinde çıktı; bu yıl dahil. Turuncu rozet 3 ve üzerini, altın rengi 2 kezi gösterir.
+| **YENİ SORU** | Bu soru kalıbı önceki altı sınavda yok. Altındaki kutu, aynı bilginin daha önce nasıl sorulduğunu gösterir.
+| **+n AYNI KÖK** | Aynı kökle sorulup başka bir şıkkın doğru kabul edildiği n soru daha var.
+| **AYNI SORU** | Kök ve doğru bilgi aynı; şıkların sırası ya da yazımı değişmiş olabilir.
+| **AYNI KÖK · FARKLI CEVAP** | Soru kökü aynı, ama şıklar değişmiş ve başka bir şık doğru. Bu sorular çeldiricilerin de ezberlenmesi gerektiğini gösterir.
+| **AYNI BİLGİ · BAŞKA SORU** | Bu yılın sorusundaki bilgi başka bir soru kalıbıyla, kimi zaman tersinden sorulmuş.
+| **ORTAK ŞIKLAR** | Aynı şık havuzuyla (ör. aynı beş parazit) başka bir özellik sorulmuş. Bir yılın çeldiricisi başka bir yılın cevabıdır.
+|= Kitapta kullanılan rozetler.
+### Sayılarla 2025-26 sınavı
+En çok tekrar eden sorular su ve besin kaynaklı salgınlardan geldi: **kaynağa yönelik müdahaleler** (S9) yedi sınavın yedisinde de soruldu; enfeksiyon zincirinin en zayıf halkası (S14), su-besin hastalıklarının özellikleri (S12) ve besin entoksikasyonu (S13) altışar kez çıktı. Dehidratasyon derecesi (S5) ve *Fasciolopsis buski* (S21) beşer kez soruldu.
+@OZETTABLO
+@SAYFA
+### Sınav sırasıyla sorular
+Tablodaki “7 yılda” sütunu aynı sorunun kaç sınavda çıktığını, parantezdeki sayı aynı kökle farklı cevaplı soruları gösterir. Sayfa numarası soruya bağlantıdır.
+@DIZIN

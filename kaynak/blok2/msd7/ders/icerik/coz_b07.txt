@@ -1,0 +1,32 @@
+# 7 | Toksin kaynaklı ishaller: zehir yemekte mi, bağırsakta mı? | c7
+@KANCA Kremalı pastadan bir saat sonra kusan hastaya antibiyotik hiçbir işe yaramaz; çünkü ortada çoğalan bir bakteri değil, pastada önceden hazırlanmış bir zehir vardır. Toksinin nerede yapıldığını bilmek, hem tanıyı hem tedaviyi belirler. || Bölüm 7 · Toksin kaynaklı ishaller
+@KAVRAMLAR
+Ekzotoksin | Bakterinin dışarı salgıladığı protein toksin. Isıya çoğu duyarlıdır (stafilokok enterotoksini hariç).
+Endotoksin | Gram negatif bakterinin lipid A'sı; salgılanmaz, bakteri parçalanınca açığa çıkar.
+Enterotoksin | Bağırsak epiteline etki edip su-tuz salgısını artıran ekzotoksin.
+Sekretuvar ishal | Bağırsağın lümene aktif sıvı salgılamasıyla oluşan, bol sulu, iltihapsız ishal. Mukozaya invazyon yoktur.
+İnvaziv (iltihaplı) ishal | Bakterinin mukozayı işgal etmesiyle oluşan, dışkıda lökosit-eritrosit görülen ishal.
+Önceden oluşmuş toksin | Besinde, alınmadan önce üretilmiş toksin. Kuluçkası kısadır, kusma ön plandadır.
+Psödomembranöz kolit | *C. difficile* toksinlerinin kolon yüzeyinde oluşturduğu iltihabi zar; antibiyotik sonrası görülür.
+@/KAVRAMLAR
+## 7.2 Kolera: Vibrio cholerae
+*Vibrio cholerae* ==kıvrık, oksidaz ve katalaz pozitif== bir Gram negatif basildir. ==Alkali ortamı sever; zenginleştirme için alkali peptonlu su (APS)== kullanılır. Kolera toksini bağırsak hücresinde cAMP'yi artırıp ==bol sıvı salgısına (sekretuvar ishal)== yol açar; pirinç suyu görünümünde ishal yapar. ==Mide asidine duyarlıdır==, hastalık için yüksek doz bakteri gerekir; bağırsakta kalır, kana geçmez.
+Bu yılki yanlış ifade ==“*Enterobacteriaceae* ailesindendir”di==. *Vibrio* bu aileden **değildir**: *Enterobacteriaceae* oksidaz negatiftir, *Vibrio* ise oksidaz pozitif ve kıvrıktır.
+@SORU 2025-26-48 | Vibrio cholerae için yanlış ifade → "Enterobacteriaceae ailesindendir"
+## 7.3 Staphylococcus aureus: kremalı pasta ve ani kusma
+*Staphylococcus aureus* besin zehirlenmesi, ==önceden oluşmuş ısıya dayanıklı enterotoksinle== olur. Kremalı pasta gibi elle hazırlanıp oda ısısında bekleyen besinde bakteri çoğalıp toksinini üretir; toksin alınınca ==1-6 saatte ani kusma== başlar, ishal geri plandadır, ateş yoktur. Ortak besini yiyenlerde aynı tablonun görülmesi ortak kaynaklı zehirlenmeyi gösterir. Dışkıdaki az sayıda lökosit tanıyı değiştirmez; bu tipik olarak iltihapsız bir tablodur.
+@SORU 2025-26-1 | Kremalı pasta + 1 saatte kusma + ortak besin → S. aureus
+Tedavi, hazır toksinle gelen her besin zehirlenmesinde aynıdır (Bölüm 1.12): ==antibiyotik toksini etkisizleştirmez==; yapılacak şey hemodinamik durumu değerlendirip sıvı açığını karşılamaktır. Tablo 24-48 saatte kendiliğinden geçer.
+@SORU 2025-26-2 | Önceki hastada (S. aureus) tedavi → sıvı açığının karşılanması
+## 7.4 Sekretuvar mı, invaziv mi?
+Toksin kaynaklı ishaller mukozaya girmeden, salgıyı artırarak iş görür; invaziv bakteriler ise mukozayı işgal eder. Ayrımın pratik sonucu dışkıdaki lökosittir: ==sekretuvar ishalde dışkı lökositsiz, invaziv ishalde lökositlidir.== ==*Bacillus cereus* enterotoksinleriyle sekretuvar ishal== yapar; mukozaya invazyon yoktur. Çeldiriciler invaziv, iltihaplı ishal etkenleridir: EIEC, *Shigella*, *Campylobacter jejuni*, *S.* Typhimurium.
+@SORU 2025-26-37 | Sekretuvar ishal yapan toksin etkeni → Bacillus cereus
+## 7.7 Clostridioides difficile
+*Clostridioides difficile* ==Gram pozitif, sporlu, zorunlu anaerop== bir basildir. Antibiyotik normal florayı bozunca aşırı çoğalır ve toksinleriyle ==antibiyotikle ilişkili psödomembranöz enterokolit== yapar: ==karın krampı, lökositoz, ateş==. ==Tanı dışkıda toksin (enterotoksin/sitotoksin) gösterilmesiyle== konur.
+Bu yılki yanlış ifade ==“bilinen en güçlü toksini üretir”di==: bilinen en güçlü toksin ==botulinum== toksinidir. Ek olarak E şıkkındaki ==“Gram negatiftir”== de yanlıştır; *C. difficile* Gram pozitiftir. (Kayıtlı anahtar C'dir; iki yanlış şık bulunduğu Notlar'da belirtilmiştir.)
+@SORU 2025-26-41 | C. difficile için yanlış ifade → "bilinen en güçlü toksini üretir"
+> Dikkat: E şıkkı (“Gram negatiftir”) de yanlıştır. Sınav anahtarı C'yi işaretlemiştir; iki yanlış şıklı bu soru Notlar bölümünde kayıtlıdır.
+## 7.9 Listeria monocytogenes
+*Listeria monocytogenes* ==buzdolabı sıcaklığında (soğukta) üreyebilen== Gram pozitif bir basildir; pastörize edilmemiş süt, peynir ve hazır et ürünleriyle bulaşır. Sağlıklı kişide ateşli gastroenterit yapar; ==gebe, yenidoğan ve bağışıklığı baskılanmış kişide sepsis ve menenjit== yapar. ==Yenidoğan menenjiti etkeni== olarak sorulur.
+Çeldiricilerden *Yersinia* da soğukta ürer, ama tipik yenidoğan menenjiti etkeni *Listeria*'dır; *V. parahaemolyticus*, *B. cereus* ve *C. perfringens* bu tabloyu yapmaz.
+@SORU 2025-26-46 | Soğukta üreyen, yenidoğan menenjiti yapan etken → Listeria monocytogenes

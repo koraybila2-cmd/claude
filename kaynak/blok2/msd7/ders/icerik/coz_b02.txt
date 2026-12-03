@@ -1,0 +1,39 @@
+# 2 | Dehidratasyon: şekerli tuzlu su neden hayat kurtarır? | c2
+@KANCA Bebeğin vücudunun yaklaşık dörtte üçü sudur ve günlük su değişimi erişkinin kat kat üstündedir. Birkaç saatlik ishal onu ağır dehidratasyona sürükleyebilir; kurtaran ise bir paket tuz ve şekerdir. || Bölüm 2 · Dehidratasyon
+@KAVRAMLAR
+Dehidratasyon | Kaybedilen suyun alınandan fazla olması. Ağırlığı, kaybedilen suyun vücut ağırlığına oranıyla (%) ifade edilir.
+ADH (antidiüretik hormon) | Hipofizden salgılanan, böbreğin toplayıcı kanallarına suyu geri emdiren hormon. Artarsa su tutulur, azalırsa su idrarla kaybedilir.
+Solüt yükü | Böbreğin idrarla atması gereken çözünmüş madde (sodyum, üre, glukoz) miktarı. Artarsa bu maddeler suyu da idrara sürükler; buna ozmotik diürez denir.
+İnsensibl kayıp | Fark edilmeden deri ve solunumla kaybedilen su. Ateş, sıcak ortam ve hızlı solunumda artar.
+Turgor | Derinin gerginliği. Dehidratasyonda çimdiklenen deri geç düzelir.
+*Cutis marmorata* | Dolaşım bozulduğunda ekstremite derisinde görülen alacalı, mermer görünümü.
+ORS | Oral rehidratasyon solüsyonu: belirli oranda tuz (sodyum, potasyum, sitrat) ve glukoz içeren, ağızdan verilen sıvı.
+@/KAVRAMLAR
+## 2.3 Dehidratasyonun nedenleri
+Dehidratasyon üç yoldan gelişir: ==sıvı alımının azalması==, ==kaybın artması== ya da ikisi birden. En sık neden ==akut gastroenterittir==: ishal ve kusmayla su ve elektrolit kaybedilir.
+Böbrek de su kaybettirebilir. İdrardaki çözünmüş madde arttığında, örneğin kontrolsüz diyabette glukoz idrara geçtiğinde, bu maddeler suyu da beraberlerinde idrara sürükler. Bu yüzden ==böbrek solüt yükünün artması== dehidratasyon yapar. ==ADH'nin azalması== (diyabet insipidus) böbreğin suyu geri emmesini engeller; idrar sulanır ve su kaybedilir. ==İnsensibl kayıpların artması== (ateş, sıcak hava, hızlı solunum) da fark edilmeden su kaybettirir.
+Bu mekanizmaların tersi su tutar: ==ADH'nin artması dehidratasyon yapmaz==; tersine su fazlalığına ve hiponatremiye yol açar. ==Solüt yükünün azalması== da su kaybettirmez.
+@DIKKAT Yön tuzağı | Soru her yıl aynı listeden gelir ve doğru şık “ters çevrilmiş” mekanizmadır. ADH **azalması**, solüt yükünün **artması** ve insensibl kaybın **artması** neden; ADH **artması**, solüt yükünün **azalması** ve insensibl kaybın **azalması** neden değildir.;;Şıkkı okurken yalnız terimi değil, sondaki “artma/azalma” sözcüğünü okuyun.
+@SORU 2025-26-7 | Dehidratasyon nedenlerinde yer almayan → ADH miktarında artma
+## 2.4 Dehidratasyonun derecesi: bulgular neden bu sırayla çıkar?
+Vücuttaki su üç bölmededir: hücre içi, hücreler arası (interstisyum) ve damar içi. İshalle kaybedilen sıvı önce **interstisyumdan** çekilir; damar içi hacim bir süre bu yedekle korunur. Bu yüzden bulgular sırayla çıkar: önce susuzluk ve mukoza kuruluğu, sonra doku bulguları (turgor azalması, çökük göz ve fontanel), en son **dolaşım, beyin ve böbrek** bulguları.
+| Bulgu | Hafif (%3-5) | Orta (%6-9) | Ağır (≥ %10)
+|% 22 24 26 28
+| Bilinç | normal, susamış | huzursuz, irritabl | ==letarjik ya da komatöz==
+| Nabız, kalp hızı | normal | hızlı | hızlı, dolgunluğu azalmış
+| Kan basıncı | normal | normal | ==normal ya da düşük== (çocukta geç bulgu)
+| Deri | normal | turgor azalmış | ==soğuk, alacalı ekstremite (*cutis marmorata*)==
+| Göz, fontanel, mukoza | normal ya da hafif kuru | çökük, kuru | çok çökük, çok kuru
+| İdrar | normal ya da hafif azalmış | azalmış, koyu | ==saatte 0,5-1 ml/kg'ın altı==, anüri
+| Tedavi | ORS 50 ml/kg | ORS 100 ml/kg | damar yolu
+|= Klinik bulgulara göre dehidratasyon derecesi. ORS miktarları 4-6 saatte verilir.
+Sınavda bu tablo bir vaka gibi sorulur. Anahtar şudur: ==dolaşım bozulmuşsa (soğuk alacalı deri, düşük ya da sınırda kan basıncı), bilinç bulanmışsa ve idrar neredeyse kesilmişse tablo %10 ve üzeri, ağır dehidratasyondur== ve damar yolu tedavisi gerekir. ==Dışkının kıvamı dereceyi belirlemez==; susuzluk, bilinç, gözyaşı ve ortostatik hipotansiyon belirler.
+@SORU 2025-26-5 | Dolaşım, bilinç ve idrar bulguları bozulmuş hasta → %10 ve üzeri, ağır dehidratasyon
+## 2.6 Ağızdan sıvı tedavisi (ORS)
+ORS'nin işe yaramasının nedeni ince bağırsaktaki **SGLT1** taşıyıcısıdır: bu taşıyıcı glukozu ve sodyumu birlikte içeri alır, su da sodyumun peşinden gider. İshalde bağırsak salgı yapıyor olsa bile bu taşıyıcı çalışmaya devam eder; bu yüzden ORS ==bilinci açık ve yutabilen her hastaya, yenidoğan dahil her yaşta ve etkeni ne olursa olsun her ishalde== verilebilir. ==Ateş ORS'ye engel değildir.== ORS hem var olan açığı kapatmak (rehidratasyon) hem de süren kayıpları yerine koymak (idame) için kullanılır.
+Hazırlama sırası sınavın en sevdiği konudur:
+1. Eller yıkanır; ==hazır ORS paketi== kullanılır (sağlık kuruluşu ya da eczaneden). ==Evdeki malzemeyle tuz, şeker, bikarbonat tartıp karışım yapmak önerilmez==: oran bozulursa karışım zarar verir.
+2. ==Su önce kaynatılır ve soğutulur; paket soğumuş suya eklenir.== ==Paketi ekledikten sonra kaynatmak yanlıştır==: su buharlaşır, karışım yoğunlaşır (hipernatremi riski), glukoz da ısıyla bozulabilir.
+3. Bir paket bir litre suya karıştırılır; kabın ağzı kapatılır. ==24 saat sonra artan dökülür==, gerekirse taze hazırlanır.
+4. Rehidratasyon için ==hafif dehidratasyonda 50 ml/kg, orta dehidratasyonda 100 ml/kg ORS 4-6 saatte== küçük yudumlarla içirilir; sonra her sulu dışkıdan sonra kayıp kadar verilir.
+@SORU 2025-26-6 | ORS hazırlanırken ve verilirken yanlış uygulama → paketi suya ekleyip 10 dakika kaynatmak

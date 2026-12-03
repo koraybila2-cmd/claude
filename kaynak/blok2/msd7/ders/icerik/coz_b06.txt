@@ -1,0 +1,42 @@
+# 6 | Enterik invaziv bakteriler: Salmonella, Shigella, E. coli, Yersinia, Campylobacter | c6
+@KANCA Bir hamburger yedikten iki gün sonra kanlı ishal başlıyor, ardından böbrekler duruyor. Aynı aileden bir başka bakteri ise bağırsağı hiç aşmadan, yalnız bir toksinle çocuğu böbrek yetmezliğine sürükler. Bu bölüm bağırsağı istila eden bakterileri ve kimliklerini ayırt eden testleri anlatır. || Bölüm 6 · Enterik bakteriler
+@KAVRAMLAR
+Antijen | Bağışıklık sisteminin tanıdığı, bakteriyi sınıflamaya yarayan yüzey yapıları. Enterobakterilerde O, H ve kapsül antijenleri kullanılır.
+O antijeni | Hücre duvarındaki lipopolisakkaridin (LPS) dış polisakkarit kısmı. Isıya dayanıklıdır; serogrupları belirler.
+H antijeni | Kamçı (flagella) proteini. Yalnız hareketli bakterilerde bulunur; serotip ayrımına katılır.
+Vi antijeni | *S.* Typhi'de bulunan, O antijenini örten kapsül (kılıf) antijeni. Yalnız birkaç serotipte vardır.
+Lipid A | LPS'nin hücre zarına gömülü kısmı; **endotoksin** budur. Kana geçince ateş ve şok yapar.
+Enterik ateş (tifo) | *S.* Typhi'nin kana geçerek yaptığı ateşli sistemik hastalık; gastroenteritten farklıdır.
+Shiga toksini | EHEC ve *Shigella dysenteriae*'nin ürettiği, hücre protein sentezini durduran toksin; HÜS'e yol açar.
+TSI | Üç şekerli demirli besiyeri; dip/yatık renk, H₂S ve gazla bakteriyi ayırır.
+@/KAVRAMLAR
+## 6.2 Antijenler ve Kauffmann-White şeması
+*Salmonella* serotipleri yüzey antijenleriyle tanımlanır; sınav bu antijenlerin özelliklerini sorar:
+- ==O (somatik) antijeni== hücre duvarı LPS'sinin polisakkarit kısmıdır; ==serogrupları belirler== ve ==IgM== tipi antikor yaptırır.
+- ==H (kamçı) antijeni== proteindir; ==yalnız hareketli türlerde== bulunur ve ==IgG== yaptırır.
+- ==*Salmonella* serogruplara O'ya, serotiplere O ve H'nin birlikteliğine göre ayrılır.== ==Vi antijeni sınıflamanın temeli değildir==; yalnız birkaç serotipte (özellikle *S.* Typhi) bulunan, O'yu örten bir kapsüldür.
+- ==*S.* Typhi ve *S.* Paratyphi safra kesesinde yıllarca yaşayıp kronik taşıyıcılık== yapabilir; taşıyıcı tanısında Vi antikoru aranır.
+@SORU 2025-26-49 | Salmonella için doğru olmayan → "Vi antijenine göre serotiplere ayrılır"
+## 6.3 Endotoksin: ateş ve şok nereden gelir?
+Gram negatif bakterinin dış zarındaki LPS üç parçadır: en dışta O antijeni, ortada çekirdek şeker, en içte zara gömülü ==lipid A==. ==Endotoksin, işte bu lipid A'dır.== Bakteri parçalandığında açığa çıkar, makrofajları uyarır; salınan sitokinler ==ateş, önce lökopeni sonra lökositoz, damar genişlemesi ve kan basıncı düşüklüğü==, ağır olguda ==endotoksik (septik) şok== yapar. Enterik ateş tablosundaki bu klinik tam da lipid A'nın işidir.
+Çeldiriciler bakterinin öteki yapılarıdır: H ve O antijenleri tanıda kullanılır ama bu tabloyu yapmaz; Vi örtücü kapsüldür.
+@SORU 2025-26-43 | Enterik ateşte ateş-lökopeni-şok yapan yapı → Lipid A
+## 6.5 Tanı ve TSI: hangi profil hangi bakteri?
+TSI besiyeri bir tüpte üç bilgi verir: dip (glukoz), yatık yüzey (laktoz/sükroz) ve H₂S (siyahlaşma). *S.* Typhi'nin profili ezberlenmelidir: ==laktozu fermente etmez (yatık kırmızı), glukozu fermente eder (dip sarı), H₂S yapar ama genellikle gaz yapmaz, hareketlidir.==
+Bu yıl bu profil (EMB'de üreme, laktoz negatif, hareketli, TSI dip sarı/yatık kırmızı, H₂S pozitif, gazsız, *Enterobacteriaceae*) verilip etken soruldu: ==*Salmonella* Typhi==. Çeldiriciler: *Shigella* hareketsiz ve H₂S negatiftir; EHEC O157 laktoz pozitiftir; *C. difficile* Gram pozitif anaeroptur, bu besiyerlerinde üremez.
+@SORU 2025-26-44 | Laktoz (−), hareketli, H₂S (+), gazsız Enterobacteriaceae → Salmonella Typhi
+## 6.7 Shigella'yı kendi içinde ne ayırır?
+*Shigella* türleri (A: *dysenteriae*, B: *flexneri*, C: *boydii*, D: *sonnei*) birbirine çok benzer: ==hepsi hareketsiz (H antijeni yok), gaz yapmaz, üreaz negatiftir.== Bu yüzden ==gaz, üreaz ve hareket tür içi ayrıma yaramaz.== Türler birbirinden ==mannitole etki== (II; *S. dysenteriae* mannitol negatif, diğerleri pozitif) ve ==laktoza geç etki== (III; *S. sonnei* geç pozitif) ile, serolojik gruplamayla ayrılır.
+@SORU 2025-26-36 | Shigella'yı tür içinde ayıran testler → mannitole ve laktoza etki (II, III)
+## 6.8 EHEC O157:H7 ve hemolitik üremik sendrom
+Enterohemorajik *E. coli* (EHEC, O157:H7) az pişmiş kıyma, hamburger ve pastörize edilmemiş süt ve meyve suyuyla bulaşır. Bağırsağa tutunur ama derine invaze olmaz; asıl zararı ==Shiga toksinidir.== Toksin önce kanlı ishal, sonra kana karışıp böbrek ve diğer küçük damarların endotelini hasarlayarak ==hemolitik üremik sendromu== yapar: ==akut böbrek yetmezliği (kreatinin ↑), trombositopeni ve hemolitik anemi==.
+Bu yılki vaka klasikti: fast-food, 48 saat sonra kanlı ishal, ardından kreatinin yüksek, trombosit ve hemoglobin düşük, hipotansif çocuk → ==*E. coli* O157:H7.== ==EHEC'te antibiyotik HÜS riskini artırdığı için verilmez== (Bölüm 1.12). Çeldiriciler HÜS yapmaz: EPEC bebek ishali, *S.* Typhimurium ateşli gastroenterit, *Shigella* dizanteri, ETEC sulu turist ishali yapar.
+@SORU 2025-26-42 | Fast-food sonrası kanlı ishal + HÜS → E. coli O157:H7
+## 6.9 Yersinia enterocolitica
+*Yersinia enterocolitica* ==soğukta üreyebilen==, ==oksidaz negatif, üreaz pozitif, fakültatif anaerop Gram negatif== bir basildir. Domuz başta olmak üzere çiftlik ve evcil hayvanların bağırsağında bulunur; ==demir yükü fazla olanlarda ve desferoksamin alanlarda septisemi== yapar, apandisiti taklit eden mezenterik lenfadenit yapabilir. ==Soğuk zenginleştirmesi fosfat tamponlu tuzlu suda== yapılır.
+Bu yılki yanlış ifade buydu: ==“alkali peptonlu suda soğuk zenginleştirme yapılır”==. Alkali peptonlu su *Vibrio*'nun zenginleştirme besiyeridir; *Yersinia*'nınki değildir.
+@SORU 2025-26-45 | Yersinia için yanlış ifade → "alkali peptonlu suda soğuk zenginleştirme"
+## 6.10 Campylobacter jejuni
+*Campylobacter jejuni* az pişmiş kümes hayvanı ve pastörize edilmemiş sütle bulaşır; ==dışkıda eritrosit ve lökosit== görülen iltihaplı ishal yapar. ==Oksidaz ve katalaz pozitiftir==, kıvrık (martı kanadı) Gram negatif basildir, ==Skirrow besiyerinde, 42 °C'de== ürer. Polar kamçısıyla ==her zaman hareketlidir.==
+Bu yılki yanlış ifade ==“motilite sıcaklığa bağlı olarak değişir”di==: *Campylobacter*'ın hareketi sıcaklığa bağlı değişmez; sıcaklığa bağlı olan, 42 °C'de üreyebilme özelliğidir.
+@SORU 2025-26-50 | Campylobacter için yanlış ifade → "motilite sıcaklığa bağlı değişir"

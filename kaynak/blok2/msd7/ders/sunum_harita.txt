@@ -15,7 +15,7 @@
 1.9 | var | İshal sunumu (epidemiyoloji)
 1.10 | kismen | İshal sunumu (yalnız virüs listesi)
 1.11 | kismen | İshal sunumu (epidemiyolojik ipuçları)
-1.12 | yok | İshal sunumunda yok
+1.12 | okunamadi | İshal sunumunda yok; Kaleli sunumunun tedavi kısmı okunamadı
 1.13 | kismen | İshal sunumu (dirençli ishal)
 # ---- Bolum 2 (hicbir sunumda yok)
 2.1 | yok | Sunumda yok

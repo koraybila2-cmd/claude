@@ -1,0 +1,29 @@
+# 5 | Laboratuvarın dili: bakteriyi nasıl tanırız? | c5
+@KANCA Dışkı kültüründe yüzlerce bakteri ürer; çoğu zararsız flora. Laboratuvar, aranan patojeni bu kalabalıktan birkaç basit soruyla ayırır: Hangi besiyerinde ürüyor? Laktozu parçalıyor mu? Üreaz yapıyor mu? || Bölüm 5 · Mikrobiyoloji laboratuvarı
+@KAVRAMLAR
+Seçici besiyeri | İstenmeyen bakterilerin üremesini baskılayıp aranan etkeni öne çıkaran besiyeri.
+Ayırt edici (indikatörlü) besiyeri | Bir şekeri parçalayan ve parçalamayan bakteriyi farklı renkte koloni verdirerek ayıran besiyeri.
+Laktoz fermentasyonu | Bakterinin laktozu parçalayıp asit üretmesi. Çoğu bağırsak florası (*E. coli*) laktoz pozitiftir; *Salmonella* ve *Shigella* laktoz negatiftir.
+H₂S üretimi | Bazı bakterilerin kükürtlü bileşikleri parçalayıp hidrojen sülfür gazı üretmesi; besiyerinde siyah renk verir (*Salmonella* pozitif).
+Üreaz | Üreyi parçalayan enzim. *Proteus* ve *Yersinia* pozitif; *Salmonella* ve *Shigella* negatiftir.
+Oksidaz | Solunum zincirindeki bir enzimin testi. *Enterobacteriaceae* negatif; *Vibrio* ve *Campylobacter* pozitiftir.
+*Enterobacteriaceae* | Oksidaz negatif, glukozu fermente eden, Gram negatif bağırsak basilleri ailesi (*E. coli*, *Salmonella*, *Shigella*, *Yersinia*).
+@/KAVRAMLAR
+## 5.6 Besiyerleri: hangi etken için hangi tuzak?
+Her seçici besiyeri belirli bir etkeni yakalamak için tasarlanmıştır. Sınav bu eşleşmeleri karıştırıp doğru olanı ya da yanlış olanı sorar. Ezberlenmesi gereken eşleşmeler:
+| Besiyeri | Hangi etken için?
+|% 42 58
+| ==TCBS== | ==*Vibrio cholerae*== (alkali ortamı sever; sarı koloni)
+| ==CIN (sefsulodin-irgasan-novobiyosin)== | ==*Yersinia enterocolitica*== (öküz gözü koloni)
+| ==Skirrow== | ==*Campylobacter jejuni*== (42 °C, mikroaerofil)
+| ==Bizmut sülfit== | ==*Salmonella* Typhi== (siyah koloni, H₂S)
+| Hektoen enterik (HE), SS | *Salmonella* ve *Shigella* (laktoz negatif koloniler)
+| Sorbitol MacConkey (SMAC) | EHEC O157:H7 (sorbitol negatif, renksiz koloni)
+| Alkali peptonlu su (APS) | *Vibrio* zenginleştirmesi
+|= Seçici-ayırt edici besiyerleri ve hedef etkenleri.
+Bu yılki soru doğru eşleştirmeyi istedi: ==*Yersinia enterocolitica* – CIN agar==. Çeldiriciler klasik tuzaklardı: TCBS *Vibrio* içindir (*Salmonella* değil); bizmut sülfit *S.* Typhi içindir (*Shigella* değil); Skirrow *Campylobacter* içindir (*Vibrio* El-Tor TCBS'de ürer); HE *Salmonella*/*Shigella* içindir (*Campylobacter* değil).
+@SORU 2025-26-35 | Doğru etken-besiyeri eşleştirmesi → Yersinia enterocolitica – CIN agar
+## 5.8 Dışkı kültürü yol haritası ve sonucu okumak
+Dışkı kültürü basamaklı bir elektir: koloni önce ürediği besiyeriyle ve laktoz davranışıyla, sonra biyokimyasal testlerle daraltılır. *Salmonella* ve *Shigella*'yı dışlamanın anahtarı iki özelliktir: ==ikisi de laktoz negatiftir ve ikisi de üreaz negatiftir.==
+Bu yılki vakada koloni ==laktoz pozitif== (EMB'de) ve ==üreaz pozitif== çıktı. Bu iki özellik *Salmonella* ve *Shigella*'yı birlikte dışlar: laktozu parçalayan ve üreyi parçalayan bir koloni bu ikisinden biri olamaz. Bu yüzden doğru sonuç ==“*Salmonella-Shigella* üremedi”dir==. (Üreaz pozitifliği *Yersinia* ya da *Proteus*'u düşündürür, ama soru yalnız *Salmonella*/*Shigella* dışlamasını ister.) ==*Campylobacter* bu besiyerlerinde değerlendirilmez==; onu “üremedi” diye eklemek yanlıştır, çünkü hiç aranmamıştır.
+@SORU 2025-26-47 | Laktoz (+) ve üreaz (+) koloni → "Salmonella-Shigella üremedi"

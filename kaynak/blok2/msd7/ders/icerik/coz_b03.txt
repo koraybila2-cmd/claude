@@ -1,0 +1,60 @@
+# 3 | Su ve besin kaynaklı salgınlar: zinciri nerede kırarsınız? | c3
+@KANCA Bir şehirde binlerce kişi aynı sabah ishalle uyanırsa her hastayı tek tek aramak yerine şebeke suyuna bakılır. Su ve besin kaynaklı salgınların sırrı budur: zincir tek bir noktadan kırılabilir. || Bölüm 3 · Halk sağlığı
+@KAVRAMLAR
+Enfeksiyon zinciri | Bir hastalığın yayılması için gereken halkalar: kaynak → bulaşma yolu → sağlam (duyarlı) kişi. Halkalardan biri kırılırsa yayılma durur.
+Kaynak (rezervuar) | Etkeni barındırıp çevreye yayan insan ya da hayvan: hasta, belirtisiz taşıyıcı, enfekte hayvan.
+Taşıyıcı | Belirti göstermediği hâlde etkeni çıkaran kişi. Su-besin hastalıklarında kaynağın çoğu taşıyıcıdır.
+Bulaşma yolu | Etkenin kaynaktan sağlam kişiye taşındığı yol: su, besin, el, sinek.
+Sağlam kişi | Henüz hastalanmamış, hastalığa duyarlı kişi.
+Filyasyon | Bir vakanın nereden bulaştığını (kaynağı) ve kimlere bulaştırmış olabileceğini (temaslıları) araştırmak.
+Ayırma (izolasyon) | **Hastayı** başkalarına bulaştırmayacak biçimde ayırmak.
+Karantina | Hastalığa maruz kalmış ama **sağlam** kişinin, en uzun kuluçka süresi boyunca hareketinin kısıtlanması ve gözlenmesi.
+Sanitasyon | Çevrenin (su, besin, atık) sağlığa uygun hâle getirilmesi.
+Endemik, epidemik | Endemik: bir bölgede sürekli, beklenen düzeyde görülen. Epidemik (salgın): beklenenin belirgin üstünde görülen.
+Besin entoksikasyonu | Besinde önceden oluşmuş toksinin alınmasıyla gelişen hastalık (besin zehirlenmesi).
+@/KAVRAMLAR
+## 3.3 Zincirin en zayıf halkası
+Her hastalıkta zincirin bir halkası ötekilerden daha kolay kırılır; mücadele gücü o halkaya yöneltilir. Su ve besinle bulaşan hastalıklarda bu halka ==bulaşma yoludur==. Nedeni halkaları tek tek düşününce anlaşılır:
+- **Kaynak** çoğu zaman belirtisiz taşıyıcıdır; kimin taşıdığı bilinmez, hepsini bulmak olanaksızdır.
+- **Sağlam kişi** için her etkene karşı aşı yoktur; olanlar da (tifo, kolera, hepatit A) sınırlı koruma sağlar.
+- **Bulaşma yolu** ise tek noktadan denetlenebilir: şebeke suyunun klorlanması ya da bir gıda üretim yerinin denetlenmesi, aynı anda binlerce kişiyi korur.
+Karşılaştırma için: solunum yoluyla bulaşan hastalıklarda (kızamık gibi) havayı denetlemek olanaksızdır; orada en zayıf halka aşıyla korunan sağlam kişidir. ==Taşıyıcı ayrı bir halka değil, kaynağın bir türüdür==; ==soğuk zincir ise aşı ve besin saklama koşuludur, enfeksiyon zincirinin halkası değildir.==
+@SORU 2025-26-14 | Su-besin hastalıklarında enfeksiyon zincirinin en zayıf halkası → bulaşma yolu
+## 3.4 Müdahaleler: hangi halkaya yönelik?
+Salgınla mücadelede her müdahale zincirin bir halkasını hedefler. Sınav, aynı yedi müdahaleyi her yıl verip bir halkaya düşenleri sorar:
+| Halka | Müdahale | Ne yapar?
+|% 18 30 52
+| **Kaynağa yönelik** | ==Filyasyon, ayırma (izolasyon), tedavi, sağlık eğitimi== | Kaynağı bulur, başkalarından ayırır, etkeni hastada ve taşıyıcıda yok eder; hasta ve taşıyıcıya el yıkamayı ve besin hazırlamaktan uzak durmayı öğretir.
+| **Bulaşma yoluna yönelik** | ==Suların dezenfeksiyonu (klorlama), gıda sanitasyonu==; atık su ve dışkının uzaklaştırılması, sinekle mücadele | Etkeni kaynak ile sağlam kişi arasındaki yolda, su ve besinin içinde öldürür.
+| **Sağlam kişiye yönelik** | ==Karantina==; aşılama, koruyucu ilaç | Hastalığa maruz kalan sağlam kişiyi gözler ya da bağışıklar.
+|= Su ve besin kaynaklı salgınlarda müdahalelerin halkalara göre ayrımı.
+En çok karıştırılan ikili **ayırma** ve **karantinadır**. İkisi de bir kişiyi kısıtlar, ama kimi kısıtladıkları farklıdır: ayırmada kısıtlanan **hastadır** (kaynak), karantinada ise etkene maruz kalmış ama henüz hastalanmamış **sağlam kişidir**. Benzer biçimde ==temaslıların aranması filyasyonun bir parçasıdır ve kaynağa yöneliktir.==
+@SORU 2025-26-9 | Kaynağa yönelik müdahaleler → filyasyon, ayırma, tedavi, sağlık eğitimi (I-II-VI-VII)
+@SORU 2025-26-11 | Bulaşma yoluna yönelik müdahale → suların dezenfeksiyonu
+## 3.5 Su ve besinle bulaşan hastalıkların özellikleri
+Bu grubun ortak özellikleri, bulaşmanın nasıl olduğundan çıkar:
+- ==Genellikle dışkı-ağız yoluyla bulaşırlar==: etken dışkıyla çıkar, kirlenmiş su ya da besinle başka birinin ağzına girer.
+- ==Genellikle endemiktirler==: altyapısı yetersiz bölgelerde sürekli görülürler.
+- ==Sıklıkla epidemi yaparlar==; ==su kaynaklı olanlar patlayıcı tarzda salgın yapar==. Patlayıcı salgında çok sayıda vaka kısa sürede ortaya çıkar, çünkü aynı kirli suyu aynı gün binlerce kişi içer.
+- ==Yaz ve sonbaharda artarlar.== Sıcakta bakteriler besinde hızla çoğalır, su tüketimi ve dışarıda yemek artar, sinekler çoğalır, sağanak yağışlar kanalizasyonu taşırabilir. ==Kışın artmaları ya da mevsimsel fark göstermemeleri== bu grubun özelliği değildir.
+@SORU 2025-26-12 | Su ve besinle bulaşan hastalıkların özelliği olmayan → kış aylarında daha çok görülmeleri
+## 3.7 Besin enfeksiyonu ve besin entoksikasyonu
+Besinle gelen hastalıklar iki yoldan oluşur. **Besin enfeksiyonunda** besinle canlı mikroorganizma alınır; mikrop bağırsakta çoğalıp hastalık yapar. **Besin entoksikasyonunda** (besin zehirlenmesinde) ise mikrop besinin içinde önceden çoğalıp toksin üretmiştir; hastalığı yapan, alınan hazır toksindir.
+Bu fark her şeyi belirler. Hazır toksin çoğalma zamanı gerektirmediği için ==entoksikasyonda kuluçka kısadır==; mikrop çoğalmak zorunda olduğu için ==enfeksiyonda kuluçka uzundur.== Toksinlerin çoğu mide-beyin yolunu uyardığı için ==entoksikasyonda kusma, enfeksiyonda ishal ön plandadır.==
+| Özellik | Besin enfeksiyonu | Besin entoksikasyonu
+|% 26 37 37
+| Hastalığı yapan | ==canlı mikroorganizma== bağırsakta çoğalır | ==besinde önceden oluşmuş toksin==
+| Kuluçka | uzun (12-72 saat) | ==kısa== (yarım saat - birkaç saat)
+| Ön plandaki bulgu | ishal, sıklıkla ateş | ==kusma==, bulantı; ateş genellikle yok
+| Örnekler | *Salmonella*, *Campylobacter*, *Shigella* | ==*S. aureus* (en kısa kuluçkalılardan: 1-6 saat)==, *B. cereus* kusma tipi
+|= Besinle gelen hastalıkların iki türü.
+@SORU 2025-26-13 | Gıda kaynaklı hastalıklar için doğru ifade → entoksikasyonlarda kuluçka daha kısadır
+## 3.9 İçme suyunun güvenliği ve izlemler
+İçme ve kullanma sularının izlenmesi yönetmelikle iki düzeyde yapılır. Ayrımı adlar değil, **sıklık** ve **kapsam** belirler:
+| İzlem | Ne sıklıkla? | Hangi parametreler?
+|% 24 30 46
+| ==**Kontrol izlemi**== | ==sık aralarla== | ==yalnız belli başlı parametreler==: koku, tat, renk, bulanıklık, pH, iletkenlik, bakiye klor, *E. coli*, koliform bakteri
+| ==**Denetleme izlemi**== | ==belirli (daha seyrek) aralarla== | ==yönetmelikteki tüm parametreler==
+|= İçme suyu izlemleri.
+Kontrol izlemi suyun o gün içilebilir olduğunu ve klorlamanın çalıştığını hızla gösterir; bir apartman görevlisinin her sabah musluğu açıp suyun rengine ve klor kokusuna bakması gibidir. Denetleme izlemi ise yıllık kapsamlı muayene gibidir: her şey ölçülür, ama seyrek. Altı sınavda soru hep denetleme izleminin tanımını (“belirli aralarla, tüm parametreler”) sordu; ==bu yıl kalıp ters çevrildi ve kontrol izlemi soruldu.==
+@SORU 2025-26-10 | Sık aralarla ve yalnız belli başlı parametrelerle yapılan su izlemi → kontrol izlemi

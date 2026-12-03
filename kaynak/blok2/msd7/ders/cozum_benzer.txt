@@ -1,0 +1,167 @@
+# 2025-26 çıkmış soru çözümü: her sorunun altına konacak "geçmişte benzer sorular" eşlemesi.
+# Satır biçimi:   S<no> > <yıl>-<no> | <tür> | <not>
+#   tür: ayni   = aynı soru (kök ve doğru bilgi aynı; şık sırası ya da yazımı değişebilir)
+#        kok    = aynı kök, farklı yanlış/doğru şık ya da farklı cevap
+#        kavram = aynı bilgi başka bir soru kalıbıyla sorulmuş
+#        sik    = ortak şık havuzu (aynı seçeneklerle başka bir özellik sorulmuş)
+#        cikar  = otomatik kümeden çıkar (yanlış gruplanmış)
+# Kümedeki (veri.KUME) geçmiş sorular otomatik "ayni" sayılır; burada yazılırsa tür ve not buradan alınır.
+# Kökü bu yılın köküyle neredeyse aynı olanlar tabloda tek satır, ötekiler kök + şıklarıyla tam yazılır.
+
+# ---------------------------------------------------------------- Bölüm 1-2: ishal tedavisi, dehidratasyon, ORS
+S1 > 2023-24-43 | kavram | İltihaplı ishal yapmayan etken sorulmuş; cevap *S. aureus*. Hazır toksinle gelen ishalde dışkıda lökosit beklenmez; bu yılki vakada görülen 8-10 lökosit tanıyı değiştirmez.
+S1 > 2023-24-50 | kavram | Önceden oluşmuş enterotoksinle gastroenterit yapmayan etken: *C. difficile* (toksinini antibiyotik sonrası bağırsakta üretir). *S. aureus* hazır toksin grubunun tipik örneğidir.
+S2 > 2020-21-37 | kavram | Ampirik antibiyotik gerekmeyen durum: hafif *Salmonella* ishali. Aynı ilke: kendini sınırlayan ishalde tedavi sıvıdır.
+S2 > 2024-25-3 | kavram | Antibiyotik gereken durumlar: yakın zamanda antibiyotik kullanımı (*C. difficile*), protez taşıyıcılığı, seyahat sonrası yüksek ateş-sepsis (2, 4, 5). Genel durumu iyi bakteriyel ishal ve yalnız yaş antibiyotik gerekçesi değildir. 2023-24 S8'de de aynı soru.
+S4 > 2020-21-29 | kavram | Ters yönden aynı soru: antimikrobiyal uygulanmayabilecek etken tifo dışı *Salmonella*. *V. cholerae*, *C. difficile*, *C. jejuni* ve *Shigella* tedavi edilir; bu yılki şıklarla büyük ölçüde ortak.
+S4 > 2019-20-3 | kavram | Antimikrobiyal önerilen etken sorulmuş; anahtar ETEC (antibiyotik seyahat ishalini kısaltır). EHEC'te antibiyotik HÜS riskini artırdığı için verilmez; *B. cereus* ve tifo dışı *Salmonella*'da gerekmez.
+S5 > 2024-25-13 | ayni | Kayıtta kök yok; yalnız “meşhur ‘%10 ve üzeri ağır dehidratasyon’ cevabı olan soru” notu var. Aynı soru 2024-25'te de çıkmış.
+S5 > 2021-22-10 | kavram | Dehidratasyon derecesini belirlemede kullanılmayan bulgu: **gaita kıvamı** (cevap: sadece 3). Susuzluk, bilinç, gözyaşı ve postüral hipotansiyon dereceyi gösterir.
+S6 > 2022-23-11 | kavram | ORS hazırlanmasıyla ilgili yanlış ifade: evdeki malzemeyle tuz, bikarbonat, KCl ve glukoz tartıp karışım yapmak. Doğrusu: hazır paket 1 litre kaynamış ve soğumuş suya eklenir, 24 saat sonra kalan dökülür.
+S6 > 2023-24-11 | kavram | ORS kimlere verilir (cevap I-III-IV-V): bilinci açık, yutabilen herkese; yenidoğan dahil her yaşa; etkene bakmadan her ishale; Na⁺ 115-165 mEq/L aralığında. Ateş kontrendikasyon değildir. 2019-20 S12, 2020-21 S20 ve 2022-23 S13'te de aynı soru.
+S6 > 2024-25-14 | kavram | Dehidratasyon tedavisi (cevap: 2 ve 3): orta dehidratasyonda 100 ml/kg ORS 4-6 saatte; dehidrate olmayan bebeğe rehidratasyon ORS'si gerekmez; evde malzemeyle ORS hazırlamak doğru değildir. 2019-20 S11, 2020-21 S47, 2021-22 S13 ve 2023-24 S12'de ifadeler ters kurularak soruldu; doğru bilgi değişmedi.
+S7 > 2024-25-12 | kok | Aynı kök. Bu kez “ADH miktarında azalma” şıktaydı ve doğru bir nedendir. Anahtar C'dir: kayıtta “insensibl kayıplarda” diye yön sözcüğü düşmüş yazılmış; asıl ifade büyük olasılıkla “insensibl kayıplarda **azalma**”dır. Mantık aynı: kaybın artması ve ADH'nin azalması dehidratasyon yapar, tersleri yapmaz.
+S7 > 2020-21-25 | kok | Kök aynı, cevap “solüt yükte azalma”: solüt yükü artarsa böbrek ozmotik diürezle su kaybeder; azalması dehidratasyon yapmaz. 2019-20 S14 ve 2021-22 S11'de de aynı cevapla soruldu.
+
+# ---------------------------------------------------------------- Bölüm 3: su ve besin kaynaklı salgınlar
+S9 > 2024-25-20 | kavram | Aynı yedi müdahaleden **sağlam kişiye** yönelik olan soruldu: karantina. 2019-20 S18, 2020-21 S45, 2021-22 S18, 2022-23 S15 ve 2023-24 S16'da da cevap karantina.
+S10 > 2024-25-19 | kok | Kök farklı: “belirli aralarla ve **tüm** parametreler” → denetleme izlemi.
+S10 > 2023-24-19 | kok | Kök farklı: “belirli aralarla, **tüm** parametreler” → denetleme izlemi.
+S10 > 2022-23-16 | kok | Kök farklı: “belirli aralarla, **tüm** parametreler” → denetleme izlemi.
+S10 > 2021-22-16 | kok | Kök farklı: “belirli aralarla, **tüm** parametreler” → denetleme izlemi.
+S10 > 2021-22-17 | ayni | Bu yılki kökün aynısı (sık aralarla, belli başlı parametreler) → kontrol izlemi.
+S10 > 2020-21-49 | kok | Kök farklı: “belirli aralarla, **tüm** parametreler” → denetleme izlemi.
+S10 > 2019-20-19 | kok | Kök farklı: “belirli aralarla, **tüm** parametreler” → denetleme izlemi.
+S11 > 2024-25-20 | kavram | Aynı müdahale listesinden **sağlam kişiye** yönelik olan: karantina. Suların dezenfeksiyonu bulaşma yoluna, ayırma ve tedavi kaynağa yöneliktir. Aynı soru 2019-20'den bu yana her yıl soruldu.
+S11 > 2024-25-15 | kavram | **Kaynağa** yönelik müdahaleler: filyasyon, ayırma, tedavi, sağlık eğitimi (bu yılın 9. sorusu; 7 yılda 7 kez).
+S12 > 2019-20-15 | kok | Aynı kök. Yanlış ifade bu kez “salgınlarında mevsimsel farklılık görünmez” diye yazılmış. Aynı bilgi: yaz ve sonbaharda artarlar.
+S13 > 2024-25-17 | kok | Aynı ifadeler numaralı öncül olarak soruldu; kayıtta şıkların çoğu okunamamış, anahtar C. Eldeki öncüllerden I yanlış (toksin etkisi entoksikasyona aittir), II ve III doğrudur.
+
+# ---------------------------------------------------------------- Bölüm 4: mikrobiyota
+S39 > 2023-24-40 | kavram | Kısa zincirli yağ asitlerinin (bütirat dahil) diyetle yoğun verilmesi *C. difficile* kolonizasyonunu önler.
+S39 > 2021-22-38 | kavram | Firmicutes'in mikrobiyotaya hâkim olduğu dönem: erişkinlik.
+S39 > 2020-21-27 | kavram | Bağışıklığın etkin kalmasını sağlayan bakteri metaboliti: kısa zincirli yağ asitleri.
+S40 > 2023-24-39 | ayni | Aynı soru, farklı şıklarla (Verrucomicrobia eklenmiş); cevap yine Bifidobacteria.
+S40 > 2020-21-1 | ayni | Aynı bilgi cins düzeyinde: anne sütüyle beslenen yenidoğanda baskın *Bifidobacterium*.
+S40 > 2022-23-37 | kavram | Linoleik asit konjugasyonunu en çok sağlayan bakteriler: *Bifidobacterium*.
+
+# ---------------------------------------------------------------- Bölüm 5: laboratuvar, besiyerleri, dışkı kültürü
+S35 > 2022-23-28 | kok | Aynı kök, aynı beş etken; eşleşmeler başka biçimde karıştırılmış. O yıl doğru eşleştirme *Campylobacter jejuni*–Skirrow agar idi.
+S35 > 2020-21-41 | kavram | Aynı kalıp, başka eşleşmeler: doğru olan Sorbitol MacConkey agar–EHEC.
+S35 > 2023-24-28 | kavram | *Yersinia* için seçici-ayırt edici besiyeri: CIN (sefsulodin-irgasan-novobiyosin) agar. 2024-25 S29'da da “CIN agar *Yersinia* izolasyonu için kullanılır” doğru ifadeydi.
+S35 > 2019-20-29 | kavram | *S.* Typhi başta olmak üzere *Salmonella* için seçici besiyeri: bizmut sülfit agar.
+S35 > 2021-22-29 | kavram | Aynı kalıbın “doğru değildir” biçimi; yanlış eşleştirme *Campylobacter*–SS agar (doğrusu Skirrow).
+S35 > 2022-23-49 | kavram | Kanlı ishalde gayta kültürü için ekim gerekmeyen besiyeri: APS (alkali peptonlu su *Vibrio* içindir). 2024-25 S44'te aynı mantıkla TCBS soruldu.
+S47 > 2024-25-41 | kok | Aynı soru kalıbı, aynı şıklar. Bu kez laktoz negatif, H₂S pozitif, üreaz negatif koloni → *Salmonella* için biyokimyasal ve antijenik test (B).
+S47 > 2021-22-42 | kok | Laktoz pozitif (metalik refle), TSI'de dip ve yatık sarı koloni → “*Salmonella-Shigella* üremedi”; sonuç bu yılınkiyle aynı.
+S47 > 2020-21-28 | kok | Laktoz negatif, H₂S pozitif, gaz yapan, üreaz negatif, hareketli koloni → *Salmonella* türleri üredi.
+
+# ---------------------------------------------------------------- Bölüm 6: Salmonella, Shigella, E. coli, Yersinia, Campylobacter
+S49 > 2024-25-43 | kavram | O antijeninin özelliği olmayan: “taşıyıcı tanısında O antijeni araştırılır”. Taşıyıcılıkta Vi antikoru aranır.
+S49 > 2022-23-43 | kavram | O antijeninin özelliği olmayan: IgG yaptırması. O antijeni IgM, H antijeni IgG yaptırır.
+S49 > 2020-21-33 | kavram | O antijeninin özelliği: hücre duvarının parçası olması (LPS'in en dış kısmı).
+S49 > 2019-20-41 | kavram | Kauffmann-White formülü *S.* Choleraesuis 6,7:c:1,5 → O antijeni 6,7; H antijeni faz 1 c, faz 2 1,5.
+S43 > 2024-25-45 | kavram | Endotoksiniyle tablo yapan diyare etkeni sorulmuş; kayıtta anahtar yok, beklenen cevap *S.* Typhi (kana geçer, lipit A sistemik tablo yapar). Kolera ve ETEC enterotoksinle çalışır.
+S43 > 2020-21-9 | kavram | Kan kültüründe *S.* Typhi: yapısında bulunabilen antijen Vi kapsül antijenidir. O antijeni 139 *V. cholerae*, O157:H7 EHEC içindir.
+S44 > 2023-24-46 | kavram | Aynı TSI profili: dip sarı, yatık kırmızı, H₂S pozitif, gaz yok → *S.* Typhi.
+S44 > 2024-25-42 | kavram | Aynı TSI deseni ama **H₂S negatif** ve gaz yok → *Shigella dysenteriae*.
+S44 > 2022-23-44 | kavram | Katalaz +, oksidaz −, **hareketsiz**, üreaz −, TSI K/A, H₂S negatif → *Shigella dysenteriae* (bu yılın E şıkkı).
+S44 > 2020-21-15 | kavram | TSI ve HE agarda H₂S yapmayan *Salmonella*: *S.* Paratyphi A.
+S36 > 2023-24-42 | kavram | *Salmonella* ile *Shigella*'yı ayıran test: hareket. Bu yıl hareketin *Shigella* türlerini birbirinden **ayırmadığı** soruldu (hepsi hareketsiz).
+S36 > 2023-24-29 | kavram | Laktoz negatif kolonide *Salmonella-Shigella* ayrımına yaramayan sonuç: üreaz negatifliği (ikisi de üreaz negatif).
+S36 > 2020-21-42 | sik | Sitotoksiniyle etki eden etken: *Shigella dysenteriae* (Shiga toksini).
+S42 > 2022-23-45 | kavram | Hamburger sonrası kanlı ishal, dışkıda *E. coli* O157:H7 → virülans faktörü Shiga toksini. 2021-22 S44'te de aynı soru (Shiga benzeri toksin).
+S42 > 2024-25-28 | kavram | Sorbitol MacConkey agarda sorbitol negatif şeffaf koloni → EHEC için ileri test. 2022-23 S29 ve 2020-21 S41'de de SMAC–EHEC eşleşmesi soruldu.
+S42 > 2019-20-50 | kavram | Sorbitol kullanan (SMAC'ta renkli), laktoz pozitif koloni → *E. coli* non-O157. O157 sorbitolü kullanmaz.
+S45 > 2023-24-47 | kavram | Üreaz testi pozitif diyare etkeni: *Y. enterocolitica* (2021-22 S49'da da).
+S45 > 2019-20-47 | kavram | Kan transfüzyonuyla bulaşabilen gastroenterit etkeni: *Y. enterocolitica* (kan torbasında soğukta ürer; demir sever).
+S45 > 2021-22-45 | kavram | Akarsu suyu, kanlı ishal, üreaz +, oksidaz −, mezenterik lenfadenit → *Y. enterocolitica*.
+S45 > 2020-21-16 | kavram | *Vibrio* için zenginleştirici besiyeri: alkali peptonlu su. Bu yılın yanlış şıkkı, *Yersinia*'nın soğuk zenginleştirmesiyle bu bilginin karıştırılmasıdır.
+S50 > 2023-24-49 | kok | Aynı kalıp (“*Campylobacter* için yanlış”); yanlış ifade “Enterobacteriaceae üyesidir”. Skirrow'da 42 °C'de üreme, oksidaz-katalaz pozitifliği ve kuşların taşıyıcılığı doğru ifadelerdi.
+S50 > 2024-25-50 | kok | Aynı kalıp; yanlış ifade “oksidaz negatif, üreaz pozitiftir” (*Campylobacter* oksidaz pozitif, üreaz negatiftir).
+S50 > 2020-21-14 | kavram | Tavuk sonrası ishal, hareketli, oksidaz-katalaz pozitif, martı kanadı görünümü → *C. jejuni*. 2019-20 S46'da da 42 °C'de üreme eklenerek soruldu.
+S50 > 2019-20-28 | kavram | *Campylobacter* tanımlamasında yararı olmayan test: SMAC agarda üreme (SMAC EHEC içindir). Gram boyama, oksidaz, hipürat hidrolizi ve 25/42 °C'de üreme yararlıdır.
+
+# ---------------------------------------------------------------- Bölüm 7: toksin kaynaklı ishaller
+S48 > 2024-25-49 | kok | Aynı kök. Yanlış ifade “mide asidine duyarlı değildir, 100 bakteri ile kolera gelişir”; doğrusu asite duyarlı olduğu ve yüksek doz gerektiğidir (bu yılın D şıkkı).
+S48 > 2023-24-49 | kavram | Aynı tuzak başka bakteride: *Campylobacter* için yanlış ifade “Enterobacteriaceae üyesidir”. Oksidaz pozitif, kıvrık basiller (*Vibrio*, *Campylobacter*) bu aileden değildir.
+S48 > 2022-23-46 | kavram | Oksidaz testi pozitif diyare etkeni: *V. cholerae*.
+S37 > 2022-23-39 | kavram | Hem sekretuvar (diyare) hem emetik toksini olan, ateşsiz ve lökositsiz ishal yapan etken: *B. cereus*.
+S37 > 2024-25-1 | sik | Ortak şıklar (*Shigella*, *Campylobacter*, *S.* Typhi, *Yersinia*, *B. cereus*): invaziv ishal etkeni **olmayan** *B. cereus*. 2022-23 S4'te de aynı soru.
+S37 > 2022-23-50 | kavram | Dışkıda lökosit ve eritrosit görülen tabloya yol açmayan etken: *B. cereus*.
+S41 > 2024-25-47 | kok | Aynı kök. Yanlış ifade “pirinçli besin veya makarna yedikten sonra görülür” (bu *B. cereus*'tur).
+S41 > 2022-23-41 | kavram | Uzun süre hastanede antibiyotik alan, dışkısında lökosit-eritrosit görülen hasta: tanı için dışkıyı anaerop besiyerine ekmek (*C. difficile* zorunlu anaeroptur).
+S41 > 2023-24-41 | sik | *C. botulinum* için doğru ifade: toksin asetilkolin salınımını engeller. Çeldiriciler *C. difficile*'nin özellikleriydi. Bilinen en güçlü toksin botulinum toksinidir (bu yılın C şıkkı).
+S46 > 2023-24-48 | ayni | Aynı soru: buzdolabında üreyen, menenjit de yapan gastroenterit etkeni → *Listeria*.
+S46 > 2022-23-47 | ayni | Aynı soru: buzdolabında üreyen, septisemi ve menenjit etkeni → *Listeria*.
+S46 > 2019-20-48 | kavram | Buzdolabında saklanan çiğ süt sonrası ateşli ishal → *Listeria monocytogenes*.
+
+# ---------------------------------------------------------------- Bölüm 8: protozoonlar
+S3 > 2024-25-7 | kavram | Ters yönden: *T. saginata* tedavisinde tercih edilmeyen ilaç metronidazol. Metronidazol antiprotozoaldir; amip, *Giardia* ve anaeroplara etkilidir, tenyaya etkisizdir.
+S3 > 2019-20-2 | kavram | Sık, az miktarlı, kanlı dışkı; ateş yok; bol eritrosit, az lökosit; kültürde bakteri üremedi → *E. histolytica* (tedavisi bu yılın 3. sorusu: metronidazol).
+S22 > 2019-20-36 | kavram | *E. histolytica* bulaştırıcılığı en çok **asemptomatik** enfeksiyonlularda: dışkılarında dirençli kist çıkarırlar. Bu yılın D şıkkının neden yanlış olduğunu açıklar.
+S22 > 2023-24-34 | kavram | Yanlış ifade: “trofozoitler çevre koşullarına çok dirençlidir”. Dirençli olan kisttir; trofozoit dışkıda hızla ölür.
+S22 > 2020-21-30 | kavram | Kisti **sekiz** çekirdekli olan amip *E. coli*'dir; *E. histolytica* kisti dört çekirdeklidir (bu yılın B şıkkı).
+S23 > 2023-24-32 | kavram | *E. histolytica* sanılan enfeksiyonların %90'ı apatojen *E. dispar*'dır. “En sık rastlanan amip” *E. coli*, “*histolytica*'ya benzeyen apatojen” *E. dispar*. 2022-23 S31 ve 2021-22 S36'da da *E. dispar* soruldu.
+S23 > 2019-20-35 | sik | Ortak şıklar (*E. coli*, *E. hartmanni*, *E. polecki*): mikroskopide *E. histolytica*'ya çok benzeyen, serolojide çapraz reaksiyon veren *E. dispar*.
+S23 > 2022-23-32 | sik | Ortak şıklar: dışkıda kist formu görülmeyen protozoon *Dientamoeba fragilis* (2020-21 S22'de de).
+S24 > 2021-22-30 | kavram | İnsanda enfeksiyon oluşturmayan protozoon: *Chilomastix mesnili*. Aynı bilgi.
+S24 > 2019-20-33 | sik | Ortak şıklar (*Dientamoeba*, *Chilomastix*, *Isospora*): “bağırsak yerleşimli değildir” sorusunda anahtar *Chilomastix*'i işaretlemiş. Kayıt kuşkuludur: *Chilomastix* çekum ve kolonda yaşar; ayırt edici özelliği ishal yapmamasıdır.
+S24 > 2022-23-36 | kavram | İshalli hastada patojen sayılmayan protozoon: *Trichomonas* (bağırsaktaki *Pentatrichomonas hominis* apatojendir).
+S28 > 2019-20-36 | sik | Aynı şık havuzu (asemptomatik, amipli dizanteri, fulminan kolit, ameboma): bulaştırıcılığın en fazla olduğu grup soruldu; cevap yine asemptomatik enfeksiyonlular.
+S34 > 2024-25-30 | kavram | “Trofozoitler kollajenaz ve nöraminidazla mukozaya girer, dar ağızlı krater ülserler yapar…” tarifi → *E. histolytica*. 2022-23 S35 ve 2020-21 S24'te de aynı soru.
+S34 > 2023-24-34 | kavram | *E. histolytica* için yanlış ifade: trofozoitlerin çevreye dirençli olduğu.
+S31 > 2023-24-35 | kavram | *Cryptosporidium* tanısında en sık yöntem: dışkıdan Kinyoun ARB boyama (2019-20 S30'da da).
+S31 > 2019-20-37 | kavram | Havuz suyu dezenfeksiyonundaki sorunlarda tek kaynaklı salgın yapan protozoon: *Cryptosporidium* (ookisti klora dirençli).
+S31 > 2022-23-30 | kavram | Hücre içi ama sitoplazma dışı (ekstrasitoplazmik) yerleşen protozoon: *Cryptosporidium* (2020-21 S19 ve 2021-22 S32'de de).
+S31 > 2023-24-31 | kavram | Böbrek nakilli ishalli hastada en sık protozoon: anahtar *Cyclospora*. Bağışıklığı baskılı hastada *Cryptosporidium*, *Cystoisospora* ve *Cyclospora* birlikte düşünülür.
+S38 > 2022-23-33 | kavram | Kinyoun ARB boyanan sporozoa: o yıl cevap *Isospora belli* (2020-21 S3 ve 2021-22 S31'de de). Bu yıl *Cyclospora* ile *Cystoisospora belli* (aynı parazit, yeni adı) birlikte şıklarda; ikisi de ARB boyanır.
+S38 > 2023-24-33 | sik | Sporozoa (koksidiya) olmayan: *Strongyloides* (bir nematod). *Cystoisospora*, *Toxoplasma*, *Cyclospora* ve *Cryptosporidium* sporozoadır.
+S29 > 2019-20-31 | kavram | Domuzdan bulaşan, basit ishalden dizanteriye, hatta peritonite kadar giden protozoon: *Balantidium coli*.
+
+# ---------------------------------------------------------------- Bölüm 9: nematodlar
+S30 > 2022-23-26 | sik | Aynı nematod şık havuzu: toprak gerektirmeyen ve insandan insana doğrudan geçen *Enterobius* (2020-21 S23, 2021-22 S23, 2023-24 S22'de de).
+S30 > 2019-20-25 | sik | Aynı şık havuzu: serbest yaşam biçimi olan *Strongyloides stercoralis*.
+S30 > 2020-21-12 | sik | Otoenfeksiyonla bağışıklığı baskılananlarda ağır tablo yapan *Strongyloides*.
+S30 > 2019-20-5 | sik | Pirantel pamoatın etkisiz olduğu nematod: *Strongyloides*.
+S30 > 2020-21-39 | sik | Larva göçü olmayan helmint: *Trichuris trichiura*.
+S33 > 2023-24-21 | kavram | *Trichuris* için yanlış ifade: “tanıda selofan bant tercih edilir” (Enterobius'a özgüdür). Kolonda yerleşmesi, limon yumurtası, prolapsus ve dışkıyla kirlenmiş besinle bulaşması doğru ifadelerdi. 2022-23 S27'de de aynı soru.
+S33 > 2020-21-39 | kavram | Larva göçü olmayan helmint: *Trichuris*. Yumurtadan çıkan larva doğrudan kalın bağırsağa yerleşir.
+S15 > 2022-23-10 | kavram | Parazitin kaslarında nikotinik reseptörü uyarıp spastik felç yapan, gebede güvenli nematod ilacı: pirantel pamoat. Bu yılki sorunun mekanizma tarifi.
+S15 > 2019-20-7 | kavram | Nikotinik kolinerjik aktarımı güçlendiren iki ilaç: pirantel pamoat ve levamizol.
+S15 > 2023-24-2 | kavram | Piperazinle mekanizması nedeniyle birlikte kullanılmaması gereken ilaç: pirantel pamoat. Biri spastik, öteki gevşek (flask) felç yapar; etkileri birbirini bozar.
+S15 > 2023-24-5 | kavram | *Enterobius* tanılı 7 yaşındaki çocuğa başlanacak ilaç: anahtar mebendazol. Mebendazol, albendazol ve pirantel pamoat *Enterobius*'ta tek doz verilir, 2 hafta sonra tekrarlanır.
+S15 > 2021-22-3 | kavram | *Ascaris*'te tercih edilen ilaç: pirantel pamoat.
+S26 > 2022-23-26 | kavram | Toprak gerektirmeyen, insandan insana doğrudan bulaşan nematod: *Enterobius*. Artropod aracı yoktur.
+S26 > 2023-24-21 | kavram | Selofan bant yöntemi *Enterobius*'a özgüdür; *Trichuris* için “selofan bant tercih edilir” yanlış ifade olarak soruldu.
+
+# ---------------------------------------------------------------- Bölüm 10: sestod ve trematodlar
+S16 > 2020-21-34 | kok | Aynı soru (*T. saginata*'da ilk tercih) farklı şıklarla; o yıl cevap niklozamid. Bu yıl niklozamid şıklarda yok; prazikuantel de ilk tercihtir.
+S16 > 2023-24-1 | kavram | *T. saginata*'da en çok tercih edilen ilaçlar: niklozamid ve prazikuantel (ikisi birlikte tek şıkta).
+S16 > 2021-22-2 | kavram | Teniazis'te tercih edilen ilaç: prazikuantel.
+S16 > 2024-25-7 | kavram | *T. saginata* tedavisinde tercih edilmeyen ilaç: metronidazol. Niklozamid, prazikuantel, albendazol ve mebendazol şıklarda geçerli seçenekti.
+S16 > 2022-23-5 | kavram | Hücreye kalsiyum girişini artırıp spastik felç yapan sestod-trematod ilacı: prazikuantel (bu yılki sorunun mekanizma tarifi).
+S17 > 2024-25-9 | kavram | *Ascaris*, *Enterobius*, *Ancylostoma* ve kist hidatikte kullanılan ilaç: albendazol (2023-24 S6'da da).
+S17 > 2022-23-7 | kavram | Hem nematod hem sestodlara karşı kullanılan ilaç: albendazol.
+S17 > 2019-20-10 | kavram | Prazikuantele yanıt vermeyen helmint hastalığı: hidatik hastalık. Kist hidatikte ilaç albendazoldür.
+S17 > 2019-20-9 | kavram | Uzun süreli albendazol tedavisinde izlenecek organ: karaciğer (kist hidatikte aylarca kullanılır).
+S17 > 2019-20-6 | kavram | *T. solium* larvasının yaptığı sistiserkozda etkili iki ilaç: prazikuantel ve albendazol. Doku larvalarında albendazol öne çıkar.
+S25 > 2019-20-23 | kavram | Cüce sestod: *Hymenolepis nana*.
+S25 > 2024-25-27 | sik | Aynı şık havuzu (*T. saginata*, *T. solium*, *F. hepatica*, *D. latum*, *H. nana*): larvası *Cysticercus bovis* olan *T. saginata* soruldu.
+S27 > 2022-23-24 | kavram | Kapaklı (operkulumlu) yumurtası olan helmint: *D. latum* (2020-21 S17'de de).
+S27 > 2024-25-21 | kavram | Uzakdoğu yemekleri (çiğ balık) + kapaklı yumurta → *D. latum* (bu yılın 32. sorusu; 7 yılda 4 kez).
+S32 > 2022-23-24 | kavram | Kapaklı (operkulumlu) yumurtası olan helmint: *D. latum* (2020-21 S17'de de).
+S32 > 2023-24-27 | kavram | Megaloblastik anemi yapan helmint: *D. latum* (bu yılın 27. sorusu; 7 yılda 4 kez).
+S21 > 2019-20-21 | kavram | Bağırsakta yerleşen trematod: *Fasciolopsis buski*. *Fasciola* türleri, *Opisthorchis* ve *Dicrocoelium* karaciğer-safra yolu trematodudur.
+S19 > 2023-24-3 | kavram | Trematod ilaçları sorusunda “bithionol mitokondriyal solunum zincirini inhibe eder ve *Fasciola hepatica* tedavisinde kullanılır” doğru ifadeydi (2020-21 S50 ve 2024-25 S6'da da). Bithionol eski seçenektir; güncel ilk tercih triklabendazoldür.
+
+# ---------------------------------------------------------------- Bölüm 11: antihelmintik ilaçlar
+S18 > 2023-24-4 | kok | Aynı kök. Yanlış eşleştirme bu kez “niklozamid – AChE inhibisyonuyla spastik felç”; prazikuantel doğru hâliyle (Ca²⁺ girişi ↑, spastik felç) şıklardaydı.
+S18 > 2024-25-8 | kok | Aynı kök; yanlış eşleştirme yine “niklozamid – AChE inhibisyonu”.
+S18 > 2024-25-5 | kavram | Nematod ilaçlarıyla ilgili yanlış ifade: “piperazin fumarat redüktazı ve AChE'yi inhibe eder”. Bu mekanizma mebendazole aittir; piperazin GABA agonistidir.
+S18 > 2020-21-4 | kavram | GABA aracılı iletimi uyararak flask felç yapan filaryaz ilacı: ivermektin (bu yılın E şıkkındaki doğru eşleşme).
+S18 > 2022-23-5 | kavram | Hücreye Ca²⁺ girişini artırıp spastik felç yapan ilaç: prazikuantel. Bu yılki yanlış şıkkın doğru hâli.
+S20 > 2020-21-50 | ayni | Aynı kök; yanlış ifade yine ivermektinle ilgiliydi: “ivermektin trematod enfestasyonunda ilk tercih edilen ilaçtır”.
+S20 > 2023-24-3 | kok | Aynı kök. Yanlış ifade “metrifonat sadece parenteral kullanılır ve kolinesterazı **aktive** eder” (ağızdan verilir, kolinesterazı inhibe eder). Bu yılın C şıkkı bunun doğru hâli.
+S20 > 2024-25-6 | kok | Aynı kök; anahtar D'yi (“metrifonat sadece parenteral ve gebelikte güvenle kullanılır”) yanlış saydı. A şıkkı da hatalıydı (şistozomiyazda metronidazol kullanılmaz); bu yıl aynı ifade doğru hâliyle (prazikuantel, metrifonat, oksamnikin) A şıkkında.
+S20 > 2021-22-6 | kok | Aynı kök; kayıtta yalnız cevap var: “metrifonat kolinesterazı aktive eder ve *S. haematobium*'a etkisizdir”. İki hata: inhibe eder ve tam da *S. haematobium* ilacıdır.

@@ -1,0 +1,38 @@
+# 8 | Bağırsak protozoonları: tek hücreli, ama kalabalık bir aile | c8
+@KANCA Dışkıda bir amip görüldü. Tedavi mi gerekir, yoksa görmezden mi gelinir? Cevap türüne bağlı: bağırsaktaki amiplerin çoğu zararsızdır; hastalık yapan yalnız biridir. Önce kimin kim olduğunu ayırmak gerekir. || Bölüm 8 · Protozoonlar
+@KAVRAMLAR
+Protozoon | Tek hücreli, çekirdekli (ökaryot) parazit. Bağırsak protozoonları amip, kamçılı, kirpikli ve sporlu (koksidiyan) olarak dörde ayrılır.
+Trofozoit | Parazitin beslenen, hareketli, çoğalan canlı evresi. Çevrede dayanıksızdır.
+Kist | Parazitin dış kılıflı, dayanıklı, bulaştırıcı evresi. Dışkıyla çıkıp yeni konağa geçer.
+Apatojen | Hastalık yapmayan, bağırsakta zararsız yaşayan tür. Dışkıda görülmesi tedavi gerektirmez.
+Aside dirençli boyama (ARB) | Kinyoun/modifiye Ziehl-Neelsen boyası. Mum gibi duvarı olan etkenleri (koksidiyanlar, mikobakteri) kırmızı boyar.
+Koksidiyan (sporlu) | Hücre içinde çoğalan, dışkıda ookist çıkaran protozoonlar: *Cryptosporidium*, *Cyclospora*, *Cystoisospora*.
+Charcot-Leyden kristali | Parçalanan eozinofillerden oluşan, parazit ve alerjik tablolarda dışkıda görülen iğne biçimli kristal.
+@/KAVRAMLAR
+## 8.2 Entamoeba türleri: kim zararlı, kim zararsız?
+Bağırsakta birçok amip yaşar; önemli olan hangisinin hastalık yaptığıdır. ==En sık rastlanan amip *Entamoeba coli*'dir ve apatojendir==; dışkıda görülmesi tedavi gerektirmez. Tek gerçek patojen *E. histolytica*'dır, ama o bile daha seyrek bulunur. Mikroskopta *E. histolytica*'ya çok benzeyen apatojen ise *E. dispar*'dır; "histolytica" sanılan enfeksiyonların yaklaşık %90'ı aslında *E. dispar*'dır. *E. hartmanni*, *E. polecki* ve *Endolimax nana* da daha az rastlanan apatojenlerdir.
+@SORU 2025-26-23 | En sık rastlanan amip → Entamoeba coli
+## 8.3 Entamoeba histolytica: amipli dizanteri ve karaciğer apsesi
+*E. histolytica* kist olarak ağızdan alınır; bağırsakta trofozoite dönüşüp kolon mukozasına girer. Ayırt edici özellikleri sınavda sık sorulur:
+- **Evreler ve bulaş:** ==Taşıyıcıların dışkısında dayanıklı kist bulunur== ve bulaşı bu kistler sağlar; ==trofozoit belirtili (dizanterik) dönemde== görülür, çevrede hızla ölür. "Taşıyıcıda trofozoit bulunur, kist bulunmaz" ifadesi tersine çevrilmiş yanlıştır.
+- **Laboratuvar:** ==Tanıda en sık dışkı mikroskobisi== kullanılır; ==kist dört çekirdeklidir==; ==invaziv trofozoit eritrosit içerir== (eritrofagositoz); ==dışkıda Charcot-Leyden kristali== görülebilir.
+@SORU 2025-26-22 | E. histolytica laboratuvarı için yanlış → "taşıyıcıda kist bulunmaz, trofozoit gösterilir"
+- **Klinik:** ==En sık tablo asemptomatik enfeksiyondur==; enfekte olanların çoğu belirtisizdir ve bulaştırıcılığı en çok bu grup sağlar. Belirtili tablolar (amipli dizanteri, fulminan kolit, ameboma, toksik megakolon) daha seyrektir.
+@SORU 2025-26-28 | E. histolytica'da en sık klinik tablo → asemptomatik enfeksiyon
+- **Patogenez:** Trofozoit enzimleriyle mukozaya girer, ==dar ağızlı "şişe tarzı" ülserler== yapar, ==peritonit== gelişebilir. ==En sık bağırsak dışı tutulum karaciğer apsesidir ve erkeklerde daha sıktır.== "Apse kadınlarda daha sık" ifadesi yanlıştır.
+@SORU 2025-26-34 | E. histolytica patogenezi için yanlış → "apse kadınlarda daha sık"
+Doku amipiyazisinin (amipli dizanteri, karaciğer apsesi) tedavisinde ==metronidazol== (ya da tinidazol) kullanılır; ardından lümendeki kistler için paromomisin gibi bir luminal ilaç eklenir. Şıklardaki antibakteriyeller (doksisiklin, TMP-SMX, azitromisin, siprofloksasin) bir protozoon olan amibe etki etmez.
+@SORU 2025-26-3 | E. histolytica ishalinde kullanılan ilaç → metronidazol
+## 8.5 Cryptosporidium
+*Cryptosporidium parvum* ==klora dirençli ookistlerle== su yoluyla bulaşır; bağırsak epitelinin yüzeyine (hücre içi ama sitoplazma dışı) yerleşir. Sağlıklı kişide kendini sınırlayan sulu ishal yapar; ==AIDS gibi bağışıklığı baskılı hastada uzun süren, geçmeyen sulu ishal== yapar. ==Tanı dışkıdan modifiye Kinyoun ARB boyamayla kırmızı ookistin== gösterilmesiyle konur.
+@SORU 2025-26-31 | AIDS + geçmeyen ishal + ARB'de kırmızı ookist → Cryptosporidium parvum
+## 8.6 Aside dirençli boyanan protozoonlar
+Dışkıdan ==aside dirençli (ARB/Kinyoun) boyamayla== tanınan bağırsak etkenleri ==koksidiyanlardır==: *Cryptosporidium*, ==*Cyclospora cayetanensis*== ve *Cystoisospora belli*. *Cyclospora* ayrıca UV ışığında otofloresan verir. Şıklardaki helmintler (*Paragonimus*, *Schistosoma*) yumurtalarıyla tanınır; *E. histolytica* ARB ile boyanmaz.
+@SORU 2025-26-38 | Gaytadan ARB ile tanınan etken → Cyclospora cayetanensis
+> Not: *Cystoisospora belli* (E) de aside dirençli boyanır; sunum da ikisini ARB pozitif sayar. Sınav anahtarı D'dir, ama bu soruda iki doğru şık vardır (Notlar bölümü).
+## 8.7 Balantidium coli
+==*Balantidium coli* insanda hastalık yapan tek kirpikli (silli) protozoondur==; yüzeyi kirpiklerle kaplıdır, domuzdan bulaşır, basit ishalden dizanteriye kadar değişen tablo yapar. Çeldiriciler başka gruplardandır: *E. histolytica* ve *E. hartmanni* amip (yalancı ayak), *Leishmania* ve *Giardia* kamçılıdır.
+@SORU 2025-26-29 | Kirpikli (silli) protozoon → Balantidium coli
+## 8.8 Apatojen ve ishal yapmayan protozoonlar
+Her protozoon hastalık yapmaz. ==*Chilomastix mesnili* gövdesi boyunca uzanan spiral oluğu (spiral yarık) olan kamçılı== bir protozoondur ve ==apatojendir==; ishal yapması beklenmez. Çeldiriciler patojendir ve ishal yapabilir: *Dientamoeba fragilis*, *Cystoisospora belli*, *Giardia* ve *E. histolytica*.
+@SORU 2025-26-24 | Gövdesinde spiral yarık olan, ishal yapmayan → Chilomastix mesnili
