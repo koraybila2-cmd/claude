@@ -1,0 +1,8 @@
+kitaplar/anat/anat.html
+kitaplar/anat/anat.pdf
+kitaplar/fiz/fiz.html
+kitaplar/fiz/fiz.pdf
+kitaplar/*/svg/_preview.html
+kitaplar/*/_contact.html
+charts/_yil_*.json
+__pycache__/
