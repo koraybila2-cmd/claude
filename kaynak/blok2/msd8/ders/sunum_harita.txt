@@ -1,0 +1,59 @@
+# MSD-8 sunum kapsamı: sid | durum | etiket   (durum: var / kismen / yok / okunamadi)
+# Gönderilen 9 sunum: Vektörler I-IV (Ergin, ekran fotoğrafı), Epidemiyoloji (A. Ergin),
+# Ateş-NBA (Tüzün), Hepatosplenomegali (Yılmaz), Brusella (Şengül), Antiprotozoal (Doğan).
+# Vektörler sunumları fotoğraf olduğundan metin çıkarımı eksik olabilir; o başlıklar "yok" değil "kısmen/var".
+1.1 | var | Ateş-NBA
+1.2 | var | Ateş-NBA
+1.3 | var | Ateş-NBA
+1.4 | var | Ateş-NBA
+1.5 | var | Ateş-NBA
+1.6 | var | Ateş-NBA
+2.1 | var | Ateş-NBA
+2.2 | var | Ateş-NBA
+3.1 | var | Hepatosplenomegali
+3.2 | var | Hepatosplenomegali
+3.3 | var | Hepatosplenomegali
+4.1 | var | Vektörler + Epidemiyoloji
+4.2 | var | Epidemiyoloji
+4.3 | var | Epidemiyoloji
+4.4 | var | Epidemiyoloji
+4.5 | var | Epidemiyoloji
+5.1 | var | Vektörler
+5.2 | var | Vektörler
+5.3 | var | Vektörler
+5.4 | var | Vektörler
+6.1 | var | Brusella
+6.2 | var | Brusella
+6.3 | var | Brusella
+7.1 | var | Vektörler
+7.2 | var | Vektörler
+7.3 | var | Vektörler
+7.4 | var | Vektörler
+7.5 | var | Vektörler
+8.1 | var | Vektörler
+8.2 | var | Vektörler
+8.3 | kismen | Vektörler (veba var; şarbon/ruam sınırlı)
+8.4 | kismen | Vektörler (zoonoz bakteriler kısmen)
+8.5 | var | Epidemiyoloji
+9.1 | var | Vektörler + Epidemiyoloji
+9.2 | var | Vektörler
+9.3 | var | Vektörler + Epidemiyoloji
+9.4 | var | Vektörler
+9.5 | var | Vektörler
+10.1 | var | Antiprotozoal + Vektörler
+10.2 | var | Antiprotozoal + Vektörler
+10.3 | var | Vektörler
+11.1 | var | Vektörler + Antiprotozoal
+11.2 | var | Vektörler
+11.3 | kismen | Antiprotozoal (tedavi var; tanı/biyoloji sınırlı)
+11.4 | yok | bağırsak protozoonları MSD-8 sunumlarında yok
+12.1 | var | Vektörler
+12.2 | kismen | Vektörler (Hymenolepis var; Echinococcus sınırlı)
+12.3 | kismen | Vektörler (şistozoma var; Clonorchis/Paragonimus sınırlı)
+12.4 | kismen | Vektörler (Dracunculus/Trichinella sınırlı)
+13.1 | var | Antiprotozoal
+13.2 | var | Antiprotozoal
+13.3 | var | Antiprotozoal
+14.1 | var | Antiprotozoal
+14.2 | var | Antiprotozoal
+14.3 | var | Antiprotozoal
