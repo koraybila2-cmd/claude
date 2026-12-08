@@ -1,0 +1,58 @@
+# 5 | Vektör artropodlar: kim neyi taşır? | s5
+@KANCA Bir sivrisinek sıtmayı, bir kene Kırım-Kongo'yu, bir pire vebayı taşır. Doğru eşleştirmeyi bilmek, bu modülün en çok puan getiren refleksidir: hangi böcek, hangi mikrop? || Modül 8 · Vektörler sunumu
+@HEDEF Başlıca vektör artropodları (sivrisinek, tatarcık, kene, pire, bit, sinek, akar) ve taşıdıkları etkenleri eşleştirmek ;; Arakonak, ektoparazit, miyaz ve magot kavramlarını tanımlamak ;; KKKA'nın Türkiye'deki primer vektörünü ve veba-pire ilişkisini kurmak ;; Deriye yerleşen/tünel açan ektoparazitleri (uyuz, miyaz) ayırmak
+@KAVRAMLAR
+Ektoparazit | Konağın dış yüzeyinde (deri, kıl) yaşayan parazit: kene, bit, pire, uyuz akarı.
+Arakonak (ara konak) | Parazitin eşeysiz evrelerini ya da gelişiminin bir kısmını geçirdiği konak. Vektör çoğu zaman aynı zamanda arakonaktır (tatarcık, Leishmania için).
+Miyaz | Sinek larvalarının canlı dokuya yerleşmesi. "Zorunlu" miyazda larva yaşamak için canlı dokuya muhtaçtır (Dermatobia hominis).
+Magot tedavisi | Steril sinek larvalarının iyileşmeyen yaralardaki ölü dokuyu temizlemek için kullanılması (larva/magot debridmanı).
+Mekanik vektör | Etkeni sadece taşıyan (içinde çoğaltmayan) vektör; tabanidlerin (at sineği) bazı etkenleri taşıması gibi.
+@/KAVRAMLAR
+
+## 5.1 Sivrisinekler ve tatarcıklar
+İki kan emen çift kanatlıyı ayırın. ==**Sivrisinekler**== (ör. *Anopheles*, *Culex*, *Aedes*) sıtma, filaryaz ve pek çok arbovirüsü (dang, Zika, Batı Nil) taşır. ==**Tatarcıklar (kum sinekleri, *Phlebotomus*/*Lutzomyia*)**== ise layşmanyazın vektörüdür. Buradan doğrudan bir sınav noktası çıkar: ==*Leishmania donovani*'nin (ve genel olarak Leishmania'nın) arakonağı/vektörü tatarcıktır — *Phlebotomus papatasi*.== Tatarcık hem vektör hem arakonaktır, çünkü parazit onun bağırsağında olgunlaşır.
+
+## 5.2 Keneler
+@GORSEL kene_anatomi.png | 0.56 | Kene anatomisi. Sert keneler (Ixodidae) sırt kalkanı (skutum) taşır; ağız parçaları (kapitulum) öne bakar.
+Keneler hem kan emerken etkeni aşılar hem de uzun süre konakta kalarak bulaşı artırır. Ülkemiz için en kritik kene, ==**Kırım-Kongo kanamalı ateşi (KKKA) virüsünün primer vektörü olan *Hyalomma marginatum***=='dur. Bu eşleştirme sınavda doğrudan sorulur ve Bölüm 9'daki KKKA konusuna köprüdür.
+
+Diğer kenelerle karışmasın: *Ixodes* (Lyme/borrelioz, babesiyoz, TBE), *Dermacentor* ve *Rhipicephalus* (benekli ateş rickettsiaları), yumuşak keneler *Ornithodoros* (dönek ateş borreliası) ve *Argas* (kümes hayvanları). ==*Hyalomma marginatum* KKKA için primer vektördür==; *Ornithodoros* ve *Argas* yumuşak kenelerdir ve KKKA vektörü değildir.
+
+## 5.3 Pireler, bit ve kan emen sinekler
+Pire-bit-sinek grubunda birkaç klasik eşleştirme ve kavram vardır:
+
+- ==**Pire → veba:** *Xenopsylla cheopis* (sıçan piresi) *Yersinia pestis*'i taşır.== Bu, vektör-etken eşleştirme sorularının en güvenilir doğru cevabıdır.
+- **Bit → tifüs:** vücut biti (*Pediculus humanus corporis*) epidemik tifüsü (*Rickettsia prowazekii*) ve dönek ateşi taşır.
+- ==**Magot (larva) tedavisi:**== iyileşmeyen yaraların temizlenmesinde kullanılan ==steril sinek larvalarına **magot** denir==; ölü dokuyu seçerek temizlerler (larval debridman).
+- **Tabanidler (at sinekleri)** mekanik vektördür; *Loa loa*, tularemi ve bazı tripanozomları taşıyabilir. ==İnsan patojeni bağlamında *Anaplasma marginale* için vektör kabul edilmezler==, çünkü *A. marginale* bir sığır (hayvan) patojenidir, insan hastalığı yapmaz.
+
+@DIKKAT Vektör–etken eşleştirmelerinde doğru olan | Sınavda çeldiriciler yanlış çiftler kurar. Güvenilir doğru eşleştirme: ==*Xenopsylla cheopis* – *Yersinia pestis*.== Yanlış kurulan tipik çiftler: *Tunga penetrans*–*Rickettsia conorii*, *Culex pipiens*–*Leptospira*, *Phlebotomus papatasi*–*Rickettsia typhi*. Bunlar doğru değildir; pire-veba çiftini işaretleyin.
+
+## 5.4 Akar, uyuz, miyaz ve tahtakurusu
+Son grup, deriye doğrudan yerleşen ektoparazitlerdir:
+
+- ==**Uyuz (*Sarcoptes scabiei*):**== dişi akar ==konak derisine **tünel (galeri) açar** ve içine yerleşir==; şiddetli, özellikle geceleri artan kaşıntı yapar. "Deriye tünel açan / doku(deri) yerleşimi gösteren ektoparazit" sorusunun cevabı *Sarcoptes*'tir. (*Demodex* kıl folikülünde yaşar ama tünel açmaz.)
+- ==**Zorunlu miyaz:**== larvanın yaşamak için **canlı** dokuya muhtaç olduğu miyaz. Klasik etken ==*Dermatobia hominis* (insan nokra sineği)=='tir.
+- **Tahtakurusu (*Cimex*)** geceleri kan emen, hastalık taşımayan ama kaşıntı/irritasyon yapan bir ektoparazittir.
+
+@BIL Uyuz neden geceleri kaşındırır? | Dişi *Sarcoptes* gece deri tünelinde daha aktiftir ve yumurtalarını bırakır; vücut ısınınca (yatakta) hareketi ve kaşıntı artar. Kaşıntının asıl nedeni akar ve dışkısına karşı gelişen ==gecikmiş aşırı duyarlılık (alerjik) tepkisidir== — bu yüzden ilk temasta kaşıntı haftalar sonra başlar.
+
+|= Vektör artropod → taşıdığı başlıca etken (özet)
+|% 24 40 36
+| Vektör | Etken/hastalık | Not
+| Sivrisinek (*Anopheles*) | Sıtma (*Plasmodium*) | Biyolojik vektör + arakonak
+| Tatarcık (*Phlebotomus*) | Layşmanyaz (*Leishmania*) | Şark çıbanı ve kala-azar
+| Kene (*Hyalomma marginatum*) | KKKA virüsü | TR'de primer vektör
+| Pire (*Xenopsylla cheopis*) | Veba (*Yersinia pestis*) | Sıçan piresi
+| Bit (*Pediculus*) | Epidemik tifüs, dönek ateş | Vücut biti
+| Uyuz akarı (*Sarcoptes*) | Deri tüneli (skabiyez) | Deriye yerleşir
+| Sinek larvası (*Dermatobia*) | Zorunlu miyaz | Steril larva = magot tedavisi
+
+@OZET
+- Leishmania'nın vektörü/arakonağı tatarcık (*Phlebotomus papatasi*); sıtmanınki Anopheles.
+- KKKA'nın Türkiye'deki primer vektörü Hyalomma marginatum (sert kene). Ornithodoros/Argas yumuşak kenelerdir, KKKA vektörü değildir.
+- Veba vektörü: Xenopsylla cheopis (sıçan piresi) – Yersinia pestis.
+- Magot = yara temizliğinde kullanılan steril sinek larvası. Tabanidler mekanik vektör; A. marginale (sığır patojeni) için insan vektörü sayılmaz.
+- Deriye tünel açan ektoparazit = Sarcoptes (uyuz). Zorunlu miyaz etkeni = Dermatobia hominis.
+@/OZET
+@SORULAR
