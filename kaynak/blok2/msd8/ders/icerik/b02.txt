@@ -1,0 +1,43 @@
+# 2 | Nedeni bilinmeyen ateş (NBA) | s2
+@KANCA Ateş var, üç haftadır sürüyor ve bir yığın tetkike rağmen hâlâ sebep yok. Bu bir "tanı" değil, bir **bilmece etiketidir**: NBA, aramayı durduran değil, yönlendiren bir başlıktır. || Modül 8 · Ateş-NBA sunumu (Tüzün)
+@HEDEF Klasik NBA'nın üç ölçütünü (eşik ısı, süre, tanısızlık) ve dört klinik sınıfını saymak ;; NBA'nın büyük neden gruplarını (enfeksiyon, malignite, inflamatuvar, diğer) ve meslek/temas öyküsünün ağırlığını açıklamak ;; Tanısal araştırmayı "önce ucuz ve non-invaziv, sonra invaziv" mantığıyla basamaklamak ;; Kemik iliği gibi invaziv tetkiklerin neden birinci basamakta olmadığını gerekçelendirmek
+@KAVRAMLAR
+NBA (nedeni bilinmeyen ateş) | Belirli bir eşiği aşan, uzun süren ve standart ilk incelemeyle açıklanamayan ateş. "Henüz tanı konmadı" demektir, "tanı konamaz" değil.
+Klasik NBA | Bağışıklığı normal, hastane dışı bir kişideki NBA. Diğer üç sınıf: nozokomiyal (hastanede yatarken başlayan), nötropenik (nötrofili düşük hastada), HIV ile ilişkili.
+Zoonoz | Hayvandan insana geçen hastalık. NBA'da meslek/temas öyküsü (çobanlık, çiğ süt, kene) doğrudan etkene götürebilir.
+Basamaklı tanı | Önce ucuz, zararsız ve yüksek verimli testler; tanı çıkmazsa giderek daha invaziv ve pahalı testler. Amaç: hastayı gereksiz girişimden korumak.
+@/KAVRAMLAR
+
+## 2.1 NBA nedir, nasıl sınıflanır?
+Ateşin çoğu nedeni birkaç günde kendini belli eder. Ama bazı ateşler **uzar ve gizlenir**; işte NBA bu inatçı ateşleri tanımlayan bir çerçevedir. Klasik tanım (Petersdorf ve Beeson) üç koşulu birlikte arar: ==birden çok ölçümde ateşin ≥ 38,3 °C olması==, ==ateşin ≥ 3 hafta sürmesi== ve ==uygun bir ilk incelemeye rağmen tanının konamamış olması==. Üçüncü koşul zamanla modernleşti: eskiden "bir hafta hastanede yatış" şartı aranırken, bugün üç gün hastane incelemesi ya da üç poliklinik ziyareti / bir haftalık akılcı ayaktan araştırma yeterli sayılır.
+
+NBA tek bir tablo değildir; hastanın zeminine göre dört sınıfa ayrılır, çünkü her zeminde olası etkenler farklıdır:
+
+|= NBA'nın dört klinik sınıfı
+| Sınıf | Zemin | Tipik nedenler
+| **Klasik NBA** | Bağışıklığı normal, toplumdan gelen hasta | Enfeksiyon, malignite, inflamatuvar hastalıklar
+| **Nozokomiyal NBA** | Hastaneye yatışta ateşi yokken ≥ 48 saat sonra başlayan | Kateter/çizgi enfeksiyonu, C. difficile, ilaç ateşi, tromboflebit
+| **Nötropenik NBA** | Nötrofil sayısı düşük (kemoterapi vb.) | Fırsatçı mantar ve bakteriler; acil geniş spektrumlu tedavi gerekir
+| **HIV ile ilişkili NBA** | HIV pozitif hasta | Tüberküloz, atipik mikobakteri, CMV, lenfoma
+
+Klasik NBA'nın nedenlerini dört büyük kutuda düşünün: ==**enfeksiyonlar**== (gizli apseler, tüberküloz, ==bruselloz==, infektif endokardit, osteomiyelit), ==**maligniteler**== (lenfoma, lösemi, böbrek hücreli karsinom), ==**non-enfeksiyöz inflamatuvar hastalıklar**== (SLE, dev hücreli arterit, erişkin Still hastalığı) ve **diğer** (ilaç ateşi, pulmoner emboli, yapay ateş). Yaşa ve coğrafyaya göre ağırlık değişir: ülkemizde enfeksiyonlar, özellikle bruselloz ve tüberküloz öne çıkar.
+
+@BIL Öykü, en güçlü "tetkik"tir | NBA'da tanıyı çoğu zaman pahalı bir cihaz değil, **iyi alınmış bir öykü** koydurur. Meslek, hayvan teması, seyahat, çiğ süt/peynir tüketimi, ilaç listesi ve kene ısırığı — bunların her biri olası etken listesini bir çırpıda daraltır. ==Koyun-keçi çobanlığı, çiğ süt ve taze peynir öyküsü doğrudan Brusella'yı== düşündürür; bruselloz klasik, uzamış, undulan ateşiyle NBA'nın en sevilen enfeksiyöz nedenlerindendir.
+
+## 2.2 NBA'da tanısal yaklaşım: basamak basamak
+NBA'da acele bir kemik iliği ya da gelişigüzel bir "tam vücut taraması" değil, **mantıklı bir sıra** izlenir. Kural şudur: ==önce ucuz, zararsız ve bilgi verimi yüksek testler; tanı çıkmazsa giderek daha invaziv testler.== Bunun nedeni hem hastayı gereksiz riskten korumak hem de çoğu tanının ilk basamakta zaten ortaya çıkmasıdır.
+
+**Birinci basamak (zorunlu, non-invaziv):** ayrıntılı öykü ve tekrarlayan fizik muayene, ==tam kan sayımı ve periferik yayma==, ==serum biyokimyası ve karaciğer fonksiyon testleri==, akut faz göstergeleri (CRP, sedimantasyon), tam idrar tetkiki, kan ve idrar kültürleri, ==akciğer grafisi==, HIV testi ve temel otoantikorlar (RF, ANA). Bu basamak girişimsizdir; iğne gerektiren ya da genel anestezi isteyen hiçbir işlem içermez.
+
+**İleri basamaklar (seçilmiş hastada, giderek invaziv):** hedefe yönelik serolojiler (bruselloz, salmonella), batın-toraks ultrasonu ve bilgisayarlı tomografi, ekokardiyografi, ve gerektiğinde ==PET/BT==. ==Kemik iliği aspirasyonu ve biyopsisi== ile doku biyopsileri **en son**, yani ipuçları bu yöne işaret ettiğinde yapılır — bunlar invaziv oldukları için birinci basamakta yer almazlar.
+
+@KLINIK Sınav tuzağı: "birinci basamakta yer almaz" | NBA tetkik sorusunda tam kan sayımı, periferik yayma, biyokimya/KCFT ve akciğer grafisi **her zaman** ilk sıradadır. ==Kemik iliği aspirasyonu/biyopsisi birinci basamakta yer almaz==; invazivdir ve ancak ilk basamak yönlendirirse yapılır. Soru "ilk basamakta istenmez" derse cevap neredeyse her zaman invaziv olanı (kemik iliği) işaret eder.
+
+@OZET
+- Klasik NBA = ateş ≥ 38,3 °C (birden çok ölçüm) + ≥ 3 hafta süre + uygun ilk incelemeye rağmen tanısızlık.
+- Dört sınıf: klasik, nozokomiyal, nötropenik, HIV ile ilişkili — her birinin olası etkenleri farklı.
+- Klasik NBA nedenleri: enfeksiyon (bruselloz, TB, apse, endokardit), malignite (lenfoma/lösemi), inflamatuvar (SLE, dev hücreli arterit, Still), diğer (ilaç ateşi, PE).
+- Koyun-keçi/çiğ süt öyküsü + uzamış ateş → Brucella melitensis.
+- Tanı basamaklıdır: önce non-invaziv (TKS, yayma, biyokimya/KCFT, kültür, akciğer grafisi); kemik iliği biyopsisi invazivdir, birinci basamakta yer almaz.
+@/OZET
+@SORULAR
