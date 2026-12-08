@@ -1,0 +1,73 @@
+# 6 | Bruselloz: etken, klinik ve tanının mantığı | s6
+@KANCA Çiğ süt içen bir çoban, haftalardır dalga dalga gelen ateşle yatıyor. Kan kültürü günlerce üremiyor, Wright testi kah pozitif kah negatif. Bu bakteri neden hem saklanmayı hem de bizi yanıltmayı bu kadar iyi biliyor? || Modül 8 · Brusella sunumu
+@HEDEF Brucella'nın mikrobiyolojik özelliklerini (Gram, hareket, biyokimya, LPS) ve türlerini konaklarıyla eşlemek ;; Hücre içi yaşam ve fagositoz engellemesinin patogenezdeki rolünü açıklamak ;; Direkt (kültür) ve indirekt (serolojik) tanıyı ayırmak; Wright, 2-ME, Coombs, Rose Bengal testlerinin ne ölçtüğünü kurmak ;; B. canis/ovis'in neden Wright ile negatif verdiğini ve tür ayrımının nasıl yapıldığını açıklamak
+@KAVRAMLAR
+Zorunlu/fakültatif intraselüler patojen | Konak hücresinin (özellikle makrofajın) içinde yaşayan bakteri. Brucella fagozom-lizozom füzyonunu engelleyerek makrofaj içinde hayatta kalır.
+Smooth / rough LPS | Brucella'nın hücre duvarı lipopolisakkariti. "Smooth" (düz) suşlar (B. melitensis, abortus, suis) O-yan zinciri taşır ve Wright ile aglütine olur; "rough" suşlar (B. canis, ovis) taşımaz → standart testle aglütine olmaz.
+Aglütinasyon testi | Antikorun, antijen taşıyan partikülleri (bakteri) kümeleştirmesi. Wright (tüp), Rose Bengal (lam) bu temele dayanır.
+Blokan (inkomplet) antikor | Aglütinasyon yapmayan ama antijene bağlanan antikor; aglütine edici antikorları da engeller → yalancı negatif. Coombs (antiglobulin) testiyle gösterilir.
+2-merkaptoetanol (2-ME) testi | IgM'yi (pentamer) parçalayıp geriye IgG'yi bırakan test. Kalan titre IgG'yi yansıtır → kronisite/reaktivasyon göstergesi.
+@/KAVRAMLAR
+
+## 6.1 Etken: Brucella'nın mikrobiyolojisi
+Brucella, ==Gram-negatif, küçük, hareketsiz, sporsuz bir kokobasildir==; ==fakültatif/zorunlu hücre içi== yaşar. Biyokimyasal kimliği sınavda doğrudan sorulur: ==oksidaz (+), katalaz (+), üreaz (+)==. Buradan en sık "yanlış ifade" tuzağı çıkar: ==Brucella **hareketsizdir**== — "hareketlidir" diyen seçenek yanlıştır.
+
+Hücre duvarının bir özelliği onu sıradan Gram-negatiflerden ayırır: ==Brucella'nın LPS'si atipiktir ve **düşük endotoksik aktiviteye** sahiptir.== Lipid A yapısı farklıdır; bu "sessiz" LPS, bakterinin bağışıklıktan kaçıp makrofaj içinde uzun süre yaşamasına yardım eder. Yani klasik, güçlü endotoksik LPS beklentisi Brucella için geçerli değildir.
+
+@GORSEL brucella_tur.png | 0.62 | Brucella türleri ve başlıca konakları. İnsanda en ağır ve en sık tabloyu B. melitensis yapar.
+Türler konaklarıyla birlikte ezberlenir ve çeldiriciler bu eşleşmeyi bozarak kurulur:
+
+|= Brucella türleri, konakları ve özellikleri
+|% 22 26 52
+| Tür | Konak | Özellik
+| *B. melitensis* | Koyun/keçi | ==İnsanda en ağır ve en sık== tablo; smooth
+| *B. abortus* | Sığır/bufalo | İlk izolasyonda ==%10 CO₂ gerektirir==; smooth
+| *B. suis* | Domuz | Smooth
+| *B. canis* | Köpek | ==Rough== → Wright **negatif**
+| *B. ovis* | Koyun | Rough; CO₂ gerektirir
+
+İnsanda ==en ağır ve en sık klinik tabloyu *B. melitensis*== yapar. Tür ayrımı tek bir testle değil, bir **test bataryasıyla** yapılır: ==Tbilisi (Tb) fajı ile lizis, H₂S oluşumu ve boya duyarlılığı (tiyonin, bazik fuksin)==, ayrıca CO₂ gereksinimi. Örneğin ==ilk izolasyon kültüründe %10 CO₂'ye ihtiyaç duyan tür *B. abortus*=='tur; Tb fajı ile lizise uğrayan, hareketsiz, hemoliz yapmayan, üreaz pozitif tür de klasik olarak *B. abortus* tarifidir.
+
+@BIL Brucella neden "laboratuvarın kâbusu"? | Brucella rutin kanlı, EMB ve çikolata agarda **üreyebilir**, ama ==yavaş ürer (5-7 gün, bazen daha uzun)== ve aerosolle laboratuvar çalışanına kolayca bulaşır. Zoonotik patojenler arasında "rutin besiyerinde üreyen" örnek olarak ==*B. melitensis*== verilir; Rickettsia (hücre içi), *M. bovis* (özel besiyeri) ve Plasmodium (bakteri değil) bu rutin besiyerlerinde üremez.
+
+## 6.2 Klinik ve bulaş: hücre içinde saklanan bakteri
+Brucella klasik bir **zoonozdur**: enfekte hayvanlardan ve ==hayvansal ürünlerden (çiğ süt, taze/olgunlaşmamış peynir)== bulaşır; ayrıca doğrudan temas (çoban, veteriner, mezbaha işçisi), inhalasyon ve laboratuvar kazasıyla geçer. ==Brucella süt ürünlerinde, özellikle kremada uzun süre canlı kalır.==
+
+Patogenezin kalbi **hücre içi yaşamdır**: Brucella makrofaj tarafından yutulur ama ==fagozom-lizozom füzyonunu engelleyerek fagositik öldürmeden kaçar== ve hücre içinde çoğalır. "Patogenezinde fagositozun (fagositik öldürmenin) engellenmesi rol oynayan etken" sorusunun yanıtı bu yüzden Brucella'dır. Bu gizlenme, hastalığın ==undülan (dalgalı) ateş== ve kronikleşme/relaps eğilimini de açıklar: bakteri aralıklarla hücrelerden salınır.
+
+@DIKKAT Virülansın "en önemli" faktörü nedir? | Brucella'nın asıl virülansı ==hücre içinde yaşayıp fagositozdan kaçmasıdır==; atipik LPS ve intraselüler kalıcılık öne çıkar. "Mide asidine ve dezenfektanlara dayanıklı olması en önemli virülans faktörüdür" ifadesi **yanlıştır** — Brucella dezenfektanlara dayanıklı değildir; önemli olan hücre içi kalıcılıktır.
+
+## 6.3 Tanı: direkt kültür ve indirekt serolojinin mantığı
+Brusellozda tanı iki koldan yürür ve bu ayrım sınavın en verimli konusudur.
+
+**Direkt tanı — kültür (kesin tanı).** Hasta materyalinden Brucella izole etmek kesin tanı koydurur. ==Kemik iliği kültürü en kıymetli materyaldir== (kan kültüründen daha duyarlı; antibiyotik almış hastada bile pozitif kalabilir). ==*B. canis* tanısı da kültürle (kan, kemik iliği, biyopsi) konur==, çünkü rough olduğu için serolojisi güvenilmez.
+
+**İndirekt tanı — seroloji.** Aglütinasyon temelli testler antikor arar. Mantığı adım adım kurun:
+
+|= Brusellozda serolojik testler ve işlevi
+|% 28 72
+| Test | Ne işe yarar
+| Rose Bengal (lam/spot) | ==Hızlı tarama== testi; saha ve ön eleme
+| Standart Tüp Aglütinasyonu (Wright/SAT) | Toplam aglütine edici antikor; ==pozitiflik sınırı ≥ 1/160==
+| 2-merkaptoetanol (2-ME) | IgM'yi yıkar, ==IgG'yi ölçer== → kronisite/reaktivasyon
+| Coombs (antiglobulin) | ==Blokan/inkomplet antikorları== gösterir; yalancı negatifi çözer
+| ELISA, Brucellacapt, İFAT | İndirekt (serolojik) ileri testler
+| Brucellergin deri testi | Gecikmiş aşırı duyarlılık; indirekt gösterge
+
+Bu tablodan birkaç sınav noktası doğrudan çıkar:
+- ==Standart Tüp Aglütinasyonunda pozitiflik sınırı ≥ 1/160'tır==; yalancı pozitiflik sorununda ==1/320 ve üzeri titrelerde çalışmak== daha güvenilir sonuç verir.
+- ==Wright ve Rose Bengal IgM/IgG ayrımı yapamaz==; ayrım için ==2-ME testi== kullanılır. 2-ME, IgM'yi parçaladığı için kalan titre IgG'yi yansıtır ve ==reaktivasyon/kronisite araştırmasında== kullanılır.
+- ==Blokan (inkomplet) antikorlar== aglütinasyonu bloke edip yalancı negatife yol açar; bunları göstermek ve testi tekrarlamak için ==Coombs (antiglobulin) testi== kullanılır.
+- ==Gruber-Widal testi Brucella için kullanılmaz== (o, Salmonella/tifo testidir).
+
+@DIKKAT B. canis / B. ovis neden Wright ile negatif? | ==*B. canis* ve *B. ovis* "rough" suşlardır==; standart testlerde kullanılan **smooth** antijenle (O-yan zinciri) reaksiyon vermezler. Bu yüzden ==Wright aglütinasyonu bu türlerde negatif çıkar==; tanı kültürle ya da özgül (rough) antijenlerle konur. "Wright negatifse hangi tür?" sorusunun yanıtı *B. canis*'tir.
+
+@OZET
+- Brucella: Gram-negatif kokobasil, hareketsiz, oksidaz/katalaz/üreaz (+), hücre içi; LPS'si atipik, düşük endotoksik. "Hareketlidir" yanlıştır.
+- Türler: melitensis (koyun-keçi, en ağır/sık), abortus (sığır, %10 CO₂), suis (domuz), canis (köpek, rough), ovis (koyun, rough). Tür ayrımı: Tb fajı + H₂S + boya (tiyonin/bazik fuksin) + CO₂.
+- Bulaş: çiğ süt/peynir, temas, inhalasyon, laboratuvar; kremada uzun canlı. Patogenez: fagozom-lizozom füzyonunu engelleyip makrofajda yaşar → undülan ateş, relaps.
+- Direkt tanı: kültür (kemik iliği en değerli); kesin tanı. B. canis tanısı kültürle.
+- Seroloji: Rose Bengal (tarama), Wright/SAT (≥1/160; yalancı poz. için 1/320+), 2-ME (IgG/kronisite), Coombs (blokan antikor). Widal Brucella'da kullanılmaz.
+- B. canis/ovis rough → Wright negatif.
+@/OZET
+@SORULAR
