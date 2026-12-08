@@ -5,6 +5,7 @@
 import sys, os, re, time
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from yazi import *
+from yazi import _yl
 import veri
 from reportlab.platypus import BaseDocTemplate, PageTemplate, Frame, NextPageTemplate, Image
 from reportlab.platypus.tableofcontents import TableOfContents

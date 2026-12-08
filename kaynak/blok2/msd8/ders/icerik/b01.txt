@@ -1,0 +1,89 @@
+# 1 | Ateş: vücut ısısı, pirojenler ve ateş tipleri | s1
+@KANCA Ateş bir hastalık değildir; vücudun bilinçli olarak yükselttiği bir ayardır. Termostatı 37'den 39'a kuran biziz — mikrop değil. || Modül 8 · Ateş-NBA sunumu (Tüzün)
+@HEDEF Vücut ısısının nerede, nasıl düzenlendiğini ve ölçüm yerleri arasındaki farkı açıklamak ;; Eksojen pirojenden PGE₂'ye uzanan ateş yolağını adım adım kurmak ;; Akut faz reaktanlarının hangisinin arttığını, hangisinin azaldığını ayırmak ;; Ateş eğrisini ve nabız-ateş ilişkisini tanıya çevirmek; hipertermiyi ateşten ayırmak
+@KAVRAMLAR
+Set-noktası | Hipotalamusun "olması gereken" diye kabul ettiği hedef vücut ısısı. Termostatın ayar düğmesi gibidir; ateşte bu düğme yukarı çekilir.
+Pirojen | Ateş yapan madde. **Endojen** = vücudun kendi sitokinleri (IL-1, IL-6, TNF). **Eksojen** = dışarıdan gelen (bakteri LPS'si gibi).
+Sitokin | Bağışıklık hücrelerinin birbirine ve beyne haber vermek için saldığı küçük protein ulaklar.
+PGE₂ | Prostaglandin E₂. Ateş yolağının son ortak molekülü; set-noktasını yükselten sinyal.
+OVLT | Organum vasculosum laminae terminalis. Hipotalamus yakınında kan-beyin engelinin "açık" olduğu, sitokinlerin beyne ulaşabildiği küçük pencere.
+Akut faz reaktanı | İltihapta karaciğerin plazmaya salımını artırdığı (ya da azalttığı) proteinler (CRP, ferritin; albümin).
+Hipertermi | Set-noktası normalken ısının kontrolsüz yükselmesi. Ateşten farkı: antipiretik işe yaramaz.
+@/KAVRAMLAR
+
+## 1.1 Vücut ısısı ve termoregülasyon
+Vücut, enzimlerin ve zar işlevlerinin dar bir ısı aralığında çalıştığı kimyasal bir fabrikadır; bu yüzden ısısını ısrarla sabit tutar. ==Isı denetim merkezi hipotalamustur==, ve hipotalamusta düzenlenen ısı ==pratik olarak aort kanının ısısına eşittir==. Bunu bir benzetmeyle düşünün: binanın termostatı kazan dairesine değil, ana dönüş borusundaki suya bakar; çünkü o su tüm binanın ortalama sıcaklığını taşır. Aort kanı da iç organların ısısını taşıyan "ana boru"dur.
+
+Bu yüzden ölçüm yerine göre bulduğumuz değer değişir. Aort ısısına **en yakın** ölçümler ==kulak zarı (timpanik) ve özofagus== ısılarıdır. Aort ısısıyla karşılaştırıldığında: ==oral ısı yaklaşık 0,25 °C daha düşük==, ==rektal ısı yaklaşık 0,5 °C daha yüksek==, ==koltuk altı (aksiller) ısı ise yaklaşık 0,9 °C daha düşük== okunur. Normal oral ısı 36,8 ± 0,4 °C'dir ve gün içinde sirkadiyen ritimle ==yaklaşık 0,5 °C== oynar (sabah en düşük, öğleden sonra en yüksek).
+
+Klinikte ateş eşiği keyfi değil, bu sirkadiyen tavana göre konur: ==ateş, oral ısının ≥ 38,3 °C (101 °F) olmasıdır==. Normal kabul edilen sınır sabah ≤ 37,2 °C, öğleden sonra ≤ 37,8 °C'dir; bu sınırların aşılması "ateş değildir", normalin üst ucudur. **Dikkat:** Bazı kaynak ve sınav kayıtları ateş eşiğini 38,0 °C alır; buradaki değerler modülün sunumuna göredir.
+
+## 1.2 Pirojenler ve ateşin oluşumu
+Şimdi en önemli mekanizmayı adım adım kuralım. ==Ateş, termoregülatuvar merkezin set-noktasının yükselmesidir==; vücut bozulmaz, yeni ve yüksek bir hedefe göre çalışır. Yolağı şöyle izleyin:
+
+1. **Eksojen pirojen gelir.** Dışarıdan gelen ateş yapıcılar: ==Gram-negatif bakterilerin lipopolisakkariti (LPS, endotoksin)==, Gram-pozitiflerin peptidoglikan ve teikoik asidi, ekzotoksinler, virüsler, BCG, bazı antijenler, enflamatuvar ajanlar (asbest-silika) ve bazı ilaçlar. Bunlar ateşi **doğrudan** yapmaz; aracıyı uyarır.
+2. **Makrofaj ve monositler uyarılır.** Eksojen pirojeni tanıyan bu hücreler kendi sinyal moleküllerini üretir.
+3. **Endojen pirojenler salınır.** Bunlar ==IL-1, IL-6, TNF-α (ve TNF-β), interferonlardır==. "Endojen" denmesinin nedeni vücudun kendi ürettiği maddeler olmasıdır. Monosit ve makrofajlardan salınıp sitokin olarak davranır, kan yoluyla hipotalamusa gider.
+4. **Beyne iki yoldan haber ulaşır.** Birincisi **humoral yol**: sitokinler kan dolaşımıyla gelir ama kan-beyin engelini geçemez; bu yüzden engelin açık olduğu pencereden, ==OVLT ve preoptik alandan== etki ederler. İkincisi **nöral yol**: karaciğerdeki sinyal **vagus sinirinin hepatik dalı** üzerinden beyne taşınır.
+5. **COX-2 → PGE₂.** Sitokinler hipotalamusta ==siklooksijenaz-2 (COX-2) enzimini== aktive eder; araşidonik asitten ==prostaglandin E₂ (PGE₂)== sentezlenir. PGE₂ ateşin **anahtar, son ortak molekülüdür**.
+6. **Set-noktası yükselir.** PGE₂ termoregülatuvar merkezin set-noktasını yukarı kurar. Artık vücut 37'yi değil, örneğin 39'u "normal" sayar.
+7. **Vücut yeni hedefe koşar.** Set-noktası ile gerçek ısı arasında fark doğduğu için ==ısı artışı titreme (kas), vazokonstriksiyon (ısı korunması) ve metabolizmanın hızlanması== ile sağlanır.
+
+@SEKIL ates_yolagi | Ateşin oluşum yolağı. İşaretli basamak (LPS, IL-1/IL-6/TNF, COX-2, PGE₂) tam olarak sınavda sorulan noktalardır.
+
+İşte buradan çok işe yarayan bir klinik gözlem çıkar: **ateş yükselirken hasta neden üşür ve titrer?** Çünkü set-noktası bir anda 39'a çıkmıştır ama vücut hâlâ 37'dedir; beyin "ben üşüyorum" sanır ve ısı üretmek için titretir, damarları kasar. Isı 39'a ulaşınca titreme durur. Antipiretik (parasetamol, NSAİİ) ==COX enzimini bloke edip PGE₂'yi keserek set-noktasını düşürür==; bu kez gerçek ısı set-noktasının üstünde kalır ve vücut terleyerek, damarları açarak ısı atar.
+
+Son olarak sayısal iki kural ezberlenmelidir: ==her 1 °C ateş metabolizmayı ~%10, nabzı ~10-20/dk artırır.==
+
+@BIL Ateş neden "akıllı" bir savunmadır? | Ateş rastgele bir arıza değil, ==organizmanın bilinçli ayarladığı bir savunma yanıtıdır==. Pek çok mikrobun üreme hızı 37 °C'ye göre optimize olmuştur; birkaç derecelik artış hem onları yavaşlatır hem de bağışıklık hücrelerini hızlandırır.
+
+## 1.3 Akut faz yanıtı
+Aynı sitokinler (IL-1, IL-6, TNF) karaciğere de ulaşır ve bir grup plazma proteininin üretimini yeniden ayarlar. Buna **akut faz yanıtı** denir. Mantığı basittir: vücut savaşa hazırlanırken bazı proteinleri çoğaltır, bazılarını ise öncelik dışı bırakıp azaltır.
+
+==Artan (pozitif) akut faz reaktanları==: CRP, ferritin, hepsidin, **prokalsitonin**, haptoglobin, fibrinojen, serüloplazmin, serum amiloid A, kompleman, α₁-antitripsin. ==Azalan (negatif) akut faz reaktanları==: **albümin, transferrin**, transtiretin (prealbümin), IGF-1, tiroksin bağlayan globulin (TBG), faktör XII.
+
+Mekanizmayı "neden" ile bağlayın: demiri ortamdan çekmek bakteriyi aç bırakır, bu yüzden demir depolayan **ferritin** ve demir emilimini kısan **hepsidin** artar, demir taşıyan **transferrin** azalır. **Prokalsitonin** özellikle bakteriyel enfeksiyonda belirgin yükselir ve viralden ayırmada kullanılır.
+
+@DIKKAT Endokarditte "haptoglobin azalması" tuzağı | Haptoglobin **pozitif** bir akut faz reaktanıdır (iltihapta artar). Ama infektif endokarditte kapak/jette eritrositler parçalandığı için (hemoliz) serbest hemoglobine bağlanan haptoglobin **tüketilir ve azalır**. Bu yüzden "endokarditte beklenen laboratuvar bulgusu" sorusunda cevap ==haptoglobin azalması== olabilir; "artan akut faz reaktanı hangisidir" sorusunda ise cevap ==prokalsitonindir==. Soru kökünü dikkatle okuyun.
+
+## 1.4 Ateş tipleri (paternler)
+Ateşin gün içindeki eğrisi (ısı grafiği) çoğu zaman tanıya yol gösterir. Dört temel paterni ve klinik karşılıklarını ayırın:
+
+- ==**Kontinü (sürekli) ateş:**== Isı sürekli yüksek, gün içi dalga **1 °C'den az** ve normale inmez. Tifo, bruselloz, lober pnömoni.
+- ==**Remittan ateş:**== Sabah-akşam farkı **1 °C'den fazla**, ama ısı ==gün içinde hiçbir zaman normale inmez==. En sık görülen tiptir (çoğu enfeksiyon, Lejyoner hastalığı).
+- ==**İntermittan (aralıklı) ateş:**== Sabah-akşam farkı 1 °C'den fazla ve ==ısı gün içinde en az bir kez normale iner==. Sıtma, piyojenik apse, miliyer tüberküloz, septisemi.
+- ==**Rekürren (dönek/relapsing) ateş:**== Ateşli dönemi ==ateşsiz (normal) bir dönem izler, sonra ritim tekrarlar==. Sıtma (özellikle *P. malariae* kuartan), *Borrelia recurrentis* (dönek ateş).
+
+Ek olarak ==**undulan ateş**== (dalga dalga yükselip inen, klasik olarak **bruselloz**) ve **subfebril ateş** (hafif, sürekli; tüberküloz, bazı NBA) tanınmalıdır.
+
+@SEKIL ates_tipleri | Ateş tiplerinin eğrileri. Remittan ve intermittan ayrımı sınavda en sık sorulandır: fark remittanda ısının normale inmemesi, intermittanda en az bir kez inmesidir.
+
+## 1.5 Nabız–ateş ilişkisi
+Normalde ateş yükseldikçe nabız da artar (her 1 °C için ~10-18/dk). Bu beklentinin bozulması tanı ipucudur.
+
+==**Rölatif bradikardi (Faget belirtisi):**== Ateş yüksek ama nabız beklenenden ==düşük==. Nabzı yükseltmesi gereken ateşe karşı nabzın "tembel" kalması, etkenin kalbi uyaran mekanizmayı baskıladığını düşündürür. Görüldüğü durumlar: **tifo (S. Typhi), bruselloz, Lejyoner hastalığı, leptospiroz, Q humması, ilaç ateşi, santral (beyin kaynaklı) ateş ve yapay (factitious) ateş**. Akut endokarditte rölatif bradikardi **beklenmez** (kalp zaten taşikardiktir).
+
+==**Rölatif taşikardi:**== Ateşe göre nabız **aşırı** yüksek. Klasik örnekler **difteri** (toksinin miyokarda etkisi) ve **Klostridium sepsisi/miyonekrozudur**.
+
+@KLINIK Ateşi yükselmeyen hasta | Bazı gruplarda enfeksiyona rağmen ateş cevabı **zayıf ya da yok**tur; ateşin olmaması enfeksiyonu dışlamaz. Bu gruplar: ==ileri yaş, üremik hastalar (kronik böbrek yetmezliği)==, yenidoğanlar, kortikosteroid/immünsüpresif alanlar, alkolikler ve ağır sepsisin son evresi. Bu hastalarda enfeksiyonu lökositoz, CRP/prokalsitonin ve klinik bozulma ile yakalarsınız.
+
+## 1.6 Ateşin etkileri, hipertermi ve hiperpireksi
+**Ateşin yararları** (neden bazen dokunmayız): interferon üretimini ve etkinliğini artırır, ==T hücre proliferasyonunu artırır==, demiri ortamdan çekerek bakteriyi aç bırakır, lökosit göçü ve fagositozu hızlandırır, bazı mikropların üremesini doğrudan baskılar. **Zararları**: metabolik ve kardiyak yük, dehidratasyon, deliryum, febril konvülsiyon, protein katabolizması. Sınav tam da bu ayrımı sorar: ==interferon sentezinde artış ve T hücre proliferasyonunda artış ateşin ZARARLI etkisi değildir==, yararıdır.
+
+**Hipertermi ateş değildir.** Hipertermide ==set-noktası normaldir==; sorun, ısı üretiminin ya da çevreden gelen ısının, vücudun ısı atma kapasitesini aşmasıdır. En kritik ayırt edici özellik: ==hipertermide antipiretikler işe yaramaz== (çünkü set-noktası zaten normaldir, düşürecek bir şey yoktur). Tedavi fiziksel soğutma ve nedene yöneliktir. Nedenler: sıcak çarpması, ağır egzersiz, hipertiroidi, feokromositoma, malign hipertermi ve malign nöroleptik sendrom.
+
+==**Malign hipertermi:**== Otozomal dominant, kalıtsal bir **kas** hastalığı. Zemin ==RYR1 (riyanodin reseptörü) kalsiyum kanalı defektidir==. Tetikleyici: ==inhalasyon anestezikleri + depolarizan kas gevşetici (süksinilkolin)==. Mekanizma: iskelet kasında sarkoplazmik retikulumdan kontrolsüz kalsiyum salınır → ==sürekli kasılma → hipermetabolizma==. ==En erken bulgu ETCO₂'nin (soluk sonu CO₂) hızlı yükselmesidir==; hipertermi, rijidite ve asidoz daha geç gelir. Tedavi dantrolendir.
+
+==**Nöroleptik malign sendrom (NMS):**== ==Dopamin blokajına (antipsikotik ilaçlar) bağlı== ağır reaksiyon. Klinik: yüksek ateş, =="kurşun boru" kas rijiditesi==, otonomik instabilite (taşikardi, değişken kan basıncı, terleme) ve bilinç değişikliği. Malign hipertermiden farkı: tetikleyici ilaç farklıdır, daha **yavaş** gelişir ve genetik değildir.
+
+**Hiperpireksi** ısının 41 °C'yi aşmasıdır; ağır enfeksiyon, SSS kanaması, sıcak çarpması, MH/NMS'de görülür. ==Adrenal yetmezlikte hiperpireksi beklenmez== (aksine hipotermi eğilimi vardır).
+
+@OZET
+- Isı merkezi hipotalamustur; düzenlenen ısı aort kanına eşittir. Kulak zarı/özofagus aort kanına en yakın; oral −0,25, rektal +0,5, aksiller −0,9 °C. Ateş ≥ 38,3 °C.
+- Ateş yolağı: eksojen pirojen (LPS…) → makrofaj → endojen pirojen (IL-1, IL-6, TNF, IFN) → OVLT/preoptik → COX-2 → PGE₂ → set-noktası ↑. Her 1 °C: metabolizma %10, nabız 10-20/dk ↑.
+- Artan akut faz: CRP, ferritin, hepsidin, prokalsitonin, haptoglobin, fibrinojen. Azalan: albümin, transferrin, transtiretin, TBG, faktör XII.
+- Remittan normale inmez; intermittan en az bir kez iner; kontinü <1 °C dalga; undulan = bruselloz; dönek = Borrelia/sıtma.
+- Rölatif bradikardi: tifo, bruselloz, Lejyoner, leptospiroz, Q humması, ilaç/santral ateş. Rölatif taşikardi: difteri, klostridium.
+- Hipertermide set-noktası normal, antipiretik etkisiz. Malign hipertermi: RYR1 + anestezik/süksinilkolin, en erken ETCO₂ ↑. NMS: dopamin blokajı.
+@/OZET
+@SORULAR
