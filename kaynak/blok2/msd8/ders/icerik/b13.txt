@@ -1,0 +1,79 @@
+# 13 | Antimalaryal ilaçlar | s13
+@KANCA Sıtma paraziti eritrositin içinde hemoglobini yiyerek beslenir — ama bu ziyafetin bir atığı vardır: parazitin kendisi için zehirli olan "hem". Klorokinin dehası, parazitin bu zehri zararsız hâle getirmesini engellemesidir; parazit kendi çöpünde boğulur. Peki her ilaç paraziti nerede ve nasıl vurur; neden birini gebeye verip diğerini veremeyiz? || Modül 8 · Antiprotozoal sunumu
+@HEDEF Antimalaryallerin etki mekanizmalarını (hem/FPIX, ROS, folat, hipnozoit) ilaç ilaç kurmak ;; Kan şizontosidi, doku şizontosidi ve gametositosit ayrımını yerleştirmek ;; Ağır falciparum, radikal kür ve profilakside doğru ilacı seçmek ;; Gebelik ve G6PD gibi özel durumlarda kontrendikasyonları (primakin) ayırmak
+@KAVRAMLAR
+Kan şizontosidi | Eritrosit içindeki parazite (aseksüel kan formu) etkili ilaç; ateş ve kliniği durdurur (klorokin, artemisinin, kinin).
+Doku şizontosidi | Karaciğerdeki formlara etkili ilaç; özellikle hipnozoitleri temizler (primakin).
+Gametositosit | Kandaki eşeyli formları (gametosit) öldürüp sivrisineğe bulaşı kesen ilaç (primakin, artemisinin).
+Hipnozoit | P. vivax ve P. ovale'nin karaciğerde uyuyan formu; nükslerden sorumlu. "Radikal kür" bunu temizlemektir.
+Ferriprotoporfirin IX (FPIX / hem) | Hemoglobin sindirilince açığa çıkan, parazit için toksik ara ürün; parazit onu zararsız hemozoine çevirir. Klorokin bunu engeller.
+ACT | Artemisinin temelli kombinasyon tedavisi; direnci önlemek için artemisinin başka bir ilaçla birlikte verilir (ör. artemeter-lumefantrin = Coartem).
+@/KAVRAMLAR
+
+## 13.1 Etki mekanizmaları: paraziti nerede vururuz?
+Her antimalaryali bir mekanizmaya bağlarsak ezber gerekmez. Dört ana mantık vardır:
+
+**1) Hem (FPIX) detoksifikasyonunu bloke edenler — klorokin ailesi.** Parazit hemoglobini sindirince ==toksik **ferriprotoporfirin IX (FPIX / hem)**== açığa çıkar; normalde bunu zararsız hemozoine çevirir. ==**Klorokin, hidroksiklorokin ve amodiakin**, hem polimerazı inhibe edip **FPIX'in yıkımını/birikimini** engeller== — parazit kendi toksik atığında boğulur. Bunlar ==**kan şizontosidi**dir==; ancak ==*P. vivax/ovale*'nin karaciğerdeki **hipnozoit** formunu **öldürmezler**== (bu, klorokin sorularındaki klasik "yanlış" seçenektir — hipnozoiti temizleyen primakindir).
+
+**2) ROS oluşturanlar — artemisininler.** ==**Artesunat, artemeter, dihidroartemisinin**: **reaktif oksijen türleri (ROS)** oluşturup parazit proteinlerini denatüre eder.== ==Hızlı etkili **kan şizontosidi**dirler==; ==**hepatik (karaciğer) safhaya etkisizdirler**== ("hepatik safhaya üçlü/güçlü etkinliği vardır" ifadesi bu yüzden yanlıştır). Direnci önlemek için ==tek başına değil, **kombinasyon (ACT)** hâlinde== kullanılırlar.
+
+**3) Folat sentezini bozanlar.** ==**Proguanil ve primetamin: dihidrofolat redüktaz (DHFR)**== inhibitörüdür (proguanil ayrıca timidilat sentezi); ==**sulfadoksin ve dapson: dihidropteroat sentaz (DHPS)**== inhibitörüdür. Sulfadoksin bir **artemisinin değildir** — bu karıştırma sık sorulur.
+
+**4) Diğerleri.** ==**Kinin/kinidin**== hem birikimini bozar (ağır malaryada); ==**atovakuon** mitokondriyal elektron transport zincirini== bozar (proguanil ile = Malarone); ==**doksisiklin/klindamisin**== apikoplast/protein sentezini durduran yardımcı ilaçlardır ve ==hem (FPIX) toksisitesi **yapmazlar**== ("klindamisin FPIX birikimine yol açar" ifadesi yanlıştır).
+
+@BOSLUK 2
+|= Antimalaryal ilaçların etki mekanizmaları
+|% 25 41 34
+| İlaç | Mekanizma | Etki tipi / not
+| Klorokin, Hidroksiklorokin, Amodiakin | Hem polimerazı inhibe → toksik FPIX birikir | Kan şizontosidi; hipnozoite etkisiz
+| Artemisininler (artesunat, artemeter) | ROS oluşturup proteinleri denatüre eder | Hızlı kan şizontosidi; hepatik safhaya etkisiz; ACT
+| Primakin | Karaciğer formuna etkili | Hipnozoit (vivax/ovale) + gametosit; gebede kontrendike
+| Kinin / Kinidin | Hem detoksifikasyonunu bozar | Ağır malarya; hipoglisemi + çinkonizm
+| Meflokin, Halofantrin, Lumefantrin | Arilaminoalkol; hem detoksifikasyonunu bozar | Kan şizontosidi; meflokin profilakside
+| Proguanil, Primetamin | Dihidrofolat redüktaz (DHFR) inhibitörü | Atovakuon-proguanil = Malarone
+| Sulfadoksin, Dapson | Dihidropteroat sentaz (DHPS) inhibitörü | Fansidar = sulfadoksin + primetamin
+| Doksisiklin, Klindamisin | Apikoplast/protein sentezi | Yardımcı ilaç; hem toksisitesi YAPMAZ
+
+## 13.2 Klinik kullanım: doğru hastaya doğru ilaç
+İlaç seçimi "parazit hangi tür, klinik ne kadar ağır, hangi form hedefleniyor?" sorularına göre yapılır:
+
+- ==**Ağır/komplike *P. falciparum***: ilk seçim **IV artesunat**==; ==temin edilemezse alternatif **kinin/kinidin**.== Nitekim ==*P. falciparum*'un ağır enfeksiyonunda **tek başına kullanılabilen** ilaç **kinidin**dir.==
+- ==**Komplike *olmayan*, klorokin-dirençli falciparum**: **artemeter-lumefantrin (Coartem/ACT)**== ya da atovakuon-proguanil. Dikkat: ==**Coartem ağır/komplike malaryada öncelikli seçim *değildir*==** (o oral bir ACT'dir; ağırda IV artesunat gerekir).
+- ==**P. vivax/ovale radikal kürü (hipnozoit eradikasyonu)**: **primakin**== (klorokin kanı temizledikten sonra). "Tekrarlayan ateş, her seferinde klorokinle düşüyor" → eklenecek ilaç ==primakin=='dir; "karaciğerdeki latent formların eradikasyonu" da ==primakin== ile olur.
+- ==**Gametosit (bulaşı kesme)**: **primakin + artemisinin**.==
+- ==**Arilaminoalkol grubundan, tüm malarya tiplerine etkili**: **meflokin**.==
+- ==*P. falciparum* tedavisinde **kullanılmayan**: **eritromisin**== (atovakuon-proguanil, meflokin, kinin, artemeter-lumefantrin kullanılır).
+
+@BIL Kinin neden kan şekerini düşürür? | ==**Kinin pankreastan insülin salımını uyarır**; sonuç **hipoglisemidir**== — özellikle ağır falciparum ve gebelikte belirginleşir. Kininin ikinci imzası ==**çinkonizm**dir==: kulak çınlaması, baş ağrısı, bulantı, görme bulanıklığı. Yani "kinin yan etkisi" sorusunda ==hipoglisemi ve çinkonizm== birlikte düşünülür.
+
+## 13.3 Profilaksi ve gebelik: kimde hangi ilaç yasak?
+Profilakside ve gebelikte kurallar nettir:
+
+- ==**Klorokin-dirençli bölge profilaksisi**: **meflokin**== (ya da atovakuon-proguanil, doksisiklin). Önemli ayrıntı: ==meflokin profilaksisi, karaciğerdeki **hipnozoitleri temizlemediği için** dönüşte **P. vivax nüksünü önlemez**== — bu yüzden vivaks için ayrıca ==primakin== gerekir (meflokin + primakin).
+- ==**Kemoprofilakside kullanılmaz**: **artesunat/artemisininler**== (hızlı atılırlar, koruyucu düzey sağlamazlar).
+- ==**Gebede kontrendike**: **primakin**== (G6PD eksikliğinde ve fetüste hemoliz riski). Buna karşılık ==**klorokin gebelikte güvenlidir**== — "klorokin gebede kontrendikedir" ifadesi **yanlıştır**.
+- ==**Hidroksiklorokinin tek kullanımı malarya değildir**==: ==**romatoid artrit ve lupus (SLE)**== tedavisinde de kullanılır — "tek kullanım alanı malaryadır" ifadesi yanlıştır.
+
+@BOSLUK 2
+|= Antimalaryal ilaçların klinik yerleşimi
+|% 42 58
+| Klinik durum | Seçim
+| Ağır/komplike P. falciparum | IV artesunat (1. seçim); yoksa kinin / kinidin
+| Komplike olmayan, klorokin-dirençli falciparum | Artemeter-lumefantrin (Coartem), atovakuon-proguanil
+| Klorokin-duyarlı sıtma | Klorokin
+| P. vivax/ovale radikal kür (hipnozoit) | Primakin (klorokinden sonra)
+| Gametosit (bulaşı kesme) | Primakin + artemisinin
+| Profilaksi (klorokin-dirençli bölge) | Meflokin, atovakuon-proguanil, doksisiklin
+| Gebelik | Klorokin güvenli · Primakin kontrendike
+
+@DIKKAT En sık karışan üç ilaç | ==**Klorokin:** hem/FPIX, kan şizontosidi, gebede **güvenli**, ayrıca RA/lupus (hidroksiklorokin).== ==**Primakin:** karaciğer hipnozoiti + gametosit (radikal kür), gebede ve G6PD eksikliğinde **kontrendike**.== ==**Artemisinin:** ROS, hızlı kan şizontosidi, **hepatik safhaya etkisiz**, ACT'de kombine, ağırda IV artesunat; profilakside **kullanılmaz**.==
+
+@OZET
+- Mekanizma: Klorokin/hidroksiklorokin/amodiakin → hem polimeraz inhibisyonu, toksik FPIX birikimi (kan şizontosidi, hipnozoite etkisiz). Artemisininler → ROS, protein denatürasyonu (hızlı, hepatik safhaya etkisiz, ACT). Proguanil/primetamin → DHFR; sulfadoksin/dapson → DHPS. Atovakuon → mitokondri ETZ. Doksisiklin/klindamisin → protein sentezi (FPIX toksisitesi YAPMAZ).
+- Primakin: tek doku şizontosidi + gametositosit; vivax/ovale radikal kür (hipnozoit); gebede ve G6PD'de kontrendike.
+- Ağır falciparum: IV artesunat (1.), yoksa kinin/kinidin; kinidin tek başına kullanılabilir. Coartem ağırda öncelikli değil (oral ACT).
+- Kinin yan etkisi: hipoglisemi (insülin salımı) + çinkonizm.
+- Meflokin: arilaminoalkol, tüm tiplere etkili, klorokin-dirençli bölge profilaksisi (vivax nüksünü önlemez → + primakin).
+- Profilakside artemisinin kullanılmaz. Klorokin gebede güvenli. Hidroksiklorokin ayrıca RA/lupus.
+@/OZET
+@SORULAR
