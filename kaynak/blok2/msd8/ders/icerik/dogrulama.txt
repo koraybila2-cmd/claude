@@ -1,0 +1,52 @@
+# * | Notlar: sınav anahtarı ve sunum kapsamı | notlar
+Bu bölüm kitabın **çalışma notlarıdır**: çıkmış soruların anahtarında dikkat çeken kayıtlar, sunum kapsamı ve kitabın sınırlılıkları. Olgusal doğruluk standart kaynaklarla kontrol edildi; aşağıdaki tablolar, güvenle ezberlemeden önce bilinmesi gereken istisnaları toplar.
+### Sınav anahtarında dikkat çeken kayıtlar
+Aşağıdaki sorularda sınav sistemindeki kayıt eksik, baskı hatalı ya da standart bilgiyle çelişkili görünmektedir. Kitap bu sorularda hem kayıtlı anahtarı hem standart bilgiyi birlikte verir; parantez içindeki numara konunun anlatıldığı başlıktır.
+| Soru | Kayıt / sorun | Standart bilgi ve kitaptaki yeri
+|% 20 26 54
+| 2023-24 S12 (pirojen) | Anahtar E (endotoksin) | Kök "eksojen pirojen değildir" diyor; endotoksin eksojendir, yani kökle çelişir (1.2)
+| 2019-20 S6 + Derleme S14 | "Haptoglobin azalması" beklenmez | Haptoglobin pozitif akut faz reaktanıdır, inflamasyonda artar; iki soruda da tutarlı (1.3)
+| Derleme S14 (ürosepsis) | Şıklar arşivde eksik | Yalnız kök ve anahtar kayıtlı; kart köke göre yazıldı (1.3)
+| 2022-23 S18 (vektör mücadele) | A şıkkı "sulak alan" | Baskı hatası; kastedilen "orman alanlarının artışı"dır (4.5)
+| 2018-19 S15 (epidemiyoloji) | "Eradikasyon" yanlış sayılmış | Güncel kullanım "eliminasyon"a yakın; kayıtlar çelişkili (4.5)
+| 2019-20 S30 (Brucella konak) | B şıkkı "Tavşan/Fog" | Baskı hatası; kastedilen domuz konağıdır (6.1)
+| 2023-24 S31 (Brucella seroloji) | Anahtar D | C şıkkı ("IgM yıllarca pozitif kalır") da tartışmalı; kronisitede kalıcı olan IgG'dir (6.3)
+| 2024-25 S46 (vektör-etken) | Anahtar C (II ve IV) | I (Lutzomyia-B. bacilliformis) ve III (P. papatasi-L. donovani) doğru çiftlerdir; anahtar tutarsız (5.1, 7.4)
+| 2025-26 S34 ve 2022-23 S39 | Aynı kök, farklı anahtar | Bir yıl B. pseudomallei, bir yıl B. anthracis işaretli; "kalın Gram+ çomak + spor" şarbonu gösterir (8.3)
+| 2021-22 S39 (fare ısırığı) | Anahtar "I ve III" | IV (Sodoku-Spirillum minus) de doğru eşleşmedir; kayıt bunu dışlıyor (8.4)
+| 2024-25 S48 (Orientia) | "Zoonoz değil" işaretli | Orientia akarla (vektörle) bulaşır; "zoonoz değil" demek tartışmalıdır (7.1)
+| Derleme S37 (VHF önermeleri) | Önermeler arşivde eksik | Yalnız kök ve anahtar kayıtlı (9.5)
+| 2022-23 S36 (VHF önermesi) | Önerme 1 doğru sayılmış | "Tüm VHF'de kardiyak output düşüktür" mutlak ifadesi tartışmalıdır (9.5)
+| 2025-26 S33 (pansitopeni) | Anahtar L. tropica | Pansitopeniyi asıl visseral tür (L. donovani/infantum) yapar; L. tropica tek Leishmania seçeneği olduğu için işaretlenmiş (11.1)
+| Derleme S24 (bradizoit kist) | Cevap "takizoit psödokisti" | Bradizoit = gerçek doku kisti (latent); takizoit = psödokist. Arşiv tanımı ikisini karıştırıyor (11.3)
+| 2024-25 S32 (doku/hücre içi) | Anahtar 1-2-3-4 | Sarcoptes bir akardır, epidermiste tünel açar; "hücre içi" gevşek sayılmış (11.4)
+| 2023-24 S44 (fil hastalığı) | "Akdeniz'de Wuchereria" | W. bancrofti Türkiye'de endemik değildir; sorulan mekanizma (lenf tıkanıklığı) yine de doğrudur (12.1)
+| 2019-20 S12 (profilaksi) | Arşivde anahtar yok | İlke gereği en zayıf rejim "klorokin + proguanil" işaretlendi (13.3)
+|= Kayıt/anahtar sorunu olan sorular.
+### Sunumlarda yer almayan ve kısmen geçen çıkmış sorular
+Gönderilen 9 sunum: Vektörler I-IV ve Epidemiyoloji (Ergin), Ateş-NBA (Tüzün), Hepatosplenomegali (Yılmaz), Brusella (Şengül), Antiprotozoal (Doğan). Her başlığın şeridindeki **SUNUM** satırı, o başlığın sunumda olup olmadığını gösterir. Aşağıdaki tablo, 397 sorunun başlık düzeyindeki dağılımıdır.
+| Bölüm | Sunumda var | Kısmen | Sunumda yok
+|% 52 16 16 16
+| 1 Ateş | 29 | – | –
+| 2 NBA | 2 | – | –
+| 3 Hepatosplenomegali | 17 | – | –
+| 4 Vektör epidemiyolojisi | 31 | – | –
+| 5 Vektör artropodlar | 9 | – | –
+| 6 Bruselloz | 31 | – | –
+| 7 Hücre içi zoonotik bakteriler | 43 | – | –
+| 8 Borrelia, Leptospira, diğerleri | 12 | 15 | –
+| 9 Vektörel virüsler / VHF | 40 | – | –
+| 10 Sıtma ve Babesia | 33 | – | –
+| 11 Kan-doku protozoonları | 20 | 8 | 16
+| 12 Doku helmintleri | 8 | 20 | –
+| 13 Antimalaryal ilaçlar | 33 | – | –
+| 14 Diğer antiprotozoal ilaçlar | 30 | – | –
+| **Toplam** | **338** | **43** | **16**
+|= Soruların sunum kapsamına göre dağılımı.
+- **Sunumda yok (16 soru) — ayrıca bildirilen başlık:** Bölüm 11.4 (**Kan-doku mu, lümen mi?**). Bağırsak ve diğer kan-doku protozoonlarının (Entamoeba histolytica, Giardia, Balantidium, Cryptosporidium, Trichomonas, Pneumocystis, Lophomonas) sınıflandırması MSD-8 sunumlarında **yer almıyor**; bu 16 soru standart bilgiyle yazıldı. Çıkmış soruların bu başlığı sunumların dışında kaldığı için ayrıca belirtilir.
+- **Sunumda kısmen (43 soru):** Bölüm 8.3-8.4 (vektör sunumunda veba var; **şarbon, ruam ve bazı zoonotik bakteriler** sınırlı — 15); Bölüm 12.2-12.4 (**Echinococcus, Clonorchis/Paragonimus, Dracunculus/Trichinella** sınırlı; şistozoma ve Hymenolepis var — 20); Bölüm 11.3 (**Toxoplasma** tedavisi antiprotozoal sunumunda var, tanı/biyoloji sınırlı — 8). Bu başlıklar sunum + standart bilgiyle tamamlandı.
+### Sınırlılıklar
+- **Fotoğraf sunumlar:** Vektörler I-IV sunumları ekran fotoğrafı olarak geldiğinden metin çıkarımı eksik olabilir. Bu yüzden ilgili başlıklar "okunamadı" değil, en kötü ihtimalle "kısmen" sayıldı; sunum aslında bu konuları daha geniş işlemiş olabilir.
+- **Soru kümeleri:** 8 sınavdaki ~400 soru, aynı bilgiyi ölçenler birleştirilerek 313 kümeye ayrıldı; küme sınırları ve başlıklara atama yazar yargısıdır.
+- **Tarih bilgisi:** "Derleme" sınavı tarihsiz bir soru derlemesidir; yıl ekseninde ayrı bir sütun olarak tutulmuştur.
+- Bu kitap bir çalışma materyalidir; doz ve tedavi ayrıntılarını güncel yerel kılavuzla doğrulayın. Tanı ve tedavide klinik karar yerine geçmez.
