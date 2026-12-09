@@ -1,0 +1,107 @@
+=== 2019-20-10
+E: Metronidazol için YANLIŞ: "sıklıkla kardiyovasküler yan etki" (sık değildir).
+Metronidazol hakkında yanlış ifade, "sıklıkla kardiyovasküler yan etkilere neden olur" seçeneğidir. Metronidazolün tipik yan etkileri bulantı, metalik tat, nöropati ve alkolle disülfiram etkisidir; kardiyovasküler yan etki sık değildir. Doğru ifadeler: SSS'de yüksek konsantrasyona ulaşır, anaeroblara etkilidir, giardiyazda kullanılır ve oral iyi absorbe olur.
+
+=== 2019-20-13
+E: Kolonik amebiyaza etkisiz = Klorokin.
+Kolonik (lümen) amebiyaz tedavisinde etkisi olmayan ilaç klorokindir. Klorokin ekstraintestinal/karaciğer amebiyazında işe yarar ama bağırsak lümenindeki parazite etkisizdir. Metronidazol, diloksanid furoat, tetrasiklin ve paromomisin ise bağırsak amebiyazında etkilidir.
+
+=== 2021-22-7
+E: İntestinal amebiyazda kullanılmaz = Dihidroemetin.
+İntestinal amebiyaz tedavisinde kullanılmayan ilaç dihidroemetindir. Emetin/dihidroemetin invaziv doku (ağır) amebiyazında kullanılan, kardiyotoksik eski ilaçlardır; bağırsak lümen formuna yönelik ilk tercih değildir. Lümen için metronidazol + diloksanid furoat/paromomisin kullanılır.
+
+=== 2021-22-8
+E: Giardiyazda ilk tercih = Metronidazol.
+Giardiyaz enfeksiyonlarında ilk tercih edilen ilaç metronidazoldür. Nitroimidazol grubundan olan metronidazol, Giardia trofozoitlerinde ROS/DNA hasarı yaparak etkir; tinidazol ve ornidazol de alternatiftir.
+
+=== 2022-23-6
+E: Amebiyazda DNA hasarı + ETZ bozma = Ornidazol (nitroimidazol).
+Amebiyazda DNA hasarı yapan ve elektron transport zincirini bozarak enerji üretimini aksatan antiprotozoal ornidazoldür. Ornidazol bir nitroimidazoldür ve metronidazolle aynı mekanizmayı (indirgenme → serbest radikal → DNA hasarı) paylaşır. Paromomisin (aminoglikozid), tetrasiklin, nifurtimoks ve miltefosin farklı mekanizmalıdır.
+
+=== 2023-24-2
+E: Metronidazol için YANLIŞ: "trikomoniyaz/giardiyazda kontrendike" (ilk tercihtir).
+Metronidazol hakkında yanlış ifade, "trikomoniyaz ve giardiyaz tedavisinde kullanımı kontrendikedir" seçeneğidir. Tam tersine metronidazol bu iki hastalıkta ilk tercih ilaçtır. Doğru ifadeler: amebiyazda hem doku hem lümen etkilidir, ROS ile DNA hasarı yapar, trofozoitlere etkili kistlere etkisizdir ve tinidazol/ornidazol ondan daha lipofiliktir.
+
+=== 2024-25-7
+E: Metronidazol için YANLIŞ: "amibiyazda sadece lümende etkili" (doku+lümen etkilidir).
+Metronidazol hakkında yanlış ifade, "amibiyazis tedavisinde sadece lümende etkilidir" seçeneğidir. Metronidazol doku (invaziv) trofozoitine etkilidir; lümen kistlerine ise etkisiz olduğu için lümen amebisidiyle kombine edilir — yani "sadece lümende etkili" ifadesi yanlıştır. Doğrular: DNA hasarı + ETZ bozma, ilk trimesterde kaçınılır, trikomoniyazda kullanılır, antiprotozoal + antibakteriyeldir.
+
+=== 2025-26-17
+E: Nitroimidazoller için YANLIŞ: "kalsiyum geçişini artırarak öldürür" (gerçek mekanizma ROS/DNA).
+5-nitroimidazoller hakkında yanlış ifade, "parazit sitoplazmasına kalsiyum geçişini artırarak toksik etkiyle öldürürler" seçeneğidir. Gerçek mekanizma, ilacın parazit içinde indirgenip serbest radikal/ROS oluşturarak DNA'yı hasarlamasıdır. Doğru ifadeler: doku+lümen trofozoitine etkili, alkolle asetaldehit birikimi, ornidazol/tinidazol daha lipofilik, lümen kistleri için diloksanid furoat/paromomisinle kombine edilir.
+
+=== derleme-44
+E: Metronidazol için YANLIŞ: "yalnızca antiprotozoal" (antibakteriyel de).
+Metronidazol hakkında yanlış ifade, "yalnızca antiprotozoal olarak kullanılır" seçeneğidir. Metronidazol aynı zamanda güçlü bir antibakteriyeldir; anaerobik bakteri enfeksiyonlarında (ör. Bacteroides, C. difficile) ve diş apselerinde kullanılır.
+
+=== 2024-25-12
+E: Afrika uyku hastalığında KULLANILMAZ = Spiramisin.
+Afrika tripanozomiyazisi (uyku hastalığı) tedavisinde kullanılmayan ilaç spiramisindir. Uyku hastalığında suramin, pentamidin (erken evre), melarsoprol ve eflornitin (geç/SSS evresi) kullanılır; spiramisin ise bir makrolittir ve gebede toksoplazmozda yer alır. (Tinidazol de uyku hastalığında kullanılmaz.)
+
+=== 2018-19-14
+E: Chagas (T. cruzi) tedavisi = Nifurtimoks.
+Chagas hastalığı (T. cruzi) tedavisinde kullanılan ilaç nifurtimokstur (ve benznidazol). Nitro grubu indirgenerek serbest radikal oluşturur ve parazitin DNA'sını hasarlar; akut dönemde etkilidir. Sodyum stiboglukonat (layşmanyaz), suramin/eflornitin (Afrika uyku h.) ve tinidazol Chagas tedavisi değildir.
+
+=== 2021-22-5
+E: Uyku hastalığı geç/SSS, piruvat kinaz inhibitörü = Melarsoprol.
+Afrika tripanozomiyazisinin geç dönem (SSS) tedavisinde kullanılan, piruvat kinaz inhibitörü ilaç melarsoproldür. Arsenik bileşiği olan melarsoprol kan-beyin bariyerini geçer ve SSS tutulumunda kullanılır; ancak toksiktir.
+
+=== 2022-23-5
+E: Visseral + kutanöz layşmanyazda öncelikli = Sodyum stiboglukonat.
+Visseral ve kutanöz layşmanyaz tedavisinde öncelikle tercih edilen antiprotozoal sodyum stiboglukonattır. 5-değerli antimon tuzudur (meglumin antimonat ile birlikte klasik ilk sıra). Metronidazol, primakin, nifurtimoks ve klindamisin layşmanyazın öncelikli tedavisi değildir.
+
+=== 2022-23-7
+E: Uyku hastalığı geç/SSS, piruvat kinaz inhibitörü = Melarsoprol.
+Afrika tripanozomiyazisinin geç dönem SSS tedavisinde kullanılan piruvat kinaz inhibitörü ilaç melarsoproldür. Pentamidin ve suramin erken evrede, eflornitin geç evrede (ornitin dekarboksilaz inhibisyonu) kullanılır; nifurtimoks ise Chagas ilacıdır.
+
+=== 2023-24-1
+E: Visseral layşmanyazda KULLANILMAZ = Emetin.
+Visseral layşmanyaz (kala-azar) tedavisinde kullanılmayan ilaç emetindir. Kala-azarda meglumin antimonat, sodyum stiboglukonat, pentamidin ve paromomisin kullanılır; emetin ise bir antiamebiktir (invaziv amebiyaz) ve layşmanyaz tedavisinde yer almaz.
+
+=== 2023-24-7
+E: Uyku hastalığı geç/SSS, ornitin dekarboksilaz inhibitörü = Eflornitin.
+Afrika tripanozomiyazisinin geç dönem SSS tedavisinde kullanılan, ornitin dekarboksilazı inhibe ederek poliamin sentezini durduran ilaç eflornitindir. Suramin ve pentamidin erken evrede, melarsoprol geç evrede (piruvat kinaz inhibisyonu) kullanılır; nifurtimoks Chagas ilacıdır.
+
+=== 2024-25-10
+E: VL'de kullanılan aminoglikozid antibiyotik = Paromomisin.
+Visseral layşmanyaz tedavisinde kullanılan aminoglikozid grubu antibiyotik paromomisindir. Paromomisin hem lümen amebisidi olarak hem de VL'de kullanılır. Ornidazol (nitroimidazol), sulfadiazin (sülfonamid), amfoterisin (polien antifungal) ve artemeter (antimalaryal) aminoglikozid değildir.
+
+=== 2025-26-12
+E: Uyku hastalığı SSS, ornitin dekarboksilazı irreversibl inhibe eden = Eflornitin.
+BOS'ta parazit saptanan, SSS tutulumlu Afrika uyku hastasında kullanılan ilaç eflornitindir. Eflornitin, poliamin sentezi için gerekli ornitin dekarboksilaz enzimini geri dönüşümsüz inhibe eder; parazit çoğalamaz. Suramin/pentamidin erken evre ilaçları, melarsoprol ise arsenikli bir SSS ilacıdır (farklı mekanizma).
+
+=== 2025-26-13
+E: Chagas (Romaña, öpücük böceği), nitro → serbest radikal, akutta etkili = Benznidazol.
+Romaña bulgusu ve "öpücük böceği" öyküsüyle akut Chagas tanısı alan hastada kullanılan ilaç benznidazoldür. Nitro grupları parazit içinde indirgenip serbest radikal oluşturur, DNA hasarı yapar; akut dönemde çok etkili, kronikte etkinliği azalır. Nifurtimoks da aynı gruptandır. Pentamidin, melarsoprol ve paromomisin Chagas ilacı değildir.
+
+=== 2025-26-16
+E: Antimon tuzları mekanizması = glikolizde fosfofruktokinaz inhibisyonu (ATP↓).
+Meglumin antimonat ve sodyum stiboglukonatın etki mekanizması, glikolizde fosfofruktokinazı inhibe ederek ATP üretimini azaltması ve protein sentezini bozmasıdır. Diğer seçenekler başka ilaçların mekanizmalarıdır: sterol sentezi (azoller/amfoterisin), DHFR inhibisyonu (primetamin), 30S bağlanma (aminoglikozid), nitro indirgenmesi (nifurtimoks/benznidazol).
+
+=== derleme-45
+E: Visseral layşmanyazda ilk sıra = Meglumin (antimonat).
+Visseral layşmanyaz (kala-azar) tedavisinde ilk sıra ilaçlardan biri meglumin antimonattır. 5-değerli antimon tuzudur; sodyum stiboglukonatla birlikte klasik ilk sıra tedaviyi oluşturur (bölgeye göre lipozomal amfoterisin B de ilk sıradır).
+
+=== 2023-24-3
+E: AIDS'te toksoplazma ensefaliti, folat sentez inhibisyonu = Primetamin + Sulfadiazin.
+AIDS'li hastada toksoplazma ensefaliti tedavisinde kullanılan, folat sentezini inhibe eden kombinasyon primetamin + sulfadiazindir. Primetamin DHFR'yi, sulfadiazin DHPS'yi inhibe eder; sinerjik etkiyle parazitin nükleik asit sentezini durdurur (yanına folinik asit eklenir). Diğer kombinasyonlar (spiramisin, metronidazol içerenler) bu endikasyonda ilk seçim değildir.
+
+=== 2018-19-12
+E: Pneumocystis tedavisinde TERCİH EDİLMEZ = Albendazol.
+Pneumocystis jirovecii/carinii enfeksiyonunda tercih edilmeyen ilaç albendazoldür. Albendazol bir antihelmintiktir; protozoon/mantar etkisi yoktur. PCP'de TMP-SMX (ilk seçim), pentamidin, TMP-dapson ve atovakuon kullanılır.
+
+=== 2018-19-8
+E: PCP'de TMP-SMX alternatifi = Atovakuon.
+P. carinii (jirovecii) enfeksiyonunda TMP-SMX alternatifi atovakuondur. Atovakuon hafif-orta PCP'de ve TMP-SMX intoleransında kullanılır. Primetamin tek başına, pironaridin (antimalaryal), eflornitin (uyku h.) ve iyodokinol (lümen amebisidi) PCP alternatifi değildir.
+
+=== 2019-20-8
+E: PCP'de TMP-SMX dışı ajan = Pentamidin izetiyonat.
+P. carinii enfeksiyonunda TMP-SMX dışında verilebilecek ajan pentamidin izetiyonattır. Pentamidin IV veya inhale olarak PCP'de kullanılır (tedavi ve profilakside). Metronidazol, diloksanid furoat, tetrasiklin ve primetamin tek başına PCP tedavisi değildir.
+
+=== 2024-25-14
+E: Primetamin + Sulfadiazin ilk seçenek olduğu hastalık = Toksoplazmoz.
+Primetamin + sulfadiazin kombinasyonunun folat metabolizmasını inhibe ederek ilk seçenek tedavi olduğu hastalık toksoplazmozdur. İki ilaç folat sentezinin iki ayrı basamağını (DHFR ve DHPS) bloke eder. Giardiyaz/trikomoniyaz (metronidazol), layşmanyaz (antimon tuzları) ve amebiyaz (metronidazol + lümen ajanı) farklı tedavi alır.
+
+=== derleme-36
+E: Primetamin + sulfadiazinin birinci seçenek olduğu hastalık = Toksoplazmoz.
+Primetamin + sulfadiazin kombinasyonunun birinci seçenek olarak kullanıldığı protozoal hastalık toksoplazmozdur. Folat sentez inhibisyonuyla etkir; AIDS'teki toksoplazma ensefalitinde de temel tedavidir.

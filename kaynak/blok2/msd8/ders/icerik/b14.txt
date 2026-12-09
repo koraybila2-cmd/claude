@@ -1,0 +1,76 @@
+# 14 | Diğer antiprotozoal ilaçlar | s14
+@KANCA Bir ilaç hem amipi, hem Giardia'yı, hem de dişçideki apse bakterisini öldürüyor, üstelik yanında bir kadeh şarap içerseniz sizi fena çarpıyor. Metronidazol tam da böyle bir ilaçtır. Afrika uyku hastalığının "diriliş ilacı" eflornitin, Chagas'ın benznidazolü, kala-azarın antimon tuzları... Her biri parazitin bambaşka bir zayıf noktasını vurur. Peki hangi parazit için hangi ilaç ve neden? || Modül 8 · Antiprotozoal sunumu
+@HEDEF Metronidazol ve nitroimidazollerin mekanizmasını, kullanım alanlarını ve tuzaklarını (doku+lümen, alkol, gebelik) kurmak ;; Afrika uyku hastalığı ve Chagas ilaçlarını evre ve mekanizmayla eşlemek ;; Layşmanyaz ilaçlarını (antimon tuzları, amfoterisin, paromomisin) yerleştirmek ;; Toksoplazma (primetamin+sulfadiazin) ve Pneumocystis (TMP-SMX) tedavisini ayırmak
+@KAVRAMLAR
+Nitroimidazol | Metronidazol, tinidazol, ornidazol; parazit içinde indirgenip serbest radikal/ROS oluşturarak DNA'yı hasarlar.
+Lümen amebisidi | Bağırsak lümenindeki kist/trofozoitlere etkili ilaç (diloksanid furoat, paromomisin); nitroimidazole eklenir.
+5-değerli antimon | Sodyum stiboglukonat ve meglumin antimonat; layşmanyazın klasik ilk sıra ilaçları.
+Ornitin dekarboksilaz inhibitörü | Eflornitin; poliamin sentezini durdurarak Afrika uyku hastalığının geç (SSS) evresinde etkir.
+Folat sentez inhibisyonu | Primetamin (DHFR) + sulfadiazin (DHPS) birlikte; toksoplazmoz tedavisinin temeli.
+Disülfiram (antabus) etkisi | Nitroimidazol + alkol: aldehit dehidrogenaz inhibisyonu → asetaldehit birikimi → bulantı, kızarma, çarpıntı.
+@/KAVRAMLAR
+
+## 14.1 Amebiyaz ve nitroimidazoller: tek ilaç, çok hedef
+==**Metronidazol** bir **5-nitroimidazoldür**==: parazit içinde ==indirgenip **ROS/serbest radikal** oluşturur ve **DNA hasarı** yapar.== Özellikleri sınavda defalarca sorulur:
+- ==Amebiyazda **hem doku hem lümen trofozoitine** etkilidir== — ama ==**kistlere etkisizdir**; bu yüzden lümen amebisidi (diloksanid furoat, paromomisin) ile **kombine** edilir.== ("Sadece lümende etkilidir" ifadesi yanlıştır.)
+- ==**Giardiyaz ve trikomoniyaz tedavisinde ilk tercihtir**== ("bu hastalıklarda kontrendikedir" ifadesi yanlıştır); ayrıca ==**anaerobik bakterilere** de etkilidir== ("yalnızca antiprotozoaldir" ifadesi yanlıştır).
+- ==SSS'de yüksek konsantrasyona ulaşır, oral iyi absorbe olur==; ==**ilk trimesterde kullanılmamalıdır**==; ==**alkolle disülfiram (antabus) benzeri etki**== yapar.
+- ==Kardiyovasküler yan etki **sık değildir**== ("sıklıkla KV yan etki yapar" ifadesi yanlıştır). ==Mekanizma **kalsiyum geçişi** değil, **ROS/DNA hasarı**dır.==
+- ==**Ornidazol ve tinidazol**, metronidazole göre **daha lipofiliktir**== ve daha yüksek plazma düzeyi sağlar; ornidazol de amebiyazda DNA hasarı + ETZ bozma ile etkir.
+
+**Lümende mi, dokuda mı?** Bu ayrım ilaç seçimini belirler:
+- ==**Kolonik/lümen amebiyaza etkisiz: Klorokin**== (klorokin ekstraintestinal/karaciğer amebiyazında işe yarar, lümende değil).
+- ==**İntestinal amebiyazda kullanılmaz: Dihidroemetin**== (emetin/dihidroemetin invaziv doku formuna etkir, lümen için uygun değil).
+
+@DIKKAT Metronidazol "yanlış ifade" tuzakları | Sınav metronidazolü hep "yanlışı bul" diye sorar. Doğrular: ==ROS ile DNA hasarı, doku+lümen trofozoitine etkili, kiste etkisiz, giardiyaz/trikomoniyazda kullanılır, antibakteriyel etkisi de var, ilk trimesterde kaçınılır, alkolle etkileşir.== Sık konan yanlışlar: "sadece lümende etkili", "trikomoniyaz/giardiyazda kontrendike", "sık KV yan etki", "kalsiyum geçişiyle öldürür", "yalnızca antiprotozoaldir".
+
+## 14.2 Uyku hastalığı, Chagas ve layşmanyaz ilaçları
+Bu üç hastalığın ilaçları ayrı mantıklarla çalışır; evre ve mekanizmayla eşleştirmek şarttır.
+
+**Afrika uyku hastalığı (T. brucei).** Evreye göre:
+- ==**Erken (kan-lenf) evre**: **Suramin** (*rhodesiense*) ve **Pentamidin** (*gambiense*).==
+- ==**Geç (SSS) evre**: **Melarsoprol** (arsenikli; **piruvat kinaz inhibitörü**) ve **Eflornitin** (**ornitin dekarboksilaz inhibitörü** → **poliamin sentezini** durdurur).==
+- ==Uyku hastalığında **kullanılmayanlar**: **Spiramisin** ve **Tinidazol**.==
+
+**Chagas (T. cruzi, Amerikan tripanozomiyazı).** ==İlaçlar **Nifurtimoks** ve **Benznidazol**dür==: ==parazit içinde **nitro grupları indirgenip serbest radikal** oluşturur, DNA'yı hasarlar; **akut dönemde etkili**, kronikte etkinlik azalır.== (Romaña bulgusu + "öpücük böceği" öyküsü = Chagas → benznidazol/nifurtimoks.)
+
+**Layşmanyaz (VL/kala-azar + kutanöz).**
+- ==İlk sıra: **5-değerli antimon tuzları — sodyum stiboglukonat ve meglumin antimonat**.== ==Mekanizma: **glikolizde fosfofruktokinazı inhibe** ederek ATP üretimini azaltır== ve protein sentezini bozar.
+- ==**Paromomisin** VL'de kullanılan bir **aminoglikozid antibiyotiktir**==; ayrıca amfoterisin B (lipozomal), miltefosin ve pentamidin kullanılır.
+- ==VL'de **kullanılmayan**: **Emetin**== (antiamebiktir).
+
+@BIL Eflornitin: "diriliş ilacı" | ==Eflornitin, *T. brucei gambiense*'nin geç/SSS evresinde **ornitin dekarboksilazı geri dönüşümsüz inhibe** ederek poliamin sentezini durdurur==; parazit çoğalamaz. Terk edilmek üzereyken etkinliğiyle yeniden gündeme geldiği için "resurrection drug (diriliş ilacı)" denir. İlginç biçimde aynı enzim inhibisyonu, yüz kıllarını azalttığı için bir kozmetik kremde de kullanılır.
+
+@BOSLUK 2
+|= Tripanozomiyaz ve layşmanyaz ilaçları
+|% 27 33 40
+| Hastalık / evre | İlaç | Mekanizma / not
+| Afrika uyku h. — erken | Suramin, Pentamidin | Kan-lenf evresi (rhodesiense/gambiense)
+| Afrika uyku h. — geç (SSS) | Melarsoprol | Arsenikli; piruvat kinaz inhibitörü
+| Afrika uyku h. — geç (SSS) | Eflornitin | Ornitin dekarboksilaz inhib. → poliamin↓
+| Chagas (T. cruzi) | Nifurtimoks, Benznidazol | Nitro indirgenmesi → serbest radikal; akutta etkili
+| Layşmanyaz (VL/CL) | Sodyum stiboglukonat, Meglumin antimonat | 5-değerli antimon; fosfofruktokinaz inhibisyonu
+| Layşmanyaz (VL) | Amfoterisin B, Paromomisin, Miltefosin | Paromomisin = aminoglikozid
+
+## 14.3 Toksoplazma ve Pneumocystis tedavisi
+İki immünsüpresyon enfeksiyonunun tedavisi sık sorulur:
+
+- ==**Toksoplazmoz** (AIDS'teki toksoplazma ensefaliti dahil): ilk seçim **Primetamin + Sulfadiazin**==; ikisi ==**folat sentezini** iki basamakta birden inhibe eder== (primetamin DHFR, sulfadiazin DHPS) — sinerjik etki. Konağın kemik iliğini korumak için ==folinik asit (lökovorin)== eklenir. (Gebede, primetaminin teratojenitesi nedeniyle ==spiramisin== tercih edilir.)
+- ==**Pneumocystis (PCP)**: ilk seçim **TMP-SMX**==; ==alternatifler **pentamidin (izetiyonat)**, **atovakuon**, TMP-dapson.== ==PCP'de **tercih edilmeyen**: **Albendazol**== (bir antihelmintiktir, protozoon/mantar etkisi yoktur).
+
+@BOSLUK 2
+|= Toksoplazma ve Pneumocystis ilaçları
+|% 32 68
+| Hastalık | İlaçlar
+| Toksoplazmoz (AIDS ensefaliti dahil) | Primetamin + Sulfadiazin (folat sentez inhibisyonu) + folinik asit; gebede spiramisin
+| Pneumocystis (PCP) | 1. seçim TMP-SMX; alternatif pentamidin, atovakuon, TMP-dapson (albendazol değil)
+
+@OZET
+- Metronidazol (5-nitroimidazol): ROS/DNA hasarı; amebiyazda doku+lümen trofozoitine etkili, kiste etkisiz (lümen ajanı eklenir); giardiyaz/trikomoniyazda ilk tercih; antibakteriyel de; ilk trimesterde kaçın; alkolle disülfiram etkisi. Kolonik amebiyaza klorokin etkisiz; intestinalde dihidroemetin kullanılmaz.
+- Afrika uyku hastalığı: erken suramin/pentamidin; geç (SSS) melarsoprol (piruvat kinaz inh.) ve eflornitin (ornitin dekarboksilaz inh. → poliamin↓). Spiramisin/tinidazol kullanılmaz.
+- Chagas: nifurtimoks ve benznidazol (nitro → serbest radikal, akutta etkili).
+- Layşmanyaz: ilk sıra 5-değerli antimon (sodyum stiboglukonat, meglumin antimonat; fosfofruktokinaz inhibisyonu); ayrıca amfoterisin B, paromomisin (aminoglikozid), miltefosin. Emetin kullanılmaz.
+- Toksoplazmoz: primetamin + sulfadiazin (folat sentez inhibisyonu) + folinik asit; gebede spiramisin.
+- Pneumocystis: 1. seçim TMP-SMX; alternatif pentamidin, atovakuon; albendazol tercih edilmez.
+@/OZET
+@SORULAR
