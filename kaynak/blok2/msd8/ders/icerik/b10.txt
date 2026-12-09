@@ -1,0 +1,61 @@
+# 10 | Sıtma (Plasmodium) ve Babesia | s10
+@KANCA Sıtma paraziti iki ayrı canlıyı kullanır: insanda gizlice çoğalır, sivrisinekte sevişir. Ateşin tam da belli aralıklarla gelmesi bir tesadüf değil — eritrositlerin aynı anda patlamasının saatidir. || Modül 8 · Sıtma sunumu
+@HEDEF Plasmodium'un insan (eşeysiz) ve sivrisinek (eşeyli) evrelerini adım adım kurmak ;; Sporozoit, merozoit, trofozoit, şizont, gametosit ve hipnozoit formlarını yerleştirmek ;; P. falciparum'u diğer türlerden (morfoloji, serebral sıtma, karasu humması) ayırmak ;; Sıtmaya genetik direnci ve Babesia'nın sıtmadan farkını (kene, tetrad, karaciğer evresi yok) açıklamak
+@KAVRAMLAR
+Şizogoni | Eşeysiz çoğalma; insanda olur (karaciğer ve eritrosit içinde). Bir hücre bölünüp çok sayıda merozoit verir.
+Sporogoni | Eşeyli çoğalma; sivrisinekte olur. Gametlerden zigot → ookinet → ookist → sporozoit.
+Sporozoit | Sivrisinek tükürüğünden insana giren, karaciğeri enfekte eden bulaştırıcı form.
+Merozoit | Şizontun parçalanmasıyla çıkan, yeni eritrositleri enfekte eden form.
+Hipnozoit | P. vivax ve P. ovale'de karaciğerde uykuya yatan dormant form; nükslerden (relaps) sorumludur.
+@/KAVRAMLAR
+
+## 10.1 Plasmodium'un iki konaklı döngüsü
+@GORSEL malarya_dongu.png | 0.68 | Sıtma döngüsü: insanda eşeysiz (karaciğer + eritrosit şizogonisi), sivrisinekte eşeyli (sporogoni) evre.
+Sıtmayı anlamanın tek yolu döngüyü **adım adım** izlemektir. İki konak vardır: insan (eşeysiz çoğalmanın, şizogoninin yeri) ve dişi *Anopheles* sivrisineği (eşeyli çoğalmanın, sporogoninin yeri).
+
+**İnsanda (eşeysiz evre):**
+1. Sivrisinek kan emerken tükürüğüyle ==**sporozoitleri**== insana verir. Yani ==insana giren, sivrisinekte bulduğumuz form sporozoittir.==
+2. Sporozoitler kana karışıp ==karaciğere== gider; hepatositlerde çoğalır (ekzoeritrositik/hepatik şizogoni) ve ==**merozoitlere**== dönüşür.
+3. ==*P. vivax* ve *P. ovale*'de bazı parazitler karaciğerde **hipnozoit** olarak uykuya yatar==; aylar-yıllar sonra uyanıp **nüks (relaps)** yapar. *P. falciparum* ve *P. malariae*'de hipnozoit **yoktur**.
+4. Merozoitler kana çıkıp ==eritrositleri== enfekte eder (eritrositik şizogoni): ==trofozoit (taşlı yüzük) → şizont → yeni merozoitler==. Eritrosit patlar, merozoitler yeni eritrositlere girer. ==Eritrositlerin eş zamanlı patlaması ateş nöbetini== yaratır.
+5. Bazı parazitler eşeysiz çoğalmak yerine ==**gametosit**== (erkek/dişi) hâline gelir — bu, sivrisineğe geçecek olan "tohum"dur.
+
+**Sivrisinekte (eşeyli evre, sporogoni):**
+6. Sivrisinek enfekte insanı ısırınca ==**gametositleri** alır==; mide ortamında gametlere dönüşürler. ==Gametositler, anofelin midesinde sindirilmeden mide duvarına geçerek döngüyü sürdüren formdur.==
+7. Döllenmeyle ==zigot → hareketli ookinet → mide duvarında ookist== oluşur; ookist içinde ==**sporozoitler**== olgunlaşır ve tükürük bezine göçer. Döngü başa döner.
+
+Bu yüzden ==sivrisinekte (Anopheles'te) bulabileceğimiz formlar sporogoni ürünleridir: zigot, ookinet, ookist, sporozoit== — ama ==**şizont** (insan eritrosit evresi) ve **bradizoit** (Toxoplasma formu) anofelde **bulunmaz**.==
+
+@BIL Ateş neden "saatli" gelir? | Sıtma ateşinin tersiyana (48 saat) ya da kuartana (72 saat) ritmi, eritrositik şizogoninin süresiyle eşzamanlıdır: ==parazitler aynı anda olgunlaşıp eritrositleri aynı anda patlatınca==, açığa çıkan içerik ve sitokinler senkron bir ateş nöbeti başlatır. Ritim, parazitin "iç saatini" ele verir.
+
+## 10.2 Tür ayrımı, direnç ve tanı
+Dört klasik tür arasında ==*P. falciparum* en tehlikelisidir.== Ayırt edici özellikleri:
+- ==Yüksek parazitemi (%1-2); ince yaymada sadece **taşlı yüzük (ring)** ve **muz şekilli gametosit** görülür== (diğer formlar derin damarlarda sekestre olur).
+- ==Çift kromatinli (“Walkman kulaklığı”) ring, bir eritrositte birden fazla parazit, **Maurer cisimcikleri**==.
+- ==**Serebral sıtma** ve **karasu humması (blackwater fever)** en sık *P. falciparum*== ile olur (masif hemoliz, hemoglobinüri).
+- ==**Band şeklinde trofozoit** *P. falciparum*'un değil, *P. malariae*'nin== özelliğidir (Ziemann noktalanması da P. malariae'ye aittir).
+
+Sıtmaya **genetik direnç** eritrositi parazite elverişsiz kılan özelliklerden gelir: ==orak hücreli anemi, HbF (fetal hemoglobin), G6PD eksikliği (favizm), Duffy antijeni eksikliği== parazite **direnç** sağlar; buna karşılık ==**retikülositler** (genç eritrositler) dirençli **değildir**== — *P. vivax* tam da retikülositleri tercih eder. "G6PD eksikliği/favizmde sıtma mortalitesi düşüktür" ifadesi bu direnç mantığına dayanır.
+
+Tanı ==kan yaymasıyla== konur: ==ince yayma ve kalın damla, **Giemsa / May-Grünwald / Wright / hematoksilen**== ile boyanır. ==**Gram boyama** ve **laktofenol pamuk mavisi** (mantar boyası) sıtma yaymasında **kullanılmaz**.== Plasmodium, ince kan yaymasıyla en iyi tanınan protozoondur.
+
+@DIKKAT Sık karışan iki tür özelliği | ==*P. falciparum*:== yüksek parazitemi, çift kromatinli ring, muz gametosit, Maurer cisimciği, serebral sıtma/karasu humması. ==*P. malariae*:== band trofozoit, Ziemann noktalanması, kuartan (72 saat) ateş, düşük parazitemi. Hipnozoit (nüks) ise yalnız ==*P. vivax* ve *P. ovale*=='de vardır.
+
+## 10.3 Babesia: sıtmanın kene kaynaklı taklitçisi
+*Babesia microti* eritrosit içine yerleşen bir protozoondur ve sıtmayı taklit eder, ama farkları kritiktir:
+- ==**Kene (*Ixodes*) ile bulaşan zoonotik protozoondur**== (sıtma sivrisinekle bulaşır).
+- ==**Karaciğer evresi YOKTUR**== (Plasmodium'un hepatik evresinin aksine); doğrudan eritrositi enfekte eder.
+- Eritrosit içinde ==**tetrad ("Malta haçı")** yapısı==; ayrıca rozet/yüzük benzeri formlar ve bazofilik noktalanma.
+- Ağır/semptomatik hastalık ==**asplenik, talasemi majör ve immünsüpresif**== hastalarda görülür (dalak parazitli eritrositleri temizleyemez).
+
+Tanı ==periferik yaymanın May-Grünwald-Giemsa ile boyanıp **tetrad** yapının aranmasıyla== konur. Klinik: kırsalda/hayvancılıkta kene teması sonrası ateş, miyalji, terleme ve hemolitik tablo.
+
+@OZET
+- Döngü: insanda eşeysiz (sporozoit→KC→merozoit→eritrosit: trofozoit→şizont→merozoit; bazıları gametosit); sivrisinekte eşeyli (gametosit→zigot→ookinet→ookist→sporozoit). İnsana giren = sporozoit; sivrisineğe geçen = gametosit.
+- Hipnozoit (nüks) yalnız P. vivax ve P. ovale'de. Şizont ve bradizoit anofelde bulunmaz.
+- P. falciparum: yüksek parazitemi, çift kromatinli ring, muz gametosit, Maurer, serebral sıtma + karasu humması. Band trofozoit/Ziemann = P. malariae.
+- Direnç: orak hücre, HbF, G6PD eksikliği (favizm), Duffy eksikliği. Retikülosit dirençli değil (vivax tercih eder).
+- Tanı: ince yayma + kalın damla, Giemsa/May-Grünwald/Wright. Gram ve laktofenol pamuk mavisi kullanılmaz.
+- Babesia microti: kene ile bulaşan zoonotik protozoon, KARACİĞER EVRESİ YOK, tetrad (Malta haçı); aspleni/talasemi/immünsüpresyonda ağır.
+@/OZET
+@SORULAR
