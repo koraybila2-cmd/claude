@@ -1,0 +1,61 @@
+# 9 | Vektörle bulaşan virüsler ve viral kanamalı ateşler | s9
+@KANCA Aynı sivrisinek bir kişiye yalnız ateş, diğerine kalıcı eklem ağrısı, bir gebeye ise bebeğinde mikrosefali bırakabilir. Virüsün ailesi ve vektörü, hastalığın adını ve korkusunu belirler. || Modül 8 · Viral zoonozlar ve KKKA sunumu
+@HEDEF KKKA'nın vektörünü, coğrafyasını, risk gruplarını ve virüs ailesini doğru kurmak ;; Hantavirüsün bulaşını ve renal (HFRS) sendromunu açıklamak ;; Dang, chikungunya ve Zika'yı klinikleriyle ayırmak (kemik ağrısı, uzun artrit, mikrosefali) ;; Toskana/tatarcık humması ve genel VHF patofizyolojisini (DIC, rezervuarlar) tanımak
+@KAVRAMLAR
+Arbovirüs | Artropod (sivrisinek, kene, tatarcık) ile bulaşan virüslerin ortak adı (arthropod-borne).
+Viral kanamalı ateş (VHF) | Damar geçirgenliği ve pıhtılaşma bozulan, kanama ile seyreden viral tablolar (KKKA, Ebola, hantavirüs, dang, sarı humma).
+Bunyaviridae | KKKA, hantavirüs ve tatarcık humması (Toskana) virüslerinin ailesi. RNA virüsleridir.
+HFRS | Hemorajik ateş–renal sendrom: hantavirüsün böbrek ön planda olan formu (Puumala, Dobrava).
+Mikrosefali | Bebeğin baş çevresinin anormal küçük olması; Zika'nın konjenital en korkulan sonucu.
+@/KAVRAMLAR
+
+## 9.1 Kırım-Kongo kanamalı ateşi (KKKA)
+@GORSEL hyalomma_harita.png | 0.64 | Hyalomma kenesinin ve KKKA'nın Türkiye'deki dağılımı; İç Anadolu-Karadeniz geçişi (Kelkit vadisi) yoğun bölgedir.
+KKKA, ülkemizde halk sağlığı açısından en önemli vektörel virüstür. Sabitlenmesi gereken gerçekler:
+- ==Vektörü **kenedir (*Hyalomma marginatum*)**; sivrisinek **değildir**== — en sık "yanlış ifade" tuzağı budur.
+- ==Virüs ailesi **Bunyaviridae**=='dir (Nairovirus); bir ==**RNA** virüsüdür== — "DNA'sının PCR ile tanısı" ifadesi yanlıştır (RNA amplifiye edilir). Arenavirüs/Filovirüs **değildir**.
+- Türkiye'de ==ilk kez 2002-2003'te== tanımlandı; klasik olarak ==İç Anadolu-Karadeniz geçişinde (Kelkit vadisi çevresi)== yoğundur, Ege/Akdeniz'de seyrektir; son yıllarda ==alan genişlemiş==, her bölgeden sporadik vaka bildirilir.
+- ==Aşısı yoktur (çalışmalar sürüyor); "aşı epidemiyolojiyi değiştirdi" ifadesi yanlıştır.==
+
+Risk grupları bulaş yolunu yansıtır (kene teması + enfekte kan/doku): ==tarım-hayvancılıkla uğraşanlar, kasap/mezbaha çalışanları, veteriner hekimler ve sağlık personeli==. ==Sağlık çalışanları için **risk vardır** (nozokomiyal kan teması)==; "risk oluşturmaz" ifadesi yanlıştır. Buna karşılık ==50. paralelin üzerinde yaşayanlar ya da kayak tatili yapanlar risk grubunda **değildir**== (kene aktivitesi bu koşullarda düşüktür).
+
+## 9.2 Hantavirüs
+@GORSEL hantavirus_tablo.png | 0.6 | Hantavirüs serotipleri, rezervuar kemiriciler ve klinik sendromlar.
+Hantavirüs de Bunyaviridae ailesindendir ama bulaşı KKKA'dan farklıdır: ==vektör yoktur; **kemiricilerin (fare) idrar, dışkı ve salyasının aerosolü** solunarak bulaşır.== Türkiye açısından önemli bir ayrıntı: ==hantavirüs, ülkemizde **importe olgu olmaksızın** görülen viral kanamalı humma etkenidir.==
+
+İki klinik sendrom vardır. ==**HFRS (hemorajik ateş–renal sendrom)**: böbrek ön plandadır; etkenler **Puumala, Dobrava, Tula**== (Avrupa/Türkiye). HPS (kardiyopulmoner sendrom) ise Amerika'da, rezervuarı ==*Peromyscus maniculatus* (geyik faresi)== olan Sin Nombre virüsüyle görülür. Türkiye'de renal tutulumlu olgulardan ==Puumala ve Dobrava== izole edilir.
+
+## 9.3 Dang, chikungunya ve Zika: üç Aedes virüsü
+Bu üçü de ==*Aedes* sivrisinekleriyle== bulaşır ama klinikleri ayrılır. Ayrımı mekanizma ve baskın bulguyla kurun:
+
+|= Üç arboviral ateşin ayrımı
+|% 20 24 56
+| Virüs | Aile | Ayırt eden klinik
+| **Dang** | Flavivirus | ==Retroorbital + **kemik ağrısı** (breakbone), peteşi/ekimoz, lökopeni-trombositopeni==
+| **Chikungunya** | Alphavirus | ==Şiddetli, **haftalar-aylar süren artrit/artralji**==, döküntü
+| **Zika** | Flavivirus | Hafif; ama gebede ==**konjenital mikrosefali**==
+
+Yüksek verimli noktalar:
+- ==**Zika** bir **virüstür** (parazit değil), **sivrisinekle** bulaşır (kene değil)==; ilk 1947'de Uganda Zika ormanında tanımlandı; ==2014 Brezilya salgınında **mikrosefali**== ile ünlendi; ==değişik salgınlarda değişik klinik== verir ("hep aynı klinik" ifadesi yanlıştır). Konjenital mikrosefaliyle ilişkili vektörel etken Zika'dır.
+- ==**Chikungunya**: akut dönemi takiben haftalarca-aylarca süren artrit/artralji==; ani yüksek ateş + şiddetli eklem ağrısı + döküntü. "Uzun süren artralji" tarifi Chikungunya'yı işaret eder.
+- ==**Dang**: retroorbital ağrı, kemik ağrısı, döküntü, peteşi-ekimoz ve lökopeni==; ağır formu hemorajiktir.
+
+## 9.4 Tatarcık humması ve Toskana virüsü
+Tatarcık (kum sineği) yalnız layşmanyaz değil, bir virüs grubunu da taşır: ==**tatarcık humması (üç gün humması, sand fly fever)**; etkenler **Toskana, Napoli, Sicilya** virüsleridir ve **Bunyaviridae** ailesindendir==; vektör ==*Phlebotomus*=='tur. Türkiye'de ==Adana/Çukurova (pamuk tarlaları) bölgesinde yaz aylarında== sık görülür.
+
+Önemli bir alt tip: ==**Toskana virüsü nörolojik tutulum (menenjit) ve sekel bırakabilen** Bunyaviridae üyesidir.== Uzun süren, ek bulgu vermeyen artralji ve nörolojik seyir Toskana'yı düşündürür. Chikungunya'nın en yaygın vektörü ise ==*Aedes albopictus*=='tur.
+
+## 9.5 Viral kanamalı ateşlerde ortak patofizyoloji, Ebola ve MERS
+@GORSEL mers_bulas.png | 0.6 | MERS-CoV bulaş döngüsü; en büyük rezervuar konak develerdir (dromedary).
+Viral kanamalı ateşlerin ortak paydası **damar hasarı ve pıhtılaşma bozukluğudur**. ==Ebola ve KKKA enfeksiyonlarında yaygın damar içi pıhtılaşma (DIC) sıklıkla görülür.== Aile ayrımını karıştırmayın: ==Ebola **Filoviridae**=='dir (Flaviviridae değil); KKKA **Bunyaviridae**'dir (Filoviridae değil).
+
+Rezervuar tuzağına dikkat: ==**MERS-CoV**'un en büyük rezervuar konağı **develerdir** (dromedary)==; "babun/primat" ifadesi yanlıştır. MERS bir koronavirüstür ve solunum yoluyla ağır alt solunum yolu enfeksiyonu yapar.
+
+@OZET
+- KKKA: Bunyaviridae (RNA); vektör Hyalomma kenesi (sivrisinek değil); TR'de 2002-2003, İç Anadolu-Kelkit; aşı yok. Risk: tarım/hayvancılık, kasap, veteriner, sağlık personeli. Risk değil: 50. paralel üstü, kayakçılar.
+- Hantavirüs: Bunyaviridae; kemirici idrar/dışkı aerosolü (vektörsüz); TR'de importsuz VHF; HFRS (Puumala, Dobrava) renal. Peromyscus maniculatus = Sin Nombre/HPS rezervuarı.
+- Aedes virüsleri: Dang (kemik ağrısı, peteşi, lökopeni), Chikungunya (uzun artrit), Zika (gebede mikrosefali; virüs, sivrisinek).
+- Tatarcık humması = Toskana/Napoli/Sicilya (Bunyaviridae, Phlebotomus); TR'de Adana/Çukurova; Toskana nörolojik sekel. Chikungunya vektörü Aedes albopictus.
+- VHF'de damar hasarı; Ebola ve KKKA'da DIC. Ebola=Filoviridae, KKKA=Bunyaviridae. MERS-CoV rezervuarı deve (babun değil).
+@/OZET
+@SORULAR
