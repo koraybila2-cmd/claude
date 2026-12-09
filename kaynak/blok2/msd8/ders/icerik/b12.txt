@@ -1,0 +1,86 @@
+# 12 | Doku helmintleri: filaryalar, sestodlar ve trematodlar | s12
+@KANCA Bazı solucanlar bağırsakta durmaz; kana, lenfe, karaciğere, mesaneye, hatta beyne göçerler. Bir bacağı fil hortumuna çeviren de, mesanede kansere yol açan da, karaciğerde su dolu bir balon büyüten de bu "doku helmintleridir". Peki hangi solucan nereye yerleşir ve neden tam da orada hasar yapar? || Modül 8 · Vektörler sunumu
+@HEDEF Filaryaları (lenfatik, deri, göz) yerleşim ve vektörleriyle ayırmak ;; Echinococcus hidatik kistini ve bulaş yolunu (köpek dışkısı) kurmak ;; Trematodları (Schistosoma, Clonorchis, Paragonimus) yerleşim ve klinikle eşlemek ;; Parazit–kanser ilişkilerini (S. haematobium–mesane, Clonorchis–safra yolu) ve doku nematodlarını (Trichinella, Dracunculus) yerleştirmek
+@KAVRAMLAR
+Nematod | Yuvarlak, iplik benzeri solucan (filaryalar, Trichinella, Dracunculus bu gruptadır).
+Sestod | Yassı, şerit benzeri solucan (Taenia, Echinococcus, Hymenolepis).
+Trematod | Yaprak benzeri solucan, "fluke" (Schistosoma, Clonorchis, Paragonimus, Fasciola).
+Mikrofilarya | Dişi filaryanın doğurduğu, kanda/dokuda dolaşan larva; vektör bunu alıp taşır.
+Kesin (son) konak | Parazitin erişkin hâlde yaşadığı ve eşeyli ürediği konak (hidatik kistte köpek).
+Ara konak | Larval evrenin geçtiği konak (hidatik kistte ve çoğu trematodda insan/salyangoz).
+Protoskoleks | Echinococcus hidatik kistinin içindeki, erişkin kurdun baş taslağı; kist sıvısında görülmesi tanı koydurur.
+@/KAVRAMLAR
+
+## 12.1 Filaryalar: lenfi tıkayan, gözü kör eden iplikler
+Filaryalar uzun, iplik gibi doku nematodlarıdır; dişi canlı ==**mikrofilarya**== doğurur ve bir ==**vektör (sivrisinek/sinek)**== ile bulaşır. Yerleşim yerine göre ayrılırlar:
+
+- ==**Lenfatik filaryazis** = *Wuchereria bancrofti* ve *Brugia malayi*==. Mekanizma: ==mikrofilaryalar **lenf düğümlerinde toplanıp lenf drenajını tıkar**; tıkanan lenf nodunun **distalinde ödem** birikir== → kronikleşince ==**elefantiyazis (fil hastalığı)** ve **hidrosel**.== "Lenfatik drenaj blokajıyla hidrosel/lenfödem yapan doku helminti" sorusunun cevabı daima ==*Wuchereria bancrofti*=='tir. Vektörü ==**sivrisinektir** (şehirde *Culex*, Afrika/Pasifik'te *Anopheles*, yer yer *Aedes*)==.
+- **Deri + göz filaryası** = ==*Onchocerca volvulus*==: ==**gözde körlüğe neden olan nematoddur** ("nehir körlüğü")==; vektörü kara sinektir (*Simulium*).
+- **Deri altı** = *Loa loa*: gezici "Calabar şişlikleri"; vektörü at sineği (*Chrysops*).
+
+==Filaryazis **yapmayan** etkene dikkat: *Schistosoma mansoni* bir **trematoddur**, filarya değildir== — "hangisi filaryazise neden olmaz?" sorusunda çeldiricidir.
+
+@DIKKAT Wuchereria'nın vektörü kene değildir | Sınavda "Wuchereria bancrofti'nin endemisitesi ==*Ixodes* ve *Ornithodoros*== (kene) cinslerinin dağılımına bağlıdır" ifadesi **yanlış** olarak konur. Doğrusu: ==Wuchereria'yı **sivrisinekler** (Culex/Anopheles/Aedes) taşır; Ixodes ve Ornithodoros kenelerdir ve filaryayı taşımaz.== "Fil hastalığı" adının nedeni de mikrofilaryaların lenfi tıkayıp bacağı/skrotumu fil uzvuna benzer biçimde şişirmesidir — natriüretik/hormonal mekanizmalar (çeldirici seçenekler) değil.
+
+@BIL Deng ve sarı humma önermeleri | Filarya sorularına sıkça arbovirüs önermeleri karışır. Hatırla: ==dengede ateşle birlikte kaşıntılı döküntü ve **retroorbital (göz arkası) ağrı** tipiktir==; ==**sarı humma aşısı** canlı attenüe olduğundan **immünsüpresyon/immün yetmezlikte kontrendikedir**==; ==**Batı Nil virüsü** bir flavivirüstür ve **(+) polariteli**dir== (sorularda "(-) polariteli" diye yanlış verilir).
+
+## 12.2 Echinococcus ve sestodlar: içi su dolu balon
+Sestodlar yassı, şerit solucanlardır. En çok sorulan ==*Echinococcus granulosus*=='tir (kist hidatik / hidatidoz):
+- ==**Kesin konak köpektir**== (erişkin kurt köpeğin bağırsağında); yumurtalar ==**köpek dışkısıyla**== atılır. ==İnsan (ara konak) bu yumurtaları yutarak enfekte olur== — "E. granulosus insana nasıl bulaşır?" sorusunun cevabı ==enfekte köpek dışkısıyla=='dır (az pişmiş et ya da koyun/keçi dışkısı değil).
+- Parazit ==**karaciğer ve akciğerde** su dolu bir **hidatik kist** oluşturur==; kist yapısında ==germinatif zar, **kız vezikül**, kaya suyu (hidatik kum) ve **protoskoleksler**== bulunur.
+- Tanı: ==kist sıvısında **protoskoleks** (ve çengeller) görülmesi tanı koydurur.== *Echinococcus*, kan-doku yerleşimi gösteren sestod olarak sorulur.
+
+**Hymenolepis (cüce tenya).** ==Pire gibi artropodları (un böceği, *Tribolium*) ara konak olarak kullanan, **yutulmayla** bulaşan ve bağırsakta onkosferlerin açıldığı cüce helmint *Hymenolepis*'tir== (*H. nana* / *H. diminuta*). ==Nem almış unların yutulmasıyla alınan *Tribolium* içindeki *H. diminuta*== GI incelemede yumurtasıyla tanınır. **Taenia solium** ise ==sistiserkoz (cysticercosis) etkenidir==: yumurtası yutulunca larva (sistiserk) dokulara (beyne) yerleşir → nörosistiserkoz.
+
+@DIKKAT Hidatik kiste iğne batırma! | ==Hidatik kist **aspire/ponksiyon edilmemelidir**==: kist sıvısının kaçması hem **anaflaksiye** hem de protoskolekslerin yayılıp yeni kistler kurmasına (sekonder hidatidoz) yol açar. Tedavi cerrahi (PAIR/eksizyon) + albendazol ile planlanır.
+
+## 12.3 Trematodlar: kanın, safranın ve akciğerin yaprak solucanları
+@GORSEL schisto_dongu.png | 0.60 | Schistosoma döngüsü: tatlı su salyangozunda çoğalan serkeryalar deriden girer, erişkin çiftler venlerde yaşar, yumurtalar idrar/dışkıyla suya döner.
+Trematodlar (flukes) yaprak biçimli solucanlardır; birçoğu ==ara konak olarak **tatlı su salyangozu**== kullanır. En çok sorulanlar:
+
+- ==**Schistosoma** kan trematodudur==: erişkinler ==dişi-erkek **çift** hâlinde venlerde yaşar.==
+  - ==*S. mansoni*: **rektum ve inen kolon mezenterik venleri**== çevresinde (bağırsak/karaciğer şistozomiyazı).
+  - ==*S. haematobium*: **mesane venleri** → hematüri ve kronikte **mesane yassı hücreli karsinomu (SCC)**.==
+  - Serkerya ==**deriden penetre** olur== (vektörle değil); ağızdan alınmaz.
+- ==*Clonorchis sinensis* **safra yolları** parazitidir==: ==çiğ/az pişmiş **alabalık** (tatlı su balığı) içindeki **metaserkerya** ile bulaşır== ve kronikte ==**kolanjokarsinom**== (safra yolu kanseri) ile ilişkilidir.
+- ==*Paragonimus westermani* **akciğer** flukesidir==: çiğ yengeç/kabukluyla bulaşır; ==balgamda **kapaklı (operkulumlu)** ~100 × 60 µm yumurta==, pulmoner lezyon ve eozinofili yapar.
+
+@DIKKAT Parazit–konak eşleştirme tuzağı | Doğru eşleşmeler: ==*Dicrocoelium dendriticum* – **karınca**== (ikinci ara konak), ==*Encephalitozoon cuniculi* – **tavşan**.== Yanlış kurulanlar: ==*Hymenolepis diminuta* – keçi **değil**, un böceği (Tribolium)/pire==; ==*Diphyllobothrium latum* – kene **değil**, kopepod + tatlı su balığı.==
+
+## 12.4 Doku nematodları ve parazit–kanser
+İki doku nematodu daha sık sorulur:
+- ==*Dracunculus medinensis* (**Gine solucanı**)==: ==**kontamine suyun içilmesiyle** (su piresi/kopepod aracılığıyla)== bulaşan zoonotik nematod; deri altından ülserle çıkar.
+- ==*Trichinella spiralis*==: çiğ/az pişmiş domuz etiyle bulaşır; ==larvalar **çizgili kasa** yerleşir==. Tanı: ==**yüksek eozinofili**, özgül antikor ve **kas biyopsisinde larva**== saptanması.
+
+**Parazit–kanser ilişkileri** (sık sorulan doğru eşleşmeler):
+
+@BOSLUK 2
+|= Paraziter enfeksiyon–kanser ilişkileri
+|% 44 56
+| Parazit | İlişkili kanser
+| ==**Schistosoma haematobium**== | Mesane **yassı hücreli** karsinomu (SCC)
+| ==**Clonorchis sinensis / Opisthorchis**== | **Kolanjokarsinom** (safra yolu)
+
+@BOSLUK 2
+|= Doku helmintleri: etken, yerleşim, ayırt edici ipucu
+|% 25 34 41
+| Etken | Yerleşim / hastalık | Ayırt edici ipucu
+| Wuchereria / Brugia | Lenfatik filaryazis | Lenf tıkanıklığı → elefantiyazis, hidrosel; vektör sivrisinek (Culex/Anopheles)
+| Onchocerca volvulus | Deri + göz | Nehir körlüğü; vektör kara sinek (Simulium)
+| Loa loa | Deri altı | Calabar şişlikleri; vektör Chrysops
+| Echinococcus granulosus | KC/akciğer kisti | Hidatik kist (protoskoleks); kesin konak köpek
+| Schistosoma haematobium | Mesane venleri | Hematüri → mesane SCC
+| Clonorchis sinensis | Safra yolları | Çiğ balık → kolanjokarsinom
+| Paragonimus westermani | Akciğer | Çiğ yengeç; balgamda kapaklı yumurta
+| Trichinella spiralis | Çizgili kas | Çiğ domuz; kas larvası + eozinofili
+| Dracunculus medinensis | Deri altı | Gine solucanı; kontamine su
+
+@OZET
+- Filaryalar: Wuchereria/Brugia = lenfatik filaryazis (lenf tıkanıklığı → elefantiyazis/hidrosel; vektör sivrisinek, kene DEĞİL). Onchocerca = göz/deri, nehir körlüğü. Schistosoma filarya değildir (trematod).
+- Echinococcus granulosus: kesin konak köpek, bulaş köpek dışkısındaki yumurtayla; KC/akciğerde hidatik kist (protoskoleks tanı koydurur); kist aspire edilmez. Hymenolepis = un böceği/pire ara konak, yutulmayla. Taenia solium = sistiserkoz.
+- Trematodlar: S. mansoni mezenterik ven (kolon/KC), S. haematobium mesane → mesane SCC; serkerya deriden girer. Clonorchis = safra yolu, çiğ balık, kolanjokarsinom. Paragonimus = akciğer, çiğ yengeç, balgamda kapaklı yumurta.
+- Doku nematodları: Dracunculus (Gine solucanı, kontamine su), Trichinella (çiğ domuz, kas larvası + eozinofili, kas biyopsisi).
+- Parazit–kanser: S. haematobium → mesane SCC; Clonorchis/Opisthorchis → kolanjokarsinom.
+- Doğru konak eşleşmeleri: Dicrocoelium–karınca, E. cuniculi–tavşan.
+@/OZET
+@SORULAR
