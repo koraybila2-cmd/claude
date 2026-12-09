@@ -1,0 +1,106 @@
+# 11 | Layşmanya, Tripanozoma, Toksoplazma ve kan-doku protozoonları | s11
+@KANCA Bu bölümün parazitleri ortak bir numara kullanır: bizi yiyecek olan hücrenin, yani makrofajın tam içine girip onu bir "ev" gibi kullanırlar. Bağışıklık sisteminin katili, parazitin sığınağına dönüşür. Peki vücudun bu Truva atını nasıl fark edip yıktığını — ve neden AIDS'te bu parazitlerin uyanıp öldürdüğünü — hiç düşündünüz mü? || Modül 8 · Antiprotozoal + Vektörler sunumları
+@HEDEF Leishmania'nın kum sineği–makrofaj döngüsünü ve amastigot/promastigot formlarını adım adım kurmak ;; Trypanosoma'nın iki büyük hastalığını (Chagas, Afrika uyku hastalığı) vektör ve klinikle ayırmak ;; Toxoplasma'nın takizoit/bradizoit/ookist formlarını ve kedi–insan döngüsünü açıklamak ;; Kan-doku protozoonlarını lümen (bağırsak) protozoonlarından ayırmak ve istisnaları (E. histolytica, Trichomonas, Cryptosporidium) yerleştirmek
+@KAVRAMLAR
+Amastigot | Kamçısı dışarı çıkmayan, yuvarlak, **hücre içi** form. Leishmania'nın insandaki (makrofaj içi) formu ve T. cruzi'nin dokudaki formu budur.
+Promastigot | Uzun, öne doğru tek kamçılı, **hücre dışı** form. Leishmania'nın kum sineğinde ve kültürde (NNN besiyeri) ürediği formdur.
+Tripomastigot | Kamçısı gövde boyunca "dalgalı zar" yapan, **kanda dolaşan** Trypanosoma formu.
+Takizoit | Toxoplasma'nın hızlı bölünen, akut dönem formu; hücreleri doldurup "psödokist" yapar, plasentayı geçen formdur.
+Bradizoit | Toxoplasma'nın yavaş, latent formu; beyin ve kasta **gerçek doku kisti** içinde bekler, bağışıklık düşünce uyanır.
+RES | Retiküloendotelyal sistem: dalak, karaciğer, kemik iliği ve lenf nodlarındaki makrofaj ağı. L. donovani buraya yerleşir.
+Lümen protozoonu | Bağırsak/ürogenital boşlukta yaşayıp kana-dokuya girmeyen protozoon (Giardia, Balantidium, Entamoeba coli gibi); kan-doku protozoonlarının karşıtı.
+@/KAVRAMLAR
+
+## 11.1 Leishmania: makrofajın içindeki kiracı
+@GORSEL leishmania_dongu.png | 0.64 | Leishmania döngüsü: kum sineğinde promastigot, insan makrofajında amastigot. Soldaki döngü vektör–konak geçişini gösterir.
+Leishmania'yı anlamanın anahtarı tek bir cümlede: ==bu parazit, bizi savunan hücrenin (makrofaj) tam içine yerleşir.== Döngüyü adım adım kuralım:
+
+1. Vektör, dişi **kum sineğidir** (*Phlebotomus* — Eski Dünya; *Lutzomyia* — Yeni Dünya). Sinek kan emerken deriye ==**promastigot**== (kamçılı form) bırakır.
+2. Deri makrofajları promastigotu "tehlike" sanıp yutar (fagositoz). Ama parazit fagozom içinde ölmek yerine ==**amastigota** (kamçısız, yuvarlak, hücre içi form)== dönüşür ve makrofajın içinde çoğalır.
+3. Makrofaj parazitle dolup patlar; çıkan amastigotlar yeni makrofajlara girer. Böylece ==insandaki form amastigottur== — kemik iliği/dalak yaymasında makrofajların içinde görülen bu yapıya **Leishman-Donovan (LD) cismi** denir.
+4. Başka bir kum sineği enfekte dokudan amastigot alır; sineğin bağırsağında tekrar ==promastigota== döner. Döngü başa sarar.
+
+Bu yüzden ==laboratuvarda üretmek istersek promastigot elde ederiz: besiyeri **NNN (Novy–MacNeal–Nicolle) / Tobie** besiyeridir.== Sınavda tek başına "hangi parazitin kültürü NNN'de yapılır?" diye sorulur; cevap daima ==Leishmania=='dır (MacConkey, TSA, Middlebrook, kanlı agar, Francis, CİN agar hep çeldiricidir — bunlar bakteri besiyerleridir).
+
+**Klinik formlar — hangi tür neyi yapar?** Leishmania türleri yerleşim yerlerine göre ayrılır:
+- ==**Visseral layşmanyaz (kala-azar)** = *L. donovani*== (ayrıca Akdeniz/infantil tipte *L. infantum*). Parazit ==RES'e (dalak, karaciğer, kemik iliği) yerleşir==; sonuç: uzun ateş, ==**en çok dalağı büyüten** protozoon hastalığı==, hepatomegali, kilo kaybı ve ==kemik iliği baskılanmasına bağlı **pansitopeni**.==
+- **Kutanöz layşmanyaz (şark çıbanı)** = ==*L. tropica*== (ve *L. major*): ==vektörle bulaşıp **sadece deri lezyonu** yapar, iç organ tutulumu olmaz.==
+- **Mukokutanöz** = *L. braziliensis* (burun/ağız mukozasını yıkar).
+- ==**Diffüz kutanöz** layşmanyaz etkenleri *L. aethiopica, L. mexicana, L. braziliensis, L. major*== gibi türlerdir; ==*L. infantum* diffüz kutanöz etkeni **değildir**== (o visseral/infantil kala-azar yapar — bu ayrım tam da bu yüzden sorulur).
+
+@DIKKAT "Donovan cismi" mi, "Leishman-Donovan cismi" mi? | Makrofaj içindeki Leishmania amastigotuna ==**Leishman-Donovan (LD) cismi**== denir. Tek başına "**Donovan cismi**" ise granüloma inguinale (*Klebsiella granulomatis*) tanısındaki hücre içi yapıdır — ==layşmanyazda "Donovan cisimciği" ifadesi bu yüzden çeldiricidir.== L. donovani'de amastigot, Giemsa ile makrofaj içinde, kemik iliği/lenf nodu/dalak yaymasında görülür; NNN besiyerinde ise promastigot ürer.
+
+@BIL Vücut bu kiracıyı nasıl atar? | Leishmania hücre içinde olduğu için antikorlar ona ulaşamaz; iş ==**hücresel (Th1) bağışıklığa**== kalır. ==**IFN-γ ve TNF-α**, enfekte makrofajı aktive eder; makrofaj nitrik oksit üretip içindeki amastigotu öldürür.== "İntrasellüler parazitin eliminasyonunda hangi sitokin rol oynar?" sorusunun cevabı bu mantıktan gelir: ==TNF-α== (ve IFN-γ). Th2 yanıtı baskınsa parazit temizlenemez ve yayılır — kala-azarın ağırlığının sebebi budur.
+
+## 11.2 Trypanosoma: iki kıta, iki hastalık, iki böcek
+@GORSEL chagas_dongu.png | 0.64 | Chagas (T. cruzi) döngüsü: triatom böceği kan emerken dışkılar; dışkıdaki tripomastigot ısırık/mukozadan girer, dokuda amastigota döner.
+Trypanosoma kanda dolaşan kamçılı bir protozoondur; iki ayrı hastalık yapar ve ikisini **vektör + coğrafya** ile ayırırız:
+
+**1) Amerikan tripanozomiyazı — Chagas hastalığı (*T. cruzi*).** Vektör ==**triatom/redüvid böceği**== ("öpücük böceği", *Triatoma*). Mekanizma kritik: ==böcek kan emerken aynı anda **dışkılar**; dışkıdaki tripomastigot, ısırık yerine veya göz/ağız mukozasına sürülünce (örselenmiş deri) girer.== Yani ==hastalık böceğin **ısırığıyla değil, dışkısının deriye/mukozaya bulaşmasıyla** geçer.== Parazit ==dokuda amastigota, kanda tripomastigota== döner. Kronik dönemde ==miyokard dokusunda **fibrozis** → disritmi, miyokardda incelme, kardiyak hipertrofi (dilate kardiyomiyopati)== gelişir; ayrıca megaözofagus ve megakolon. Akut dönemde göz kapağında şişlik (Romaña bulgusu) tipiktir.
+
+**2) Afrika uyku hastalığı (*T. brucei gambiense* ve *rhodesiense*).** Vektör ==**tsetse sineği** (*Glossina*)==; ==Orta/Batı ve Doğu Afrika'da, büyükbaş hayvan rezervuarından== insana bulaşır. Parazit kana, lenfe ve sonunda ==santral sinir sistemine== geçer: gündüz uykululuğu, bilinç bozukluğu, koma. "Orta Afrika'da büyükbaş hayvandan vektörle bulaşıp uyku hastalığı yapan" tarifinin cevabı daima ==*Trypanosoma*=='dır.
+
+@DIKKAT Chagas'ın bulaşında sık yapılan hata | Sınavda "Chagas sivrisinek ısırması/dışkısı ile bulaşır" ifadesi **yanlış** seçenek olarak konur. Doğrusu: ==vektör **sivrisinek değil, triatom (redüvid) böceğidir**; bulaş böceğin **dışkısıyla** olur, ısırığın kendisiyle değil.== Afrika uyku hastalığının vektörü ise tsetse sineğidir — ikisini karıştırma.
+
+## 11.3 Toxoplasma: kedi, et ve plasentayı geçen form
+Toxoplasma gondii zorunlu hücre içi bir protozoondur. Döngüsünü iki konakla kurarız:
+- ==**Son (kesin) konak kedidir**==: parazit yalnız kedinin bağırsağında eşeyli çoğalır ve ==dışkıyla **ookist** atılır.==
+- ==**Ara konak insan** (ve diğer memeliler/kuşlar)==: insanda eşeysiz çoğalma olur, parazit dokulara yerleşir.
+
+**Bulaş yolları (üçü de sorulur):** (1) kedi dışkısındaki ==ookistin== toprak/su/sebzeyle ağızdan alınması, (2) ==az pişmiş ette **doku kisti (bradizoit)**== alınması, (3) ==**transplasental** geçiş (takizoit)== → konjenital toksoplazmoz, (4) kan/organ nakli.
+
+**Formlar — hangisi ne iş yapar?**
+1. ==**Takizoit**: hızlı bölünen, **akut dönem** formu; her çekirdekli hücreyi enfekte eder, içini doldurunca "**psödokist**" oluşur.== Takizoit ==**dokulara/organlara yerleşen** ve **plasentayı geçen** formdur== (konjenital enfeksiyondan sorumlu).
+2. ==**Bradizoit**: yavaş bölünen, **latent** form; beyin, kalp/iskelet kası ve retinada **gerçek doku kisti** (kist duvarlı) içinde yıllarca bekler.== Bağışıklık düşünce (AIDS, nakil) uyanıp tekrar takizoite döner.
+3. **Sporozoit**: kedi dışkısındaki ookistin içinde bulunur.
+
+@DIKKAT Takizoit/bradizoit ve "yanlış form" tuzağı | ==Dokuya yerleşen ve plasentayı geçen form = **takizoit**== (eski adıyla "trofozoit"). Toxoplasma'da **promastigot** diye bir form **yoktur** — "promastigot insandan insana bulaşır" ifadesi bu yüzden yanlıştır (promastigot Leishmania formudur). Ayrıca kavramları ayır: ==**bradizoit** → gerçek doku kisti (kist duvarı var, latent); **takizoit** → psödokist (kist duvarı yok, akut).==
+
+**Klinik:** Bağışıklığı sağlamda genelde sessiz veya servikal lenfadenopati. Gebede ==**konjenital toksoplazmoz**== (koryoretinit, hidrosefali, intrakranyal kalsifikasyon). ==İmmünsüprese hastada (özellikle AIDS) **reaktivasyon**: beyin apsesi/ensefalit, koryoretinit== — "immünsüprese hastada ağır seyreden kan-doku protozoonu" sorusunun cevabı ==Toxoplasma gondii=='dir.
+
+**Tanı:** Seroloji; doğrulama/altın standart serolojik test ==**Sabin-Feldman Dye testi (SFD)**=='dir. "Sabin-Feldman Dye testi hangi etkenin tanısında kullanılır?" → daima ==Toxoplasma gondii.==
+
+## 11.4 Kan-doku mu, lümen mi? Protozoonları yerleştirmek
+Bu başlığın tek bir mantığı var: ==bir protozoon **kanda/iç dokuda** mı yaşıyor, yoksa **bağırsak/ürogenital boşlukta (lümen)** mı?== Sınav bunu onlarca kez, farklı kılıklarda sorar.
+
+@BOSLUK 2
+|= Kan-doku protozoonları ile lümen protozoonlarının ayrımı
+|% 24 44 32
+| Yerleşim | Etkenler | Bulaş / ipucu
+| **Kan + doku** | Plasmodium, Babesia, Leishmania, Trypanosoma, Toxoplasma | Vektör / transplasental / transfüzyonla geçebilir
+| **Lümen** (bağırsak–ürogenital) | Giardia intestinalis, Entamoeba coli, Balantidium coli, Trichomonas vaginalis, Cryptosporidium, Cyclospora, Dientamoeba | Fekal-oral (kist) / cinsel; kana geçmez
+| **Hem lümen hem doku** | ==**Entamoeba histolytica**== | İnvaziv amebiyaz: karaciğer apsesi, **ameboma**
+
+Tablodan çıkan sınav cevapları:
+- ==**Kan-doku protozoonu olan**: Plasmodium (falciparum), Babesia, Leishmania donovani, Trypanosoma, Toxoplasma.==
+- ==**Kan-doku protozoonu *olmayan*** (yani lümen): **Giardia intestinalis**, Balantidium coli, Entamoeba coli, Trichomonas== — "hangisi kan-doku protozoonu değildir?" sorusunun cevabı çoğunlukla ==Giardia intestinalis=='tir.
+- ==**Transfüzyonla bulaşmayan** parazit: **Cryptosporidium parvum**== (bağırsak lümeninde, fekal-oral); çünkü transfüzyonla ancak kanda yaşayanlar (Plasmodium, Toxoplasma, L. donovani, Wuchereria mikrofilaryası) geçer.
+- ==**Kanda yaşamayan**: **Enterobius vermicularis**== (bağırsak solucanı) — kan protozoonları arasına konan çeldiricidir.
+
+**İstisna 1 — Entamoeba histolytica iki yüzlüdür.** ==Hem bağırsak lümeninde yaşar **hem de** dokuya invaze olur==: kolon duvarını delip ==karaciğer apsesi== ve ==**ameboma**== (granülomatöz kitle) yapar. ==Ameboma en sık **kolonda** (çekum/çıkan kolon) görülür.== "Hem dokuda hem bağırsak lümeninde yerleşen" ya da "doku yerleşimli amip" sorusunun cevabı ==Entamoeba histolytica (Entamoeba)=='dır — E. coli, Iodamoeba, Endolimax, Dientamoeba apatojen lümen amipleridir.
+
+**İstisna 2 — Trichomonas'ın kisti yoktur.** Çoğu protozoon dış ortama dayanıklı **kist** formuyla bulaşır. ==*Trichomonas vaginalis*'in **kist formu yoktur**; yalnız **trofozoit** vardır, bu yüzden doğrudan **trofozoitiyle** (cinsel yolla) bulaşır.== "Trofozoitiyle bulaşan protozoon" sorusunun cevabı budur.
+
+**İstisna 3 — Cryptosporidium "hücre içi ama sitoplazma dışı".** *Cryptosporidium* enterositi enfekte eder ama ilginç biçimde ==hücre zarının hemen altında, **sitoplazmanın dışında** bir vakuol içine== yerleşir. ==Ookistleri **aside dirençli (ARB/asidorezistan)** boyanır== (Cyclospora ve Cystoisospora gibi). AIDS'te ==fulminan, ölümcül ishal== yapar; otoenfeksiyonla kendini çoğaltır. Sınav tuzağı: sporozoitler "lökositlere" değil ==**epitel hücrelerine**== yapışır — "lökosit" diyen ifade yanlıştır.
+
+@BIL Mantar mı, parazit mi? | ==*Pneumocystis jirovecii*, uzun süre parazit sanıldı; genetik çalışmalar **mantar** olduğunu gösterdi.== AIDS'li hastaların önemli bir kısmında (ileri immün yetmezlikte) ==*Pneumocystis* pnömonisi (PCP)== yapar. "AIDS'lilerde sık görülen, genetik olarak mantar olduğu düşünülen etken" tarifinin cevabı budur — morfolojik olarak protozoonlarla birlikte anılsa da sınıflandırması mantardır.
+
+@DIKKAT Nadir ama çıkan: Lophomonas blattarum | ==Bronkoalveoler lavaj (BAL) sıvısında oval, çok sayıda düzensiz **kamçı demeti** olan, ama Trichomonas'ın aksine **terminal çubuğu (aksostil) bulunmayan**== kamçılı protozoon ==*Lophomonas blattarum*=='dır; bronkopulmoner enfeksiyon yapar. Terminal çubuğun yokluğu onu Trichomonas'tan ayıran ipucudur.
+
+@BOSLUK 2
+|= Hücre içi protozoonların formları ve bulundukları yer
+|% 22 38 40
+| Etken | İnsandaki form | Vektör / kültür / çevre formu
+| Leishmania | **Amastigot** (makrofaj içi; LD cismi) | **Promastigot** (kum sineği; NNN besiyeri)
+| T. cruzi (Chagas) | Amastigot (doku) + tripomastigot (kan) | Triatom böceği (dışkı)
+| T. brucei (uyku h.) | Tripomastigot (kan, BOS) | Tsetse sineği
+| Toxoplasma | **Takizoit** (akut) / **bradizoit** (doku kisti) | Ookist (kedi dışkısı → sporozoit)
+
+@OZET
+- Leishmania: insanda amastigot (makrofaj içi, LD cismi), kum sineğinde/kültürde promastigot; kültür besiyeri NNN (Tobie). Visseral/kala-azar = L. donovani (RES, en çok dalak büyüten, pansitopeni); kutanöz/şark çıbanı = L. tropica (sadece deri); L. infantum diffüz kutanöz DEĞİL (visseraldir). İntrasellüler öldürme: IFN-γ/TNF-α (Th1).
+- Trypanosoma: Chagas = T. cruzi, vektör triatom (öpücük) böceği, bulaş dışkıyla (ısırıkla değil), kronik miyokard fibrozisi; Afrika uyku hastalığı = T. brucei, vektör tsetse sineği, SSS tutulumu.
+- Toxoplasma: son konak kedi (ookist), ara konak insan. Takizoit = akut + dokuya/plasentaya geçen form (psödokist); bradizoit = latent doku kisti; promastigot formu YOK. Bulaş: ookist/az pişmiş et/transplasental. İmmünsüprese ağır tutulum; tanı doğrulaması Sabin-Feldman Dye testi.
+- Kan-doku protozoonları: Plasmodium, Babesia, Leishmania, Trypanosoma, Toxoplasma. Lümen (kan-doku DEĞİL): Giardia, Balantidium, Entamoeba coli, Trichomonas. Transfüzyonla bulaşmaz: Cryptosporidium.
+- İstisnalar: E. histolytica hem lümen hem doku (karaciğer apsesi, ameboma = en çok kolon); Trichomonas kistsiz, trofozoitle bulaşır; Cryptosporidium hücre içi-sitoplazma dışı + ARB boyanır; Pneumocystis genetik olarak mantar (AIDS'te PCP).
+@/OZET
+@SORULAR
