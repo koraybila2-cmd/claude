@@ -1,6 +1,8 @@
 # MSD-8 sunum kapsamı: sid | durum | etiket   (durum: var / kismen / yok / okunamadi)
 # Gönderilen 9 sunum: Vektörler I-IV (Ergin, ekran fotoğrafı), Epidemiyoloji (A. Ergin),
 # Ateş-NBA (Tüzün), Hepatosplenomegali (Yılmaz), Brusella (Şengül), Antiprotozoal (Doğan).
+# 2026-27: Ateş-NBA ve Hepatosplenomegali sunumlarının güncel sürümleri (sunum/2026-27/) incelendi (10.12.2026); kapsam değişmedi.
+# Diğerleri için 2025-26 sürümü geçerli. İzleme listesi: ../sunum/drive_izleme.txt
 # Vektörler sunumları fotoğraf olduğundan metin çıkarımı eksik olabilir; o başlıklar "yok" değil "kısmen/var".
 1.1 | var | Ateş-NBA
 1.2 | var | Ateş-NBA

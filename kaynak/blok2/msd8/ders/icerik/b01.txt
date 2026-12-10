@@ -16,7 +16,9 @@ Vücut, enzimlerin ve zar işlevlerinin dar bir ısı aralığında çalıştı�
 
 Bu yüzden ölçüm yerine göre bulduğumuz değer değişir. Aort ısısına **en yakın** ölçümler ==kulak zarı (timpanik) ve özofagus== ısılarıdır. Aort ısısıyla karşılaştırıldığında: ==oral ısı yaklaşık 0,25 °C daha düşük==, ==rektal ısı yaklaşık 0,5 °C daha yüksek==, ==koltuk altı (aksiller) ısı ise yaklaşık 0,9 °C daha düşük== okunur. Normal oral ısı 36,8 ± 0,4 °C'dir ve gün içinde sirkadiyen ritimle ==yaklaşık 0,5 °C== oynar (sabah en düşük, öğleden sonra en yüksek).
 
-Klinikte ateş eşiği keyfi değil, bu sirkadiyen tavana göre konur: ==ateş, oral ısının ≥ 38,3 °C (101 °F) olmasıdır==. Normal kabul edilen sınır sabah ≤ 37,2 °C, öğleden sonra ≤ 37,8 °C'dir; bu sınırların aşılması "ateş değildir", normalin üst ucudur. **Dikkat:** Bazı kaynak ve sınav kayıtları ateş eşiğini 38,0 °C alır; buradaki değerler modülün sunumuna göredir.
+Klinikte ateş eşiği keyfi değil, bu sirkadiyen ritme göre konur. 2026-27 sunumundaki tanım şudur: **ateş, sabahın erken saatlerinde ≥ 37,2 °C (99,0 °F) ya da günün herhangi bir saatinde ≥ 37,8 °C (100 °F) ölçülen ısıdır.** Sabah eşiğinin daha düşük olmasının nedeni basittir: sabah ısı günün en dip noktasındadır; o saatte bile 37,2'yi aşan bir değer, akşama doğru çok daha yükseğe çıkacak demektir. Buna karşılık **38,3 °C (101 °F)** daha katı, "kesin klinik ateş" eşiğidir ve özellikle nedeni bilinmeyen ateş (NBA) tanımında kullanılır (Bölüm 2).
+
+**Dikkat:** 2025-26 sunumu aynı sayıları ters yönden veriyordu: sabah ≤ 37,2 °C ve öğleden sonra ≤ 37,8 °C'yi normalin üst sınırı ("ateş değildir"), ≥ 38,3 °C'yi klinik ateş sayıyordu; bazı kaynaklar da 38,0 °C kullanır. İki tanım çelişmez, farklı amaca hizmet eder: 37,2 / 37,8 "ateş var mı?" sorusunu (duyarlı eşik), 38,3 ise "araştırılması gereken, kesin ateş" sorusunu (özgül eşik) cevaplar.
 
 ## 1.2 Pirojenler ve ateşin oluşumu
 Şimdi en önemli mekanizmayı adım adım kuralım. ==Ateş, termoregülatuvar merkezin set-noktasının yükselmesidir==; vücut bozulmaz, yeni ve yüksek bir hedefe göre çalışır. Yolağı şöyle izleyin:
@@ -24,7 +26,7 @@ Klinikte ateş eşiği keyfi değil, bu sirkadiyen tavana göre konur: ==ateş, 
 1. **Eksojen pirojen gelir.** Dışarıdan gelen ateş yapıcılar: ==Gram-negatif bakterilerin lipopolisakkariti (LPS, endotoksin)==, Gram-pozitiflerin peptidoglikan ve teikoik asidi, ekzotoksinler, virüsler, BCG, bazı antijenler, enflamatuvar ajanlar (asbest-silika) ve bazı ilaçlar. Bunlar ateşi **doğrudan** yapmaz; aracıyı uyarır.
 2. **Makrofaj ve monositler uyarılır.** Eksojen pirojeni tanıyan bu hücreler kendi sinyal moleküllerini üretir.
 3. **Endojen pirojenler salınır.** Bunlar ==IL-1, IL-6, TNF-α (ve TNF-β), interferonlardır==. "Endojen" denmesinin nedeni vücudun kendi ürettiği maddeler olmasıdır. Monosit ve makrofajlardan salınıp sitokin olarak davranır, kan yoluyla hipotalamusa gider.
-4. **Beyne iki yoldan haber ulaşır.** Birincisi **humoral yol**: sitokinler kan dolaşımıyla gelir ama kan-beyin engelini geçemez; bu yüzden engelin açık olduğu pencereden, ==OVLT ve preoptik alandan== etki ederler. İkincisi **nöral yol**: karaciğerdeki sinyal **vagus sinirinin hepatik dalı** üzerinden beyne taşınır.
+4. **Beyne iki yoldan haber ulaşır.** Birincisi **humoral yol**: sitokinler kan dolaşımıyla gelir ama kan-beyin engelini geçemez; bu yüzden engelin açık olduğu pencereden, ==OVLT ve preoptik alandan== etki ederler. İkincisi **nöral yol**: kana karışan pirojenle ilk karşılaşan hücreler karaciğerin makrofajları olan **Kupffer hücreleridir**; bunlar yerinde PGE₂ üretir ve bu sinyal **vagus sinirinin hepatik dalı** üzerinden beyne taşınır. Nöral yol, kandaki sitokin düzeyi yükselmeden önce bile ateşi başlatabildiği için ateşin neden bu kadar hızlı çıktığını açıklar.
 5. **COX-2 → PGE₂.** Sitokinler hipotalamusta ==siklooksijenaz-2 (COX-2) enzimini== aktive eder; araşidonik asitten ==prostaglandin E₂ (PGE₂)== sentezlenir. PGE₂ ateşin **anahtar, son ortak molekülüdür**.
 6. **Set-noktası yükselir.** PGE₂ termoregülatuvar merkezin set-noktasını yukarı kurar. Artık vücut 37'yi değil, örneğin 39'u "normal" sayar.
 7. **Vücut yeni hedefe koşar.** Set-noktası ile gerçek ısı arasında fark doğduğu için ==ısı artışı titreme (kas), vazokonstriksiyon (ısı korunması) ve metabolizmanın hızlanması== ile sağlanır.
@@ -49,12 +51,12 @@ Mekanizmayı "neden" ile bağlayın: demiri ortamdan çekmek bakteriyi aç bıra
 ## 1.4 Ateş tipleri (paternler)
 Ateşin gün içindeki eğrisi (ısı grafiği) çoğu zaman tanıya yol gösterir. Dört temel paterni ve klinik karşılıklarını ayırın:
 
-- ==**Kontinü (sürekli) ateş:**== Isı sürekli yüksek, gün içi dalga **1 °C'den az** ve normale inmez. Tifo, bruselloz, lober pnömoni.
-- ==**Remittan ateş:**== Sabah-akşam farkı **1 °C'den fazla**, ama ısı ==gün içinde hiçbir zaman normale inmez==. En sık görülen tiptir (çoğu enfeksiyon, Lejyoner hastalığı).
-- ==**İntermittan (aralıklı) ateş:**== Sabah-akşam farkı 1 °C'den fazla ve ==ısı gün içinde en az bir kez normale iner==. Sıtma, piyojenik apse, miliyer tüberküloz, septisemi.
-- ==**Rekürren (dönek/relapsing) ateş:**== Ateşli dönemi ==ateşsiz (normal) bir dönem izler, sonra ritim tekrarlar==. Sıtma (özellikle *P. malariae* kuartan), *Borrelia recurrentis* (dönek ateş).
+- ==**Kontinü (sürekli) ateş**== (*febris continua*): Isı sürekli yüksek, gün içi dalga **1 °C'den az** ve normale inmez; haftalarca sürebilir. Tifo, tularemi, psittakoz, bruselloz, kızıl, infektif endokardit, riketsiyozlar, lober pnömoni, ilaç ateşi.
+- ==**Remittan ateş**== (*febris remittens*; eski sunumlarda ve soru şıklarında "**bacaklı ateş**"): Sabah-akşam farkı **1 °C'den fazla**, ama ısı ==gün içinde hiçbir zaman normale inmez==. En sık görülen tiptir; sunumdaki örnekler üst solunum yolu enfeksiyonu, tüberküloz, Lejyoner hastalığı ve mikoplazma enfeksiyonlarıdır.
+- ==**İntermittan (aralıklı) ateş**== (*febris intermittens*): Sabah-akşam farkı 1 °C'den fazla ve ==ısı gün içinde en az bir kez normale iner==; sirkadiyen ritim abartılı biçimde sürer. Fark 3-5 °C'ye çıkarsa **hektik (septik) ateş** denir. Sıtma, kala-azar, juvenil romatoid artrit (Still hastalığı), miliyer tüberküloz, piyojenik apse, septisemi.
+- ==**Rekürren (tekrarlayan) ateş**== (*febris recurrens*): Ateş aniden yükselir, 3-5 gün sürer ve aniden düşer; ==ateşsiz (normal) bir dönemin ardından ritim tekrarlar==. Tipik örnek *Borrelia* enfeksiyonlarıdır (dönek ateş); bruselloz, sarı humma ve fare ısırığı hastalığı da bu paterni verebilir.
 
-Ek olarak ==**undulan ateş**== (dalga dalga yükselip inen, klasik olarak **bruselloz**) ve **subfebril ateş** (hafif, sürekli; tüberküloz, bazı NBA) tanınmalıdır.
+Ek olarak ==**undulan (dalgalı) ateş**== (*febris undulans*; yavaşça yükselir, birkaç gün yüksek kalır, yavaşça düşer, birkaç gün normal seyredip yeniden yükselir; klasik olarak **bruselloz**, ayrıca Hodgkin hastalığı) ve **subfebril ateş** (37-37,7 °C arası; tüberküloz, fokal enfeksiyonlar, bazı maligniteler) tanınmalıdır.
 
 @SEKIL ates_tipleri | Ateş tiplerinin eğrileri. Remittan ve intermittan ayrımı sınavda en sık sorulandır: fark remittanda ısının normale inmemesi, intermittanda en az bir kez inmesidir.
 
@@ -79,7 +81,7 @@ Normalde ateş yükseldikçe nabız da artar (her 1 °C için ~10-18/dk). Bu bek
 **Hiperpireksi** ısının 41 °C'yi aşmasıdır; ağır enfeksiyon, SSS kanaması, sıcak çarpması, MH/NMS'de görülür. ==Adrenal yetmezlikte hiperpireksi beklenmez== (aksine hipotermi eğilimi vardır).
 
 @OZET
-- Isı merkezi hipotalamustur; düzenlenen ısı aort kanına eşittir. Kulak zarı/özofagus aort kanına en yakın; oral −0,25, rektal +0,5, aksiller −0,9 °C. Ateş ≥ 38,3 °C.
+- Isı merkezi hipotalamustur; düzenlenen ısı aort kanına eşittir. Kulak zarı/özofagus aort kanına en yakın; oral −0,25, rektal +0,5, aksiller −0,9 °C. Ateş: sabah ≥ 37,2 / herhangi bir saatte ≥ 37,8 °C (2026-27 sunumu); kesin klinik ateş ve NBA eşiği ≥ 38,3 °C.
 - Ateş yolağı: eksojen pirojen (LPS…) → makrofaj → endojen pirojen (IL-1, IL-6, TNF, IFN) → OVLT/preoptik → COX-2 → PGE₂ → set-noktası ↑. Her 1 °C: metabolizma %10, nabız 10-20/dk ↑.
 - Artan akut faz: CRP, ferritin, hepsidin, prokalsitonin, haptoglobin, fibrinojen. Azalan: albümin, transferrin, transtiretin, TBG, faktör XII.
 - Remittan normale inmez; intermittan en az bir kez iner; kontinü <1 °C dalga; undulan = bruselloz; dönek = Borrelia/sıtma.

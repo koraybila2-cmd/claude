@@ -1,0 +1,19 @@
+# MSD-8 güncel (2026-27) sunum klasörü izleme listesi
+# Klasör: PAÜTFD3 Ders Notları › Modül 8   id 1GHxpgxxIhTmx6tLLtw5UFkZFQ_2DFxEU
+# Alt klasörler (Drive araması "in ancestors" ile dosyaları kaçırıyor; her klasör "parentId =" ile ayrı ayrı listelenmeli,
+# bilinen dosyalar get_file_metadata ile kontrol edilmeli):
+#   Dahiliye                 1fMNVbi3pUcq2UJMM76HBA1D1yYBaXsIc   (pdf halleri 1iTG0NBEFc4s65b2INUzfLXbe_QfkBEhw)
+#   Mikrobiyoloji            16BktitRFbvX92Rr9PjEIY14Y6nTwoGbv   (pdf halleri 1nNdNmbW_j3-Cf4pTDZYi4Ge-RDlY93mh)
+#   halk sağlığı             1fZdKKXuNlMTJ3De1xIs5L4W3WPNl6xAE
+#   sosyal (2. blok)         1YDKOhBfDtE4otrxfvqPuho37jVAEKjBb
+# Eski (2025-26) kaynak klasör: Dönem 3 › Blok 2 › Modül 8   id 1r9gSR8j6YH8GhVs9NjWP6-gj3gM_CpS2  → sunum/*.pdf
+#
+# Biçim: dosya_id | başlık | modifiedTime | boyut | depodaki kopya | durum
+1qOYuz-l8v6ieFdBANV0bP5-oa-qLu2D5 | Ateş ve Nedeni Bilinmeyen Ateş — Dönem 3.pdf | 2026-12-08T08:36:26Z | 1659172 | sunum/2026-27/6_ates_nba.pdf | incelendi 2026-12-10, kitaba işlendi
+1LjomWWP-83Ce4GuQIBJIV1Ch57AxN8X3 | Ateş ve Nedeni Bilinmeyen Ateş — Dönem 3.pptx | 2026-12-08T08:15:34Z | 1729664 | (pdf hali kullanıldı) | incelendi 2026-12-10
+1PqEBSaVmf5lJE8IOyGcZ8oOxwPmr9khI | (düzgün) Hepatosplenomegali.pdf | 2026-12-08T07:56:53Z | 1063309 | sunum/2026-27/7_hepatosplenomegali.pdf | incelendi 2026-12-10, kitaba işlendi
+1KSi-aHEg0qjVzJu1SVnOUHjJ7kV06QXb | Hepatosplenomegali.ppt | 2026-12-08T07:34:04Z | 1114112 | (pdf hali kullanıldı) | incelendi 2026-12-10
+#
+# Henüz 2026-27 sürümü gelmeyenler (kitap 2025-26 sürümünü kullanıyor):
+#   Vektörler I-IV, Vektör epidemiyolojisi (halk sağlığı?), Brusella, Antiprotozoal ilaçlar (Mikrobiyoloji/Farmakoloji)
+# Son denetim: 2026-12-10 — Mikrobiyoloji, halk sağlığı, sosyal klasörleri boş.
