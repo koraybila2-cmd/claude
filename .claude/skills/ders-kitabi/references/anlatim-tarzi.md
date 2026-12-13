@@ -62,6 +62,19 @@ Bölüm sonu soru-cevap kısmı yeterli değildir — çıkmış sorulara anlat�
 
 Her soru için sadece doğru şıkkı değil, **doğru şıkkın neden doğru olduğunu VE diğer her şıkkın neden yanlış olduğunu** ayrı ayrı, açıklayıcı biçimde yaz — kısa bir "cevap: X" değil, bir konu tekrarı/pekiştirme metni gibi. Öğrenci bu açıklamayı okuyunca sadece o soruyu değil, ilgili tüm ayrımı (ör. diğer şıklardaki hastalıkların/mekanizmaların neden farklı kategoriye girdiğini) tekrar etmiş olmalı.
 
+## Anlatım denetimi: yazdıktan sonra (Aralık 2026, MSD-8 geri bildirimi)
+
+Kullanıcı MSD-8 vektör bölümleri için "bilgiler güzel ama okuyunca mantıklı gelmiyor, AI slop gibi" dedi. Teşhis: bölümler cevap anahtarından geriye doğru yazılmıştı (amaç "anahtar görünsün"dü, "anlaşılsın" değil), garip görünen anahtarlara kaynak kontrol edilmeden gerekçe uydurulmuştu, bölümler ~1000 kelimeye sıkıştırıldığı için "neden" kısımları düşmüştü, slogan/meta cümleler araya girmişti. Her bölüm yazıldıktan sonra şu denetimden geçirilir:
+
+1. **Sıra:** her alt başlık kavram (tanım) → mekanizma (adım adım, her adımın nedeni) → sonuç/klinik karşılığı → sınavda nasıl çıktığı. Sınav bilgisi anlatımın içinden doğmalı; anlatım sınav listesine dönmemeli.
+2. **Çeldiricinin nedeni:** sınavda yanlış diye sorulan her ifade için "neden yanlış" ve doğru ifadenin "neden doğru" olduğu açıklanır (ör. "ülke eradikasyon yapamaz, çünkü eradikasyon dünya ölçeğinde bir kavramdır; ülke düzeyinde doğru terim eliminasyondur").
+3. **Uydurma gerekçe yok:** anahtar standart bilgiyle çelişiyorsa önce standart bilgi anlatılır, sonra "sınav anahtarı X'i işaretledi; bunun olası mantığı …" denir ve Notlar'a kayıt düşülür. Anahtarı haklı göstermek için bilgi bükülmez.
+4. **Yasak cümle türleri (gövde metninde):** slogan/aforizma ("X köprüdür, Y kaynaktır", "… hastalıkla mücadelenin ta kendisidir"), meta cümle ("mantığı şudur", "bu modülün en çok puan getiren refleksi", "sınav bu noktayı sık sorar", "cevap odur"). Sınav bilgisi sarı vurgu ve şeritle zaten gösterilir; gövdede tekrar edilmez.
+5. **Tanımsız terim yok:** ilk geçtiği yerde tanımlanmamış terim (arakonak, transovaryal, eliminasyon, antroponoz…) kalmamalı.
+6. **Acemi okur testi:** her alt başlıktan sonra "konuyu ilk kez gören biri bu paragrafı okuyunca 'neden?' diye sorar mı?" diye bak; soruyorsa cevabı metne yaz. Kafa karıştırıcı/sezgiye ters noktalar (ör. sulak alan kurutmak neden yanlış, ama su birikintisini kaldırmak doğru) ayrıca adlandırılıp çözülür.
+7. **Uzunluk sınırı yok:** açıklamak için gerekiyorsa bölüm uzar; kısaltmak için "neden" cümleleri silinmez.
+8. **Şüpheli olgu doğrulanır:** anahtar ya da sunumla çelişen ya da emin olunmayan her olgu standart kaynak/PubMed ile kontrol edilir.
+
 ## Bilimsel doğruluk
 
 Yazdığın her şeyin tıbbi olarak doğru olmasına özen göster — bu, hız veya kapsamdan daha önceliklidir. Emin olmadığın bir noktayı uydurmaktansa PubMed/Consensus MCP araçlarıyla doğrula (bkz. SKILL.md 2. adım).
