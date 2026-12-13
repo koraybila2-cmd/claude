@@ -31,7 +31,7 @@ Klinikte ateş eşiği keyfi değil, bu sirkadiyen ritme göre konur. 2026-27 su
 6. **Set-noktası yükselir.** PGE₂ termoregülatuvar merkezin set-noktasını yukarı kurar. Artık vücut 37'yi değil, örneğin 39'u "normal" sayar.
 7. **Vücut yeni hedefe koşar.** Set-noktası ile gerçek ısı arasında fark doğduğu için ==ısı artışı titreme (kas), vazokonstriksiyon (ısı korunması) ve metabolizmanın hızlanması== ile sağlanır.
 
-@SEKIL ates_yolagi | Ateşin oluşum yolağı. İşaretli basamak (LPS, IL-1/IL-6/TNF, COX-2, PGE₂) tam olarak sınavda sorulan noktalardır.
+@SEKIL ates_yolagi | Ateşin oluşum yolağı: eksojen pirojen → makrofaj → endojen pirojen (IL-1/IL-6/TNF) → OVLT → COX-2 → PGE₂ → set-noktası. Her ok bir sonraki basamağı tetikler.
 
 İşte buradan çok işe yarayan bir klinik gözlem çıkar: **ateş yükselirken hasta neden üşür ve titrer?** Çünkü set-noktası bir anda 39'a çıkmıştır ama vücut hâlâ 37'dedir; beyin "ben üşüyorum" sanır ve ısı üretmek için titretir, damarları kasar. Isı 39'a ulaşınca titreme durur. Antipiretik (parasetamol, NSAİİ) ==COX enzimini bloke edip PGE₂'yi keserek set-noktasını düşürür==; bu kez gerçek ısı set-noktasının üstünde kalır ve vücut terleyerek, damarları açarak ısı atar.
 
