@@ -1,12 +1,14 @@
 # 9 | Vektörle bulaşan virüsler ve viral kanamalı ateşler | s9
 @KANCA Aynı sivrisinek bir kişiye yalnız ateş, diğerine kalıcı eklem ağrısı, bir gebeye ise bebeğinde mikrosefali bırakabilir. Virüsün ailesi ve vektörü, hastalığın adını ve korkusunu belirler. || Modül 8 · Viral zoonozlar ve KKKA sunumu
-@HEDEF KKKA'nın vektörünü, coğrafyasını, risk gruplarını ve virüs ailesini doğru kurmak ;; Hantavirüsün bulaşını ve renal (HFRS) sendromunu açıklamak ;; Dang, chikungunya ve Zika'yı klinikleriyle ayırmak (kemik ağrısı, uzun artrit, mikrosefali) ;; Toskana/tatarcık humması ve genel VHF patofizyolojisini (DIC, rezervuarlar) tanımak
+@HEDEF KKKA'nın vektörünü, coğrafyasını, risk gruplarını ve virüs ailesini doğru kurmak ;; Hantavirüsün bulaşını ve renal (HFRS) sendromunu açıklamak ;; Dang, chikungunya ve Zika'yı klinikleriyle ayırmak (kemik ağrısı, uzun artrit, mikrosefali) ;; Toskana/tatarcık humması ve genel VHF patofizyolojisini (DIC, rezervuarlar) tanımak ;; Sarı hummayı (iki döngü, evreler, canlı aşı ve kontrendikasyonları) ve diğer arbovirüsleri (Batı Nil, Japon ensefaliti, kene kaynaklı ensefalit, Sindbis, Oropouche, Rift Vadisi) vektör ve aileleriyle eşlemek
 @KAVRAMLAR
 Arbovirüs | Artropod (sivrisinek, kene, tatarcık) ile bulaşan virüslerin ortak adı (arthropod-borne).
 Viral kanamalı ateş (VHF) | Damar geçirgenliği ve pıhtılaşma bozulan, kanama ile seyreden viral tablolar (KKKA, Ebola, hantavirüs, dang, sarı humma).
 Bunyaviridae | KKKA, hantavirüs ve tatarcık humması (Toskana) virüslerinin ailesi. RNA virüsleridir.
 HFRS | Hemorajik ateş–renal sendrom: hantavirüsün böbrek ön planda olan formu (Puumala, Dobrava).
 Mikrosefali | Bebeğin baş çevresinin anormal küçük olması; Zika'nın konjenital en korkulan sonucu.
+Amplifikatör konak | Virüsün, vektöre geçebilecek kadar yüksek düzeyde çoğaldığı konak (kuş, domuz); insan ve at çoğu kez çıkmaz sokaktır.
+Orman ve kentsel döngü | Aynı virüsün ormanda hayvan–sivrisinek arasında, kentte insan–sivrisinek arasında dolaşması (sarı humma).
 @/KAVRAMLAR
 
 ## 9.1 Kırım-Kongo kanamalı ateşi (KKKA)
@@ -51,11 +53,45 @@ Viral kanamalı ateşlerin ortak paydası **damar hasarı ve pıhtılaşma bozuk
 
 Rezervuar tuzağına dikkat: ==**MERS-CoV**'un en büyük rezervuar konağı **develerdir** (dromedary)==; "babun/primat" ifadesi yanlıştır. MERS bir koronavirüstür ve solunum yoluyla ağır alt solunum yolu enfeksiyonu yapar.
 
+## 9.6 Sarı humma ve diğer arbovirüsler
+### Sarı humma
+Sarı humma virüsü bir **flavivirüstür** ((+) polariteli RNA); karaciğeri, böbreği ve kalbi tutan, kanamayla seyreden bir arbovirüs hastalığıdır. Afrika'da ve Güney Amerika'nın tropik bölgelerinde görülür; Türkiye'de görülmez. İki döngüsü vardır:
+- **Orman (sylvatik) döngü:** maymunlar ile orman sivrisinekleri (*Haemagogus*, *Sabethes*) arasında dolaşır; ormana giren insan rastlantısal enfekte olur.
+- **Kentsel döngü:** enfekte kişi kente döner ve *Aedes aegypti* aracılığıyla insandan insana yayılır; kentsel salgınlar bu yoldan çıkar.
+
+**Tarihçe.** 1900'de Walter Reed başkanlığındaki komisyonun üyesi James Carroll, enfekte bir sivrisineğin ısırmasıyla sarı hummaya yakalanarak hastalığın sivrisinekle bulaştığını gösterdi; hasta serumunun bakteriyi tutan filtreden geçmesi, sarı humma virüsünü tanımlanan ilk insan virüsü yaptı.
+
+**Patogenez ve klinik.** Virüs karaciğerde orta bölge (midzonal) nekrozu yapar; ölen hepatositlerin apoptotik cisimcikleri (Councilman cisimcikleri) histolojik izdir; böbrekte tübül hasarı ve damar geçirgenliği bozukluğu eklenir.
+1. **Enfeksiyon evresi (3-6 günlük kuluçkadan sonra):** ani ateş, baş ve sırt ağrısı, bulantı. Yüksek ateşe rağmen nabzın yavaş kalması (**Faget belirtisi**) tipiktir.
+2. **Remisyon:** 1-2 gün düzelme; çoğu hasta burada iyileşir.
+3. **Toksik evre (olguların yaklaşık %15'i):** sarılık, kanama (kahve telvesi gibi kusma), böbrek yetmezliği ve şok; ölüm oranı yüksektir.
+
+**Tanı ve tedavi.** Erken dönemde PCR, sonra IgM; sıtma, leptospiroz, dang ve viral hepatitlerle ayırt edilir. Özgül ilaç yoktur; tedavi destekleyicidir.
+
+**Korunma.** ==Sarı humma aşısı canlı atenüe (17D) bir aşıdır==; tek dozla uzun süre koruma sağlar. Canlı aşı olduğu için ==**immün baskılanma ve immün yetmezlikte kontrendikedir**==; ayrıca 6 aydan küçük bebeklerde (aşı ensefaliti riski), timus hastalığında ve (aşı virüsü tavuk embriyosunda üretildiği için) ciddi yumurta alerjisinde kullanılmaz. Vektör kontrolü kentsel döngüyü keser.
+
+### Diğer arbovirüsler
+Sarı humma dışında, vektör ve konak çiftleri bakımından birbirine benzeyen çok sayıda arbovirüs vardır; aşağıdaki tablo bunları aile, vektör ve rezervuar bakımından yan yana koyar.
+
+|= Başlıca arbovirüsler: aile, vektör ve rezervuar
+|% 18 14 17 22 29
+| Virüs | Aile | Vektör | Rezervuar ve konak | Klinik ve not
+| ==**Batı Nil virüsü**== | Flavivirüs; ==(+) polariteli== | *Culex* | Kuşlar (amplifikatör); at ve insan çıkmaz sokak | Çoğu belirtisiz; az bir bölümde menenjit, ensefalit, flask paralizi; Türkiye'de olgular bildirilmiştir
+| Japon ensefaliti | Flavivirüs | *Culex* | Domuz (amplifikatör), su kuşları | Asya'da ensefalit; aşısı vardır
+| Kene kaynaklı ensefalit (TBE) | Flavivirüs | *Ixodes* | Küçük kemirgenler; çiğ süt de bulaştırır | Avrupa ve Asya; iki fazlı: grip benzeri tablo, sonra menenjit-ensefalit; aşısı vardır
+| Omsk hemorajik ateşi, Kyasanur orman hastalığı | Flavivirüs | Kene (*Dermacentor*; *Haemaphysalis*) | Kemirgenler, maymun | Sibirya ve Hindistan; kanamalı ateş ve nörolojik tutulum
+| Sindbis | Alfavirüs | *Culex* | Kuşlar | Kuzey Avrupa ve Afrika; ateş, döküntü, artrit
+| Oropouche | Bunyavirüs | *Culicoides* (ısıran tatarcık), *Culex* | Tembel hayvan, primat, kuş | Latin Amerika; ateş, baş ve eklem ağrısı, salgınlar
+| Rift Vadisi humması | Bunyavirüs (*Phlebovirus*) | *Aedes*, *Culex* | Koyun ve sığır | Afrika ve Arap Yarımadası; hayvanlarda düşük, insanda ateş; nadiren kanama, ensefalit, retinit
+
+Dang, Zika, sarı humma ve Batı Nil **flavivirüs**; chikungunya ve Sindbis **alfavirüs**; KKKA, hanta, tatarcık humması, Oropouche ve Rift Vadisi **bunyavirüs** ailesindendir. Ailenin RNA polaritesi ve vektörü, arbovirüsün hangi sınıfa girdiğini belirler: ==Batı Nil virüsü (+) polariteli RNA virüsüdür, (-) polariteli değildir.==
+
 @OZET
 - KKKA: Bunyaviridae (RNA); vektör Hyalomma kenesi (sivrisinek değil); TR'de 2002-2003, İç Anadolu-Kelkit; aşı yok. Risk: tarım/hayvancılık, kasap, veteriner, sağlık personeli. Risk değil: 50. paralel üstü, kayakçılar.
 - Hantavirüs: Bunyaviridae; kemirici idrar/dışkı aerosolü (vektörsüz); TR'de importsuz VHF; HFRS (Puumala, Dobrava) renal. Peromyscus maniculatus = Sin Nombre/HPS rezervuarı.
 - Aedes virüsleri: Dang (kemik ağrısı, peteşi, lökopeni), Chikungunya (uzun artrit), Zika (gebede mikrosefali; virüs, sivrisinek).
 - Tatarcık humması = Toskana/Napoli/Sicilya (Bunyaviridae, Phlebotomus); TR'de Adana/Çukurova; Toskana nörolojik sekel. Chikungunya vektörü Aedes albopictus.
+- Sarı humma: flavivirüs; orman (maymun, Haemagogus) ve kentsel (Aedes aegypti) döngü; Faget belirtisi, üç evre; canlı atenüe 17D aşısı immün baskılanmada ve 6 aydan küçük bebekte kontrendike. Batı Nil: flavivirüs, (+) RNA, Culex, kuş. Japon ensefaliti: Culex, domuz. TBE: Ixodes. Sindbis: alfavirüs. Oropouche: Culicoides.
 - VHF'de damar hasarı; Ebola ve KKKA'da DIC. Ebola=Filoviridae, KKKA=Bunyaviridae. MERS-CoV rezervuarı deve (babun değil).
 @/OZET
 @SORULAR

@@ -1,49 +1,110 @@
 # 8 | Borrelia, Leptospira ve diğer zoonotik bakteriler | s8
-@KANCA Bir bakteri her birkaç günde bir "kıyafet değiştirerek" bağışıklıktan kaçıyor; başka biri lağım suyundan deriye sızıp karaciğeri ve böbreği vuruyor; bir üçüncüsü toprakta yıllarca spor olarak bekleyip bir çizikle hayata dönüyor. Zoonotik bakteriler, hayvandan insana geçmenin onlarca farklı yolunu bulmuş. || Modül 8 · Zoonotik bakteriler sunumu
-@HEDEF Dönek ateşin antijenik faz varyasyonu mekanizmasını ve Lyme'ı zoonoz örneği olarak açıklamak ;; Leptospirozun bulaş yolunu, Weil hastalığını ve risk mesleklerini kurmak ;; Şarbon (anthrax) ve veba etkenlerini bulaş, lezyon ve virülansıyla ayırmak ;; Ruam/melioidoz, psittakoz, sodoku gibi diğer zoonotik bakterileri tanımak (zoonoz kavramı, sınıflaması ve kontrolü Bölüm 4.4'tedir)
+@KANCA Bir bakteri her birkaç günde bir "kıyafet değiştirerek" bağışıklıktan kaçıyor; başka biri lağım suyundan deriye sızıp karaciğeri ve böbreği vuruyor; bir üçüncüsü toprakta yıllarca spor olarak bekleyip bir çizikle hayata dönüyor; dördüncüsü bir pirenin midesini tıkayarak insana geçiyor. Zoonotik bakteriler, hayvandan insana geçmenin onlarca farklı yolunu bulmuştur ve her yol, hastalığın nasıl önleneceğini de belirler. || Modül 8 · Zoonotik bakteriler sunumu
+@HEDEF Lyme hastalığının kene döngüsünü, evrelerini, tanı ve tedavisini kurmak ;; Dönek ateşin antijenik faz varyasyonunu ve bit ile kene kaynaklı biçimlerini ayırmak ;; Leptospirozun bulaş yolunu, evrelerini ve Weil hastalığını açıklamak ;; Şarbon ve vebayı etken, bulaş, klinik form ve tedaviyle ayırmak ;; Ruam, melioidoz, psittakoz, sodoku gibi diğer zoonotik bakterileri tanımak (zoonoz kavramı, sınıflaması ve kontrolü Bölüm 4.4'tedir)
 @KAVRAMLAR
-Antijenik faz varyasyonu | Bakterinin yüzey proteinlerini periyodik olarak değiştirmesi. Her yeni varyant bağışıklıktan kaçar → dönek ateşin "ateşli-ateşsiz" döngüsü.
+Spiroket | İnce, sarmal ve hareketli bakteri (Borrelia, Leptospira, Treponema); standart Gram boyasıyla iyi görülmez.
+Antijenik faz varyasyonu | Bakterinin yüzey proteinlerini periyodik olarak değiştirmesi; her yeni varyant bağışıklıktan kaçar.
+Eritema migrans | Lyme hastalığının, kene ısırığı yerinde dışa doğru genişleyen kırmızı halka şeklindeki ilk deri bulgusu.
+Jarisch–Herxheimer reaksiyonu | Antibiyotiğin ilk saatlerinde spiroketlerin toplu ölmesiyle salınan sitokinlerin yaptığı ateş, titreme ve tansiyon düşmesi.
 Weil hastalığı | Leptospirozun ağır formu: sarılık + böbrek yetmezliği + kanama diyatezi.
-Eskar (şarbonda) | Kutanöz şarbonun ortası siyah nekrotik, çevresi ödemli, **ağrısız** lezyonu.
+Spor | Bazı bakterilerin (Bacillus) kuraklığa, ısıya ve dezenfektana dayanan, toprakta yıllarca canlı kalan uyuyan hâli.
+Eskar | Deride ortası siyah, kurutlu (nekrotik) lezyon.
 @/KAVRAMLAR
 
-## 8.1 Borrelia: dönek ateş ve Lyme
-Borrelia bir spiroket (sarmal bakteri) cinsidir ve iki tabloyla sınavda çıkar. Birincisi **dönek (relapsing) ateştir**: ateşli bir dönemi ateşsiz bir dönem izler, sonra ritim tekrarlar. Mekanizmayı anlayın — bu rastgele değildir: ==Borrelia yüzey antijenlerini periyodik olarak değiştirir (antijenik faz varyasyonu)==. Bağışıklık bir varyanta karşı antikor yapıp onu temizlerken, bakteri yeni bir antijenik "kıyafet" giyer ve çoğalmaya başlar; ==her yeni antijenik dönem yeni bir ateşli periyot== yaratır. Ateşsiz dönem, bağışıklığın o anki varyantı bastırdığı aradır.
+## 8.1 Borrelia: Lyme hastalığı ve dönek ateşler
+### Tanım ve sınıflama
+Borrelia bir spiroket cinsidir ve iki hastalık grubu yapar. **Lyme borreliyozu**, *Borrelia burgdorferi* grubunun (*B. burgdorferi* sensu stricto Kuzey Amerika'da; *B. afzelii* ve *B. garinii* Avrupa ve Asya'da) *Ixodes* kenesiyle bulaşan hastalığıdır. **Dönek ateşler** ise ateşin ateşli ve ateşsiz dönemlerle tekrarlandığı hastalıklardır; bit kaynaklı (epidemik) biçimin etkeni *B. recurrentis*, kene kaynaklı (endemik) biçimin etkenleri *Ornithodoros* keneleriyle bulaşan türlerdir (*B. duttonii*, *B. hermsii*, *B. persica*).
 
-İkincisi **Lyme hastalığıdır** (*Borrelia burgdorferi*, *Ixodes* kenesi). Lyme, ==vektörle bulaşan zoonozun en tipik örneğidir==: kene (vektör) + hayvan rezervuarı + insana geçiş. Buna karşılık leptospiroz (su/idrar), salmonelloz (gıda), kistik ekinokokkoz (oral) ve tüberküloz (solunum) vektörle bulaşmaz; "vektörle bulaşan zoonoza en iyi örnek" sorusunun yanıtı Lyme'dır.
+### Lyme hastalığı: kene döngüsü ve bulaş
+Lyme, ==vektörle bulaşan zoonozun en tipik örneğidir==: kene (vektör) + hayvan rezervuarı + insana geçiş. Buna karşılık leptospiroz (su ve idrar), salmonelloz (gıda), kistik ekinokokkoz (oral) ve tüberküloz (solunum) vektörle bulaşmaz. Döngü adımları şöyledir:
+1. *Ixodes* kenesi (Avrupa ve Türkiye'de *I. ricinus*, Kuzeydoğu Amerika'da *I. scapularis*) iki yılda üç evre geçirir: larva, nimf, erişkin. Her evre yalnızca bir kez kan emer.
+2. Larva, borreliayı yumurtadan taşımaz (transovaryan geçiş çok azdır); bakteriyi ilk kan emişinde küçük kemirgenlerden (fare, sincap, kuş) alır. Kemirgen asıl **rezervuardır**.
+3. Larva kışı geçirir, ertesi yıl nimfe dönüşür ve bakteri evre değişimiyle kenede kalır. Nimf haşhaş tohumu kadar küçük olduğu için fark edilmeden insana yapışır; insan Lyme'ının asıl kaynağı nimftir.
+4. Erişkin kene geyik gibi büyük memelilerde beslenir ve çiftleşir; geyik üreme konağıdır, bakteri rezervuarı değildir.
+5. Kene ısırıkta yapışık kaldığı süre önemlidir: bakteri kenenin bağırsağında beklediği için, kene kan emmeye başladıktan 1-2 gün sonra bakteri tükürük bezine geçer. Bu yüzden kenenin erken çıkarılması bulaşı büyük ölçüde engeller (çıkarma tekniği 5.2'dedir). Ixodes'in yaygın olduğu bölgelerde, ısırıktan sonra 72 saat içinde tek doz doksisiklin bazı kılavuzlarca önerilir.
+
+### Lyme hastalığı: klinik, tanı ve tedavi
+- **Erken lokalize evre (3-30 gün):** ısırık yerinden dışa doğru genişleyen, çapı 5 cm'den büyük, ortası açılabilen kırmızı halka (**eritema migrans**); olguların çoğunda (yaklaşık dörtte üçünde) görülür, ağrısızdır; halsizlik ve hafif ateş eşlik edebilir.
+- **Erken yaygın evre (haftalar-aylar):** çoklu eritema migrans, yüz sinir felci (iki taraflı olabilir), aseptik menenjit, radikülonörit, kalpte AV blok (Lyme karditi).
+- **Geç evre (aylar-yıllar):** büyük eklemlerde (özellikle diz) aralıklı artrit; *B. afzelii*'ye bağlı olarak deride kalınlaşıp incelen akrodermatit; nadiren ensefalopati.
+
+**Tanı.** Tipik eritema migrans varsa tanı klinik olarak konur ve laboratuvar beklenmez. Diğer evrelerde iki basamaklı seroloji kullanılır (ELISA, ardından Western blot); erken evrede antikorlar henüz çıkmamış olabilir. **Tedavi.** Eritema migrans ve çoğu evrede doksisiklin; sekiz yaş altı çocuk ve gebede amoksisilin; menenjit, karditte ve ileri nörolojik tutulumda seftriakson.
+
+### Dönek ateşler: ateşli ve ateşsiz dönemler neden tekrarlar?
+==Borrelia yüzey antijenlerini periyodik olarak değiştirir (antijenik faz varyasyonu).== Bağışıklık sistemi dolaşımdaki bir varyanta karşı antikor yapıp onu temizlerken, bakterilerin küçük bir kısmı yüzey proteinini değiştirmiş olur ve bu yeni varyant antikorlardan kaçarak çoğalır. ==Her yeni antijenik varyant yeni bir ateşli dönem== yaratır; ateşsiz dönem, bağışıklığın o anki varyantı bastırdığı aradır. Etken antijenik olarak kararlı olsaydı tek bir ateş dalgası görülür ve bağışıklık sistemi bakteriyi bitirirdi.
+
+|= Dönek ateşin iki biçimi
+|% 20 40 40
+| Özellik | Epidemik (bit kaynaklı) | Endemik (kene kaynaklı)
+| Etken | *B. recurrentis* | *B. duttonii*, *B. hermsii*, *B. persica* ve diğerleri
+| Vektör | Vücut biti | *Ornithodoros* (yumuşak kene)
+| Bulaş | ==Bit ezilince hemolenfi ısırık yarasına ya da çiziğe bulaşır== (ısırıkla ya da dışkıyla değil) | Kene geceleri kısa süreli (dakikalarca) ısırır; hasta çoğu kez ısırığı fark etmez
+| Rezervuar | İnsan | Kemirgenler; kene transovaryan taşır
+| Nüks sayısı | Çoğunlukla bir ya da iki | Birçok
+| Ortam | Savaş, göç, kalabalık, bit | Mağara, kulübe, harabe
+
+**Klinik ve tanı.** Ateş ani başlar, titreme, baş ve kas ağrısı eşlik eder; hepatosplenomegali ve trombositopeni görülebilir. Ateşli dönemde alınan kan yaymasında (Giemsa) spiroket görülür; ateşsiz dönemde yaymada spiroket bulunmayabilir. **Tedavi** doksisiklin ya da penisilindir; tedavinin ilk saatlerinde **Jarisch–Herxheimer reaksiyonu** (ateş, titreme, hipotansiyon) sık görülür ve izlem gerektirir.
 
 ## 8.2 Leptospira ve Weil hastalığı
-Leptospira ince, kıvrımlı bir spirokettir. Bulaş yolu patogenezi belirler: ==enfekte kemiricilerin (sıçan) idrarıyla kirlenmiş su ve toprak==, deri/mukozadaki küçük çatlaklardan ya da sağlam mukozadan girer. Ağır form ==**Weil hastalığıdır**: sarılık + akut böbrek yetmezliği + kanama diyatezi==.
+### Etken, rezervuar ve bulaş
+Leptospira ince, kıvrımlı, uçları kancalı bir spirokettir; Gram boyasıyla zor görülür, karanlık alan mikroskobu ya da gümüş boyası gerekir. Rezervuarı kemiriciler (özellikle sıçan), sığır, domuz ve köpektir; hayvanın böbreğinde yıllarca yaşar ve idrarla atılır. ==Bulaş, enfekte kemiricilerin (sıçan) idrarıyla kirlenmiş su ve toprakla olur==: bakteri deri ve mukozadaki küçük çatlaklardan ya da sağlam mukozadan girer. Bu yüzden hastalık, kemirici idrarıyla kirli su ve toprakla temas edenlerde görülür: ==madenciler, mezbaha işçileri, lağım ve kanalizasyon işçileri, çeltik (pirinç) tarlası işçileri, veterinerler, tahıl ambarı bekçileri==; sel ve göl, nehir ve kanalda yüzme de risktir.
 
-Bu bulaş yolu, hastalığı belirli **meslek gruplarıyla** ilişkilendirir — kemirici idrarıyla kirli su/toprakla temas edenler: ==madenciler, mezbaha işçileri, lağım/kanalizasyon işçileri, çeltik (pirinç) tarlası işçileri, veterinerler, tahıl ambarı bekçileri==. "Leptospiroz için riskli meslek" sorusunun cevabı bu listedendir (madenciler, mezbaha işçileri gibi).
+### Patogenez ve klinik
+1. Bakteri girdikten sonra kana geçer (leptospiremi) ve damar endoteline yerleşir.
+2. Damar iltihabı ve kılcal sızıntı **konjonktival sufüzyon** (kırmızı gözler), kas ağrısı (özellikle baldır), karaciğerde kolestaz (sarılık) ve böbrekte tübülointerstisyel nefrit yapar; akciğerde kanama ölümün başlıca nedenidir.
+3. Hastalık iki evrelidir: ilk hafta ani ateş, baş ve kas ağrısı, kırmızı göz (leptospiremik evre); kısa bir iyileşmeden sonra bağışıklık yanıtına bağlı ikinci evre (aseptik menenjit, üveit).
+4. Hastaların küçük bir bölümünde ==**Weil hastalığı**: sarılık + akut böbrek yetmezliği + kanama diyatezi== gelişir.
 
-@DIKKAT Leptospirozda laboratuvar zamanlaması | Weil hastalığında etken/antikor ==ilk haftada **kandan**, ikinci haftadan itibaren **idrardan**== saptanır. Bu sıra (önce kan, sonra idrar) sınavda doğru-yanlış önermesi olarak sorulur; tersine çeviren ifade yanlıştır.
+### Tanı ve tedavi
+==Etken ilk haftada **kandan**, ikinci haftadan itibaren **idrardan** saptanır==: ilk hafta kan kültürü ve PCR, ikinci haftadan sonra idrar ve mikroskobik aglütinasyon testi (MAT) ile seroloji. Hafif olguda doksisiklin ya da amoksisilin; ağır olguda intravenöz penisilin G ya da seftriakson verilir. Risk gruplarında doksisiklin profilaksisi, hayvanlarda aşı, kemirici kontrolü ve koruyucu giysi önleyicidir.
 
 ## 8.3 Şarbon (anthrax) ve veba
+### Şarbon: toprakta bekleyen spor
 @GORSEL veba_dunya.png | 0.7 | Vebanın (Yersinia pestis) dünyadaki odakları. Veba sıçan piresiyle (Xenopsylla) bulaşır; bubon ve pnömonik formları vardır.
-Bu iki klasik zoonoz, biyolojik silah potansiyeliyle de anılır.
+==**Şarbon (*Bacillus anthracis*)**: büyük, Gram-pozitif, **spor** oluşturan çomak.== Etkenin adı *Bacillus anthracis*'tir; "*Bartonella anthracis*" diye bir etken yoktur. Sporlar toprakta yıllarca canlı kalır; otlayan sığır, koyun ve keçi sporları yutar ya da solur ve hayvanlar ölür. İnsan hasta hayvana, onun derisine, yününe ve etine temas ederek ya da sporları soluyarak enfekte olur; bulaş ==solunum, sindirim (intestinal) ve travmatik/kutanöz== yollarla olur; sokucu sineklerle (tabanid) mekanik taşınma da bildirilmiştir (5.3). İnsandan insana bulaş yoktur.
 
-==**Şarbon (*Bacillus anthracis*):**== ==büyük, Gram-pozitif, **spor** oluşturan çomak==. Toprakta sporları yıllarca canlı kalır. Kutanöz şarbonun lezyonu tipiktir: ==ortası siyah nekrotik, çevresi ödemli, hızla ilerleyen ve **ağrısız**== (eskar — "kara kabuk", halk arasında şarbon). Virülansının anahtarı ==**poli-D-glutamik asit kapsülü** ve toksinleridir==. Bulaş ==solunum, sindirim (intestinal) ve travmatik/kutanöz== yollarla olur; sokucu sineklerle mekanik taşınma da bildirilir. Etkenin adı ==*Bacillus anthracis*=='tir; "*Bartonella anthracis*" diye bir etken **yoktur** — sınav şıklarında cins adı *Bacillus* yerine *Bartonella* yazılarak kurulan klasik bir çeldiricidir.
+**Virülans (adım adım).**
+1. Spor deriden, solunum ya da sindirim yolundan girer ve makrofaja alınır.
+2. Makrofaj içinde sporlar çimlenir; bakteri çoğalır ve ==**poli-D-glutamik asit kapsülü**== fagositozdan korur.
+3. Üç toksin birlikte çalışır: koruyucu antijen (hücreye giriş kapısı açar), ödem faktörü (hücre içi cAMP'yi artırıp doku ödemi yapar) ve letal faktör (makrofajı öldürür, bağışıklığı çökertir).
 
-==**Veba (*Yersinia pestis*):**== ==sıçan piresi (*Xenopsylla cheopis*)== ile bulaşır; bubonik (lenf bezi) ve pnömonik formları vardır. (Pire-veba eşleşmesi Bölüm 5'te de vurgulandı.)
+**Klinik formlar.**
+- **Kutanöz (olguların yaklaşık %95'i):** küçük kaşıntılı papül, vezikül, ardından ==ortası siyah nekrotik, çevresi ödemli, hızla ilerleyen **ağrısız** lezyon (eskar)==; halk arasında "kara kabuk" ya da şarbon. Ağrısızlık ayırıcı tanıda önemlidir (stafilokok ve streptokok ülserleri ağrılıdır); kesin mekanizma bilinmez, doku nekrozunun ve toksinlerin sinir uçlarını etkilediği düşünülür.
+- **Gastrointestinal:** az pişmiş hasta hayvan eti; ateş, kanlı ishal ya da orofaringeal ülser; ölüm oranı yüksektir.
+- **İnhalasyon:** spor soluma; mediastende genişleme, hemorajik menenjit; çok ağır seyreder (yün ve post işçilerinde klasik; biyolojik silah senaryosu).
 
-@BIL Şarbon eskarı neden ağrısızdır? | Şarbon toksini (ödem ve letal faktör) bölgede ==yoğun ödem ve doku nekrozu yaparken ağrı liflerini baskılar==; bu yüzden lezyon büyük ve korkutucu görünür ama **ağrısızdır**. Ağrısız, ödemli, siyah kabuklu bir deri lezyonu görüldüğünde şarbon ilk sırada düşünülür.
+**Tanı ve tedavi.** Eskar kenarından alınan örnekte Gram boyamada büyük Gram-pozitif çomaklar; kültür; PCR. Tedavi siprofloksasin ya da doksisiklindir (duyarlı suşta penisilin); ağır olguda birden fazla antibiyotik ve antitoksin eklenir. Korunma: hayvan aşılaması, ölü hayvanın açılmaması (hava ile temas sporu oluşturur), enfekte leşin yakılması ya da kireçle gömülmesi, risk altındaki kişilere aşı.
+
+### Veba: pirenin midesinde bir tıkaç
+==**Veba (*Yersinia pestis*)** sıçan piresi (*Xenopsylla cheopis*) ile bulaşan Gram-negatif kokobasildir==; boyada uçlarından koyu boyanır ("güvenlik iğnesi" görünümü). Rezervuarı yabani ve kentsel kemirgenlerdir. Bulaşın mekanizması şöyledir:
+1. Pire enfekte kemirgenin kanıyla bakteriyi alır.
+2. Bakteri pirenin ön midesinde çoğalıp biyofilmle birikerek geçidi **tıkar**.
+3. Aç kalan pire kan emmeye çalışır ama kanı yutamaz; kanı ve bakterileri yeniden konağın derisine kusar. Tıkanmış pire daha çok ısırır ve daha çok bulaştırır.
+4. Enfekte kemirgen ölünce pireler soğuyan cesedi terk eder ve insana geçer; bu yüzden salgınlar kemirgen ölümleriyle başlar.
+
+**Klinik formlar:**
+- **Bubonik:** en sık; pire ısırığının yerel lenf nodunda (kasık, koltuk altı) ağrılı, sıcak, büyük şişlik (**bubo**) ve ateş.
+- **Septisemik:** primer ya da bubondan kana geçerek; DIC, parmaklarda nekroz.
+- **Pnömonik:** solunum damlacıklarıyla insandan insana geçer; **en bulaşıcı ve en ölümcül** formdur ve ilk 24 saatte tedavi gerektirir.
+- **Gastrointestinal:** nadir; kontamine, az pişmiş etle.
+
+Tedavisiz bubonik vebanın ölüm oranı yaklaşık %30-60'tır; septisemik ve pnömonik form tedavisiz neredeyse her zaman ölümcüldür. **Tanı:** bubo aspiratı, kan ve balgam kültürü, Gram ya da Giemsa ile bipolar boyanma, F1 antijen testi, PCR. **Tedavi:** streptomisin ya da gentamisin; doksisiklin ve siprofloksasin alternatiftir; temaslıya doksisiklin profilaksisi. Veba bugün Afrika (özellikle Madagaskar ve Demokratik Kongo Cumhuriyeti) ve Peru'da sürmektedir: 2010-2015 yılları arasında dünyada 3248 olgu ve 584 ölüm bildirilmiştir.
 
 ## 8.4 Diğer zoonotik bakteriler
-Bu grup, sınavın "etkeni tanı" ve "doğru eşleştirme" sorularını besler:
+Bu hastalıkların her biri farklı bir hayvandan ya da yoldan bulaşır; etken, konak ve bulaş yolu birlikte öğrenilir:
 
-- ==**Ruam (glanders) – *Burkholderia (Pseudomonas) mallei*:**== atlardan bulaşır; at ısırığı/teması sonrası nodül→ülser→abse; Gram-negatif, oksidaz pozitif, hareketsiz çomak.
-- ==**Melioidoz – *Burkholderia pseudomallei*:**== biyolojik silah ajanı; hepatosplenomegali, artrit, menenjitle ağır seyir.
-- ==**Psittakoz – *Chlamydophila (Chlamydia) psittaci*:**== ==pet dükkânı kuşları, papağan ve ötücü kuşlardan== insana geçer (atipik pnömoni). (Sürüngen/su kaplumbağasından geçen ise *Salmonella*'dır.)
-- ==**Sodoku (fare ısırığı hastalığı) – *Spirillum minus*:**== ==kemirgen ısırığıyla== bulaşır.
-- ==***Vibrio vulnificus*:**== deniz/çiğ kabuklu teması; ==hızlı ilerleyen selülit ve septisemi, 48 saatte %50'yi aşan mortalite==.
-- ==**Zoonotik mikobakteri – *Mycobacterium bovis*:**== zoonotik mikobakteriler içinde en sık izole edilen.
-- ==**Sülük (hirudin) ile – *Aeromonas*:**== tıbbi sülük venöz konjesyon bölgesine yapışırken en sık *Aeromonas* bulaştırır.
+- ==**Ruam (glanders) – *Burkholderia (Pseudomonas) mallei*:**== atlardan bulaşır; at ısırığı ya da teması sonrası nodül, ülser ve apse; Gram-negatif, oksidaz pozitif, hareketsiz çomak.
+- ==**Melioidoz – *Burkholderia pseudomallei*:**== toprak ve sudan bulaşır; biyolojik silah ajanıdır; hepatosplenomegali, artrit, menenjitle ağır seyreder.
+- ==**Psittakoz – *Chlamydophila (Chlamydia) psittaci*:**== ==evcil kuşlardan (papağan, muhabbet kuşu, ötücü kuşlar)== solunum yoluyla insana geçer ve atipik pnömoni yapar. (Sürüngen ve su kaplumbağasından geçen etken *Salmonella*'dır.)
+- ==**Sodoku (fare ısırığı hastalığı) – *Spirillum minus*:**== ==kemirgen ısırığıyla== bulaşır; ısırık yeri iyileştikten sonra yeniden ülserleşir, ateş, döküntü ve lenfadenopati görülür.
+- ==***Vibrio vulnificus*:**== deniz ve çiğ kabuklu teması; ==hızlı ilerleyen selülit ve septisemi; 48 saatte %50'yi aşan mortalite==.
+- ==**Zoonotik mikobakteri – *Mycobacterium bovis*:**== zoonotik mikobakteriler içinde en sık izole edilendir; çiğ süt ve hasta sığırla bulaşır.
+- ==**Sülükle bulaşan – *Aeromonas*:**== tıbbi sülük, venöz konjesyon bölgesine yapışırken en sık *Aeromonas* bulaştırır.
 
 @OZET
-- Dönek ateş = Borrelia; antijenik faz varyasyonu her dönemde yeni ateş yapar. Lyme (B. burgdorferi, Ixodes) = vektörle bulaşan zoonozun en iyi örneği.
-- Leptospira: kemirici idrarı/kirli su → deri-mukozadan girer; Weil hastalığı (sarılık+böbrek+kanama). Risk: madenci, mezbaha, lağım, çeltik işçisi. Tanı: 1. hafta kan, sonra idrar.
-- Şarbon: Gram+ sporlu çomak; ağrısız, ödemli, siyah eskar; poli-D-glutamik asit kapsülü; solunum/intestinal/kutanöz bulaş. Etken Bacillus anthracis (Bartonella değil). Veba: Yersinia pestis, sıçan piresi.
+- Lyme (B. burgdorferi grubu, Ixodes) = vektörle bulaşan zoonozun en iyi örneği; nimf asıl kaynak, kemirgen rezervuar, geyik erişkin kene konağı; kenenin 1-2 gün yapışık kalması gerekir; eritema migrans (klinik tanı, doksisiklin), geç evrede artrit, karditis, yüz felci. Dönek ateş: antijenik faz varyasyonu her dönemde yeni ateş yapar; epidemik = B. recurrentis, vücut biti (ezilmeyle bulaş), endemik = Ornithodoros kenesi; tedavide Jarisch–Herxheimer.
+- Leptospira: kemirici idrarı/kirli su → deri-mukozadan girer; Weil hastalığı (sarılık + böbrek + kanama). Risk: madenci, mezbaha, lağım, çeltik işçisi, veteriner, tahıl ambarı bekçisi. Tanı: 1. hafta kan, sonra idrar. Tedavi doksisiklin ya da penisilin.
+- Şarbon: büyük Gram+ sporlu çomak; ağrısız, ödemli, siyah eskar; poli-D-glutamik asit kapsülü ve üç toksin; solunum/intestinal/kutanöz bulaş; Bacillus anthracis (Bartonella değil); siprofloksasin. Veba: Y. pestis, sıçan piresi (bloke pire), bubonik/septisemik/pnömonik/GI, pnömonik en bulaşıcı; streptomisin ya da gentamisin.
 - Ruam=Burkholderia mallei (at); melioidoz=B. pseudomallei; psittakoz=Chlamydophila psittaci (kuş); sodoku=Spirillum minus (kemirgen ısırığı); Vibrio vulnificus=hızlı septisemi; zoonotik mikobakteri=M. bovis; sülük=Aeromonas.
 @/OZET
 @SORULAR

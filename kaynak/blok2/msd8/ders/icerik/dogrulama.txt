@@ -1,41 +1,55 @@
 # * | Notlar: sınav anahtarı ve sunum kapsamı | notlar
-Bu bölüm kitabın **çalışma notlarıdır**: çıkmış soruların anahtarında dikkat çeken kayıtlar, sunum kapsamı ve kitabın sınırlılıkları. Olgusal doğruluk standart kaynaklarla kontrol edildi; aşağıdaki tablolar, güvenle ezberlemeden önce bilinmesi gereken istisnaları toplar.
+Bu bölüm kitabın **çalışma notlarıdır**: çıkmış soruların anahtarında dikkat çeken kayıtlar, sunum ile standart bilgi arasındaki farklar, sunum kapsamı ve kitabın sınırlılıkları. Olgusal doğruluk standart kaynaklarla kontrol edildi; aşağıdaki tablolar, güvenle ezberlemeden önce bilinmesi gereken istisnaları toplar. Kitapta "(Notlar)" ya da "bkz. Notlar" diye gönderilen her yer burada bir satıra karşılık gelir.
 ### Sınav anahtarında dikkat çeken kayıtlar
-Aşağıdaki sorularda sınav sistemindeki kayıt eksik, baskı hatalı ya da standart bilgiyle çelişkili görünmektedir. Kitap bu sorularda hem kayıtlı anahtarı hem standart bilgiyi birlikte verir; parantez içindeki numara konunun anlatıldığı başlıktır.
+Aşağıdaki sorularda sınav sistemindeki kayıt eksik, baskı hatalı ya da standart bilgiyle çelişkili görünmektedir. Kitap bu sorularda hem kayıtlı anahtarı hem standart bilgiyi birlikte verir; parantez içindeki numara konunun anlatıldığı başlıktır. Tablo kitaptaki bölüm sırasına göredir.
 | Soru | Kayıt / sorun | Standart bilgi ve kitaptaki yeri
 |% 20 26 54
 | 2023-24 S12 (pirojen) | Anahtar E (endotoksin) | Kök "eksojen pirojen değildir" diyor; endotoksin eksojendir, yani kökle çelişir (1.2)
-| 2019-20 S6 + Derleme S14 | "Haptoglobin azalması" beklenmez | Haptoglobin pozitif akut faz reaktanıdır, inflamasyonda artar; iki soruda da tutarlı (1.3)
+| 2019-20 S6 + Derleme S14 | "Haptoglobin azalması" beklenmez | Haptoglobin pozitif akut faz reaktanıdır, inflamasyonda artar; iki soruda da tutarlı. 2019-20 S6'daki alfa-fetoprotein azalması (C) de klasik bir akut faz reaktanı olmadığı için tartışmalıdır; anahtar en net yanlış olan haptoglobini işaretlemiştir (1.3)
 | Derleme S14 (ürosepsis) | Şıklar arşivde eksik | Yalnız kök ve anahtar kayıtlı; kart köke göre yazıldı (1.3)
-| 2022-23 S18 (vektör mücadele) | A şıkkı "sulak alan" | Baskı hatası; kastedilen "orman alanlarının artışı"dır (4.3)
-| 2018-19 S15 (sıtma epidemiyolojisi) | "Eradikasyondan söz edilmektedir" yanlış sayılmış | Türkiye'de sözü edilen şey eliminasyondur (yerli vaka yok); eradikasyon küresel yok oluştur. Terim sınavlar arasında tutarsız kullanılmıştır (10.1)
-| 2019-20 S30 (Brucella konak) | B şıkkı "Tavşan/Fog" | Baskı hatası; kastedilen domuz konağıdır (6.1)
-| 2023-24 S31 (Brucella seroloji) | Anahtar D | C şıkkı ("IgM yıllarca pozitif kalır") da tartışmalı; kronisitede kalıcı olan IgG'dir (6.3)
-| 2024-25 S46 (vektör-etken) | Anahtar C (II ve IV) | I (Lutzomyia-B. bacilliformis) ve III (P. papatasi-L. donovani) doğru çiftlerdir; anahtar tutarsız (11.2, 7.4)
+| 2022-23 S18 (vektörlerle bulaşan hastalıklardaki artış) | A şıkkı "sulak alanların artışı" | Baskı hatası; öteki yıllarda "orman alanlarının artışı" yazar ve kastedilen odur (4.2)
+| 2019-20 S16 (vektörle mücadele) | Kök "yapılmalıdır" diye basılmış | Anahtar (B) tüm sulak alanların kurutulmasını işaretler; öteki yedi yılda kök "yapılmamalıdır"dır ve cevap aynıdır, yani soru "yapılmamalıdır" olarak okunmalıdır (4.3)
+| 2021-22 S44 (zoonoz olmayan) | Anahtar *Dicrocoelium dendriticum* | İnsanda ancak karıncanın kazara yutulmasıyla seyrek gerçek enfeksiyon olur; standart kaynaklar seyrek zoonotik sayar. Öteki seçenekler açık zoonoz olduğu için cevap yine bellidir (4.4, 12.3)
+| 2024-25 S48 (Orientia) | "Zoonoz değil" işaretli | *Orientia* akarla bulaşır ve çoğu kaynakta zoonoz sayılır; "zoonoz değil" demek tartışmalıdır. Dört seçenek açık zoonoz olduğu için kalan cevap *Orientia*'dır (4.4, 7.1)
+| Derleme S37 (önermeli soru) | Önermeler arşivde eksik | Yalnız kök ve anahtar ("I ve III") kayıtlı; konusu belirlenemediği için zoonoz başlığına yerleştirildi, önermeler değerlendirilemez (4.4)
 | Derleme S4 (tabanid) | Anahtar *A. marginale* | Tabanidler *A. marginale*'yi gerçekte taşır, ama **sığırlar arasında**; insan patojeni olmadığı için "insan için vektör kabul edilmez" — soru "insan patojeni" dediğinden dışlanır (5.3)
-| 2019-20 S41 (kentsel KL rezervuar) | Anahtar D (köpek) | Standart bilgide kentsel *L. tropica* çoğu kez antroponotiktir; köpek *L. infantum*'un, kemirici *L. major*'ün rezervuarıdır. "Köpek" anahtarın tercihidir (11.1)
+| 2019-20 S30 (Brucella konak) | B şıkkı "Tavşan/Fog" | Baskı hatası; kastedilen domuz konağıdır (6.1)
+| 2023-24 S31 (Brucella seroloji) | Anahtar D | C şıkkı ("IgM yıllarca pozitif kalır") da tartışmalıdır; kronisitede kalıcı olan IgG'dir (6.3)
+| 2019-20 S44 (Benekli Akdeniz ateşi) | Anahtar E; C şıkkı da yanlış | C'deki "en yaygın vektör *Ixodes*" yanlıştır, asıl vektör *Rhipicephalus sanguineus*'tur. Soru "doğru değildir" dediği için iki şık yanlıştır; anahtar kesin yanlış olan coğrafi iddiayı (Amazon ve Ganj çevresinde endemik) işaretlemiştir (7.1)
+| 2021-22 S37 ve 2018-19 S38 (transovaryan geçiş) | "*E. chaffeensis* (bir yıl *A. phagocytophilum*) ve *R. rickettsii* transovaryan geçiş gösterir" önermesi doğru sayılmış | Transovaryan geçiş *Rickettsia* için tipiktir. *E. chaffeensis* için gösterilememiştir; *A. phagocytophilum* için yalnızca istisnai bildirimler vardır, esas yol transstadial geçiştir. Anahtar önermeyi tümüyle doğru kabul eder (7.3)
+| 2024-25 S46 (vektör-etken) | Anahtar C (II ve IV) | I (*Lutzomyia*–*B. bacilliformis*) ve III (*P. papatasi*–*L. donovani*) doğru çiftlerdir; II ve IV açıkça hatalıdır, yani anahtar tutarsızdır (7.3, 7.4, 11.2)
 | *B. bacilliformis* vektörü (2021-22 S41, 2024-25 S46, 2019-20 S42, 2018-19 S48) | Anahtar *Lutzomyia longipalpis* | Standart vektör *Lutzomyia verrucarum*'dur; *L. longipalpis* Amerika'da **visseral layşmanyaz** vektörüdür. PAÜ sınavları tutarlı biçimde longipalpis'i doğru kabul eder (7.4)
-| 2025-26 S34 ve 2022-23 S39 | Aynı kök, farklı anahtar | Bir yıl B. pseudomallei, bir yıl B. anthracis işaretli; "kalın Gram+ çomak + spor" şarbonu gösterir (8.3)
-| 2021-22 S39 (fare ısırığı) | Anahtar "I ve III" | IV (Sodoku-Spirillum minus) de doğru eşleşmedir; kayıt bunu dışlıyor (8.4)
-| 2024-25 S48 (Orientia) | "Zoonoz değil" işaretli | Orientia akarla (vektörle) bulaşır; "zoonoz değil" demek tartışmalıdır (7.1)
-| Derleme S37 (VHF önermeleri) | Önermeler arşivde eksik | Yalnız kök ve anahtar kayıtlı (9.5)
+| 2025-26 S34 ve 2022-23 S39 | Aynı kök, farklı anahtar | Bir yıl *B. pseudomallei*, bir yıl *B. anthracis* işaretli; "kalın Gram pozitif çomak + spor" şarbonu gösterir (8.3)
+| 2021-22 S39 (fare ısırığı) | Anahtar "I ve III" | IV (Sodoku–*Spirillum minus*) de doğru eşleşmedir; kayıt bunu dışlıyor (8.4)
 | 2022-23 S36 (VHF önermesi) | Önerme 1 doğru sayılmış | "Tüm VHF'de kardiyak output düşüktür" mutlak ifadesi tartışmalıdır (9.5)
-| 2025-26 S33 (pansitopeni) | Anahtar L. tropica | Pansitopeniyi asıl visseral tür (L. donovani/infantum) yapar; L. tropica tek Leishmania seçeneği olduğu için işaretlenmiş (11.4)
-| Derleme S24 (bradizoit kist) | Cevap "takizoit psödokisti" | Bradizoit = gerçek doku kisti (latent); takizoit = psödokist. Arşiv tanımı ikisini karıştırıyor (11.13)
-| 2024-25 S32 (doku/hücre içi) | Anahtar 1-2-3-4 | Sarcoptes bir akardır, epidermiste tünel açar; "hücre içi" gevşek sayılmış (11.18)
-| 2019-20 S50 + Derleme S27 (iç organ tutmayan tür) | Anahtar *L. tropica* | Klasik kural doğrudur: *L. tropica* deriyle sınırlıdır; seyrek viskerotropik suşları da bildirilmiştir, yani kural "klasik olarak" anlamında alınmalıdır (11.4)
-| 2025-26 S38 (diffüz kutanöz layşmanyaz) | "*L. infantum* değildir" doğru; anahtar *L. major* ve *L. braziliensis*'i de etken sayar | Standart anlatımda diffüz formun etkenleri *L. aethiopica* ve *L. mexicana* kompleksidir; *L. major* ve *L. braziliensis*'te çok seyrek bildirilmiştir (11.4)
-| 2023-24 S34 (*L. donovani*'nin arakonağı) | Anahtar *Phlebotomus papatasi* | *P. papatasi* en çok *L. major*'ün vektörüdür; *L. donovani*'yi esas olarak *P. argentipes*, *P. orientalis* ve *P. martini* taşır. Seçeneklerde başka tatarcık olmadığı için işaretlenmiş (11.2)
-| 2019-20 S28 (VL'de görülmeyen yapı) | "Donovan cisimciği" görülmez | Doğru terim Leishman-Donovan (LD) cismidir; tek başına "Donovan cismi" granuloma inguinale'nin (*Klebsiella granulomatis*) makrofaj içi yapısını anımsatır, seçenek bu yüzden "görülmez" sayılmıştır (11.3)
-| 2023-24 S44 (fil hastalığı) | "Akdeniz'de Wuchereria" | W. bancrofti Türkiye'de endemik değildir; sorulan mekanizma (lenf tıkanıklığı) yine de doğrudur (12.1)
-| 2019-20 S12 (profilaksi) | Arşivde anahtar yok | İlke gereği en zayıf rejim "klorokin + proguanil" işaretlendi: klorokin-dirençli bölgede klorokinin yanındaki proguanil tek başına zayıf bir ilaçtır (10.9)
+| 2018-19 S15 (sıtma epidemiyolojisi) | "Eradikasyondan söz edilmektedir" yanlış sayılmış | Türkiye'de sözü edilen şey eliminasyondur (yerli vaka yok); eradikasyon küresel yok oluştur. Terim sınavlar arasında tutarsız kullanılmıştır (10.1)
 | 2019-20 S24 (orak hücre) | "Orak hücrelilerde hastalık yapmayan parazit" = *P. falciparum* | Koruyucu olan HbAS taşıyıcılığıdır; HbSS'de (orak hücreli anemi) sıtma ağır seyredebilir. Soru taşıyıcılığı kastediyor (10.4)
 | 2023-24 S35 (favizm) | "*P. malariae* mortalitesi düşük" = favizm | G6PD eksikliğinin koruyuculuğu esas olarak *P. falciparum* için gösterilmiştir; soru türü *P. malariae* vermiştir (10.4)
+| 2019-20 S12 (profilaksi) | Arşivde anahtar yok | İlke gereği en zayıf rejim "klorokin + proguanil" işaretlendi: klorokin-dirençli bölgede klorokinin yanındaki proguanil tek başına zayıf bir ilaçtır (10.9)
+| 2019-20 S41 (kentsel KL rezervuar) | Anahtar D (köpek) | Standart bilgide kentsel *L. tropica* çoğu kez antroponotiktir; köpek *L. infantum*'un, kemirici *L. major*'ün rezervuarıdır. "Köpek" anahtarın tercihidir (11.1)
+| 2019-20 S50 + Derleme S27 (iç organ tutmayan tür) | Anahtar *L. tropica* | Klasik kural doğrudur: *L. tropica* deriyle sınırlıdır; seyrek viskerotropik suşları da bildirilmiştir, yani kural "klasik olarak" anlamında alınmalıdır (11.1)
+| 2023-24 S34 (*L. donovani*'nin arakonağı) | Anahtar *Phlebotomus papatasi* | *P. papatasi* en çok *L. major*'ün vektörüdür; *L. donovani*'yi esas olarak *P. argentipes*, *P. orientalis* ve *P. martini* taşır. Seçeneklerde başka tatarcık olmadığı için işaretlenmiş (11.2)
+| 2025-26 S33 (pansitopeni) | Anahtar *L. tropica* | Pansitopeniyi asıl visseral tür (*L. donovani*/*infantum*) yapar; *L. tropica* tek *Leishmania* seçeneği olduğu için işaretlenmiş (11.4)
+| 2025-26 S38 (diffüz kutanöz layşmanyaz) | "*L. infantum* değildir" doğru; anahtar *L. major* ve *L. braziliensis*'i de etken sayar | Standart anlatımda diffüz formun etkenleri *L. aethiopica* ve *L. mexicana* kompleksidir; *L. major* ve *L. braziliensis*'te çok seyrek bildirilmiştir (11.4)
+| 2019-20 S28 (VL'de görülmeyen yapı) | "Donovan cisimciği" görülmez | Doğru terim Leishman-Donovan (LD) cismidir; tek başına "Donovan cismi" granuloma inguinale'nin (*Klebsiella granulomatis*) makrofaj içi yapısını anımsatır, seçenek bu yüzden "görülmez" sayılmıştır (11.5)
+| Derleme S24 (bradizoit kist) | Cevap "takizoit psödokisti" | Bradizoit = gerçek doku kisti (latent); takizoit = psödokist. Arşiv tanımı ikisini karıştırıyor (11.13)
+| 2023-24 S44 (fil hastalığı) | "Akdeniz'de *Wuchereria*"; mekanizma "mikrofilaryalar lenf düğümünde toplanıp drenajı engeller" | *W. bancrofti* Türkiye'de endemik değildir. Lenf tıkanıklığı mekanizması anahtarın dilidir; standart anlatımda lenf damarlarında yaşayan **erişkin kurtlar** ve onlara karşı gelişen konak yanıtı lenfatik hasarı ve tıkanıklığı yapar, mikrofilaryalar ise kanda dolaşan larva evresidir (12.1)
+| 2025-26 S36 (alabalık, metaserkerya, safra yolu) | Kök "Ülkemizde" diyor; anahtar *Clonorchis sinensis* | *Clonorchis* Doğu Asya'ya özgüdür, Türkiye'de endemik değildir; seçenekler arasında çiğ balıkla metaserkerya yoluyla safra yollarına yerleşen tek tür olduğu için doğru sayılır (12.3)
+| 2019-20 S8, 2018-19 S8 ve S12 (*Pneumocystis*) | Kökler insan etkenine "*P. carinii*" der (S12'de *jirovecii* ve *carinii* birlikte) | *P. carinii* sıçan etkenidir; insan etkeni *P. jirovecii*'dir. Sorular ilaç seçimini sorduğu için ad farkı cevabı değiştirmez (13.7)
+| 2024-25 S32 (doku/hücre içi) | Anahtar 1-2-3-4 | *Sarcoptes* bir akardır, epidermiste tünel açar; "hücre içi" gevşek sayılmış (13.1)
 |= Kayıt/anahtar sorunu olan sorular.
 ### Sunum ile standart/güncel bilgi arasındaki farklar
-Aşağıdaki cümleler sunumda aynen geçer; standart kaynaklarla karşılaştırıldığında eksik, kapsamı dar ya da güncel kılavuzdan farklıdır. Kitap hem sunumun söylediğini hem standart bilgiyi birlikte verir.
+Aşağıdaki cümleler sunumda aynen geçer ya da sunumdaki adlandırma standart kaynaklardan ayrılır; kapsamı dar ya da güncel kılavuzdan farklıdır. Kitap hem sunumun söylediğini hem standart bilgiyi birlikte verir.
 | Konu | Sunumda | Standart / güncel bilgi ve kitaptaki yeri
 |% 20 34 46
+| Sivrisinek yaşam döngüsü | Zincir "yumurta, larva, nimf, erişkin" yazılır; aynı şema evreyi PUPA diye etiketler | Sivrisinek tam başkalaşım geçirir; larva ile erişkin arasındaki evre pupadır. Nimf bit, tahtakurusu ve kene gibi eksik başkalaşımlı canlılara özgüdür (5.1)
+| Türkiye'de en sık *Aedes* | *Ae. aegypti* | Türkiye'de *Ae. albopictus* ilk kez 2011'de Edirne'de saptanmıştır; Karadeniz kıyısında 2016-2017 örneklemelerinde toplanan sivrisineklerin yaklaşık onda dokuzu *Ae. albopictus*'tur, *Ae. aegypti* küçük bir bölümdür (5.1)
+| Sivrisinek tür sayıları | "Yaklaşık 3600 tür, 365'i *Anopheles*" | Tür sayıları taksonomik güncellemelerle değişir; kitap bu sayıları sunuma atfen verir, ezber hedefi yapmaz (5.1)
+| *Amblyomma hebraeum* | "Boutonneuse ateşi" | Bu kenenin Güney Afrika'da taşıdığı hastalık, güncel adlandırmayla Afrika kene ısırığı ateşidir (*R. africae*); Boutonneuse ateşi (Akdeniz benekli ateşi, *R. conorii*) *Rh. sanguineus* ile bulaşır (5.2, 7.1)
+| Köpek piresi | *Dirofilaria immitis* (köpek kalp kurdu) | Bu filaryayı sivrisinekler taşır; köpek piresi *Dipylidium caninum* ile *Hymenolepis* türlerinin ara konağıdır (5.3, 12.1)
+| "Karasinek" | Simuliidae için kullanılır | Türkçede "karasinek" ev sineği (*Musca*) için de kullanılır; kitap Simuliidae'yi "siyah sinek", *Musca*'yı "ev sineği" yazar (5.3)
+| Bildirim sistemi | Hastalıklar A-D gruplarında | Gruplar 4 Mayıs 2019'da kaldırıldı, hastalıklar alfabetik tek listede toplandı; sunumdaki gruplama tarihsel bir çerçevedir. Güncel resmî listenin tam metni bu çalışmada doğrulanamadı (4.5, 11.1)
+| *P. sergenti* yazımı | "*P. sergentii*" | Standart yazım *P. sergenti*'dir; *L. tropica*'nın başlıca vektörüdür. Kitap standart yazımı kullanır (11.2)
 | Sıtmada en sık tür | "Dünyada en sık görülen tip *P. vivax*" | *P. vivax* coğrafi olarak en geniş yayılımlı türdür (Amerika, Güneydoğu Asya, Doğu Akdeniz); küresel olgu sayısında *P. falciparum* çoğunluktadır (Afrika'da >%90). DSÖ 2025 raporu: 2024'te ~282 milyon olgu, 610 000 ölüm (10.1)
 | Ağır sıtmada oral ilaç | "IV artesunat yoksa şiddetli hastalıkta tercih edilen oral ilaç artemeter-lumefantrin" | Kılavuzlar ağır sıtmada parenteral artesunatı esas alır; oral ACT komplike olmayan olguya aittir. Sunum yalnızca ilacın bulunmadığı ve hastanın ağızdan alabildiği durumu anlatır; 2018-19 S11 anahtarı ("Coartem öncelikli değil") bu nedenle doğrudur (10.8)
 | Sulfadoksin–pirimetamin ve gebelik | "Gebeliğin son trimestrinde, emzirmede ve yenidoğanda verilmez" | DSÖ'nün gebelikte aralıklı önleyici tedavisi (IPTp-SP) 13. gebelik haftasından (2. trimestr) doğuma kadar, en az bir ay arayla her antenatal ziyarette verilir; ilk trimester ve yenidoğan dönemi çekincelidir. Endemik Afrika'da 3. trimestrde de kullanılır (10.9)
@@ -46,29 +60,28 @@ Aşağıdaki cümleler sunumda aynen geçer; standart kaynaklarla karşılaştı
 | Uyku hastalığında ilaç seçimi | Evre 1 suramin ve pentamidin; evre 2 melarsoprol ve eflornitin | DSÖ kılavuzları (2019, 2024): *gambiense* evre 2'de melarsoprolün yerini NECT ve fexinidazol aldı; fexinidazol 2024'te *rhodesiense* için de önerildi. Fexinidazol sunumda yoktur (11.12)
 |= Sunum ile standart bilgi arasındaki farklar.
 ### Sunumlarda yer almayan ve kısmen geçen çıkmış sorular
-Gönderilen 9 sunum: Vektörler I-IV ve Epidemiyoloji (Ergin), Ateş-NBA (Tüzün), Hepatosplenomegali (Yılmaz), Brusella (Şengül), Antiprotozoal (Doğan). Her başlığın şeridindeki **SUNUM** satırı, o başlığın sunumda olup olmadığını gösterir. Aşağıdaki tablo, 397 sorunun başlık düzeyindeki dağılımıdır.
+Gönderilen 9 sunum: Vektörler I-IV ve Epidemiyoloji (Ergin), Ateş-NBA (Tüzün), Hepatosplenomegali (Yılmaz), Brusella (Şengül), Antiprotozoal (Doğan). Her başlığın şeridindeki **SUNUM** satırı, o başlığın sunumda olup olmadığını gösterir. Aşağıdaki tablo, 397 sorunun bölüm düzeyindeki dağılımıdır; Bölüm 14 kümesiz bir özet bölümüdür, soru sayılmaz.
 | Bölüm | Sunumda var | Kısmen | Sunumda yok
 |% 52 16 16 16
 | 1 Ateş | 29 | – | –
 | 2 NBA | 2 | – | –
 | 3 Hepatosplenomegali | 17 | – | –
-| 4 Vektör epidemiyolojisi | 31 | – | –
-| 5 Vektör artropodlar | 9 | – | –
+| 4 Vektörler, zoonozlar ve salgın dili | 13 | 6 | –
+| 5 Vektör artropodlar ve ektoparazitler | 3 | 2 | 2
 | 6 Bruselloz | 31 | – | –
 | 7 Hücre içi zoonotik bakteriler | 43 | – | –
-| 8 Borrelia, Leptospira, diğerleri | 12 | 15 | –
-| 9 Vektörel virüsler / VHF | 40 | – | –
-| 10 Sıtma ve Babesia | 33 | – | –
-| 11 Kan-doku protozoonları | 20 | 8 | 16
-| 12 Doku helmintleri | 8 | 20 | –
-| 13 Antimalaryal ilaçlar | 33 | – | –
-| 14 Diğer antiprotozoal ilaçlar | 30 | – | –
-| **Toplam** | **338** | **43** | **16**
+| 8 Borrelia, Leptospira, şarbon, veba ve diğerleri | 6 | 15 | –
+| 9 Vektörle bulaşan virüsler ve VHF | 40 | – | –
+| 10 Sıtma ve Babesiyoz | 36 | 30 | 10
+| 11 Layşmanyaz, tripanozomiyaz, toksoplazmoz | 23 | 25 | 8
+| 12 Doku helmintleri ve antihelmintikler | 8 | 20 | –
+| 13 Lümen ve ürogenital protozoonlar, Pneumocystis | 6 | 15 | 7
+| **Toplam** | **257** | **113** | **27**
 |= Soruların sunum kapsamına göre dağılımı.
-- **Sunumda yok (16 soru) — ayrıca bildirilen başlık:** Bölüm 11.4 (**Kan-doku mu, lümen mi?**). Bağırsak ve diğer kan-doku protozoonlarının (Entamoeba histolytica, Giardia, Balantidium, Cryptosporidium, Trichomonas, Pneumocystis, Lophomonas) sınıflandırması MSD-8 sunumlarında **yer almıyor**; bu 16 soru standart bilgiyle yazıldı. Çıkmış soruların bu başlığı sunumların dışında kaldığı için ayrıca belirtilir.
-- **Sunumda kısmen (43 soru):** Bölüm 8.3-8.4 (vektör sunumunda veba var; **şarbon, ruam ve bazı zoonotik bakteriler** sınırlı — 15); Bölüm 12.2-12.4 (**Echinococcus, Clonorchis/Paragonimus, Dracunculus/Trichinella** sınırlı; şistozoma ve Hymenolepis var — 20); Bölüm 11.3 (**Toxoplasma** tedavisi antiprotozoal sunumunda var, tanı/biyoloji sınırlı — 8). Bu başlıklar sunum + standart bilgiyle tamamlandı.
+- **Sunumda yok (27 soru) — ayrıca bildirilen başlıklar:** uyuz (5.4; 2 soru); sıtma laboratuvar tanısı: kalın ve ince yayma, boyalar, türlerin görünümü (10.6; 10 soru); toksoplazmanın biyolojisi, patogenezi ve tanısı (11.13-11.15; 8 soru; sunumda yalnızca tedavisi vardır); *Cryptosporidium* ve diğer bağırsak protozoonları (13.5; 2 soru); *Pneumocystis* ve *Lophomonas* (13.7; 5 soru). Bu 27 soru standart bilgiyle yazıldı. Soru gelmemiş ama sunumda da bulunmayan başlıklar: antihelmintik ilaçlar (12.5), serbest yaşayan amipler (13.8) ve hastalık dizini (14.2).
+- **Sunumda kısmen (113 soru):** zoonoz tanımı ve geçiş şekilleri var, zoonoz sınıflaması, zoonoz olmayanlar ve Tek Sağlık ayrıntısı yok (4.4; 6 soru); miyazın klinik ve tedavisi yok (5.6; 2); veba var, şarbon, ruam ve diğer zoonotik bakteriler sınırlı (8.3-8.4; 15); sıtmada sporogoni ve döngü ayrıntısı (10.3; 7), sekestrasyon, bağışıklık ve genetik direnç (10.4; 3), ağır sıtma ve komplikasyonlar (10.5; 5), aşı ve mevsimsel kemoprofilaksi (10.9; 7), babesiyozun klinik ve tanısı (10.10; 8) yok; layşmanyazda hücre içi yaşam döngüsü ve bağışıklık (11.3; 3), klinik formlar (11.4; 6) ve tanı teknikleri (11.5; 5) sınırlı; tripanozom biyolojisi (11.8; 2), Chagas patogenezi ve kliniği (11.9; 2), Chagas tanısı ve korunması (11.10; 2) ve toksoplazmozda gebelik ile profilaksi (11.16; 5) sınırlı; *Echinococcus* (12.2; 10), *Clonorchis* ve *Paragonimus* (12.3; 7), *Dracunculus* ve *Trichinella* (12.4; 3) sınırlı; bağırsak protozoonlarının sınıflaması (13.1; 8), amebiyaz patogenezi ve tanısı (13.2; 5), giardiyaz (13.3; 1) ve trikomoniyaz (13.4; 1) klinik ve tanısı yok. Bu başlıklar sunum + standart bilgiyle tamamlandı.
 ### 2026-27 sunumlarıyla karşılaştırma (10 Aralık 2026)
-Kitap ilk olarak 2025-26 sunumlarıyla yazıldı. "PAÜTFD3 Ders Notları › Modül 8" klasörüne yüklenen 2026-27 sunumları slayt slayt (metin ve görüntü) karşılaştırıldı. Şu ana kadar yalnızca **Dahiliye** sunumları (Ateş-NBA, Hepatosplenomegali) yüklendi; Mikrobiyoloji, Halk Sağlığı ve Sosyal klasörleri boş olduğundan Vektörler, Epidemiyoloji, Brusella ve Antiprotozoal başlıklarında hâlâ 2025-26 sunumları esas alınıyor. Klasör düzenli olarak denetlenir; yeni sunum geldikçe bu tablo güncellenir.
+Kitap ilk olarak 2025-26 sunumlarıyla yazıldı. "PAÜTFD3 Ders Notları › Modül 8" klasörüne yüklenen 2026-27 sunumları 10 Aralık 2026'da slayt slayt (metin ve görüntü) karşılaştırıldı. O tarihte yalnızca **Dahiliye** sunumları (Ateş-NBA, Hepatosplenomegali) yüklenmişti; Mikrobiyoloji, Halk Sağlığı ve Sosyal klasörleri boş olduğundan Vektörler, Epidemiyoloji, Brusella ve Antiprotozoal başlıklarında 2025-26 sunumları esas alındı. Sonradan yüklenen sunumlar bu kitapta karşılaştırılmadı.
 | Sunum | 2026-27'deki değişiklik | Kitaba yansıması
 |% 18 50 32
 | Ateş-NBA (Tüzün; 61 → 56 slayt) | **Ateş tanımı değişti:** eski slayt sabah ≤ 37,2 / öğleden sonra ≤ 37,8 °C'yi normal, ≥ 38,3 °C'yi klinik ateş sayıyordu; yeni slayt sabah ≥ 37,2 ya da herhangi bir saatte ≥ 37,8 °C'yi ateş olarak tanımlıyor. NBA tanımı (≥ 38,3 °C, ≥ 3 hafta) aynı kaldı. | Bölüm 1.1 yeniden yazıldı (iki eşik ve farklı amaçları); ezber özeti güncellendi.
@@ -80,6 +93,8 @@ Kitap ilk olarak 2025-26 sunumlarıyla yazıldı. "PAÜTFD3 Ders Notları › Mo
 - **Sunum kapsamı değişmedi:** Ateş-NBA ve Hepatosplenomegali başlıklarındaki tüm çıkmış sorular 2026-27 sunumlarında da karşılık buluyor; SUNUM satırları "var" olarak kaldı.
 ### Sınırlılıklar
 - **Fotoğraf sunumlar:** Vektörler I-IV sunumları ekran fotoğrafı olarak geldiğinden metin çıkarımı eksik olabilir. Bu yüzden ilgili başlıklar "okunamadı" değil, en kötü ihtimalle "kısmen" sayıldı; sunum aslında bu konuları daha geniş işlemiş olabilir.
-- **Soru kümeleri:** 8 sınavdaki ~400 soru, aynı bilgiyi ölçenler birleştirilerek 313 kümeye ayrıldı; küme sınırları ve başlıklara atama yazar yargısıdır.
+- **Soru kümeleri:** 8 sınavdaki ~400 soru, aynı bilgiyi ölçenler birleştirilerek 313 kümeye ayrıldı; küme sınırları ve başlıklara atama yazar yargısıdır. Konusu belirlenemeyen sorular (Derleme S37) en yakın başlığa yerleştirildi.
 - **Tarih bilgisi:** "Derleme" sınavı tarihsiz bir soru derlemesidir; yıl ekseninde ayrı bir sütun olarak tutulmuştur.
+- **Anahtar ile standart bilginin çeliştiği yerler:** kitap her ikisini birlikte verir. Sınavda kayıtlı anahtarın işaretlediği yanıt puan getirir; hekimlikte ise standart bilgi geçerlidir. Çelişkinin hangi tarafta olduğu yukarıdaki tablolarda satır satır gösterilmiştir.
+- **Sayısal veriler:** salgın sayıları, olgu sayıları ve yüzdeler yıllara göre değişir; kitaptaki rakamlar tarihleriyle birlikte verilmiştir ve güncel kaynaktan doğrulanmalıdır.
 - Bu kitap bir çalışma materyalidir; doz ve tedavi ayrıntılarını güncel yerel kılavuzla doğrulayın. Tanı ve tedavide klinik karar yerine geçmez.
