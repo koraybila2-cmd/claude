@@ -13,9 +13,9 @@ Kullanıcı Ekim 2026'da şunu istedi: "bundan sonra hazırladığın her dosyad
 - **Dosyanın başında:** (1) "Sürekli aynı sorulan konular" listesi: hangi soru kalıbı kaç sınavda, hangi yıllarda soruldu. (2) Dosyadaki bütün çıkmış soruların konu konu kısa dizini (soru kökü, doğru cevap, yıllar).
 - **Her konunun başında:** o konunun çıkmış soru kartları (kök, şıklar, doğru cevap, yıllar ve soru numaraları). Her kartta kısa bir gerekçe olur: doğru şık neden doğru, her çeldirici neden yanlış. Mekanizmanın uzun anlatımı kartta değil, ardından gelen anlatımda bir kez yapılır. Kart, anlatımdaki ilgili alt başlığa yönlendirir.
 - **Yıllar arasında neredeyse aynı olan sorular tek kartta birleşir.** Kartta bütün yıllar ve soru numaraları, şık ya da cevap farkları yazılır. Üç veya daha fazla sınavda gelen kalıplar "sürekli soruluyor" diye etiketlenir.
-- **Hiç soru gelmemiş sunumlar ve slaytlar anlatılmaz.** Kapsam, soru gelmiş konulardır. Soru gelmiş bir konu yine textbook derinliğinde ve nedenselliğiyle anlatılır: sorulan her noktayı ve olası varyantlarını cevaplayacak kadar, mekanizmasıyla. Bu, aşağıdaki "Kapsam — gerçekten her yönüyle" ve "sunumlar bağlamdır" kurallarını hiç soru gelmemiş konular için geçersiz kılar.
-- **Sunumu klasörde olmayan ama sorusu olan konular atlanmaz.** Sorular önceliklidir. Bu konular kısa tutulur ve "sunumu yok" diye işaretlenir.
-- **Tekrar yok.** Farklı sunumlarda aynı şey anlatılıyorsa tek konuda birleştirilir. Aynı mekanizma başka bir kitapta zaten anlatıldıysa yeniden anlatılmaz, oraya gönderme yapılır.
+- **Kapsam sorulara göre daraltılmaz (Aralık 2026'da değişti).** Ekim 2026'daki "hiç soru gelmemiş slaytlar anlatılmaz, kapsam soru gelmiş konulardır" kuralı **yürürlükten kalktı.** Kullanıcı MSD-8 için "yine sadece çıkan sorulara yönelik bir konu anlatımı yapmışsın… bu konudan gelecek yeni sorulara hiç hazırlıklı hissetmiyorum" dedi; çünkü kapsam sorulara göre kurulunca sorulmuş noktalar vardı ama sorulabilecek diğer standart bilgiler yoktu. Artık kapsam **konunun tamamı**dır: hastalık bütün yönleriyle anlatılır, soru gelmemiş slayt da konunun parçasıysa anlatılır. Çıkmış sorular yalnızca sarı vurguyu, şeridi ve kartları belirler; neyin anlatılacağını belirlemez. Bkz. aşağıdaki "Tek ev kuralı" ve "Hastalık paneli".
+- **Sunumu klasörde olmayan ama sorusu olan konular atlanmaz.** Sorular önceliklidir. Bu konular da tam panelle anlatılır; yalnızca SUNUM satırında "yok" diye işaretlenir (kısa tutulmaz).
+- **Tekrar yok.** Farklı sunumlarda aynı şey anlatılıyorsa tek konuda birleştirilir. Aynı mekanizma başka bir kitapta ya da başka bir bölümde anlatıldıysa yeniden anlatılmaz, oraya gönderme yapılır. Bu kural slaytlar arasında olduğu kadar **bölümler arasında da** geçerlidir (bkz. "Tek ev kuralı").
 
 ## Girdileri (sunum + çıkmış sorular) nasıl kullanacaksın
 
@@ -48,6 +48,46 @@ Sayısal veri için grafik/tablo kuralı (references/veri-gorsellestirme.md) yet
 ## Kapsam — gerçekten her yönüyle
 
 "Sunum ve sorular sadece bağlam" kuralı bir alt sınır çizer, üst sınır çizmez. Amaç sunum+sınav kapsamını biraz aşmak değil, **konunun tamamını** kapsamaktır — bir tıp ders kitabının o konuya ayırdığı bölümü okuyunca ne öğreniyorsan onu. Bu, ne sunumda ne de çıkmış sorularda hiç geçmeyen ama konunun doğal bir parçası olan alt başlıkları da (mekanizma detayları, ilişkili tanı yöntemleri, tedavi ilkeleri, klasik ama sınavda çıkmamış örnekler, nomenklatür/tarihçe notları vb.) kapsar. Bunları da aynı açıklayıcı derinlikte yaz — "sınavda çıkmadı" bir konuyu kısa geçme veya atlama gerekçesi değildir. Her zaman en temel tanımlardan başlamak gerekmez (okuyucu tıp öğrencisi, sıfır bilgili değil), ama konunun HİÇBİR yönü es geçilmemeli.
+
+## Tek ev kuralı: bir konu bir yerde, bütün olarak (Aralık 2026, MSD-8 geri bildirimi)
+
+Kullanıcı şunu söyledi: "aynı konu (örneğin sıtma) birçok yerde azar azar bilgi verilerek bir sürü kez geçiyor ve bunu kesinlikle bırak. Sıtma hakkında anlatacağın her şeyi tek bir panelde, bir yerde anlattıktan sonra ilişkili konuları ayrı yerlerde özet halinde anman sorun değil; ama sıtma hakkında her şeyi öğrenmek için 3-5 yere dağıttığın şeyleri toplayarak öğrenmek imkansız."
+
+Teşhis: kitap kaynak derslerin sırasına göre kurulmuştu (epidemiyoloji dersi → Bölüm 4, vektör dersi → Bölüm 5, parazitoloji → Bölüm 10, farmakoloji → Bölüm 13). Sıtma altı bölüme, layşmanya yedi bölüme dağılmıştı; okuyucu bir hastalığı öğrenmek için bölümleri gezip parçaları kendisi birleştirmek zorundaydı. Kural:
+
+1. **Bölümler hastalığa/konuya göre kurulur, kaynak dersin sırasına göre değil.** Farklı derslerin (epidemiyoloji, vektör, mikrobiyoloji, parazitoloji, farmakoloji) aynı hastalıkla ilgili slaytları o hastalığın paneline toplanır. Farmakoloji de dahil: bir hastalığın ilaçları ayrı bir "ilaçlar" bölümüne değil, hastalığın tedavi başlığına yazılır. İlaç bölümü yalnızca sonda, kısa bir "tek bakışta ilaç tabloları" özeti olarak durabilir.
+2. **Her hastalığın (ya da tek hastalık gibi öğrenilen küçük bir grubun) tek bir evi vardır ve panelin tamamı evinde bulunur** (şablon aşağıda). Okuyucu o hastalık için hiçbir şey adına başka bir bölüme gitmek zorunda kalmamalı.
+3. **Başka yerlerde yalnızca özet ve yönlendirme olur:** en çok 2-3 cümle ve "(ayrıntı: 10.4)" gibi bir gönderme. İkincil yerde, evde bulunmayan hiçbir yeni bilgi yazılmaz; evde yazılan yinelenmez. Aynı olgunun iki yerde farklı yazılması hatadır.
+4. **Canlının biyolojisi ile hastalık ayrı evlerdedir.** Bir artropodun ya da mikroorganizmanın kendi biyolojisi (morfoloji, yaşam döngüsü, davranış) kendi bölümünde tam anlatılır. Hastalık panelleri bunu 2-3 cümleyle özetler; yalnızca hastalığa özgü etkileşimi kendi içinde tam anlatır (pirede proventrikulus tıkacı, bitte dışkı + kaşıma, anofelde sporogoni ve dış inkübasyon süresi gibi).
+5. **Dağınıklık denetimi (kitap bitmeden yapılır):** her hastalık/etken adı için bölümlere göre geçiş sayısı çıkarılır (bölüm × hastalık matrisi; MSD-8'de `grep -c` ile yapıldı). Bir hastalığın ev dışı iki ya da daha fazla bölümde ağır geçmesi (yaklaşık ≥ 5 geçiş ve yeni bilgi içeriyorsa) o bölümlerin özet olmadığının işaretidir; içerik eve taşınır, kalan yer özete indirilir.
+6. **Hastalığa göre kurulan bölüm çıkmış soru kartlarını da taşır:** kartlar hastalığın evindeki ilgili başlığa eşlenir (harita), kaynak dersin sırasına göre değil.
+
+## Hastalık paneli şablonu ve "yeni sorulara hazırlık"
+
+Kullanıcı: "bu konudan gelecek yeni sorulara hiç hazırlıklı hissetmiyorum." Hedef, okuyanın bir hastalığı yalnızca çıkmış sorulara değil, sorulabilecek her standart soruya hazır öğrenmesidir. Bunun için her hastalığın evinde aşağıdaki panel yazılır. Başlıkların hepsi taranır; bir başlık hastalığa uymuyorsa nedeni tek cümleyle yazılır ya da hiç yer verilmez, ama yarım bırakılmaz.
+
+1. **Tanım ve önem:** hastalık nedir, kimi, ne kadar etkiler (yük, ölüm, ihmal edilmişlik).
+2. **Etken:** sınıfı (virüs/bakteri/protozoon/helmint), türleri ve aralarındaki farklar, morfoloji ve boyanma, yaşam döngüsü ya da replikasyon, dayanıklılık, üretim koşulu.
+3. **Epidemiyoloji:** dünya dağılımı, Türkiye, risk grupları, mevsimsellik, mesleki/coğrafi risk; neden orada, neden o zaman.
+4. **Rezervuar, vektör ve bulaş:** rezervuar; vektörle hastalığa özgü etkileşim; bütün bulaş yolları (ısırık, temas, solunum, gıda, transplasental, transfüzyon/nakil, laboratuvar); insandan insana bulaş var mı.
+5. **Patogenez:** adım adım, her adımın nedeniyle; neden bu organ, neden bu bulgu.
+6. **Klinik:** kuluçka, evreler, tipik/atipik formlar, komplikasyonlar, özel konaklar (gebe, çocuk, immünsüprese, aspleni, G6PD eksikliği), prognoz.
+7. **Tanı:** hangi örnek, hangi test ve neden o test; boyalar, besiyerleri, serolojik kinetik, moleküler tanı; tuzaklar.
+8. **Ayırıcı tanı:** bu modülde birbirine karışan hastalıklarla yan yana karşılaştırma (tablo).
+9. **Tedavi:** ilk seçim ve alternatifler; ilacın etki mekanizması, yan etkisi, kontrendikasyonu; özel durumlar (gebelik, çocuk, ağır hastalık); direnç; süre; yanıt izlemi.
+10. **Korunma ve kontrol:** aşı, kemoprofilaksi, vektör/rezervuar kontrolü, kişisel korunma, bildirim, temas sonrası önlem.
+11. **Bir bakışta:** etken / vektör / rezervuar / klinik imza / tanı / ilk seçim ilaç / korunma özet tablosu.
+
+"Yeni sorulara hazırlık" için ayrıca:
+- **Kapsam kontrol listesi, sorulardan değil konudan türetilir.** Panel yazılmadan önce o hastalığa standart bir tıp (mikrobiyoloji, parazitoloji, enfeksiyon, farmakoloji) ders kitabının ayırdığı başlıklar kendi bilginden çıkarılır; sunum slaytları ve çıkmış soru kartları bu listeye eklenir. Listedeki her madde panelde bir yer bulur.
+- **Kapsam betiği:** kartlardaki sarı vurgulu her olgunun hastalığın evinde bulunduğu kontrol edilir (otomatik, bulanık eşleşme; eksik olan elle bakılır).
+- **Ayırt etme tablosu:** panelin sonunda, birbirine karışan hastalıkların yan yana karşılaştırması (etken, vektör, rezervuar, klinik imza, tanı, ilaç).
+- **Yeni sorular:** bölüm sonundaki "Kendini test et"e, çıkmış sorularda hiç sorulmamış noktalardan, aynı sınav üslubunda (yanlış olanı bulma, vaka → tanı, eşleştirme, ilaç mekanizması) yeni sorular konur; her şıkkın neden doğru/yanlış olduğu yazılır.
+- **Sarı vurgu bir önem sıralaması değildir:** işaretli bilgi "daha önce sınavda sorulmuş" demektir; işaretsiz bilgi daha az önemli değil, henüz sorulmamış olabilir. Giriş sayfasında bu böyle açıklanır.
+
+## Yüzeysel anma yasağı
+
+Bir ad (tür, ilaç, test, sendrom, hastalık) yalnızca anılmak için geçmez. Bir listeye konan her ad için en az bir açıklayıcı yan cümle bulunur: nedir, neden önemli, neyden farklı. Açıklanmayacak ad listeden çıkarılır. "Ayrıca X, Y ve Z de vardır" türü cümleler yasaktır; bu kalıp okuyucuya bir şey öğretmeden sayfa doldurur ve "sadece bahsetmek için bahsedilmiş" izlenimi verir. Başka bölümde tam anlatılan bir konu için kısa gönderme ("ayrıntı: 11.2") yüzeysel anma sayılmaz; çünkü okuyucuya nereye bakacağını söyler.
 
 ## Çıkmış soruları anlatıma entegre etme
 
