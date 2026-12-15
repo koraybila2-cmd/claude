@@ -1,41 +1,165 @@
-# 14 | Diğer antiprotozoal ilaçlar | s14
-@KANCA Bir ilaç hem amipi, hem Giardia'yı, hem de dişçideki apse bakterisini öldürüyor, üstelik yanında bir kadeh şarap içerseniz sizi fena çarpıyor. Metronidazol tam da böyle bir ilaçtır. Parazit ilaçlarının her biri parazitin bambaşka bir zayıf noktasını vurur; bu yüzden ilaçlar hastalıklarının kendi bölümünde, mekanizma ve evreyle birlikte anlatılır. Burada nitroimidazollerin ortak mantığı ve Pneumocystis tedavisi toplanır. || Modül 8 · Antiprotozoal sunumu
-@HEDEF Metronidazol ve nitroimidazollerin mekanizmasını, kullanım alanlarını ve tuzaklarını (doku+lümen, alkol, gebelik) kurmak ;; Pneumocystis (TMP-SMX) tedavisini protozoon ilaçlarından ayırmak
+# 14 | İlaç atlası ve hastalık dizini: hedefe ve eve göre tek bakış | s14
+@KANCA Bir ilacın adını duyduğunuzda aklınıza önce hastalık gelir: klorokin, sıtma; benznidazol, Chagas; prazikuantel, şistozomiyaz. Oysa aynı ilaç çoğu kez birkaç hastalığa girer (atovakuon sıtmada, babesiyozda ve Pneumocystis'te) ve aynı hastalık birkaç ilaçla tedavi edilir. İlacı hedefi üzerinden düşünürseniz hangi parazite etkili olacağını, hangi yan etkiyi yapacağını ve hangi hastada kullanılmayacağını tahmin edebilirsiniz. Bu bölüm yeni bilgi eklemez; önceki bölümlerde hastalıkların evinde anlatılan ilaçları hedeflerine göre tek tabloda, hastalıkları da evlerine göre tek listede toplar. || Modül 8 · Antiprotozoal sunumu
+@HEDEF Antiparaziter ilaçları hedef ve mekanizmaya göre gruplayıp hangi hastalıkta kullanıldığını söylemek ;; Gebelik, G6PD eksikliği ve çocukluk gibi hasta özelliklerinin ilaç seçimini nasıl değiştirdiğini açıklamak ;; Bir klinik ipucundan hastalığı ve hastalığın anlatıldığı bölümü bulmak
 @KAVRAMLAR
-Nitroimidazol | Metronidazol, tinidazol, ornidazol; parazit içinde indirgenip serbest radikal/ROS oluşturarak DNA'yı hasarlar.
-Lümen amebisidi | Bağırsak lümenindeki kist/trofozoitlere etkili ilaç (diloksanid furoat, paromomisin); nitroimidazole eklenir.
-Disülfiram (antabus) etkisi | Nitroimidazol + alkol: aldehit dehidrogenaz inhibisyonu → asetaldehit birikimi → bulantı, kızarma, çarpıntı.
+Seçici toksisite | İlacın parazitte bulunan ya da parazitte farklı olan bir hedefi vurup konak hücresini koruması.
+Hedef | İlacın bağlanıp etkisini yaptığı molekül: enzim, iyon kanalı ya da reseptör.
+Ön ilaç | Parazitin içinde ya da vücutta indirgenip ya da dönüştürülüp etkin hâle geçen ilaç (nitroimidazoller).
 @/KAVRAMLAR
 
-## 14.1 Amebiyaz ve nitroimidazoller: tek ilaç, çok hedef
-==**Metronidazol** bir **5-nitroimidazoldür**==: parazit içinde ==indirgenip **ROS/serbest radikal** oluşturur ve **DNA hasarı** yapar.== Özellikleri sınavda defalarca sorulur:
-- ==Amebiyazda **hem doku hem lümen trofozoitine** etkilidir== — ama ==**kistlere etkisizdir**; bu yüzden lümen amebisidi (diloksanid furoat, paromomisin) ile **kombine** edilir.== ("Sadece lümende etkilidir" ifadesi yanlıştır.)
-- ==**Giardiyaz ve trikomoniyaz tedavisinde ilk tercihtir**== ("bu hastalıklarda kontrendikedir" ifadesi yanlıştır); ayrıca ==**anaerobik bakterilere** de etkilidir== ("yalnızca antiprotozoaldir" ifadesi yanlıştır).
-- ==SSS'de yüksek konsantrasyona ulaşır, oral iyi absorbe olur==; ==**ilk trimesterde kullanılmamalıdır**==; ==**alkolle disülfiram (antabus) benzeri etki**== yapar.
-- ==Kardiyovasküler yan etki **sık değildir**== ("sıklıkla KV yan etki yapar" ifadesi yanlıştır). ==Mekanizma **kalsiyum geçişi** değil, **ROS/DNA hasarı**dır.==
-- ==**Ornidazol ve tinidazol**, metronidazole göre **daha lipofiliktir**== ve daha yüksek plazma düzeyi sağlar; ornidazol de amebiyazda DNA hasarı + ETZ bozma ile etkir.
+## 14.1 Antiparaziter ilaç atlası: hedefe göre
+İlaç seçimini dört soru belirler: **parazit nerede yaşıyor** (kanda mı, dokuda mı, bağırsak lümeninde mi; lümen ve doku amibisitleri farklıdır, 13.2), **hangi evrede** (hipnozoit, kist, mikrofilarya, evre 1 ya da evre 2; her evreye başka ilaç gerekir), **hasta kim** (gebe, çocuk, G6PD eksikliği olan, AIDS'li) ve **direnç var mı**. Aşağıdaki tablo, ilaçları hedefe göre gruplar; son sütun hastalığın evini gösterir.
 
-**Lümende mi, dokuda mı?** Bu ayrım ilaç seçimini belirler:
-- ==**Kolonik/lümen amebiyaza etkisiz: Klorokin**== (klorokin ekstraintestinal/karaciğer amebiyazında işe yarar, lümende değil).
-- ==**İntestinal amebiyazda kullanılmaz: Dihidroemetin**== (emetin/dihidroemetin invaziv doku formuna etkir, lümen için uygun değil).
+|= Antiparaziter ilaçlar: hedef, hastalık ve ev
+|% 31 27 24 18
+| Hedef ya da mekanizma | İlaçlar | Hastalık | Ev
+| Hem detoksifikasyonu (hemozoin oluşumu) | Klorokin, hidroksiklorokin, amodiakin, kinin, meflokin, lumefantrin | Sıtma (kan şizontu) | 10.7
+| Serbest radikal: demirle parçalanan endoperoksit köprüsü | Artemisininler | Sıtma (hızlı kan şizontosidi; ağır sıtmada IV artesunat) | 10.7, 10.8
+| Karaciğer hipnozoiti ve gametosit (ROS, mitokondri) | Primakin | *P. vivax*, *P. ovale* radikal kür | 10.7
+| Folat yolu: DHFR ya da DHPS | Proguanil, primetamin, sulfadoksin, dapson, sulfadiazin, TMP-SMX | Sıtma; toksoplazmoz; *Pneumocystis* | 10.7, 11.16, 13.7
+| Mitokondriyal elektron taşıma | Atovakuon | Sıtma (proguanille), babesiyoz (azitromisinle), *Pneumocystis* ve toksoplazmoz (alternatif) | 10.7, 10.10, 13.7
+| Apikoplast ve ribozomda protein sentezi | Doksisiklin, klindamisin, azitromisin | Sıtma (yardımcı), babesiyoz, toksoplazmoz | 10.7, 10.10, 11.16
+| Plasentada yoğunlaşan makrolid | Spiramisin | Gebelikte primer toksoplazmoz | 11.16
+| Glikoliz: fosfofruktokinaz | Beş değerli antimon (sodyum stiboglukonat, meglumin antimonat) | Layşmanyaz | 11.6
+| Ergosterol (zara bağlanma ya da sentez) | Lipozomal amfoterisin B, azoller | Layşmanyaz | 11.6
+| Fosfolipid sentezi | Miltefosin (oral; teratojenik) | Layşmanyaz | 11.6
+| Ribozom (aminoglikozid) | Paromomisin | Layşmanyaz; lümen amebiyazı | 11.6, 13.2
+| Kinetoplast DNA, mitokondri | Pentamidin | Layşmanyaz; gambiense evre 1; *Pneumocystis* | 11.6, 11.12, 13.7
+| Nitro grubunun indirgenmesi, radikal, DNA hasarı | Benznidazol, nifurtimoks | Chagas hastalığı | 11.10
+| Nitro grubunun indirgenmesi, radikal, DNA hasarı | Metronidazol, tinidazol, ornidazol, seknidazol | Amebiyaz, giardiyaz, trikomoniyaz | 13.6
+| Nitro grubunun indirgenmesi, radikal, DNA hasarı | Fexinidazol | Afrika uyku hastalığı (ağızdan) | 11.12
+| Enerji metabolizması, piruvat kinaz, ornitin dekarboksilaz | Suramin, melarsoprol, eflornitin | Afrika uyku hastalığı (evreye ve türe göre) | 11.12
+| Lümen ve doku amibisitleri | Diloksanid furoat, paromomisin, iyodokinol (lümen); klorokin (yalnız karaciğer) | Amebiyaz | 13.2
+| β-tübülin | Albendazol, mebendazol, triklabendazol | Helmintler | 12.5
+| Ca<sup>2+</sup> kanalı | Prazikuantel | Şistozomiyaz, fluke, tenya | 12.5
+| Glutamat kapılı Cl<sup>-</sup> kanalı | İvermektin | *Strongyloides*, onkoserkiyaz, uyuz | 12.5, 5.4
+| Konak bağışıklığı; nikotinik reseptör; *Wolbachia* | DEC; pirantel; doksisiklin | Filaryaz; bağırsak nematodları; onkoserkiyaz | 12.5
+| Voltaj kapılı Na<sup>+</sup> kanalı; GABA kapılı Cl<sup>-</sup> kanalı; boğma | Permetrin; lotilaner; dimetikon | Uyuz ve bit; Demodex blefariti; bit ve tungiyaz | 5.4, 5.5, 5.7, 5.9
 
-@DIKKAT Metronidazol "yanlış ifade" tuzakları | Sınav metronidazolü hep "yanlışı bul" diye sorar. Doğrular: ==ROS ile DNA hasarı, doku+lümen trofozoitine etkili, kiste etkisiz, giardiyaz/trikomoniyazda kullanılır, antibakteriyel etkisi de var, ilk trimesterde kaçınılır, alkolle etkileşir.== Sık konan yanlışlar: "sadece lümende etkili", "trikomoniyaz/giardiyazda kontrendike", "sık KV yan etki", "kalsiyum geçişiyle öldürür", "yalnızca antiprotozoaldir".
+### Hasta özelliği ilaç seçimini değiştirir
+|= Gebelik, G6PD eksikliği ve ilaç
+|% 22 30 48
+| İlaç | Durum | Neden
+| Klorokin | Gebelikte güvenli | Sıtmada gebede tercih edilen ilaçlardan biridir (10.8)
+| Primakin | Gebelikte ve G6PD eksikliğinde kullanılmaz | Eritrosit hemolizi; fetüsün G6PD durumu bilinmez
+| Doksisiklin | Gebelikte ve sekiz yaş altında kullanılmaz | Kemik ve diş gelişimini bozar
+| Miltefosin | Gebelikte kontrendike | Teratojenik
+| Albendazol | Gebelikte, özellikle ilk üç ayda, kaçınılır | Teratojenik etki riski
+| İvermektin, DEC | Gebelikte kullanılmaz | Güvenlik verisi yetersiz olduğu için kaçınılır
+| Primetamin | İlk trimesterde kullanılmaz | Folat antagonisti, teratojenik
+| Spiramisin, paromomisin | Gebelikte kullanılabilir | Plasentada yoğunlaşır (spiramisin); emilmez (paromomisin)
+| Prazikuantel | Gerektiğinde gebelikte kullanılabilir | Şistozomiyazda yarar riski aşar
+| Metronidazol | İlk trimesterde geleneksel olarak kaçınılır; gerekirse kullanılır | Güncel kılavuzlar trikomoniyazda izin verir (13.6)
 
-## 14.2 Pneumocystis pnömonisinin tedavisi
-*Pneumocystis jirovecii* genetik olarak mantardır, ama klasik olarak protozoon kitaplarında anılır; akciğerde alveol içinde çoğalır ve bağışıklığı baskılı hastalarda (özellikle AIDS) pnömoni yapar. İlaç seçimi bu başlığa aittir:
+## 14.2 Hastalıktan eve: her hastalık nerede anlatılıyor?
+Bir hastalığın bütün bilgisi tek yerde bulunur; başka bölümler yalnızca özet ve gönderme taşır. Aşağıdaki dizin, hastalıktan o yere gitmeyi sağlar.
 
-- ==**Pneumocystis (PCP)**: ilk seçim **TMP-SMX**==; ==alternatifler **pentamidin (izetiyonat)**, **atovakuon**, TMP-dapson.== ==PCP'de **tercih edilmeyen**: **Albendazol**== (bir antihelmintiktir, protozoon/mantar etkisi yoktur).
+|= Hastalık dizini
+|% 30 35 35
+| Grup | Hastalıklar | Ev
+| Genel zemin | Ateş ve ateş tipleri; nedeni bilinmeyen ateş; hepatosplenomegali | 1; 2; 3
+| Genel zemin | Vektör, rezervuar, zoonoz, Tek Sağlık, bildirim ve sürveyans | 4
+| Vektör ve ektoparazit | Sivrisinek ve tatarcık; kene; pire, triatom, tsetse | 5.1; 5.2; 5.3
+| Ektoparazit hastalıkları | Uyuz; bit; miyaz; tungiyaz; tahtakurusu; Demodex ve akarlar | 5.4; 5.5; 5.6; 5.7; 5.8; 5.9
+| Vektör–etken eşleştirme | Atlas | 5.10
+| Bakteriyel zoonoz | Bruselloz | 6.1-6.3
+| Bakteriyel zoonoz | Riketsiyozlar ve tifüs; Q ateşi; anaplazmoz ve erlişiyoz; bartonelloz; tularemi | 7.1; 7.2; 7.3; 7.4; 7.5
+| Bakteriyel zoonoz | Borrelia (Lyme, dönek ateş); leptospiroz; şarbon ve veba; diğer | 8.1; 8.2; 8.3; 8.4
+| Viral | KKKA; hantavirüs; dang, chikungunya, Zika; tatarcık humması ve Toskana; viral kanamalı ateşler, Ebola, MERS; sarı humma ve diğer arbovirüsler | 9.1; 9.2; 9.3; 9.4; 9.5; 9.6
+| Kan protozoonu | Sıtma; babesiyoz | 10.1-10.9; 10.10
+| Doku protozoonu | Layşmanyaz; Chagas; Afrika uyku hastalığı; toksoplazmoz | 11.1-11.7; 11.8-11.10; 11.8, 11.11-11.12; 11.13-11.16
+| Lümen ve diğer protozoonlar | Amebiyaz; giardiyaz; trikomoniyaz; kriptosporidiyaz; *Pneumocystis*; serbest yaşayan amipler | 13.2; 13.3; 13.4; 13.5; 13.7; 13.8
+| Helmint | Filaryalar; sestodlar; trematodlar; *Trichinella* ve *Dracunculus* | 12.1; 12.2; 12.3; 12.4
+| İlaçlar | Antimalaryaller; antileishmanial; antihelmintikler; nitroimidazoller | 10.7; 11.6; 12.5; 13.6
 
-Layşmanya, Chagas, uyku hastalığı, toksoplazma ve sıtma ilaçları hastalıklarının kendi bölümünde anlatılır: layşmanyaz 11.6, Chagas 11.10, uyku hastalığı 11.12, toksoplazmoz 11.16, sıtma 10.7-10.8.
-
-@BOSLUK 2
-|= Pneumocystis ilaçları
-|% 32 68
-| Hastalık | İlaçlar
-| Pneumocystis (PCP) | 1. seçim TMP-SMX; alternatif pentamidin, atovakuon, TMP-dapson (albendazol değil)
+### İpucundan hastalığa
+|= Klinik ipucu ve olası hastalık
+|% 55 29 16
+| İpucu | Olası hastalık | Ev
+| Endemik bölgeden dönüş, periyodik ateş ve titreme, dalak büyümesi | Sıtma | 10
+| Uzun süren ateş, dev dalak, pansitopeni | Visseral layşmanyaz | 11.4
+| Kronik, ağrısız deri ülseri; tatarcık bölgesi | Kutanöz layşmanyaz | 11.4
+| Tek taraflı göz kapağı ödemi, kardiyomiyopati, megaözofagus ya da megakolon | Chagas hastalığı | 11.9
+| Afrika, uyku-uyanıklık bozukluğu, lenfadenopati | Afrika uyku hastalığı | 11.11
+| Kedi teması, gebelik, koryoretinit, hidrosefali, kalsifikasyon | Konjenital toksoplazmoz | 11.14
+| Pastörize edilmemiş süt ürünü, dalgalı ateş, sakroiliit | Bruselloz | 6.2
+| Ateş, eskar ya da döküntü, kene ya da bit teması | Riketsiyoz | 7.1
+| Kene ısırığı sonrası genişleyen halka tarzı kızarıklık | Lyme hastalığı | 8.1
+| Yaz, kırsal, Hyalomma kenesi, kanama | KKKA | 9.1
+| Ateş, retroorbital ağrı, kemik ağrısı, trombositopeni | Dang | 9.3
+| Çiğ balık, safra yolu hastalığı | *Clonorchis* | 12.3
+| Tatlı su teması, terminal hematüri | *S. haematobium* | 12.3
+| Kanlı mukuslu ishal ve karaciğerde apse | Amebiyaz | 13.2
+| AIDS, kuru öksürük, iki yanlı buzlu cam | *Pneumocystis* pnömonisi | 13.7
 
 @OZET
-- Metronidazol (5-nitroimidazol): ROS/DNA hasarı; amebiyazda doku+lümen trofozoitine etkili, kiste etkisiz (lümen ajanı eklenir); giardiyaz/trikomoniyazda ilk tercih; antibakteriyel de; ilk trimesterde kaçın; alkolle disülfiram etkisi. Kolonik amebiyaza klorokin etkisiz; intestinalde dihidroemetin kullanılmaz.
-- Pneumocystis: 1. seçim TMP-SMX; alternatif pentamidin, atovakuon; albendazol tercih edilmez.
+- İlaçları hedefle düşünün: hemozoin ve hem (klorokin, kinin, meflokin, lumefantrin), serbest radikal (artemisinin, primakin), folat yolu (proguanil, primetamin, sulfadiazin, TMP-SMX), elektron taşıma (atovakuon), nitro indirgenmesi (benznidazol, nifurtimoks, metronidazol, fexinidazol), glikoliz ve ergosterol (antimon, amfoterisin B), β-tübülin (benzimidazoller), Ca<sup>2+</sup> kanalı (prazikuantel), glutamat kapılı Cl<sup>-</sup> kanalı (ivermektin).
+- Aynı ilaç birçok hastalığa girer: atovakuon (sıtma, babesiyoz, *Pneumocystis*), pentamidin (layşmanyaz, uyku hastalığı, *Pneumocystis*), paromomisin (layşmanyaz, amebiyaz), klindamisin (babesiyoz, toksoplazmoz), ivermektin (*Strongyloides*, onkoserkiyaz, uyuz).
+- Gebelikte güvenli: klorokin, spiramisin, paromomisin. Gebelikte ve G6PD eksikliğinde kullanılmayan: primakin; gebelikte kullanılmayan: doksisiklin, miltefosin, albendazol (ilk üç ay), ivermektin, DEC, primetamin (ilk trimester).
+- İlaç–hastalık yanlışları: suramin Chagas'ta değil uyku hastalığında; klorokin kolonik amebiyazda etkisiz; prazikuantel *Fasciola*'da etkisiz (triklabendazol); DEC onkoserkiyazda kontrendike.
 @/OZET
+
+@YENISORULAR
+@YENISORU
+T: Primakin
+S: *P. vivax* sıtması geçiren bir hastaya karaciğerdeki uyuyan formları öldürmek için ilaç verilecektir. Başlamadan önce hangi test yapılmalıdır ve neden?
+A) Böbrek işlevi; ilaç böbrekten atılır
+B) G6PD düzeyi; eritrosit hemolizi riski
+C) HLA-B*5701; aşırı duyarlılık riski
+D) TPMT düzeyi; kemik iliği baskılanması
+E) Serum amilaz; pankreatit riski
+D: B
+X: B doğrudur. Primakin oksidatif stres oluşturur; G6PD eksik eritrosit bu strese dayanamaz ve parçalanır.
+X: A yanlıştır: primakinde böbrek ayarı ön plana çıkmaz. C yanlıştır: HLA-B*5701 abakavir içindir. D yanlıştır: TPMT azatiyoprin içindir. E yanlıştır: pankreatit antimon bileşiklerinin yan etkisidir.
+T: Uyku hastalığı ilaçları
+S: *T. b. gambiense* ile evre 2 (merkezî sinir sistemi tutulumlu) uyku hastalığı olan bir hastada ornitin dekarboksilazı (poliamin sentezini) baskılayan ilaç hangisidir?
+A) Suramin
+B) Pentamidin
+C) Melarsoprol
+D) Eflornitin
+E) Benznidazol
+D: D
+X: D doğrudur. Eflornitin ODC'yi baskılar; poliamin sentezi durur ve parazit çoğalamaz.
+X: A yanlıştır: suramin evre 1 *rhodesiense* ilacıdır ve beyne geçmez. B yanlıştır: pentamidin evre 1 *gambiense* ilacıdır. C yanlıştır: melarsoprol piruvat kinazı bozar. E yanlıştır: benznidazol Chagas ilacıdır.
+T: İlaç–hastalık yanlışı
+S: Aşağıdaki ilaç–hastalık eşleştirmelerinden hangisi yanlıştır?
+A) Triklabendazol – *Fasciola hepatica*
+B) Prazikuantel – şistozomiyaz
+C) Benznidazol – Chagas hastalığı
+D) Primakin – *P. vivax* hipnozoiti
+E) Suramin – Chagas hastalığı
+D: E
+X: E yanlıştır (cevaptır). Suramin Afrika uyku hastalığı ilacıdır; Chagas'ta benznidazol ve nifurtimoks kullanılır.
+X: A, B, C ve D doğrudur.
+T: Gebelikte toksoplazmoz
+S: Gebeliğin ikinci trimesterinde primer toksoplazma enfeksiyonu geçiren, amniyon sıvısında parazit DNA'sı saptanmayan bir kadında hangi ilaç verilir?
+A) Primetamin + sulfadiazin
+B) Spiramisin
+C) Metronidazol
+D) Klorokin
+E) Albendazol
+D: B
+X: B doğrudur. Spiramisin plasentada yoğunlaşır ve anneden bebeğe geçişi azaltır; fetüsü tedavi etmez.
+X: A yanlıştır: bu rejim fetüs enfekte olduğunda gebelikte verilir ve ilk trimesterde primetamin kullanılmaz. C yanlıştır: metronidazol *Toxoplasma*'ya etkili değildir. D yanlıştır: klorokin sıtma ilacıdır. E yanlıştır: albendazol helmint ilacıdır ve gebelikte kaçınılır.
+T: Atovakuon
+S: Atovakuon aşağıdaki hastalıkların hangisinde kullanılmaz?
+A) Sıtma (proguanille birlikte)
+B) Babesiyoz (azitromisinle birlikte)
+C) *Pneumocystis jirovecii* pnömonisi (alternatif)
+D) Afrika uyku hastalığı evre 2
+E) Toksoplazmoz (alternatif)
+D: D
+X: D doğrudur (kullanılmayandır). Evre 2 uyku hastalığı melarsoprol, eflornitin, NECT ya da fexinidazolla tedavi edilir.
+X: A, B, C ve E doğrudur: atovakuon mitokondriyal elektron taşınmasını bozar ve bu etkenlerde kullanılır.
+T: Antihelmintik–mekanizma
+S: Hangi ilaç, solucanın kas hücresinde glutamat kapılı klor kanalını açık tutarak felç yapar?
+A) Prazikuantel
+B) Albendazol
+C) İvermektin
+D) Pirantel pamoat
+E) DEC
+D: C
+X: C doğrudur. İvermektin glutamat kapılı klor kanalına bağlanır; hücre hiperpolarize olur, solucan felç olur.
+X: A yanlıştır: prazikuantel kalsiyum kanalını açar. B yanlıştır: albendazol β-tübülini bozar. D yanlıştır: pirantel nikotinik reseptörü uyarır. E yanlıştır: DEC konak bağışıklığı üzerinden etki eder.
+@/YENISORU
 @SORULAR
