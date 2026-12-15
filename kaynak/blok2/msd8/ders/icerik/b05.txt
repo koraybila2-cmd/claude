@@ -1,106 +1,853 @@
-# 5 | Vektör artropodlar: kim neyi taşır? | s5
-@KANCA Bir önceki bölüm "vektör nedir" sorusunu kurdu. Bu bölüm tek tek artropodları tanıtıyor: her birinin nasıl bir canlı olduğunu, nasıl kan emdiğini ve bu davranışın hangi etkeni neden taşıdığını. Amaç, "hangi böcek hangi mikrop" eşlemesini ezberlemek değil, her eşlemenin arkasındaki biyolojiyi görüp eşlemenin kendiliğinden akılda kalmasını sağlamaktır. || Modül 8 · Vektörler sunumu
-@HEDEF Başlıca vektör artropodlarını (sivrisinek, tatarcık, kene, pire, bit, kan emen sinekler, akar) ve biyolojilerini tanımak ;; Bir etkenin vektör içinde "çoğalması" ile "gelişmesi" arasındaki farkı (çoğaltıcı / geliştirici vektör) kurmak ;; Her vektör–etken eşlemesinin arkasındaki bulaş mekanizmasını açıklamak ;; KKKA'nın Türkiye vektörünü, veba–pire ve tifüs–bit ilişkilerini, deriye yerleşen ektoparazitleri (uyuz, miyaz) mekanizmalarıyla ayırmak
+# 5 | Vektör artropodlar: biyoloji, ektoparazit hastalıkları ve vektör–etken atlası | s5
+@KANCA Dişi sivrisinek yumurtalarını olgunlaştırabilmek için kana muhtaçtır; erkekler hiç kan emmez, çiçek özüyle yaşar. Kene tek bir öğünü günlerce sürdürür ve tükürüğüyle ısırığı ağrısız kılar. Bit ömrünü konağın üzerinde geçirir ve konak ateşlenince onu terk eder. Pire popülasyonunun büyük bölümü ise konağın üstünde değil, yatağın ve halının çatlaklarında bekler. Hepsi "kan emer", ama her birinin biyolojisi bulaş koşullarını başka biçimde kurar; bir önlemin neden bir böcekte işleyip ötekinde işlemediğini ancak bu biyoloji açıklar. Bu bölüm önce vektör artropodların biyolojisini hastalıkları anlamaya yetecek ayrıntıyla kurar (5.1-5.3), sonra deriye yerleşip kendi başına hastalık yapan ektoparazitleri tam panel olarak anlatır (uyuz, bit enfestasyonu, miyaz, tungiyaz, tahtakurusu, Demodex ve diğer akarlar; 5.4-5.9) ve en sonda hangi vektörün hangi etkeni nasıl taşıdığını tek bir atlasta toplar (5.10). Vektörle bulaşan her hastalığın ayrıntısı kendi bölümündedir (sıtma Bölüm 10, layşmanya Bölüm 11); burada yalnızca böceğin tarafı anlatılır. || Modül 8 · Vektörler I, II, III ve IV sunumları
+@HEDEF Sivrisinek cinslerini (Anopheles, Aedes, Culex) yaşam döngüsü, duruş, üreme yeri ve ısırma saatine göre ayırmak ve bu farkların hangi önlemi işler kıldığını açıklamak ;; Tatarcığın biyolojisini (su istememesi, boyu, kimi ve nerede ısırdığı) ve bunun mücadeleye etkisini kurmak ;; Sert ve yumuşak keneyi, kene evrelerini, konak sayısını, transstadial ve transovaryal geçişi açıklamak, keneyi doğru çıkarmak ;; Pire, bit ve kan emen sineklerin biyolojisini ve etken taşıma biçimlerini (çoğaltıcı, geliştirici, mekanik, dışkı, ezilme) ayırmak ;; Uyuz, bit enfestasyonu, miyaz, tungiyaz, tahtakurusu ve Demodex'in etkenini, patogenezini, kliniğini, tanısını ve tedavisini anlatmak ;; Bir vektör–etken eşleşmesinin doğru olup olmadığını biyolojik gerekçeyle söylemek
 @KAVRAMLAR
-Ektoparazit | Konağın dış yüzeyinde (deri, kıl) yaşayan ya da beslenen parazit: kene, bit, pire, uyuz akarı. "Ekto-" = dış.
-Arakonak | Parazitin eşeysiz evrelerini ya da gelişiminin bir kısmını geçirdiği konak. Biyolojik vektör çoğu zaman aynı zamanda arakonaktır (tatarcık, Leishmania için hem vektör hem arakonaktır).
-Çoğaltıcı (propagatif) vektör | Etken vektörün içinde sayıca çoğalır ama biçim değiştirmez (pirede Yersinia gibi). Vektör etkeni "üreten bir kap" gibidir.
-Geliştirici vektör | Etken vektörün içinde çoğalmaz ama bir gelişim evresini tamamlar, olgunlaşır (sivrisinekte W. bancrofti gibi). Vektör etkeni "büyüten bir kuluçka" gibidir.
-Miyaz | Sinek larvalarının canlı dokuya yerleşmesi. "Zorunlu miyazda" larva yaşamak için canlı dokuya muhtaçtır (Dermatobia hominis); "fakültatif" larva ölü dokuyu da kullanabilir.
-Magot tedavisi | Steril sinek larvalarının iyileşmeyen yaradaki ölü dokuyu seçerek temizlemesi (larval/magot debridmanı). Hastalık değil, tedavi yöntemidir.
+Hematofag | Kanla beslenen canlı. Sivrisinek, tatarcık ve tabanidde yalnızca dişi kan emer; kene, bit, pire, tsetse ve tahtakurusunda her iki cins de.
+Başkalaşım (metamorfoz) | Yumurtadan erişkine giderken biçim değiştirme. Tam başkalaşımda (sivrisinek, tatarcık, pire, sinek) yumurta → larva → pupa → erişkin sırası vardır ve larva erişkine hiç benzemez. Eksik başkalaşımda (bit, tahtakurusu, triatom) yumurtadan çıkan nimf küçük bir erişkine benzer ve pupa yoktur. Kene ve akarlar böcek değil araknittir: larva (altı bacaklı) → nimf (sekiz bacaklı) → erişkin sırasını izlerler.
+Gonotrofik döngü | Dişi sinekte "kan öğünü → kanın sindirilip yumurtaların olgunlaşması → yumurtlama" turu. Her tur yeni bir kan öğünü, yani etkeni almak ve vermek için yeni bir fırsat demektir.
+Skutum | Sert kenenin sırtındaki sert kalkan. Dişide yalnızca ön kısmı örter (karın kan emerken şişebilsin diye), erkekte sırtın tamamını. Yumuşak kenede yoktur.
+Hipostom | Kenenin deriye saplanan, geriye dönük dişlerle donanmış delici borusu. Kene bu dişlerle deriye demirler; bu yüzden yapışık kene kendiliğinden kopmaz.
+Transstadial / transovaryal geçiş | Transstadial: etkenin kenede bir evreden ötekine (larva → nimf → erişkin) kalması. Transovaryal: dişi kenenin etkeni yumurtalarına geçirmesi; yavru larva hiç kan emmeden enfekte doğar.
+Ektoparazit ve enfestasyon | Ektoparazit: konağın derisinde ya da deri içinde yaşayan parazit (bit, uyuz akarı, kene). Enfestasyon: böyle bir parazitin vücuda yerleşmesi (bit enfestasyonu, uyuz). Enfeksiyon ise mikroorganizmanın dokuya girip çoğalmasıdır.
+Fomit | Etkeni ya da paraziti taşıyan cansız nesne: giysi, havlu, yatak takımı. Uyuz akarı ve bit için kısa süreli bulaş aracıdır.
+Miyaz | Sinek larvalarının omurgalı dokusuna (canlı ya da ölü) yerleşmesi. "Zorunlu" miyazda larva yaşamak için canlı dokuya muhtaçtır; "fakültatif" miyazda ölü dokuda da gelişebilir.
+Magot tedavisi | Steril sinek larvalarının iyileşmeyen yaradaki ölü dokuyu temizlemesi (larval debridman). Hastalık değil, tedavi yöntemidir.
 @/KAVRAMLAR
 
-Bölüme girmeden bir ayrımı netleştirmek gerekir, çünkü ileride defalarca işimize yarayacak. Bölüm 4'te bulaşı "mekanik" ve "biyolojik" diye ikiye ayırmıştık. Biyolojik bulaşın kendisi de ikiye ayrılır ve bu, bir etkenin vektör içinde tam olarak ne yaptığını anlatır. ==**Çoğaltıcı (propagatif) vektörde** etken sayıca çoğalır== ama biçimini korur — pirenin içindeki *Yersinia pestis* gibi; böcek adeta bir üretim kabıdır. ==**Geliştirici vektörde** etken çoğalmaz ama bir gelişim evresini tamamlar==, olgunlaşır — sivrisinekteki filarya kurtçuğu (*Wuchereria bancrofti*) gibi. Sıtma paraziti ise hem çoğalıp hem evre değiştirdiği için "geliştirici-üretici" uçta durur. Bu ayrımı akılda tutmanın yolu şu sorudur: "Böceğin içinde sayı mı artıyor, yoksa olgunluk mu?" — biri çoğaltıcı, diğeri geliştiricidir.
+## 5.1 Sivrisinekler ve tatarcıklar: yaşam döngüsü, davranış ve önlemin seçimi
+Sivrisinek ve tatarcık aynı düzenin (çift kanatlılar, Diptera) iki akrabasıdır. İkisinin de hastalık taşıma biçimini yaşam döngülerinin ayrıntısı belirler. Bu başlıkta dört soruya cevap arayacağız: nerede ürüyorlar, ne zaman ve kimi ısırıyorlar, nerede dinleniyorlar ve ne kadar uzağa uçuyorlar. Bu dört cevap, hangi önlemin işleyeceğini (cibinlik mi, kap boşaltma mı, iç ortam ilaçlaması mı) önceden söyler.
 
-## 5.1 Sivrisinekler ve tatarcıklar
-Bu iki grup da kan emen çift kanatlılardır (Diptera), ama farklı etkenleri taşırlar; ayrımı biyolojileri üzerinden kurmak karışıklığı önler.
+### Sivrisinekler (Culicidae)
+Sivrisinekler, sunuma göre yaklaşık 3600 türü olan bir ailedir; bunların 365'i *Anopheles* cinsindendir. Sunum, Türkiye'de her cinsin en sık türlerini *Anopheles sacharovi*, *Aedes aegypti* ve *Culex pipiens* olarak verir; *Aedes*'in güncel durumunu aşağıda ayrıca ele alıyoruz.
 
-**Sivrisinekler (Culicidae).** Takımları çift kanatlılar (Diptera), aileleri Culicidae'dir; yaklaşık 3600 tür içeren çok geniş bir ailedir ve bunların 365'i tek başına *Anopheles* cinsindendir. Türkiye'de üç büyük cinsin en sık görülen türleri şunlardır: *Anopheles*'ten *A. sacharovi*, *Aedes*'ten *A. aegypti*, *Culex*'ten *C. pipiens*. Sınav açısından asıl mesele, hangi *cinsin* hangi hastalığı taşıdığıdır, çünkü üç büyük cins üç ayrı hastalık öbeğiyle eşleşir:
-- ==***Anopheles*** → sıtma== (biyolojik vektör + arakonak; parazit onda eşeyli evresini geçirir).
-- ==***Aedes*** → dang, Zika, sarı humma, chikungunya, Rift Vadisi ateşi== (çoğu "arbovirüs", yani artropod kaynaklı virüs).
-- ==***Culex*** → Japon ensefaliti, lenfatik filaryaz (fil hastalığı), Batı Nil ateşi.==
+**Yaşam döngüsü: yarısı suda, yarısı havada.** Dişi sivrisinek yumurtalarını suya ya da suyun hemen üstündeki ıslak yüzeye bırakır. Yumurtadan **larva** çıkar. Larva suda yaşar, su içindeki mikroorganizmalarla ve organik artıkla beslenir ve dört evreden geçer (evreler arasında deri değiştirir). Dördüncü evreden sonra **pupa** olur: pupa beslenmez, ama hareketlidir; bu evrede vücut baştan yeniden kurulur. Pupadan su yüzeyinde çıkan **erişkin** havaya uçar. Sıra bu yüzden yumurta → larva → pupa → erişkindir. Sunum bu zinciri "yumurta, larva, nimf, erişkin" diye yazar, ama şemasında evreyi PUPA diye etiketler; sivrisinek tam başkalaşım gösterdiği için aradaki evre pupadır (nimf, bit ve tahtakurusu gibi eksik başkalaşımlı canlılara özgüdür).
 
-Bu üçlüyü ayırmak, Bölüm 9'daki (virüsler) ve Bölüm 10'daki (sıtma) konularının da temelidir: "sıtma = Anopheles", "dang/Zika = Aedes", "Batı Nil = Culex" eşlemeleri buradan kurulur.
+Larva ve pupa suda yaşasa da solungaçları yoktur, havayı soluk delikleriyle doğrudan yüzeyden alır. Larva karnının ucundaki soluk borusunu (sifon) su yüzeyine uzatır; pupa baş-göğüs bölgesindeki iki soluk borusunu kullanır. Bu ayrıntı yalnızca zoolojik bir merak değildir: su yüzeyine yağ ya da ince bir film yaymak, soluk deliklerini kapatarak larvaları boğar ve eskiden kullanılan bir larva mücadele yöntemidir. Sıcak havada yumurtadan erişkine geçiş yaklaşık bir iki haftada tamamlanır (*Aedes*'te 7-10 gün; Bölüm 4.3).
 
-Cins ayrımının ötesinde, sivrisineğin taşıdığı etkenler aslında iki büyük gruba bölünür ve sunum bunu ayrıntılı listeler; çerçeveyi görmek karışıklığı önler:
-- **Kan ve doku parazitleri:** sıtma paraziti *Plasmodium* türleri ve lenfatik filaryaz (fil hastalığı) yapan iplik kurtları *Wuchereria bancrofti* ile *Brugia malayi*. Bunlar helmint/protozoon olduğu için sivrisinek içinde bir gelişim evresi tamamlarlar (biyolojik, çoğunlukla geliştirici bulaş).
-- **Viral patojenler (arbovirüsler):** chikungunya, dang, Zika, Japon ensefaliti, Batı Nil humması, St. Louis ensefaliti, sarı humma, Rift Vadisi humması, La Crosse ensefaliti, epidemik poliartrit ve at ensefalitleri (Doğu/Batı/Venezuela). "Arbovirüs" (arthropod-borne virus) adı, bu virüslerin ortak özelliğini — bir eklembacaklıyla taşınmalarını — anlatır; hepsi tek bir aileden değildir, ama hepsi sivrisinekle geçer.
+**Neden yalnızca dişi ısırır?** Erkekler de dişiler de enerji için nektar ve bitki özü içer. Ama yumurta yapabilmek için dişinin kandaki proteine ihtiyacı vardır; erkeğin böyle bir ihtiyacı yoktur ve ağız parçaları da deriyi delecek biçimde değildir. Dişi konağını önce soluk havasındaki karbondioksitin bıraktığı izle (onlarca metre öteden), yaklaşınca vücut ısısı, ter ve deri kokusuyla (laktik asit gibi) bulur. Repellentler bu koku algısını bozarak çalışır (4.3).
 
-Bir noktaya dikkat: *Aedes albopictus* (Asya kaplan sivrisineği) başlangıçta tropik bir türken, 2007'den itibaren Güney Avrupa'ya yerleşmiş ve kuzeye doğru yayılmıştır; Türkiye de Zika gibi *Aedes* kaynaklı hastalıklar için yerel bulaş olasılığı taşıyan ülkeler arasında sayılır. Bu, 4.2'deki "iklim değişikliği vektörün alanını genişletir" mekanizmasının somut bir örneğidir: eskiden fazla soğuk olan bölgeler artık bu tür için yaşanabilir hale gelmiştir.
+**Gonotrofik döngü, bulaşın saati.** Kan öğününden sonra dişi bir yere konup kanı sindirir ve yumurtaları olgunlaştırır (sıcaklığa göre iki-dört gün); sonra yumurtlar ve yeniden kan arar. Bu tur gonotrofik döngü adını alır ve hastalık açısından belirleyicidir: her tur bir kan öğünüdür, yani etkeni almak ya da vermek için yeni bir fırsattır. Dişi ne kadar çok tur tamamlarsa bulaşta o kadar çok rol alır. Etken sivrisinek içinde bulaştırıcı hale gelmek için belirli bir süre (ekstrinsik inkübasyon) ister; bu süreyi aşan dişi tehlikelidir, aşamayan zararsızdır. Bölüm 4.2'deki vektör kapasitesi formülünde yaşam süresinin neden üstel ağırlıkta olduğu buradan gelir; ilaçlı cibinlik ve iç ortam ilaçlaması da dişinin ömrünü bu eşiğin altına çekerek işler.
 
-**Tatarcıklar (kum sinekleri).** Sivrisinekten daha küçük, tüylü, sessiz uçan çift kanatlılardır; halk arasında küpdüşen, sessiz sivri, yakarca, kum sineği gibi adlarla anılır. Cinsleri *Phlebotomus* (Eski Dünya), *Lutzomyia* (Yeni Dünya) ve *Sergentomyia*'dır; yaklaşık 700 tür vardır, Türkiye'de en sık *Phlebotomus papatasi* ve *P. sergentii* görülür. Tatarcıkların davranışını iki eksende tanımlamak, neden bazı türlerin insana hastalık taşıdığını, bazılarının taşımadığını açıklar. Birinci eksen *kimden kan emdikleridir*: **zoofil** türler ağırlıkla hayvandan, **antropofil** türler insandan, **zooantropofil** türler her ikisinden kan emer — insana en çok hastalık taşıyanlar doğal olarak antropofil ve zooantropofil olanlardır. İkinci eksen *nerede dinlendikleridir*: **ekzofil** türler açık havada/dış ortamda, **endofil** türler ev içinde dinlenir — endofil türler iç ortam ilaçlamasıyla daha kolay kontrol edilir, ekzofil türlere bu yöntem işlemez. Tatarcığın aktivitesi ayrıca ısı, nem, ışık ve hava hareketlerine bağlıdır; bu yüzden mevsimlik ve gece ağırlıklıdır. Tatarcıkların vektörlük yaptığı başlıca hastalıklar ==layşmanyaz, üç-gün humması (tatarcık humması) ve bartonellozdur==. Buradan modülün en güvenilir eşlemelerinden biri çıkar: ==*Leishmania donovani*'nin (ve genel olarak layşmanyanın) arakonağı/vektörü tatarcıktır — *Phlebotomus papatasi*.== Tatarcık hem vektör hem arakonaktır, çünkü parazit onun sindirim kanalında olgunlaşıp bulaştırıcı biçime döner; yani bulaş biyolojiktir. Bir sınav tuzağı, aynı soruyu "*L. donovani*'nin arakonağı" diye sormasıdır: cevap yine tatarcıktır (*Anopheles* sıtmanın, *Ixodes* Lyme'ın, *Pediculus* tifüsün, *Glossina* uyku hastalığının vektörüdür — hiçbiri layşmanya taşımaz).
+**Üç cins, üç farklı yaşam.** Hastalık taşıyan sivrisinekler üç cinsle özetlenir ve bu cinsler yumurtasından yan duruşuna kadar birbirinden ayrılır:
 
-## 5.2 Keneler
-@GORSEL kene_anatomi.png | 0.56 | Kene anatomisi. Sert kenelerde (Ixodidae) sırtı örten bir kalkan (skutum) ve öne bakan ağız parçaları (kapitulum) vardır; yumuşak kenelerde (Argasidae) skutum yoktur.
+|= *Anopheles*, *Aedes* ve *Culex*: ayırt edici özellikler
+|% 15 28 29 28
+| Özellik | *Anopheles* | *Aedes* | *Culex*
+| Yumurta | Tek tek; iki yanında hava dolu şamandıralar vardır, su yüzeyinde yüzer | Tek tek; suyun içine değil, kabın ıslak duvarına su çizgisinin hemen üstüne bırakılır; kuruluğa aylarca dayanır | Birbirine yapışık, "sal" biçimli kümeler halinde su yüzeyinde
+| Larva | Sifonu yok; su yüzeyine paralel yatar | Kısa ve kalın sifon; yüzeye eğik asılır | Uzun ve ince sifon; yüzeye eğik asılır
+| Üreme yeri | Temiz, güneşli, durgun ya da yavaş akan su: bataklık, pirinç tarlası, dere kenarı | Küçük yapay kaplar: lastik, saksı altlığı, su deposu, çatı oluğu | Organik maddece zengin kirli durgun su: lağım, foseptik, çukur
+| Dinlenme duruşu | Karın yukarıda, gövde yüzeyle yaklaşık 45° açı yapar | Gövde yüzeye paralel | Gövde yüzeye paralel
+| Görünüş | Kanatta benekler; dişide hortumun iki yanındaki palpler hortum kadar uzun | Bacaklarda siyah-beyaz bantlar; *Ae. aegypti*'de sırtta lir biçimli beyaz işaret, *Ae. albopictus*'ta sırtta tek orta beyaz çizgi | Düz kahverengi, belirgin işaret yok
+| Isırma saati | Alacakaranlık ve gece | Gündüz (sabah erken, ikindi) | Gece
+| Başlıca hastalıklar | Sıtma; Afrika'da lenfatik filaryaz | Dang, chikungunya, Zika, sarı humma | Batı Nil, Japon ensefaliti; lenfatik filaryaz (kentsel)
 
-Keneler böcek değil, araknidtir (erişkini sekiz bacaklıdır) ve iki aileye ayrılır: ==**sert keneler (Ixodidae)**== sırtında kalkan (skutum) taşır ve kan emerken konağa uzun süre (günlerce) tutunur; ==**yumuşak keneler (Argasidae)**== skutumsuzdur ve kısa süreli, tekrarlayan ısırıklarla beslenir. Türkiye'de sık görülen cinsler *Ixodes*, *Rhipicephalus*, *Haemaphysalis*, *Dermacentor*, *Hyalomma* (sert) ile *Argas* ve *Ornithodoros*'tur (yumuşak). Yaşam döngüsü dört evrelidir: ==yumurta → larva → nimf → erişkin==.
+Tablodaki farkların çoğu tek bir biyolojik nedene bağlanır, bu da hatırlamayı kolaylaştırır. *Anopheles* larvasının sifonu olmadığı için soluk delikleri karnının son halkasının sırtında açılır ve larva bu delikleri yüzeye değdirebilmek için yüzeye paralel yatmak zorundadır; sifonlu larvalar (*Aedes*, *Culex*) ise ucundaki borusunu yüzeyden uzatıp aşağı doğru sarkar. *Aedes* yumurtasının kuruluğa dayanıklı olması, kabın dolup boşalmasına uyum sağlar: yumurta ıslak duvarda kuruyabilir, aylarca canlı kalır, kap yağmurla ya da doldurulan suyla yeniden dolunca çatlar. Bu yüzden kuru görünen bir kap bile üreme yeri olabilir ve kabı boşaltmak yetmez, iç duvarını ovup yumurtaları da silmek gerekir (4.3). *Culex* larvaları kirli sudaki mikropları yediği için kanalizasyon ve foseptik gibi yerlerde çoğalır; bu yüzden kentsel *Culex* insan yerleşiminin hemen yanında çoğalır.
 
-Kenelerin neden bu kadar güçlü vektörler olduğunu iki özellikleri açıklar. Birincisi, uzun süre konakta kalıp bol kan emmeleri bulaş olasılığını artırır. İkincisi, etkeni kuşaktan kuşağa ve evreden evreye taşıyabilmeleridir: ==**transstadial geçişte** etken bir evreden (ör. larva) sonraki evreye (nimf, erişkin) aktarılır==; ==**transovaryal geçişte** ise dişi kene etkeni yumurtalarına geçirir==, böylece daha hiç kan ememiş yavru larva bile enfekte doğar. Transovaryal geçiş çok önemlidir, çünkü kene hem bir vektör hem de bir *rezervuar* gibi davranır — etkeni hiç konak olmadan nesiller boyu taşıyabilir.
+**Isırma saati önlemi belirler.** *Anopheles* ve *Culex* ağırlıkla alacakaranlıkta ve gece ısırır. İnsan o saatte yatakta ve evdedir; bu yüzden yatağın üstüne kurulan ilaçlı cibinlik ve geceleri kapalı kalan evin içindeki duvar ilaçlaması etkilidir. *Aedes* gündüz, özellikle sabahın erken saatlerinde ve ikindi sonrasında ısırır. İnsan o saatte uyanıktır, hareketlidir ve cibinliğin altında değildir. Bu yüzden *Aedes* kaynaklı hastalıklarda ilaçlı cibinliğin yeri sınırlıdır; ağırlık kaynak azaltmaya (kap boşaltma ve ovma), repellente ve pencere-kapı ağına verilir. 4.3'teki davranış-yöntem tablosunun mantığı budur.
 
-Kenelerin taşıdığı etken yelpazesi, modüldeki hemen her mikrop sınıfını kapsayacak kadar geniştir; sunum bunu kene tipine göre ikiye ayırır. ==Sert keneler (*Ixodes*, *Dermacentor*, *Hyalomma*) protozoonları (babesiyoz, theileriyoz, tripanozomiyaz), bakterileri (tularemi), spiroketleri (Lyme borreliyozu, dönek ateş), riketsiyaları (*R. rickettsii*, *Coxiella burnetii*, *Anaplasma*), virüsleri ve filaryaları== taşır. Yumuşak keneler (*Ornithodoros*, *Argas*) ise ağırlıkla riketsiyaları (*R. conorii*, *R. prowazekii*, *C. burnetii*, *R. rickettsii*), bazı bakterileri (*Salmonella*, *Brucella*, *Listeria*) ve tularemiyi (*Francisella*, *Pasteurella*) taşıdığı bildirilen gruptur. İki listenin büyük ölçüde örtüşmesi şaşırtıcı değildir; akılda tutulması gereken, kenelerin tek bir etkene değil, protozoondan virüse kadar uzanan bütün bir yelpazeye vektörlük edebilmesidir. Bu etkenlerin klinik ayrıntıları ilerideki bölümlere yayılır; burada çerçeveyi kurmak yeterli.
+**Uçuş menzili önlemin ölçeğini belirler.** *Ae. aegypti* evcildir; doğduğu evin ve komşu evlerin çevresinde, yüz-iki yüz metre içinde kalır. Bu yüzden tek bir hanedeki temizlenmemiş kap çevreyi tehlikeye atar ve mücadele mahalle ölçeğinde, bütün evlerin birlikte hareket etmesiyle yapılır. *Anopheles* ve *Culex* kilometre düzeyinde uçabilir; bu yüzden üreme alanından uzak bir köy de risk altında kalabilir.
 
-Türkiye için en kritik eşleme şudur: ==Kırım-Kongo kanamalı ateşi (KKKA) virüsünün ülkemizdeki primer vektörü *Hyalomma marginatum*'dur== — bir sert kene. Bu eşleme Bölüm 9'daki KKKA konusuna doğrudan bağlanır. Çeldirici olarak yumuşak keneler verilir: ==*Ornithodoros* ve *Argas* yumuşak kenelerdir ve KKKA vektörü değildir==; *Lonomia* bir tırtıl, *Peromyscus* ise hantavirüs rezervuarı bir kemiricidir — hiçbiri KKKA'nın kene vektörü değildir. Diğer sert keneleri de karıştırmamak gerekir: *Ixodes* (Lyme, babesiyoz, kene ensefaliti), *Dermacentor* ve *Rhipicephalus* (benekli ateş riketsiyaları).
+### *Aedes*'in Türkiye'deki durumu: kaplan sivrisineği
+*Aedes albopictus* (Asya kaplan sivrisineği), siyah-beyaz çizgili bacaklarını ve sırtındaki tek beyaz orta çizgiyi taşıyan, *Ae. aegypti*'den soğuğa daha dayanıklı bir türdür. Bu dayanıklılığın nedeni yumurtalarında kış uykusuna (diyapoz) girebilmesidir: kış yaklaşınca gün uzunluğunu algılayan dişi, kışı geçirebilecek yumurtalar bırakır. *Ae. aegypti*'de bu yetenek yoktur; türün alanı sıcak bölgelerle sınırlı kalır. Kaplan sivrisineği Güneydoğu Asya kökenlidir ve 20. yüzyılın ikinci yarısında, kullanılmış araç lastiklerinin içinde biriken suya bırakılmış yumurtalarla ve gemi taşımacılığıyla dünyaya yayılmıştır. Avrupa'daki ilk kayıtları 1979'da Arnavutluk'ta ve 1990'da İtalya'dadır. Sunumdaki "2007'den itibaren Güney Avrupa'da" başlığı ve chikungunya risk haritası türün Avrupa'daki yerleşimini vurgular; 2007 yılı ise bu türün taşıdığı, Avrupa'daki ilk yerli chikungunya salgınının (İtalya) yılıdır.
 
-## 5.3 Pireler, bit ve kan emen sinekler
-Bu grup birbirinden çok farklı böcekleri bir araya getirir; ortak noktaları kan emmeleri ve her birinin birkaç klasik eşlemesinin olmasıdır.
+Türkiye'de tür ilk kez 2011'de Trakya'da, Yunanistan sınırındaki Edirne'de (İpsala ve Keşan) saptanmıştır. Karadeniz kıyısında (Artvin, Rize, Trabzon) 2016-2017 yıllarında yapılan örneklemelerde toplanan sivrisineklerin yaklaşık onda dokuzu *Ae. albopictus*'tu; *Ae. aegypti* küçük bir bölümü oluşturuyordu ve aynı bölgede *Culex pipiens* de bulunuyordu. Sunumdaki Hürriyet haberleri (Kocaeli'de "Asya kaplan sivrisineği" alarmı; İstanbul ve Karadeniz için uyarı) bu yayılmayı yansıtır; haberler yağışlı iklim ve selleri riskin kaynağı olarak gösterir. Mantık açıktır: yağış ve sel, kaplan sivrisineğinin üredikleri küçük su birikintilerini çoğaltır. Sunum *Ae. aegypti*'yi ülkenin en sık *Aedes*'i olarak sayar; güncel saha verileri Karadeniz'de *Ae. albopictus*'un baskın olduğunu gösterir (Notlar).
 
-**Pireler (Siphonaptera).** Yanlardan basık, kanatsız, sıçrayan böceklerdir; 2000'den fazla tür vardır. Türkiye'de sık görülenler *Pulex irritans* (insan piresi), *Xenopsylla cheopis* (doğu sıçan piresi) ve *Ctenocephalides felis/canis*'tir (kedi/köpek piresi). En önemli eşleme ==pire → veba==dır: ==*Xenopsylla cheopis* (sıçan piresi) *Yersinia pestis*'i taşır.== Bu, vektör–etken eşleme sorularının en güvenilir doğru cevabıdır. Bulaş mekanizması öğreticidir: bakteri pirenin ön midesinde (proventrikulus) çoğalıp bir tıkaç oluşturur; "tıkalı" pire emdiği kanı mideye indiremez, aç kalır, ısrarla tekrar tekrar ısırır ve her ısırıkta tıkaçtan kopan bakterileri yeni konağa kusar. Yani tıkanma pireyi hem daha saldırgan yapar hem de bulaşı güçlendirir — veba bu yüzden pirelerle hızla yayılır.
+İki tür de aynı hastalık kümesini taşır (dang, chikungunya, Zika; Bölüm 9.3), ama ekolojileri biraz farklıdır: *Ae. aegypti* insana ve eve bağlıdır, yalnızca insandan kan emmeye yatkındır ve kentsel döngünün daha verimli vektörüdür; *Ae. albopictus* daha az seçicidir, kırsal ve yarı kentsel çevrede insanın yanı sıra başka hayvanlardan da kan emer. Vektörün bir bölgede bulunması yerli bulaşın başlaması için gerekli, ama tek başına yeterli bir koşul değildir: bulaşın başlaması için kan dolaşımında virüs taşıyan bir gezginin gelmesi ve yeterli vektör yoğunluğunun bulunması da gerekir. Bu nedenle vektör sürveyansı (yumurta tuzakları, larva indeksleri; 4.5) hastalık görülmeden önce bile yapılır.
 
-Veba tek bir klinik tabloyla gitmez; bakterinin vücuda nereden ve ne kadar yayıldığına göre dört biçim alır: en sık görülen **hıyarcıklı (bubonik)** formda ısırık bölgesine yakın lenf düğümleri ağrıyla şişer ('bubo'); bakteri kana geçerse **septisemik**, akciğere yerleşirse **pnömonik** (insandan insana damlacıkla bulaşabilen, en ölümcül biçim), sindirim yoluyla alınırsa **gastrointestinal** veba ortaya çıkar. Tedavi edilmeyen pnömonik veba neredeyse %100 öldürücüdür; bu yüzden erken tanı hayatidir.
+### Tatarcıklar (Phlebotominae)
+Tatarcıklar sivrisinekten çok daha küçüktür (iki-üç milimetre). Gövdeleri ve kanatları ince tüylerle kaplıdır ve dinlenirken kanatlarını V biçiminde dik tutarlar. Uçuşları sessiz ve kısa sıçramalar halindedir; halk arasındaki adları (küpdüşen, sessiz sivri, yakarca, kum sineği) bu özelliklerden gelir. Dünyada yaklaşık 700 tür vardır. Eski Dünya'da *Phlebotomus* ve *Sergentomyia*, Yeni Dünya'da *Lutzomyia* cinsleri bulunur; *Sergentomyia* çoğunlukla sürüngenlerden kan emer ve insan hastalığı açısından önemsizdir. Türkiye'de sunum en sık görülen iki türü *Phlebotomus papatasi* ve *P. sergentii* olarak verir. Hangi türün hangi *Leishmania* ile eşleştiği Bölüm 11.2'dedir.
 
-Pireyi tek bir hastalıkla sınırlamamak gerekir, çünkü her tür biraz farklı bir etken kümesi taşır. Sunumdaki tür–etken listesi şöyledir: *Pulex irritans* (insan piresi) → *Yersinia pestis*, endemik (fare) tifüsü etkeni *Rickettsia mooseri* (=*R. typhi*) ve cüce şerit *Hymenolepis nana*/*H. diminuta* ile köpek şeridi *Dipylidium caninum*; *Xenopsylla cheopis* (doğu sıçan piresi) → *Yersinia pestis*; *Ctenocephalides canis* (köpek piresi) → *Dipylidium caninum*, *H. nana*/*H. diminuta* ve köpek kalp kurdu *Dirofilaria immitis*; *Nosopsyllus fasciatus* → *H. nana*/*H. diminuta*, tularemi ve *Yersinia pestis*. Ayrıca *Tunga penetrans* (kum piresi) klasik anlamda bir etken taşımaz; dişisi deriye (çoğunlukla ayak parmakları arasına) gömülerek **tungiyaz** adı verilen ağrılı bir yerleşim yapar — yani kendisi parazittir. Bu listedeki ortak örüntü şudur: pireler hem bakteri (veba, tifüs) hem de şerit/kurt (sestod, filarya) taşıyabilir, çünkü bazı sestodların larvası pirenin içinde gelişir ve konak pireyi (çoğu kez kendini tımarlarken) yutarak enfekte olur.
+**Su istemezler.** Tatarcık larvası suda değil, nemli ve organik maddece zengin toprakta yaşar: hayvan ağıllarında, kemirgen yuvalarında, duvar çatlaklarında, moloz yığınlarında. Dişi yumurtlamak için kan emer. Sivrisinek mücadelesinin temeli olan "durgun suyu ortadan kaldırma" bu yüzden tatarcığa işlemez; yuvaları, çatlakları ve organik atık birikimini ortadan kaldırmak (çevre ve konut ıslahı) gerekir (Bölüm 11.7).
 
-**Bitler (Anoplura).** İnsanda üç bit önemlidir: vücut biti (*Pediculus humanus corporis*), baş biti (*P. h. capitis*) ve kasık biti (*Phthirus pubis*). Hastalık taşıma açısından asıl önemli olan ==vücut bitidir== ve taşıdığı klasik hastalık ==epidemik tifüstür (*Rickettsia prowazekii*)==. Buradaki bulaş mekanizması sınavda sevilen, sezgiye biraz ters bir ayrıntı içerir: bit ısırırken etkeni *doğrudan* zerk etmez; riketsiya bitin bağırsağında çoğalır ve ==bitin **dışkısıyla** atılır==. İnsan ısırık yerini kaşıdığında, deri çiziklerinden bu enfekte dışkıyı içeri ovalayarak kendini enfekte eder. Yani bulaşın yolu "ısırık" değil, "dışkı + kaşıma"dır — bu yüzden epidemik tifüs kalabalık, hijyeni bozuk, soğuk (giysilerin çıkarılmadığı) ortamlarda, savaş ve hapishane koşullarında salgın yapar. İlgili iki kavram: ==**Brill-Zinsser hastalığı** epidemik tifüsün yıllar sonra nüks etmesidir== (bit olmadan, latent kalan etkenin yeniden canlanmasıyla); ==**siper humması (beş gün humması)** ise *Bartonella quintana*'nın yine vücut bitiyle bulaşmasıdır==.
+**Kimi ısırır, nerede dinlenir?** Sunum tatarcıkları iki eksende tanımlar. Birinci eksen *kimden kan emdikleridir*: **zoofil** türler hayvandan, **antropofil** türler insandan, **zooantropofil** türler ikisinden de kan emer. Bu eksen hastalığın kimden kime geçeceğini söyler: yalnızca hayvandan kan emen tür insana hastalık taşıyamaz; hem hayvandan hem insandan emen tür hayvan rezervuardan insana köprü kurar. İkinci eksen *nerede dinlendikleridir*: **endofil** türler ev içinde (duvar ve çatlakların içinde), **ekzofil** türler açık havada (kemirgen yuvası, ağıl, taş yığını) dinlenir. Bu eksen önlemi seçtirir: duvar ve iç ortam ilaçlaması yalnızca endofil türlere işler; ekzofil türlere karşı cibinlik, repellent ve çevre düzenlemesi gerekir. Sunum buna ek olarak tatarcığın uçuşunun ısı, nem, ışık ve hava hareketlerine bağlı olduğunu belirtir: hafif bir rüzgâr bile uçuşlarını güçleştirir (bu yüzden vantilatör ısırığı azaltır), sıcak ve durgun yaz gecelerinde ise etkindirler. Tatarcıklar mevsimlik etkindir; sunumdaki 2017-2019 mevsimlik sürveyans grafiği bu dalgalanmayı gösterir.
 
-**Kan emen sinekler ve tabanidler.** Bu grupta birkaç ayrı sinek vardır. ==Tabanidler (at sinekleri)== iri, gündüz aktif, güneş ışığında ısıran sineklerdir (yaklaşık 4150 tür, Türkiye'de ~90; en sık *Chrysops* ve *Haematopota*). Önemli özellikleri **mekanik vektör** olmalarıdır: ağız parçaları iri ve yaralayıcıdır, bir konaktan kan emerken bulaşan etkeni çok geçmeden başka bir konağa taşırlar, ama etken içlerinde çoğalmaz. Taşıyabildikleri etkenler arasında *Francisella tularensis* (tularemi), *Loa loa* (göz kurdu), *Bacillus anthracis* (şarbon) ve ==*Anaplasma marginale*== sayılır.
+**Neden sivrisinek cibinliği yetmez?** Sivrisinek cibinliğinin gözleri tatarcığın gövdesinden büyüktür; tatarcık bu gözlerden rahatça geçer. Koruma için ince gözlü ve insektisit emdirilmiş cibinlik gerekir. Tatarcığın uçuş menzili de kısadır (birkaç yüz metre); bu yüzden yerleşim yerini ağıl, kemirgen yuvası ve moloz alanlarından uzak tutmak da işe yarar bir önlemdir.
 
-Burada sınavın kurduğu tuzağı dikkatle çözmek gerekir, çünkü önceki baskıda yanlış bir gerekçeyle açıklanmıştı. Soru şöyledir: "Ülkemizde yaygın tabanidler aşağıdaki **insan patojeni** etkenlerden hangisi için vektör kabul edilemez?" ve cevap ==*Anaplasma marginale*==dır. Doğru mantık şudur: tabanidler *A. marginale*'yi gerçekten mekanik olarak taşır — ama **sığırlar arasında**; *A. marginale* bir sığır patojenidir (sığırlarda anaplazmoz yapar) ve insanda hastalık yapmaz. Sorudaki diğer seçenekler (tularemi, *Loa loa*, şarbon) insan patojenidir ve tabanidler bunları insana taşıyabilir. Yani *A. marginale* listeden dışlanır, çünkü "tabanidler onu taşıyamaz"dan değil, ==**insan patojeni olmadığı** için==; soru "insan patojeni" dediğinden, sığır patojeni olan tek seçenek cevap olur. (Önceki metin "tabanidler A. marginale için vektör sayılmaz" derken bunu "hiç taşımaz" gibi okutuyordu; aslında taşır, ama insanlar için değil — bkz. Notlar.)
+Tatarcıkların taşıdığı hastalıklar sunumda üç başlıkta toplanır: layşmanyaz (Bölüm 11), üç-gün humması (tatarcık humması; Sicilya ve Napoli virüsleri) ile ilişkili Toskana virüsü enfeksiyonu (Bölüm 9.4) ve bartonelloz (*Bartonella bacilliformis*; Andlar'daki Carrión hastalığı, vektörü *Lutzomyia*; Bölüm 7.4). Bu üçünde de etken tatarcığın içinde çoğalır, yani bulaş biyolojiktir.
 
-Tabanid dışında, sunumun ayrıntılı tanıttığı birkaç kan emen sinek daha vardır; bunların her biri Türkiye dışında da olsa klasik bir hastalıkla eşleşir ve sınavda çeldirici olarak sık geçer:
-- **Tsetse sinekleri (*Glossina*).** Afrika'ya özgüdür ve ==Afrika uyku hastalığının (tripanozomiyaz)== vektörüdür. İki alt tür iki ayrı klinik tabloyla eşleşir: *Trypanosoma brucei gambiense* Batı/Orta Afrika'da *kronik* formu, *T. brucei rhodesiense* Doğu Afrika'da *akut* formu yapar; başlıca türleri *G. palpalis* ve *G. morsitans*'tır. Bulaş biyolojiktir: parazit tsetsenin içinde gelişir ve ısırıkla (inokülasyonla) verilir.
-- **Triatom böcekleri (Reduviidae, "öpücük böceği"; *Rhodnius prolixus*).** Yeni Dünya'ya (Latin Amerika) özgüdür ve ==Chagas hastalığının (*Trypanosoma cruzi*)== vektörüdür. Bulaş mekanizması bite değil dışkıya dayanır (tıpkı bit–tifüs gibi): böcek kan emerken aynı anda dışkılar, dışkıdaki parazit insanın ısırık yerini ya da gözünü kaşımasıyla içeri ovalanır. Adı "öpücük böceği"dir, çünkü geceleri çoğu kez yüzden, dudak çevresinden kan emer.
-- **Kara/kör sinekler (Simuliidae).** ==Onkoserkiyazın (nehir körlüğü, *Onchocerca volvulus*)== vektörüdür; adını, larvalarının akarsularda gelişmesinden alır. Taşıdığı filarya deri altında ve gözde yerleşerek körlüğe yol açabilir.
-- **Culicoides (Ceratopogonidae) ve ahır sineği (*Stomoxys calcitrans*).** Culicoides, tatarcığa benzeyen çok küçük sineklerdir ve bazı filarya ve virüslere vektörlük eder; *Stomoxys* ise sığır ahırlarında bulunan, mekanik taşıyıcılık yapabilen bir sinektir.
+## 5.2 Keneler: yavaş beslenen, uzun yaşayan vektörler
+@GORSEL kene_anatomi.png | 0.56 | Sert kene anatomisi (dişi). A) Sırt yüzü, B) karın yüzü. Önde ağız parçaları (hipostom, kelisera ve pedipalp ile bunların oturduğu baz yapısı) ve sırtın ön kısmını örten kalkan (skutum) görülür; karın yüzünde bacak kökleri, genital açıklık (gonopor), solunum deliği (spirakül) ve anüs yer alır. Sağ kenarda *Amblyomma* ve yumuşak kene (Argasidae) fotoğrafları.
+Keneler böcek değil, araknittir: örümceklerin ve akarların akrabasıdır. Nimf ve erişkin evrede sekiz bacağı vardır; en küçük evre olan larvanın ise altı bacağı vardır (larvayı nimften ayırmanın en pratik yolu bacakları saymaktır). Yaşam döngüsü dört evrelidir: yumurta → larva → nimf → erişkin. Her evrenin bir sonrakine geçebilmesi için bir kez kan emmesi gerekir. Bu "her evrede ayrı bir kan öğünü" kuralı kenenin neden bu kadar yetkin bir vektör olduğunu anlamanın anahtarıdır: bir kene yaşamı boyunca üç farklı konaktan kan emebilir ve her öğünde bir etkeni hem alabilir hem verebilir.
 
-Bir de sunumun "Vektör mü?" diye sorduğu, sınavda tam da bu yüzden tuzak olan bir grup vardır: bazı eklembacaklılar insana *zarar verir* ama hastalık *taşımaz*. Arı, yabanarı, sarıca ve ateş karıncası gibi zar kanatlılar (Hymenoptera) sokar ve zehirleriyle (bazen ölümcül alerjiyle) zarar verir, ama bir mikrop vektörü değildir. *Lonomia achelous* adlı tırtıl (bir kelebek larvası) kıllarındaki toksinle ciddi kanama bozukluğu yapar, yine vektör değildir. Bu ayrım önemlidir çünkü vektör–etken sorularında bu canlılar "hangisi vektördür?" ya da KKKA gibi bir hastalığın vektörü olarak seçeneklere konur (ör. *Lonomia*); doğru tepki, "bunlar venomlu/zararlıdır ama vektör değildir" demektir.
+Kenenin hastalık taşımadaki başarısı beş özelliğin toplamıdır. Birincisi, beslenmesi günlerce sürer; etkenin konağa geçmesi için uzun bir fırsat penceresi açılır. İkincisi, ısırık ağrısızdır ve fark edilmez; kene rahatsız edilmeden beslenir (aşağıda mekanizmasını göreceğiz). Üçüncüsü, farklı evrelerde farklı konaklara geçer; bu, etkeni bir hayvan türünden öbürüne ve insana taşıyan köprüyü kurar. Dördüncüsü, etkeni evreden evreye ve yumurtaya geçirebilir; kene yalnızca vektör değil, aynı zamanda rezervuardır. Beşincisi, çok uzun süre aç kalıp yaşayabilir; etken konak olmadan da kenede yıllarca bekler.
 
-Grupta bir de **magot tedavisi** kavramı vardır: ==iyileşmeyen yaraların temizlenmesinde kullanılan steril sinek larvasına **magot** denir==; bu larvalar yaradaki ölü dokuyu seçerek yer, canlı dokuya dokunmaz (larval debridman). Bu bir hastalık değil, bir tedavi yöntemidir; soru "steril sinek larvası = ?" diye sorduğunda cevap magottur ("nimf", "krizalit", "kene larvası" gibi seçenekler ilgisizdir).
+### Sert ve yumuşak kene: aynı yapı, iki ayrı yaşam biçimi
+Keneler iki ailedir: **sert keneler (Ixodidae)** ve **yumuşak keneler (Argasidae)**. Sunum Türkiye'de en sık sert kenelerden *Ixodes*, *Rhipicephalus*, *Haemaphysalis* ve *Dermacentor*'u, yumuşak kenelerden *Argas* ve *Ornithodoros*'u sayar. KKKA vektörü *Hyalomma* da sert kenedir (aşağıda).
 
-@DIKKAT Vektör–etken eşlemelerinde doğru olanı seçmek | Bu tip soru beş yanlış çift ile bir doğru çift verir; doğru çifti bilmek yeter. Güvenilir doğru eşleme: ==*Xenopsylla cheopis* – *Yersinia pestis* (sıçan piresi – veba).== Sık kurulan yanlış çiftler ve neden yanlış oldukları: *Tunga penetrans*–*Rickettsia conorii* (Tunga tungiyaz yapar, R. conorii'yi kene taşır), *Culex pipiens*–*Leptospira* (leptospira idrarla bulaşır, vektör değil), *Phlebotomus papatasi*–*Rickettsia typhi* (R. typhi'yi pire taşır, tatarcık değil). Doğru olan pire–veba çiftidir.
+|= Sert ve yumuşak kene
+|% 20 40 40
+| Özellik | Sert kene (Ixodidae) | Yumuşak kene (Argasidae)
+| Sırt kalkanı (skutum) | Var; dişide yalnızca ön kısmı örter, erkekte sırtın tamamını | Yok; deri bir bütün, buruşuk ve derimsidir
+| Ağız parçaları | Önde, sırttan bakınca görünür | Karın yüzünde, sırttan görünmez
+| Beslenme | Her evrede bir kez, günlerce yapışık kalır (larva ve nimf 3-5 gün, dişi erişkin 7-10 gün) | Dakikalar-saatler süren, çoğunlukla gece yapılan, her evrede birçok öğün
+| Yumurtlama | Tek seferde binlerce yumurta, sonra ölür | Her kan öğününden sonra küçük partiler, defalarca
+| Yaşadığı yer | Açık arazi: otlak, çalılık, orman kenarı | Konağın yuvası: kemirgen ve kuş yuvası, mağara, eski köy evlerinin çatlakları, kümes
+| Aç kalma | Aylar | Yıllar (on yılı aşabilir)
+| Tıbbi örnekler | *Ixodes* (Lyme, babesiyoz), *Dermacentor*, *Rhipicephalus*, *Hyalomma* (KKKA) | *Ornithodoros* (endemik dönek ateş), *Argas* (kuş keneleri)
 
-## 5.4 Akar, uyuz, miyaz ve tahtakurusu
-Bu son grubun ortak özelliği, çoğunun bir hastalık *taşımak* yerine doğrudan *deriye yerleşerek* sorun çıkarmasıdır — yani kendileri parazittir.
+Tablodaki farklar yaşam biçiminden doğar. Sert kene açık arazide beklediği için konağı nadir bulur; bulduğu zaman bir öğünde mümkün olduğunca çok kan almalı, ardından yumurtlayıp ölmelidir. Bu yüzden uzun süre yapışık kalır ve dişinin karnı kan emerken kat kat genişler: kalkan yalnızca ön kısmı örttüğü için arkadaki derimsi bölge körük gibi açılır (şekildeki kırmızı kısım). Erkeğin kalkanı sırtın tamamını örter, karnı genişleyemez; erkek çok kan emmez, çiftleşmek için konakta kalır. Yumuşak kene ise konağın yuvasında yaşar; konak yakında olduğu için her gece kısa ve sık beslenir, bir sonraki konak gelene kadar da yıllarca aç beklemeye uyumludur.
 
-**Uyuz (*Sarcoptes scabiei*).** Mikroskobik bir akardır. Mekanizması sınavın tam da sorduğu noktadır: ==dişi akar konağın deri (epidermis) içine bir **tünel (galeri) açar**, bu tünelde ilerleyerek yumurtalarını bırakır.== "Konak derisine tünel açıp içine yerleşen / doku (deri) yerleşimi gösteren ektoparazit" sorusunun cevabı bu yüzden *Sarcoptes*'tir (uyuz akarı). Karıştırılan *Demodex* kıl folikülünde yaşar ama tünel açmaz; *Taenia* bağırsak solucanıdır, *Anopheles* ve tsetse kan emen sineklerdir, *Loa loa* doku içi bir nematoddur ama deriye yerleşen bir ektoparazit değildir, *Ixodes* kan emip ayrılan bir kenedir (deriye kalıcı yerleşmez). Uyuzun kaşıntısının mekanizması da öğreticidir (aşağıdaki kutu).
+### Kene nasıl beslenir ve neden fark edilmez?
+1. **Bekleme ve arama.** Sert kene otun ucuna tırmanır ve ön bacaklarını havaya uzatır. Ön bacaktaki Haller organı karbondioksiti, ısıyı, kokuyu ve titreşimi algılar; konak yaklaşınca kene ona geçer. *Hyalomma* gibi "avcı" keneler otta beklemez, konağı algılayınca ona doğru koşar.
+2. **Yer seçimi.** Keneler ince derili, sıcak ve kıvrımlı bölgeleri seçer: koltuk altı, kasık, diz arkası, kulak arkası, saçlı deri; çocuklarda baş ve boyun.
+3. **Delme ve demirleme.** Kenenin iki kesici ucu (kelisera) deriyi keser; hipostom denen, geriye dönük dişlerle donanmış boru yaraya saplanır. Dişler kenenin geri çekilmesini zorlaştırır; bazı türler ayrıca çimento benzeri bir madde salgılar.
+4. **Tükürükle gizlenme.** Kenenin tükürüğü ağrıyı kesen, kan pıhtılaşmasını önleyen ve iltihabı ile bağışıklık yanıtını baskılayan maddeler içerir. Bu yüzden ısırık ağrımaz, kaşınmaz, kızarmaz; kene saatlerce, günlerce rahatsız edilmeden beslenir. Etken de konağa çoğunlukla tükürükle geçer.
+5. **Yavaş ve hızlı beslenme.** İlk bir-üç gün kene çok az kan alır ve yeni derisini yapar; son 12-24 saatte hızla şişer ve ağırlığını kat kat artırır. Şişmiş bir kene beslenmesinin sonuna gelmiş kenedir; doyunca kendiliğinden düşer.
 
-**Miyaz ve Dermatobia.** Miyaz, sinek larvalarının canlı dokuya yerleşmesidir. ==**Zorunlu miyazda** larva yaşamını sürdürmek için **canlı** dokuya muhtaçtır; klasik etkeni *Dermatobia hominis* (insan nokra sineği)== dir. "Zorunlu miyaz etkeni hangisidir?" sorusunun cevabı budur (seçeneklerdeki *Chlamydotis* bir kuş, *Glossina* tsetse, *Bulinus* şistozoma ara konağı salyangoz, *Blatta* hamam böceğidir — hiçbiri miyaz etkeni değildir). Dikkat: zorunlu miyaz (canlı doku, hastalık) ile magot tedavisi (steril larva, ölü doku, tedavi) birbirinin karşıtıdır; aynı larva ailesinden gelseler de biri hastalık, diğeri tedavidir.
+Etkenin kenedeki yolculuğu bu zamanlamaya bağlıdır. Etken beslenmeden önce kenenin midesinde bekler; beslenme başlayınca tükürük bezine geçer ya da orada zaten hazırdır. Spiroketler (Lyme etkeni *Borrelia*) için bu yolculuk zaman alır: bulaş genellikle kenenin 36-48 saati aşkın yapışık kalmasından sonra olur. Bu yüzden Lyme bölgelerinde keneyi ilk günlerde fark edip çıkarmak bulaşı önler (Bölüm 8.1). Etken tükürük bezinde zaten hazırsa (bazı virüslerde) bulaş çok daha kısa sürede olabilir. Bu yüzden "kene şu kadar saat yapışık kalmadıysa güvenlidir" sınırı etkene göre değişir; kısa süre yapışık kalmış olmak, tükürük bezinde etken taşıyan bir kene için güvence değildir.
 
-**Tahtakurusu (*Cimex lectularius*).** Geceleri kan emen, yassı, kanatsız bir böcektir; ısırığı kaşıntı ve tahriş yapar ama ==bilinen bir hastalık taşımaz==. Sınavda "hastalık taşımayan ektoparazit" ya da gece kan emen böcek ayrımında geçer.
+### Etken kenede nasıl yaşar: evreden evreye, kuşaktan kuşağa
+Kene her evrede başka bir konaktan kan emdiği için etken, kene evre değiştirirken kaybolmamalıdır. Bunu iki mekanizma sağlar:
 
-@BIL Uyuz neden geceleri ve "temastan haftalar sonra" kaşındırır? | İki ayrı zamanlama, tek mekanizmaya bağlanır. Dişi *Sarcoptes* gece deri tünelinde daha hareketlidir ve vücut yatakta ısınınca aktivitesi artar — bu yüzden kaşıntı geceleri şiddetlenir. Asıl kaşıntının nedeni ise akarın kendisi değil, akara ve dışkısına karşı bağışıklık sisteminin geliştirdiği ==gecikmiş tipte aşırı duyarlılık (alerjik) tepkisidir==. Bu tepkinin kurulması haftalar alır; bu yüzden ilk kez uyuz kapan birinde kaşıntı temastan ancak 3-6 hafta sonra başlar, ama daha önce karşılaşmış birinde (bağışıklık hazır olduğundan) gün içinde başlar.
+- **Transstadial geçiş:** Etken kenenin deri değiştirmesinden sağ çıkar; larvada alınan etken nimfte ve erişkinde de bulunur. Böylece larva kemirgenden aldığı etkeni, nimf evresinde insana verebilir.
+- **Transovaryal geçiş:** Enfekte dişi etkeni yumurtalarına geçirir; yavru larva, hiç kan emmeden enfekte doğar. Böylece konak yokken bile etken kuşaklar boyunca kenede kalır; kene yalnızca vektör değil, aynı zamanda rezervuar gibi davranır. Transovaryal geçiş etkene göre değişir: KKKA virüsü ve bazı riketsiyalar bu yolla kenede sürerken, Lyme etkeni *Borrelia burgdorferi*'de bu yol çok seyrektir; larvalar etkenle doğmaz, onu ilk beslenmelerinde kemirgenden alır. Bu yüzden Lyme'ın insana geçişinde nimf evresi öne çıkar.
 
-|= Vektör artropod → taşıdığı başlıca etken (özet)
-|% 23 38 39
-| Vektör | Etken / hastalık | Bulaşın mantığı
-| Sivrisinek (*Anopheles*) | Sıtma (*Plasmodium*) | Biyolojik; hem vektör hem arakonak
-| Sivrisinek (*Aedes* / *Culex*) | Dang, Zika, sarı humma / Batı Nil, filaryaz | Arbovirüs ve filarya; cinse göre değişir
-| Tatarcık (*Phlebotomus*) | Layşmanyaz (*Leishmania*) | Biyolojik; parazit bağırsağında olgunlaşır
-| Kene (*Hyalomma marginatum*) | KKKA virüsü | TR'de primer vektör; transovaryal taşır
-| Pire (*Xenopsylla cheopis*) | Veba (*Yersinia pestis*) | Ön mide tıkanır → ısrarlı ısırık, kusma
-| Bit (*Pediculus corporis*) | Epidemik tifüs (*R. prowazekii*) | Dışkı + kaşıma ile; ısırıkla değil
-| Tabanid (at sineği) | Tularemi, *Loa loa*, şarbon | Mekanik; *A. marginale* yalnız sığırda
-| Uyuz akarı (*Sarcoptes*) | Skabiyez (deri tüneli) | Deriye yerleşir; kendisi parazit
-| Sinek larvası (*Dermatobia*) | Zorunlu miyaz | Canlı dokuya muhtaç; magot ise tedavi
+Bir üçüncü yol da aynı konak üzerinde birbirine yakın beslenen kenelerin etkeni konak dolaşımına girmeden birbirine geçirmesidir (eşbeslenme, *co-feeding*); özellikle kene ensefaliti virüsü için tanımlanmıştır.
+
+Konak sayısı, etkenin hangi hayvan türleri arasında dolaşacağını belirler:
+
+|= Kenenin konak sayısı ve bulaşa etkisi
+|% 22 36 42
+| Döngü | Nasıl işler | Bulaşa etkisi
+| Üç konaklı (çoğu sert kene: *Ixodes*, *Dermacentor*, *Rhipicephalus sanguineus*) | Larva, nimf ve erişkin ayrı birer konakta beslenir; her öğünden sonra yere düşüp deri değiştirir | Etken bir hayvan türünden ötekine ve insana köprü kurar: larva kemirgenden alır, nimf ya da erişkin insana verir (transstadial geçiş şarttır)
+| İki konaklı (*Hyalomma marginatum*) | Larva ve nimf aynı konakta beslenip deri değiştirir; erişkin ikinci bir konağa geçer | Küçük memeli ve kuşlardan büyükbaş hayvana ve insana köprü
+| Tek konaklı (*Rhipicephalus (Boophilus) annulatus*) | Üç evre de aynı konakta geçer | Etken yeni konağa yalnızca transovaryal yolla ulaşır (sığırda babesiyoz)
+| Yumuşak kene | Birden çok nimf evresi ve çok sayıda öğün | Konak yuvasında yıllarca beklediği için kalıcı rezervuardır
+
+### Kene ısırığının doğrudan sonuçları
+@KLINIK Kene ısırığından sonra enfeksiyon dışı iki tablo | **Kene felci:** Bazı türlerin (Kuzey Amerika'da *Dermacentor*, Avustralya'da *Ixodes holocyclus*) beslenen dişisi tükürüğüyle sinir-kas kavşağında asetilkolin salınımını engelleyen bir nörotoksin verir. Yapışmadan 4-7 gün sonra ayaklardan başlayıp yukarı çıkan yumuşak (flask) felç gelişir; ateş yoktur, duyu korunmuştur, beyin-omurilik sıvısı normaldir. Kene bulunup çıkarılınca düzelme çoğu olguda saatler-günler içinde başlar. Guillain-Barré sendromuyla karışır; ayırıcı ipucu kenenin bulunmasıdır ;; **Alfa-gal sendromu:** Bazı kene türlerinin ısırığı (ABD'de *Amblyomma americanum*, Avrupa'da *Ixodes ricinus*) memeli etinde bulunan galaktoz-α-1,3-galaktoz şekerine karşı IgE oluşturur. Kişi kırmızı et yedikten saatler sonra ürtiker ya da anafilaksi geliştirir; gecikmeli başladığı için et ile ilişkisi kolay atlanır ;; Çıkarılan kene (mümkünse) kapalı bir kapta saklanır, ısırık yeri birkaç hafta izlenir: yayılan halka biçiminde kızarıklık (eritema migrans), ateş, halsizlik, döküntü ve eklem-kas ağrısı hekime başvuru nedenidir
+
+### Keneyi doğru çıkarmak
+Çıkarma yöntemi kenenin biyolojisinden türetilir: amaç, kenenin mide ve tükürük içeriğini yaraya geri basmadan ve ağız parçalarını yarada bırakmadan çıkarmaktır.
+1. İnce uçlu bir pensle kenenin ağız parçalarının hemen üstünden, deriye mümkün olduğunca yakın bir yerden tutun (karnından değil).
+2. Eşit bir güçle, düz ve yavaşça yukarı çekin; bükmeyin, sallamayın.
+3. Yarayı ve elleri su ve sabunla ya da antiseptikle temizleyin.
+
+Yapılmayacak şeylerin her birinin bir nedeni vardır. Kenenin karnını sıkmak ya da ezmek, içindeki etken yüklü sıvıyı yaraya geri basar. Kenenin üstüne alkol, kolonya, benzin, gaz yağı, yağ, vazelin ya da oje sürmek veya onu ateşle yakmak kenenin boğulurken kusmasına ve tükürmesine yol açar; kene solunum deliklerini kapatarak saatlerce yapışık kalabilir ve bu sürede etkeni yaraya geçirebilir. Gövdeyi sağa sola bükmek ise ağız parçalarının kopup yarada kalmasına ve iltihaba yol açar.
+
+### Kenelerden korunma
+- Uzun kollu, açık renkli giysi giymek: açık renk, üzerindeki keneyi görmeyi kolaylaştırır. Pantolon paçasını çorabın içine sokmak kenenin bacaktan yukarı tırmanmasını zorlaştırır.
+- Giysiye permetrin, açık deriye DEET ya da ikaridin sürmek.
+- Doğadan dönünce bütün vücudu taramak (koltuk altı, kasık, diz arkası, kulak arkası, saçlı deri), çocukları ve evcil hayvanları kontrol etmek, kısa sürede duş almak.
+- Çevrede otları kısa tutmak ve yaprak yığınlarını temizlemek; hayvanlarda keneye karşı ilaç kullanmak (kene insana çoğunlukla hayvanla gelir).
+
+### Kenelerin taşıdığı etkenler ve sunumdaki liste
+Sunum kene vektörlüğünü kene türüne göre ikiye ayırır. Sert kenelerde (*Ixodes*, *Dermacentor*, *Hyalomma*) protozoonlar (babesiyoz, theileriyoz, tripanozomiyaz), bakteriler (tularemi), spiroketler (Borreliyoz), riketsiyozlar (*R. rickettsii*, *C. burnetii*, *Anaplasma*), virüsler ve filaryalar sayılır. Yumuşak kenelerde (*Ornithodoros*, *Argas*) ise *R. conorii*, *R. prowazekii*, *C. burnetii*, *R. rickettsii*, *Salmonella*, *Brucella*, *Listeria*, tularemi ve *Pasteurella* sayılır. Bu listeleri doğru okumak için iki açıklama gerekir. Birincisi, protozoon grubunda insan hastalığı açısından yalnızca babesiyoz önemlidir (Bölüm 10.10); theileriyoz ve kenelerle taşınan tripanozomlar ağırlıkla hayvan hastalıklarıdır. İkincisi, listelerin tamamı doğal bulaşta eşit önemde değildir: yumuşak kenenin tıbbi olarak tanınmış hastalığı endemik dönek ateştir. Mağara, eski kırsal ev ya da kümes gibi yuvalarda konaklayan kişi, yumuşak kene tarafından geceleyin fark etmeden ısırılır ve *Borrelia* türlerinin yol açtığı endemik dönek ateşe yakalanır (Bölüm 8.1); sunumdaki liste bu etkeni saymaz.
+
+Sunumdaki sert kene tablosu tür düzeyinde ve coğrafya ile birlikte verilir:
+
+|= Sert kene türleri, taşıdıkları hastalıklar ve coğrafyaları (sunumdaki tablo)
+|% 24 46 30
+| Tür | Taşıdığı hastalıklar | Coğrafya
+| *Amblyomma americanum* | İnsan monositik ehrlichiyozu (HME), güneydoğu kene ilişkili döküntü hastalığı (STARI), tularemi | ABD'nin güneydoğusu ve güney-orta bölgesi
+| *Amblyomma cajennense* | Kayalık Dağlar benekli ateşi (RMSF) | Teksas'ın ucu, Meksika, Orta Amerika
+| *Amblyomma hebraeum* | Boutonneuse ateşi (güncel adlandırmayla Afrika kene ısırığı ateşi, *R. africae*) | Afrika'nın güney yarısı
+| *Dermacentor andersoni* | RMSF, Colorado kene ateşi, tularemi, kene felci | ABD'nin batısı (Kayalık Dağlar)
+| *Dermacentor marginatus* | Omsk hemorajik ateşi, Sibirya kene tifüsü, kene kaynaklı ensefalit (TBE) | Avrupa, Asya'nın batı yarısı
+| *Dermacentor nuttalli* | Sibirya kene tifüsü, tularemi | Kuzey Asya
+| *Dermacentor occidentalis* | Tularemi, RMSF, Colorado kene ateşi, kene felci | ABD'nin Pasifik kıyısı, Meksika
+| *Dermacentor silvarum* | TBE, Sibirya kene tifüsü | Doğu Avrupa, Kuzey Asya
+| *Dermacentor variabilis* | RMSF, tularemi, kene felci, insan granülositik ehrlichiyozu (HGE) | ABD (Kayalık Dağlar eyaletleri hariç), Meksika
+| *Haemaphysalis concinna* | Sibirya kene tifüsü, TBE | Avrupa, ılıman Asya
+| *Haemaphysalis leachi* | Boutonneuse ateşi | Afrika, Güneydoğu Asya, Endonezya
+| *Haemaphysalis spinigera* | Kyasanur orman hastalığı virüsü | Hindistan'ın güney yarısı, Endonezya
+| *Hyalomma anatolicum* | KKKA | Kuzey Afrika, Güney Avrupa, Güney Asya
+| *Hyalomma asiaticum* | Sibirya kene tifüsü, benekli ateş grubu | Güney ve Orta Asya
+| *Hyalomma marginatum* | KKKA | Afrika, Güney Avrupa, Güney Asya
+| *Ixodes holocyclus* | Kene felci, benekli ateş grubu | Avustralya
+| *Ixodes pacificus* | Lyme, HGE | ABD ve Kanada'nın batısı
+| *Ixodes persulcatus* (tayga kenesi) | Lyme, Rus ilkbahar-yaz ensefaliti (RSSE) | Kuzey Avrupa ve Asya
+| *Ixodes ricinus* | Lyme, TBE, babesiyoz, tularemi, HGE | Kuzey Afrika, Avrupa, Asya
+| *Ixodes scapularis* | Lyme, HGE, babesiyoz | ABD'nin doğu üçte biri
+| *Rhipicephalus sanguineus* | Benekli ateş grubu, Q ateşi | Dünya geneli
+
+Bu listeden Türkiye'de görülen başlıca türler *I. ricinus*, *D. marginatus*, *H. marginatum*, *H. anatolicum* ve *Rh. sanguineus*'tur; diğerleri coğrafya sütunundaki kıtalara özgüdür. Lyme (8.1), kene kaynaklı ensefalit ve diğer kene virüsleri (9.6), tularemi (7.5), benekli ateş grubu riketsiyozları (7.1), Q ateşi (7.2), anaplazmoz (7.3) ve babesiyoz (10.10) kendi bölümlerinde ele alınır. Tablodaki "benekli ateş grubu", kene kaynaklı döküntülü riketsiyozların (*R. rickettsii*, *R. conorii* gibi) ortak adıdır.
+
+### *Hyalomma marginatum* ve KKKA
+Türkiye'nin kene kaynaklı en önemli hastalığı Kırım-Kongo kanamalı ateşidir (KKKA; Bölüm 9.1) ve ==ülkemizdeki primer vektörü *Hyalomma marginatum*'dur==, bir sert kene. Kenenin biyolojisi hastalığın görüldüğü yeri ve mevsimi açıklar. *Hyalomma* iri, bacaklarında açık ve koyu halkalar bulunan bir kenedir. *H. marginatum* iki konaklıdır: larva ve nimf aynı konakta, çoğunlukla küçük memelilerde (tavşan, kirpi) ve yerde beslenen kuşlarda beslenir; erişkin ise ikinci bir konağa, büyükbaş ve küçükbaş hayvanlara geçer. Erişkin, avcı kene olarak konağa doğru koşar ve en çok ilkbahar sonu ile yaz başında beslenir; KKKA olgularının mayıs-temmuzda zirve yapması bununla uyumludur. Etken kenede transstadial ve transovaryal olarak sürer; yani kene aynı zamanda rezervuardır. Küçük konaklar ve hayvanlar belirti vermeden kısa süreli viremi geçirir; kene beslenirken etkeni alır. Yerde beslenen göçmen kuşlar nimfleri yüzlerce kilometre uzağa taşıyabilir; *Hyalomma*'nın Güney Avrupa'da görülmeye başlamasının bir nedeni budur. İnsana geçiş yolları (kene ısırığı, ezilen kene, enfekte hayvanın kan ve dokusuyla temas, hastane içi bulaş) Bölüm 9.1'dedir.
+
+KKKA ile sık karıştırılan üç canlının neden vektör olmadığı da bellidir. ==*Ornithodoros* ve *Argas* yumuşak kenelerdir ve KKKA vektörü değildir==; *Ornithodoros* endemik dönek ateş etkeni *Borrelia*'yı, *Argas* ağırlıkla kuşların keneleridir. *Lonomia achelous*, kıllarındaki toksinle tüketim koagülopatisi yapan bir tırtıldır; zehirlidir, ama etken taşımaz (5.3). *Peromyscus maniculatus* ise Sin Nombre hantavirüsünün kemirgen rezervuarıdır; kemirgen virüsü idrarı, dışkısı ve tükürüğüyle yayar, bir vektör değildir (Bölüm 9.2).
+
+## 5.3 Pireler, triatomlar, tsetse ve diğer kan emen sinekler
+Bu başlık, farklı böceklerin vektör olarak taşıdığı yükü onların biyolojisinden türetir. Bitler hem vektör hem de kendi başına hastalık yapan ektoparazit oldukları için 5.5'te tek panelde, uyuz ve miyaz gibi deriye yerleşenler 5.4 ile 5.6'da anlatılır.
+
+### Pireler (Siphonaptera)
+@GORSEL pire_dongu.png | 0.6 | Pire yaşam döngüsü (CDC): dişi yumurtaları ortama bırakır (1), larvalar pupa olur, erişkin pupadan çıkıp (4) kedi, köpek, kemirgen ve insanı ısırır (5). Alt sıra, soldan sağa *Ctenocephalides felis*, *C. canis*, *Pulex irritans* ve *Xenopsylla cheopis*.
+Pireler kanatsız, yandan basık gövdeli ve arka bacakları güçlü böceklerdir; 2000'den fazla türü vardır. Yandan basık gövde kıllar ve tüyler arasında kayarak ilerlemeye, güçlü arka bacaklar sıçramaya uyumludur. Hem erkek hem dişi kan emer. Sunum Türkiye'de en sık dört türü sayar: *Pulex irritans* (insan piresi), *Xenopsylla cheopis* (doğu sıçan piresi), *Ctenocephalides felis* (kedi piresi) ve *C. canis* (köpek piresi).
+
+**Yaşam döngüsü ve "buzdağının görünmeyen kısmı".** Pire tam başkalaşım geçirir. Dişi yumurtaları konağın üstüne değil, çevreye bırakır; yumurtalar yatağın, halının, hayvan yatağının çatlaklarına düşer. Yumurtadan çıkan **larva** solucan benzeri, gözsüz, bacaksızdır ve kan emmez; karanlık, nemli yerde organik artıkla ve erişkin pirelerin dışkısındaki kurumuş kanla beslenir. Larva kendini bir **kokon** içine sarıp pupa olur. Kokonun içindeki olgun pire hemen çıkmaz: ısı, titreşim ve karbondioksit gibi bir konağın yaklaştığını haber veren uyarıları bekler. Bu bekleme haftalarca, aylarca sürebilir. Bu yüzden uzun süre boş kalmış bir eve ilk girenleri bir anda pire basar: kokonlar, konağın gelişini hissedince toplu halde açılır. Sonuçta pire sorununda konağın üstündeki erişkinler buzdağının ucudur; popülasyonun büyük bölümü (yaklaşık %95'i) çevrede yumurta, larva ve pupa halindedir. Hayvanı ilaçlamak tek başına yetmez, çevre de temizlenmelidir.
+
+Sunum pirelerin sayısının mevsime ve iklime göre değiştiğini söyler: yaz ve sonbaharda artar, yağmurlu yazlarda daha çok ürer, ama suda gelişemez (larva ve pupa ıslak değil, nemli ortam ister). Sunuma göre pireler konakların inlerinde yuvalanır ve konak seçiciliği düşüktür. Bu iki ayrıntı veba için önemlidir: kemirgen yuvasındaki pire, ölen kemirgenden ayrılınca yeni bir konak arar ve bu konak insan da olabilir; bu yüzden vebada insan olgularından önce kemirgen ölümleri görülür.
+
+**Hangi pire ne taşır?** Sunumdaki tür–etken listesi aşağıdadır:
+
+|= Pire türleri ve taşıdıkları etkenler
+|% 26 74
+| Tür | Taşıdığı etkenler
+| *Pulex irritans* (insan piresi) | *Yersinia pestis* (veba); *Rickettsia typhi* (=*R. mooseri*, endemik ya da fare tifüsü); cüce şerit *Hymenolepis nana* ve *H. diminuta*; köpek şeridi *Dipylidium caninum*
+| *Xenopsylla cheopis* (doğu sıçan piresi) | *Yersinia pestis* (veba)
+| *Ctenocephalides canis* (köpek piresi) | *Dipylidium caninum*; *H. nana* ve *H. diminuta*; sunum ayrıca *Dirofilaria immitis*'i (köpek kalp kurdu) yazar, ancak standart kaynaklarda bu filaryayı sivrisinekler taşır (Notlar)
+| *Ctenocephalides felis* (kedi piresi) | *Dipylidium caninum*; *Rickettsia felis* (pire kaynaklı benekli ateş); kediler arasında *Bartonella henselae* (kedi tırmığı hastalığı etkeni)
+| *Nosopsyllus fasciatus* | *H. nana* ve *H. diminuta*; tularemi; *Yersinia pestis*
+| *Tunga penetrans* (kum piresi) | Etken taşımaz; dişisi deriye gömülerek tungiyaz yapar (5.7)
+
+Etkenler pirede iki ayrı mantıkla bulunur. Bakteri ve riketsiyalar pirenin içinde çoğalır ya da pirenin dışkısıyla atılır, ısırık yeri bulaşın kapısı olur: *Y. pestis* pirenin ön midesinde tıkaç yapar, tıkalı pire kanı mideye indiremeyip aç kalır, tekrar tekrar ısırır ve bakterileri yaraya kusar (Bölüm 8.3); *R. typhi* ise pirenin dışkısıyla atılır ve ısırık yerinin kaşınmasıyla deriye girer (Bölüm 7.1). Şeritlerde pire bir ara konaktır: pire larvası şerit yumurtasını yer, şerit larvası pirenin içinde gelişir, konak (çocuk ya da köpek) pireyi yutarak enfekte olur (Bölüm 12.2).
+
+### Triatom böcekleri (Reduviidae, Triatominae)
+Triatomlar ("öpücük böceği"; *Triatoma*, *Rhodnius*, *Panstrongylus*) Latin Amerika'ya özgü, çamur ve samanla yapılmış evlerin çatlaklarında yaşayan iri böceklerdir. Reduviidae ailesinin çoğu üyesi başka böcekleri avlayan yırtıcıdır (sunumdaki *Pselliopus* ilanı bu gruptandır); kan emen yalnızca Triatominae alt ailesidir. Eksik başkalaşım geçirirler: yumurtadan çıkan nimfin beş evresi ve erişkin, hepsi kan emer. Geceleri uyuyan insanın açıktaki derisini, sık sık yüzünü ısırırlar; bu yüzden "öpücük böceği" denir. Kan emerken ya da hemen ardından dışkılarlar ve Chagas etkeni (*Trypanosoma cruzi*) dışkıdadır; ısırık yerinin kaşınmasıyla ya da gözün ovulmasıyla deri ve mukozadan içeri girer. Bulaş ısırıkla değil, dışkıyla olur (Bölüm 11.9).
+
+### Tsetse sinekleri (*Glossina*)
+Tsetse yalnızca Sahra-altı Afrika'da yaşar; erkek de dişi de kan emer ve gündüz ısırır. Dinlenirken kanatlarını makas gibi karın üstünde üst üste kapatır. İlginç bir üreme özelliği vardır: dişi yumurta bırakmaz, her seferinde tek bir olgun larva doğurur ve bu larva hemen toprakta pupa olur. Yaşamı boyunca ancak on kadar yavru yaptığı için popülasyon yavaş artar; bu zayıflık tuzak ve kısır erkek salımı gibi yöntemleri etkili kılar. İki başlıca tür öbeği iki ayrı hastalık biçimiyle eşleşir: nehir ve orman kenarlarında yaşayan *G. palpalis* öbeği Batı ve Orta Afrika'daki kronik uyku hastalığını (*T. brucei gambiense*), savan türü *G. morsitans* öbeği Doğu ve Güney Afrika'daki akut formu (*T. b. rhodesiense*) bulaştırır. Parazit tsetsenin tükürük bezinde olgunlaşır ve ısırıkla verilir (Bölüm 11.11).
+
+### Tabanidler (at sinekleri)
+Tabanidler (Tabanidae) iri, güçlü uçan, gündüz ve güneşli havada ısıran sineklerdir; larvaları sulak ve nemli toprakta yaşar. Sunuma göre dünyada 4154, Türkiye'de yaklaşık 90 türü vardır; insanı en çok *Chrysops* ve *Haematopota* sokar, ülkemizdeki en "kana susamış" tür *Chrysops punctifer*'dir ve güneş ışığında sokar. Ağız parçaları iri ve keskindir: dişi deriyi keser ve sızan kanı emer. Isırık ağrılı olduğu için konak sineği savuşturur; sinek öğününü yarıda bırakır ve çoğu zaman hemen yakındaki başka bir konakta sürdürür. Yarım kalan öğünün ağız parçalarında bıraktığı kan, etkenin bir konaktan ötekine mekanik olarak taşınmasını sağlar. Etken sinekte çoğalmaz ve yalnızca kısa süre canlı kalır, bu yüzden iki konak arasındaki zaman ve mesafe kısa olmalıdır; bu mekanizma sürü hayvanları arasında özellikle verimlidir.
+
+Sunum tabanidlerin vektörlüğünü dört etkenle verir: tularemi (sunum eski adıyla *Pasteurella tularensis* yazar; bugünkü adı *Francisella tularensis*), *Loa loa*, şarbon (*Bacillus anthracis*) ve *Anaplasma marginale*. Bunlar aynı biçimde taşınmaz: tularemi ve şarbon mekanik olarak, *Loa loa* ise biyolojik olarak taşınır; *Chrysops* türleri *Loa loa* mikrofilaryalarının geliştiği geliştirici vektördür (Bölüm 12.1). ==Tabanidlerin insana taşıyabildiği etkenler arasında tularemi, şarbon ve *Loa loa* vardır==; *A. marginale* ise bunlardan farklıdır. Tabanidler *A. marginale*'yi gerçekten taşır, ama ==*A. marginale* bir sığır patojenidir ve insanda hastalık yapmaz==; sığırlar arasında mekanik olarak yayılır ve sığırda anaplazmoza (kansızlık, sarılık, ateş) yol açar. Dolayısıyla tabanidlerin insan hastalığı açısından vektör sayılamayacağı tek etken *A. marginale*'dir; bunun nedeni tabanidin onu taşıyamaması değil, onun insanda hastalık yapmamasıdır.
+
+### Siyah sinekler, *Culicoides*, ahır sineği ve ev sineği
+Sunum bu grubu "diğer sinekler" başlığıyla toplar. Her birinin vektörlüğü kendine özgü bir biyolojiye dayanır:
+
+|= Diğer kan emen (ve emmeyen) sinekler
+|% 18 24 25 33
+| Sinek | Biyoloji | Taşıdığı | Bulaş ve ayrıntı
+| Siyah sinek (Simuliidae; sunumda "karasinek, körsinek") | Küçük, kambur gövdeli; larvası hızlı akan, oksijence zengin akarsulardaki kaya ve bitkilere tutunur; dişi gündüz açık havada ısırır | *Onchocerca volvulus* (onkoserkiyaz, "nehir körlüğü") | Geliştirici vektör: mikrofilaryalar derideki doku sıvısıyla alınır, sineğin uçuş kaslarında gelişir (Bölüm 12.1). Hastalık nehir kıyısında görüldüğü için bu adı alır; Afrika'da, Latin Amerika'nın Brezilya-Venezuela bölgesinde ve Yemen'de bulunur
+| *Culicoides* (Ceratopogonidae, "ısıran tatarcık") | 1-3 mm; nemli toprak, çamur ve hayvan gübresinde ürer | *Mansonella* filaryaları (kan filaryaları); Oropouche virüsü (Latin Amerika); hayvanlarda mavi dil hastalığı | Biyolojik; Bölüm 12.1 ve 9.6
+| Ahır sineği (*Stomoxys calcitrans*) | Erkek de dişi de kan emer; çürüyen saman ve gübrede ürer; ısırığı ağrılıdır | İnsan hastalığı için önemi düşük; hayvanlarda mekanik taşıyıcı | Mekanik
+| Ev sineği (*Musca domestica*) | Kan emmez; çöp ve gübrede ürer; süngerimsi ağız parçası | Tifo, dizanteri, kolera, trahom gibi dışkı-ağız yoluyla bulaşanlar | Mekanik: ayakları ve gövde tüyleriyle taşır, kusarak ve dışkılayarak bırakır
+
+Türkçede "karasinek" sözcüğü iki ayrı canlı için kullanılır: sunum Simuliidae için kullanır, bazı kaynaklar ise ev sineğine (*Musca*) "karasinek" der. Bu kitapta Simuliidae "siyah sinek", *Musca* "ev sineği" olarak yazılır. Miyaza yol açan sinekler (*Dermatobia*, *Cordylobia*, *Lucilia* ve diğerleri) kan emen sinekler değil, larvaları dokuya yerleşen sineklerdir; 5.6'da anlatılırlar.
+
+### Vektör mü, zehirli hayvan mı?
+Sunum "Vektör mü?" diye sorduğu bir grup canlıyı ayrıca gösterir: bazı eklembacaklılar insana zarar verir ama bir mikrop taşımaz. Zar kanatlılar (Hymenoptera; arı, yabanarı, eşek arısı, bombus arısı, ateş karıncası) sokar ve zehirleriyle yerel şişlik, bazen yaşamı tehdit eden alerji (anafilaksi) yapar; ağız parçalarında ya da vücutlarında bir mikrobun gelişmesi, bir konaktan ötekine aktarılması söz konusu değildir. *Lonomia achelous* bir kelebek tırtılıdır (Güney Amerika); kıllarındaki toksin pıhtılaşma faktörlerini (faktör X ve protrombini) aktive ederek tüketim koagülopatisine ve kanamaya yol açar. İkisi de zehirli hayvandır; vektör değildir. Vektörlük, etkenin böcekle taşınmasıdır; zehir ise böceğin kendi ürettiği bir maddedir.
+
+## 5.4 Uyuz (skabiyez): derinin içine tünel açan akar
+Uyuz, bu bölümdeki ilk "kendi başına hastalık" panelidir. Burada böcek bir etkeni taşıyan bir araç değildir; parazitin kendisi hastalığın etkenidir.
+
+### Tanım ve önem
+Uyuz, insan uyuz akarı *Sarcoptes scabiei var. hominis*'in derinin en dış tabakasına yerleşmesiyle oluşan, şiddetli ve özellikle geceleri artan kaşıntıyla seyreden bulaşıcı bir deri hastalığıdır. Dünyada her an yaklaşık 200 milyon kişide bulunduğu tahmin edilir; DSÖ 2017'de uyuzu ihmal edilmiş tropikal hastalıklar listesine almıştır. Önemi yalnızca kaşıntıda değil, kaşımanın açtığı yaralardan giren bakterilerdedir: stafilokok ve streptokok impetigosu ve tropikal bölgelerde ardından gelen poststreptokokal glomerülonefrit.
+
+### Etken ve yaşam döngüsü
+*Sarcoptes scabiei* mikroskobik bir akardır: dişi 0,3-0,45 mm, erkek daha küçüktür; gövdesi yuvarlak-ovaldir ve erişkinde sekiz kısa bacağı vardır. Çıplak gözle güçlükle seçilir. Hayvan uyuzunu yapan varyeteler (köpek, kedi, at, koyun) insana geçince üreyemez; insan uyuzunun etkeni *var. hominis*'tir.
+
+Yaşam döngüsünün adımları şöyledir:
+1. Çiftleşme deri yüzeyinde olur; erkek kısa süre sonra ölür.
+2. Döllenmiş dişi deri yüzeyinde uygun bir yer bulur ve ==derinin en dış tabakasında (stratum corneum) bir tünel (galeri) açar==. Tüneli açarken ilerleyip günde 2-3 yumurta bırakır; ömrü 4-6 haftadır.
+3. Yumurtalar 3-4 günde açılır; çıkan altı bacaklı larva yüzeye çıkar, nimf evrelerinden geçerek erişkin olur. Yumurtadan erişkine yaklaşık 10-14 gün sürer ve yumurtaların yalnızca küçük bir bölümü (yaklaşık onda biri) erişkin olur.
+
+Bu aritmetiğin sonucu şudur: bağışıklığı normal bir kişide bir enfestasyondaki toplam erişkin dişi sayısı ancak on-on beş kadardır. Bu az sayıdaki akar şiddetli kaşıntıya yol açar, çünkü kaşıntı akarın sayısından çok vücudun ona verdiği yanıttan gelir (aşağıda).
+
+Akar tünel için neden en dış tabakayı seçer? Stratum corneum ölü hücrelerden oluşur; akar bu tabakada ilerler, salgıladığı enzimlerle çözdüğü deri dokusuyla beslenir ve canlı tabakalara ya da kan damarlarına girmez. Bu yüzden kan emmez ve tünel kanamaz. Uyuz akarı ektoparazit sayılır, çünkü yerleştiği yer derinin kendisidir; bir iç organ ya da kan değildir. Ama kene gibi yüzeye yapışıp ayrılan bir parazit de değildir: ==*Sarcoptes scabiei var. hominis* deriye yerleşen bir ektoparazittir==, deri içinde, epidermisin ölü hücre tabakasında kalıcı olarak yaşar. Bu özellik onu kıl folikülünde yaşayıp tünel açmayan *Demodex*'ten (5.9), kan emip ayrılan kene ve sivrisinekten ve doku nematodu olan ama dışarıda yaşamayan *Loa loa*'dan ayırır.
+
+### Epidemiyoloji ve bulaş
+Uyuz her coğrafyada ve her sosyoekonomik düzeyde görülür, ama yoksulluk, kalabalık ve kurum yaşamı bulaşı artırır: huzurevi, yurt, cezaevi, mülteci kampı, anaokulu. Çocuklar, yaşlılar ve bağışıklığı baskılı kişiler daha sık ve ağır etkilenir. Pasifik adaları, Güneydoğu Asya, Latin Amerika ve Afrika'nın bazı toplulukları yüksek yük taşır. Kötü hijyen hastalığın nedeni değildir; kalabalık yaşam bulaşı artırır.
+
+Akar uçmaz ve sıçramaz, yalnızca yürür. Bu nedenle bulaş **uzun süreli, yakın cilt teması** ister: aynı yatakta uyumak, çocuğu uzun süre kucakta tutmak, cinsel temas, ev halkı içinde. Kısa süreli temas (el sıkma) genellikle yetmez. Çamaşır, havlu ve yatak gibi cansız nesneler (fomit) klasik uyuzda ikinci planda kalır; akar konaksız 2-3 gün canlı kalabilir. Kabuklu uyuzda durum farklıdır: milyonlarca akar çevreye saçıldığı için fomitler ve oda yüzeyleri de bulaş yolu olur. Hayvan uyuzu insanda geçici kaşıntıya yol açar; akar insanda üreyemediği için lezyonlar tedavisiz kendiliğinden geçer ve asıl tedavi hayvanındır.
+
+### Patogenez: kaşıntı neden böyle seyreder?
+Uyuzun klinik tablosunu açıklayan tek bir fikir vardır: kaşıntı akardan değil, akara karşı gelişen bağışıklık yanıtından doğar. Adımlar şöyledir:
+1. Akar tüneli açarken ve yürürken salgılar, tükürük, yumurta ve dışkı topakları (skibala) bırakır.
+2. Bu maddeler epidermiste antijen olarak tanınır ve bağışıklık sistemi bunlara **gecikmiş tipte (hücresel) aşırı duyarlılık** ile yanıt verir.
+3. İlk enfestasyonda bu duyarlılığın gelişmesi haftalar alır. Bu süre boyunca akar çoğalır ama kaşıntı yoktur; bu yüzden ilk kez uyuz olan kişide belirti temastan 2-6 hafta sonra başlar.
+4. Daha önce uyuz geçirmiş kişide bağışıklık hazırdır; yeniden bulaşta kaşıntı 1-4 gün içinde başlar.
+5. Kaşıntı geceleri artar: ısınan yatakta akar daha etkindir ve derinin kaşıntı eşiği düşer; geceleri dikkati dağıtan başka uyaran da kalmaz.
+6. Duyarlılık vücuda yayıldığı için döküntü akarın bulunmadığı bölgelerde de (gövde, kalçalar) çıkar; oralarda kazıntıda akar bulunmaz.
+7. Kaşıma deri bütünlüğünü bozar; *Staphylococcus aureus* ve *Streptococcus pyogenes* girer ve impetigo oluşur.
+8. Tedaviden sonra ölü akar ve yumurta artıkları bir süre bağışıklığı uyarmayı sürdürür; bu yüzden kaşıntı tedaviden 2-4 hafta sonra bile sürebilir. Bu, tedavinin başarısız olduğu anlamına gelmez.
+
+### Klinik
+- **Klasik tablo:** yoğun, geceleri artan kaşıntı ve ev halkında benzer yakınma. Lezyonlar: kıvrımlı, ince, gri-beyaz **tünel** (3-15 mm; ucunda akarı gösteren küçük koyu nokta), papüller, veziküller, çizikler.
+- **Dağılım:** parmak araları (en tipik), el bileğinin ön yüzü, dirsek, koltuk altı ön kıvrımı, göbek çevresi, bel, kalçalar; erkekte penis ve skrotumda kaşıntılı kırmızı-kahverengi nodüller, kadında meme areolası. Yüz ve saçlı deri erişkinde çoğunlukla korunur.
+- **Bebek ve küçük çocuk:** avuç, taban, yüz ve saçlı deri de tutulur; vezikülopüstüller ve ekzemaya benzer görünüm sık.
+- **Yaşlı:** sırtta yaygın kaşıntı, ekzemaya benzer atipik görünüm.
+- **Nodüler uyuz:** ısrarcı, kaşıntılı kırmızı-kahverengi nodüller (özellikle genital bölge ve koltuk altı). Akar içermez, aşırı duyarlılık tepkisidir ve tedaviden sonra haftalar-aylar sürebilir.
+- **Kabuklu (Norveç) uyuzu:** bağışıklığı baskılı konaklarda (HIV, HTLV-1, organ nakli, steroid kullanımı), Down sendromunda, duyu kaybı olanlarda (lepra) ve çok yaşlılarda görülür. Konak akarı kontrol edemez: bir kişide milyonlarca akar bulunur. El, ayak, dirsek, saçlı deri ve tırnak altında kalın, gri, pullu kabuklar oluşur; kaşıntı az olabilir. Çok bulaştırıcıdır ve hastane ile huzurevi salgınlarına yol açar.
+- **Komplikasyonlar:** impetigo, selülit, sepsis; tropikal bölgelerde poststreptokokal glomerülonefrit.
+
+### Tanı
+Tanı klinik ve öyküsel olarak konur: geceleri artan kaşıntı, tipik dağılım ve temaslıda benzer yakınma. Doğrulamak için üç yöntem vardır:
+- **Dermoskopi:** akarın koyu renkli ön kısmı tünelin ucunda üçgen bir yapı olarak görülür ve tünel onun arkasında iz bırakır; bu görünüme "delta kanat jet işareti" denir.
+- **Kazıntı (ya da şeffaf bant) ve mikroskopi:** tünel ucundan alınan örnekte akar, yumurta ya da dışkı topakları görülür. Negatif kazıntı uyuzu dışlamaz, çünkü akar sayısı azdır.
+- **Mürekkep testi:** şüpheli tünele mürekkep sürülür, fazlası silinir; mürekkep tüneli doldurup kıvrımlı koyu bir çizgi gösterir.
+Kabuklu uyuzda kazıntıda çok sayıda akar vardır ve tanı kolaydır.
+
+### Ayırıcı tanı
+|= Uyuzla karışan kaşıntılı deri hastalıkları
+|% 24 76
+| Hastalık | Uyuzdan ayıran özellik
+| Atopik dermatit, egzema | Kişisel ya da ailesel atopi öyküsü; fleksör yüzeyler ve yüz; evde başka kaşıntılı kişi yok; parmak aralarında tünel yok
+| Bit enfestasyonu (5.5) | Baş biti: saçlı deri, ense; vücut biti: omuz, sırt, bel ve giysi teması; canlı bit ya da nit görülür
+| Pire ve tahtakurusu ısırığı | Gruplu, ısırık noktalı papüller; tahtakurusunda yatakta, açıktaki bölgelerde (5.8); tünel yok
+| Dermatitis herpetiformis | Dirsek, diz ve kalçada simetrik veziküller; çölyak hastalığı birlikteliği; biyopside IgA birikimi
+| Büllöz pemfigoid (yaşlı) | Gergin bül; kaşıntılı evre bülden önce başlayabilir; biyopsi ve immünofloresans tanı koydurur
+| Kabuklu psoriasis | Kalın gümüşi plaklar, tırnak tutulumu; kabuklu uyuzda kazıntıda akar bulunur
+
+### Tedavi
+Tedavi beş ilkeye dayanır: akarı öldüren bir ilaç (skabisit) uygulamak; ev halkını ve yakın temaslıları belirtisiz olsa da aynı anda tedavi etmek; yumurtadan çıkan yeni akarları yakalamak için ilacı 7-14 gün sonra tekrarlamak; kaşıntıyı ayrıca tedavi etmek; çevreyi temizlemek.
+
+|= Uyuz tedavisinde kullanılan ilaçlar
+|% 17 30 34 19
+| İlaç | Mekanizma | Kullanım | Özellik
+| Permetrin %5 krem | Akarın sinir hücrelerindeki voltaj kapılı sodyum kanallarını açık tutar; akar felç olur ve ölür. Memelide hızla yıkıldığı ve deriden az emildiği için seçicidir | Boyundan aşağı bütün vücuda; bebek, yaşlı ve bağışıklığı baskılı kişide yüz ve saçlı deri dahil. 8-14 saat sonra yıkanır; 1-2 hafta sonra tekrarlanır | İlk seçenek; gebelikte, emzirmede ve 2 aydan büyük bebekte kullanılabilir
+| Oral ivermektin | Parazitin sinir ve kas hücrelerindeki glutamat kapılı klor kanallarını açar; hiperpolarizasyon ve felç oluşur. Bu kanal omurgalıda yoktur, omurgalının GABA reseptörleri ise kan-beyin bariyeriyle korunur | 200 µg/kg tek doz, 7-14 gün sonra ikinci doz | Yumurtaya etkisizdir; bu yüzden ikinci doz şarttır. 15 kg altı çocukta ve gebelikte standart değildir. Kabuklu uyuzda ve toplu uygulamalarda tercih edilir
+| Benzil benzoat %10-25 | Akarın sinir sistemine toksik | Gece boyunca sürülür, birkaç gün | Yakıcıdır; çocukta seyreltilir; alternatif
+| Kükürt %5-10 (merhem) | Keratolitik; akarı öldürür | Üç gece art arda | Ucuz ve güvenli; bebek ve gebede kullanılabilir; kokulu, giysiyi kirletir
+| Krotamiton %10 | Zayıf akarisit | Günlük uygulama | Kaşıntıyı hafifletir ama etkisi sınırlıdır
+| Malatiyon %0,5 | Organofosfat; asetilkolinesterazı baskılar | Tek uygulama, tekrar | Alternatif; bazı ülkelerde kullanılır
+
+İvermektinin helmintlerdeki kullanımı Bölüm 12'de ele alınır; mekanizma aynıdır. **Kabuklu uyuzda** tedavi birleşiktir: ivermektin birden çok dozda (gün 1, 2, 8 ve gerekirse 9 ve 15) ve topikal skabisit (permetrin ya da benzil benzoat; önce günlük, sonra haftada iki kez), kabukları yumuşatmak için keratolitik (salisilik asit ya da üre) ve hasta izolasyonu (önlük, eldiven). **Kaşıntı** için sedatif antihistaminik, nemlendirici ve kısa süreli topikal steroid kullanılır; ikincil enfeksiyonda antibiyotik eklenir.
+
+Tedavi başarısızlığının çoğu nedeni ilacın değil, uygulamanın başarısızlığıdır: ev halkının tedavi edilmemesi ve yeniden bulaş, parmak araları ve tırnak altının atlanması, ikinci dozun yapılmaması, kaşıntının tedavi sonrası sürmesinin başarısızlık sanılması. Gerçek direnç (permetrin ve ivermektin) de bildirilmektedir, ama başarısızlıkların çoğunun nedeni değildir.
+
+### Korunma ve kontrol
+- Ev halkı ve yakın temaslılar (cinsel partnerler dahil) belirtisiz olsalar da aynı gün tedavi edilir.
+- Tedaviden önceki 2-3 gün içinde kullanılan çamaşır, yatak takımı ve havlular yıkanır (en az 50-60 °C) ve sıcak havayla kurutulur; yıkanamayanlar 72 saat kapalı poşette bekletilir (akar konaksız 2-3 günde ölür). Halı ve koltuklar süpürülür; oda ilaçlamasına gerek yoktur.
+- Kurum salgınlarında bütün kurum eşzamanlı tedavi edilir.
+- Endemik, yoksul topluluklarda toplu ivermektin uygulaması hastalık yükünü hızla düşürür.
+
+### Bir bakışta: uyuz
+|= Uyuz bir bakışta
+|% 22 78
+| Başlık | Özet
+| Etken | *Sarcoptes scabiei var. hominis* (akar, 0,3-0,45 mm)
+| Yerleşim | Derinin en dış tabakasında (stratum corneum) tünel; kan emmez
+| Bulaş | Uzun süreli yakın cilt teması; kabuklu uyuzda fomit ve çevre
+| Kuluçka | İlk enfestasyonda 2-6 hafta; yeniden bulaşta 1-4 gün
+| Klinik imza | Gece artan kaşıntı, parmak araları, tünel; ev halkında benzer olgular
+| Tanı | Klinik, dermoskopi (delta kanat jet işareti), kazıntı, mürekkep testi
+| İlk seçenek | Permetrin %5 krem (8-14 saat; 1-2 hafta sonra tekrar); alternatif oral ivermektin
+| Korunma | Ev halkına eşzamanlı tedavi, çamaşır 50-60 °C, kurumda toplu tedavi
+
+## 5.5 Bitler ve bit enfestasyonu (pedikülozis)
+### Tanım ve önem
+Pedikülozis, üç tür bitin insan vücuduna yerleşmesidir: baş biti (*Pediculus humanus capitis*), vücut biti (*P. h. corporis*) ve kasık biti (*Phthirus pubis*). Bitler kanatsız, sırt-karın yönünde basık, **zorunlu ve sürekli ektoparazitlerdir** (Anoplura): yaşamlarının tamamını konakta geçirir ve kan emerler. Baş biti dünyada çok yaygındır, özellikle okul çağı çocuklarında görülür; temizlik sorunu değildir ve ciddi hastalık taşımaz, ama kaşıntı ve damgalama yapar. Vücut biti yoksulluk, kalabalık, savaş ve göç koşullarında çoğalır ve üç ciddi bakteriyel hastalığın vektörüdür (epidemik tifüs, epidemik dönek ateş, siper humması). Kasık biti cinsel temasla bulaşan bir enfestasyondur.
+
+### Etken ve yaşam döngüsü
+Bitin üç çift bacağının ucunda pençe vardır ve pençe, saç ya da giysi lifine tutunmaya uyumludur; ağız parçaları deriyi delip kan emmeye göredir. Erkek de dişi de günde birkaç kez kan emer. Bit konağın dışında uzun yaşamaz: çevre koşullarına göre 2-10 gün (sunum). Vücut biti, giysi altının sıcaklığı olan 28-32 °C'de yaşar.
+
+Bit **eksik başkalaşım** geçirir: yumurta (nit) → üç nimf evresi → erişkin; pupa yoktur. Dişi yumurtalarını yapışkan bir salgıyla saç tellerine ya da giysi liflerine yapıştırır. Baş biti nitlerini saç kökünün hemen yakınına (birkaç milimetre içine), ısının uygun olduğu yere bırakır; vücut biti nitlerini giysinin dikiş yerlerine, özellikle iç çamaşırının kıvrımlarına yapıştırır (sunum). Yumurta 7-10 günde açılır, nimf 9-12 günde erişkin olur; döngü yaklaşık üç haftadır.
+
+|= Üç bit türü
+|% 17 27 28 28
+| Özellik | Baş biti | Vücut biti | Kasık biti
+| Yaşam yeri | Saçlı deri (ense, kulak arkası) | Giysi (dikişler); konağa yalnızca beslenmek için geçer | Kaba kıllar: kasık, koltuk altı, göğüs, bacak, kirpik, kaş, sakal
+| Görünüm | 2-3 mm, uzun gövdeli | 3-4 mm, en büyük tür | 1-2 mm, yengeç biçiminde
+| Bulaş | Baş-baş teması; ortak tarak, şapka ve yastık daha seyrek | Giysi ve yatak takımı, kalabalık yaşam | Cinsel temas; yatak ve giysiyle seyrek
+| Vektörlük | Epidemiyolojik olarak önemsiz | *R. prowazekii*, *B. recurrentis*, *B. quintana* | Yok
+| Kimde | Okul çağı çocukları | Evsiz, mülteci, savaş ve hapishane koşulları | Genç yetişkin, cinsel yönden aktif
+
+Vücut biti, baş bitinden çok daha önemli bir vektördür ve bunun bir nedeni biyolojik bir ayrıntıdır: bit ısıya duyarlıdır, yüksek ateşli ya da ölmüş bir konağı terk eder. Salgın ortamında ateşli hastayı bırakan bit, yanındaki sağlam kişiye geçer ve etkeni taşır. Soğuk iklimde insanlar giysilerini sık değiştirmediği ve birbirine yakın yaşadığı için vücut biti kış aylarında ve kalabalık ortamda çoğalır.
+
+### Epidemiyoloji ve bulaş
+Baş biti 3-11 yaş arası çocuklarda en sıktır ve kızlarda biraz daha sık görülür (uzun saç ve yakın temas); yılın her döneminde görülür, okullar açılınca artar. Bit uçmaz ve sıçramaz, yürür; bu nedenle bulaş başlıca doğrudan baş-baş temasıyladır. Vücut biti ve kasık biti için bulaş yolları tablodaki gibidir. Permetrine direnç birçok bölgede yaygındır: bitin voltaj kapılı sodyum kanalındaki mutasyon (*kdr*, "knockdown resistance") permetrin ve diğer piretroidlerin etkisini azaltır.
+
+### Patogenez ve klinik
+Bit tükürüğü antijeniktir; kaşıntıyı uyaran bağışıklık yanıtının ilk enfestasyonda gelişmesi birkaç hafta sürer (uyuzdaki mantığın aynısı). Bu yüzden ilk enfestasyonda belirti geç ya da hiç olmayabilir, sonraki enfestasyonlarda kaşıntı hızla başlar.
+- **Baş biti:** saçlı derinin arka kısmında, ensede ve kulak arkasında kaşıntı; çizikler; ikincil impetigo (stafilokok, streptokok); ense ve kulak arkası lenf düğümlerinde büyüme. Saç tellerine yapışmış, parlak, gri-beyaz nitler görülür.
+- **Vücut biti:** omuz, sırt, bel ve kalçada (giysi temas yerlerinde) kaşıntılı papüller ve çizikler; kronik kaşıma deriyi kalınlaştırır ve koyulaştırır ("serseri hastalığı"). Bit deride değil, giysinin dikişlerindedir.
+- **Kasık biti:** kasık kaşıntısı; bitin tükürüğünün kan pigmentlerine etkisiyle oluşan, kaşıntısız küçük mavi-gri lekeler (*maculae ceruleae*). Kirpik bitinde göz kapağı kaşıntısı ve nitler görülür; çocukta kirpik biti saptanması cinsel istismar olasılığını da akla getirmelidir.
+
+Vücut biti üç bakterinin vektörüdür ve üçünün de insana geçiş yolu ısırık değildir. *R. prowazekii* (epidemik tifüs) ve *B. quintana* (siper humması) bitin dışkısıyla bırakılır, kaşıma ile deri çiziklerinden girer; *B. recurrentis* (epidemik dönek ateş) bit ezildiğinde ortaya çıkan hemolenfle deri çiziklerinden girer. Bit bu bakterileri içinde çoğaltır. Hastalıkların ayrıntıları Bölüm 7.1, 7.4 ve 8.1'dedir; vektör–etken karşılaştırması 5.10'dadır.
+
+### Tanı
+- **Canlı bit görmek tanıdır.** En duyarlı yöntem ıslak taramadır: balsam sürülmüş ıslak saça ince dişli tarak ile baştan uca taranır; bit hareketsiz kalır ve görülür.
+- **Nit tek başına aktif enfestasyon kanıtı değildir.** Saç köküne yaklaşık 6 mm içinde bulunan, içinde embriyo olan nitler canlıdır; kökten uzaktaki (yaklaşık 1 cm'den fazla) nitler çoğunlukla boştur ve eski enfestasyondan kalır.
+- Kepek, saç spreyi artıkları ve saç silindirleri nitle karışır; bunlar parmakla kaydırılınca hareket eder, nit ise saça yapışıktır.
+- Vücut bitinde giysi dikişlerinde bit ve nit aranır (deride değil); kasık bitinde büyüteçle kıllarda bit ve nit aranır.
+
+### Tedavi
+Baş biti tedavisinin temel ilkesi, tek uygulamanın yumurtaların hepsini öldürmediği için tedavinin 7-10 gün sonra yinelenmesidir (yeni çıkan nimfleri yakalamak için).
+
+|= Baş biti tedavisinde kullanılan ilaçlar
+|% 18 31 31 20
+| İlaç | Mekanizma | Kullanım | Özellik
+| Permetrin %1 (durulama) | Sodyum kanalını açık tutar, felç | Nemli saça 10 dakika, durulanır; 7-10 gün sonra tekrar | Direnç yaygın; yumurtayı tam öldürmez
+| Dimetikon %4 losyon | Silikon yağı; soluk deliklerini kaplar ve su dengesini bozar (fiziksel etki) | Kuru saça, gece boyunca (yaklaşık 8 saat), yıkanır; 7 gün sonra tekrar | Direnç gelişmez; küçük çocuklarda ürün bilgisine göre kullanılabilir
+| Malatiyon %0,5 | Asetilkolinesterazı baskılar | 8-12 saat; 7-9 gün sonra tekrar | Yanıcıdır
+| İvermektin %0,5 losyon | Glutamat kapılı klor kanalı, felç | Kuru saça tek uygulama, 10 dakika | 6 aydan büyüklerde
+| Spinosad %0,9 | Bitin sinir sisteminde hiperaktivite | 10 dakika; gerekirse 7 gün sonra tekrar | 4 yaş ve üzeri
+| Benzil alkol %5 | Soluk deliklerini tıkar | 10 dakika; 7 gün sonra tekrar | Yumurtaya etkisiz; 6 aydan büyüklerde
+| Oral ivermektin | Glutamat kapılı klor kanalı | 200-400 µg/kg, 7-10 gün arayla iki doz | Dirençli olgularda
+| Islak tarama | Mekanik | Balsamlı ıslak saçta 3-4 günde bir, iki hafta | İlaç istenmeyen durumda
+
+Temaslılar kontrol edilir ve yalnızca bit saptananlar tedavi edilir; koruyucu tedavi önerilmez. Tedaviden sonra çocuğu okuldan uzak tutmaya gerek yoktur ("nit yoktur" kuralı yararsızdır). **Vücut bitinde** tedavinin temeli giysi ve yatak takımının en az 60 °C'de yıkanıp kurutulması ile kişinin yıkanmasıdır; bit ve nitler bu sıcaklığa dayanamaz. Kaşıntı ya da ağır enfestasyonda permetrin ya da malatiyon kullanılır; salgınlarda toplu giysi dezenfestasyonu gerekir. Epidemik tifüs ya da dönek ateş gelişen kişiye antibiyotik verilir (Bölüm 7.1, 8.1). **Kasık bitinde** permetrin %1 krem ya da losyon bütün kıllı bölgelere uygulanır; partnerler eşzamanlı tedavi edilir ve cinsel yolla bulaşan diğer enfeksiyonlar taranır. **Kirpik bitinde** permetrin göz çevresine uygulanmaz; göz kapağı kenarına günde iki kez 8-10 gün vazelin ya da oftalmik petrolatum sürülür ve nitler pensle alınır.
+
+### Korunma ve kontrol
+Baş biti için tarak, fırça, şapka ve yastık gibi kişisel eşya paylaşılmaz; etkilenen kişinin giysi ve yatak takımı 60 °C'de yıkanır; yıkanamayanlar kuru temizlemeye verilir ya da iki hafta kapalı poşette bekletilir; çocukların saçları düzenli kontrol edilir. Vücut biti için asıl önlem, giysi ve yatağı yıkama olanağı sağlayan barınma koşullarıdır; bu yüzden epidemik tifüs, savaş ve afet bölgelerinde bit mücadelesi bir halk sağlığı önceliğidir. Kasık biti için partnerlerin tedavisi ve CYBE taraması korunmanın parçasıdır.
+
+### Bir bakışta: bit enfestasyonu
+|= Bit enfestasyonu bir bakışta
+|% 22 78
+| Başlık | Özet
+| Etken | *Pediculus humanus capitis*, *P. h. corporis*, *Phthirus pubis* (zorunlu, sürekli ektoparazit)
+| Bulaş | Baş-baş teması (baş biti); giysi ve kalabalık (vücut biti); cinsel temas (kasık biti)
+| Klinik imza | Kaşıntı, saçta nit; giysi dikişlerinde bit; *maculae ceruleae*
+| Tanı | Canlı bit görmek (ıslak tarama); saç köküne yakın canlı nit
+| İlk seçenek | Permetrin %1 ya da dimetikon %4 (7-10 gün sonra tekrar); vücut bitinde giysi yıkama
+| Vektörlük | Yalnızca vücut biti: epidemik tifüs, epidemik dönek ateş, siper humması
+| Korunma | Kişisel eşya paylaşmamak; giysi 60 °C; partner tedavisi
+
+## 5.6 Miyaz: dokuyu larvalarıyla yiyen sinekler
+Uyuz ve bit gibi miyaz da böceğin kendisinin hastalık yaptığı bir tablodur: sinek bir etken taşımaz, larvası dokunun içine yerleşip onu yer. Halk dilinde "yaranın kurtlanması" denen durumun tıp dilindeki adı miyazdır. Tropik bölgelerde çıbana benzeyen deri lezyonları olarak görülür; Türkiye'de ise daha çok kulakta, ağızda ve bakımsız yaralarda karşımıza çıkar.
+
+### Tanım ve önem
+**Miyaz (myiasis)**, sinek (Diptera) larvalarının canlı ya da ölü insan ve hayvan dokusuna yerleşip dokuyu, vücut sıvılarını ya da konağın yuttuğu besini yiyerek beslenmesidir. Larva, bacağı olmayan, başı sivri, beyaz renkli bir kurtçuktur; İngilizce adı *maggot*, tıp Türkçesinde "magot"tur. Miyaz üç nedenle önemlidir. Birincisi hayvancılıktır: koyun ve sığır miyazı ağır ekonomik kayıp yapar. İkincisi, bakıma muhtaç insanlarda (yatalak yaşlılar, kanser yarası olanlar, bilinci bulanık hastalar) larvaların kıkırdak ve kemiğe kadar inen doku yıkımı yapabilmesidir. Üçüncüsü, aynı biyolojinin tedaviye çevrilmesidir: belirli bir sineğin steril larvaları iyileşmeyen yaralarda bilerek kullanılır (magot tedavisi, aşağıda).
+
+### Etken: sinekler üç sınıfa ayrılır
+Miyaz yapan sinekleri tek bir listede saymak yerine, larvanın canlı dokuya ne kadar muhtaç olduğuna göre üç sınıfa ayırmak gerekir; çünkü bu ayrım hem larvanın dokudaki davranışını hem de tedavinin ne kadar ağır olacağını belirler.
+1. **Zorunlu (obligat) miyaz sinekleri.** Larvaları gelişmek için canlı bir konağa muhtaçtır; ölü dokuda ya da çürüyen maddede gelişemez. Dişi sinek bu yüzden canlı bir hayvanı ya da insanı arar. Bu gruptaki larvalar canlı doku yer ve en yıkıcı miyazı yapar.
+2. **Fakültatif (yarı zorunlu) miyaz sinekleri.** Larvaları normalde leşte, çürüyen etle ve atıklarda yaşar. Canlı bir konağın yarasındaki ölü ve çürüyen dokuyu da kullanabilirler, ama canlı konağa muhtaç değildirler. Çoğunlukla yalnızca ölü dokuyu yerler.
+3. **Yalancı (tesadüfi) miyaz.** Larva dokuya yerleşmez: yumurta ya da larva yiyecekle yutulur ya da bir vücut deliğine kazara girer ve bağırsakta ya da idrar yolunda kısa süre canlı kalır. Bu gerçek bir parazitlik değildir; larva çoğunlukla dışkıyla ya da idrarla atılır.
+
+Zorunlu miyaz yapan sinekler arasında en çok bilineni Orta ve Güney Amerika'nın insan nokra sineğidir: ==*Dermatobia hominis* zorunlu miyaz etkenidir==, larvası yaşamak için canlı dokuya muhtaçtır. Miyaz bir sineğin larvasının dokuda yaşamasıdır; bu yüzden bir kuş türü (hubara, *Chlamydotis*), kan emen yetişkin tsetse sineği (*Glossina*; uyku hastalığı vektörü, 11.11), şistozoma ara konağı olan bir salyangoz (*Bulinus*) ya da hamam böceği (*Blatta*) bu tanıma girmez.
+
+|= Başlıca miyaz sinekleri
+|% 19 10 16 22 33
+| Sinek | Sınıf | Coğrafya | Yerleşim ve klinik | Biyolojik özellik
+| *Dermatobia hominis* (insan nokra sineği) | Zorunlu | Orta ve Güney Amerika | Deri altı; çıbana benzeyen (furunküler) lezyon | Yumurtayı insana doğrudan bırakmaz; kan emen başka bir böceğin üzerinde taşıtır (forezi, aşağıda)
+| *Cordylobia anthropophaga* (tumbu sineği) | Zorunlu | Tropikal Afrika | Deri; furunküler lezyon, çoğu kez çok sayıda | Yumurtayı kumlu toprağa ve yerde ya da dışarıda kurutulan çamaşıra bırakır; larva değen deriye girer
+| *Cochliomyia hominivorax* (Yeni Dünya burgu sineği) | Zorunlu | Güney Amerika ve Karayipler | Yara, burun, göz, ağız; canlı dokuda ağır yıkım | Yaraya yumurta bırakır; larva dokuya vidalanır gibi girer
+| *Chrysomya bezziana* (Eski Dünya burgu sineği) | Zorunlu | Afrika, Orta Doğu, Güney ve Güneydoğu Asya | Yara ve doğal delikler | *Cochliomyia*'nın Eski Dünya'daki karşılığıdır
+| *Wohlfahrtia magnifica* | Zorunlu | Güney ve Doğu Avrupa, Akdeniz havzası, Orta Doğu (Türkiye dahil) | Yara, kulak, ağız, burun, göz | Yumurta yerine canlı larva bırakır (larviparite); yazın etkindir; koyun miyazının da başlıca etkenidir
+| *Oestrus ovis* (koyun burun sineği) | Zorunlu | Dünya geneli; Akdeniz havzasında sık | Göz (oftalmomiyaz), burun ve sinüs | Dişi canlı larvaları koyun ve keçinin burnuna sıkar; insanda (çoban, çiftçi) göze ve buruna sıkar
+| *Hypoderma bovis*, *H. lineatum* (sığır nokra sineği) | Zorunlu | Kuzey Yarımküre; Türkiye dahil | Deri altında göçen larva; kıvrımlı, gezinen şişlik | Yumurta sığırın tüyüne yapışır; larva deriyi geçip vücutta göç eder
+| *Gasterophilus* (at sineği) | Zorunlu | Dünya geneli | Deride kıvrımlı, gezinen iz | Atın tüyüne yumurta bırakır; insanda larva çoğunlukla olgunlaşmadan ölür
+| *Lucilia sericata* (yeşil şişe sineği), *Sarcophaga*, *Calliphora* | Fakültatif | Dünya geneli | Nekrotik ya da enfekte yara | Normalde leşte ürer; yaraya yumurta bırakır ve çoğunlukla ölü dokuyu yer
+| *Musca domestica* (ev sineği), *Fannia canicularis* (küçük ev sineği), *Eristalis tenax*, *Piophila casei* (peynir sineği) | Yalancı | Dünya geneli | Bağırsak, idrar yolu | Larva yiyecekle yutulur ya da deliğe kazara girer; çoğunlukla dışkıyla ya da idrarla atılır
+
+### *Dermatobia*'nın yolu: forezi
+Dişi *Dermatobia*, yumurtalarını insana doğrudan bırakmaz; **forezi** kullanır. Forezi (phoresy), bir canlının başka bir canlı tarafından yalnızca taşınmasıdır; taşıyıcı hiçbir etken bulaştırmaz ve taşınan canlı ondan beslenmez. Adımlar şöyledir:
+1. Dişi *Dermatobia*, kan emen başka bir böceği (bir sivrisinek ya da kan emen bir sinek) yakalar ve yumurtalarını onun karnına yapıştırır. Yumurta taşıyıcı üzerinde gelişir ama henüz açılmaz.
+2. Taşıyıcı böcek bir insana ya da hayvana konup kan emmeye başlayınca, konağın vücut ısısı yumurtadaki larvayı uyarır.
+3. Larva yumurtadan çıkar ve ısırık deliğinden ya da kıl folikülünden deriye girer.
+4. Larva deri altında 5-10 hafta büyür. Larva dokuda yaşasa da havaya muhtaçtır: derinin yüzeyinde küçük bir delik (punctum) açık tutar ve arka ucundaki solunum deliklerini (stigma) buradan dışarı uzatır.
+5. Üçüncü evre larva delikten çıkıp yere düşer, toprakta pupa olur ve birkaç hafta sonra sinek çıkar.
+
+Forezi vektörlükten farklıdır: vektör bir **etkeni** (virüs, bakteri, parazit) taşır; foretik taşıyıcı yalnızca bir **sineğin yumurtasını** taşır. Bu yüzden *Dermatobia*'yı taşıyan sivrisinek ya da sinek, bu sinek için vektör sayılmaz.
+
+*Cordylobia anthropophaga* ise forezi kullanmaz: dişi yumurtalarını kumlu toprağa ve ter ya da idrarla kokmuş çamaşıra bırakır; larva çamaşıra ya da toprağa değen insan derisine girer. Bu yüzden endemik bölgelerde yıkanan çamaşırın yerde ya da dışarıda kurutulması önerilmez; kuruyan çamaşır ütülenir, çünkü ütünün sıcaklığı yumurtaları ve larvaları öldürür.
+
+### Epidemiyoloji
+Miyaz iki ayrı ortamda görülür. Tropik bölgelerde çıbana benzeyen furunküler miyaz sağlam insanlarda da oluşur ve tropikten dönen gezginde ithal olgu olarak görülür (Orta ve Güney Amerika'dan dönen kişide *Dermatobia*, tropikal Afrika'dan dönende *Cordylobia*). Yara miyazı ise konağın savunmasızlığıyla ilgilidir: yatalak ve bakımı yetersiz yaşlılar, bilinç bozukluğu, alkol ve madde bağımlılığı, ağrı duymayan nöropatik ayaklar (diyabet, lepra), periferik damar hastalığı, basınç yaraları, ülsere kanserler, trakeostomi ve gastrostomi çevresi, ağız ve kulak hijyeninin sağlanamadığı zihinsel engelli kişiler. Sinek sayısı yazın arttığı için olgular sıcak mevsimde ve kırsalda yoğunlaşır.
+
+Türkiye'de miyaz seyrek ama bilinen bir sorundur. Bildirilen olgular kulak, ağız ve diş eti, burun ve ülsere olmuş tümör ya da kronik yarada toplanır; en sık tanımlanan etken *Wohlfahrtia magnifica*'dır. Olgular çoğunlukla çiftçi ve hayvancılıkla uğraşanlarda, ağız ve kulak hijyeni kötü olanlarda ve yaz aylarındadır. Koyun burun sineği *Oestrus ovis* çobanlarda göz miyazı yapar.
+
+### Patogenez: larva dokuyu nasıl yer?
+Zorunlu ve fakültatif miyazlarda sürecin adımları benzerdir:
+1. **Çekim.** Dişi sinek kan, irin, çürüyen doku, idrar ve ter kokusuna çekilir. Bakımsız ve kokan yaralar bu yüzden sinekleri çağırır.
+2. **Yumurta ya da canlı larva bırakma.** Sinek nemli ve korunaklı bir yer seçer: yara kenarı, burun, kulak, ağız ve göz köşesi.
+3. **Dışarıda sindirim.** Larva ağız çengelleriyle dokuyu tırmalar ve proteolitik enzimlerle (serin proteazlar, kollajenaz) dokuyu sıvılaştırır; sıvılaşan dokuyu emer. Sonuç yarada genişleyen doku kaybıdır.
+4. **Tutunma.** Larvanın bacağı yoktur ama gövdesinde sıralı dikenler vardır; dikenler dokuya kenetlenir. Larvayı çekerek çıkarmak bu yüzden zordur ve larva kolay parçalanır.
+5. **Büyüme.** Larva üç evre geçirdikçe doku kaybı artar. Zorunlu miyaz larvaları canlı sağlam dokuyu da yıkar; bu kıkırdak ve kemiğe varan derin yıkıma, kanamaya ve sepsise yol açabilir.
+6. **Kısır döngü.** Yara ortamına bakteriler eklenir; çürüyen doku ve bakteri kokusu daha çok sinek çeker.
+7. **Bitiş.** Üçüncü evre larva yaradan düşer, toprakta pupa olur.
+
+### Klinik
+- **Furunküler (deri) miyaz** (*Dermatobia*, *Cordylobia*): çıbana benzeyen, kaşıntılı ve ağrılı nodül; ortasında küçük bir delik; delikten seröz ya da kanlı sıvı sızar. Hasta içinde kıpırdanma ya da batma hisseder; ateş yoktur. Delikte larvanın solunum ucu görülebilir. *Dermatobia*'da lezyon tek ya da birkaçtır; *Cordylobia*'da onlarca olabilir.
+- **Göçen miyaz** (*Hypoderma*, *Gasterophilus*): deride gezinen, kıvrımlı, kaşıntılı kırmızı iz ya da şişlik.
+- **Yara miyazı:** açık yarada (ülser, basınç yarası, kanser ülseri, travma) hareketli beyaz larvalar, kötü koku ve kanlı akıntı; doku derinlere uzanabilir.
+- **Doğal delik miyazı:** kulakta kaşıntı, ağrı, hareket hissi, kötü kokulu akıntı, işitme kaybı ve kulak zarı delinmesi; burunda tıkanıklık, burun kanaması ve baş ağrısı; ağızda diş eti ve yutakta larvalar; gözde (oftalmomiyaz) kızarıklık, yabancı cisim hissi ve ağrı, ağır olgularda iç göz tutulumu ve görme kaybı.
+- **Yalancı miyaz:** karın ağrısı, bulantı, kusma ve ishal; dışkıda ya da idrarda larva.
+
+### Tanı
+Tanı larvayı görüp çıkarmakla konur. Larvanın türü, arka solunum plakları ve ağız çengelleri incelenerek parazitoloji laboratuvarında belirlenir; tür bilmek hem hastalığın sınıfını (zorunlu mu, fakültatif mi) hem de tedavinin ne kadar kapsamlı olacağını gösterir. Deri altı nodülde ultrasonografi larvanın hareketini gösterir; dermoskopide delik ve solunum ucu görülür.
+
+|= Miyazla karışan tablolar
+|% 28 72
+| Hastalık | Miyazdan ayıran özellik
+| Furunkül (cilt apsesi) | Ortasında kıpırdayan bir delik ve larva ucu yoktur; antibiyotik ve drenajla iyileşir
+| Tungiyaz (5.7) | Ayakta, ortasında siyah nokta olan küçük beyaz nodül; içindeki pire şişmiş bir dişidir
+| Kutanöz larva migrans (kedi-köpek kancalı kurtları) | Günde birkaç milimetre ilerleyen, kıvrımlı ve yüzeyel iz; larva çıkarılamaz
+| Enfekte epidermal kist | Kist kapsülü ve ortada keratin tıkacı; larva yoktur
+| Onkoserkom nodülü (Bölüm 12) | Kaşıntısız, ağrısız, sert deri altı nodülü; larva yoktur
+| Yara enfeksiyonu, gangren | Larva görülmez; koku bakteriyeldir
+
+### Tedavi
+Tedavinin temel kuralı, bütün larvaların **canlı ve bütün olarak** çıkarılmasıdır: kırılan ya da dokuda ölen larva yabancı cisim tepkisi ve ikincil enfeksiyon yapar.
+- **Furunküler miyaz.** Larvanın solunum deliği vazelin, balmumu ya da yapışkan bantla kapatılır. Larva oksijene ulaşamayınca nefes için delikten dışarı doğru ilerler ve birkaç saat sonra forsepsle alınır. Olmazsa lokal anestezi altında delik küçük bir kesiyle genişletilir ve larva çıkarılır. Oral ivermektin (200 µg/kg tek doz) larvayı öldürür ve çıkarmayı kolaylaştırabilir; zorunlu değildir.
+- **Yara miyazı.** Yara tam olarak açılır; larvalar tek tek forsepsle alınır, yara bol serumla yıkanır ve ölü doku cerrahi olarak temizlenir. Larvalar parazitoloji laboratuvarına gönderilir. Tetanoz profilaksisi yapılır, ikincil enfeksiyonda antibiyotik verilir ve yaranın nedeni (diyabet, damar hastalığı, basınç yarası, bakım yetersizliği) düzeltilir.
+- **Kulak miyazı.** Larvalar forsepsle ya da aspirasyonla alınır. Kulağı etanol, kloroform ya da fizyolojik serumla yıkamak larvaları hareketsiz bırakır; kulak zarı delikse fizyolojik serum tercih edilir.
+- **Göz miyazı.** Larva forsepsle çıkarılır ve göz uzmanına gidilir; ağır olgularda iç göz tutulumu için ek tedavi gerekir.
+
+### Magot tedavisi: hastalığın tedaviye çevrilmesi
+==İnsan ve hayvan yaralarının temizlenmesinde kullanılan steril sinek larvalarına magot denir==; bu amaçla yeşil şişe sineği *Lucilia sericata*'nın laboratuvarda steril koşullarda üretilen birinci evre larvaları kullanılır. Bu sinek, yukarıdaki sınıflamada fakültatif gruptadır ve bu özellik tedavinin dayanağıdır: *Lucilia* larvaları yalnızca ölü (nekrotik) dokuyu yer ve sağlam dokuya dokunmaz; oysa *Cochliomyia* gibi zorunlu miyaz larvaları canlı dokuyu da yıkar.
+
+Mekanizma dört işlevle açıklanır:
+1. **Debridman.** Larva salgıladığı proteolitik enzimlerle nekrotik dokuyu sıvılaştırır ve emer; yara ölü dokudan, cerrahi bıçak olmadan seçici biçimde temizlenir.
+2. **Antimikrobiyal etki.** Salgıdaki amonyak yara ortamını alkalileştirir ve bakteri üremesini baskılar; larva ayrıca lusifensin gibi antimikrobiyal peptitler üretir (MRSA dahil birçok bakteriye etkilidir) ve bakterileri yutar.
+3. **Granülasyon.** Larvanın yara yüzeyinde hareketi ve salgıları yeni granülasyon dokusunu uyarır.
+4. **Biyofilm yıkımı.** Larva enzimleri bakteri tabakasını dağıtır.
+
+Larvalar yaraya serbest ya da küçük bir kese içinde yerleştirilir, nemli ve havalanan bir örtüyle kapatılır ve 48-72 saat sonra değiştirilir. Başlıca endikasyonlar, cerrahi debridmanın zor ya da riskli olduğu ya da antibiyotiğe dirençli enfeksiyonun bulunduğu iyileşmeyen yaralardır: venöz ve arteriyel ülserler, diyabetik ayak yaraları, basınç yaraları. Büyük damara ya da vücut boşluğuna açılan yaralar ve kuru yaralar (larvalar nemli ortam ister) uygun değildir. ABD'de FDA tıbbi larvaları 2004'te tıbbi cihaz olarak onaylamıştır.
+
+@BIL Larvalar, antibiyotiklerden önce yara tedavisinin parçasıydı | Napolyon'un ordu cerrahı Larrey, 1799'da savaş yaralarında larvaların yaranın temizlenmesine ve iyileşmesine yardım ettiğini gözlemlemiştir; ortopedist William Baer 1929'da larvaları kronik kemik enfeksiyonlarında kullanmıştır. Antibiyotiklerin yaygınlaşmasıyla yöntem bırakılmış, antibiyotiğe dirençli yara enfeksiyonları arttıkça 1990'lardan itibaren yeniden kullanılmaya başlanmıştır.
+
+### Korunma ve kontrol
+- Yaralar temiz ve kapalı tutulur; yatalak hasta ve bakım evi sakini düzenli yara bakımı ve sinek korumasıyla (pencere teli, sineklik) izlenir; ağız ve kulak hijyeni sağlanır.
+- *Cordylobia* bölgelerinde çamaşır yerde ya da dışarıda kurutulmaz; kuruyan çamaşır ütülenir.
+- *Dermatobia* için taşıyıcı sivrisinek ve sineklere karşı giysi ve kovucu kullanılır.
+- Hayvancılıkta yaralar bakılır, larva önleyici ilaçlama yapılır. Zorunlu miyaz sineklerinin kontrolünde en bilinen yöntem **kısır erkek tekniğidir** (4.3): ışınlanarak kısırlaştırılmış erkek *Cochliomyia hominivorax*'lar büyük sayılarda salınır. Dişi sinek yaşamında yalnızca bir kez çiftleştiği için kısır bir erkekle çiftleşen dişi döllü yumurta bırakamaz. Bu yöntemle bu sinek Kuzey ve Orta Amerika'nın büyük bölümünden silinmiş, Panama'daki üretim ve salım merkezi güneyden gelecek sineklere karşı bariyer görevi görmektedir.
+
+### Bir bakışta: miyaz
+|= Miyaz bir bakışta
+|% 22 78
+| Başlık | Özet
+| Tanım | Sinek larvalarının canlı ya da ölü dokuya yerleşip dokuyu yemesi
+| Sınıflar | Zorunlu (canlı dokuya muhtaç), fakültatif (çoğunlukla ölü doku), yalancı (yutulan larva)
+| Zorunlu miyaz etkeni | *Dermatobia hominis*, *Cordylobia anthropophaga*, *Cochliomyia hominivorax*, *Chrysomya bezziana*, *Wohlfahrtia magnifica*, *Oestrus ovis*
+| Fakültatif etken | *Lucilia sericata*, *Sarcophaga*, *Calliphora*
+| *Dermatobia*'nın bulaşı | Forezi: yumurta başka bir kan emen böceğin üzerinde taşınır
+| Klinik | Çıbana benzeyen delikli nodül; açık yarada larva; kulak, burun, ağız, göz miyazı
+| Tanı | Larvayı görmek ve türünü belirlemek
+| Tedavi | Larvaları canlı ve bütün çıkarmak; yara bakımı; delik kapatma yöntemi
+| Magot tedavisi | Steril *Lucilia sericata* larvaları ile iyileşmeyen yaralarda debridman
+| Korunma | Yara bakımı ve sinek koruması; *Cordylobia* için çamaşırı ütüleme; sinek kontrolü
+
+## 5.7 Tungiyaz: deriye gömülen kum piresi
+Bu tabloda da pire bir etken taşımaz; pirenin kendisi deriye gömülür. Dünyanın en küçük pirelerinden biri olan kum piresi (*Tunga penetrans*), yoksul, sıcak ve kumlu bölgelerde çocukların ayaklarında ağrılı ve enfeksiyona açık lezyonlar yapar. Pire bölümündeki (5.3) diğer pirelerden bu panelin farkı şudur: bu pire konağa tutunup beslenip ayrılmaz, döllenmiş dişi deriye yerleşir.
+
+### Tanım ve önem
+**Tungiyaz (tungiasis)**, döllenmiş dişi kum piresinin derinin içine gömülmesiyle oluşan, ağrılı, kaşıntılı ve ikincil enfeksiyona açık bir deri hastalığıdır. Halk dilinde "kum piresi hastalığı" (sand flea disease) denir. İhmal edilmiş tropikal hastalıklar arasında sayılır; Latin Amerika'da ve Sahra-altı Afrika'da yoksul topluluklarda, özellikle çocuklarda kalıcı sakatlık ve okula devamsızlık nedenidir. Önemi pirenin kendisinde değil, lezyonların kolayca bakteriyel enfeksiyona, tetanoza ve kalıcı ayak deformitesine yol açmasındadır.
+
+### Etken ve yaşam döngüsü
+*Tunga penetrans* (kum piresi; İngilizce *chigoe*, *jigger*) erişkinde yaklaşık 1 mm uzunluktadır. Döngü iki ortamda geçer:
+1. **Toprakta.** Yumurtalar kumlu, kuru ve gölgeli zemine düşer (toprak zeminli evler, ahır ve domuz ağılı çevresi, plaj kumu). Yumurta birkaç günde açılır; larva toprakta organik artıkla beslenir, koza örer ve pupa olur. Toprakta gelişme birkaç hafta sürer.
+2. **Konak üzerinde.** Çıkan erişkin pire (erkek ve dişi) sıçrayarak konağa çıkar. En fazla yaklaşık 20 cm zıplayabildiği için konağın yere en yakın bölgesine, yani ayağa tutunur.
+3. Erkek de dişi de kan emer ve çiftleşir. Erkek deriye gömülmez ve kısa sürede ölür.
+4. **Döllenmiş dişi derinin içine gömülür.** Başını ve ağız parçalarını epidermise ve üst dermise sokup kan damarlarına ulaşır; arka ucunu (solunum deliği, anüs ve yumurta bırakma açıklığı) deri yüzeyinde bırakır. Dışarıda kalan bu uç, pirenin nefes aldığı, dışkıladığı ve yumurtalarını bıraktığı pencere olur.
+5. Gömülen dişi bir-iki haftada şişer: yaklaşık 1 mm'den bezelye büyüklüğüne (5-10 mm) kadar büyür; bunun nedeni yumurtalarla dolmasıdır ve bu olaya **neozomi** (vücut hacminin çok kat artması) denir.
+6. Dişi yaklaşık iki hafta boyunca yüz-iki yüz kadar yumurta bırakır; sonra ölür ve vücut kalıntısı deri tarafından atılır ya da cerrahi olarak çıkarılır.
+
+Dişi bu işlem için ince, nemli deriyi seçer: tırnak çevresi, parmak araları, topuk ve ayak tabanı.
+
+### Epidemiyoloji
+Tungiyaz Orta ve Güney Amerika'da, Karayipler'de ve Sahra-altı Afrika'da görülür; Hindistan ve Pakistan'da da bildirilmiştir. Kurak mevsimde daha yaygındır. Yoksul köylerde, balıkçı topluluklarında ve plajlarda sık görülür. Çocuklar (5-14 yaş) ve yaşlılar en çok etkilenenlerdir; yalın ayak yürümek, toprak zeminli ev ve kalabalık risk artırır. Domuz, köpek, kedi ve sıçan da kum piresini barındırır: bu hayvanlar yıl boyu pire kaynağı olur ve evlerin yakınındaki ağıllar enfestasyonu sürdürür. Tropik plajlara giden turistlerde ithal olgular görülür. Türkiye'de kum piresi yerleşik değildir.
+
+### Patogenez ve klinik
+Pirenin gömülmesi ve yumurta bırakması, derinin yerel bir iltihap yanıtına yol açar; ağrı ve kaşıntı bu yanıttan doğar. Yumurta bırakmak için açık kalan delik aynı zamanda bakterilerin giriş kapısıdır. Lezyon dört dönemde ilerler:
+1. **Giriş:** küçük, kaşıntılı kırmızı-kahverengi nokta.
+2. **Genişleme:** ortasında siyah nokta olan beyaz halka; siyah nokta pirenin arka ucudur, beyaz halka şişen abdomendir.
+3. **Olgun lezyon:** ağrılı, kaşıntılı, 5-10 mm nodül; yumurtalar bırakılır; yürümek ağrılıdır.
+4. **Gerileme:** pire ölür, lezyon kabuklanır ve skar bırakır.
+
+Lezyonlar çoğu kez ayaktadır (tırnak çevresi, parmak araları, topuk, taban); nadiren el, diz ya da kasıkta bulunur. Bir kişide onlarca ve yüzlerce lezyon olabilir. **Komplikasyonlar:** stafilokok ve streptokokla ikincil enfeksiyon, apse, ülser, lenfanjit, tırnak kaybı ve parmak deformitesi; toprakla temas eden açık yara olduğu için **tetanoz** ve gazlı gangren riski vardır; çocukta ağrı ve yürüme güçlüğü okula gitmeyi engeller.
+
+### Tanı
+- Tanı klinik olarak konur: ayakta, **ortasında siyah nokta olan beyaz nodül**, ağrı ve kaşıntı; yalın ayak ya da plaj öyküsü.
+- Dermoskopi, ortadaki kahverengi-siyah noktayı (pirenin arka ucunu) ve çevresindeki beyaz halkayı gösterir; yumurta bırakma sırasında ortada yumurta ve dışkı görülebilir.
+- Ayırıcı tanıda siğil (siyah noktalar kılcal damardır; kaşıntı ve tropik öykü yoktur), nasır, yabancı cisim, kutanöz larva migrans ve miyaz (5.6) bulunur.
+
+### Tedavi
+Amaç pireyi yumurtalarıyla birlikte öldürmek ya da çıkarmak ve enfeksiyonu önlemektir.
+- **Dimetikon (silikon yağı) uygulaması** en iyi kanıtı olan topikal tedavidir. Düşük viskoziteli dimetikon lezyonu kaplar, pirenin arka ucundaki solunum deliğini tıkayarak onu boğar ve yumurtaları da etkiler. Kenya'da yapılan bir çalışmada tedaviden bir hafta sonra pirelerin yaklaşık %80'i canlılık belirtisini yitirmiş, potasyum permanganat banyosunda bu oran yaklaşık %40 kalmıştır. Sistematik derlemede ağızdan ivermektin ve niridazol umut vermeyen sonuç vermiş, dimetikon gibi kaplayıcı (oklüzif) maddeler desteklenmiştir. Dimetikonun etkisi fizikseldir; bu yüzden direnç gelişmez.
+- **Cerrahi çıkarma.** Steril iğne ya da küçük bıçakla pire kesesiyle bütün olarak çıkarılır; pire parçalanırsa enfeksiyon ve yabancı cisim tepkisi doğar. İşlem steril koşullarda yapılır, sonra antiseptik ve kapalı pansuman uygulanır.
+- **Tetanoz profilaksisi.** Aşılama öyküsü eksik ya da belirsizse tetanoz aşısı (ve gerekirse immünoglobulin) yapılır.
+- **İkincil enfeksiyonda** stafilokok ve streptokokları kapsayan antibiyotik verilir.
+
+@KLINIK Tungiyazda ortak alet kullanımı başka hastalıkları da bulaştırır | Yoksul toplumlarda hastalar pireyi güvenlik iğnesi ya da bıçakla kendileri çıkarmaya çalışır ve aynı aleti birbirleriyle paylaşır; kan yoluyla bulaşan enfeksiyonlar (hepatit B, HIV) ve bakteriyel enfeksiyonlar bu aletle taşınabilir ;; Topikal dimetikon pireyi öldürdüğü ve ortak alet kullanımını gereksiz kıldığı için bu ortamda cerrahi çıkarmaya göre daha güvenlidir
+
+### Korunma ve kontrol
+- **Kapalı ayakkabı** ve yalın ayak yürümemek en etkili bireysel önlemdir; kumlu ve toprak zeminlerde, plajlarda ve ağıllarda özellikle gereklidir.
+- Evin toprak zemini beton ya da sıvayla kaplanır; ev ve çevresi temiz tutulur.
+- Evcil hayvanlar (özellikle domuz ve köpek) tedavi edilir; ağıllar evden uzak tutulur ve temizlenir.
+- Toplumda düzenli ayak muayenesi, tarama ve tedavi yapılır; sağlık eğitimi verilir.
+- Gezgin tropik plajda yalın ayak dolaşmaz ve dönüşte ayaklarını kontrol eder.
+
+### Bir bakışta: tungiyaz
+|= Tungiyaz bir bakışta
+|% 22 78
+| Başlık | Özet
+| Etken | *Tunga penetrans* (kum piresi, yaklaşık 1 mm); döllenmiş dişi deriye gömülür
+| Coğrafya | Orta ve Güney Amerika, Karayipler, Sahra-altı Afrika; Türkiye'de yerleşik değil
+| Rezervuar | Domuz, köpek, kedi, sıçan; toprak zemin
+| Yerleşim | Ayak: tırnak çevresi, parmak araları, topuk, taban
+| Klinik imza | Ortasında siyah nokta olan beyaz nodül; ağrı ve kaşıntı
+| Komplikasyon | İkincil enfeksiyon, tetanoz, gazlı gangren, parmak deformitesi
+| Tedavi | Topikal dimetikon; steril cerrahi çıkarma; tetanoz profilaksisi
+| Korunma | Kapalı ayakkabı, zemin kaplama, hayvan tedavisi
+
+## 5.8 Tahtakurusu enfestasyonu
+Tahtakurusu, yatakta yaşayıp geceleri kan emen küçük bir böcektir. Hastalık yapmaktan çok uykusuzluk, kaşıntılı ısırıklar ve evin ilaçlanması gereken bir sorun olarak önemlidir.
+
+### Tanım ve önem
+Tahtakurusu (bed bug), Cimicidae ailesinden, kanatsız, yassı ve kırmızı-kahverengi bir böcektir. İnsan kanıyla beslenen iki tür vardır: ılıman iklimlerde yaygın olan *Cimex lectularius* ve tropiklerde yaygın olan *Cimex hemipterus*. Yatakta, kanepede ve duvar çatlaklarında yaşar; otel, yurt, hastane, cezaevi ve göçmen barınaklarında çoğalır. 1950'lerde insektisitlerle (DDT) neredeyse ortadan kaldırılmıştı; piretroid direnci ve uluslararası seyahat nedeniyle 1990'lardan beri yeniden artmıştır.
+
+### Etken ve yaşam döngüsü
+Erişkin 4-7 mm uzunluğunda, elma çekirdeği büyüklüğündedir; bacakları vardır ama kanadı yoktur, bu yüzden uçamaz ve yürüyerek yayılır. Tahtakurusu eksik başkalaşım geçirir: yumurta (1 mm, beyaz; dişi ömrü boyunca 200-500 yumurta bırakır) → beş nimf evresi → erişkin. Her evreden diğerine geçmek için **bir kan öğünü şarttır**. Gelişme hızı sıcaklığa bağlıdır (sunum): oda sıcaklığında yumurtadan erişkine birkaç hafta, soğukta aylar sürer. Aç kalmaya çok dayanıklıdır: erişkin aylarca (serin ortamda bir yıla yakın) beslenmeden yaşayabilir.
+
+Gündüz çatlaklarda, yatak dikişlerinde, yatak başlığında ve perde kıvrımlarında saklanır; gece, uyuyan insanın soluğundaki karbondioksite ve vücut ısısına çekilerek çıkar, 5-10 dakika kan emer ve geri döner.
+
+### Epidemiyoloji ve bulaş
+Böcek, bavul, giysi, ikinci el mobilya ve yatakla taşınır; bu yüzden otel ve yurtlarda, seyahat edenlerde ve çok kişinin yaşadığı binalarda yayılır. Yoksulluk sorun değildir: temiz ve lüks otellerde de bulunur. Bir apartman dairesinde duvarlar ve prizler yoluyla komşu dairelere geçer.
+
+### Patogenez ve klinik
+Tahtakurusu tükürüğünde anestezik ve pıhtılaşmayı önleyen maddeler bulunur; bu yüzden ısırık ağrısızdır ve kişi uykusunda fark etmez. Lezyon, tükürüğe karşı gelişen gecikmiş bir bağışıklık yanıtıdır: ısırıktan saatler-günler sonra kaşıntılı, kırmızı papül ya da kabarıklık çıkar. Böcek sık sık aynı hat boyunca birkaç kez ısırdığı için lezyonlar **üçlü sıra** ("kahvaltı, öğle, akşam yemeği") biçiminde dizilir. Lezyonlar yüz, boyun, kol ve el gibi **uyku sırasında açıkta kalan** yerlerdedir. Kimi kişilerde hiç tepki oluşmaz; bu yüzden aynı yatakta uyuyanların biri yakınır, öteki yakınmaz. Ağır enfestasyonda uykusuzluk, kaygı ve nadiren kansızlık görülür; kaşıma ikincil enfeksiyon yapar.
+
+**Hastalık taşır mı?** Tahtakurusunda onlarca mikroorganizma (hepatit B, HIV, *Trypanosoma cruzi*, *Bartonella quintana* ve diğerleri) saptanmıştır, ama bu mikroorganizmaların insana tahtakurusuyla bulaştığı gösterilmemiştir. Bu yüzden tahtakurusu bilinen bir **vektör değildir**; asıl zararı ısırığın yakınma ve psikolojik yük yapmasıdır. Chagas hastalığını taşıyan triatomlar (11.9) da geceleri kan emen, yassı böceklerdir ama başka bir aileye (Reduviidae) aittir.
+
+### Tanı
+Tanı, yatakta böceğin kendisini ya da izlerini görmekle konur: canlı ya da ölü böcek, deri değiştirme kabukları, yatak örtüsünde koyu-kahverengi dışkı lekeleri ve kan lekeleri, tatlımsı kokuyla (böceğin salgısı) birlikte. Isırık tek başına tanı koydurmaz; pire, uyuz ve sivrisinek ısırığı benzer görünür. Gece ışığı açıp yatak dikişlerine, başlık ve yatak çerçevesine bakmak, ayak çevresine yapışkan tuzak yerleştirmek tanıyı kolaylaştırır.
+
+### Tedavi
+- **Kişi:** ısırıklar kendiliğinden geçer. Kaşıntı için soğuk kompres, topikal steroid ve antihistaminik yeterlidir; ikincil enfeksiyonda antibiyotik gerekir.
+- **Çevre (asıl tedavi):** böcek ortamdan temizlenmelidir. Giysi ve yatak takımı en az 60 °C'de yıkanıp kurutulur (ısı yumurtayı ve böceği öldürür); yatak ve mobilya çatlaklarına buhar tutulur; yatak ve yay özel kılıfla kaplanır; çatlaklar kapatılır; vakumlanır. Kimyasal ilaçlama sınırlıdır, çünkü **piretroid direnci çok yaygındır**; profesyonel ilaçlama ısı, buhar ve farklı gruptan insektisitleri birlikte kullanır.
+
+### Korunma
+Seyahatte valizi yatağa koymamak ve otelde yatak başlığı ile dikişlerine bakmak; ikinci el mobilyayı almadan önce incelemek; seyahat dönüşü giysileri sıcak havayla kurutmak.
+
+### Tahtakurusunu triatomdan ayırmak
+|= Tahtakurusu ve triatom
+|% 22 39 39
+| Özellik | Tahtakurusu (Cimicidae) | Triatom (Reduviidae)
+| Tür | *Cimex lectularius*, *C. hemipterus* | *Triatoma*, *Rhodnius*, *Panstrongylus*
+| Yaşam yeri | Yatak, çatlak (insan yakını) | Kırsal evlerin çatlak duvarı ve çatısı
+| Vektörlük | Gösterilmemiştir | *T. cruzi* (Chagas hastalığı); dışkıyla bulaşır
+| Coğrafya | Dünya geneli | Amerika kıtası
+| Ana önlem | Çevre temizliği, ısı | Ev iyileştirme, insektisit
+
+## 5.9 Demodex ve diğer akarlar
+Akarlar (Acari), örümceklerle akraba, mikroskobik ve sekiz bacaklı canlılardır. Uyuz akarı 5.4'te anlatıldı; bu başlıkta kıl folikülünde yaşayan *Demodex* tam panel olarak, deriye ısırık ya da alerji yapan diğer akarlar ise tablo olarak ele alınır.
+
+### Tanım ve önem
+**Demodikozis**, *Demodex* akarlarının kıl folikülünde ve yağ bezinde aşırı çoğalmasıyla oluşan hastalıktır. *Demodex* hemen herkeste vardır ve çoğu kişide hiçbir yakınma yapmaz (normal deri florasının parçasıdır). Yoğunluk arttığında yüzde ve göz kapağında iltihap yapar: foliküler dermatit, rozasea benzeri tablo ve **Demodex blefariti**.
+
+### Etken ve yaşam döngüsü
+İki tür vardır: *D. folliculorum* (0,3-0,4 mm, kıl folikülünün ağzında, özellikle kirpik foliküllerinde) ve *D. brevis* (0,15-0,2 mm, yağ bezi ve meibom bezinde, daha derinde). Akar solucan biçimli, uzun gövdelidir ve sekiz kısa bacağı vardır. Folikül hücrelerini ve sebumu yer; **kan emmez** ve **tünel açmaz**, bu yüzden uyuz akarından (5.4) ayrılır. Döngü yaklaşık 14-18 gün sürer; akar gece folikülden çıkıp yüzeyde çiftleşir. Bulaş yakın temas, yastık ve havlu yoluyladır; yaşla çoğalır (yaşlılarda neredeyse herkeste bulunur).
+
+### Epidemiyoloji ve patogenez
+Akar sayısını artıran etkenler: yağlı deri, yaş, rozasea, diyabet, bağışıklığı baskılayan durumlar ve ilaçlar (topikal steroid, topikal kalsinörin inhibitörleri) ve HIV. Akar zarar verir: foliküle mekanik tıkaç yapar, bakteri taşır ve ölünce ya da salgılarıyla bağışıklık yanıtını uyarır. Bu yüzden belirti akarın varlığından çok **yoğunluğuyla** ilgilidir.
+
+### Klinik
+- **Yüz:** foliküler pitiriyazis (kepekli, pürüzlü yüz), papülopüstüler rozasea benzeri döküntü ve yanma.
+- **Demodex blefariti:** kirpik köklerinde kaşıntı, yanma, yabancı cisim hissi ve kirpik dökülmesi. Kirpik dibinde silindir biçimli, mansete benzeyen kabuklar (**collarette**) bu hastalığın en özgül bulgusudur.
+
+### Tanı
+Kirpik çekilip mikroskopta akar sayılır ya da kirpik dibinde collarette görülür. Yüzde standart deri yüzeyi biyopsisi ve dermoskopi kullanılır. Akar bulunması tek başına hastalık demek değildir; yoğunluk ve klinik birlikte değerlendirilir.
+
+### Tedavi
+- **Kirpik hijyeni:** kirpik tabanının çay ağacı yağı (içindeki terpinen-4-ol akarı öldürür) ile temizlenmesi.
+- **Lotilaner %0,25 göz damlası:** parazitin GABA kapılı klor kanallarını bloke eder; günde 2 kez 6 hafta uygulanır ve Demodex blefariti için geliştirilen ilk ilaçtır.
+- **Yüz:** topikal ivermektin %1 krem, metronidazol %0,75, permetrin %5; yaygın olgularda oral ivermektin.
+- Akar tamamen yok edilemez; hedef yoğunluğu düşürüp belirtiyi kontrol altına almaktır.
+
+### Korunma
+Yüzü yağsız temizleyicilerle yıkamak, makyajı ve kirpik kozmetiğini temiz tutmak ve yastık kılıfını sık değiştirmek. Köpek ve kedi *Demodex*'i insana geçmez: her tür kendi konağına özgüdür.
+
+### Diğer akarlar
+Aşağıdaki akarlar deride kalıcı yaşamaz; deriye yalnızca geçici bir ısırık ya da alerji yapar, bazıları da bir etken taşır.
+
+|= Deriye ısırık ya da alerji yapan diğer akarlar
+|% 24 21 55
+| Akar | Doğal konak | İnsanda ne yapar
+| Trombikülid larvası (*Trombicula*, *Neotrombicula*, chigger) | Yabani hayvan, çimen | Yalnızca larva insana yapışır; 2-3 gün doku sıvısı emip düşer; kaşıntılı papüller (ayak bileği, bel, kasık). *Leptotrombidium* larvası *Orientia tsutsugamushi*'yi taşır (7.1)
+| *Dermanyssus gallinae* (kırmızı tavuk akarı) | Kuş, tavuk kümesi | Geceleri kümesten ya da yuvadan çıkıp ısırır; geçici kaşıntılı dermatit
+| *Liponyssoides sanguineus* (ev faresi akarı) | Ev faresi | *Rickettsia akari*'yi taşır (rikettsiyal çiçek, 7.1)
+| *Cheyletiella* (yürüyen kepek) | Köpek, kedi, tavşan | Gövde ve kolda kaşıntılı papüller; hayvan tedavi edilince geçer
+| *Pyemotes tritici* (saman kaşıntı akarı) | Saman, tahıl, böcek | Saman ve tahılla çalışanlarda kaşıntılı veziküller
+| Ev tozu akarları (*Dermatophagoides*) | Ev tozu, yatak | Isırmaz; alerjendir: astım, rinit, atopik dermatit
+
+### Ektoparazitler deride nerede yaşar?
+|= Deriye yerleşen ya da deride beslenen ektoparazitlerin karşılaştırması
+|% 17 25 28 30
+| Etken | Deride yeri | Kan emer mi? | Tipik tablo
+| *Sarcoptes scabiei* (5.4) | Stratum corneum içinde tünel | Hayır (doku sıvısı) | Geceleri artan kaşıntı, parmak araları, tünel
+| *Demodex* (5.9) | Kıl folikülü, yağ bezi | Hayır | Çoğu kişide belirtisiz; blefarit, rozasea benzeri
+| *Tunga penetrans* (5.7) | Deriye gömülür (tek dişi) | Evet | Ayakta siyah noktalı beyaz nodül
+| *Dermatobia* (5.6) | Deri altı (larva) | Doku yer | Delikli, çıbana benzeyen, kıpırdayan nodül
+| Kene | Yüzeye yapışır, günlerce kalır | Evet | Kene bulunur; ısırık yerinde döküntü
+| Tahtakurusu (5.8) | Yatakta yaşar, gece gelir | Evet | Üçlü sıralı ısırık, uyku sırasında açıkta kalan yer
+| Bit (5.5) | Saç, giysi, kıl | Evet | Kaşıntı, nit; vücut biti giysi dikişinde
+| Pire (5.3) | Konakta kalmaz, çevrede bekler | Evet | Bacaklarda gruplu ısırık
+| Trombikülid larvası | Yapışır, 2-3 gün sonra düşer | Doku sıvısı | Ayak bileği ve belde yoğun kaşıntılı papül
+
+## 5.10 Vektör–etken atlası
+Bu başlık, bölümde anlatılan vektörleri taşıdıkları etkenlerle tek yerde toplar. Hastalıkların ayrıntısı kendi evlerindedir (son sütun). "Vektörde etken" sütunu etkenin böcekte ne yaptığını gösterir: **çoğalır** (virüs ve bakteriler), **gelişir** (filaryada larva evreleri), **çoğalır ve gelişir** (sıtma) ya da **mekanik** taşınır (yalnızca ağız parçalarında ya da yüzeyde).
+
+|= Sivrisinekler, tatarcıklar ve diğer sinekler
+|% 20 31 19 18 12
+| Vektör | Etken (hastalık) | Vektörde etken | Bulaş yolu | Ev
+| *Anopheles* | *Plasmodium* (sıtma) | Çoğalır ve gelişir | Tükürük (sporozoit) | 10
+| *Aedes aegypti*, *Ae. albopictus* | Dang, chikungunya, Zika, sarı humma virüsleri | Çoğalır | Tükürük | 9.3, 9.6
+| *Culex* | Batı Nil, Japon ensefaliti, Sindbis virüsleri | Çoğalır | Tükürük | 9.6
+| *Anopheles*, *Culex*, *Aedes*, *Mansonia* | *Wuchereria bancrofti* (lenfatik filaryaz) | Gelişir | Ağız parçasından deriye çıkan L3 | 12.1
+| *Phlebotomus* (Eski Dünya), *Lutzomyia* (Yeni Dünya) | *Leishmania*; tatarcık humması ve Toskana virüsleri | Çoğalır | Tükürük | 11.2, 9.4
+| *Lutzomyia verrucarum* | *Bartonella bacilliformis* (Carrión hastalığı) | Çoğalır | Tükürük | 7.4
+| *Simulium* (siyah sinek) | *Onchocerca volvulus* | Gelişir | Ağız parçasından deriye çıkan L3 | 12.1
+| *Chrysops* (tabanid) | *Loa loa* (biyolojik); tularemi ve şarbon etkenleri (mekanik) | Gelişir ya da mekanik | L3 ya da ağız parçası | 12.1, 7.5, 8.3
+| *Glossina* (tsetse) | *Trypanosoma brucei gambiense* ve *rhodesiense* | Çoğalır | Tükürük | 11.11
+| *Culicoides* | *Mansonella*, Oropouche virüsü | Gelişir ya da çoğalır | Tükürük | 12.1, 9.6
+
+|= Keneler (cins düzeyinde)
+|% 19 49 20 12
+| Kene | Etken (hastalık) | Vektörde etken | Ev
+| *Ixodes* (sert) | *Borrelia burgdorferi* (Lyme), *Anaplasma phagocytophilum*, *Babesia*, TBE virüsü | Çoğalır | 8.1, 7.3, 10.10, 9.6
+| *Hyalomma* (sert) | KKKA virüsü (primer vektör *H. marginatum*) | Çoğalır | 9.1
+| *Rhipicephalus* (sert) | *Rickettsia conorii* (Akdeniz benekli ateşi); en önemli tür *R. sanguineus* (kahverengi köpek kenesi) | Çoğalır | 7.1
+| *Dermacentor* (sert) | *R. rickettsii* (Kayalık Dağlar benekli ateşi), *Francisella tularensis*; kene felci | Çoğalır | 7.1, 7.5
+| *Amblyomma* (sert) | *R. africae* (Afrika kene ısırığı ateşi) | Çoğalır | 7.1
+| *Ornithodoros*, *Argas* (yumuşak) | *Borrelia* (endemik dönek ateş); KKKA vektörü değildir | Çoğalır | 8.1, 9.1
+
+|= Pire, bit, triatom ve akarlar
+|% 21 41 20 18
+| Vektör | Etken (hastalık) | Vektörde etken | Ev
+| *Xenopsylla cheopis* (sıçan piresi) | *Yersinia pestis* (veba); *R. typhi* (endemik tifüs, pire dışkısı) | Çoğalır | 8.3, 7.1
+| *Ctenocephalides* (kedi-köpek piresi) | *R. felis*; *B. henselae* (kedi tırmığı; pire dışkısı); *Dipylidium caninum* ara konağı | Çoğalır ya da gelişir | 7.1, 7.4, 12.2
+| *Pediculus humanus corporis* (vücut biti) | *R. prowazekii* (epidemik tifüs), *B. recurrentis* (epidemik dönek ateş), *B. quintana* (siper humması) | Çoğalır | 7.1, 8.1, 7.4
+| Triatomlar | *Trypanosoma cruzi* (Chagas hastalığı; dışkıyla) | Çoğalır | 11.9
+| Trombikülid larvası | *Orientia tsutsugamushi* (scrub tifüsü) | Çoğalır | 7.1
+| *Liponyssoides sanguineus* | *R. akari* (rikettsiyal çiçek) | Çoğalır | 7.1
+
+### Bir vektör–etken çiftini üç soruyla sınamak
+Bir çiftin doğru olup olmadığını sormak için üç noktaya bakılır:
+1. **Biyoloji:** Vektör etkenin konağından kan emer mi ve etken vektörün içinde yaşayabilir mi? Kan emmeyen bir böcek (hamam böceği) ya da etkenin yaşayamayacağı bir böcek vektör olamaz.
+2. **Bulaş yolu:** Etken hangi yolla insana geçer: tükürük, dışkı, ezilme, mekanik? Yolu vektörün biyolojisi belirler: örneğin kum piresi hiçbir etken taşımaz, tungiyaz kendi başına hastalıktır.
+3. **Coğrafya ve konak:** Vektör ve etken aynı bölgede, aynı konaklar arasında dolaşıyor mu? Yeni Dünya tatarcığı *Lutzomyia* Avrupa'da *Leishmania* yaymaz.
+
+==*Xenopsylla cheopis* (sıçan piresi) *Yersinia pestis*'i (veba) taşır==: doğru eşleşme budur. Aynı sınavda öteki çiftler bu üç soruya takılır. *Tunga penetrans*–*R. conorii* yanlıştır: *Tunga* etken taşımaz, tungiyaz yapar; *R. conorii*'yi *Rhipicephalus sanguineus* kenesi taşır. *Culex pipiens*–*Leptospira* yanlıştır: *Leptospira* hayvan idrarıyla ve kirli sudan bulaşır (8.2), sivrisinek bu zincirde yoktur. *Lutzomyia*–Dobrava virüsü yanlıştır: *Lutzomyia* Yeni Dünya tatarcığıdır ve *Leishmania* ile *Bartonella bacilliformis* taşır; Dobrava hantavirüsü kemirgenin idrar ve dışkısından yayılan aerosolle bulaşır (9.2). *Phlebotomus papatasi*–*R. typhi* yanlıştır: *R. typhi*'yi pire taşır; *P. papatasi* *Leishmania major* ve tatarcık humması virüslerini taşır.
 
 @OZET
-- Biyolojik vektörde etken ya çoğalır (çoğaltıcı: pirede Yersinia) ya da bir evreyi tamamlar (geliştirici: sivrisinekte W. bancrofti); sıtma hem çoğalır hem gelişir.
-- Sivrisinek cinsleri: Anopheles=sıtma, Aedes=dang/Zika/sarı humma/chikungunya, Culex=Batı Nil/Japon ensefaliti/filaryaz.
-- Layşmanyanın (L. donovani dahil) vektörü/arakonağı tatarcık (Phlebotomus papatasi).
-- Keneler: sert (Ixodidae, skutumlu) / yumuşak (Argasidae); transstadial ve transovaryal geçişle rezervuar gibi davranır. KKKA'nın TR primer vektörü Hyalomma marginatum (sert kene); Ornithodoros/Argas yumuşak, KKKA vektörü değil.
-- Veba: Xenopsylla cheopis – Yersinia pestis; ön mide tıkanması ısrarlı ısırığa ve bulaşa yol açar. Formları: hıyarcıklı (bubonik, en sık), septisemik, pnömonik (en ölümcül, insandan insana damlacık), gastrointestinal. Pire türleri farklı etken kümeleri taşır (Pulex: veba + R. mooseri + H. nana/diminuta + Dipylidium; Nosopsyllus: + tularemi; Tunga penetrans: deriye gömülür = tungiyaz).
-- Epidemik tifüs (R. prowazekii) vücut bitiyle, dışkı + kaşıma yoluyla bulaşır (ısırıkla değil). Brill-Zinsser = nüks; siper humması = B. quintana, yine bit.
-- Tabanid mekanik vektör (tularemi, Loa loa, şarbon). A. marginale sığır patojenidir, insan patojeni olmadığı için "insan için vektör kabul edilmez"; tabanidler onu sığırlar arasında taşır.
-- Diğer kan emen sinekler: tsetse (Glossina) = Afrika uyku hastalığı (T. brucei gambiense kronik / rhodesiense akut); triatom/Rhodnius (öpücük böceği) = Chagas (T. cruzi, dışkı yoluyla); karasinek (Simuliidae) = onkoserkiyaz/nehir körlüğü (Onchocerca). "Vektör mü?" tuzağı: Hymenoptera (arı/karınca) ve Lonomia (tırtıl) venomludur ama vektör DEĞİLDİR.
-- Magot = yara temizliğinde kullanılan steril sinek larvası (tedavi). Deriye tünel açan ektoparazit = Sarcoptes (uyuz). Zorunlu miyaz etkeni = Dermatobia hominis. Tahtakurusu kan emer ama hastalık taşımaz.
+- Sivrisinekte dört evre vardır (yumurta, larva, pupa, erişkin); yalnızca dişi kan emer (gonotrofik döngü). *Anopheles*: larva sifonsuz ve yüzeye paralel, erişkin dinlenirken kuyruğu yukarıda, gece ısırır, yumurtayı tek tek bırakır. *Aedes*: gündüz ısırır, küçük kaplarda ürer, yumurta kurumaya dayanır (diyapoz). *Culex*: gece ısırır, yumurta sal biçimindedir. *Ae. albopictus* Türkiye'de 2011'den beri Trakya ve Karadeniz'de bulunur.
+- Tatarcık 2-3 mm'dir, gece ısırır, larvası nemli organik toprakta gelişir (su istemez); *Phlebotomus* Eski Dünya, *Lutzomyia* Yeni Dünya'dadır; ince gözlü cibinlik gerekir.
+- Kene yumurta-larva (6 bacak)-nimf (8 bacak)-erişkin evrelerinden geçer; her evre bir kan öğünü ister. Sert kene (skutumlu) günlerce, yumuşak kene dakikalar-saatler içinde beslenir. Transstadial ve transovaryal geçiş vektörlüğü sürdürür. Kene ince uçlu cımbızla ağız parçası yakınından, sıkmadan çıkarılır; Lyme için 36-48 saatten kısa süre bulaş riskini çok azaltır.
+- KKKA'nın primer vektörü *Hyalomma marginatum*'dur; *Ornithodoros* ve *Argas* yumuşak kenedir ve KKKA vektörü değildir.
+- Pirenin çoğu (yaklaşık %95) çevrededir; pupa koza içinde aylarca bekleyebilir, bu yüzden hayvan tedavisi çevre temizliğiyle birlikte yapılır. *X. cheopis* veba (*Y. pestis*), *R. typhi*'yi dışkısıyla taşır.
+- Tabanid mekanik vektördür (tularemi, şarbon) ve *Loa loa* için biyolojik vektördür; *A. marginale* sığır patojenidir, insanda hastalık yapmaz.
+- Uyuz: *Sarcoptes scabiei var. hominis* stratum corneum'da tünel açar; gece artan kaşıntı gecikmiş tip aşırı duyarlılıktan doğar. İlk seçenek permetrin %5; oral ivermektin yumurtaya etkisizdir ve ikinci doz gerekir; ev halkı eşzamanlı tedavi edilir.
+- Bit: baş, vücut ve kasık biti; vücut biti epidemik tifüs, epidemik dönek ateş ve siper humması etkenlerini taşır; ısıya duyarlı olduğu için ateşli konağı terk eder.
+- Miyaz: *Dermatobia hominis* zorunlu miyaz etkenidir ve yumurtasını kan emen başka bir böceğe yapıştırır (forezi); magot, iyileşmeyen yaralarda kullanılan steril *Lucilia sericata* larvasıdır.
+- Tungiyaz: döllenmiş dişi *Tunga penetrans* ayak derisine gömülür; ortasında siyah nokta olan beyaz nodül yapar; dimetikon ya da steril çıkarma ve tetanoz profilaksisi uygulanır.
+- Tahtakurusu geceleri üçlü sıra ısırır; hastalık bulaştırdığı gösterilmemiştir; ısı ve buharla temizlenir (piretroid direnci yaygındır). *Demodex* kıl folikülünde yaşar, kirpikte collarette yapar (tedavi: çay ağacı yağı, lotilaner).
 @/OZET
+@YENISORULAR
+@YENISORU
+T: Anopheles'in özellikleri
+S: Bir sıtma bölgesinde durgun suyun yüzeyinde, solunum borusu (sifon) taşımayan ve su yüzeyine paralel yatan larvalar bulunmuştur. Bu larvaların erişkini için aşağıdakilerden hangisi doğrudur?
+A) Dinlenirken gövdesini yüzeye paralel tutar
+B) Yumurtalarını su yüzeyinde sal biçiminde kümeler
+C) Dinlenirken karın ucu yukarıda, gövdesi yüzeyle açı yapar ve başlıca gece ısırır
+D) Gündüz ısırır ve dang virüsünü taşır
+E) Yumurtalarını su çizgisinin üstündeki nemli yüzeye bırakır ve yumurtalar su yükselince açılır
+D: C
+X: C doğrudur. Sifonu olmayan, yüzeye paralel larva *Anopheles* larvasıdır; erişkin dinlenirken gövdesi yüzeyle açı yapar ve başlıca gece ısırır.
+X: A yanlıştır: yüzeye paralel dinlenme *Culex* ve *Aedes* erişkinlerinin duruşudur. B yanlıştır: sal biçimli yumurta kümesi *Culex*'e özgüdür; *Anopheles* yumurtaları tek tek bırakır. D yanlıştır: gündüz ısıran ve dang taşıyan *Aedes*'tir. E yanlıştır: yumurtayı su çizgisinin üstüne bırakıp su yükselince açılmasını bekleyen *Aedes*'tir.
+T: Aedes'e karşı önlemler
+S: Dang görülen bir bölgede gündüz ısıran *Aedes aegypti*'ye karşı aşağıdaki önlemlerden hangisi tek başına en az koruma sağlar?
+A) Ev çevresindeki kapların haftalık boşaltılıp ovulması
+B) Açıkta kalan cilde kovucu sürülmesi
+C) Gece yatağın üzerine insektisitli cibinlik asılması
+D) Pencerelere tel takılması
+E) Uzun kollu giysi giyilmesi
+D: C
+X: C doğrudur. Cibinlik uyuyan kişiyi gece korur; *Aedes* ise gündüz ısırdığından asıl ısırma saatini kapsamaz.
+X: A yumurta bırakılan kapları ortadan kaldırarak kaynağı azaltır; B ve E gündüz açıktaki deriyi korur; D iç ortama giren sivrisineği keser. Dördü de gündüz ısırığı önleyen ya da kaynağı azaltan yöntemlerdir.
+T: Tatarcık
+S: *Phlebotomus papatasi* ile ilgili aşağıdakilerden hangisi doğrudur?
+A) Larvaları durgun suda gelişir
+B) 2-3 mm boyundadır, sessiz ve kısa sıçramalarla uçar; standart cibinlik gözlerinden geçebilir
+C) Başlıca gündüz ısırır
+D) Yalnızca erkekleri kan emer
+E) Sıtma etkeni *Plasmodium*'u taşır
+D: B
+X: B doğrudur. Tatarcık küçüktür ve standart cibinlik gözlerinden geçer; bu yüzden ince gözlü cibinlik ve kovucu gerekir.
+X: A yanlıştır: larvalar su istemez, hayvan barınağı ve duvar çatlağı gibi nemli organik toprakta gelişir. C yanlıştır: tatarcık alacakaranlıkta ve gece ısırır. D yanlıştır: yalnızca dişiler kan emer. E yanlıştır: *Plasmodium*'u *Anopheles* taşır; tatarcık *Leishmania* ile tatarcık humması ve Toskana virüslerini taşır.
+T: Kene larvası
+S: Sert kenelerde yumurtadan çıkan larva evresiyle ilgili aşağıdakilerden hangisi doğrudur?
+A) Dört çift bacağı vardır
+B) Altı bacaklıdır ve ilk kan öğününü alıp nimfe dönüşür
+C) Kan emmez
+D) İnsanı yalnızca erişkin evre ısırır
+E) Hiçbir etkenle enfekte olamaz
+D: B
+X: B doğrudur. Larva altı bacaklıdır; bir konaktan kan emer ve nimfe dönüşür.
+X: A yanlıştır: dört çift bacak nimf ve erişkindedir. C yanlıştır: larva, nimf ve erişkin dişi kan emer. D yanlıştır: nimf de insanı ısırır; küçük olduğu için fark edilmez ve çok sayıda bulaşa yol açar. E yanlıştır: larva enfekte konaktan kan emerek etkeni alabilir; bazı etkenler ayrıca yumurtadan geçer (transovaryal).
+T: Kene çıkarma
+S: Kolunda sert kene bulunan bir hasta başvuruyor. Aşağıdakilerden hangisi uygun yaklaşımdır?
+A) Kenenin üstüne yağ, alkol ya da vazelin sürüp kendiliğinden düşmesini beklemek
+B) İnce uçlu cımbızla ağız parçalarına yakın yerden tutup yavaşça ve dik çekmek, gövdeyi sıkmamak, sonra bölgeyi dezenfekte etmek
+C) Gövdesini parmakla sıkıp hızla çevirerek çıkarmak
+D) Kenenin üzerine kızgın iğne değdirmek
+E) Her kene ısırığında hemen antibiyotik başlamak
+D: B
+X: B doğrudur. Gövdeyi sıkmak içindekileri deriye boşaltır; yavaş ve düzgün çekmek ağız parçalarının kopmasını önler.
+X: A ve D yanlıştır: yağ, alkol ve ısı kenenin kusmasını ve tükürük salgılamasını artırıp etken geçişini hızlandırabilir. C yanlıştır: sıkmak ve çevirmek ağız parçalarını koparır. E yanlıştır: her kene ısırığında antibiyotik gerekmez; karar ısırığın süresine, bölgenin enfeksiyon riskine ve belirtilere bağlıdır.
+T: Pire popülasyonu
+S: Köpeği pireli olan bir aile köpeğe ilaç uyguladığı hâlde birkaç hafta sonra evde yeniden pire görmektedir. En olası açıklama aşağıdakilerden hangisidir?
+A) Pire yalnızca köpekte yaşar
+B) Pire popülasyonunun çoğu (yumurta, larva, koza içinde pupa) çevrededir; pupalar aylarca bekleyip yeni erişkinler çıkarır
+C) Pireler ilaçlara doğal olarak dirençlidir
+D) İnsan pirenin kalıcı konağıdır
+E) Pireler uçarak komşu evlerden gelir
+D: B
+X: B doğrudur. Erişkin pire popülasyonun küçük bir kısmıdır; geri kalan çevrede gelişir. Bu yüzden hayvan tedavisine halı ve yatak çevresinin temizliği eklenir.
+X: A yanlıştır: pire kedi, köpek, kemirgen ve insanı ısırır, ama üreme yeri çevredir. C yanlıştır: sorun duyarlılık değil, ilacın çevredeki evreleri kapsamamasıdır. D yanlıştır: insan pirenin yan konağıdır. E yanlıştır: pire uçamaz, kısa mesafe sıçrar.
+T: Vücut biti
+S: Epidemik tifüslü ateşli bir hastanın giysilerindeki vücut bitlerinin salgını yayması aşağıdaki mekanizmalardan hangisiyle açıklanır?
+A) Bit ısıya duyarlıdır; ateşli ya da ölen konağı terk edip yakındaki sağlam kişiye geçer
+B) Bit uçarak yayılır
+C) Bit etkeni ısırarak enjekte eder
+D) Bit konak dışında aylarca yaşar
+E) Bit yumurtasıyla etkeni bırakır
+D: A
+X: A doğrudur. Salgında ateşli hastayı bırakan bit yanındakine geçer ve *R. prowazekii*'yi taşır.
+X: B yanlıştır: bit uçmaz, yürür. C yanlıştır: *R. prowazekii* bitin dışkısıyla bırakılır ve kaşıma ile deri çiziklerinden girer. D yanlıştır: bit konak dışında yalnızca günler yaşar. E yanlıştır: yumurta (nit) saç ve giysiye yapışır ve etken bulaştırmaz.
+T: Uyuz tedavisi
+S: Bir huzurevinde uyuz salgınında oral ivermektin tek doz verilen kişilerde iki hafta sonra yeni lezyonlar çıkmıştır. En olası neden aşağıdakilerden hangisidir?
+A) İvermektin akarlara etkisizdir
+B) İvermektin yumurtaları öldürmez; yumurtadan çıkan akarlar için 7-14 gün sonra ikinci doz gerekir
+C) Hastalar permetrine alerjiktir
+D) Uyuz akarı ivermektine doğal olarak dirençlidir
+E) Tablo uyuz değil, bit enfestasyonudur
+D: B
+X: B doğrudur. Yumurtalar ivermektinden etkilenmez; 3-4 günde açılan yumurtalardan çıkan akarlar tedaviyi atlatır.
+X: A yanlıştır: ivermektin yaşayan akarlara glutamat kapılı klor kanalı üzerinden etkilidir. C yanlıştır: permetrin uygulanmamıştır. D yanlıştır: gerçek direnç seyrektir; başarısızlığın çoğu uygulama kaynaklıdır. E yanlıştır: soru uyuz salgınını tanımlar.
+T: Dermatobia'nın bulaşı
+S: *Dermatobia hominis* yumurtalarının insan derisine ulaşması aşağıdakilerden hangisiyle olur?
+A) Dişi sinek yumurtalarını insanın yarasına doğrudan bırakır
+B) Yumurtalar kan emen başka bir böceğin karnına yapıştırılır ve böcek insana konunca larva çıkar
+C) Yumurtalar bulaşık suyla yutulur
+D) Larvalar kumlu toprakta bekler ve çıplak ayağa girer
+E) Yumurtalar kan emen sineğin tükürüğüyle enjekte edilir
+D: B
+X: B doğrudur. Buna forezi denir; taşıyıcı etken bulaştırmaz, yalnızca yumurtayı getirir.
+X: A yanlıştır: yaraya doğrudan yumurta bırakmak *Cochliomyia* ve *Wohlfahrtia* gibi yara miyazı sineklerinin yoludur. C yanlıştır: yutulan larva yalancı miyaz yapar. D yanlıştır: toprağa ve çamaşıra bırakılan yumurtadan deriye girmek *Cordylobia*'nın yoludur; kum piresi (*Tunga*) ise larva değil, döllenmiş dişi pire olarak girer. E yanlıştır: yumurta tükürükle enjekte edilmez.
+T: Tungiyaz
+S: Latin Amerika'da plajda yalın ayak dolaşan bir gezginin ayak parmak arasında, ortasında siyah nokta bulunan ağrılı beyaz bir nodül vardır. Aşağıdakilerden hangisi doğrudur?
+A) Etken akardır; permetrin uygulanır
+B) Etken *Tunga penetrans*'in döllenmiş dişisidir; topikal dimetikon ya da steril çıkarma ve tetanoz profilaksisi uygulanır
+C) Etken *Dermatobia* larvasıdır; ivermektin tek başına yeterlidir
+D) Etken kenedir; cımbızla çıkarılır
+E) Etken bittir; saç kesilir
+D: B
+X: B doğrudur. Dişi pire derinin içine gömülür, arka ucu siyah nokta olarak görünür; lezyon toprakla temas ettiği için tetanoz profilaksisi gerekir.
+X: A yanlıştır: akar uyuz yapar ve tünel açar; tungiyazda permetrin tedavi değildir. C yanlıştır: *Dermatobia* larvası deri altında gelişir; ayakta siyah noktalı beyaz nodül yapan, plajla ilişkili tablo kum piresidir ve ivermektin tungiyazda etkisizdir. D yanlıştır: kene yüzeye yapışır, deriye gömülmez. E yanlıştır: bit saç ve giysidedir, deriye gömülmez.
+T: Demodex blefariti
+S: Kirpik dibinde mansete benzer silindirik kabuklar ve kaşıntıyla başvuran hastada en olası etken ve ilaç aşağıdakilerden hangisidir?
+A) *Sarcoptes scabiei*; permetrin
+B) *Demodex*; çay ağacı yağıyla kirpik temizliği ya da lotilaner
+C) *Pediculus humanus capitis*; dimetikon
+D) *Phthirus pubis*; vazelin
+E) *Staphylococcus aureus*; yalnızca antibiyotik
+D: B
+X: B doğrudur. Kirpik dibindeki silindirik kabuklar (collarette) *Demodex* blefaritinin en özgül bulgusudur; lotilaner akarın GABA kapılı klor kanalını bloke eder.
+X: A yanlıştır: uyuz akarı tünel açar, kirpik folikülünde yaşamaz. C ve D yanlıştır: bit ve kasık biti kirpikte nit ve bit bırakır (çocukta kirpik biti istismarı düşündürür), ama collarette yapmaz. E yanlıştır: bakteriyel blefarit kabuk yapar, ancak silindirik collarette *Demodex*'e özgüdür.
+T: Vektör–etken eşleşmesi
+S: Aşağıdaki vektör–etken çiftlerinden hangisi doğrudur?
+A) *Ixodes ricinus*–*Leishmania*
+B) *Simulium*–*Loa loa*
+C) *Ornithodoros*–*Borrelia* (endemik dönek ateş)
+D) *Chrysops*–*Onchocerca volvulus*
+E) *Glossina*–*Trypanosoma cruzi*
+D: C
+X: C doğrudur. Yumuşak kene *Ornithodoros* endemik dönek ateşin vektörüdür.
+X: A yanlıştır: *Leishmania*'yı tatarcık taşır; *Ixodes* Lyme ve TBE vektörüdür. B yanlıştır: *Loa loa*'yı *Chrysops* taşır; *Simulium* *Onchocerca*'yı taşır. D yanlıştır: *Onchocerca volvulus*'u *Simulium* taşır. E yanlıştır: *Glossina* *T. brucei*'yi taşır; *T. cruzi*'yi triatomlar taşır.
+T: Tahtakurusu
+S: Tahtakurusu (*Cimex lectularius*) ile ilgili aşağıdakilerden hangisi doğrudur?
+A) Bilinen başlıca vektördür ve Chagas hastalığını taşır
+B) Geceleri açıkta kalan deriyi sıra sıra ısırır; insana hastalık bulaştırdığı gösterilmemiştir
+C) Uçarak yayılır
+D) Kan emmeden yaşar
+E) Piretroidler tek başına her zaman etkilidir
+D: B
+X: B doğrudur. Isırık ağrısız olduğu için kişi uykuda fark etmez; çevre ısı ve buhar ile temizlenir.
+X: A yanlıştır: Chagas hastalığını triatomlar taşır; tahtakurusu bilinen bir vektör değildir. C yanlıştır: kanatsızdır, yürüyerek ve eşya ile taşınarak yayılır. D yanlıştır: her evre kan emer ve beslenmeden uzun süre dayanır, ama kan öğünü olmadan evre değiştiremez. E yanlıştır: piretroid direnci çok yaygındır.
+@/YENISORU
 @SORULAR
