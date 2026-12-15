@@ -1,67 +1,660 @@
-# 11 | Layşmanya, Tripanozoma, Toksoplazma ve kan-doku protozoonları | s11
-@KANCA Bu bölümün parazitleri ortak bir numara kullanır: bizi yiyecek olan hücrenin, yani makrofajın tam içine girip onu bir "ev" gibi kullanırlar. Bağışıklık sisteminin katili, parazitin sığınağına dönüşür. Peki vücudun bu Truva atını nasıl fark edip yıktığını — ve neden AIDS'te bu parazitlerin uyanıp öldürdüğünü — hiç düşündünüz mü? || Modül 8 · Antiprotozoal + Vektörler sunumları
-@HEDEF Leishmania'nın kum sineği–makrofaj döngüsünü ve amastigot/promastigot formlarını adım adım kurmak ;; Trypanosoma'nın iki büyük hastalığını (Chagas, Afrika uyku hastalığı) vektör ve klinikle ayırmak ;; Toxoplasma'nın takizoit/bradizoit/ookist formlarını ve kedi–insan döngüsünü açıklamak ;; Kan-doku protozoonlarını lümen (bağırsak) protozoonlarından ayırmak ve istisnaları (E. histolytica, Trichomonas, Cryptosporidium) yerleştirmek
+# 11 | Layşmanyaz, tripanozomiyaz ve toksoplazmoz: her biri tek panel | s11
+@KANCA Bu bölümdeki üç parazit bağışıklık sistemini üç ayrı yolla atlatır. *Leishmania*, bizi savunan hücrenin, makrofajın tam içine yerleşir. *Trypanosoma brucei*, yüzeyindeki kaplamayı durmadan değiştirerek antikorların hep bir adım önünde kalır. *Toxoplasma* ise beyinde ve kasta bir kistin içinde yıllarca uyur, bağışıklık zayıflayınca uyanır. Üç hastalığın her biri bu bölümde başından sonuna, etkeninden ilacına kadar tek bir yerde anlatılıyor. || Modül 8 · Vektörler ve Antiprotozoal sunumları
+@HEDEF Layşmanyazı (etken, tatarcık, makrofaj içi yaşam döngüsü, klinik formlar, tanı, tedavi, korunma) baştan sona kurmak ;; Şark çıbanının Türkiye'de neden ve kimlerde arttığını mekanizmasıyla açıklamak ;; Chagas hastalığı ile Afrika uyku hastalığını vektör, bulaş yolu, patogenez, klinik, tanı ve ilaç düzeyinde birbirinden ayırmak ;; Toxoplasma'nın formlarını (takizoit, bradizoit, ookist), kedi–insan döngüsünü, konjenital ve immünsüprese hastadaki tabloyu anlatmak ;; Üç hastalığın ilaçlarını mekanizmalarıyla eşleştirmek
 @KAVRAMLAR
-Amastigot | Kamçısı dışarı çıkmayan, yuvarlak, **hücre içi** form. Leishmania'nın insandaki (makrofaj içi) formu ve T. cruzi'nin dokudaki formu budur.
-Promastigot | Uzun, öne doğru tek kamçılı, **hücre dışı** form. Leishmania'nın kum sineğinde ve kültürde (NNN besiyeri) ürediği formdur.
-Tripomastigot | Kamçısı gövde boyunca "dalgalı zar" yapan, **kanda dolaşan** Trypanosoma formu.
-Takizoit | Toxoplasma'nın hızlı bölünen, akut dönem formu; hücreleri doldurup "psödokist" yapar, plasentayı geçen formdur.
-Bradizoit | Toxoplasma'nın yavaş, latent formu; beyin ve kasta **gerçek doku kisti** içinde bekler, bağışıklık düşünce uyanır.
-RES | Retiküloendotelyal sistem: dalak, karaciğer, kemik iliği ve lenf nodlarındaki makrofaj ağı. L. donovani buraya yerleşir.
-Lümen protozoonu | Bağırsak/ürogenital boşlukta yaşayıp kana-dokuya girmeyen protozoon (Giardia, Balantidium, Entamoeba coli gibi); kan-doku protozoonlarının karşıtı.
+Kinetoplast | *Leishmania* ve *Trypanosoma* gibi kinetoplastid protozoonların tek büyük mitokondrisinin içindeki yoğun DNA kümesi. Giemsa ile çekirdeğin yanında küçük, koyu bir çubuk gibi boyanır ve bu parazitleri mikroskopta tanımanın ipuçlarından biridir.
+Amastigot | Yuvarlak ya da oval, serbest kamçısı olmayan, hücrenin içinde yaşayan form. *Leishmania*'nın insandaki, *T. cruzi*'nin dokudaki formudur.
+Promastigot | Uzun ve ince, ön ucundan çıkan tek serbest kamçısıyla yüzen, hücre dışı form. *Leishmania*'nın tatarcığın bağırsağındaki ve besiyerindeki formudur.
+Epimastigot | Kamçısı çekirdeğin önünden çıkıp hücre yüzeyinde kısa bir "dalgalı zar" oluşturan form. Tripanozomların böceğin içinde çoğalan formudur.
+Tripomastigot | Kamçısı gövde boyunca uzanıp belirgin bir dalgalı zar oluşturan, kanda yüzen form. *T. cruzi* ve *T. brucei*'nin insanda dolaşan, bulaştırıcı formudur.
+Makrofaj ve RES | Makrofaj: mikropları ve hücre artıklarını yutup sindirmeye çalışan büyük bağışıklık hücresi. RES (retikülo-endotelyal sistem): dalak, karaciğer, kemik iliği ve lenf nodlarındaki yerleşik makrofaj ağı. Visseral layşmanyaz bu ağı parazitle doldurur.
+Fagozom ve fagolizozom | Makrofajın yuttuğu partikülü içine aldığı kesecik fagozomdur. Sindirim enzimleri taşıyan lizozomla birleşince fagolizozom olur; içi asidik ve enzimle doludur, normalde yutulan mikrobun öldüğü yerdir.
+Antroponoz ve zoonoz | Antroponoz: bulaş zinciri insandan vektör aracılığıyla yine insana döner, kaynak insandır. Zoonoz: kaynak (rezervuar) hayvandır, insan döngüye rastlantısal olarak katılır.
+Rezervuar | Parazitin doğada sürekli bulunduğu ve vektöre kaynaklık eden konak (insan, köpek, kemirgen, sığır olabilir).
+DTH ve Montenegro testi | DTH (gecikmiş tip aşırı duyarlılık): T hücrelerinin yönettiği, 48-72 saatte gelişen deri tepkisi. Montenegro (leishmanin) testi: ölü promastigot antijeninin deriye verilip endürasyona bakıldığı, hücresel bağışıklığı ölçen deri testi.
+Pansitopeni | Kandaki eritrosit, lökosit ve trombositin birlikte azalması.
+VSG ve antijenik değişim | *T. brucei*'nin yüzeyini örten yoğun glikoprotein kılıfı (VSG, değişken yüzey glikoproteini). Parazit kılıfın türünü periyodik olarak değiştirir; konağın bir önceki kılıfa karşı ürettiği antikor yeni kılıfa etki etmez.
+Tsetse (Glossina) | Afrika uyku hastalığını bulaştıran, kan emen sinek cinsi; hem dişisi hem erkeği ısırır ve yalnızca Afrika'da yaşar.
+Triatom (redüvid) böceği | Chagas hastalığını bulaştıran "öpücük böceği". Geceleri uyuyan insanın açıktaki derisini, sık sık yüzünü sokar ve kan emerken dışkılar.
+Takizoit | *Toxoplasma*'nın hızlı bölünen akut dönem formu; her çekirdekli hücreye girer, plasentayı geçer.
+Bradizoit ve doku kisti | *Toxoplasma*'nın yavaş bölünen, uyuyan formu. Beyinde, kalpte, iskelet kasında ve retinada, duvarı olan gerçek bir doku kistinin içinde yıllarca yaşar.
+Psödokist | Enfekte hücrenin içinde biriken takizoit kümesi. Gerçek bir kist duvarı yoktur; hücre yırtılınca dağılır.
+Ookist ve sporozoit | Ookist: kedi dışkısıyla atılan, dış ortamda aylarca yaşayan *Toxoplasma* yapısı. Dış ortamda olgunlaşınca içinde sporozoitler oluşur ve bulaştırıcı hâle gelir.
+Son konak ve ara konak | Son (kesin) konak: parazitin eşeyli üremesinin gerçekleştiği konak (*Toxoplasma*'da kedigiller). Ara konak: eşeysiz formların yaşadığı konak (insan, koyun, domuz, kuşlar).
+TORCH | Gebelikte plasentadan geçip bebeğe zarar verebilen enfeksiyonların kısaltması: Toxoplasma, Other (sifiliz vb.), Rubella, Cytomegalovirus, Herpes.
+Folat sentezi ve folinik asit | Birçok parazit DNA yapımı için gereken folat vitaminini kendisi sentezler; insan hücresi ise besinden alır. Folinik asit (lökovorin) folatın hazır, aktif biçimidir: insan hücresi kullanır, *Toxoplasma* kullanamaz. Bu yüzden folat sentezini bozan ilaçların kemik iliğine zararını azaltmak için verilir.
 @/KAVRAMLAR
 
-## 11.1 Leishmania: makrofajın içindeki kiracı
-@GORSEL leishmania_dongu.png | 0.64 | Leishmania döngüsü: kum sineğinde promastigot, insan makrofajında amastigot. Soldaki döngü vektör–konak geçişini gösterir.
-Leishmania'yı anlamanın anahtarı tek bir cümlede: ==bu parazit, bizi savunan hücrenin (makrofaj) tam içine yerleşir.== Döngüyü adım adım kuralım:
+## 11.1 Layşmanyaz: etkenler, dünya ve Türkiye
+**Layşmanyaz (leishmaniasis)**, *Leishmania* cinsi tek hücreli parazitlerin yol açtığı, ==tatarcık (kum sineği) ısırığıyla bulaşan== bir hastalık grubudur. "Grup" denmesinin nedeni, aynı cinsin farklı türlerinin birbirine hiç benzemeyen üç tablo yapmasıdır: derideki iyileşmeyen ülser (**kutanöz layşmanyaz**; Türkiye'de ==**şark çıbanı**==), burun ve ağız mukozasını yıkan **mukokutanöz layşmanyaz** ve karaciğer, dalak, kemik iliği gibi iç organları tutan, tedavi edilmezse hemen her zaman ölümcül olan **visseral layşmanyaz** (==**kala-azar**==). Hangi tablonun gelişeceğini parazitin türü ve konağın bağışıklık yanıtı belirler; bu mekanizmayı 11.3'te kuracağız.
 
-1. Vektör, dişi **kum sineğidir** (*Phlebotomus* — Eski Dünya; *Lutzomyia* — Yeni Dünya). Sinek kan emerken deriye ==**promastigot**== (kamçılı form) bırakır.
-2. Deri makrofajları promastigotu "tehlike" sanıp yutar (fagositoz). Ama parazit fagozom içinde ölmek yerine ==**amastigota** (kamçısız, yuvarlak, hücre içi form)== dönüşür ve makrofajın içinde çoğalır.
-3. Makrofaj parazitle dolup patlar; çıkan amastigotlar yeni makrofajlara girer. Böylece ==insandaki form amastigottur== — kemik iliği/dalak yaymasında makrofajların içinde görülen bu yapıya **Leishman-Donovan (LD) cismi** denir.
-4. Başka bir kum sineği enfekte dokudan amastigot alır; sineğin bağırsağında tekrar ==promastigota== döner. Döngü başa sarar.
+**Etken.** *Leishmania* bir protozoondur, yani tek hücreli bir ökaryottur; bakteri ya da virüs değildir. *Trypanosoma* ile birlikte, hücrenin tek büyük mitokondrisinin içinde "kinetoplast" denen yoğun bir DNA kümesi taşıyan kinetoplastid protozoonlar sınıfında yer alır. Bu küme Giemsa ile çekirdeğin yanında küçük, koyu bir çubuk gibi boyanır ve mikroskopta parazit tanımanın ipuçlarından biridir (11.5). Yirmiden fazla türü insanda hastalık yapar. Hepsi iki biçimde yaşar: tatarcığın bağırsağında **promastigot**, omurgalı konağın makrofajının içinde **amastigot** (11.3).
 
-Bu yüzden ==laboratuvarda üretmek istersek promastigot elde ederiz: besiyeri **NNN (Novy–MacNeal–Nicolle) / Tobie** besiyeridir.== Sınavda tek başına "hangi parazitin kültürü NNN'de yapılır?" diye sorulur; cevap daima ==Leishmania=='dır (MacConkey, TSA, Middlebrook, kanlı agar, Francis, CİN agar hep çeldiricidir — bunlar bakteri besiyerleridir).
+Türleri ayırmanın pratik yolu, her birinin hangi coğrafyada, hangi hastalığı ve hangi rezervuarla yaptığını bilmektir:
 
-**Klinik formlar — hangi tür neyi yapar?** Leishmania türleri yerleşim yerlerine göre ayrılır:
-- ==**Visseral layşmanyaz (kala-azar)** = *L. donovani*== (ayrıca Akdeniz/infantil tipte *L. infantum*). Parazit ==RES'e (dalak, karaciğer, kemik iliği) yerleşir==; sonuç: uzun ateş, ==**en çok dalağı büyüten** protozoon hastalığı==, hepatomegali, kilo kaybı ve ==kemik iliği baskılanmasına bağlı **pansitopeni**.==
-- **Kutanöz layşmanyaz (şark çıbanı)** = ==*L. tropica*== (ve *L. major*): ==vektörle bulaşıp **sadece deri lezyonu** yapar, iç organ tutulumu olmaz.==
-- **Mukokutanöz** = *L. braziliensis* (burun/ağız mukozasını yıkar).
-- ==**Diffüz kutanöz** layşmanyaz etkenleri *L. aethiopica, L. mexicana, L. braziliensis, L. major*== gibi türlerdir; ==*L. infantum* diffüz kutanöz etkeni **değildir**== (o visseral/infantil kala-azar yapar — bu ayrım tam da bu yüzden sorulur).
+|= Başlıca Leishmania türleri: coğrafya, klinik tablo, rezervuar ve vektör
+|% 15 22 26 37
+| Tür | Başlıca bölge | Klinik tablo | Rezervuar ve vektör
+| *L. donovani* | Hindistan alt kıtası, Doğu Afrika | ==Visseral layşmanyaz (kala-azar)==; tedaviden sonra deride PKDL | Hindistan'da rezervuar insandır (antroponotik); vektör *P. argentipes*. Doğu Afrika'da *P. orientalis* ve *P. martini*
+| *L. infantum* (Amerika'da eski adı *L. chagasi*) | Akdeniz havzası (Türkiye dahil), Orta Doğu, Orta Asya, Çin, Latin Amerika | Çocuklarda ve bağışıklığı baskılı erişkinlerde visseral (infantil kala-azar); bazen kutanöz | Zoonotik: rezervuar köpek ve tilki. Vektör Akdeniz'de *P. perniciosus*, *P. tobbi*, *P. neglectus*; Latin Amerika'da *Lutzomyia longipalpis*
+| *L. tropica* | Akdeniz, Orta Doğu, Hindistan; Türkiye'de en sık kutanöz tür | ==Kutanöz layşmanyaz (şark çıbanı)==, kuru kentsel tip; nüks eden (recidivans) formu | Çoğunlukla antroponotik (kaynak insan). Vektör *P. sergenti* ve *P. papatasi*
+| *L. major* | Orta Doğu, Kuzey Afrika, Sahel | Kutanöz layşmanyaz, yaş kırsal tip | Zoonotik: çöl kemiricileri. Vektör *P. papatasi*
+| *L. aethiopica* | Etiyopya, Kenya | Kutanöz, ==diffüz kutanöz==, bazen mukokutanöz | Kaya porsuğu (hyrax). Vektör *P. longipes* ve *P. pedifer*
+| *L. mexicana* kompleksi (*L. mexicana*, *L. amazonensis*) | Orta ve Güney Amerika | Kutanöz, ==diffüz kutanöz== | Kemiriciler. Vektör *Lutzomyia* türleri
+| *L. braziliensis* (alt cins *Viannia*) | Orta ve Güney Amerika | Kutanöz ve ==mukokutanöz (espundia)== | Kemiriciler ve diğer yabani hayvanlar. Vektör *Lutzomyia* türleri
 
-@DIKKAT "Donovan cismi" mi, "Leishman-Donovan cismi" mi? | Makrofaj içindeki Leishmania amastigotuna ==**Leishman-Donovan (LD) cismi**== denir. Tek başına "**Donovan cismi**" ise granüloma inguinale (*Klebsiella granulomatis*) tanısındaki hücre içi yapıdır — ==layşmanyazda "Donovan cisimciği" ifadesi bu yüzden çeldiricidir.== L. donovani'de amastigot, Giemsa ile makrofaj içinde, kemik iliği/lenf nodu/dalak yaymasında görülür; NNN besiyerinde ise promastigot ürer.
+Tabloyu okumanın iki kolay yolu vardır. Birincisi coğrafyadır: Eski Dünya'da (Avrupa, Asya, Afrika) vektör *Phlebotomus* cinsi tatarcıklardır, Yeni Dünya'da (Amerika) *Lutzomyia* cinsi; türler de buna göre ayrılır. İkincisi kaynaktır: kaynağı insan olan türlerde (*L. donovani*, *L. tropica*) hastayı bulup tedavi etmek bulaş zincirini keser; kaynağı hayvan olan türlerde (*L. infantum*, *L. major*) insanı tedavi etmek yetmez, çünkü hayvan rezervuarı döngüyü sürdürmeye devam eder (11.7).
 
-@BIL Vücut bu kiracıyı nasıl atar? | Leishmania hücre içinde olduğu için antikorlar ona ulaşamaz; iş ==**hücresel (Th1) bağışıklığa**== kalır. ==**IFN-γ ve TNF-α**, enfekte makrofajı aktive eder; makrofaj nitrik oksit üretip içindeki amastigotu öldürür.== "İntrasellüler parazitin eliminasyonunda hangi sitokin rol oynar?" sorusunun cevabı bu mantıktan gelir: ==TNF-α== (ve IFN-γ). Th2 yanıtı baskınsa parazit temizlenemez ve yayılır — kala-azarın ağırlığının sebebi budur.
+**Dünyada durum.** DSÖ, yaklaşık yüz ülkede görülen layşmanyazda her yıl 600.000 ile 1 milyon arasında yeni kutanöz ve 50.000 ile 90.000 arasında yeni visseral olgu olduğunu tahmin eder. Rakamların aralık olarak verilmesinin nedeni, olguların çoğunun yoksul ve kırsal bölgelerde ortaya çıkıp kayıtlara girmemesidir: visseral olguların yalnızca %25-45'i bildirilir. DSÖ'ye 2024'te bildirilen sayı yaklaşık 211.000 kutanöz ve 13.000 visseral olgudur. Visseral hastalığın yükü ağırlıklı olarak Doğu Afrika, Hindistan alt kıtası ve Brezilya'da toplanır; kutanöz hastalık Orta Doğu ve Akdeniz havzasında (Eski Dünya) ile Orta ve Güney Amerika'da (Yeni Dünya) yoğundur. Hastalık yoksulluk, yetersiz beslenme, kötü konut koşulları ve bağışıklık baskılanması (özellikle HIV) ile birlikte seyrettiği için DSÖ'nün "ihmal edilen tropikal hastalıklar" listesinde yer alır.
 
-## 11.2 Trypanosoma: iki kıta, iki hastalık, iki böcek
-@GORSEL chagas_dongu.png | 0.64 | Chagas (T. cruzi) döngüsü: triatom böceği kan emerken dışkılar; dışkıdaki tripomastigot ısırık/mukozadan girer, dokuda amastigota döner.
-Trypanosoma kanda dolaşan kamçılı bir protozoondur; iki ayrı hastalık yapar ve ikisini **vektör + coğrafya** ile ayırırız:
+**Türkiye'de kutanöz layşmanyaz.** Hastalık klasik olarak Güneydoğu Anadolu, Çukurova ve Akdeniz kıyısındaki illerde görülür; etkenlerin başında ==*L. tropica*== gelir. Aşağıdaki 2012 insidans haritası bu dağılımı gösterir (değerler 100.000 kişide olgu sayısıdır). O yıl 81 ilin 30'unda olgu bildirilmiş, 51 ilde hiç olgu görülmemiştir. En yüksek insidans Şanlıurfa'dadır (yaklaşık 58); onu Osmaniye (yaklaşık 36), Adana (yaklaşık 14) ve Hatay (yaklaşık 11) izler; Muş, Aydın, Mersin, Diyarbakır ve Kahramanmaraş yaklaşık 2 ile 4 arasındadır. Harita, hastalığın Güneydoğu ile Akdeniz kıyısında yoğunlaştığını, ama Ege'de, İç Anadolu'da ve Marmara'da da dağınık olgular bulunduğunu gösterir.
+@GORSEL kl_turkiye.png | 0.7 | Türkiye'de kutanöz layşmanyaz (şark çıbanı) insidans haritası, 2012. Koyu renk yüksek insidanstır: Şanlıurfa, Osmaniye, Adana ve Hatay öne çıkar.
+Yıllara göre seyir de sabit değildir. Aşağıdaki grafikte 1998-2014 arasında yıllık olgu sayısı çoğu yıl 1000 ile 2500 arasında kalır; 2002'de belirgin bir sıçrama olur ve 2004'te yaklaşık 4200 olguyla zirve görülür, sonra sayı yeniden 1500-2000 düzeyine iner.
+@GORSEL kl_yillar.png | 0.62 | Türkiye'de 1998-2014 arasında kutanöz layşmanyaz olgu sayısı (sütunlar) ve 10.000 kişide insidans (çizgi). Zirve 2004'tedir.
 
-**1) Amerikan tripanozomiyazı — Chagas hastalığı (*T. cruzi*).** Vektör ==**triatom/redüvid böceği**== ("öpücük böceği", *Triatoma*). Mekanizma kritik: ==böcek kan emerken aynı anda **dışkılar**; dışkıdaki tripomastigot, ısırık yerine veya göz/ağız mukozasına sürülünce (örselenmiş deri) girer.== Yani ==hastalık böceğin **ısırığıyla değil, dışkısının deriye/mukozaya bulaşmasıyla** geçer.== Parazit ==dokuda amastigota, kanda tripomastigota== döner. Kronik dönemde ==miyokard dokusunda **fibrozis** → disritmi, miyokardda incelme, kardiyak hipertrofi (dilate kardiyomiyopati)== gelişir; ayrıca megaözofagus ve megakolon. Akut dönemde göz kapağında şişlik (Romaña bulgusu) tipiktir.
+**Suriye iç savaşı neden hastalığı artırdı?** Bu artış sunumda ayrıntıyla işlenir ve zinciri adım adım görmek, "kimler zarar görüyor, neden güneydoğuyla sınırlı kalmadı" sorularını tek mantıkla çözer:
+1. Suriye'nin kuzeyi savaştan önce de *L. tropica* için endemiktir; hastalığın eski adlarından biri olan "Halep çıbanı" buradan gelir. Çatışma sırasında teşhis, tedavi ve vektör mücadelesi çöker; tedavi edilmeyen lezyonlar aylarca açık kalır. Kaynağı insan olan bir türde (*L. tropica*) tedavi edilmemiş her hasta, tatarcık için sürekli bir kan ve parazit kaynağıdır.
+2. Yerinden edilen insanlar kalabalık, derme çatma barınaklarda yaşar: kerpiç duvar çatlakları, hayvan barınaklarının yanı ve çoğu kez açık hava. Bunlar tatarcığın hem üreme hem dinlenme yerleridir, ayrıca insan tatarcığa korumasız maruz kalır (cibinlik, ekran, repellent yoktur).
+3. Göçmenler parazitle birlikte Türkiye'ye gelir. Türkiye'de tatarcık zaten vardır; enfekte bir kişiyi ısıran yerli tatarcık parazitle dolar ve sonraki ısırıkta yeni bir insana verir. Yani eksik olan vektör değil, parazit kaynağıydı.
+4. Sonuç olarak olgular Güneydoğu'da yoğunlaşır ve göçmenlerin yerleştiği başka illere de yayılır. Sunumda Gaziantep Üniversitesi Leishmaniasis Tanı ve Tedavi Birimine 2013-2015 yıllarında başvuran hastaları inceleyen iki yayında 635 ve 900 olgu bildirilmiştir; İstanbul'da Haziran 2014-Mayıs 2015 arasında değerlendirilen olguların %52'si 18 yaşın altında, %77'si Suriye uyruklu, %16'sı yakın zamanda Güneydoğu Anadolu'ya gitmiştir.
+5. Sağlık hizmetine ulaşamama, lezyonun geç tedavi edilmesine ve yüzde kalıcı iz bırakmasına da yol açar.
 
-**2) Afrika uyku hastalığı (*T. brucei gambiense* ve *rhodesiense*).** Vektör ==**tsetse sineği** (*Glossina*)==; ==Orta/Batı ve Doğu Afrika'da, büyükbaş hayvan rezervuarından== insana bulaşır. Parazit kana, lenfe ve sonunda ==santral sinir sistemine== geçer: gündüz uykululuğu, bilinç bozukluğu, koma. "Orta Afrika'da büyükbaş hayvandan vektörle bulaşıp uyku hastalığı yapan" tarifinin cevabı daima ==*Trypanosoma*=='dır.
+Zincirin iki sonucu vardır: hastalıktan ==en çok zarar gören kesim savaşla yerinden edilen kişilerdir (yaşam koşullarının bozulması ve sağlık hizmetine erişememe nedeniyle)== ve ==olgular artık yalnızca Güneydoğu Anadolu'yla sınırlı değil, birçok bölgede görülür==. "Yalnızca güneydoğuda görülür" ifadesi bu yüzden artık yanlıştır.
 
-@DIKKAT Chagas'ın bulaşında sık yapılan hata | Sınavda "Chagas sivrisinek ısırması/dışkısı ile bulaşır" ifadesi **yanlış** seçenek olarak konur. Doğrusu: ==vektör **sivrisinek değil, triatom (redüvid) böceğidir**; bulaş böceğin **dışkısıyla** olur, ısırığın kendisiyle değil.== Afrika uyku hastalığının vektörü ise tsetse sineğidir — ikisini karıştırma.
+**Kimi etkiler? Neden çocuklar, neden yüz?** Hastalık ==daha çok küçük çocukları== etkiler; iki neden birleşir. Birincisi bağışıklıktır: endemik bölgede ilk enfeksiyon çoğunlukla çocuklukta geçirilir, iyileşen lezyon aynı türe karşı kalıcı bir bağışıklık bırakır, bu yüzden yetişkinlerin çoğu korunmuştur; hastalanan ya çocuktur ya da bölgeye sonradan gelen, bağışıklığı olmayan kişidir. İkincisi ısırık yeridir: tatarcık açıkta kalan deriyi sokar; uyuyan bir çocukta bu çoğunlukla yüz, kol ve bacaklardır. Bu yüzden klasik vaka şöyledir: ==5 yaşında bir çocuk, yanağında aylardır geçmeyen ülserleşmiş bir yara ile gelir==. Yüzdeki lezyon yaşam boyu sürecek bir iz bırakır; bu da hastalığın yalnızca bir deri sorunu olmadığını, çocuk ve genç kızlarda toplumsal sonuçları olduğunu gösterir.
 
-## 11.3 Toxoplasma: kedi, et ve plasentayı geçen form
-Toxoplasma gondii zorunlu hücre içi bir protozoondur. Döngüsünü iki konakla kurarız:
-- ==**Son (kesin) konak kedidir**==: parazit yalnız kedinin bağırsağında eşeyli çoğalır ve ==dışkıyla **ookist** atılır.==
-- ==**Ara konak insan** (ve diğer memeliler/kuşlar)==: insanda eşeysiz çoğalma olur, parazit dokulara yerleşir.
+**Vektör, aşı ve tedavi (ayrıntı 11.2, 11.6, 11.7).** Vektör ==tatarcıktır, kene değildir==; "vektör kenedir" ifadesi şark çıbanını kene hastalıklarıyla karıştıran klasik bir hatadır. Hastalığın ==tedavisi vardır== (11.6) ama insanda kullanılan ==aşısı yoktur==; bu yüzden korunmada ==vektörle mücadele== önemli bir yer tutar (11.7).
 
-**Bulaş yolları (üçü de sorulur):** (1) kedi dışkısındaki ==ookistin== toprak/su/sebzeyle ağızdan alınması, (2) ==az pişmiş ette **doku kisti (bradizoit)**== alınması, (3) ==**transplasental** geçiş (takizoit)== → konjenital toksoplazmoz, (4) kan/organ nakli.
+**Rezervuar.** Rezervuar, parazitin doğada sürekli bulunduğu ve tatarcığa kaynaklık eden konaktır. *L. tropica* için klasik görüş kentsel döngünün insandan insana (antroponotik) döndüğüdür; *L. major* kemiricileri, *L. infantum* ise başta köpekler olmak üzere kanidleri rezervuar olarak kullanır. Bununla birlikte kentsel kutanöz layşmanyazda en sık ana rezervuarı soran bir sınav sorusunda anahtar ==başıboş köpekleri== doğru saymıştır; diğer seçenekler (küçük ev kemiricileri, göçmen kuşlar, ev tozu akarları, hamam böcekleri) layşmanya rezervuarı değildir. Bu, standart parazitoloji bilgisiyle tam örtüşmez: köpek tür düzeyinde *L. infantum*'un rezervuarıdır, *L. tropica*'nın klasik rezervuarı insandır. Standart bilgi ile anahtar arasındaki fark Notlar bölümünde kayıtlıdır.
 
-**Formlar — hangisi ne iş yapar?**
-1. ==**Takizoit**: hızlı bölünen, **akut dönem** formu; her çekirdekli hücreyi enfekte eder, içini doldurunca "**psödokist**" oluşur.== Takizoit ==**dokulara/organlara yerleşen** ve **plasentayı geçen** formdur== (konjenital enfeksiyondan sorumlu).
-2. ==**Bradizoit**: yavaş bölünen, **latent** form; beyin, kalp/iskelet kası ve retinada **gerçek doku kisti** (kist duvarlı) içinde yıllarca bekler.== Bağışıklık düşünce (AIDS, nakil) uyanıp tekrar takizoite döner.
-3. **Sporozoit**: kedi dışkısındaki ookistin içinde bulunur.
+**Türkiye'de visseral layşmanyaz.** Kala-azar Türkiye'de şark çıbanından çok daha seyrektir ve etkeni ==*L. infantum*==dur; çocuklarda ve bağışıklığı baskılı kişilerde görülür, rezervuar köpektir. 2012 haritasında yalnızca yedi ilde olgu vardır ve insidans çok düşüktür (100.000 kişide 0,01 ile 0,24): en yüksek Antalya ve Adana'da, ardından Manisa, Mersin, Ankara, İzmir ve İstanbul gelir. Dağılım kutanöz hastalıktan farklıdır: kutanöz hastalık Güneydoğu'da, visseral hastalık Akdeniz ve Ege kıyısında toplanır; çünkü iki hastalığın etkeni, rezervuarı ve vektörü farklıdır.
+@GORSEL vl_turkiye.png | 0.7 | Türkiye'de visseral layşmanyaz (kala-azar) insidans haritası, 2012. Olgular Antalya, Adana, Mersin, Manisa gibi kıyı illerinde toplanır.
 
-@DIKKAT Takizoit/bradizoit ve "yanlış form" tuzağı | ==Dokuya yerleşen ve plasentayı geçen form = **takizoit**== (eski adıyla "trofozoit"). Toxoplasma'da **promastigot** diye bir form **yoktur** — "promastigot insandan insana bulaşır" ifadesi bu yüzden yanlıştır (promastigot Leishmania formudur). Ayrıca kavramları ayır: ==**bradizoit** → gerçek doku kisti (kist duvarı var, latent); **takizoit** → psödokist (kist duvarı yok, akut).==
+@DIKKAT Bildirim: şark çıbanı Grup A, kala-azar Grup C | Sunumdaki eski bildirim sistemine göre ==şark çıbanı Grup A==da yer alır: tüm sağlık kuruluşlarından, olgu bazlı ve bildirim zorunludur; ==kala-azar Grup C==dedir: seçilmiş merkezlerden (sentinel) bildirilir. 2019'dan beri gruplama kaldırılmış, Ek-I'de grupsuz tek liste kullanılmaktadır. Aynı listede toksoplazmoz Grup C'de, sıtma Grup A'dadır.
 
-**Klinik:** Bağışıklığı sağlamda genelde sessiz veya servikal lenfadenopati. Gebede ==**konjenital toksoplazmoz**== (koryoretinit, hidrosefali, intrakranyal kalsifikasyon). ==İmmünsüprese hastada (özellikle AIDS) **reaktivasyon**: beyin apsesi/ensefalit, koryoretinit== — "immünsüprese hastada ağır seyreden kan-doku protozoonu" sorusunun cevabı ==Toxoplasma gondii=='dir.
+## 11.2 Tatarcık, rezervuar ve bulaş: parazitin vektördeki yaşamı
+Tatarcığın genel biyolojisi (boyutu, uçuşu, üreme yeri, zoofil-antropofil ve ekzofil-endofil ayrımı) Bölüm 5.1'dedir. Burada yalnızca layşmanyayı ilgilendiren kısım var: hangi tatarcığın hangi parazite uyduğu, parazitin sineğin içinde nasıl bulaştırıcı hâle geldiği ve insana nasıl geçtiği.
 
-**Tanı:** Seroloji; doğrulama/altın standart serolojik test ==**Sabin-Feldman Dye testi (SFD)**=='dir. "Sabin-Feldman Dye testi hangi etkenin tanısında kullanılır?" → daima ==Toxoplasma gondii.==
+**Üç biyolojik özellik bulaşı açıklar.** (1) Kanı yalnızca ==dişi== tatarcık emer, çünkü yumurta gelişimi için kan proteini gerekir; erkekler ve dişiler zaten şekerli bitki özsuyuyla da beslenir. (2) Tatarcık sivrisinek gibi bir kılcal damara iğne sokmaz; küçük ağız parçalarıyla deriyi yırtar ve oluşan küçük kan gölünden emer ("havuz beslenmesi"). Bu yüzden ısırık acıtır, kanamalıdır ve sinek hem tükürüğünü hem de parazitini dermise açık bir yaraya bırakır. (3) Larvalar suda değil, nemli, karanlık, organik artıklı toprakta (kemirici yuvaları, hayvan ağılları, duvar çatlakları) gelişir; bu yüzden durgun suya yönelik larva mücadelesi tatarcığa işlemez (11.7).
 
-## 11.4 Kan-doku mu, lümen mi? Protozoonları yerleştirmek
-Bu başlığın tek bir mantığı var: ==bir protozoon **kanda/iç dokuda** mı yaşıyor, yoksa **bağırsak/ürogenital boşlukta (lümen)** mı?== Sınav bunu onlarca kez, farklı kılıklarda sorar.
+**Hangi tatarcık hangi parazite uyar?** Her tatarcık her *Leishmania* türünü taşıyamaz. Parazit, sineğin içinde kan öğünü sindirilirken bağırsağın yüzeyine tutunmak zorundadır; tutunamayan parazit kan artıklarıyla birlikte dışkıyla atılır. Tutunma, parazit yüzeyindeki LPG (lipofosfoglikan) molekülünün sineğin bağırsak hücrelerindeki alıcıya bağlanmasına dayanır ve bu eşleşme türe özgüdür; ayrıca bazı sineklerin sindirim enzimleri belirli parazitleri öldürür. Sonuç, her türün kendi vektörüne sahip olmasıdır:
+
+|= Parazit–tatarcık eşleşmeleri
+|% 27 38 35
+| Parazit | Tatarcık (Eski Dünya *Phlebotomus*) | Not
+| *L. major* | *P. papatasi* | Eşleşme çok özgüldür; *P. papatasi* tatarcık (üç-gün) humması virüsünü de taşır
+| *L. tropica* | *P. sergenti* | Kentsel (antroponotik) döngünün başlıca vektörüdür; sunumda *P. papatasi* ve *P. sergentii* Türkiye'de en sık görülen iki tatarcık olarak anılır
+| *L. aethiopica* | *P. longipes*, *P. pedifer* | Etiyopya ve Kenya yaylaları
+| *L. donovani* | *P. argentipes* (Hindistan); *P. orientalis*, *P. martini* (Doğu Afrika) | Visseral hastalığın başlıca vektörleri
+| *L. infantum* | *P. perniciosus*, *P. ariasi* (batı Akdeniz); *P. tobbi*, *P. neglectus*, *P. perfiliewi* (doğu Akdeniz) | Yeni Dünya'da *Lutzomyia longipalpis*
+
+@DIKKAT "L. donovani'nin arakonağı hangisidir?" sorusu | Anahtarlar bu soruda ==*Phlebotomus papatasi*==yi işaretlemiştir; seçenekler arasında başka tatarcık yoktur (*Anopheles*, *Ixodes*, *Pediculus*, *Glossina* sırasıyla sıtma, kene, bit ve tsetse vektörleridir). Soru "layşmanyayı taşıyan tatarcık hangisi?" diye okunursa cevap kendiliğinden bulunur. Standart bilgi ise biraz farklıdır: *P. papatasi* en çok *L. major*'ün ve tatarcık humması virüsünün vektörüdür; *L. donovani*'yi asıl taşıyan türler tablodaki *P. argentipes*, *P. orientalis* ve *P. martini*'dir. Tatarcık hem vektör hem de parazitin zorunlu gelişme yeri olduğu için "arakonak" deyimi de kullanılır (Bölüm 4). Bu fark Notlar bölümünde kayıtlıdır.
+
+**Parazit sineğin içinde nasıl bulaştırıcı hâle gelir?** Tatarcık, enfekte bir insan ya da hayvanın derisinden kan emerken makrofajların içindeki ve serbest amastigotları alır. Sineğin içindeki gelişim şöyle ilerler:
+1. Sineğin midesinde kan, etrafını saran ince bir zarın (peritrofik matriks) içinde kalır. Sıcaklığın konak vücudundan sineğe geçerken düşmesi ve ortam pH'ının yükselmesi amastigotu promastigota çevirir; promastigotlar kan öğününün içinde bölünerek çoğalır.
+2. Birkaç gün içinde kan sindirilir ve zar çözülür. Bu noktada parazitin kan artıklarıyla atılmaması gerekir: promastigotlar LPG ile bağırsak hücrelerine tutunur. (Uygun olmayan sinekte tutunma olmaz ve parazit dışarı atılır.)
+3. Tutunan promastigotlar bölünmeye devam eder ve ileri doğru, orta bağırsağın ön ucuna ve orta bağırsakla ön bağırsağı ayıran kapakçığa (stomodeal valv) göç eder. Burada **PSG (promastigot salgı jeli)** denen yapışkan bir madde salgılarlar; jel ön bağırsağı doldurur ve kapakçığı tıkar.
+4. En sonda bölünmeyen, kısa gövdeli, uzun kamçılı ve insan serumundaki bağışıklık proteinlerine (kompleman) dirençli **metasiklik promastigotlar** oluşur. Yalnızca bunlar insanda enfeksiyon başlatabilir. Tüm gelişim yaklaşık bir hafta sürer ve sıcağın gelişimi hızlandırdığı yaz aylarında kısalır.
+
+**İnsana nasıl geçer?** Tıkanmış kapakçık, sineğin kanı normal biçimde emmesini engeller. Sinek aç kalır ve daha sık, daha ısrarlı ısırır; emmeye çalışırken kapakçığın önündeki içerik, yani jel ve metasiklik promastigotlar, ısırık yarasına geri kusulur (regürjitasyon). Tükürük de aynı yaraya karışır ve bulaşı kolaylaştırır: içindeki maddeler damarları genişletir, kanın pıhtılaşmasını engeller ve deri makrofajlarının aktivasyonunu baskılar; yani parazit bağışıklık yanıtı daha kurulmadan yaraya yerleşir. Bu zincirin tamamı sinek içinde gerçekleştiği için bulaş **biyolojiktir** ve parazit sinek içinde hem çoğalıp hem biçim değiştirdiği için tatarcık hem vektör hem de arakonaktır (Bölüm 4-5).
+
+**Bulaşın başka yolları.** Layşmanyaz çok seyrek olarak anneden bebeğe (konjenital), kan nakli ve organ nakli ile bulaşabilir; Akdeniz'de HIV ile enfekte damar içi madde kullananlar arasında ortak enjektör de bir yol olmuştur. Kan nakliyle geçiş mümkündür çünkü amastigotlar kandaki monositlerin içinde de bulunabilir. Kutanöz lezyonlar kişiden kişiye temasla bulaşmaz.
+
+**Rezervuar ve döngü tipleri.** Bulaşın kaynağına göre iki döngü ayırt edilir:
+- **Antroponotik döngü:** insan → tatarcık → insan. Rezervuar insandır: *L. donovani* (Hindistan) ve *L. tropica* (kentsel). Hastayı bulup tedavi etmek döngüyü keser.
+- **Zoonotik döngü:** hayvan → tatarcık → hayvan; insan döngüye rastlantısal girer. *L. major*'de kaynak çöl kemiricileridir; *L. infantum*'da kaynak köpektir. Köpek iyi bir rezervuardır çünkü enfeksiyonu yıllarca taşır, derisinde çok sayıda parazit bulundurur (böylece tatarcık kolayca enfekte olur), insanla birlikte yaşar ve belirti göstermeyen köpek bile bulaştırıcı olabilir. Hasta köpekte kilo kaybı, deri dökülmesi, burun ve kulakta ülser, lenf nodu büyümesi ve uzamış tırnaklar görülür. İnsanı tedavi etmek burada döngüyü bitirmez; köpek rezervuarına ya da vektöre müdahale gerekir.
+
+## 11.3 Yaşam döngüsü, makrofaj ve bağışıklık: hastalık neden böyle seyreder?
+@GORSEL leishmania_dongu.png | 0.62 | Leishmania yaşam döngüsü: tatarcıkta promastigot (hücre dışı), insanda makrofaj içinde amastigot. Üstte tatarcığın içindeki gelişim, altta insandaki hücre içi döngü.
+Layşmanyazı anlamanın anahtarı tek bir gerçektir: ==parazit bizi savunan hücrenin, makrofajın, tam içine yerleşir.== Makrofajın görevi yabancıyı yutup öldürmektir; *Leishmania* ise bu mekanizmayı ele geçirip makrofajı ev ve besin deposu olarak kullanır. Döngüyü insan tarafından adım adım izleyelim:
+
+1. Enfekte tatarcık kan emerken ==**promastigotları**== (kamçılı, hücre dışı form) dermise bırakır. Parazit yaraya girdiğinde bağışıklık sisteminin ilk görevlileri, yani nötrofiller ve makrofajlar oraya toplanır.
+2. Makrofaj promastigotu yutar. Parazit bu yutulmayı bilerek kolaylaştırır: yüzeyindeki GP63 enzimi kompleman proteini C3b'yi inaktif biçime (iC3b) çevirir; iC3b makrofajın CR3 reseptörüne bağlanır ve bu yoldan giren parazit makrofajda "oksijen patlaması" (mikrop öldürücü reaktif oksijen türlerinin salımı) başlatmadan, sessizce içeri alınır. Yüzeydeki LPG molekülü de oksijen türlerini tutar ve fagozomun lizozomla birleşmesini geciktirir.
+3. Fagozom sonunda lizozomla birleşir ve **fagolizozom** (asidik, enzimli) oluşur; parazit burada ölmez. Sıcaklığın 37 °C'ye çıkması ve ortamın asidik olması promastigotu ==**amastigota**== (kamçısı kalmamış, yuvarlak, hücre içi form) dönüştürür. Amastigot asidik fagolizozomun içinde yaşamaya uyumludur; asidik ortam onun için olumsuz değil, uygun bir yaşam alanıdır.
+4. Amastigot fagolizozomda ikiye bölünerek çoğalır. Makrofaj parazitle dolunca yırtılır; çıkan amastigotlar çevredeki yeni makrofajlara girer. Parazit önce yalnızca ısırık yerindeki makrofajlarda çoğalır (kutanöz hastalık). Visseral türlerde enfekte makrofajlar ve monositler lenf ve kan yoluyla yayılır, dalak, karaciğer ve kemik iliği gibi RES organlarına yerleşir (visseral hastalık).
+5. İkinci bir tatarcık enfekte deriden ya da kandan makrofajları ve amastigotları emer; sinek içinde amastigot yeniden promastigota döner ve döngü başa sarar (11.2).
+
+Buradan, kitapta defalarca işimize yarayacak üç tanım çıkar: ==insandaki ve makrofaj içindeki form **amastigottur**==; ==tatarcıkta ve besiyerinde ürediği form **promastigottur**==; makrofaj içindeki bu amastigota ==**Leishman-Donovan (LD) cismi**== denir.
+
+|= Promastigot ile amastigot
+|% 22 39 39
+| Özellik | Promastigot | Amastigot
+| Nerede yaşar? | Tatarcığın bağırsağında; laboratuvarda besiyerinde (NNN) | İnsan ya da hayvan makrofajının içinde (fagolizozom)
+| Şekil | Uzun, ince; ön uçtan çıkan serbest kamçı | Yuvarlak-oval (2-5 mikrometre); serbest kamçı yok
+| Ortam | Yaklaşık 25 °C, nötr pH | 37 °C, asidik pH
+| Hareket | Hareketli | Hareketsiz
+| Mikroskopta | Kültürde görülür | Giemsa'lı yaymada makrofaj içinde görülür (LD cismi)
+| Kinetoplast | Çekirdeğin önünde, kamçının çıktığı yere yakın | Çekirdeğin yanında küçük bir çubuk
+
+**Neden bazı türler deriyle yetinir, bazıları iç organa gider?** Parazitin türü yerleşeceği dokuyu büyük ölçüde belirler. Kutanöz türler (*L. tropica*, *L. major*) deri sıcaklığında (yaklaşık 33 °C) iyi çoğalır, daha yüksek ısıda zorlanır; bu da onları deriye hapseder. Visseral türler (*L. donovani*, *L. infantum*) vücut iç sıcaklığına (37 °C) dayanabilir ve bu yüzden iç organların makrofajlarında yaşayabilir. Sıcaklık tek açıklama değildir (konağın bağışıklık yanıtı da belirleyicidir, aşağıya bakın) ama kutanöz ve visseral türleri ayıran temel farklardan biridir.
+
+**Vücut kiracıyı nasıl atar?** Parazit hücrenin içinde olduğu için antikorlar ona ulaşamaz; antikor kandaki serbest mikropları işaretler, makrofajın içine giremez. Savunma ==**hücresel bağışıklık**== üzerine kuruludur:
+1. Parazit yutulunca dendritik hücreler ve makrofajlar **IL-12** salar.
+2. IL-12, T yardımcı hücreleri **Th1** yönünde farklılaştırır; Th1 hücreleri **IFN-γ** üretir.
+3. ==**IFN-γ ve TNF-α**==, parazitli makrofajı aktive eder. Aktive makrofaj **nitrik oksit (NO)** ve reaktif oksijen türleri üretir; bunlar fagolizozomun içindeki amastigotu öldürür.
+4. Parazit temizlenince lezyon iyileşir ve aynı türe karşı kalıcı bağışıklık bırakır.
+
+Bu yüzden "layşmanyazda intrasellüler parazitin eliminasyonunda hangi sitokinin aktivasyonu rol oynar?" sorusunun cevabı ==TNF-α== (IFN-γ ile birlikte) olur. Bu yanıt ters giderse (**Th2**, **IL-10**, **TGF-β** baskın), makrofaj aktive olmaz, parazit çoğalmaya devam eder ve hastalık ilerler.
+
+**Hastalığın yelpazesi bu dengeden doğar.** Sunumdaki "hastalık spektrumu" şeması, parazit yükü ve hücresel bağışıklığın ters orantılı değiştiği bir çizgi gibi okunur:
+
+|= Layşmanyaz spektrumu: bağışıklık yanıtına göre klinik tablo
+|% 24 20 20 36
+| Klinik form | Parazit yükü | Hücresel bağışıklık (DTH, Montenegro) | Ne olur?
+| Lokalize kutanöz (LCL) | Az | Güçlü (hiperergik): pozitif | Lezyon aylar içinde kendiliğinden iyileşir
+| Leishmaniasis recidivans (LR) | Az | Aşırı güçlü (hiperergik) | Skar kenarından yıllarca nüks eder
+| Mukokutanöz (ML) | Az | Aşırı güçlü (hiperergik) | Mukoza hasarı büyük ölçüde bağışıklık tepkisinden gelir
+| Diffüz kutanöz (DCL) | Çok | Yok (enerjik): negatif | Çok sayıda nodül; iyileşmez
+| Visseral (VL) | Çok | Aktif hastalıkta yok (anerjik): negatif | Parazit RES'e yayılır; ölümcül
+
+İki uç şöyle açıklanır. Güçlü Th1 yanıtı olan kişide parazit az kalır ve lezyon iyileşir; ama aşırı güçlü yanıt dokuyu da yıkabilir (recidivans, mukokutanöz). Th1 yanıtı baskılanmış kişide (diffüz kutanöz ve visseral) makrofajlar aktive olmaz, parazit sınırsız çoğalır ve deri testi negatiftir; visseral hastalıkta bunun üstüne B hücreleri kontrolsüz uyarılır ve çok yüksek ama işe yaramayan antikor (poliklonal hipergamaglobulinemi) üretilir. Hastalık iyileşince Montenegro testi pozitifleşir. Enfekte olan herkes hastalanmaz: özellikle visseral türlerde enfeksiyonların çoğu belirtisiz kalır; bağışıklığı baskılayan durumlar (HIV, yetersiz beslenme, çocukluk çağı, kortikosteroid ve diğer immünsüpresif ilaçlar) enfeksiyonun hastalığa dönüşmesini kolaylaştırır.
+
+@BIL "Donovan cisimciği" ile "Leishman-Donovan cismi" aynı ad değildir | Makrofajın içindeki *Leishmania* amastigotuna iki bilim insanının adıyla **Leishman-Donovan (LD) cismi** denir. Tek başına "Donovan cismi" ise granuloma inguinale'nin (*Klebsiella granulomatis*) makrofaj içi yapısına verilen addır. İki hastalık ve iki yapı farklı olduğundan, *L. donovani* enfeksiyonunda "Donovan cisimciği görülür" ifadesi yanlış kabul edilir. *L. donovani* enfeksiyonunda görülenler ise şunlardır: kemik iliği ya da lenf nodu yaymasında Giemsa ile amastigot, NNN besiyerinde promastigot (11.5). Anahtar bu soruda adlandırma farkını esas almıştır; standart anlatımda amastigota zaten LD cismi denir.
+
+## 11.4 Klinik formlar: deriden iç organa
+Üç klinik tablo aynı parazit cinsinin ürünüdür; farkı parazitin türü, yerleştiği doku ve konağın hücresel bağışıklığı belirler (11.3). Önce bütüne bakalım, sonra her formu kendi mekanizmasıyla anlatalım:
+
+|= Layşmanyazın klinik formları
+|% 17 21 62
+| Form | Başlıca etken | Özet
+| Kutanöz (şark çıbanı) | ==*L. tropica*==, *L. major* (Eski Dünya); *L. mexicana* kompleksi, *L. braziliensis* (Yeni Dünya) | ==Vektörle bulaşıp yalnızca deri lezyonu yapar, iç organ tutulumu görülmez==; ağrısız, aylarca süren ülser
+| Mukokutanöz (espundia) | *L. braziliensis* | Deri lezyonunun iyileşmesinden aylar-yıllar sonra burun, damak, farinks mukozasında yıkım
+| Diffüz kutanöz | *L. aethiopica*, *L. mexicana* kompleksi | Yaygın nodüller, iyileşmez; bağışıklık yanıtı yok
+| Visseral (kala-azar) | ==*L. donovani*==, *L. infantum* | ==RES'e yerleşir==; uzun ateş, dev dalak, pansitopeni, kilo kaybı; tedavisiz ölümcül
+| PKDL | *L. donovani* | Kala-azar tedavisinden sonra deride makül ve nodüller
+
+**Kutanöz layşmanyaz (şark çıbanı).** Lezyonun gelişimi şu sırayı izler:
+1. Isırıktan haftalar sonra (genellikle 2-8 hafta, bazen aylar) ısırık yerinde ağrısız, kırmızı bir **papül** çıkar.
+2. Papül birkaç hafta-ay içinde **nodüle** dönüşür; parazit ve onu çevreleyen iltihap hücreleri (makrofaj, lenfosit, plazma hücresi) birikir.
+3. Nodülün üzeri kabuklanır, kabuk düşünce ==kenarı kabarık ve sert (endüre), tabanı granüle, çoğu zaman ağrısız bir ülser== kalır. Ülserin ağrısız olması tanıda ipucudur; belirgin ağrı ikincil bakteri enfeksiyonunu düşündürür.
+4. Lezyon sayısı, parazit bırakan tatarcık ısırığı sayısına bağlıdır: bir ile birkaç arasında değişir.
+5. Hücresel bağışıklık devreye girince (11.3) aylar içinde kendiliğinden iyileşir; geride çökük, soluk bir **skar** ve aynı türe karşı kalıcı bağışıklık kalır. *L. tropica* lezyonu genellikle bir yıl ya da daha uzun sürer, *L. major* lezyonu 2-8 ayda kapanır.
+
+*L. tropica* ve *L. major* aynı sonuca farklı yollardan gider. *L. tropica* (kuru, kentsel tip) yavaş gelişir, az sıvı salgılar ve genellikle tek ya da az sayıda lezyon yapar. *L. major* (yaş, kırsal tip) 2-6 haftada hızla ülserleşir, bol sıvı salgılar, çok sayıda lezyon yapar ve lenfatikler boyunca yeni nodüller (sporotrikoid yayılım) oluşturabilir. ==*L. tropica* klasik olarak yalnızca deriyi tutar, iç organ enfeksiyonu yapmaz==; çok seyrek viskerotropik suş bildirimleri bu kuralın istisnasıdır (aşağıya bakın).
+
+**Leishmaniasis recidivans (LR).** *L. tropica*'nın nadir ama tedaviye direnen bir seyridir: lezyon ortadan iyileşir, ama skarın kenarında yıllarca yeni papüller çıkar (lupus vulgarisi andırdığı için "lupoid" denir). Parazit azdır; yeniden alevlenmeyi ve doku yıkımını esas olarak aşırı güçlü (hiperergik) bir bağışıklık tepkisi sürdürür.
+
+**Mukokutanöz layşmanyaz (espundia).** Yeni Dünya'da *L. braziliensis*'in hastalığıdır. Önce bir deri lezyonu olur, çoğu kez bu lezyon iyileşir ve unutulur. Aylar ya da yıllar sonra parazit, lenf ve kan yoluyla burun mukozasına "metastaz" yapar: burun tıkanıklığı, kanama, nazal septumun delinmesi, ardından damak, farinks ve gırtlağın yıkımı ve yüzde ağır deformite gelişir. Mukoza hasarı büyük ölçüde parazit değil, aşırı güçlü bir bağışıklık tepkisinin ürünüdür; bu nedenle yıkım ilerledikçe parazit sayısı azdır. Ölüm nedeni genellikle ikincil enfeksiyon ve aspirasyon pnömonisidir. Mukozayı tutma riski nedeniyle *L. braziliensis* kutanöz lezyonları baştan sistemik ilaçla tedavi edilir (11.6). Eski Dünya'da mukozal tutulum çok seyrektir.
+
+**Diffüz kutanöz layşmanyaz (DCL).** Burada konak parazite karşı hücresel yanıt kuramaz (anerji): Th1 yanıtı yoktur, Montenegro testi negatiftir, makrofajlar aktive olmaz ve parazit deride sınırsız çoğalır. Sonuç, yüzde ve ekstremitelerde yaygın, çok sayıda nodül ve plaktır; nodüller çoğunlukla ülserleşmez, lepromatöz cüzzamı andırır, iç organ tutulmaz, hastalık iyileşmez ve tedaviden sonra nüksler. Ana etkenler ==*L. aethiopica* (Eski Dünya) ve *L. mexicana* kompleksi (*L. mexicana*, *L. amazonensis*, Yeni Dünya)==dir. Sınav anahtarı bu listeye *L. major* ve *L. braziliensis*'i de dahil eder (bu türlerde diffüz form çok seyrek olgu bildirimleriyle bilinir). ==*L. infantum* ise diffüz kutanöz layşmanyaz etkeni değildir==; o visseral hastalık yapar (bazen kutanöz da).
+
+**Visseral layşmanyaz (kala-azar).** *L. donovani* ve *L. infantum* enfeksiyonudur. Adı Hintçe "kara ateş"ten gelir: Hindistan'daki hastaların derisinde koyulaşma görülür. Parazit ısırık yerinden sonra lenf ve kan yoluyla dalak, karaciğer, kemik iliği ve lenf nodlarındaki makrofajlara ulaşır ==(RES'e yerleşir)==, orada çoğalır ve bu organları parazitli makrofajla doldurur. İnkübasyon genellikle 2-6 aydır, ama haftalardan yıllara uzayabilir. Her bulgunun bir nedeni vardır:
+
+|= Visseral layşmanyazın bulguları ve nedenleri
+|% 28 72
+| Bulgu | Neden?
+| Uzun süren, düzensiz ateş | Parazitli makrofajlardan salınan TNF-α, IL-1 gibi pirojen sitokinler
+| ==Dalak büyümesi (splenomegali)==; dalak çok büyüyüp karın boşluğunun büyük kısmını doldurabilir. Karaciğer de büyür | RES'in parazitli makrofajlar ve plazma hücreleriyle dolması (hiperplazi) ve kanın dalakta birikmesi; ==dalağı en çok büyüten protozoon hastalığı kala-azardır==
+| ==Pansitopeni== (anemi, lökopeni, trombositopeni) | Dört mekanizma toplanır: büyüyen dalağın kan hücrelerini hapsedip yıkması (hipersplenizm); parazitli makrofajların kemik iliğini doldurması ve kan hücrelerini yutması (hemofagositoz); sitokinlerin ilik yapımını baskılaması; bazı hastalarda hücrelere karşı otoantikor üretimi
+| Kilo kaybı, kaşeksi | Süregelen sitokin etkisi, iştah kaybı, tüketilen enerji
+| Poliklonal hipergamaglobulinemi, albümin düşüklüğü | B hücrelerinin kontrolsüz uyarılması çok miktarda ama etkisiz antikor yaptırır; karaciğer albümin yapımı azalır (albümin/globülin oranı tersine döner)
+| Kanama (burun, diş eti, deri) | Trombositopeni ve karaciğer işlevinin bozulması
+| Sık enfeksiyonlar (pnömoni, sepsis, dizanteri, tüberküloz) | Nötropeni ve hücresel bağışıklığın baskılanması; ölüm nedeni çoğu kez parazitin kendisi değil bu ikincil enfeksiyonlardır
+| Lenf nodu büyümesi | Akdeniz ve Doğu Afrika'da sık; makrofaj hiperplazisi
+
+Tedavi edilmeyen visseral layşmanyaz hemen her zaman ölümcüldür (olguların %95'inden fazlası, genellikle birkaç ay-iki yıl içinde). Çocuklar, yetersiz beslenenler ve HIV ile enfekte kişiler en çok risk altındadır. Akdeniz havzasında ve Türkiye'de hastalık tipik olarak 1-5 yaşındaki çocukta ortaya çıkar (infantil kala-azar): ateş, solukluk (anemi), karın şişliği (organomegali), halsizlik ve iştahsızlık.
+
+**Pansitopeni ve *L. tropica*: anahtar ile standart bilgi.** Standart anlatımda pansitopeni visseral layşmanyazın (*L. donovani* ve *L. infantum*) bulgusudur; *L. tropica* ise klasik olarak deriyle sınırlıdır. Yine de çıkmış bir soruda "Aşağıdaki patojenlerden hangisi pansitopeni kliniğine neden olur?" sorusunun seçenekleri arasındaki tek layşmanya türü *L. tropica* idi (diğerleri *Cyclospora*, *Clonorchis*, *Babesia*, *Bartonella*) ve anahtar onu doğru kabul etmiştir. Bunun bilimsel dayanağı, *L. tropica*'nın bazı suşlarının iç organlara yerleşebildiğinin gösterilmiş olmasıdır (viskerotropik *L. tropica*; örneğin Körfez Savaşı gazilerinde ve Orta Doğu'da bildirilen hafif seyirli visseral tablolar). Bu iki bilgiyi birlikte taşımak gerekir: ==*L. tropica* vektörle bulaşıp deri lezyonu yapan, iç organ enfeksiyonu yapmayan tür== olarak sorulur (kural), "pansitopeni" sorusunda ise seçeneklerdeki tek layşmanya olduğu için seçilir (istisna). İkisi de Notlar bölümünde kayıtlıdır.
+
+**Post-kala-azar dermal layşmanyaz (PKDL).** *L. donovani* ile visseral hastalığı iyileşen bazı kişilerde, tedavi bitiminden aylar ya da yıllar sonra (Hindistan'da genellikle 2-3 yıl; Doğu Afrika'da çok daha erken ve sık) yüzde ve gövdede hipopigmente makül, papül ve nodüller çıkar. Bu lezyonların içinde çok sayıda parazit vardır ve insan kaynaklı döngüde (Hindistan) kişiyi tatarcığa karşı yeni bir parazit kaynağı yapar; bu yüzden PKDL'yi bulup tedavi etmek visseral hastalığın eliminasyonu için önemlidir.
+
+**HIV ile birlikte visseral layşmanyaz.** HIV ile enfekte kişide CD4 T hücreleri azaldığı için IFN-γ yanıtı kurulamaz (11.3) ve visseral layşmanyaz fırsatçı bir enfeksiyon gibi davranır: tipik olmayan yerlerde (sindirim sistemi, akciğer) parazit bulunabilir, tedaviye yanıt kötüdür, nüks sıktır. İlaç ve ikincil profilaksi kararları ayrıdır (11.6).
+
+@KLINIK Hangi hastada visseral layşmanyaz akla gelmeli? | Endemik bir bölgede (Akdeniz kıyısı, Güneydoğu Asya, Doğu Afrika, Brezilya) yaşamış ya da orada bulunmuş, iki haftadan uzun süren ateşi olan her hasta ;; Ateş, dalak büyümesi ve pansitopeni bir arada ise (sıtma, bruselloz, tifo, hematolojik malignite ile birlikte ayırıcı tanıda) ;; Ateşle gelen küçük çocukta dev dalak ve solukluk ;; HIV, kemoterapi, organ nakli gibi bağışıklık baskılanması olan hastada açıklanamayan sitopeni ve ateş ;; Tedavi edilmezse ölümcül olduğu için tanı gecikmemelidir
+
+## 11.5 Tanı: parazit nerede aranır, nasıl gösterilir?
+Tanı iki şekilde konur: parazitin kendisini (amastigot, promastigot ya da DNA'sı) göstermek ya da parazite karşı verilen yanıtı (antikor, deri tepkisi) ölçmek. Hangi örneğin alınacağı, parazitin nerede yaşadığından türer: kutanöz hastalıkta lezyon, visseral hastalıkta RES organları.
+
+**Kutanöz layşmanyaz.**
+1. Önce lezyon temizlenir ve kabuk kaldırılır. Lezyonun merkezinde ölü doku ve bakteri vardır; parazit ise canlı dokuda, yani lezyonun ==aktif, endüre kenarında== bulunur. Bu yüzden örnek merkezden değil kenardan alınır: kazıntı, iğne aspirasyonu ya da punch biyopsi.
+2. Örnek lam üzerine yayılır ve **Giemsa** ile boyanır. Mikroskopta makrofajların içinde (ya da yırtılmış hücrelerin çevresinde) ==amastigotlar== görülür: yaklaşık 2-4 mikrometrelik yuvarlak-oval hücreler; soluk mavi sitoplazma, kırmızı-mor çekirdek ve çekirdeğin yanında koyu, çubuk biçimli kinetoplast. Bunlar LD cisimleridir.
+3. Örnek aynı zamanda **besiyerine** ekilir (aşağıya bakın).
+4. **PCR** en duyarlı yöntemdir ve türü belirler. Tür tayini önemlidir, çünkü tedavi (örneğin *L. braziliensis* için sistemik, *L. major* için bazen lokal) ve prognoz türe bağlıdır.
+5. Biyopside histolojik olarak makrofaj, lenfosit ve plazma hücrelerinden oluşan granülomatöz bir infiltrat ve içinde amastigotlar görülür.
+
+**Visseral layşmanyaz.**
+- **Mikroskopi:** Amastigotlar RES organlarından alınan örnekte aranır. Dalak aspirasyonu en duyarlı yöntemdir (%95'in üzerinde) ama kanama riski taşır; yalnızca trombosit sayısı ve pıhtılaşma uygun olan hastada, deneyimli merkezde yapılır. ==Kemik iliği aspirasyonu== daha güvenlidir ve rutin tercihtir (duyarlılık yaklaşık %60-85). Lenf nodu aspirasyonu daha düşük duyarlıdadır. HIV ile enfekte hastada periferik kan lökosit tabakasında da parazit bulunabilir.
+- **Kültür:** Aynı örnek NNN ya da Tobie besiyerine ekilir.
+- **Serolojik testler:** Visseral hastalıkta B hücreleri çok miktarda antikor yaptığı için antikor testleri duyarlıdır: **rK39 hızlı testi** (L. infantum'un kinesin benzeri bir proteininin rekombinant biçimini kullanan, yatak başında yapılan şerit test; Hindistan alt kıtası ve Akdeniz'de iyi, Doğu Afrika'da daha az duyarlı), DAT (direkt aglütinasyon testi), IFAT ve ELISA. Antikorlar iyileşmeden sonra yıllarca pozitif kalabileceği için pozitif sonuç, hastalığın nüksünü ya da yeniden enfeksiyonu göstermez; HIV ile enfekte hastada antikor yanıtı zayıf olduğundan negatif sonuç tanıyı dışlamaz; belirtisiz enfekte kişilerde de pozitiflik olabilir.
+- **PCR:** Kan ya da dokuda parazit DNA'sını gösterir, türü belirler ve parazit yükünü izlemeye yardım eder.
+- **Dolaylı laboratuvar bulguları:** pansitopeni, çok yüksek eritrosit sedimentasyon hızı, düşük albümin, yüksek globülin ve karaciğer enzimleri.
+
+**Montenegro (leishmanin) deri testi.** Ölü promastigot antijeni önkola enjekte edilir; 48-72 saat sonra endürasyon ölçülür. Gecikmiş tip aşırı duyarlılığı (DTH) gösterir, yani hücresel bağışıklığın varlığını. Bu yüzden kutanöz hastalıkta ve iyileşmiş visseral hastalıkta pozitif, aktif visseral hastalıkta ve diffüz kutanöz hastalıkta negatiftir (11.3). Geçmiş ile yeni enfeksiyonu ayıramaz; bu nedenle bireysel tanıdan çok epidemiyolojik çalışmalarda kullanılır.
+
+**Parazit neden promastigot olarak, neden NNN'de üretilir?** *Leishmania* insan vücudunda amastigot olarak yaşar, ama laboratuvarda üretmek istediğimiz kültür sineğin bağırsağındaki koşulları taklit eder: oda sıcaklığı (22-26 °C) ve nötr pH. Bu ortamda amastigot promastigota döner (11.2) ve besiyerinde ürer. ==**NNN (Novy-MacNeal-Nicolle)** besiyeri==, tavşan kanlı agar tabanı ve üzerinde tuzlu su (ya da kanlı sıvı) tabakası olan bir ortamdır; ==**Tobie**== besiyeri onun bir değişiğidir. Promastigotlar sıvı kısımda 3-7 günde görülür (bekleme süresi en çok 3-4 hafta). Sınavda tek başına "hangi parazitin kültürü NNN ya da Tobie'de yapılır?" sorusu çıkar ve cevap hep ==*Leishmania*==dır. Çeldiriciler bakteri besiyerleridir ve her biri kendi etkeni için tasarlanmıştır:
+
+|= NNN'nin çeldiricileri: kimin besiyeri?
+|% 30 70
+| Besiyeri | Hangi mikroorganizma için?
+| MacConkey agar | Gram-negatif enterik çomaklar (laktoz fermentasyonunu ayırır)
+| NAD içeren (çikolata) agar | *Haemophilus* (V faktörü olarak NAD gerekir)
+| Tryptic Soy Agar, Nutrient Broth | Genel amaçlı bakteri üretimi
+| CİN agar | *Yersinia enterocolitica* (sefsulodin-irgasan-novobiyosin)
+| Francis besiyeri | *Francisella tularensis* (sisteinli glukoz kanlı agar)
+| Middlebrook 7H | Mikobakteriler
+| Kanlı agar | Streptokok ve birçok bakteri
+
+**Ayırıcı tanı.** Kutanöz ülser için düşünülecek diğer hastalıklar ve ayıran özellikleri şunlardır: kutanöz tüberküloz ve cüzzam (aylar süren, bazen ağrısız deri lezyonu; biyopsi ve asit-dirençli boyama ayırır), sporotrikoz (lenfatik boyunca nodüller; mantar kültürü ayırır), bakteriyel ektima ve piyoderma (ağrılı, hızlı gelişir, antibiyotiğe yanıt verir), kutanöz şarbon (ağrısız siyah eskar ve belirgin ödem; Bölüm 8) ve ülseroglandüler tularemi (Bölüm 7), deri kanseri (bazal hücreli karsinom: inci gibi kabarık kenar; biyopsi). Visseral hastalıkta ateş ve dalak büyümesi yapan diğer hastalıklar şunlardır:
+
+|= Visseral layşmanyazın ayırıcı tanısı
+|% 24 76
+| Hastalık | Ayıran özellik
+| Sıtma | Periyodik ateş nöbetleri; kalın damla ve ince yaymada Plasmodium (Bölüm 10); anemi ve trombositopeni olur ama tipik olarak pansitopeni ve çok büyük dalak daha az görülür
+| Bruselloz | Hayvan teması ya da çiğ süt öyküsü; Rose Bengal ve Wright testi, kan kültürü (Bölüm 6)
+| Tifo | Sebat eden ateş, bağırsak bulguları; kan kültürü
+| Tüberküloz (miliyer ya da dissemine) | Akciğer bulguları, deri testi ve kültür; ikisi birlikte de olabilir
+| Lenfoma ve lösemi | Pansitopeni, dalak büyümesi; kemik iliği ve lenf nodu biyopsisi hücre tipini gösterir
+| Hepatosplenik şistozomiyaz | Tatlı su teması, eozinofili, dışkıda ya da biyopside yumurta; hepatosplenomegali (Bölüm 12)
+
+## 11.6 Tedavi: hangi hastaya hangi ilaç ve neden?
+Layşmanyaz tedavisi "tüm formlar için tek ilaç" mantığıyla yürümez. Seçim üç şeyin kesişimine bakar: klinik form (kutanöz mu, mukokutanöz mu, visseral mi), tür ve coğrafya (ilaç direnci bölgeye göre değişir) ve konak (gebelik, HIV, böbrek-karaciğer-kalp hastalığı). İlaçları önce tek tek, mekanizma ve toksisiteleriyle tanıyalım; sonra seçim akışını kuralım.
+
+**Beş değerli antimon bileşikleri (sodyum stiboglukonat ve meglumin antimonat).** Seksen yıla yakın süredir layşmanyazın temel ilaçlarıdır: ==sodyum stiboglukonat (SSG)== ve ==meglumin antimonat (Glucantime)==; hem kutanöz hem visseral layşmanyazda öncelikle tercih edilen antiprotozoal ilaçlardır ve ==visseral layşmanyazda ilk sıra ilaç== olarak anılır (güncel kılavuzlar bölgeye göre lipozomal amfoterisin B'yi öne alır, aşağıya bakın). Antimon bir **ön ilaçtır**: beş değerli antimon, amastigotun ve makrofajın içinde üç değerli antimona indirgenerek toksik hâle geçer. Mekanizma: ==glikolizde **fosfofruktokinaz** enzimini inhibe ederek ATP üretimini azaltır== ve ribozomda protein sentezini bozar; yani parazitin enerji ve protein yapımı birlikte vurulur. İlaç ==ağızdan verilmez==: mide-barsak mukozasını aşırı tahriş eder (ayrıca bağırsaktan yeterince emilmez), bu yüzden kas içine ya da damar içine, kutanöz hastalıkta ayrıca doğrudan lezyonun içine uygulanır. Yan etkiler dozla artar: ==EKG değişiklikleri (QT uzaması, aritmi)==, pankreatit, karaciğer ve böbrek toksisitesi, kas-eklem ağrıları ve enjeksiyon yeri ağrısı; tedavi sırasında EKG ve amilaz-lipaz izlenir. Hindistan'ın Bihar bölgesinde parazit antimona yaygın direnç geliştirmiştir ve orada başka ilaçlar kullanılır.
+
+**Amfoterisin B (özellikle lipozomal biçim).** Bir polien antifungaldir; ergosterole bağlanıp zarda delikler açar. *Leishmania* zarının ana sterolü, mantarlarda olduğu gibi, ergosteroldür; insan hücre zarında ise kolesterol bulunur. Bu fark ilacı parazite karşı seçici yapar. Lipozomal formda ilaç makrofajlar tarafından yakalandığı için RES'te, yani parazitin bulunduğu yerde yoğunlaşır ve konvansiyonel amfoterisinin böbrek toksisitesini ve infüzyon reaksiyonlarını büyük ölçüde azaltır. Bu nedenle bugün Akdeniz havzasında (Türkiye dahil), Avrupa'da ve HIV ile enfekte hastalarda visseral layşmanyazın ilk seçeneği **lipozomal amfoterisin B**dir (toplam doz yaklaşık 18-21 mg/kg, birkaç günde; Hindistan'da tek doz 10 mg/kg). Sunum amfoterisini "dirençli kala-azarda alternatif" olarak sayar.
+
+**Paromomisin (aminosidin).** ==Bir aminoglikozid antibiyotiktir==; parazit ribozomuna bağlanarak protein sentezini bozar. Aminoglikozidler bağırsaktan emilmediği için visseral hastalıkta kas içine (21 gün) verilir; kutanöz hastalıkta merhem olarak lezyona sürülür. Yan etkileri diğer aminoglikozidler gibi böbrek ve işitme sinirine zarardır. (Aynı ilaç ağızdan verildiğinde bağırsak lümenindeki amipleri öldüren bir lümen amebisididir; Bölüm 13.)
+
+**Miltefosin.** Başlangıçta kanser için geliştirilmiş bir alkilfosfokolindir ve layşmanyazda **ağızdan** verilen ilk ilaçtır. Parazit zarındaki fosfolipid yapımını ve hücre içi sinyal iletimini bozar, mitokondri solunumunu (sitokrom c oksidaz) engeller. 28 gün kullanılır; Hindistan'da visseral, Yeni Dünya'da kutanöz ve mukokutanöz hastalıkta etkilidir. ==Teratojeniktir: gebelikte kesinlikle kullanılmaz== ve doğurgan çağdaki kadınlarda tedavi boyunca ve bitiminden sonra birkaç ay güvenilir doğum kontrolü gerekir (ilacın vücuttan çıkışı çok yavaştır). Yan etkileri bulantı, kusma, ishal, karaciğer enzimlerinde ve kreatininde yükselmedir.
+
+**Pentamidin.** Aromatik bir diamidindir; kinetoplast DNA'sına bağlanır ve mitokondriyi bozar. Sunum onu ==visseral layşmanyazda antimona benzer etki profiliyle alternatif== olarak sayar; bazı kutanöz formlarda da kullanılır. Yan etkileri hipotansiyon, hipoglisemi (pankreas β hücresine zarar verdiği için, ardından diyabet) ve böbrek toksisitesidir.
+
+**Azoller.** Flukonazol ve ketokonazol, parazitin ergosterol sentezini (14α-demetilaz) bozar; yalnızca bazı kutanöz formlarda (örneğin *L. major*) yardımcı olarak, antimon kadar etkili olmayan ilaçlar olarak kullanılır.
+
+**Emetin kullanılmaz.** Emetin ve dehidroemetin, 80S ribozomda protein sentezini durduran, eskiden dokuya yerleşen amibiyazda kullanılan, ağır kalp toksisitesi olan ilaçlardır. Antiamebik olduğu için sınav seçeneklerinde sık "visseral layşmanyaz tedavisinde kullanılmayan ilaç" olarak yer alır; layşmanyazda yeri yoktur (amibiyaz için Bölüm 13).
+
+|= Layşmanyaz ilaçları: mekanizma, yol ve dikkat edilecek nokta
+|% 20 31 14 35
+| İlaç | Mekanizma | Yol | Dikkat
+| Sodyum stiboglukonat, meglumin antimonat | ==Glikolizde fosfofruktokinaz inhibisyonu==, ATP düşer; protein sentezi bozulur | IM, IV, lezyon içi (==oral değil==) | QT uzaması, pankreatit, nefrotoksisite; Bihar'da direnç
+| Lipozomal amfoterisin B | Ergosterole bağlanır, zarda delik | IV | Visseral hastalıkta bölgesel ilk seçenek; böbrek toksisitesi düşük
+| Miltefosin | Fosfolipid sentezi ve sinyal iletimi, mitokondri | ==Oral== | ==Teratojenik==, GİS yan etkileri
+| Paromomisin | ==Aminoglikozid==; ribozom, protein sentezi | IM, topikal | Nefrotoksisite, ototoksisite
+| Pentamidin | Kinetoplast DNA, mitokondri | IM, IV | Hipoglisemi, diyabet, hipotansiyon
+| Flukonazol, ketokonazol | Ergosterol sentezi (CYP51) | Oral | Zayıf; yalnızca bazı kutanöz formlarda
+| Emetin | 80S ribozom (antiamebik) | Parenteral | ==Layşmanyazda kullanılmaz==; kardiyotoksik
+
+**Kutanöz layşmanyazda lokal mi, sistemik mi?** Lezyon kendiliğinden iyileşebildiği için amaç ağır tabloyu ve skarı önlemektir; bu yüzden küçük, az sayıda, yüz-eklem dışı ve komplikasyonsuz lezyonlarda lokal tedavi yeterlidir: **lezyon içine antimon**, **kriyoterapi** (sıvı azotla dondurma), **termoterapi** (lezyonun yaklaşık 50 °C'ye ısıtılması; kutanöz türler yüksek ısıya duyarlı olduğu için etkilidir, 11.3) ve paromomisin merhemi. **Sistemik** ilaç şu durumlarda gerekir: yüz, kulak, burun ve ağız çevresi ile eklem üzerindeki lezyonlar, çok sayıda ya da büyük lezyonlar, lenfatik yayılım, bağışıklık baskılanması, diffüz kutanöz hastalık ve mukozal tutulum riski olan *L. braziliensis* lezyonları. Sunum, nifurtimoksun (Chagas ilacı) mukokutanöz layşmanyazda da kullanıldığını belirtir; bu, standart tedavinin parçası değildir ve güncel kılavuzlarda yeri yoktur (Notlar).
+
+**Seçim akışı.**
+1. **Visseral, immünkompetan hasta:** Akdeniz ve Türkiye'de lipozomal amfoterisin B; Hindistan'da tek doz lipozomal amfoterisin B ya da miltefosin-paromomisin kombinasyonları; Doğu Afrika'da SSG ile paromomisin kombinasyonu. Sunumda ve sınavda visseral hastalığın ilk sıra ilacı olarak antimon bileşikleri (==meglumin antimonat==) geçer; güncel kılavuzlarla bu fark Notlar bölümünde kayıtlıdır.
+2. **HIV ile birlikte visseral hastalık:** lipozomal amfoterisin B, eş zamanlı antiretroviral tedavi ve CD4 yükselene kadar ikincil profilaksi.
+3. **Kutanöz, komplike değil:** lokal tedavi; komplike ya da riskli ise sistemik.
+4. **Mukokutanöz ve diffüz kutanöz:** sistemik ilaç (antimon, miltefosin ya da amfoterisin B); diffüz formda nüks sıktır.
+5. **Gebelik:** miltefosin kontrendikedir; lipozomal amfoterisin B tercih edilir.
+
+**Yanıtın izlenmesi.** Visseral hastalıkta tedavi başarılıysa ateş birkaç gün içinde düşer, kan sayımı normale döner, dalak haftalar içinde küçülür. Başarısızlık ya da nüks genellikle ilk 6 ayda ortaya çıkar; HIV ile enfekte hastada daha sıktır. Kutanöz hastalıkta lezyonun epitelleşmesi 6-12 haftayı bulur.
+
+## 11.7 Korunma ve kontrol
+==Layşmanyaza karşı insanda kullanılan lisanslı bir aşı yoktur.== Bunun nedeni, parazitin hücre içinde yaşaması ve korumanın Th1 tipi hücresel bağışıklık gerektirmesidir; bu tür bir yanıtı güvenli ve kalıcı biçimde uyaran bir aşı henüz geliştirilememiştir. Bir zamanlar canlı *L. major* kültürü, görünmeyen bir bölgeye (örneğin kalçaya) bilerek aşılanırdı (leishmanizasyon; İran, İsrail ve Sovyetler Birliği'nde). Amaç, tek ve kontrollü bir lezyonun iyileşmesiyle yüzde skar riski olmadan kalıcı bağışıklık sağlamaktı. Lezyonların bazen kontrolden çıkması ve bağışıklığı baskılı kişilerdeki risk nedeniyle uygulama bırakılmıştır. Köpekler için lisanslı aşılar bulunur; bunlar insana değil rezervuara yöneliktir.
+
+Aşı olmadığı için korunma zincirin bir halkasını koparmaya dayanır; hangi halkanın koparılacağı döngünün tipine göre seçilir:
+
+|= Döngüye göre kontrol stratejisi
+|% 22 39 39
+| | Antroponotik döngü (*L. tropica*, Hindistan'da *L. donovani*) | Zoonotik döngü (*L. major*, *L. infantum*)
+| Kaynak | İnsan | Hayvan (kemirici, köpek)
+| Ana hedef | ==Hastayı erken bulup tedavi etmek== (parazit kaynağını yok eder); PKDL'yi de bulmak | Hayvan rezervuarını ve vektörü kontrol etmek; insanı tedavi etmek döngüyü kesmez
+| Vektöre yönelik | Evin içine kalıcı insektisit püskürtme, insektisitli ince gözenekli cibinlik, pencere ve kapı ekranı | Aynı önlemler; ek olarak kemirici yuvalarını yıkmak, ağılları evden uzak tutmak, köpeklere deltametrinli tasma
+| Çevre düzenlemesi | Duvar çatlaklarını sıvamak, evin çevresinden organik artıkları ve çöpü kaldırmak | Aynı
+
+**Vektörle mücadelenin özellikleri (tatarcığa özgü).** ==Tatarcık larvası su değil, nemli organik toprakta yaşar== (11.2), bu yüzden sivrisinekte işe yarayan durgun suya larvasit uygulaması ya da larva yiyen balık tatarcığa etki etmez. Bunun yerine erişkin tatarcık hedeflenir: ev içine kalıcı insektisit püskürtmek (sineğin dinlendiği duvarları kaplar), insektisitle emdirilmiş cibinlik kullanmak (tatarcık sivrisinekten küçük olduğu için standart cibinliğin gözeneklerinden geçer; ince gözenekli ve insektisitli ağ gerekir) ve pencere ekranları. Tatarcık zayıf uçucudur; yer seviyesinde uçar, bu yüzden üst katta uyumak ve vantilatör kullanmak ısırığı azaltır.
+
+**Bireysel korunma.** Akşamdan sabaha dışarıda kalmamak ya da kalınacaksa uzun kollu giysi giymek; açıktaki deriye DEET içeren repellent sürmek; kaldığımız yerde insektisitli ince gözenekli cibinlik kullanmak; endemik bölgede açıkta ya da kerpiç evlerde uyumamak. Çocukların yüzünü ve kollarını örtmek, klasik şark çıbanı tablosunu önler.
+
+**Bildirim ve toplum düzeyinde.** Şark çıbanı ve kala-azar bildirimi zorunlu hastalıklardır (11.1). Toplum düzeyinde hasta bulma ve tedaviye ulaştırma, özellikle göçmen nüfus ve kamplarda, hastalığın yayılmasını sınırlar; yerinden edilmiş nüfusta tatarcıktan korunmayı sağlayacak insektisitli cibinlik dağıtımı da aynı amaca hizmet eder.
+
+|= Layşmanyaz bir bakışta
+|% 20 80
+| Başlık | Özet
+| Etken | *Leishmania* (protozoon, kinetoplastid); insanda ==amastigot== (makrofaj içi), vektörde ==promastigot==
+| Vektör | Dişi tatarcık: Eski Dünya'da *Phlebotomus*, Yeni Dünya'da *Lutzomyia*
+| Rezervuar | Türe göre insan (*L. donovani*, *L. tropica*), köpek (*L. infantum*), kemirici (*L. major*)
+| Bulaş | Tatarcık ısırığıyla (biyolojik); nadiren kan nakli, organ nakli, anneden bebeğe, ortak enjektör
+| Patogenez | Makrofaj içinde çoğalır; Th1 yanıtı (IL-12, IFN-γ, TNF-α, NO) parazitle savaşır; yanıt zayıfsa diffüz kutanöz ya da visseral hastalık
+| Klinik | Kutanöz (şark çıbanı), mukokutanöz, diffüz kutanöz, visseral (kala-azar: ateş, dev dalak, pansitopeni), PKDL
+| Tanı | Giemsa ile amastigot (kenar kazıntısı, kemik iliği, dalak), NNN/Tobie kültürü, PCR, rK39 ve DAT (visseral), Montenegro (hücresel bağışıklık)
+| Tedavi | Beş değerli antimon (PFK inhibisyonu, oral değil), lipozomal amfoterisin B, miltefosin (oral, teratojenik), paromomisin (aminoglikozid), pentamidin; emetin kullanılmaz
+| Korunma | Aşı yok; vektör kontrolü (larvasit değil), hasta bulma-tedavi, köpek rezervuarı, bireysel korunma
+
+## 11.8 Tripanozomiyaz: iki ayrı hastalık, ortak zemin
+Tripanozomiyaz adı altında iki hastalık anlatılır ve bunların ortak noktası yalnızca etkenin cinsidir: *Trypanosoma*, tıpkı *Leishmania* gibi, kinetoplastid bir protozoondur; hücresinin önünden çıkıp gövde boyunca uzanan tek bir kamçısı ve bu kamçının oluşturduğu "dalgalı zar" vardır. İki hastalığın yaşayış biçimleri ise birbirinin zıddıdır. *T. cruzi* hücrelerin içine girer, amerika kıtasında ==triatom (redüvid) böceği== aracılığıyla ve böceğin dışkısıyla bulaşır (Chagas hastalığı). *T. brucei* ise hiçbir zaman hücreye girmez, kanda, lenfte ve beyin-omurilik sıvısında hücre dışında yaşar; Afrika'da ==tsetse sineğinin== tükürüğüyle bulaşır (Afrika uyku hastalığı).
+
+|= Chagas hastalığı ve Afrika uyku hastalığı: yan yana
+|% 17 41 42
+| Özellik | Chagas hastalığı (Amerikan tripanozomiyazı) | Afrika uyku hastalığı (Afrika tripanozomiyazı)
+| Etken | ==*Trypanosoma cruzi*== | *T. brucei gambiense* (kronik) ve *T. brucei rhodesiense* (akut)
+| Coğrafya | Meksika'dan Arjantin'e Latin Amerika; göçle başka kıtalar | Sahra-altı Afrika (tsetse kuşağı)
+| Vektör | Triatom (redüvid) böceği, "öpücük böceği" | ==Tsetse sineği (*Glossina*)==
+| Bulaş biçimi | Böceğin dışkısı yaraya ve mukozaya bulaşır (arka bağırsak yolu, "stercoraria") | Sineğin tükürüğü ısırıkla verilir (ön, tükürük yolu, "salivaria")
+| Parazit nerede? | Hücre içi amastigot (kalp, düz kas, sinir dokusu) ve kanda tripomastigot | Her zaman hücre dışı: kan, lenf, beyin-omurilik sıvısı
+| Rezervuar | Armadillo, oposum, köpek, kemirici (zoonoz) | *gambiense*: büyük ölçüde insan; *rhodesiense*: sığır ve yaban hayvanı (zoonoz)
+| Hedef | Kalp, yemek borusu, kolon | Önce lenf ve kan, sonra santral sinir sistemi
+| Aşı | Yok | Yok
+
+**Neden biri böcek dışkısıyla, diğeri tükürükle geçer?** Parazitin bulaştırıcı formuna olgunlaştığı yer farklıdır. *T. cruzi* triatomun bağırsağında çoğalır ve bulaştırıcı hâle arka bağırsakta (rektum) geçer; bu yüzden böcekten dışkısıyla çıkar. *T. brucei* ise tsetsenin tükürük bezlerinde olgunlaşır; bu yüzden ısırıkla, tükürükle birlikte verilir. İki grup, bu yerleşim farkından "stercoraria" (dışkı yolu) ve "salivaria" (tükürük yolu) diye adlandırılır.
+
+|= Tripanozomatid formları: hangi parazitte hangisi bulunur?
+|% 17 27 28 28
+| Form | *Leishmania* | *T. cruzi* | *T. brucei*
+| Amastigot | Makrofaj içinde (insandaki form) | Dokuda hücre içi, çoğalan form | Yok
+| Promastigot | Tatarcıkta ve besiyerinde | Yok | Yok
+| Epimastigot | Yok | Triatom bağırsağında çoğalan form | Tsetse tükürük bezinde
+| Tripomastigot | Yok | Kanda dolaşan bulaştırıcı form | İnsanda kan, lenf ve BOS'ta; tsetse tükürüğünde metasiklik form
+
+**Orta Afrika'da büyükbaş hayvanlardan vektör aracılığıyla bulaşıp uyku hastalığı yapan parazit *Trypanosoma*'dır:** vektör tsetse sineğidir ve rezervuarın bir kısmı sığır ve yaban hayvanlarıdır (11.11). Bu tanıma uymayan cinslerin bulaşı farklıdır: *Leishmania* tatarcıkla, *Toxoplasma* kedi dışkısı ve çiğ etle, *Balantidium* ve mikrosporidyum sporları ise kontamine su ve gıdayla (fekal-oral) geçer.
+
+**İnsan neden yalnızca iki alt türle hastalanır?** *T. brucei brucei* sığırlarda "nagana" denen hastalığı yapar, insanı enfekte edemez. Bunun nedeni insan kanındaki bir savunma sistemidir: insan serumunda trypanosom litik faktör (TLF) denen yüksek yoğunluklu lipoprotein partikülleri bulunur; içindeki **apolipoprotein L1 (APOL1)** parazit tarafından yutulur, parazit lizozomunda delik açar ve parazit ölür. *T. b. gambiense* ve *T. b. rhodesiense* bu savunmayı kırmayı öğrenmiştir: *rhodesiense* APOL1'e bağlanıp onu etkisizleştiren SRA proteinini üretir, *gambiense* ise TLF'yi içeri almayı azaltır ve APOL1'e karşı koruyucu bir protein (TgsGP) taşır. Bu yüzden insan hastalığını yalnızca bu iki alt tür yapar.
+
+## 11.9 Chagas hastalığı: vektör, bulaş, yaşam döngüsü, patogenez ve klinik
+**Chagas hastalığı (Amerikan tripanozomiyazı)**, ==*Trypanosoma cruzi*== ile oluşur. Latin Amerika'nın kırsal bölgelerinde endemiktir ve DSÖ'ye göre dünyada yaklaşık 6-7 milyon kişi enfekte durumdadır. Göç nedeniyle ABD ve Avrupa gibi endemik olmayan ülkelerde de enfekte kişiler vardır; orada bulaş böcekle değil, kan ve organ nakli ile anneden bebeğe olur.
+
+**Vektör.** Bulaştıran **triatom (redüvid) böceğidir** (*Triatoma*, *Rhodnius*, *Panstrongylus*; Reduviidae ailesinin Triatominae alt ailesi). Halk arasında "öpücük böceği" denir, çünkü geceleri uyuyan kişinin açıktaki derisini, sık sık yüzünü, ağzın ve gözün çevresini sokar. Gündüz kerpiç duvar çatlaklarında ve saz çatılarda gizlenir; bu yüzden hastalık yoksul, kırsal konutlarla birlikte seyreder. Isırık ağrısızdır (tükürükteki maddeler ağrıyı bastırır), kişi çoğu kez uyanmaz.
+
+**Bulaş: neden ısırıkla değil, dışkıyla?** Böcek kan emerken ya da hemen ardından dışkılar. Dışkının içinde böcekte olgunlaşmış **metasiklik tripomastigotlar** bulunur. Böcek ısırığı kaşıntı yapar; kişi kaşıyınca dışkıyı ısırık yarasına ya da göze ve ağza sürer ve parazit yara veya mukoza yoluyla vücuda girer. Parazitin dışkıdan geçtiğini bilmek, tüm yan bilgileri açıklar: etken ==böceğin ısırığıyla değil dışkısının örselenmiş deriye ya da mukozaya bulaşmasıyla geçer==; vektör sivrisinek değildir. Bulaşın başka yolları şunlardır: enfekte kandan transfüzyon (parazit kanda dolaşır), organ nakli, plasenta yoluyla anneden bebeğe (konjenital), kontamine yiyecek ve içecekle (böcek ya da dışkısı gıdaya karışırsa; meyve suyu ve şeker kamışı suyu kaynaklı salgınlar bilinir) ve laboratuvar kazaları.
+
+**Yaşam döngüsü.** Parazit iki konakta ve altı basamakta döner:
+@GORSEL chagas_dongu.png | 0.62 | Chagas (T. cruzi) döngüsü: triatom böceği kan emerken dışkılar; dışkıdaki tripomastigot yara ya da mukozadan girer, hücre içinde amastigota döner ve çoğalır; kanda tripomastigot olarak dolaşır ve başka bir böcek tarafından alınır.
+1. Triatom kan emerken ya da emdikten hemen sonra dışkılar; dışkıda **metasiklik tripomastigotlar** vardır.
+2. Kişi kaşıyınca tripomastigotlar yaraya ya da konjonktiva-ağız mukozasına girer. Ardından yakındaki hücrelere (makrofaj, fibroblast, kas hücresi) girerler: parazit, kendi enzimleri (trans-sialidaz) ve gözenek oluşturan bir proteinle (Tc-TOX) hücre içi kesecikten (vakuolden) kaçar ve sitoplazmaya çıkar.
+3. Sitoplazmada tripomastigot ==**amastigota**== (kamçısı küçülmüş, yuvarlak, hücre içi form) dönüşür ve ikiye bölünerek çoğalır; hücrede yüzlerce parazit birikir. *Leishmania*'dan farkı, parazitin kesecik içinde değil doğrudan sitoplazmada yaşamasıdır.
+4. Amastigotlar tekrar **tripomastigota** dönüşür, hücreyi yırtar ve kana, lenfe karışır. Yeni hücrelere (özellikle kalp kası, düz kas ve sinir dokusunun destek hücreleri) girerek döngüyü sürdürür. Kandaki tripomastigot bölünmez; görevi yeni hücrelere yayılmak ve böceğe geçmektir.
+5. Başka bir triatom enfekte kandan tripomastigotları alır. Böceğin midesinde **epimastigota** dönüşüp çoğalır.
+6. Epimastigotlar arka bağırsağa ilerler ve orada metasiklik tripomastigota dönüşür; dışkıyla atılır, döngü kapanır.
+
+**Patogenez: kalp ve sindirim sistemi neden hasar görür?** Akut evrede hasar parazitin doğrudan hücre yıkımından ve buna eşlik eden iltihaptan gelir. Kronik evrede kanda parazit çok azdır, ama dokuda (özellikle kalpte) düşük düzeyde süren parazit ve bağışıklık tepkisi hasarı yıllarca devam ettirir. Kalp için zincir şöyledir:
+1. Kalp kası hücrelerinde parazit çoğalır; hücre ölür.
+2. Süren iltihap (T hücreleri, TNF-α, IFN-γ) çevre kas hücrelerinin de ölmesine neden olur; ölen kas yerine ==**fibrozis**== (bağ dokusu) gelir.
+3. Fibrozis, ileti sistemini (His demeti ve dalları) yıkar: ritim ve ileti bozuklukları (sağ dal bloğu, sol ön fasiküler blok, ventriküler ekstrasistol ve taşikardi) ortaya çıkar; ==disritmi== ani ölümün ana nedenidir.
+4. Çalışma kapasitesi azalan kalp önce telafi için kalınlaşır (==kardiyak hipertrofi==); fibrozis ilerledikçe duvar ==incelir== ve boşluklar genişler (dilate kardiyomiyopati). En çok sol ventrikülün ucunda (apeks) incelme ve anevrizma oluşur. Sonunda kalp yetmezliği gelişir; anevrizmada pıhtı oluşup emboli yapabilir.
+Sindirim sistemindeki hasar başka bir mekanizmaya dayanır: parazit ve iltihap, bağırsak duvarındaki **otonom sinir hücrelerini (miyenterik pleksus)** yok eder. Yemek borusunun ve kalın bağırsağın peristaltik hareketleri bu sinirlere bağlı olduğundan bu organlar gevşer ve genişler: yemek borusunda **megaözofagus** (yutma güçlüğü, yiyeceğin geri gelmesi, kilo kaybı), kolonda **megakolon** (inatçı kabızlık, fekaloma, volvulus).
+
+**Klinik tablo.** Hastalık üç evrede seyreder:
+- **Akut evre** (ilk 1-2 ay): Çoğu kişide belirtisiz ya da hafif ateşli bir hastalıktır. Parazitin giriş yerine bağlı iki işaret tipiktir: parazit gözün konjonktivasından girmişse ==**Romaña bulgusu**==, yani tek taraflı, ağrısız göz kapağı ödemi, konjonktivit ve kulak önünde lenf nodu büyümesi; deriden girmişse **şagoma (chagoma)**, yani ısırık yerinde sert, kırmızı bir nodül. Sistemik olarak ateş, halsizlik, hepatosplenomegali, lenfadenopati görülür. Bebeklerde ve bağışıklığı baskılı kişilerde ağır miyokardit ve menengoensefalit gelişebilir ve ölümcüldür. Bu evrede kanda çok sayıda tripomastigot vardır.
+- **Belirsiz (indeterminate) kronik evre**: Ateş ve belirtiler geçer, parazit dokuda kalır. Kişi seropozitiftir, ama EKG ve görüntüleme normaldir. Enfekte kişilerin yaklaşık %60-70'i ömür boyu bu evrede kalır.
+- **Belirgin kronik evre** (enfeksiyondan 10-30 yıl sonra, olguların yaklaşık %30-40'ında): ==**kronik Chagas kardiyomiyopatisi**== (en sık; ritim bozukluğu, ileti bloğu, apikal anevrizma, kalp yetmezliği, tromboembolizm, ani ölüm; Latin Amerika'da kalp yetmezliğinin başlıca nedenlerinden biridir), **megaözofagus ve megakolon** (sindirim formu) ya da ikisi birlikte.
+- **Konjenital Chagas**: enfekte annenin plasentasından geçer; çoğu bebek belirtisizdir, bir kısmında prematürite, düşük doğum ağırlığı, hepatosplenomegali ve menenjit görülür.
+- **Reaktivasyon**: HIV/AIDS ya da organ nakli sonrası bağışıklık baskılanırsa kronik enfeksiyon yeniden alevlenir; parazitemi yükselir ve beyinde kitle lezyonları (toksoplazma apsesine benzer) ya da miyokardit gelişir.
+
+@DIKKAT Chagas'ın bulaşında sık yapılan hata | "Etken sivrisinek ısırması ya da dışkısı ile kontamine ellerle, örselenmiş deri yoluyla bulaşır" ifadesi ==yanlıştır==. Vektör sivrisinek değil ==triatom (redüvid) böceğidir==, bulaş böceğin ısırığıyla değil ==dışkısının== yaraya ya da mukozaya bulaşmasıyla olur. Afrika uyku hastalığının vektörü ise tsetse sineğidir; ikisini ve sıtmanın vektörü olan sivrisineği karıştırmamak için her hastalığı vektörüyle ve bulaş yoluyla birlikte öğrenin.
+
+@KLINIK Chagas hastalığı ne zaman düşünülmeli? | Latin Amerika'nın kırsalında yaşamış ya da orada bulunmuş kişide kalp yetmezliği, ritim ya da ileti bozukluğu, apikal anevrizma ya da yutma güçlüğü, kabızlık ;; Ateş, tek taraflı göz kapağı ödemi (Romaña bulgusu) ve geceleri ev içinde "öpücük böceği" teması öyküsü ;; Endemik bölgeden gelen gebe, kan ya da organ donörü (konjenital ve nakil yoluyla bulaşı önlemek için tarama) ;; AIDS ya da organ nakli hastasında beyinde kitle lezyonları (toksoplazmozla karışır)
+
+## 11.10 Chagas hastalığı: tanı, tedavi ve korunma
+**Tanı evreye göre değişir, çünkü parazitin kanda bulunması evreye bağlıdır.**
+- **Akut evre:** Kanda çok parazit vardır; bu yüzden doğrudan gösterme esastır. Taze kan damlasında hareketli tripomastigotlar görülür; ince ve kalın yaymada Giemsa ile "C" ya da "S" biçimli, büyük kinetoplastlı tripomastigotlar saptanır. Parazit sayısını artırmak için mikrohematokrit (Strout) gibi yoğunlaştırma yöntemleri kullanılır. PCR duyarlıdır. Yenidoğanda konjenital Chagas için doğumda mikroskopi ve PCR yapılır; antikorlar anneden geçtiği için serolojiye 8-9 aydan sonra bakılır.
+- **Kronik evre:** Kanda parazit çok azdır, mikroskopi işe yaramaz. Tanı ==serolojiyle== konur; sonucun güvenilir olması için ilkeleri farklı iki testin (örneğin ELISA ve IFA ya da indirekt hemaglütinasyon) pozitif olması gerekir. Hastanın parazitini göstermek için tarihsel olarak ksenodiagnoz (laboratuvarda üretilmiş steril triatomların hastanın üzerinde beslenmesi ve bağırsak içeriğinin incelenmesi) ve hemokültür kullanılmıştır; bugün nadiren başvurulur.
+- **Organ tutulumunun değerlendirilmesi:** EKG ve ekokardiyografi (ritim, ileti bozukluğu, apikal anevrizma, ejeksiyon fraksiyonu), yemek borusu ve kolon için baryumlu grafi.
+- **Tarama:** Endemik bölgeden gelen kan ve organ donörlerinde, gebelerde ve bu bölgede doğmuş annelerin bebeklerinde Chagas aranır.
+
+**Tedavi.** Chagas için iki antitripanozomal ilaç vardır ve ikisi de **nitroheterosiklik** bir yapıdadır: ==**benznidazol**== ve ==**nifurtimoks**==.
+
+*Mekanizma.* İlaçlar **ön ilaçtır** ve parazitin kendisine ait bir enzim (tip I nitroredüktaz) tarafından aktive edilir; bu enzim insan hücresinde bulunmadığı için ilaç parazite karşı seçicidir. Aktivasyon, ilacın nitro grubunu indirger; ortaya çıkan ==serbest radikaller ve reaktif ara ürünler (nifurtimoksta süperoksit radikalleri) parazitin DNA'sını, proteinlerini ve lipitlerini hasarlar==.
+
+*Hangi hasta, ne kadar etkili?* Etkinlik evreyle bağlantılıdır: ==erken dönemde (akut, konjenital, çocukluk çağı) oldukça etkilidir, uzun süreli enfeksiyonlarda etkinlik azalır==. Kronik evrede parazit az ve yavaş çoğalan durumdadır, dokuda hasar zaten yerleşmiştir ve oluşmuş fibrozisi hiçbir ilaç geri döndüremez; belirgin kronik Chagas kardiyomiyopatisinde benznidazolün klinik ilerlemeyi anlamlı azaltmadığını gösteren büyük bir çalışma (BENEFIT) vardır. Bu nedenle tedavi, akut ve konjenital hastalıkta, reaktivasyonda, 18 yaş altı çocuklarda ve belirsiz evredeki (özellikle genç) erişkinlerde önerilir; ileri kardiyomiyopatide yararı sınırlıdır ve kalp yetmezliği tedavisi (amiodaron, kalp pili ya da ICD, transplantasyon) asıl yönetimi belirler.
+
+*Yan etkiler ve kullanım.* Benznidazol, sunumun deyişiyle nifurtimoksa göre daha az yan etkili olduğu için ==birinci basamak== ilaçtır: deri döküntüsü (aşırı duyarlılık dermatiti; en sık), periferik nöropati, sindirim yakınmaları ve kemik iliği baskılanması (lökopeni) yapar. Nifurtimoks iştahsızlık ve kilo kaybı, bulantı, uykusuzluk, irritabilite, polinörit (sunumda ayrıca miyalji, vertigo, mide ağrısı) yapar; yan etkiler dozla ilişkilidir ve geri dönüşlüdür. Tedavi uzundur (yaklaşık 60 gün). Gebelikte kullanılmaz.
+
+|= Chagas ilacı sorularının çeldiricileri: her ilaç hangi hastalığın ilacıdır?
+|% 28 36 36
+| İlaç | Asıl kullanımı | Neden Chagas'ta değil?
+| Sodyum stiboglukonat | Layşmanyaz (antimon) | Parazit ve hedef farklıdır
+| Suramin, pentamidin, melarsoprol, eflornitin | Afrika uyku hastalığı | *T. brucei*'ye özgü hedefler; Chagas'ta kullanılmaz
+| Tinidazol, metronidazol | Giardiyaz, amibiyaz, trikomoniyaz | 5-nitroimidazoldür, ama *T. cruzi* için kullanılmaz
+| İyodoklorhidroksikin | Lümen amebisidi | Bağırsak lümenindeki amipler için
+| Paromomisin | Visseral layşmanyaz, lümen amibiyazı | Aminoglikozid
+
+**Korunma.** Aşı yoktur. Bulaş zinciri üç yerden kesilir: (1) **Vektör kontrolü**: kerpiç duvarı sıvamak, saz çatıyı değiştirmek (böceğin saklandığı yerleri ortadan kaldırmak) ve evlerin içine insektisit püskürtmek; Güney Amerika'nın "Güney Koni" girişimi bu yolla birçok ülkede *Triatoma infestans*'ı büyük ölçüde azaltmıştır. (2) **Kan ve organ taraması**: transfüzyon ve nakil yoluyla bulaşı önler. (3) **Gebelerin ve bebeklerin taranması**: konjenital Chagas'ı erken bulup tedavi etmeyi sağlar. Besinlerle bulaşı önlemek için meyve ve şeker kamışı suyunun temiz koşullarda hazırlanması ve pastörizasyon gerekir.
+
+|= Chagas hastalığı bir bakışta
+|% 20 80
+| Başlık | Özet
+| Etken | *T. cruzi*; insanda hücre içi ==amastigot==, kanda tripomastigot
+| Vektör ve bulaş | ==Triatom (redüvid) böceği; bulaş ısırıkla değil dışkıyla== (yara, konjonktiva, ağız mukozası); ayrıca transfüzyon, nakil, konjenital, oral
+| Rezervuar | Armadillo, oposum, köpek, kemirici
+| Patogenez | Hücre içi çoğalma; kronikte düşük düzeyli iltihap, fibrozis, otonom sinir kaybı
+| Klinik | Akut (Romaña, şagoma, ateş), belirsiz kronik, belirgin kronik (==miyokard fibrozisi==: disritmi, incelme, dilatasyon; megaözofagus, megakolon)
+| Tanı | Akut: kanda parazit (taze damla, yayma, PCR); kronik: iki ayrı serolojik test
+| Tedavi | ==Benznidazol (birinci basamak) ve nifurtimoks==; nitro indirgenmesi, serbest radikal, DNA hasarı; akutta etkili, kronikte etkinlik azalır
+| Korunma | Ev iyileştirme ve insektisit, kan-organ taraması, gebe taraması; aşı yok
+
+## 11.11 Afrika uyku hastalığı: tsetse, antijenik değişim, klinik ve tanı
+@GORSEL uyku_dongu.png | 0.52 | Afrika uyku hastalığı: tsetse sineğinde ve memelide T. brucei yaşam döngüsü. Parazit insanda hep hücre dışındadır (kan, lenf, beyin-omurilik sıvısı).
+**Epidemiyoloji.** Afrika uyku hastalığı (insan Afrika tripanozomiyazı) Sahra-altı Afrika'da tsetse sineğinin yaşadığı kuşakta görülür. İki alt tür iki ayrı hastalık yapar: ==*T. brucei gambiense*== Batı ve Orta Afrika'da, **kronik** seyirli hastalığa neden olur ve rezervuarı esas olarak insandır. ==*T. brucei rhodesiense*== Doğu ve Güney Afrika'da (örneğin Uganda, Tanzanya, Malawi, Zambiya) **akut** ve çok daha hızlı seyirli hastalığa neden olur; rezervuarı sığır ve yaban hayvanlarıdır (zoonoz), yani insan rastlantısal konaktır. Tarih boyunca dev salgınlar yapmış hastalık, tarama ve tedavi programlarıyla son yıllarda yılda 1000'in altına inmiştir; DSÖ halk sağlığı sorunu olarak eliminasyonu hedeflemektedir.
+
+**Vektör: tsetse sineği (*Glossina*).** Yalnızca Afrika'da yaşayan, orta boy bir sinektir. Hem dişisi hem erkeği kan emer; gün ışığında, daha çok sıcak saatlerde, acı veren bir ısırıkla sokar. Gelişimi çok yavaştır: dişi tsetse her seferinde yumurta değil, tam gelişmiş tek bir larva doğurur ve bunu yaklaşık 9-10 günde bir yapar; larva hemen toprakta pupa olur. Üreme hızı düşük olduğu için tuzaklarla popülasyonu baskılamak etkilidir (aşağıda). İki sinek grubu iki hastalıkla ilişkilidir: ==*G. palpalis* grubu== (nehir ve orman kenarı) *gambiense*'i, ==*G. morsitans* grubu== (savan) *rhodesiense*'i taşır. Rezervuar insan olan *gambiense*'de hasta insan, sineği enfekte eden kaynaktır; *rhodesiense*'de yaban hayvanı ve sığır kaynaktır.
+
+**Yaşam döngüsü (şemada izleyin).**
+1. Enfekte tsetse ısırırken tükürüğüyle **metasiklik tripomastigotları** deriye verir. Bunlar, aşağıda anlatılan VSG kılıfını zaten taşır.
+2. Isırık yerinde çoğalırlar; bazı hastalarda burada ağrılı, kırmızı bir nodül (**tripanozomal şankr**, özellikle *rhodesiense*'de) oluşur. Sonra lenf ve kana geçerler. Kanda "uzun-ince" formlar bölünerek çoğalır.
+3. Kanda parazit yoğunluğu arttıkça, parazit kendi salgıladığı bir sinyali algılar ve bölünmeyi bırakıp tsetseye geçmeye hazır, kısa ve kalın (**stumpy**) forma dönüşür. Bu hem parazitemiyi kendi sınırında tutar hem bulaşa hazırlar.
+4. Tsetse kan emerken kısa-kalın formları alır. Sineğin orta bağırsağında **prosiklik tripomastigotlara** dönüşürler ve çoğalırlar; sonra tükürük bezlerine göçer, **epimastigot** olurlar, bezin duvarına yapışıp bölünürler ve sonunda bulaştırıcı **metasiklik tripomastigotlar** oluşurlar. Süreç yaklaşık üç hafta sürer; bundan sonra sinek ömür boyu bulaştırıcıdır.
+5. İnsanda parazit önce kan ve lenfte (**evre 1**, hemolenfatik) kalır, sonra kan-beyin bariyerini geçip santral sinir sistemine ulaşır (**evre 2**, meningoensefalitik).
+
+**Antijenik değişim: bağışıklık neden bu parazitle başa çıkamaz?** *T. brucei* yüzeyini yaklaşık on milyon VSG (değişken yüzey glikoproteini) molekülünden oluşan yoğun bir kılıfla kaplar; bu kılıf altındaki değişmeyen yüzey proteinlerini antikorlardan gizler. Zincir şöyle işler:
+1. Konak, baskın VSG türüne karşı antikor (başta IgM) üretir; bu antikor parazitlerin büyük çoğunluğunu öldürür ve parazitemi çöker.
+2. Parazit genomunda bin-iki bin dolayında VSG geni (çoğu psödogen) vardır. Her seferinde yalnızca birinin ifade edildiği özel bir bölgeye başka bir VSG geni kopyalanarak kılıf değiştirilebilir. Popülasyonun küçük bir kısmı hep farklı bir VSG taşır.
+3. Antikorlar eski kılıfa karşı olduğundan yeni kılıfı taşıyan parazitler çoğalır ve yeni bir parazitemi dalgası başlar (ateş dalgaları).
+4. Bu döngü tekrarlar; bağışıklık yanıtı daima bir adım geridedir. Sürekli B hücre uyarımı çok yüksek IgM düzeyine, immün komplekslere, doku hasarına ve bağışıklık baskılanmasına yol açar. Aşı yapılamaması da bu nedenledir.
+
+**Klinik tablo.**
+- **Evre 1 (hemolenfatik):** düzensiz, dalgalı ateş (parazitemi dalgalarına denk gelir), baş ağrısı, kaşıntı, döküntü (halka biçimli eritem), geçici ödem, lenf nodu büyümesi, hepatosplenomegali, anemi ve zayıflama. Özellikle *gambiense*'de **arka servikal lenfadenopati (Winterbottom bulgusu)** tipiktir. Basıya bağlı gecikmeli, derin ağrı (**Kerandel bulgusu**) tarif edilmiştir. *Rhodesiense*'de taşikardi ve miyokardit (kalp yetmezliği) erken gelişebilir. Sunum bu evreyi "ateş, döküntü, ödem, anemi" diye özetler.
+- **Evre 2 (meningoensefalitik):** parazit kan-beyin bariyerini geçince beyin ve beyin zarları iltihaplanır. En tipik bulgu **uyku-uyanıklık döngüsünün bozulması**dır: gündüz dayanılmaz uykululuk, gece uykusuzluk ve gün içine dağılmış kısa uyku atakları (hastalığa adını veren bulgu). Ayrıca kişilik ve davranış değişikliği, konfüzyon, tremor, ataksi, hareket bozuklukları, nöbet, felç, koma ve ölüm. Sunumda "geç dönemde SSS bulguları, meningoensefalit" diye geçer.
+
+|= Gambiense ve rhodesiense uyku hastalığı
+|% 22 39 39
+| Özellik | *T. b. gambiense* | *T. b. rhodesiense*
+| Bölge | Batı ve Orta Afrika | Doğu ve Güney Afrika
+| Seyir | ==Kronik==: aylar-yıllar; SSS tutulumu geç | ==Akut==: haftalar-aylar; SSS tutulumu erken
+| Rezervuar | Esas olarak insan | Sığır ve yaban hayvanı (zoonoz)
+| Tsetse grubu | *G. palpalis* (nehir kıyısı) | *G. morsitans* (savan)
+| Şankr | Seyrek | Sık
+| Lenfadenopati | Belirgin (Winterbottom) | Daha az belirgin
+| Miyokardit | Seyrek | Erken ve sık
+| Tedavisiz ölüm | Yaklaşık 3 yıl | Haftalar-6 ay
+
+**Tanı.** Parazit hücre dışında yaşadığı için kanda, lenfte ve BOS'ta doğrudan görülebilir. Evre 1'de **kan yaymasında** (kalın ve ince; yoğunlaştırma yöntemleri duyarlılığı artırır), *gambiense*'de lenf nodu aspiratında ve ısırık yerindeki şankr aspiratında hareketli tripomastigotlar aranır. *Rhodesiense*'de parazitemi yüksek olduğundan kan yayması çoğu zaman yeterlidir. Seroloji yalnızca *gambiense* için kullanışlıdır: **CATT** (kart aglütinasyon testi) tarama testidir ve *gambiense* VSG antijenine dayanır; pozitif sonuç parazitolojik olarak doğrulanır. *Rhodesiense* için güvenilir bir antikor testi yoktur.
+
+**Evrelemek zorunludur,** çünkü ilaç seçimi evreye bağlıdır. Evre ayrımı **lomber ponksiyonla** BOS incelenerek yapılır: BOS'ta parazit görülmesi ya da hücre sayısının yükselmesi (klasik eşik mikrolitrede 5 hücreden fazla) ve IgM artışı evre 2'yi gösterir. Evre ayrımının ilaç seçimini neden belirlediği 11.12'de anlatılıyor.
+
+**Ayırıcı tanı.** Evre 1'de sıtma ve tifo gibi ateşli hastalıklar, HIV; evre 2'de sıtma (serebral), tüberküloz ve kriptokok menenjiti, nörosifiliz ve psikiyatrik hastalıklar ve diğer uyku bozuklukları. Afrika'dan dönen, ateş, kilo kaybı ve davranış-uyku değişikliği olan kişide bu tanı akla getirilmelidir.
+
+## 11.12 Afrika uyku hastalığı: tedavi ve korunma
+İlaç seçimini iki soru belirler: hangi tür, hangi evre? Evre önemlidir, çünkü ilacın beyin-omurilik sıvısına, yani kan-beyin bariyerinin ötesine geçmesi gerekir. **Suramin** ve **pentamidin** bariyeri geçemez; bu yüzden yalnızca parazit kan ve lenfteyken (evre 1) etkilidir. **Evre 2** için bariyeri geçen ilaçlar gerekir: melarsoprol, eflornitin, nifurtimoks ve fexinidazol.
+
+**Evre 1 ilaçları.**
+- ==**Pentamidin**==: aromatik diamidindir; parazit içine özel taşıyıcılarla girer ve DNA ve kinetoplast işlevini bozarak DNA, RNA ve protein sentezini engeller. *Gambiense* evre 1'in ilk seçeneğidir. Santral sinir sistemine geçemediği için ==SSS tutulmuş dönemde etkisizdir==. Yarı ömrü çok uzundur (terminal yarı ömrü yaklaşık 12 gün). Yan etkileri hipotansiyon, taşikardi, sersemlik, dispne; ayrıca hipoglisemi ve ardından diyabet (pankreas β hücre hasarı) ile böbrek toksisitesidir.
+- ==**Suramin**==: polisülfonatlı bir bileşiktir; parazite endositozla girer ve enerji metabolizmasını (glikolitik enzimleri) bozar. *Rhodesiense* evre 1'in ilk seçeneğidir; "erken dönem tripanozom tedavisinde ilk seçenek ama SSS'ye geçmediği için ilerlemiş hastalığa karşı etkisizdir". Nefrotoksiktir (proteinüri), aşırı duyarlılık reaksiyonu yapabilir (önce küçük test dozu verilir).
+
+**Evre 2 ilaçları.**
+- ==**Melarsoprol**==: arsenikli bir ilaçtır; kan-beyin bariyerini geçer. Parazit proteinlerinin ==sülfhidril gruplarına bağlanarak== enerji metabolizmasını bozar; glikolizin enzimlerinden ==piruvat kinazı inhibe eder==, ATP üretimi çöker. Uzun yıllar evre 2'nin tek ilacıydı. Çok toksiktir: tedavi edilenlerin yüzde birkaçında ölümcül olabilen **reaktif ensefalopati**, ayrıca miyokard hasarı, böbrek yetmezliği, hepatotoksisite, damar çevresinde dokuyu tahriş edici bir çözücü içinde verildiği için flebit. Bu yüzden *gambiense*'de yerini eflornitine bırakmıştır; *rhodesiense*'nin evre 2'sinde ise uzun süre tek seçenek olmuştur.
+- ==**Eflornitin (DFMO)**==: parazit için gerekli olan ==**ornitin dekarboksilaz (ODC)**== enzimini geri dönüşümsüz olarak inhibe eder. ODC, **poliamin** (putresin, spermidin) sentezinin hız kısıtlayıcı enzimidir; poliaminler hücre bölünmesi için zorunludur, bu yüzden parazit çoğalamaz. İlaç konak için de aynı enzimi baskılar, ama insan hücresinin ODC'si çok hızlı yenilenir (ömrü dakikalar), *T. b. gambiense*'ninki ise yavaş yenilenir; bu fark ilaca seçicilik kazandırır. *Rhodesiense*'de etkisizdir. Yan etkileri anemi, trombositopeni, lökopeni (kemik iliği baskılanması), ishal ve nöbettir; sunumun ifadesiyle "güvenlidir, melarsoprolün yerini almıştır". Damar içi ve sık verilmesi gerektiği için uygulaması zordur; bu nedenle **NECT** (nifurtimoks + eflornitin kombinasyonu) geliştirilmiş, eflornitin dozu sadeleşmiştir. Nifurtimoks ağızdan verilen nitroheterosiklik ilaçtır (Chagas ilacıyla aynıdır, 11.10). NECT, *gambiense* evre 2 için tercih edilen rejimdir.
+- ==**Fexinidazol**==: ağızdan verilen, tek başına kullanılan 10 günlük bir nitroimidazoldür; hem evre 1 hem evre 2'de (ağır olmayan) *gambiense*'de etkili olup DSÖ 2019'da önermiştir. DSÖ'nün 2024 kılavuzu fexinidazolü *rhodesiense* için de önermiştir (6 yaş ve üzeri, 20 kg ve üzeri hastalarda birinci basamak; bu hastalarda evreleme için lomber ponksiyon zorunlu değildir); küçük ve hafif çocuklarda suramin ya da melarsoprol kullanılır. Doğrudan gözetimli ve yemekle birlikte verilir.
+
+|= Afrika uyku hastalığı ilaçları: evre, tür ve mekanizma
+|% 18 14 20 48
+| İlaç | Evre | Tür | Mekanizma ve not
+| ==Suramin== | 1 | *rhodesiense* | Enerji (glikoliz) metabolizmasını bozar; SSS'ye geçmez; nefrotoksik
+| ==Pentamidin== | 1 | *gambiense* | DNA, RNA ve protein sentezini bozar; SSS'ye geçmez; hipoglisemi, diyabet
+| ==Melarsoprol== | 2 | Her ikisi | Sülfhidril gruplarına bağlanır, ==piruvat kinaz inhibisyonu==; arsenik; reaktif ensefalopati
+| ==Eflornitin== | 2 | *gambiense* | ==ODC inhibisyonu==, poliamin sentezi durur; kemik iliği baskılanması; rhodesiense'de etkisiz
+| NECT (nifurtimoks + eflornitin) | 2 | *gambiense* | Nitroheterosiklik radikal hasarı + ODC inhibisyonu; sadeleştirilmiş eflornitin rejimi
+| Fexinidazol | 1 ve 2 (ağır olmayan) | *gambiense*, 2024'ten sonra *rhodesiense* | Ağızdan, nitroimidazol; 10 gün
+
+@BIL Eflornitin: "diriliş ilacı" | Eflornitin başlangıçta kanser ilacı olarak geliştirilmiş ve bu alanda başarısız olmuş, 1980'lerde uyku hastalığında etkili bulunmuş, ama üretimi kâr getirmediği için 1990'larda durdurulmuş, ardından uluslararası bir girişimle yeniden üretilmiştir. Bu yüzden "diriliş (resurrection) ilacı" denir. Aynı enzim inhibisyonu kıl folikülünde de poliamin yapımını durdurduğu için, aynı etken madde yüzdeki istenmeyen kılları azaltan bir kremde de kullanılır.
+
+@DIKKAT Uyku hastalığında kullanılmayan ilaçlar | Çıkmış sorularda uyku hastalığı tedavisinde ==kullanılmayan== ilaç olarak bir soruda ==spiramisin==, bir başkasında ==tinidazol== işaretlenmiştir. ==Spiramisin== bir makrolid antibiyotiktir ve gebede toksoplazmozda kullanılır (11.16). ==Tinidazol== giardiyaz, amibiyaz ve trikomoniyazda kullanılan bir nitroimidazoldür; fexinidazol de bir nitroimidazoldür, ama uyku hastalığı için özel olarak geliştirilmiştir; tinidazol uyku hastalığı rejimlerinde yer almaz. Emetin (amibiyaz ilacı) ve sodyum stiboglukonat (layşmanyaz ilacı) de aynı mantıkla çeldiricidir.
+
+**Klinik senaryo.** Batı Afrika'da uzun süre görev yapmış, aylardır ateşi, kilo kaybı, uyku-uyanıklık düzeninde bozulması ve konfüzyonu olan hastada BOS'ta parazit saptanması *gambiense* evre 2 hastalığını gösterir (seyir kronik, bölge Batı Afrika, SSS tutulmuş). Tedavide ==eflornitin== (ODC inhibisyonu ile poliamin sentezini durdurur) kullanılır; pentamidin ve suramin SSS'ye geçmediği için seçenek değildir; nifurtimoks NECT'te eflornitine eşlik eder ama poliamin sentezini değil, nitro grubunun radikal oluşturmasıyla DNA'yı hedefler; emetin ise amibiyaz ilacıdır.
+
+**Korunma ve kontrol.** Aşı ve ilaçla koruma yoktur; önleme üç temele dayanır: (1) **Vektör kontrolü**: insektisitle emdirilmiş, mavi-siyah kumaşlı küçük hedefler ve tuzaklar (tsetse bu renklere çekilir; yavaş üremesi nedeniyle popülasyon hızla çöker), insektisitli sığırlar ve bazı adalarda kısırlaştırılmış erkek tsetse salınımı. (2) **Hasta bulma ve tedavi (*gambiense*)**: kaynağı insan olan bu türde aktif tarama (CATT) ve tedavi, bulaşı keser. (3) **Bireysel**: tsetse ince giysiden de ısırır; koyu mavi ve siyah renklerden kaçınmak, orta kalınlıkta uzun kollu nötr renkli giysi giymek, rhodesiense'nin yaşadığı milli parklarda (safari) ısırıktan kaçınmak gerekir. Repellentler tsetseye karşı yeterince etkili değildir.
+
+|= Afrika uyku hastalığı bir bakışta
+|% 20 80
+| Başlık | Özet
+| Etken | *T. brucei gambiense* (kronik, Batı-Orta Afrika), *T. b. rhodesiense* (akut, Doğu Afrika)
+| Vektör ve bulaş | ==Tsetse sineği (*Glossina*)==, ısırıkla tükürük; *rhodesiense* zoonoz (sığır, yaban hayvanı), *gambiense* esas olarak insan
+| Patogenez | Hücre dışı; VSG antijenik değişimi; kronik B hücre uyarımı; evre 2'de kan-beyin bariyerini aşar
+| Klinik | Evre 1: dalgalı ateş, lenfadenopati, şankr, döküntü; evre 2: ==uyku-uyanıklık bozukluğu==, davranış değişikliği, koma
+| Tanı | Kan, lenf nodu, BOS'ta tripomastigot; CATT (gambiense); evre için lomber ponksiyon
+| Tedavi | Evre 1: pentamidin (gambiense), suramin (rhodesiense); evre 2: melarsoprol (piruvat kinaz), eflornitin (ODC), NECT; fexinidazol (ağızdan)
+| Korunma | Tsetse tuzakları ve hedefleri, hasta bulma-tedavi, bireysel korunma; aşı yok
+
+## 11.13 Toksoplazmoz: etken, formlar, yaşam döngüsü ve bulaş
+**Toksoplazmoz**, ==*Toxoplasma gondii*== adlı zorunlu hücre içi protozoonun yol açtığı bir enfeksiyondur. Sıtma etkeni *Plasmodium* ile aynı gruptadır (apikomplekslar: hücreye girmeyi sağlayan özel organellerle donanmış parazitler). Dünyada insanların yaklaşık üçte biri enfekte olmuştur; çoğunda hiçbir belirti yoktur, çünkü bağışıklık sistemi parazitle bir denge kurar ve onu doku kistleri içinde tutar. Hastalık, bu dengenin bozulduğu üç durumda ortaya çıkar: bebek enfeksiyonu (gebelikte), bağışıklığı baskılı kişide yeniden alevlenme ve gözde. Bunu anlamak için önce parazitin üç formunu bilmek gerekir.
+
+|= Toxoplasma'nın üç bulaştırıcı formu
+|% 14 24 31 31
+| Form | Bölünme hızı | Nerede? | Görevi
+| ==Takizoit== (eski adıyla "trofozoit") | Hızlı | Akut enfeksiyonda tüm çekirdekli hücrelerin içinde; hücre içi kümeleri ==psödokisttir== (kist duvarı yok) | Vücutta yayılan, ==dokulara yerleşen== ve ==plasentayı geçen== formdur
+| ==Bradizoit== | Yavaş | ==Doku kisti== içinde (duvarlı gerçek kist): beyin, kalp ve iskelet kası, retina | Yıllarca bekleyen, "uyuyan" formdur; çiğ etle alınabilir; bağışıklık düşünce uyanıp takizoite döner
+| ==Ookist== (içinde sporozoit) | Dış ortamda olgunlaşır | Kedi dışkısında, toprakta, suda | Dış ortama dayanıklı bulaştırıcı yapıdır; kedigil bağırsağında eşeyli üremenin ürünüdür
+
+**Yaşam döngüsü: kedi ile ara konaklar.** Parazitin eşeyli üremesi yalnızca ==kedigillerin bağırsağında== gerçekleşir; bu yüzden ==kedi son (kesin) konaktır==. İnsan, koyun, domuz, sığır, kuşlar ve kemiriciler ise parazitin yalnızca eşeysiz formlarını barındırır; ==ara konaktırlar==. Döngü şöyle işler:
+1. Kedi, enfekte bir kemirici ya da kuşu yiyerek **doku kistlerini** (bradizoitleri) alır. Bradizoitler kedinin bağırsak epitelinde önce eşeysiz çoğalır, sonra eşeyli evreye geçer: erkek ve dişi gametler birleşir ve **ookist** oluşur.
+2. Kedi ookistleri dışkısıyla atar; ilk enfeksiyondan sonra yaklaşık 1-3 hafta boyunca günde milyonlarca ookist salar. Ookistler dışkıyla çıktığında henüz bulaştırıcı değildir; dış ortamda 1-5 günde olgunlaşır (içinde sporozoitler oluşur) ve aylarca, hatta bir yılı aşkın bulaştırıcı kalır. Taze (24 saatten genç) kedi dışkısı bu nedenle bulaşıcı değildir; kedi kumunun her gün temizlenmesi riski azaltır.
+3. Ara konak (örneğin insan) olgun ookistleri toprak, su, yıkanmamış sebze-meyve ya da kirli ellerle ağızdan alır. Bağırsakta sporozoitler serbest kalır, epitele girer ve **takizoite** dönüşür.
+4. Takizoitler kan ve lenf yoluyla (özellikle monosit ve dendritik hücreler içinde taşınarak, böylece kan-beyin bariyerini ve plasentayı da geçerek) tüm vücuda yayılır. Girdikleri hücrelerde bölünür; hücre dolunca yırtılır ve parazit yeni hücrelere geçer. Hücre içindeki takizoit kümesine **psödokist** denir.
+5. Bağışıklık yanıtı (IFN-γ) devreye girince takizoitler bölünmeyi yavaşlatıp **bradizoite** dönüşür ve beyin, kalp ve iskelet kası ile retinada **doku kisti** kurar. Bu dokuların hücreleri uzun ömürlüdür ve çoğunlukla bölünmez; ayrıca buralar bağışıklık sisteminin kolay ulaşamadığı yerlerdir. Kist burada ömür boyu kalır.
+6. Kedi enfekte bir ara konağı yediğinde döngü tamamlanır. İnsan, kedinin yiyeceği bir av olmadığı için çıkmaz bir konaktır: insandan başka insana geçiş yalnızca gebelikte plasenta, organ nakli ve kan nakliyle olur.
+
+**Bulaş yolları (insanda).**
+- **Ookist:** kedi dışkısıyla kirlenmiş toprak, bahçe, kum havuzu, su ve yıkanmamış sebze-meyve; kedi kumunu temizlerken el hijyeninin eksikliği. Ookistler dezenfektanlara ve soğuğa dayanıklıdır.
+- **Doku kisti:** ==az pişmiş ya da çiğ et== (koyun, domuz, av hayvanı). Kistler mide asidine bir süre dayanır ve bağırsakta bradizoit salar; iyi pişirme (etin içinin yaklaşık 67 °C'ye ulaşması) ve derin dondurma kistleri öldürür.
+- **Plasenta:** ==takizoitler gebelikte anneden bebeğe geçer== (konjenital toksoplazmoz).
+- **Organ ve kan nakli:** seropozitif vericinin organındaki kistler, seronegatif alıcıda hastalık yapabilir.
+- **Çiğ süt:** özellikle pastörize edilmemiş keçi sütündeki takizoitler.
+
+@DIKKAT Toxoplasma formları ve "yanlış form" tuzakları | ==Dokuya yerleşen ve plasentayı geçen form takizoittir== (eski adıyla trofozoit); ==bradizoit== duvarlı doku kistinin içindeki latent formdur; psödokist takizoit kümesidir ve kist duvarı yoktur. *Toxoplasma*'da ==promastigot== diye bir form yoktur, promastigot *Leishmania*'ya aittir; bu yüzden "promastigot formu insandan insana bulaşan formdur" ifadesi yanlıştır. Ookinet *Plasmodium*'un sivrisinekteki formudur, amastigot *Leishmania* ve *T. cruzi*'nin hücre içi formudur; "rozet" ise takizoitlerin hücre içinde halka biçiminde dizilmesini tarif eden betimsel bir addır, ayrı bir yaşam formu değildir. Doğru ifadeler: *Toxoplasma* zorunlu hücre içi parazittir, ara konak insan, son konak kedidir, enfeksiyon ookist alımıyla (ve çiğ etteki kistle) başlar.
+
+@DIKKAT "Bradizoit doku kisti nedir?" sorusunda anahtar ile standart bilgi | Çıkmış bir soruda "bradizoit doku kisti nedir?" sorusunun cevabı olarak ==takizoit hücrelerden oluşan psödokistler== yazılmıştır. Standart bilgiye göre ise doku kisti bradizoitleri içerir ve kist duvarı vardır; takizoit kümeleri psödokisttir. Yani doğru eşleşme "bradizoit–doku kisti, takizoit–psödokist"tir ve anahtardaki ifade bu iki kavramı karıştırmaktadır. Kavramı standart bilgiyle öğrenin; bu fark Notlar bölümünde kayıtlıdır.
+
+@BIL Kedi kokusundan korkmayan fare | Kemiricilerde yapılan deneylerde *Toxoplasma* ile enfekte fareler, kedi idrarının kokusundan kaçınma davranışını yitirir ve kediye yakalanma olasılıkları artar; parazit için bu, döngüsünü tamamlamanın bir yoludur. Benzer bir davranış etkisinin insanda olup olmadığı, bazı çalışmalarda ilişki bildirilmesine rağmen tartışmalıdır.
+
+## 11.14 Toksoplazmoz: bağışıklık, patogenez ve klinik
+**Bağışıklık ve latent enfeksiyon.** *Toxoplasma* hücre içinde yaşadığı için *Leishmania*'da olduğu gibi savunma hücresel bağışıklığa dayanır. Takizoit alınınca dendritik hücreler ve makrofajlar **IL-12** salar; IL-12, NK hücrelerini ve T hücrelerini **IFN-γ** üretmeye yönlendirir. IFN-γ enfekte hücrelerde parazitin içinde yaşadığı keseciği (parazitofor vakuol) yıkan proteinleri ve besin (triptofan) kısıtlamasını harekete geçirir; takizoitlerin çoğalması durur ve parazit bradizoite dönüşüp kist içine çekilir. Kistler bağışıklık sistemi tarafından yok edilemez ama kontrol altında tutulur; CD4 T hücreleri ve IFN-γ bu dengeyi sürdürür. Bu dengenin bozulması **bağışıklık baskılanması** (AIDS, organ nakli, kemoterapi, yüksek doz steroid) anlamına gelir: CD4 hücreleri azalınca IFN-γ yanıtı çöker, kistler yırtılır, bradizoitler yeniden takizoite döner ve hızla çoğalır. Toksoplazma bu nedenle ==bağışıklığı baskılı kişilerde ağır seyreden bir kan-doku protozoonudur==; bağırsak ya da ürogenital lümende kalan protozoonlar (*Entamoeba coli*, *Trichomonas*, *Balantidium*, *Giardia*) bu tabloyu yapmaz (bkz. 11.18).
+
+**Klinik tablo dört başlık altında toplanır.**
+
+*1. Bağışıklığı normal kişide edinsel toksoplazmoz.* Olguların çoğu (%80-90) belirtisizdir. Belirti olduğunda tipik tablo **ağrısız servikal lenfadenopati**dir (boyunda, özellikle arka servikal zincirde birkaç hafta-ay süren lenf nodu büyümesi); bazen ateş, halsizlik, kas ağrısı ve boğaz ağrısı ile enfeksiyöz mononükleoza benzer. Kendiliğinden iyileşir, tedavi gerektirmez.
+
+*2. Konjenital toksoplazmoz.* Hastalık yalnızca ==**gebelikte ilk kez enfekte olan** (primer enfeksiyon) annenin bebeğinde== gelişir; daha önce enfekte olmuş ve bağışıklık kazanmış anne genellikle bebeğini korur (ağır bağışıklık baskılanması hariç). Zincir şöyledir:
+1. Anne enfekte olur ve kanında takizoitler dolaşır.
+2. Takizoitler plasentayı enfekte eder ve plasentadan fetüse geçer.
+3. Fetüste hızlı çoğalarak beyin ve göz gibi organlarda hasar yapar.
+
+Gebelik haftası iki bakımdan belirleyicidir ve bu iki etki ters yönde işler: **geçiş olasılığı gebelik ilerledikçe artar** (birinci trimesterde yaklaşık %10-15, üçüncü trimesterde %60-70'e kadar, çünkü plasentanın kan akımı ve geçirgenliği artar), ama **hasarın şiddeti gebelik ilerledikçe azalır** (erken gebelikte enfekte fetüs organ yapımının ortasındadır ve bağışıklığı yoktur: düşük, ölü doğum ya da ağır doğumsal hastalık; geç enfeksiyonda çoğu bebek doğumda normal görünür, ama sonradan göz tutulumu gelişebilir). Klasik triad:
+- ==**Koryoretinit**== (retinanın ve koroidin iltihabı; görme kaybı)
+- ==**Hidrosefali**== (beyin omurilik sıvısı dolaşımının tıkanması)
+- ==**İntrakraniyal kalsifikasyonlar**== (beyinde dağınık, özellikle bazal ganglion ve korteks; CMV'de kalsifikasyonlar daha çok ventrikül çevresindedir)
+
+Bunlara mikrosefali, nöbet, hepatosplenomegali, sarılık, trombositopeni ve döküntü eklenebilir. Sonradan işitme kaybı, gelişme geriliği ve geç koryoretinit görülebilir. Toksoplazmoz **TORCH** grubundadır (Toxoplasma, Other, Rubella, CMV, Herpes): gebelikte plasentadan geçip bebeğe zarar veren enfeksiyonlar.
+
+*3. Bağışıklığı baskılı hastada toksoplazma ensefaliti.* Bu, AIDS'te CD4 sayısı 100/µL'nin altına inen hastada en sık görülen fırsatçı beyin enfeksiyonlarından biridir ve hemen her zaman latent enfeksiyonun yeniden alevlenmesidir (hasta toksoplazma IgG pozitiftir). Başağrısı, ateş, konfüzyon, ==fokal nörolojik bulgular== (hemiparezi, afazi), nöbet gelişir. Görüntülemede genellikle birden fazla, ==halka tarzı kontrast tutan== ve çevresinde ödem bulunan lezyonlar (bazal ganglion ve kortikomedüller bileşke) görülür. Ayırıcı tanıda primer SSS lenfoması (genellikle tek, ventrikül çevresinde lezyon; BOS'ta EBV PCR), tüberkülom, kriptokokom ve progresif multifokal lökoensefalopati (kontrast tutmayan beyaz cevher lezyonları) bulunur; ayrıca nakil ve AIDS hastasında Chagas reaktivasyonu da aynı görüntüyü verebilir (11.9). Toksoplazma ensefalitinden şüphelenilirse ampirik tedavi başlanır ve 10-14 günde klinik-radyolojik yanıta bakılır; yanıt yoksa biyopsi düşünülür.
+
+*4. Oküler toksoplazmoz.* Gözün arka bölümünün enfeksiyöz iltihaplarının en sık nedenidir. Retinada, genellikle eski, pigmentli bir skarın yanında, beyazımsı sarı, fokal nekrotizan **retinokoroidit** odağı görülür. Görme bulanıklığı, "uçuşan cisimler" ve ağrı olabilir. Doğumsal ya da sonradan edinilmiş olabilir; bradizoit kistleri retinada hâlâ canlı olduğu için yıllar sonra nüks eder.
+
+@KLINIK Toksoplazmoz hangi durumlarda düşünülmeli? | Gebelikte ateşsiz, ağrısız boyun lenf nodu büyümesi ya da serolojik tarama pozitifliği ;; Doğumda koryoretinit, hidrosefali, intrakraniyal kalsifikasyon ya da açıklanamayan mikrosefali ;; CD4 sayısı düşük (<100/µL) HIV'li hastada ateş, fokal nörolojik bulgu ve beyinde halka tarzı kontrastlanan çoklu lezyon ;; Fokal, pigmentli skar yanında yeni retinokoroidit odağı ;; Organ nakli sonrası ateş ve beyin lezyonu
+
+## 11.15 Tanı: antikorlar neyi, ne zaman gösterir?
+Toksoplazmoz tanısı büyük ölçüde **serolojiyle** konur, çünkü parazit dokularda gizlidir ve kanda ya da yaymada kolayca görülemez. Doğrudan gösterme (PCR, histoloji) belirli durumlarda yardımcıdır.
+
+**Serolojik testler.**
+- **IgM:** Enfeksiyondan yaklaşık bir hafta sonra yükselir; ama aylarca, bazen yıllarca pozitif kalabildiği için tek başına "yeni enfeksiyon" kanıtı değildir.
+- **IgG:** Birkaç hafta içinde yükselir, 1-2 ayda doruğa ulaşır ve ömür boyu pozitif kalır. IgG pozitifliği geçirilmiş (ya da latent) enfeksiyonu gösterir.
+- **IgG avidite:** Antikorun antijene bağlanma gücüdür. Enfeksiyonun başında antikorlar zayıf bağlanır (düşük avidite), zamanla güçlenir (yüksek avidite). Yüksek avidite enfeksiyonun son 3-4 ayda olmadığını gösterir; bu, gebelikte IgM pozitif bulunan bir kadında enfeksiyonun gebelikten önce mi sonra mı olduğunu ayırt etmeye yarar (gebeliğin ilk 12-16 haftasında bakılmışsa yüksek avidite enfeksiyonun gebelikten önce geçirildiğini gösterir). Düşük avidite ise tek başına yeni enfeksiyonu kanıtlamaz, çünkü bazı kişilerde düşük avidite aylarca sürebilir.
+- ==**Sabin-Feldman boya testi (SFD)**==: toksoplazma serolojisinde klasik referans ve doğrulama testidir. İlke şudur: canlı takizoitler hasta serumu ve kompleman ile birlikte bekletilir; serumda antikor varsa kompleman yardımıyla takizoit zarı delinir ve parazit lizise uğrar. Sonra alkali metilen mavisi eklenir: bozulmamış (canlı, antikorla karşılaşmamış) parazitler boyayı alıp mavi görünür, lizise uğramış parazitler boyanmaz. Yani ==boyanmama== pozitiflik demektir ve boya, antikorun varlığına "ters" yoldan işaret eder. Test canlı parazit gerektirdiği için tehlikeli ve zordur ve yalnızca referans laboratuvarlarında yapılır; günlük kullanımda yerini ELISA ve immünofloresan (IFAT) gibi testler almıştır, ama "doğrulama testi" olarak SFD anılır. Dolayısıyla toksoplazmada ==doğrulama testi== denince ==Sabin-Feldman== anlaşılır; ELISA tarama amacıyla, IFAT ve DFAT floresan yöntemler olarak kullanılır, kültür ise rutin tanıda yer almaz. SFD yalnızca ==*Toxoplasma gondii*== tanısında kullanılır; başka bir kan-doku protozoonunda uygulanmaz.
+
+**Doğrudan yöntemler.**
+- **PCR:** gebelikte fetal enfeksiyonu göstermek için **amniyon sıvısında** (genellikle 18. haftadan sonra ve anne enfeksiyonundan en az 4 hafta sonra), ensefalitte BOS'ta, oküler hastalıkta ön kamara sıvısında yapılır.
+- **Histoloji:** lenf nodu biyopsisinde ve beyin biyopsisinde takizoit ya da kist gösterilir.
+- **Görüntüleme:** fetal ultrasonda ventrikül genişlemesi ve kalsifikasyonlar; beyin BT ya da MR'ında halka tarzı kontrast tutan lezyonlar.
+
+|= Gebelikte toksoplazma serolojisinin yorumu
+|% 26 40 34
+| Sonuç | Anlamı | Ne yapılır?
+| IgG negatif, IgM negatif | Kadın duyarlıdır (hiç enfekte olmamıştır) | Korunma önlemleri; gebelik boyunca aralıklı tekrar
+| IgG pozitif, IgM negatif | Eski enfeksiyon, bağışık | Genellikle ek bir işlem gerekmez
+| IgG negatif, IgM pozitif | Çok erken enfeksiyon ya da yalancı pozitif IgM | 2-3 hafta sonra tekrar; IgG pozitifleşirse yeni enfeksiyon
+| IgG pozitif, IgM pozitif | Yeni ya da eski enfeksiyon (IgM aylarca pozitif kalabilir) | IgG avidite ve referans laboratuvarda doğrulama
+| IgM pozitif + yüksek avidite | Enfeksiyon son 3-4 ayda olmamıştır; gebeliğin ilk haftalarında bakılmışsa gebelikten önceye aittir | Fetüs için risk düşüktür
+| IgM pozitif + düşük avidite | Yeni enfeksiyon olasılığı | Spiramisin başlanır; amniyon PCR düşünülür
+
+## 11.16 Tedavi ve korunma
+**Kimde tedavi gerekir?** Bağışıklığı normal ve hafif belirtili kişide enfeksiyon kendiliğinden iyileştiği için tedavi gerekmez. Tedavi şu durumlarda başlanır: gebelikte primer enfeksiyon, konjenital enfeksiyon, bağışıklığı baskılı hastada hastalık, oküler hastalık ve ağır ya da uzun süren belirtiler.
+
+**İlaçların mekanizması: parazit folatı kendisi yapar.** Folat (B vitamini), DNA'nın yapı taşlarının (timidilat ve pürinler) yapımı için gereklidir. İnsan folatı besinden hazır alır; *Toxoplasma* ise onu kendisi sentezler ve bu yol ilaçların hedefidir. Zincirin iki basamağı vardır ve iki ilaç bu basamakları sırayla bloke eder:
+1. Parazit, PABA (para-aminobenzoik asit) adlı bir öncülden **dihidropteroat sentetaz (DHPS)** enzimiyle dihidropteroat yapar. ==**Sulfadiazin**== PABA'ya benzer bir molekül olduğu için bu enzimi yarışmalı olarak inhibe eder.
+2. Sonraki ürün olan dihidrofolat, **dihidrofolat redüktaz (DHFR)** enzimiyle tetrahidrofolata indirgenir; tetrahidrofolat nükleik asit yapımına girer. ==**Primetamin**== DHFR'ı inhibe eder.
+
+İki ilaç aynı yolun iki ayrı noktasını kestiği için etkileri toplam değil **sinerjiktir** (aynı mantıkla çalışan TMP-SMX'te olduğu gibi). Primetamin insan DHFR'ını da bir ölçüde inhibe eder; bu yüzden kemik iliğini baskılar (megaloblastik anemi, lökopeni, trombositopeni). Bunu önlemek için ==**folinik asit (lökovorin)**== eklenir. Burada "folik asit" değil "folinik asit" verilmesinin nedeni mantıklıdır: folik asit önce DHFR ile indirgenmek zorundadır ve bu enzim zaten primetaminle bloke olduğu için kemik iliğini kurtarmaz; folinik asit ise folatın zaten indirgenmiş, aktif biçimidir, DHFR basamağını atlar. İnsan hücresi folinik asidi taşıyıcıyla içeri alıp kullanır, *Toxoplasma* kullanamaz; böylece kemik iliği korunur, parazit üzerindeki ilaç baskısı azalmaz. Sulfadiazinin yan etkileri ise böbrekte kristal oluşumu (bol sıvı gerekir), döküntü ve nadiren Stevens-Johnson sendromudur.
+
+|= Toksoplazmoz tedavisi: duruma göre
+|% 31 69
+| Durum | Tedavi
+| Bağışıklığı normal, hafif belirtili | Tedavi gerekmez; ağır ya da uzayan olguda primetamin + sulfadiazin + folinik asit
+| ==AIDS'te toksoplazma ensefaliti== | ==Primetamin + sulfadiazin== + folinik asit, en az 6 hafta; sonra CD4 düzelene kadar yarı dozda idame (ikincil profilaksi). Sulfa alerjisinde primetamin + klindamisin; alternatif TMP-SMX, atovakuon
+| Gebelikte primer enfeksiyon (fetüs enfekte değil ya da bilinmiyor) | ==Spiramisin== (makrolid; plasentada yoğunlaşır ve anneden bebeğe geçişi azaltır; fetüsü tedavi etmez)
+| Gebelikte fetüs enfekte (amniyon PCR pozitif) | Primetamin + sulfadiazin + folinik asit (birinci trimesterde primetamin kullanılmaz)
+| Konjenital toksoplazmoz | Primetamin + sulfadiazin + folinik asit, uzun süre (yaklaşık bir yıl)
+| Oküler | Primetamin + sulfadiazin ya da TMP-SMX ya da klindamisin; görmeyi tehdit eden lezyonda kortikosteroid eklenir
+
+==Primetamin gebeliğin birinci trimesterinde kontrendikedir==, çünkü folat sentezini baskılayarak fetüste anomali riski doğurur; gebede spiramisin bu nedenle tercih edilir. Spiramisin fetüsü tedavi etmez, geçişi azaltır; fetüsün enfekte olduğu gösterilirse tedavi değiştirilir.
+
+**Korunma.**
+- **Gıda:** eti iyi pişirmek (iç sıcaklık yaklaşık 67 °C) ya da derin dondurmak; sebze ve meyveyi yıkamak; pastörize edilmemiş süt içmemek; çiğ etle çalıştıktan sonra elleri ve araçları yıkamak.
+- **Kedi ve toprak:** kedi kumunu mümkünse gebe olmayan biri değiştirsin, değiştirirken eldiven kullanılsın ve günlük temizlensin (ookist 24 saatten sonra olgunlaşır); kediyi ev içinde, hazır mamayla besleyin; bahçede toprakla uğraşırken eldiven kullanın.
+- **Gebelik:** seronegatif gebeler bu önlemleri sıkı uygular; ülkeye göre düzenli serolojik tarama yapılır.
+- **Bağışıklığı baskılı hastalar:** CD4 sayısı 100/µL'nin altına inen ve toksoplazma IgG'si pozitif HIV'li hastalarda **TMP-SMX profilaksisi** başlanır; aynı ilaç *Pneumocystis* pnömonisini de önler (Bölüm 13).
+- İnsan aşısı yoktur.
+
+|= Toksoplazmoz bir bakışta
+|% 20 80
+| Başlık | Özet
+| Etken | ==*Toxoplasma gondii*==, zorunlu hücre içi apikompleks protozoonu
+| Formlar | ==Takizoit== (akut, dokulara ve plasentaya geçer, psödokist), ==bradizoit== (latent, doku kisti), ookist (kedi dışkısı, sporozoit içerir)
+| Konaklar | ==Son konak kedigiller==; ara konak insan, koyun, domuz, kuşlar
+| Bulaş | Ookist (toprak, su, sebze), az pişmiş et (kist), plasenta, organ nakli; çiğ süt
+| Patogenez | Takizoit yayılır; IFN-γ ile bradizoite dönüşür ve kistte bekler; CD4 düşünce kist yırtılır
+| Klinik | Sağlamda belirtisiz ya da lenfadenopati; konjenital (koryoretinit, hidrosefali, kalsifikasyon); AIDS'te ensefalit (halka tarzı çoklu lezyon); oküler retinokoroidit
+| Tanı | Seroloji (IgG, IgM, avidite); ==Sabin-Feldman boya testi (doğrulama)==; amniyon PCR; görüntüleme
+| Tedavi | ==Primetamin + sulfadiazin== + folinik asit (folat sentezi, iki basamak); gebelikte spiramisin
+| Korunma | İyi pişirme, yıkama, kedi kumu hijyeni; HIV'de TMP-SMX profilaksisi
+
+## 11.17 Dört hastalığı yan yana: ayırt etme tabloları
+Bu bölümde işlenen dört hastalığın (layşmanyaz, Chagas, Afrika uyku hastalığı, toksoplazmoz) ortak özelliği, kanda ya da dokuda yaşayan protozoon enfeksiyonları olmalarıdır. Her birini ayrı ayrı öğrendikten sonra yan yana koymak, birbirine benzeyen kavramları (promastigot, amastigot, tripomastigot, takizoit) ve ilaçları karıştırmamayı sağlar.
+
+|= Dört hastalık yan yana
+|% 15 21 21 21 22
+| Özellik | Layşmanyaz | Chagas | Afrika uyku hastalığı | Toksoplazmoz
+| Etken | *Leishmania* | *T. cruzi* | *T. brucei* | *T. gondii*
+| Grup | Kinetoplastid | Kinetoplastid | Kinetoplastid | Apikompleks
+| İnsandaki form | ==Amastigot== (makrofaj içi) | Amastigot (hücre içi) + tripomastigot (kan) | Tripomastigot (kan, lenf, BOS) | ==Takizoit== (akut) ve ==bradizoit== (kist)
+| Hücre içi mi? | Evet (makrofaj) | Evet (kas, sinir dokusu) | Hayır | Evet (her çekirdekli hücre)
+| Vektör ve bulaş | Tatarcık ısırığı | Triatom dışkısı | Tsetse ısırığı | Vektör yok: kedi dışkısı (ookist), çiğ et (kist), plasenta
+| Rezervuar | İnsan, köpek, kemirici | Armadillo, oposum, köpek | İnsan, sığır, yaban hayvanı | Kedi (son konak)
+| Hedef | RES (visseral), deri | Kalp, yemek borusu, kolon | Lenf, SSS | Beyin, kas, göz, fetüs
+| Kilit tanı | Giemsa amastigot, NNN, rK39 | Kan yayması (akut), seroloji (kronik) | Kan-lenf-BOS yayması, CATT | Seroloji, SFD, PCR
+| İlaç | Antimon, amfoterisin, miltefosin | Benznidazol, nifurtimoks | Suramin, pentamidin, melarsoprol, eflornitin | Primetamin + sulfadiazin; gebede spiramisin
+
+|= Dört parazitin bağışıklıktan kaçış stratejisi
+|% 20 40 40
+| Parazit | Strateji | Konak yanıtı
+| *Leishmania* | Makrofajın fagolizozomunda saklanır (GP63 ve LPG ile sessiz girer, ölümü engeller) | Th1: IL-12, IFN-γ, TNF-α → NO üretimi; yanıt zayıfsa hastalık yayılır
+| *T. cruzi* | Hücre içi sitoplazmaya kaçar, kronikte kalp dokusunda sessiz sürer | T hücre yanıtı kısmen kontrol eder; kalpte süregen iltihap ve fibrozis
+| *T. brucei* | Hep hücre dışındadır, ==VSG kılıfını değiştirir== | Antikor yeni kılıfa etki etmez; sürekli dalgalar ve B hücre uyarımı
+| *Toxoplasma* | Hücre içi vakuolde çoğalır, sonra ==bradizoit doku kistine== çekilir | IFN-γ ile kontrol: kist ömür boyu; CD4 düşünce yeniden alevlenir
+
+**Bulgudan hastalığa.** Bir bulgu ya da kavram karşısında hangi hastalığın akla gelmesi gerektiğini şu eşleşmeler özetler:
+- Makrofaj içinde amastigot (LD cismi); NNN ya da Tobie'de promastigot üremesi; ağrısız, kabarık kenarlı kronik yüz ülseri → **layşmanyaz**.
+- Uzun ateş, dev dalak, pansitopeni → **kala-azar**.
+- Triatom ("öpücük böceği") dışkısı, tek taraflı göz kapağı ödemi (Romaña), miyokardda fibrozis, megaözofagus ve megakolon → **Chagas**.
+- Tsetse, uyku-uyanıklık döngüsünün bozulması, arka servikal lenfadenopati, VSG antijenik değişimi → **Afrika uyku hastalığı**.
+- Kedi dışkısı, çiğ et, plasentayı geçen takizoit, beyinde halka tarzı çoklu lezyon (AIDS), Sabin-Feldman testi → **toksoplazmoz**.
+- Sodyum stiboglukonat/meglumin antimonat (fosfofruktokinaz) → layşmanyaz; benznidazol ve nifurtimoks (nitro radikali) → Chagas; suramin, pentamidin, melarsoprol (piruvat kinaz) ve eflornitin (ODC) → uyku hastalığı; primetamin + sulfadiazin (folat sentezi) → toksoplazmoz.
+
+## 11.18 Kan-doku mu, lümen mi? Protozoonları yerleştirmek
+Bu başlığın tek bir mantığı var: ==bir protozoon **kanda/iç dokuda** mı yaşıyor, yoksa **bağırsak/ürogenital boşlukta (lümen)** mı?== Önce iki grubu ayırıp ardından istisnaları yerleştirmek, bu ayrımı yapmanın en kısa yoludur.
 
 @BOSLUK 2
 |= Kan-doku protozoonları ile lümen protozoonlarının ayrımı
@@ -71,36 +664,132 @@ Bu başlığın tek bir mantığı var: ==bir protozoon **kanda/iç dokuda** mı
 | **Lümen** (bağırsak–ürogenital) | Giardia intestinalis, Entamoeba coli, Balantidium coli, Trichomonas vaginalis, Cryptosporidium, Cyclospora, Dientamoeba | Fekal-oral (kist) / cinsel; kana geçmez
 | **Hem lümen hem doku** | ==**Entamoeba histolytica**== | İnvaziv amebiyaz: karaciğer apsesi, **ameboma**
 
-Tablodan çıkan sınav cevapları:
+Tablodan çıkan sonuçlar:
 - ==**Kan-doku protozoonu olan**: Plasmodium (falciparum), Babesia, Leishmania donovani, Trypanosoma, Toxoplasma.==
-- ==**Kan-doku protozoonu *olmayan*** (yani lümen): **Giardia intestinalis**, Balantidium coli, Entamoeba coli, Trichomonas== — "hangisi kan-doku protozoonu değildir?" sorusunun cevabı çoğunlukla ==Giardia intestinalis=='tir.
+- ==**Kan-doku protozoonu *olmayan*** (yani lümen): **Giardia intestinalis**, Balantidium coli, Entamoeba coli, Trichomonas==. Bunlardan ==*Giardia intestinalis*== kana ve dokuya geçmez, ince bağırsak lümeninde kalır.
 - ==**Transfüzyonla bulaşmayan** parazit: **Cryptosporidium parvum**== (bağırsak lümeninde, fekal-oral); çünkü transfüzyonla ancak kanda yaşayanlar (Plasmodium, Toxoplasma, L. donovani, Wuchereria mikrofilaryası) geçer.
-- ==**Kanda yaşamayan**: **Enterobius vermicularis**== (bağırsak solucanı) — kan protozoonları arasına konan çeldiricidir.
+- ==**Kanda yaşamayan**: **Enterobius vermicularis**== (kıl kurdu): bağırsak lümeninde yaşayan bir helmint olup protozoon değildir; kana geçmez.
 
-**İstisna 1 — Entamoeba histolytica iki yüzlüdür.** ==Hem bağırsak lümeninde yaşar **hem de** dokuya invaze olur==: kolon duvarını delip ==karaciğer apsesi== ve ==**ameboma**== (granülomatöz kitle) yapar. ==Ameboma en sık **kolonda** (çekum/çıkan kolon) görülür.== "Hem dokuda hem bağırsak lümeninde yerleşen" ya da "doku yerleşimli amip" sorusunun cevabı ==Entamoeba histolytica (Entamoeba)=='dır — E. coli, Iodamoeba, Endolimax, Dientamoeba apatojen lümen amipleridir.
+**İstisna 1 — Entamoeba histolytica iki yüzlüdür.** ==Hem bağırsak lümeninde yaşar **hem de** dokuya invaze olur==: kolon duvarını delip ==karaciğer apsesi== ve ==**ameboma**== (granülomatöz kitle) yapar. ==Ameboma en sık **kolonda** (çekum/çıkan kolon) görülür.== Hem dokuda hem bağırsak lümeninde yerleşebilen tek amip ==*Entamoeba histolytica*==dır; *E. coli*, *Iodamoeba*, *Endolimax* ve *Dientamoeba* lümende kalır ve dokuya girmez (ilk üçü hastalık da yapmaz).
 
-**İstisna 2 — Trichomonas'ın kisti yoktur.** Çoğu protozoon dış ortama dayanıklı **kist** formuyla bulaşır. ==*Trichomonas vaginalis*'in **kist formu yoktur**; yalnız **trofozoit** vardır, bu yüzden doğrudan **trofozoitiyle** (cinsel yolla) bulaşır.== "Trofozoitiyle bulaşan protozoon" sorusunun cevabı budur.
+**İstisna 2 — Trichomonas'ın kisti yoktur.** Çoğu protozoon dış ortama dayanıklı **kist** formuyla bulaşır. ==*Trichomonas vaginalis*'in **kist formu yoktur**; yalnız **trofozoit** vardır, bu yüzden doğrudan **trofozoitiyle** (cinsel yolla) bulaşır.== Kisti olmadığı için dış ortamda uzun yaşayamaz; bu nedenle bulaş doğrudan temasla (cinsel ilişki) olur.
 
-**İstisna 3 — Cryptosporidium "hücre içi ama sitoplazma dışı".** *Cryptosporidium* enterositi enfekte eder ama ilginç biçimde ==hücre zarının hemen altında, **sitoplazmanın dışında** bir vakuol içine== yerleşir. ==Ookistleri **aside dirençli (ARB/asidorezistan)** boyanır== (Cyclospora ve Cystoisospora gibi). AIDS'te ==fulminan, ölümcül ishal== yapar; otoenfeksiyonla kendini çoğaltır. Sınav tuzağı: sporozoitler "lökositlere" değil ==**epitel hücrelerine**== yapışır — "lökosit" diyen ifade yanlıştır.
+**İstisna 3 — Cryptosporidium "hücre içi ama sitoplazma dışı".** *Cryptosporidium* enterositi enfekte eder ama ==hücre zarının hemen altında, **sitoplazmanın dışında** bir vakuol içine== yerleşir. ==Ookistleri **aside dirençli (ARB/asidorezistan)** boyanır== (Cyclospora ve Cystoisospora gibi). AIDS'te ==fulminan, ölümcül ishal== yapar; otoenfeksiyonla kendini çoğaltır. Sporozoitler lökositlere değil ==**epitel hücrelerine**== yapışır.
 
-@BIL Mantar mı, parazit mi? | ==*Pneumocystis jirovecii*, uzun süre parazit sanıldı; genetik çalışmalar **mantar** olduğunu gösterdi.== AIDS'li hastaların önemli bir kısmında (ileri immün yetmezlikte) ==*Pneumocystis* pnömonisi (PCP)== yapar. "AIDS'lilerde sık görülen, genetik olarak mantar olduğu düşünülen etken" tarifinin cevabı budur — morfolojik olarak protozoonlarla birlikte anılsa da sınıflandırması mantardır.
+@BIL Mantar mı, parazit mi? | ==*Pneumocystis jirovecii*, uzun süre parazit sanıldı; genetik çalışmalar **mantar** olduğunu gösterdi.== AIDS'li hastaların önemli bir kısmında (ileri immün yetmezlikte) ==*Pneumocystis* pnömonisi (PCP)== yapar. Morfolojik olarak protozoonlara benzediği için onlarla birlikte anılsa da sınıflandırması mantardır.
 
-@DIKKAT Nadir ama çıkan: Lophomonas blattarum | ==Bronkoalveoler lavaj (BAL) sıvısında oval, çok sayıda düzensiz **kamçı demeti** olan, ama Trichomonas'ın aksine **terminal çubuğu (aksostil) bulunmayan**== kamçılı protozoon ==*Lophomonas blattarum*=='dır; bronkopulmoner enfeksiyon yapar. Terminal çubuğun yokluğu onu Trichomonas'tan ayıran ipucudur.
-
-@BOSLUK 2
-|= Hücre içi protozoonların formları ve bulundukları yer
-|% 22 38 40
-| Etken | İnsandaki form | Vektör / kültür / çevre formu
-| Leishmania | **Amastigot** (makrofaj içi; LD cismi) | **Promastigot** (kum sineği; NNN besiyeri)
-| T. cruzi (Chagas) | Amastigot (doku) + tripomastigot (kan) | Triatom böceği (dışkı)
-| T. brucei (uyku h.) | Tripomastigot (kan, BOS) | Tsetse sineği
-| Toxoplasma | **Takizoit** (akut) / **bradizoit** (doku kisti) | Ookist (kedi dışkısı → sporozoit)
+@DIKKAT Nadir bir etken: Lophomonas blattarum | ==Bronkoalveoler lavaj (BAL) sıvısında oval, çok sayıda düzensiz **kamçı demeti** olan, ama Trichomonas'ın aksine **terminal çubuğu (aksostil) bulunmayan**== kamçılı protozoon ==*Lophomonas blattarum*=='dır; bronkopulmoner enfeksiyon yapar. Terminal çubuğun yokluğu onu Trichomonas'tan ayıran ipucudur.
 
 @OZET
-- Leishmania: insanda amastigot (makrofaj içi, LD cismi), kum sineğinde/kültürde promastigot; kültür besiyeri NNN (Tobie). Visseral/kala-azar = L. donovani (RES, en çok dalak büyüten, pansitopeni); kutanöz/şark çıbanı = L. tropica (sadece deri); L. infantum diffüz kutanöz DEĞİL (visseraldir). İntrasellüler öldürme: IFN-γ/TNF-α (Th1).
-- Trypanosoma: Chagas = T. cruzi, vektör triatom (öpücük) böceği, bulaş dışkıyla (ısırıkla değil), kronik miyokard fibrozisi; Afrika uyku hastalığı = T. brucei, vektör tsetse sineği, SSS tutulumu.
-- Toxoplasma: son konak kedi (ookist), ara konak insan. Takizoit = akut + dokuya/plasentaya geçen form (psödokist); bradizoit = latent doku kisti; promastigot formu YOK. Bulaş: ookist/az pişmiş et/transplasental. İmmünsüprese ağır tutulum; tanı doğrulaması Sabin-Feldman Dye testi.
-- Kan-doku protozoonları: Plasmodium, Babesia, Leishmania, Trypanosoma, Toxoplasma. Lümen (kan-doku DEĞİL): Giardia, Balantidium, Entamoeba coli, Trichomonas. Transfüzyonla bulaşmaz: Cryptosporidium.
-- İstisnalar: E. histolytica hem lümen hem doku (karaciğer apsesi, ameboma = en çok kolon); Trichomonas kistsiz, trofozoitle bulaşır; Cryptosporidium hücre içi-sitoplazma dışı + ARB boyanır; Pneumocystis genetik olarak mantar (AIDS'te PCP).
+- Layşmanyaz: *Leishmania*, tatarcıkla bulaşır (kene değil; vektör Phlebotomus/Lutzomyia); insanda makrofaj içinde amastigot (LD cismi; "Donovan cisimciği" değil), tatarcıkta ve besiyerinde (NNN, Tobie) promastigot. Hücre içi öldürme Th1 yanıtıyla: IFN-γ ve TNF-α → nitrik oksit. Kutanöz (şark çıbanı) = L. tropica: klasik olarak yalnız deri (iç organ tutmaz), çocuklarda yüz ülseri, Güneydoğu'da yoğun ama Suriye göçüyle yurt geneline yayıldı, aşı yok, Grup A; visseral (kala-azar) = L. donovani (Türkiye'de L. infantum): RES, dalağı en çok büyüten, pansitopeni, Grup C. Diffüz kutanöz: L. aethiopica ve L. mexicana kompleksi (anahtar L. major ve L. braziliensis'i de sayar; L. infantum değil); mukokutanöz: L. braziliensis. Rezervuar: L. tropica klasik olarak insan (antroponotik), L. major kemirici, L. infantum köpek; kentsel kutanöz layşmanyazda anahtar başıboş köpeği sayar (standart bilgiyle tam örtüşmez, Notlar'da kayıtlı).
+- Layşmanyaz tanı ve tedavi: lezyonun aktif kenarından Giemsa yayma, kemik iliği/dalak; PCR; rK39 ve DAT (visseral); Montenegro hücresel bağışıklığı ölçer (aktif kala-azarda negatif). İlk sıra beş değerli antimon (sodyum stiboglukonat, meglumin antimonat): fosfofruktokinaz inhibisyonu, oral verilmez, QT uzatır; lipozomal amfoterisin B (ergosterol), miltefosin (oral, teratojenik), paromomisin (aminoglikozid), pentamidin; emetin kullanılmaz. Larvasit işe yaramaz (larva toprakta).
+- Chagas = T. cruzi: triatom ("öpücük") böceği, bulaş dışkıyla (ısırıkla ve sivrisinekle değil), Romaña, kronikte miyokard fibrozisi (disritmi, incelme, hipertrofi/dilatasyon) ve megaözofagus/megakolon; akutta kan yayması, kronikte seroloji; ilaç benznidazol (birinci basamak) ve nifurtimoks (nitro radikali, DNA hasarı), akutta etkili, kronikte etkinlik azalır.
+- Afrika uyku hastalığı = T. brucei: tsetse (Glossina), hücre dışı, VSG antijenik değişimi, evre 1 (kan-lenf) ve evre 2 (SSS, uyku-uyanıklık bozukluğu). Gambiense kronik (Batı-Orta Afrika), rhodesiense akut (Doğu Afrika, sığır rezervuarı). Evre 1: pentamidin, suramin; evre 2: melarsoprol (piruvat kinaz), eflornitin (ODC → poliamin), NECT, fexinidazol. Spiramisin ve tinidazol kullanılmaz.
+- Toksoplazmoz = T. gondii: son konak kedi (ookist), ara konak insan; takizoit akut, dokuya ve plasentaya geçer (psödokist); bradizoit doku kistinde latent; promastigot formu yok. Bulaş ookist, az pişmiş et, plasenta. Konjenital: koryoretinit, hidrosefali, kalsifikasyon; AIDS'te ensefalit (CD4 <100, halka tarzı lezyon). Doğrulama testi Sabin-Feldman boya testi. İlaç primetamin + sulfadiazin (folat sentezi) + folinik asit; gebede spiramisin.
+- Kan-doku protozoonları: Plasmodium, Babesia, Leishmania, Trypanosoma, Toxoplasma. Lümen (kan-doku değil): Giardia, Balantidium, Entamoeba coli, Trichomonas. Transfüzyonla bulaşmayan: Cryptosporidium. E. histolytica hem lümen hem doku (karaciğer apsesi, ameboma en çok kolon); Trichomonas kistsiz; Cryptosporidium hücre içi ama sitoplazma dışı, ARB; Pneumocystis mantar.
 @/OZET
+
+@YENISORULAR
+@YENISORU
+T: Montenegro testi
+S: Kala-azar tanısı konmuş bir hastada tedavi öncesinde yapılan leishmanin (Montenegro) deri testi negatif bulunuyor. Bu sonucun yorumu aşağıdakilerden hangisidir?
+A) Hastada layşmanyaz yoktur, tanı yanlıştır.
+B) Test antikor düzeyini ölçtüğü için hipergamaglobulinemi testi negatifleştirmiştir.
+C) Hasta daha önce kutanöz layşmanyaz geçirmiş ve kalıcı bağışıklık kazanmıştır.
+D) Aktif visseral hastalıkta parazite karşı hücresel (gecikmiş tip aşırı duyarlılık) yanıt baskılanmıştır; test iyileşmeden sonra pozitifleşir.
+E) Test antijeni *L. donovani*'ye özgü olmadığı için visseral hastalıkta sonuç vermez.
+D: D
+X: D doğrudur. Montenegro testi T hücrelerine bağlı hücresel yanıtı (DTH) ölçer. Aktif kala-azarda Th1 yanıtı baskılandığı için test negatiftir; hastalık tedaviyle iyileşince pozitifleşir.
+X: A yanlıştır: negatif Montenegro testi visseral layşmanyazı dışlamaz, aksine beklenen bulgudur. B yanlıştır: test antikoru değil hücresel yanıtı ölçer; visseral hastalıkta antikor yüksektir ama koruyucu değildir. C yanlıştır: iyileşmiş kutanöz hastalıkta hücresel bağışıklık güçlüdür ve test pozitiftir. E yanlıştır: negatifliğin nedeni antijenin uygunsuzluğu değil hastanın hücresel yanıtının baskılanmasıdır.
+T: Kutanöz lezyondan örnek alma
+S: Yüzünde altı aydır ağrısız, kenarı kabarık ve sert, üzeri kabuklu ülser bulunan bir çocukta şark çıbanından şüphelenilmektedir. Parazit aramak için örnek nereden ve nasıl alınmalıdır?
+A) Ülserin merkezindeki kabuğun altından sürüntü alınır, çünkü en çok parazit oradadır.
+B) Kabuk kaldırıldıktan sonra ülserin aktif, endüre kenarından kazıntı ya da aspirasyon alınır; Giemsa ile boyanıp besiyerine ekilir.
+C) Periferik kan yayması yapılır, çünkü amastigotlar kanda dolaşır.
+D) Kemik iliği aspirasyonu yapılır ve NNN besiyerinde 37 °C'de kültür yapılır.
+E) Önce lezyon kurutulur, sonra örnek yalnızca serolojik test için alınır.
+D: B
+X: B doğrudur. Merkezde ölü doku ve bakteri vardır; parazit canlı dokuda, yani aktif kenardaki makrofajlardadır. Örnek Giemsa ile boyanınca amastigotlar görülür; aynı örnek NNN ya da Tobie besiyerine ekilir.
+X: A yanlıştır: merkezde nekroz ve ikincil bakteri bulunur, parazit yoğunluğu düşüktür. C yanlıştır: kutanöz hastalıkta parazit deri makrofajlarındadır, kanda aranmaz. D yanlıştır: kemik iliği visseral hastalıkta alınır; ayrıca promastigot 37 °C'de değil 22-26 °C'de üretilir. E yanlıştır: kutanöz hastalıkta tanı parazitin gösterilmesine dayanır, serolojinin yeri sınırlıdır.
+T: Tatarcıkla mücadele
+S: Şark çıbanı görülen bir köyde vektör kontrolü için planlanan önlemlerden hangisinin tatarcık popülasyonu üzerindeki etkisi en azdır?
+A) Evlerin iç duvarlarına kalıcı insektisit püskürtmek
+B) İnce gözenekli, insektisitle emdirilmiş cibinlik kullanmak
+C) Durgun su birikintilerine larva yiyen balık salmak
+D) Duvar çatlaklarını sıvamak ve evin çevresindeki organik atıkları temizlemek
+E) Hayvan ağıllarını yerleşim yerinden uzağa taşımak
+D: C
+X: C doğrudur (en az etkili olandır). Tatarcık larvası suda değil, nemli organik topraktaki çatlak ve yuvalarda gelişir; durgun suya bırakılan balık bu larvalara ulaşmaz (sivrisinek mücadelesinde etkilidir).
+X: A etkilidir: erişkin tatarcık dinlenirken duvara konar ve insektisitle temas eder. B etkilidir: tatarcık sivrisinekten küçüktür; standart cibinliğin gözeneklerinden geçer, bu yüzden ince gözenekli ve insektisitli ağ gerekir. D etkilidir: üreme ve dinlenme yerlerini ortadan kaldırır. E etkilidir: ağıl hem organik atık hem de kan kaynağıdır.
+T: Kronik Chagas tanısı
+S: Latin Amerika doğumlu, yıllardır Avrupa'da yaşayan ve tamamen belirtisiz 45 yaşındaki bir erkeğin kan bağışı öncesi taramasında Chagas hastalığından şüphe ediliyor. Kanda tripomastigot aranması bu hastada neden yeterli değildir ve tanı nasıl konur?
+A) Kronik evrede kanda parazit çok azdır; tanı yöntemleri farklı iki serolojik testin pozitifliğiyle konur.
+B) Parazit yalnızca beyin-omurilik sıvısında bulunur; lomber ponksiyon gerekir.
+C) Kalın damla yaymada gametosit aranmalıdır.
+D) NNN besiyerine kan ekmek tanı için yeterlidir.
+E) Tanı için yalnızca dışkı incelemesi yapılır.
+D: A
+X: A doğrudur. Kronik evrede parazit hücre içinde (kalp, kas, sinir) bulunur ve kanda çok azdır; mikroskopi duyarlı değildir. Tanı, ilkesi farklı iki testin (örneğin ELISA ve IFA) uyumlu pozitifliğiyle konur.
+X: B yanlıştır: Chagas'ın parazit yeri BOS değildir (uyku hastalığıyla karıştırılmıştır). C yanlıştır: gametosit sıtmaya aittir. D yanlıştır: NNN *Leishmania* besiyeridir. E yanlıştır: dışkı incelemesi bağırsak parazitlerinde kullanılır; Chagas'ta dışkıda parazit aranmaz.
+T: Evre 2 uyku hastalığında ilaç
+S: Doğu Afrika'da safari sonrası ateşi ve ısırık yerinde ağrılı nodülü olan bir turistte birkaç gün içinde konfüzyon ve uyku bozukluğu gelişiyor; BOS'ta tripanozom saptanıyor. Bu hastada evre 1 ilaçlarından suramin neden tek başına yeterli değildir?
+A) Suramin yalnızca *T. b. gambiense*'de etkilidir.
+B) Suramin ağızdan verilen bir ilaçtır ve emilmez.
+C) Suramin glikolizi bozmaz, bu yüzden parazit ölmez.
+D) Suramin ornitin dekarboksilazı inhibe eder ve *rhodesiense*'de etkisizdir.
+E) Suramin kan-beyin bariyerini geçmez; santral sinir sistemindeki parazite ulaşmaz.
+D: E
+X: E doğrudur. Parazit santral sinir sistemine geçtiğinde (evre 2) etkili olabilmek için ilacın kan-beyin bariyerini geçmesi gerekir; suramin ve pentamidin geçemez, bu yüzden yalnızca evre 1'de işe yarar. Evre 2'de melarsoprol (iki alt türde de), eflornitin ve NECT (gambiense) ya da fexinidazol kullanılır.
+X: A yanlıştır: suramin *rhodesiense* evre 1'in ilk seçeneğidir, bu hastada tür *rhodesiense*'dir. B yanlıştır: suramin damar içi verilir. C yanlıştır: suramin parazitin enerji (glikolitik) metabolizmasını bozar. D yanlıştır: ODC'yi inhibe eden ilaç eflornitindir.
+T: VSG ve parazitemi dalgaları
+S: Afrika uyku hastalığı olan bir hastada kanda parazit sayısı birkaç günde bir yükselip çöküyor ve ateş buna paralel dalgalanıyor. Bu tabloyu en iyi açıklayan mekanizma aşağıdakilerden hangisidir?
+A) Parazitin eritrositleri eş zamanlı olarak her 48 saatte bir patlatması
+B) Parazitin yüzey kılıfındaki VSG'yi periyodik olarak değiştirip antikor yanıtından kaçması
+C) Karaciğerde uyuyan formların (hipnozoit) periyodik olarak uyanması
+D) Parazitin makrofaj içinde amastigot olarak çoğalıp hücreyi yırtması
+E) Parazitin doku kistleri içinde bradizoite dönüşmesi
+D: B
+X: B doğrudur. *T. brucei* yüzeyini VSG kılıfıyla kaplar. Antikorlar baskın VSG'li parazitleri öldürür (parazitemi düşer); küçük bir kısmı farklı bir VSG'ye geçmiştir ve çoğalır (yeni dalga). Antikor yanıtı hep bir adım geridedir; aşı yapılamaması da bunun sonucudur.
+X: A sıtmanın eritrosit şizogonisidir. C vivax ve ovale hipnozoitidir. D layşmanyaz ve Chagas'ta hücre içi çoğalmadır; *T. brucei* hücre dışındadır. E toksoplazmaya özgü bir süreçtir.
+T: Gebelikte toksoplazma serolojisi
+S: 10 haftalık gebe bir kadında ilk kez bakılan toksoplazma serolojisinde IgG pozitif, IgM pozitif ve IgG avidite testi yüksek avidite olarak bulunuyor. En olası yorum aşağıdakilerden hangisidir?
+A) Primer enfeksiyon yeni geçirilmiştir; hemen amniyosentez ve primetamin başlanmalıdır.
+B) Kadın duyarlıdır, enfeksiyon riski altındadır.
+C) IgM pozitif olduğu için konjenital enfeksiyon kesindir.
+D) Enfeksiyon büyük olasılıkla gebelikten en az 3-4 ay önce geçirilmiştir; fetüse geçiş riski düşüktür.
+E) Hiçbir yorum yapılamaz, Sabin-Feldman testi şarttır.
+D: D
+X: D doğrudur. IgM uzun süre pozitif kalabilir. Yüksek avidite, antikorların olgunlaştığını ve enfeksiyonun son 3-4 ayda olmadığını gösterir; yani gebelikten önceki bir enfeksiyonla uyumludur, fetal risk düşüktür.
+X: A yanlıştır: düşük avidite olsaydı yeni enfeksiyon düşünülürdü, ayrıca birinci trimesterde primetamin kullanılmaz. B yanlıştır: IgG pozitif olması daha önce enfekte olduğunu (bağışık) gösterir. C yanlıştır: IgM tek başına konjenital enfeksiyonu göstermez. E yanlıştır: yorum IgG avidite ile yapılabilir; SFD referans laboratuvar testidir.
+T: AIDS'te beyin lezyonu
+S: CD4 sayısı 40/µL olan, profilaksi almayan HIV'li bir hastada ateş, baş ağrısı ve sağ kolda güçsüzlük gelişiyor. Kontrastlı BT'de bazal ganglionlarda birden fazla halka tarzı kontrast tutan lezyon görülüyor; toksoplazma IgG'si pozitif. En olası tanı ve ilk yaklaşım hangisidir?
+A) Primer SSS lenfoması; hemen biyopsi
+B) Kriptokokal menenjit; amfoterisin B
+C) Toksoplazma ensefaliti; ampirik primetamin + sulfadiazin + folinik asit ve 10-14 günde yanıt değerlendirmesi
+D) Progresif multifokal lökoensefalopati; antiviral tedavi
+E) Serebral sıtma; damar içi artesunat
+D: C
+X: C doğrudur. CD4 100/µL altında, seropozitif hastada çoklu halka tarzı lezyon toksoplazma ensefalitinin klasik görüntüsüdür; latent kistlerin yeniden alevlenmesidir. Ampirik tedavi başlanır; 10-14 günde yanıt yoksa biyopsi düşünülür. TMP-SMX profilaksisi alınmış olsaydı olasılık azalırdı.
+X: A düşünülebilir ama lenfoma genellikle tek, ventrikül çevresinde ve ayrı bir lezyondur; ilk adım biyopsi değil ampirik tedavidir. B ve D farklı görüntüler verir (kriptokok menenjit; PML kontrast tutmayan beyaz cevher lezyonu). E sıtma endemik bölge öyküsü ve parazit gerektirir, hastada yoktur.
+T: Folinik asit
+S: Toksoplazma tedavisinde primetaminle birlikte folik asit yerine folinik asit (lökovorin) verilmesinin nedeni aşağıdakilerden hangisidir?
+A) Folinik asit parazitin DHFR enzimini aktive eder.
+B) Folik asit mide asidiyle parçalanır.
+C) Folinik asit primetaminin emilimini artırır.
+D) Folinik asit sulfadiazinin DHPS inhibisyonunu güçlendirir.
+E) Folinik asit folatın indirgenmiş biçimidir ve primetaminle bloke olan DHFR basamağını atlar; insan hücresi onu kullanır, parazit kullanamaz.
+D: E
+X: E doğrudur. Primetamin DHFR'ı inhibe eder. Folik asit kullanılabilmek için DHFR ile indirgenmek zorundadır; bu enzim bloke olduğundan kemik iliğini kurtarmaz. Folinik asit zaten indirgenmiştir, DHFR'ı atlar; insan hücresi onu içeri alır, *Toxoplasma* kullanamaz, bu yüzden parazit üzerindeki ilaç etkisi korunur.
+X: A yanlıştır: primetamin zaten DHFR'ı inhibe etmek ister; aktive etmek ilaca karşı çalışırdı. B yanlıştır: asıl neden asit parçalanması değil enzim basamağıdır. C yanlıştır: folinik asit emilimi etkilemez. D yanlıştır: folinik asit DHPS inhibisyonuyla ilgisizdir.
+T: Gebelik haftası ve konjenital toksoplazmoz
+S: Gebelikte geçirilen primer toksoplazma enfeksiyonunda, enfeksiyonun gebelik haftasına göre fetüse geçiş olasılığı ve fetal hasarın şiddeti hangi yönde değişir?
+A) Geçiş olasılığı gebelik ilerledikçe artar, ama erken gebelikte geçen enfeksiyonda fetal hasar daha ağırdır.
+B) Geçiş olasılığı ve hasar gebelik ilerledikçe birlikte azalır.
+C) Geçiş olasılığı her haftada sabittir; hasar yalnızca üçüncü trimesterde olur.
+D) Plasenta geçişi yalnızca ilk trimesterde mümkündür.
+E) Geçiş olasılığı ve hasar gebelik ilerledikçe birlikte artar.
+D: A
+X: A doğrudur. Gebelik ilerledikçe plasentanın kan akımı ve geçirgenliği arttığı için geçiş olasılığı artar (yaklaşık %10-15'ten %60-70'e). Ama erken gebelikte fetüs organ gelişiminin ortasındadır ve bağışıklığı yoktur; enfeksiyon düşük, ölü doğum ya da ağır doğumsal hastalığa yol açar. Geç enfeksiyonda bebek çoğu zaman doğumda normaldir.
+X: B yanlıştır: geçiş olasılığı artar. C yanlıştır: geçiş sabit değildir ve hasar erken gebelikte daha ağırdır. D yanlıştır: plasenta geçişi tüm gebelik boyunca mümkündür. E yanlıştır: hasarın şiddeti artmaz, azalır.
+@/YENISORU
 @SORULAR

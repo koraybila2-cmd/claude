@@ -17,8 +17,7 @@
 3.3 | var | Hepatosplenomegali
 4.1 | var | Vektörler + Epidemiyoloji
 4.2 | var | Epidemiyoloji
-4.4 | var | Epidemiyoloji
-4.5 | var | Epidemiyoloji
+4.3 | var | Epidemiyoloji
 5.1 | var | Vektörler
 5.2 | var | Vektörler
 5.3 | var | Vektörler
@@ -51,10 +50,24 @@
 10.8 | var | Antiprotozoal
 10.9 | kismen | Antiprotozoal (profilaksi ilaçları); vektör kontrolü Vektörler/Epidemiyoloji; aşı ve SMC sunumda yok
 10.10 | kismen | Antiprotozoal (klindamisin) + Vektörler (Ixodes); tanı ve klinik sunumda yok
-11.1 | var | Vektörler + Antiprotozoal
+11.1 | var | Epidemiyoloji + Vektörler
 11.2 | var | Vektörler
-11.3 | kismen | Antiprotozoal (tedavi var; tanı/biyoloji sınırlı)
-11.4 | yok | bağırsak protozoonları MSD-8 sunumlarında yok
+11.3 | kismen | Vektörler + Antiprotozoal (yaşam döngüsü ve bağışıklık ayrıntısı sunumda sınırlı)
+11.4 | kismen | Vektörler + Antiprotozoal (klinik formlar sınırlı)
+11.5 | kismen | Vektörler (hastalık spektrumu şemasında test adları: yayma, kültür, PCR, DTH, serolojik); teknikler ve ayrıntı sunumda yok
+11.6 | var | Antiprotozoal
+11.7 | kismen | Epidemiyoloji + Vektörler (vektör kontrolü; aşı ve bireysel korunma ayrıntısı sunumda yok)
+11.8 | kismen | Vektörler + Antiprotozoal (tripanozom biyolojisi sınırlı)
+11.9 | kismen | Vektörler (Reduviidae) + Antiprotozoal; patogenez ve klinik sunumda yok
+11.10 | kismen | Antiprotozoal (benznidazol, nifurtimoks); tanı ve korunma sunumda yok
+11.11 | kismen | Vektörler (Glossinidae); klinik, tanı ve antijenik değişim sunumda yok
+11.12 | var | Antiprotozoal
+11.13 | yok | toksoplazma biyolojisi (formlar, yaşam döngüsü, bulaş) gönderilen sunumlarda yok
+11.14 | yok | toksoplazma patogenezi ve klinik tablosu gönderilen sunumlarda yok
+11.15 | yok | toksoplazma tanısı (serolojik testler, Sabin-Feldman) gönderilen sunumlarda yok
+11.16 | kismen | Antiprotozoal (primetamin + sulfadiazin); gebelik, korunma ve profilaksi sunumda yok
+11.17 | kismen | Vektörler + Antiprotozoal (karşılaştırma tabloları bu çalışmada derlendi)
+11.18 | yok | bağırsak ve ürogenital protozoonlar MSD-8 sunumlarında yok
 12.1 | var | Vektörler
 12.2 | kismen | Vektörler (Hymenolepis var; Echinococcus sınırlı)
 12.3 | kismen | Vektörler (şistozoma var; Clonorchis/Paragonimus sınırlı)
@@ -64,4 +77,3 @@
 13.3 | var | Antiprotozoal
 14.1 | var | Antiprotozoal
 14.2 | var | Antiprotozoal
-14.3 | var | Antiprotozoal

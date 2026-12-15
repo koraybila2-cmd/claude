@@ -38,8 +38,8 @@
 ## İLERLEME (tamamlananı [x] yap)
 [x] kontrol.py / harita_arac.py yazıldı
 [x] @YENISORU yönergesi (uret.py) + bölüm sonu "Yeni sorulara hazırlık"
-[x] 10 Sıtma + Babesia tek ev (b10.txt, 42 sayfa; Notlar kayıtları henüz dogrulama.txt'ye eklenmedi: a-j listesi aşağıda)
-[ ] 11 Layşmanya / tripanozoma / toksoplazma tek ev
+[x] 10 Sıtma + Babesia tek ev (b10.txt, 42 sayfa; Notlar kayıtları dogrulama.txt'ye eklendi)
+[x] 11 Layşmanya / tripanozoma / toksoplazma tek ev (b11.txt, 64 sayfa; 18 başlık. 11.18 'Kan-doku mu, lümen mi?' GEÇİCİ: Bölüm 13 yazılınca oraya taşınacak. b04'ten 4.4, b14'ten 14.2 + toksoplazma çıkarıldı; 4.5→4.3, 14.3→14.2 yeniden numaralandı)
 [ ] 4 + 5 genel kavram / biyoloji
 [ ] 6 Bruselloz   [ ] 7 Riketsiyozlar...   [ ] 8 Borrelia...   [ ] 9 Viral
 [ ] 12 Helmintler   [ ] 13 Lümen protozoonları   [ ] 14 Atlas
@@ -49,3 +49,7 @@
 
 ## ÖNCE (Aralık 2026 başı) dağınıklık: sıtma B4:34 B5:20 B10:32 B13:78 | layşmanya B4:25 B5:27 B9:10 B11:28 B14:23 |
 ##   tripanozoma B5:20 B11:34 B14:31 | toksoplazma B11:14 B14:16 | riketsiyoz B5:19 B7:42 | veba B5:20 B8:11 | filarya B5:20 B12:35 | tularemi B4:8 B5:10 B7:7
+
+## YAPILACAK (sonraya bırakılan)
+- dogrulama.txt 'Sunumlarda yer almayan ve kısmen geçen' tablosu ve madde 60-61 (Bölüm 11.3/11.4 atıfları) #44'te kontrol.py kapsam çıktısına göre yeniden hesaplanacak.
+- b04 @KANCA/@HEDEF Bölüm 4-5 yeniden yazımında (görev #40) güncellenecek; b14 Bölüm 13-14 yeniden yazımında (görev #42) yeniden kurulacak.

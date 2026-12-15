@@ -205,6 +205,8 @@ def _box_table(rows_flow, bg, edge, pad=9, widths=None):
            ("BOTTOMPADDING", (0, n - 1), (-1, n - 1), pad)]
     if edge is not None:
         sty.append(("LINEBEFORE", (0, 0), (0, -1), 3, edge))
+    if n >= 2:
+        sty.append(("NOSPLIT", (0, 0), (-1, 1)))   # baslik satiri ilk madde olmadan sayfa sonunda yetim kalmasin
     t.setStyle(TableStyle(sty))
     t.spaceBefore = 4; t.spaceAfter = 9
     return t
@@ -329,7 +331,7 @@ def ayak_kutusu(counts, nsoru, nfark, enfazla=0, sunum=None):
                + (f"<br/>{etk}" if etk else ""))
     else:
         ana = (f'<font name="Sans-Sb" size="6.8" color="{HEX(GREY)}">SINAVDA BU KONU</font>  '
-               f'<font name="Sans" size="8.4" color="{HEX(GREY)}">8 sınavda soru çıkmadı; sonraki başlıkların temeli.</font>'
+               f'<font name="Sans" size="8.4" color="{HEX(GREY)}">8 sınavda bu başlıktan soru çıkmadı; konuyu bütün olarak öğrenmek ve yeni sorulara hazırlanmak için yazıldı.</font>'
                + (f"<br/>{etk}" if etk else ""))
         t0 = Table([[Paragraph(fb(ana, "sans"), ParagraphStyle("ayak0", fontName="Sans", fontSize=8.4, leading=11))]], colWidths=[CW])
         t0.setStyle(TableStyle([("BACKGROUND", (0, 0), (-1, -1), colors.HexColor("#FAF8F4")), ("BOX", (0, 0), (-1, -1), 0.5, RULE),

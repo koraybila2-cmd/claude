@@ -1,6 +1,6 @@
 # 4 | Vektörler ve vektörle bulaşan hastalıkların epidemiyolojisi | s4
-@KANCA Dünyadaki bütün bulaşıcı hastalıkların yaklaşık altıda biri bir böceğin ya da kenenin sırtında bir konaktan diğerine taşınır. Bu hastalıklar tıp ilerledikçe azalacağına çoğu yerde artıyor. Bu bölüm, önce "bir canlının başka bir canlıyı nasıl hasta ettiğini" kuran temel kavramları, sonra bu kavramların sıtma ve şark çıbanı gibi somut hastalıklarda nasıl işlediğini anlatır. || Modül 8 · Vektörler ve epidemiyoloji sunumu
-@HEDEF Vektörü, rezervuarı ve mekanik/biyolojik bulaşı birer örnekle tanımlamak ;; Bir etkenin vektör içinde "sadece taşınması" ile "çoğalması/gelişmesi" arasındaki farkın neden önemli olduğunu açıklamak ;; Vektörle bulaşan hastalıkların neden arttığını, her nedenin arkasındaki mekanizmayla kurmak ;; Sıtma ve şark çıbanının epidemiyolojisini (etken, vektör, rezervuar, coğrafya) kurup sınavdaki "yanlış ifade" tuzaklarının neden yanlış olduğunu çözmek ;; Vektörle mücadele yöntemlerini ve "topyekûn kurutma"nın neden yanlış olduğunu ayırmak
+@KANCA Dünyadaki bütün bulaşıcı hastalıkların yaklaşık altıda biri bir böceğin ya da kenenin sırtında bir konaktan diğerine taşınır. Bu hastalıklar tıp ilerledikçe azalacağına çoğu yerde artıyor. Bu bölüm, önce "bir canlının başka bir canlıyı nasıl hasta ettiğini" kuran temel kavramları, sonra vektörle mücadelenin neden çok yönlü ama hedefli olduğunu anlatır. Sıtma, layşmanyaz gibi tek tek hastalıkların bütün ayrıntısı kendi bölümlerindedir (10 ve 11). || Modül 8 · Vektörler ve epidemiyoloji sunumu
+@HEDEF Vektörü, rezervuarı ve mekanik/biyolojik bulaşı birer örnekle tanımlamak ;; Bir etkenin vektör içinde "sadece taşınması" ile "çoğalması/gelişmesi" arasındaki farkın neden önemli olduğunu açıklamak ;; Vektörle bulaşan hastalıkların neden arttığını, her nedenin arkasındaki mekanizmayla kurmak ;; Vektörle mücadele yöntemlerini ve "topyekûn kurutma"nın neden yanlış olduğunu ayırmak
 @KAVRAMLAR
 Vektör | Bir hastalık etkenini bir konaktan diğerine taşıyan canlı. Neredeyse her zaman kan emen bir artropod (sivrisinek, kene, tatarcık, pire, bit) ya da bazen küçük bir hayvandır.
 Konak | Etkenin içinde ya da üstünde yaşadığı canlı. İnsan çoğu zaman "son konak"tır; etken için bir durak.
@@ -55,24 +55,7 @@ Burada sınavın sürekli kullandığı tuzak, listeye **artışa katkıda bulun
 
 @DIKKAT Tularemi nerede riskli? | Tularemi (*Francisella tularensis*) bir çeldirici olarak sık geçer. Tularemi ==**Kuzey Yarımküre'nin ılıman kuşağının**== hastalığıdır: Kuzey Amerika, Avrupa ve ==Türkiye dahil==. Kemiriciler ve tavşanlar rezervuar, kene ve sinekler vektördür — ve bu canlılar ılıman kuşakta yoğundur. ==Afrika ve Güneydoğu Asya tularemi için riskli bölgeler **değildir**== (bunlar tropik kuşaktır, tularemi coğrafyası değil). "Tularemi riski Afrika ve GD Asya'dadır" ifadesi bu yüzden yanlıştır.
 
-## 4.4 Şark çıbanı (kutanöz layşmanyaz) epidemiyolojisi
-@GORSEL kl_turkiye.png | 0.7 | Kutanöz layşmanyazın (şark çıbanı) Türkiye'deki dağılımı; yoğunluk güney ve güneydoğuda, son yıllarda daha geniş bir alanda.
-
-Şark çıbanı, deride aylarca iyileşmeyen bir ülserle giden bir layşmanyaz biçimidir ("kutanöz" = deriye ait). Hastalığı kuran zinciri adım adım görmek, sınav sorularının tamamını tek bir mantıkla çözmeyi sağlar.
-
-**Etken.** ==Etken *Leishmania tropica*dır== — bir protozoon. Dikkat edilecek ayrım: aynı cinsin başka bir türü, *L. donovani*, deriyi değil iç organları (karaciğer, dalak, kemik iliği) tutan **visseral** layşmanyaza (kala-azar) yol açar. Yani "deride ülser yapan" form *L. tropica*, "iç organ tutan" form *L. donovani*'dir; soru hangisini sorduğuna göre cevap değişir. (*Toxoplasma*, *Babesia*, *Sarcoptes* gibi seçenekler ise tümüyle başka hastalıkların etkenleridir ve şark çıbanı yapmaz.)
-
-**Vektör.** ==Vektör tatarcıktır (kum sineği, *Phlebotomus*), kene değildir.== "Vektör kenedir" ifadesi bu yüzden yanlıştır — bu, şark çıbanını kene hastalıklarıyla (KKKA gibi) karıştırmaya dayanan klasik bir tuzaktır. Tatarcık aynı zamanda parazitin geliştiği konaktır (Bölüm 5'te ayrıntılı), yani bulaş biyolojiktir.
-
-**Kimi, nasıl etkiler; tedavi ve aşı.** Hastalık ==daha çok küçük çocukları== etkiler. Kritik bir ayrım: ==aşısı yoktur, ama tedavisi vardır== (beş değerli antimon bileşikleri ve diğer antileishmanial ilaçlar). Bu ikisi sınavda ayrı ayrı çeldirici olur: "tedavisi yoktur" yanlıştır (tedavi vardır); aşı olmadığı için de ==vektörle mücadele== korunmanın temel taşıdır. Yani "aşı yok ama tedavi var, bu yüzden korunma vektöre yönelir" cümlesi hastalığın bütün korunma mantığını özetler.
-
-**Coğrafya ve güncel artış.** Türkiye'de klasik olarak ==güneydoğuda== yoğundur. Son yıllarda ==Suriye iç savaşı ve zorla yerinden edilen kişiler== nedeniyle vaka sayısı belirgin artmış ve hastalık güneydoğuyla sınırlı kalmayıp birçok bölgeye yayılmıştır. Mekanizma 4.2'deki zincirle aynıdır: bozulan yaşam koşulları + nüfus hareketi, hem kaynağı hem teması artırır. Bu yüzden "sadece Güneydoğu Anadolu'da görülür" ifadesi (artık) yanlıştır.
-
-**Rezervuar.** Burada dürüst bir ayrım gerekir. ==Bir sınav anahtarında "kentsel kutanöz layşmanyazda en sık ana rezervuar başıboş köpeklerdir" seçeneği (D) doğru kabul edilmiştir==; diğer seçenekler (kemiriciler, göçmen kuşlar, ev tozu akarları, hamam böcekleri) bu rolü üstlenmez. Standart parazitoloji bilgisiyle tam örtüşmeyen bir noktadır: *L. tropica*'nın kentteki klasik döngüsü esas olarak insandan insana (antroponotik) kabul edilir; köpekler daha çok *L. infantum*'un, kemiriciler ise *L. major*'ün rezervuarıdır. Sınav bu seçeneği işaretlediği için bilmek gerekir, ama kavramsal doğruyu da bilin: "kentte köpek" eşlemesi sınav anahtarının tercihidir; tür düzeyinde kesin değildir (bkz. Notlar).
-
-**Klinik tablo (klasik senaryo).** ==5 yaşında bir çocuk, yüzünde (örneğin yanağında) aylardır geçmeyen, ülserleşmiş bir yara== ile gelir — bu şark çıbanının ders kitaplarına geçmiş tipik görüntüsüdür ve soruların vaka kökü hep buna dayanır.
-
-## 4.5 Vektörle mücadele: ne yapılır, ne yapılmaz?
+## 4.3 Vektörle mücadele: ne yapılır, ne yapılmaz?
 Bu konu modüldeki en çok tekrar eden tek sorudur. Soruyu çözmenin anahtarı, mücadelenin **çok yönlü ama hedefli** olduğunu kavramaktır: vektörü birkaç farklı koldan baskılarız, ama ekosistemi topyekûn tahrip etmeyiz. Yöntemleri, her birinin zincirin hangi halkasını kestiğiyle birlikte sıralamak gerekir:
 
 - ==**Fiziksel/mekanik engelleme:**== Vektörün insana ulaşmasını fiziksel olarak keser — pencerelere tel, cibinlik. Temas halkasını koparır.
@@ -87,8 +70,6 @@ Yapılmaması gereken: ==**tüm sulak alanların kurutulması**==. Burayı mekan
 - Vektör etkeni taşıyan (çoğunlukla kan emen artropod) canlıdır. Mekanik bulaş = etken içinde çoğalmaz, böcek zorunlu değil; biyolojik bulaş = etken içinde çoğalır/gelişir, böcek zorunlu (sivrisinekte sıtma). Rezervuar = etkenin doğadaki deposu; antroponozda çoğu kez insan, zoonozda hayvan.
 - VBH tüm enfeksiyonların ~%17'si. Artış nedenleri ve mekanizmaları: iklim değişikliği (vektörün alanı/mevsimi genişler), sağlıksız kentleşme (üreme alanı + konak), ilaç/insektisit direnci (tedavi ve kontrol başarısız), patojen genetiği, seyahat/göç (importe vaka). Orman alanlarının ARTMASI katkıda bulunmaz; katkıda bulunan ormansızlaşmadır.
 - Tularemi Kuzey Yarımküre ılıman kuşağında (TR dahil); Afrika/GD Asya değil.
-- Sıtma: etken Plasmodium (protozoon, bakteri/şistozoma/leişmanya değil); vektör dişi Anopheles; ölümler 5 yaş altı + Afrika (%90+); TR'de yerli vaka yok (2012'den beri), importe önemli. Ülke için doğru terim eliminasyon, eradikasyon değil.
-- Şark çıbanı: etken L. tropica (visseral form L. donovani); vektör tatarcık (kene değil); aşı yok, tedavi var → korunma vektöre yönelir; GD Anadolu + Suriyeli mülteci artışı, artık birçok bölgede; sınav anahtarında kentsel rezervuar köpek.
 - Mücadele hedeflidir: tel/cibinlik (temas), biyolojik balık/Gambusia (üreme), insektisit (erişkin), kemoprofilaksi/klorokin (konağı korur). YAPILMAZ: tüm sulak alanların kurutulması — hedefli kaynak azaltma doğru, topyekûn kurutma yanlış (8× soruldu).
 @/OZET
 @SORULAR
