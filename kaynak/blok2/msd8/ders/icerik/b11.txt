@@ -653,40 +653,12 @@ Bu bölümde işlenen dört hastalığın (layşmanyaz, Chagas, Afrika uyku hast
 - Kedi dışkısı, çiğ et, plasentayı geçen takizoit, beyinde halka tarzı çoklu lezyon (AIDS), Sabin-Feldman testi → **toksoplazmoz**.
 - Sodyum stiboglukonat/meglumin antimonat (fosfofruktokinaz) → layşmanyaz; benznidazol ve nifurtimoks (nitro radikali) → Chagas; suramin, pentamidin, melarsoprol (piruvat kinaz) ve eflornitin (ODC) → uyku hastalığı; primetamin + sulfadiazin (folat sentezi) → toksoplazmoz.
 
-## 11.18 Kan-doku mu, lümen mi? Protozoonları yerleştirmek
-Bu başlığın tek bir mantığı var: ==bir protozoon **kanda/iç dokuda** mı yaşıyor, yoksa **bağırsak/ürogenital boşlukta (lümen)** mı?== Önce iki grubu ayırıp ardından istisnaları yerleştirmek, bu ayrımı yapmanın en kısa yoludur.
-
-@BOSLUK 2
-|= Kan-doku protozoonları ile lümen protozoonlarının ayrımı
-|% 24 44 32
-| Yerleşim | Etkenler | Bulaş / ipucu
-| **Kan + doku** | Plasmodium, Babesia, Leishmania, Trypanosoma, Toxoplasma | Vektör / transplasental / transfüzyonla geçebilir
-| **Lümen** (bağırsak–ürogenital) | Giardia intestinalis, Entamoeba coli, Balantidium coli, Trichomonas vaginalis, Cryptosporidium, Cyclospora, Dientamoeba | Fekal-oral (kist) / cinsel; kana geçmez
-| **Hem lümen hem doku** | ==**Entamoeba histolytica**== | İnvaziv amebiyaz: karaciğer apsesi, **ameboma**
-
-Tablodan çıkan sonuçlar:
-- ==**Kan-doku protozoonu olan**: Plasmodium (falciparum), Babesia, Leishmania donovani, Trypanosoma, Toxoplasma.==
-- ==**Kan-doku protozoonu *olmayan*** (yani lümen): **Giardia intestinalis**, Balantidium coli, Entamoeba coli, Trichomonas==. Bunlardan ==*Giardia intestinalis*== kana ve dokuya geçmez, ince bağırsak lümeninde kalır.
-- ==**Transfüzyonla bulaşmayan** parazit: **Cryptosporidium parvum**== (bağırsak lümeninde, fekal-oral); çünkü transfüzyonla ancak kanda yaşayanlar (Plasmodium, Toxoplasma, L. donovani, Wuchereria mikrofilaryası) geçer.
-- ==**Kanda yaşamayan**: **Enterobius vermicularis**== (kıl kurdu): bağırsak lümeninde yaşayan bir helmint olup protozoon değildir; kana geçmez.
-
-**İstisna 1 — Entamoeba histolytica iki yüzlüdür.** ==Hem bağırsak lümeninde yaşar **hem de** dokuya invaze olur==: kolon duvarını delip ==karaciğer apsesi== ve ==**ameboma**== (granülomatöz kitle) yapar. ==Ameboma en sık **kolonda** (çekum/çıkan kolon) görülür.== Hem dokuda hem bağırsak lümeninde yerleşebilen tek amip ==*Entamoeba histolytica*==dır; *E. coli*, *Iodamoeba*, *Endolimax* ve *Dientamoeba* lümende kalır ve dokuya girmez (ilk üçü hastalık da yapmaz).
-
-**İstisna 2 — Trichomonas'ın kisti yoktur.** Çoğu protozoon dış ortama dayanıklı **kist** formuyla bulaşır. ==*Trichomonas vaginalis*'in **kist formu yoktur**; yalnız **trofozoit** vardır, bu yüzden doğrudan **trofozoitiyle** (cinsel yolla) bulaşır.== Kisti olmadığı için dış ortamda uzun yaşayamaz; bu nedenle bulaş doğrudan temasla (cinsel ilişki) olur.
-
-**İstisna 3 — Cryptosporidium "hücre içi ama sitoplazma dışı".** *Cryptosporidium* enterositi enfekte eder ama ==hücre zarının hemen altında, **sitoplazmanın dışında** bir vakuol içine== yerleşir. ==Ookistleri **aside dirençli (ARB/asidorezistan)** boyanır== (Cyclospora ve Cystoisospora gibi). AIDS'te ==fulminan, ölümcül ishal== yapar; otoenfeksiyonla kendini çoğaltır. Sporozoitler lökositlere değil ==**epitel hücrelerine**== yapışır.
-
-@BIL Mantar mı, parazit mi? | ==*Pneumocystis jirovecii*, uzun süre parazit sanıldı; genetik çalışmalar **mantar** olduğunu gösterdi.== AIDS'li hastaların önemli bir kısmında (ileri immün yetmezlikte) ==*Pneumocystis* pnömonisi (PCP)== yapar. Morfolojik olarak protozoonlara benzediği için onlarla birlikte anılsa da sınıflandırması mantardır.
-
-@DIKKAT Nadir bir etken: Lophomonas blattarum | ==Bronkoalveoler lavaj (BAL) sıvısında oval, çok sayıda düzensiz **kamçı demeti** olan, ama Trichomonas'ın aksine **terminal çubuğu (aksostil) bulunmayan**== kamçılı protozoon ==*Lophomonas blattarum*=='dır; bronkopulmoner enfeksiyon yapar. Terminal çubuğun yokluğu onu Trichomonas'tan ayıran ipucudur.
-
 @OZET
 - Layşmanyaz: *Leishmania*, tatarcıkla bulaşır (kene değil; vektör Phlebotomus/Lutzomyia); insanda makrofaj içinde amastigot (LD cismi; "Donovan cisimciği" değil), tatarcıkta ve besiyerinde (NNN, Tobie) promastigot. Hücre içi öldürme Th1 yanıtıyla: IFN-γ ve TNF-α → nitrik oksit. Kutanöz (şark çıbanı) = L. tropica: klasik olarak yalnız deri (iç organ tutmaz), çocuklarda yüz ülseri, Güneydoğu'da yoğun ama Suriye göçüyle yurt geneline yayıldı, aşı yok, Grup A; visseral (kala-azar) = L. donovani (Türkiye'de L. infantum): RES, dalağı en çok büyüten, pansitopeni, Grup C. Diffüz kutanöz: L. aethiopica ve L. mexicana kompleksi (anahtar L. major ve L. braziliensis'i de sayar; L. infantum değil); mukokutanöz: L. braziliensis. Rezervuar: L. tropica klasik olarak insan (antroponotik), L. major kemirici, L. infantum köpek; kentsel kutanöz layşmanyazda anahtar başıboş köpeği sayar (standart bilgiyle tam örtüşmez, Notlar'da kayıtlı).
 - Layşmanyaz tanı ve tedavi: lezyonun aktif kenarından Giemsa yayma, kemik iliği/dalak; PCR; rK39 ve DAT (visseral); Montenegro hücresel bağışıklığı ölçer (aktif kala-azarda negatif). İlk sıra beş değerli antimon (sodyum stiboglukonat, meglumin antimonat): fosfofruktokinaz inhibisyonu, oral verilmez, QT uzatır; lipozomal amfoterisin B (ergosterol), miltefosin (oral, teratojenik), paromomisin (aminoglikozid), pentamidin; emetin kullanılmaz. Larvasit işe yaramaz (larva toprakta).
 - Chagas = T. cruzi: triatom ("öpücük") böceği, bulaş dışkıyla (ısırıkla ve sivrisinekle değil), Romaña, kronikte miyokard fibrozisi (disritmi, incelme, hipertrofi/dilatasyon) ve megaözofagus/megakolon; akutta kan yayması, kronikte seroloji; ilaç benznidazol (birinci basamak) ve nifurtimoks (nitro radikali, DNA hasarı), akutta etkili, kronikte etkinlik azalır.
 - Afrika uyku hastalığı = T. brucei: tsetse (Glossina), hücre dışı, VSG antijenik değişimi, evre 1 (kan-lenf) ve evre 2 (SSS, uyku-uyanıklık bozukluğu). Gambiense kronik (Batı-Orta Afrika), rhodesiense akut (Doğu Afrika, sığır rezervuarı). Evre 1: pentamidin, suramin; evre 2: melarsoprol (piruvat kinaz), eflornitin (ODC → poliamin), NECT, fexinidazol. Spiramisin ve tinidazol kullanılmaz.
 - Toksoplazmoz = T. gondii: son konak kedi (ookist), ara konak insan; takizoit akut, dokuya ve plasentaya geçer (psödokist); bradizoit doku kistinde latent; promastigot formu yok. Bulaş ookist, az pişmiş et, plasenta. Konjenital: koryoretinit, hidrosefali, kalsifikasyon; AIDS'te ensefalit (CD4 <100, halka tarzı lezyon). Doğrulama testi Sabin-Feldman boya testi. İlaç primetamin + sulfadiazin (folat sentezi) + folinik asit; gebede spiramisin.
-- Kan-doku protozoonları: Plasmodium, Babesia, Leishmania, Trypanosoma, Toxoplasma. Lümen (kan-doku değil): Giardia, Balantidium, Entamoeba coli, Trichomonas. Transfüzyonla bulaşmayan: Cryptosporidium. E. histolytica hem lümen hem doku (karaciğer apsesi, ameboma en çok kolon); Trichomonas kistsiz; Cryptosporidium hücre içi ama sitoplazma dışı, ARB; Pneumocystis mantar.
 @/OZET
 
 @YENISORULAR
