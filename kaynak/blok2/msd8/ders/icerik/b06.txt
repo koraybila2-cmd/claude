@@ -1,73 +1,440 @@
-# 6 | Bruselloz: etken, klinik ve tanının mantığı | s6
-@KANCA Çiğ süt içen bir çoban, haftalardır dalga dalga gelen ateşle yatıyor. Kan kültürü günlerce üremiyor, Wright testi kah pozitif kah negatif. Bu bakteri neden hem saklanmayı hem de bizi yanıltmayı bu kadar iyi biliyor? || Modül 8 · Brusella sunumu
-@HEDEF Brucella'nın mikrobiyolojik özelliklerini (Gram, hareket, biyokimya, LPS) ve türlerini konaklarıyla eşlemek ;; Hücre içi yaşam ve fagositoz engellemesinin patogenezdeki rolünü açıklamak ;; Direkt (kültür) ve indirekt (serolojik) tanıyı ayırmak; Wright, 2-ME, Coombs, Rose Bengal testlerinin ne ölçtüğünü kurmak ;; B. canis/ovis'in neden Wright ile negatif verdiğini ve tür ayrımının nasıl yapıldığını açıklamak
+# 6 | Bruselloz: tek panel | s6
+@KANCA Çiğ süt içen bir çoban, haftalardır dalga dalga gelen ateşle yatıyor: akşamları ateşi yükseliyor, ter içinde düşüyor, birkaç gün ateşsiz geçiyor, sonra yeniden başlıyor. Kan kültürü günlerce üremiyor, Wright testi kah pozitif kah negatif. Bu bakteri neden hem saklanmayı hem de bizi yanıltmayı bu kadar iyi biliyor? || Modül 8 · Brusella sunumu
+@HEDEF Brucella'nın mikrobiyolojik özelliklerini (Gram, hareket, biyokimya, LPS) ve türlerini konak, CO₂, H₂S, boya ve faj özellikleriyle ayırt etmek ;; Bulaş yollarını, risk gruplarını ve süt ürünlerinde bakterinin neden uzun yaşadığını açıklamak ;; Hücre içi yaşamın (fagozom-lizozom füzyonunun engellenmesi) dalgalı ateşi, kronikleşmeyi ve relapsı nasıl açıkladığını adım adım kurmak ;; Akut, subakut ve kronik formları, organ tutulumlarını (sakroiliit, spondilit, epididimoorşit, endokardit, nörobruselloz) ve gebelikteki riski tanımak ;; Kültür ve serolojik testlerin (Rose Bengal, Wright, 2-ME, Coombs, kompleman birleşmesi) neyi ölçtüğünü, yalancı negatif ve yalancı pozitif nedenlerini yorumlamak ;; Tedavi ilkesini (hücre içi bakteri: en az iki ilaç, en az altı hafta), özel durum rejimlerini ve relaps tanımını bilmek ;; İnsan aşısının olmadığını, korunmanın kaynağı (hayvan ve süt) kesmeye dayandığını anlatmak
 @KAVRAMLAR
-Zorunlu/fakültatif intraselüler patojen | Konak hücresinin (özellikle makrofajın) içinde yaşayan bakteri. Brucella fagozom-lizozom füzyonunu engelleyerek makrofaj içinde hayatta kalır.
-Smooth / rough LPS | Brucella'nın hücre duvarı lipopolisakkariti. "Smooth" (düz) suşlar (B. melitensis, abortus, suis) O-yan zinciri taşır ve Wright ile aglütine olur; "rough" suşlar (B. canis, ovis) taşımaz → standart testle aglütine olmaz.
-Aglütinasyon testi | Antikorun, antijen taşıyan partikülleri (bakteri) kümeleştirmesi. Wright (tüp), Rose Bengal (lam) bu temele dayanır.
-Blokan (inkomplet) antikor | Aglütinasyon yapmayan ama antijene bağlanan antikor; aglütine edici antikorları da engeller → yalancı negatif. Coombs (antiglobulin) testiyle gösterilir.
-2-merkaptoetanol (2-ME) testi | IgM'yi (pentamer) parçalayıp geriye IgG'yi bırakan test. Kalan titre IgG'yi yansıtır → kronisite/reaktivasyon göstergesi.
+Zoonoz | Hayvandan insana doğal yolla geçen enfeksiyon. Brusellozda kaynak koyun, keçi, sığır ve domuz gibi çiftlik hayvanlarıdır; insan rastlantısal konaktır ve bakteriyi sürdürmez.
+Undülan (dalgalı) ateş | Ateşin dalgalar hâlinde yükselip düştüğü, dalgalar arasında ateşsiz günler bulunan tip (Latince febris undulans). Brusellozun "Malta humması" ve "dalgalı humma" adları buradan gelir; nedeni bakterilerin hücrelerden aralıklı salınmasıdır.
+Hücre içi (intraselüler) bakteri | Konak hücresinin, özellikle makrofajın içinde çoğalan bakteri. Antikorlar hücrenin içine giremediği için bağışıklığın bu bakteriyi yok etmesi güçleşir; antibiyotiğin de hücreye girebilen türden olması gerekir.
+Smooth (düz) ve rough (pürüzlü) | Bakterinin LPS'sinin O-yan zincirini taşıyıp taşımamasına göre koloni görünümü. Smooth suşlar (B. melitensis, abortus, suis) O-yan zincirini taşır, daha virülandır ve standart aglütinasyon testlerinde antikor verir; rough suşlar (B. canis, ovis) taşımaz ve standart antijenle reaksiyon vermez.
+Aglütinasyon | Antikorun, yüzeyinde antijen taşıyan partikülleri (burada bakterileri) birbirine bağlayıp gözle görülür kümeler oluşturması. Wright (tüp), Rose Bengal (lam) ve spot (tam kan) testlerinin ortak ilkesidir.
+Blokan (inkomplet) antikor | Antijene bağlanan ama aglütinasyon yapamayan antikor (çoğunlukla IgG ve IgA). Aglütine edici antikorların antijene ulaşmasını da engelleyerek yalancı negatif sonuç verir; Coombs testiyle gösterilir.
+Prozon fenomeni | Antikor çok fazla olduğunda antijen-antikor kümelerinin oluşamaması: düşük sulandırımlarda aglütinasyon görülmez, serum daha çok sulandırılınca ortaya çıkar. Bu yüzden testler seri sulandırımlarla yapılır.
+2-merkaptoetanol (2-ME) | IgM'in ve IgA'nın disülfit bağlarını yıkarak aglütinasyon gücünü ortadan kaldıran kimyasal. Test sonrası kalan titre IgG'yi yansıtır; relaps ve kronik hastalığı ayırmada kullanılır.
+Relaps | Tedavi bittikten sonra aynı enfeksiyonun geri gelmesi (12 ay içinde; çoğu 3-6. ayda). Yeni bir maruziyetle başlayan reenfeksiyondan ayrılır.
+Pastörizasyon | Sütün bakterileri öldürecek ama besin değerini koruyacak kadar ısıtılması (63 °C'de 30 dakika ya da 72 °C'de 15 saniye). Brusellozdan korunmada tek başına en önemli gıda güvenliği önlemidir.
 @/KAVRAMLAR
 
 ## 6.1 Etken: Brucella'nın mikrobiyolojisi
-Brucella, ==Gram-negatif, küçük, hareketsiz, sporsuz bir kokobasildir==; ==fakültatif/zorunlu hücre içi== yaşar. Biyokimyasal kimliği sınavda doğrudan sorulur: ==oksidaz (+), katalaz (+), üreaz (+)==. Buradan en sık "yanlış ifade" tuzağı çıkar: ==Brucella **hareketsizdir**== — "hareketlidir" diyen seçenek yanlıştır.
+Brucella, ==Gram-negatif, küçük, hareketsiz, sporsuz bir kokobasildir==. Kokobasil, yuvarlak (kok) ile çomak (basil) arasında, kısa ve yuvarlak uçlu bakteri demektir; Gram boyasında o kadar küçük görünür ki ince kum taneleri gibi soluk pembe noktalar verir. Preparatta olduğu yerde titremesi (Brown hareketi: sıvıdaki moleküllerin küçük cisimleri çarpmasından doğan titreşim) hareketli sanılmasına yol açabilir; ama Brucella'nın kamçısı yoktur ve ==hareketlidir diyen ifade yanlıştır==. Kapsül yalnızca düz (smooth) ve mukoid kolonilerde görülebilir; pasajlarda ve pürüzlü (rough) kolonilerde kaybolur.
 
-Hücre duvarının bir özelliği onu sıradan Gram-negatiflerden ayırır: ==Brucella'nın LPS'si atipiktir ve **düşük endotoksik aktiviteye** sahiptir.== Lipid A yapısı farklıdır; bu "sessiz" LPS, bakterinin bağışıklıktan kaçıp makrofaj içinde uzun süre yaşamasına yardım eder. Yani klasik, güçlü endotoksik LPS beklentisi Brucella için geçerli değildir.
+Brucella'nın konaktaki yaşamı hücre içindedir: ==makrofajın içinde yaşayan ve çoğalan bir hücre içi (intraselüler) patojendir== (6.3). Yapay besiyerinde de üreyebildiği için standart mikrobiyoloji kaynakları onu fakültatif hücre içi bakteri sayar; soru anahtarında "zorunlu hücre içi patojen" ifadesi de doğru kabul edilmiştir (Notlar).
 
-@GORSEL brucella_tur.png | 0.62 | Brucella türleri ve başlıca konakları. İnsanda en ağır ve en sık tabloyu B. melitensis yapar.
-Türler konaklarıyla birlikte ezberlenir ve çeldiriciler bu eşleşmeyi bozarak kurulur:
+**Üreme ve koloni.** Brucella aerobdur. Hücre içinde yaşamaya uyum sağladığı için besin gereksinimi karmaşıktır; kanlı agar, çikolata agar, triptik soy agar, Brucella agarı ve Thayer-Martin besiyerinde ürer. Üreme yavaştır: koloniler 48-72 saatte görülür; küçük (0,5-1 mm), dışbükey, parlak, şeffaf ("şebnem damlası" görünümlü), hemoliz yapmayan ve pigmentsiz kolonilerdir. Kan kültüründe pozitiflik genellikle 5-7 günde ortaya çıkar; geleneksel yöntemde kültürler 4 haftaya kadar tutulur. Bu yavaşlık yüzünden laboratuvara Brucella şüphesi bildirilmelidir: kültür süresi uzatılır ve çalışanlar aerosolden korunur.
 
-|= Brucella türleri, konakları ve özellikleri
-|% 22 26 52
-| Tür | Konak | Özellik
-| *B. melitensis* | Koyun/keçi | ==İnsanda en ağır ve en sık== tablo; smooth
-| *B. abortus* | Sığır/bufalo | İlk izolasyonda ==%10 CO₂ gerektirir==; smooth
-| *B. suis* | Domuz | Smooth
-| *B. canis* | Köpek | ==Rough== → Wright **negatif**
-| *B. ovis* | Koyun | Rough; CO₂ gerektirir
+@BIL Brucella neden "laboratuvarın kâbusu"? | Brucella rutin kanlı agar, EMB ve çikolata agarda **üreyebilir** (==*B. melitensis* rutin besiyerinde üreyebilen zoonotik bakteridir==), ama ==yavaş ürer (5-7 gün, bazen daha uzun)== ve aerosolle laboratuvar çalışanına kolayca bulaşır: 10-100 bakteri solumak hastalık için yeterlidir. Bu yüzden kültür işlemleri biyogüvenlik kabininde ve yüksek güvenlikli (BSL-3) koşullarda yapılır. Zoonotik etkenlerin hepsi rutin besiyerinde üremez: ==*Mycobacterium bovis*== (mikobakteri; Löwenstein-Jensen gibi özel besiyeri ve haftalarca üreme süresi ister) üremez; *Rickettsia* zorunlu hücre içi bakteri olduğundan canlı hücre kültürü gerektirir; *Echinococcus* bir parazittir, *Plasmodium* eritrosit içinde yaşayan bir protozoondur ve ikisi de bakteri besiyerinde çoğalmaz. *B. anthracis* ve *Listeria monocytogenes* ise rutin kanlı agarda üreyebilir.
 
-İnsanda ==en ağır ve en sık klinik tabloyu *B. melitensis*== yapar. Tür ayrımı tek bir testle değil, bir **test bataryasıyla** yapılır: ==Tbilisi (Tb) fajı ile lizis, H₂S oluşumu ve boya duyarlılığı (tiyonin, bazik fuksin)==, ayrıca CO₂ gereksinimi. Örneğin ==ilk izolasyon kültüründe %10 CO₂'ye ihtiyaç duyan tür *B. abortus*=='tur; Tb fajı ile lizise uğrayan, hareketsiz, hemoliz yapmayan, üreaz pozitif tür de klasik olarak *B. abortus* tarifidir.
+**Biyokimyasal kimlik: önce cins, sonra tür.** Laboratuvar önce bakterinin Brucella cinsinden olduğunu üç basit testle gösterir: ==oksidaz (+), katalaz (+), üreaz (+)==. Oksidaz solunum zincirindeki sitokrom c oksidazı, katalaz hidrojen peroksiti, üreaz ise üreyi parçalayan enzimi arar; hepsi pozitif, hareketsiz, hemoliz yapmayan bir Gram-negatif kokobasil Brucella'yı düşündürür. Üreazın hızı türe göre değişir: *B. suis*'te 0-30 dakikada, *B. abortus*'ta 1-2 saatte pozitifleşir, *B. melitensis*'te değişkendir. Brucella ayrıca nitratı indirger, indol oluşturmaz, jelatini eritmez ve karbonhidratlardan asit-gaz yapmaz.
 
-@BIL Brucella neden "laboratuvarın kâbusu"? | Brucella rutin kanlı, EMB ve çikolata agarda **üreyebilir**, ama ==yavaş ürer (5-7 gün, bazen daha uzun)== ve aerosolle laboratuvar çalışanına kolayca bulaşır. Zoonotik patojenler arasında "rutin besiyerinde üreyen" örnek olarak ==*B. melitensis*== verilir; Rickettsia (hücre içi), *M. bovis* (özel besiyeri) ve Plasmodium (bakteri değil) bu rutin besiyerlerinde üremez.
+Tür ayrımı tek testle değil, bir test bataryasıyla yapılır:
+1. **CO₂ gereksinimi:** ==ilk izolasyon kültüründe %5-10 CO₂'ye ihtiyaç duyan tür *B. abortus*=='tur (*B. ovis* de ister); pasajlarla bu özellik kaybolabilir.
+2. **H₂S oluşumu:** *B. melitensis* H₂S yapmaz; *B. abortus* 2. günde, *B. suis* 3-5. günde pozitifleşir.
+3. **Boya duyarlılığı:** tionin, bazik fuksin, kristal viyole ve pironin içeren besiyerinde *B. melitensis* hiçbirinden etkilenmeden çoğalır (dirençlidir); *B. abortus* yalnız tionin tarafından, *B. suis* ise tionin dışındaki boyalar (örneğin bazik fuksin) tarafından durdurulur.
+4. **Tbilisi (Tb) fajı:** bakteri virüsü olan bu faj ==*B. abortus*'u lizise uğratır==, öteki türlere etkisizdir.
+5. **Monospesifik serum:** A ve M antijenlerine karşı hazırlanmış serumlarla aglütinasyon (aşağıda).
 
-## 6.2 Klinik ve bulaş: hücre içinde saklanan bakteri
-Brucella klasik bir **zoonozdur**: enfekte hayvanlardan ve ==hayvansal ürünlerden (çiğ süt, taze/olgunlaşmamış peynir)== bulaşır; ayrıca doğrudan temas (çoban, veteriner, mezbaha işçisi), inhalasyon ve laboratuvar kazasıyla geçer. ==Brucella süt ürünlerinde, özellikle kremada uzun süre canlı kalır.==
+*B. abortus* ile *B. melitensis*'i ayırmak için üreaz ya da bazik fuksin gibi tek bir test yetmez: ikisi de üreaz pozitiftir ve bazik fuksine dirençlidir. Ayrımı birlikte değerlendirilen üç test yapar: ==Tb fajı ile lizis, H₂S oluşumu ve tionin duyarlılığı==. *B. abortus* faj tarafından eritilir, H₂S yapar ve tionin ile durdurulur; *B. melitensis* üçünde de tersini gösterir (lizis yok, H₂S yok, tionine dirençli). CO₂ gereksinimi tek başına yeterli değildir, çünkü biyovara ve pasaja göre değişir. Kanlı ve çikolata agarda üreyen, hareketsiz, hemoliz yapmayan, oksidaz, katalaz ve üreaz pozitif ve Tb fajıyla eritilen bir Brucella ==*B. abortus*==tur. Bu şema klasik şemadır; biyovara göre istisnaları vardır.
 
-Patogenezin kalbi **hücre içi yaşamdır**: Brucella makrofaj tarafından yutulur ama ==fagozom-lizozom füzyonunu engelleyerek fagositik öldürmeden kaçar== ve hücre içinde çoğalır. "Patogenezinde fagositozun (fagositik öldürmenin) engellenmesi rol oynayan etken" sorusunun yanıtı bu yüzden Brucella'dır. Bu gizlenme, hastalığın ==undülan (dalgalı) ateş== ve kronikleşme/relaps eğilimini de açıklar: bakteri aralıklarla hücrelerden salınır.
+Türler konaklarıyla birlikte öğrenilir; konak, bakterinin hangi hayvandan insana geçeceğini ve hayvan kontrolünde hangi aşının kullanılacağını belirler.
 
-@DIKKAT Virülansın "en önemli" faktörü nedir? | Brucella'nın asıl virülansı ==hücre içinde yaşayıp fagositozdan kaçmasıdır==; atipik LPS ve intraselüler kalıcılık öne çıkar. "Mide asidine ve dezenfektanlara dayanıklı olması en önemli virülans faktörüdür" ifadesi **yanlıştır** — Brucella dezenfektanlara dayanıklı değildir; önemli olan hücre içi kalıcılıktır.
+|= Brucella türleri, konakları ve ayırıcı özellikleri
+|% 13 17 14 10 13 33
+| Tür | Başlıca konak | İnsanda hastalık | LPS | İlk izolasyonda CO₂ | Ayırıcı özellik
+| *B. melitensis* | Koyun, keçi | ==Evet; en sık ve en ağır== | Smooth | Gerekmez | H₂S (−); boyaların hiçbiri inhibe etmez; Tb fajı lizis yapmaz; hücre içinde öldürülemeyen en virülan tür
+| *B. abortus* | Sığır, bufalo | Evet | Smooth | ==Gerekir (%10)== | H₂S (+, 2. gün); yalnız tionin inhibe eder; ==Tb fajı ile lizis==; A > M antijeni
+| *B. suis* | ==Domuz== (biyovar 2: yabani tavşan; 4: ren geyiği; 5: kemirgen) | Evet | Smooth | Gerekmez | H₂S (+, 3-5. gün); üreaz çok hızlı; tionin etkilemez; A > M antijeni
+| *B. canis* | Köpek | Seyrek; virülansı en düşük | ==Rough== | Gerekmez | Standart Wright antijeniyle ==aglütinasyon vermez==
+| *B. ovis* | Koç, koyun (epididimit, düşük) | Hayır | Rough | Gerekir | Standart antijenle aglütinasyon vermez
+|= Beş ana Brucella türü; B. neotomae (çöl ağaç sıçanı) ve deniz memelilerinden izole edilen türler insan hastalığı açısından önemsizdir.
 
-## 6.3 Tanı: direkt kültür ve indirekt serolojinin mantığı
-Brusellozda tanı iki koldan yürür ve bu ayrım sınavın en verimli konusudur.
+**Biyovar, serovar, morfovar.** Aynı tür içindeki farklara verilen adlardır: biyovar biyolojik ve fizyolojik (biyokimyasal) farkı, serovar serolojik farkı, morfovar morfolojik farkı anlatır. *B. melitensis*'te 3, *B. abortus*'ta 9 (1-6 ve 9 numaralı biyovarlar sık anılır), *B. suis*'te 5 biyovar tanımlanmıştır. Biyovar önemi, konakların ve tür özelliklerinin biyovara göre değişmesindedir: örneğin *B. suis* biyovar 1 ve 3 domuzda, biyovar 2 yabani tavşanda, biyovar 4 ren geyiğinde, biyovar 5 kemirgenlerde bulunur.
 
-**Direkt tanı — kültür (kesin tanı).** Hasta materyalinden Brucella izole etmek kesin tanı koydurur. ==Kemik iliği kültürü en kıymetli materyaldir== (kan kültüründen daha duyarlı; antibiyotik almış hastada bile pozitif kalabilir). ==*B. canis* tanısı da kültürle (kan, kemik iliği, biyopsi) konur==, çünkü rough olduğu için serolojisi güvenilmez.
+**Hücre duvarı ve LPS: bakterinin "sessiz" zırhı.** Gram-negatif bakterilerin dış zarı, yüzeye lipopolisakkarit (LPS) denen büyük bir molekül dizer. LPS üç parçalıdır: zarın içine gömülü **lipid A** (endotoksik etkiyi yapan lipid kısım), bunun üstündeki **çekirdek (core) polisakkarit** ve dışa uzanan **O-yan zinciri** (O-spesifik polisakkarit; Brucella'da 3-8 birim). Brucella'nın lipid A'sı sıradan Gram-negatiflerinkinden farklıdır: ==LPS'sinin endotoksik aktivitesi düşüktür==. Hücre zarfının geri kalanı sıradan bir Gram-negatif zarfıdır: lipid A vardır (yapısı değişiktir), dış zarın altında ince bir peptidoglikan tabaka ve iç zar bulunur; yani Brucella ne Gram-pozitiftir ne de LPS'siz bir bakteridir. Konağın LPS'yi tanıyan alarm sensörü (Toll benzeri reseptör 4, TLR4) bu değişik lipid A'yı zayıf algılar; bakteri bu yüzden güçlü bir iltihap alarmı vermeden, "sessizce" fagositlerin içine yerleşir.
 
-**İndirekt tanı — seroloji.** Aglütinasyon temelli testler antikor arar. Mantığı adım adım kurun:
+@GORSEL brucella_duvar_kes.png | 0.5 | Gram-negatif hücre zarfı. Dış zardaki lipopolisakkarit (LPS) bir çekirdek polisakkarit ve dışa uzanan O-yan zincirinden (3-8 birim) oluşur; zar içinde porin ve OmpA gibi proteinler, altında peptidoglikan ve iç zar bulunur.
 
-|= Brusellozda serolojik testler ve işlevi
-|% 28 72
-| Test | Ne işe yarar
-| Rose Bengal (lam/spot) | ==Hızlı tarama== testi; saha ve ön eleme
-| Standart Tüp Aglütinasyonu (Wright/SAT) | Toplam aglütine edici antikor; ==pozitiflik sınırı ≥ 1/160==
-| 2-merkaptoetanol (2-ME) | IgM'yi yıkar, ==IgG'yi ölçer== → kronisite/reaktivasyon
-| Coombs (antiglobulin) | ==Blokan/inkomplet antikorları== gösterir; yalancı negatifi çözer
-| ELISA, Brucellacapt, İFAT | İndirekt (serolojik) ileri testler
-| Brucellergin deri testi | Gecikmiş aşırı duyarlılık; indirekt gösterge
+O-yan zinciri ayrıca bakteriyi konağın savunma proteinlerinden (kompleman) korur ve virülansı artırır. Zinciri taşıyan suş "smooth" (düz), taşımayan suş "rough" (pürüzlü) koloni yapar. *B. melitensis*, *B. abortus* ve *B. suis* doğal olarak smooth, *B. canis* ve *B. ovis* doğal olarak rough'tur; smooth bir suş laboratuvarda ardışık pasajlarla rough'a dönüşebilir ve virülansı düşer (S-R varyasyonu). Bu fark serolojide de belirleyicidir: testlerde kullanılan antijen smooth LPS'tir, antikorlar da esas olarak O-yan zincirine karşı yapıldığından rough türlerin antikoru bu testlerde yakalanmaz (6.5).
 
-Bu tablodan birkaç sınav noktası doğrudan çıkar:
-- ==Standart Tüp Aglütinasyonunda pozitiflik sınırı ≥ 1/160'tır==; yalancı pozitiflik sorununda ==1/320 ve üzeri titrelerde çalışmak== daha güvenilir sonuç verir.
-- ==Wright ve Rose Bengal IgM/IgG ayrımı yapamaz==; ayrım için ==2-ME testi== kullanılır. 2-ME, IgM'yi parçaladığı için kalan titre IgG'yi yansıtır ve ==reaktivasyon/kronisite araştırmasında== kullanılır.
-- ==Blokan (inkomplet) antikorlar== aglütinasyonu bloke edip yalancı negatife yol açar; bunları göstermek ve testi tekrarlamak için ==Coombs (antiglobulin) testi== kullanılır.
-- ==Gruber-Widal testi Brucella için kullanılmaz== (o, Salmonella/tifo testidir).
+LPS'nin içindeki antijenler iki ayrı biçimde yorumlanır. Isıya dayanıklı **A (abortus)** ve **M (melitensis)** antijenleri türleri birbirinden ayırır: *B. melitensis*'te M, *B. abortus* ve *B. suis*'te A baskındır (oranlar yaklaşık 1/20 ve 20/1). Zarf (L) antijeni LPS'nin kendisidir; hem bir virülans faktörüdür hem de klinikte immünodominant antijendir (bağışıklığın en çok tepki verdiği parçadır) ve serolojik tanı testlerinin dayanağıdır.
 
-@DIKKAT B. canis / B. ovis neden Wright ile negatif? | ==*B. canis* ve *B. ovis* "rough" suşlardır==; standart testlerde kullanılan **smooth** antijenle (O-yan zinciri) reaksiyon vermezler. Bu yüzden ==Wright aglütinasyonu bu türlerde negatif çıkar==; tanı kültürle ya da özgül (rough) antijenlerle konur. "Wright negatifse hangi tür?" sorusunun yanıtı *B. canis*'tir.
+Brucella'da klasik virülans faktörü yoktur: **ekzotoksin yapmaz, fimbria (pilus) ve plazmid taşımaz.** Virülansı hücre içinde yaşayabilme yeteneğinden doğar (6.3). Hayvan plasentasında bulunan eritritol (bir dört karbonlu şeker alkolü) Brucella için büyüme faktörüdür; bakterinin gebe hayvanda plasentayı sevmesinin nedeni budur (6.2).
+
+**Dış dünyada dayanıklılık.** Brucella ısıya ve dezenfektanlara dayanıksızdır: 60 °C'de 10 dakikada, %1'lik fenolde 15 dakikada ölür; mide asidi de (pH 1,2-3) onu öldürebilir. Buna karşılık soğuk, nemli ve yağ-protein zengini ortamlarda haftalarca-aylarca canlı kalır:
+
+|= Brucella'nın çeşitli ortamlarda canlı kalma süreleri
+|% 55 45
+| Ortam | Canlı kalma süresi
+| Süt | 17 gün
+| Tereyağı | 4 ay
+| ==Krema== | ==142 gün==
+| %10 tuzlu peynir | 45 gün
+| Dondurma | 1 ay
+| Tuzlanmış domuz eti | 3 hafta
+| Su | 15 gün
+| Ahır duvarı ve zemini | 4 ay
+
+==Brucella süt ürünlerinde, özellikle kremada uzun süre canlı kalır.== Bu yüzden sütün ısıtılması (kaynatma ya da pastörizasyon) bakteriyi öldürürken, peyniri tuzlamak ya da olgunlaştırmak yeterli bir önlem değildir: %10 tuzlu peynirde bile bakteri 45 gün yaşar. Dezenfektanlara ve asitlere dayanıklılık Brucella'nın belirleyici özelliği değildir: bakteri sıradan dezenfektanla ve ısıyla kolayca ölür, mide asidine karşı da yalnızca üreaz enzimiyle sınırlı bir koruma sağlar (6.2). Bakterinin asıl gücü bu dayanıklılıktan değil, hücre içinde saklanabilmesinden gelir (6.3).
+
+**Antibiyotik duyarlılığı.** Brucella penisilinlere dirençlidir; sülfonamid (trimetoprim-sülfametoksazol), streptomisin, tetrasiklin (doksisiklin) ve rifampisine duyarlıdır. Tedavi bu yüzden aminoglikozid, tetrasiklin ve rifamisin gruplarından seçilir (6.6).
+
+## 6.2 Epidemiyoloji ve bulaş: hastalık nereden, nasıl geçer?
+**Adlar.** Bruselloz çok adlı bir hastalıktır: Malta humması, Akdeniz humması, Cebelitarık humması, ondülan (dalgalı) ateş, "koyun hastalığı", "mal hastalığı". Sığırlardaki bulaşıcı düşük hastalığına Bang hastalığı denir. Adlar hastalığın nerede ve nasıl fark edildiğini anlatır: Akdeniz havzasının koyun-keçi ağırlıklı kırsal ekonomisi bu hastalığın yatağıdır.
+
+@BIL Malta'dan sığır ahırına: bakteri nasıl bulundu? | Malta'da ateşle ölen askerlerin dalağından bakteriyi 1887'de David Bruce üretti (o zaman *Micrococcus melitensis* denmişti); cinsin adı ondan gelir. 1897'de Bernhard Bang sığırlarda bulaşıcı düşüğe yol açan bakteriyi buldu (*B. abortus*; "Bang hastalığı"). Malta keçilerinin sütünü hastalık kaynağı olarak 1905'te Themistocles Zammit gösterdi; askerlerin keçi sütü içmesi engellenince olgular belirgin biçimde azaldı. Hayvandan insana geçişin bu kadar erken fark edilmiş olması, bruselloz denetiminin bugün de hayvan ve süt üzerinden yürümesinin tarihsel kökenidir.
+
+**Kaynak ve konak.** Brucella bir **zoonozdur**: doğal konakları koyun ve keçi (*B. melitensis*), sığır ve bufalo (*B. abortus*), domuz (*B. suis*) ve köpektir (*B. canis*). İnsan rastlantısal konaktır; bakteriyi sürdürmez, "çıkmaz sokaktır". Hayvanda hastalığın temelinde bakterinin gebe rahmi ve plasentayı sevmesi yatar: plasentada ve fetal zarlarda çok miktarda bulunan eritritol bakterinin üremesini hızlandırır; sonuç plasentit, düşük, ölü doğum ve erkek hayvanda orşittir. Düşük yapan hayvanın düşük materyali, plasentası, vajinal akıntısı, sütü ve idrarı çok sayıda bakteri saçar; asıl bulaş kaynağı budur. Enfekte hayvan yıllarca taşıyıcı kalabilir ve sağlıklı görünürken sütüyle bakteri çıkarabilir.
+
+==Brucella cinsi, hayvanlardan ve hayvansal ürünlerden bulaşan zoonotik bakterilerin klasik örneğidir.== Cinsin her türü insanı hasta etmez: *B. ovis* koç ve koyunda epididimit ve düşüğe yol açar, insanda hastalık yapmaz; sınav anahtarı yine de seçenekler arasındaki tek *Brucella* türü olduğu için *B. ovis*'i zoonotik bakteri saymıştır (Notlar). İnsanı hasta eden türler *B. melitensis*, *B. abortus*, *B. suis* ve seyrek olarak *B. canis*'tir. Bu türler arasında ==insanda en ağır ve en sık klinik tabloyu *B. melitensis*== yapar; sunumda en virülan tür olarak anılır. *B. canis* ise insanda en düşük virülanslı olandır.
+
+**Dünya ve Türkiye.** Bruselloz dünyada en yaygın bakteriyel zoonozlardan biridir. 2023'te yayımlanan bir modelleme çalışması yıllık insan olgusunun en az 2,1 milyon olduğunu tahmin etmiş ve yükün çoğunun Afrika ve Asya'da, kaynakları kısıtlı bölgelerde bulunduğunu bildirmiştir; bu rakam daha önce varsayılandan (eski tahminler yılda yaklaşık yarım milyon dolayındaydı) çok yüksektir; yanlış tanı ve eksik bildirim de gerçek yükü olduğundan küçük gösterir. Akdeniz havzası, Orta Doğu, Orta Asya ve Latin Amerika'nın bir bölümü de tarihsel olarak yüksek riskli bölgelerdir. Türkiye bruselloz açısından **endemik** bir ülkedir (endemik: bir bölgede sürekli ve beklenen düzeyde görülme; Bölüm 4.5); olgular kırsal kesimde hayvancılıkla uğraşanlarda ve çiğ süt ürünü tüketenlerde yoğunlaşır. Türkiye'de olguların çoğundan *B. melitensis* sorumludur, çünkü küçükbaş hayvancılık yaygındır. Bruselloz bildirimi zorunlu hastalıktır (Bölüm 4.5).
+
+**Risk grupları.** Çobanlar, çiftçiler ve hayvan bakıcıları, veterinerler ve suni tohumlama yapanlar, mezbaha ve kasap çalışanları, laboratuvar çalışanları ve pastörize edilmemiş süt, taze peynir ya da kaymak tüketen herkes (çocuklar dahil). Mesleki maruziyette deri ve solunum yolu, genel nüfusta sindirim yolu ön plandadır.
+
+**Bulaş yolları.**
+
+|= Brusellozun insana bulaş yolları
+|% 20 40 40
+| Yol | Nasıl gerçekleşir | Neden bu yoldan geçer?
+| Sindirim yolu (en sık) | Pastörize edilmemiş süt ve süt ürünleri (taze peynir, kaymak, tereyağı, dondurma), seyrek olarak az pişmiş et ve ciğer | Mide asidi bakterilerin çoğunu öldürür; kalanı süt gibi tamponlayıcı bir ortamın içinde ve üreaz enzimiyle (üreyi amonyağa çevirip çevresindeki asidi nötralize ederek) atlatır; ince bağırsakta safra tuzlarını kolilglisin hidrolaz enzimiyle etkisiz kılar ve bağırsak epitelinden lenfoid dokuya geçer (6.3)
+| Deri ve mukoza teması | Düşük materyali, plasenta, doğum sıvıları, kan ya da idrarla temas; göze sıçrama | Sağlam deri engeldir; bakteri çatlak, yara ve mukozadan (göz konjonktivası dahil) girer
+| Solunum yolu (aerosol) | Ahır tozu, mezbahada kan ve doku sıçraması, laboratuvarda kültür aerosolü | Çok az bakteri yeter; solunan bakteri alveol makrofajlarına ulaşır
+| Aşı suşuyla kaza | Hayvan aşısının (S19, RB51, Rev-1) veteriner tarafından kazara göze, deriye ya da mukozaya bulaşması | Aşı suşları canlı atenüe bakterilerdir; *B. abortus* RB51 suşu rifampisine dirençlidir (6.6)
+| İnsandan insana (çok nadir) | Anneden bebeğe (plasenta yoluyla, doğumda, emzirmeyle), cinsel ilişki, kan nakli, kemik iliği ve organ nakli | İnsan sürdürücü konak olmadığından bu yollar kaynağı sürdürmez; salgınlar ortak gıda kaynağıyla çıkar
+
+İnsandan insana bulaş çok nadir olduğu için hasta izolasyonu gerekmez; standart bulaş önlemleri yeter. Ama aynı gıdayı yiyen aile bireyleri ortak kaynağa maruz kaldığından birlikte değerlendirilmelidir (6.7).
+
+@DIKKAT Bruselloz salgını neden "ortak kaynaklı" olur? | Hasta insan bakteriyi başkasına geçirmez; hastalığı yayan şey hayvan ya da gıdadır. Aynı çiğ peynirden yiyen bir aile ya da köy, aynı tarihte hastalanır ve olgular arasında bir temas zinciri yoktur. Dolayısıyla salgın araştırmasında soru "kimden bulaştı?" değil, "hangi hayvan ve hangi gıda?" olmalıdır.
+
+## 6.3 Patogenez ve bağışıklık: bakteri neden öldürülemiyor?
+Vücudun bakteriyle baş etme düzeni basittir: bir fagosit (bakteriyi yutan hücre) bakteriyi yutar, yuttuğu keseyi **lizozom** denen asit ve enzim dolu keselerle birleştirir ve bakteri erir. Brucella bu düzeni bozar. Bakterinin yaptığı hamleler sırayla aşağıdadır; her adımın sonunda hastada ne doğurduğu yazılıdır.
+
+1. **Kapıdan giriş.** Sindirim yoluyla giren bakteri önce mide asidiyle ve ince bağırsaktaki safra tuzlarıyla karşılaşır (sunuma göre mide asidi, pH 1,2-3, bakteriyi öldürmeye yeter). Bazı Brucella türleri **üreaz** taşır: bu enzim üreyi amonyağa çevirir, amonyak asidi bağlar ve bakterinin çevresinde bazik bir ortam yaratır. **Kolilglisin hidrolaz** enzimi safra tuzlarını parçalar; safra tuzu normalde bakteri zarını eritici bir deterjan gibi çalışır, enzim bu etkiyi ortadan kaldırır. Bağırsak duvarında bakterinin önünde tek sıra epitel hücresi vardır; *B. abortus*'un tip IV salgı sistemiyle salgıladığı **Hsp60** proteini bağırsağa girişi kolaylaştırır. Bağırsak lenfoid dokusu (GALT: Peyer plakları gibi bağırsağa gömülü lenf dokusu) bakterinin ilk durağıdır. Deri ve mukozadan ya da solunum yolundan giren bakteri bu engellerle karşılaşmadan doğrudan dokudaki fagositlere yakalanır.
+2. **İlk savunmacı nötrofil, ama bastırılır.** Girişe ilk koşan hücreler nötrofillerdir (polimorf nüveli lökositler). Nötrofilin ana öldürme silahı **miyeloperoksidaz** enzimidir: hidrojen peroksit (H₂O₂) ile birlikte klorür gibi iyonlardan çok güçlü bir oksidan (hipoklorik asit) üretir. Brucella adenin ve 5'-guanozin monofosfat salgılayarak bu **miyeloperoksidaz–H₂O₂ sistemini baskılar**; nötrofil bakteriyi yutar ama öldüremez.
+3. **Makrofajın içinde saklanma.** Bakteri sonra makrofaja geçer ve asıl hamle burada gelir. ==Brucella fagozom-lizozom füzyonunu engeller==: bakteriyi içeren kese lizozomla birleşemez, dolayısıyla asit ve sindirim enzimleri bakteriye ulaşmaz. Bunun ardından kese hücrenin protein fabrikasına (endoplazmik retikulum) benzeyen bir bölmeye dönüşür; bakteri bu güvenli odada çoğalır. Makrofajın ürettiği süperoksit radikali **süperoksit dismutaz (SOD)** gibi bakteri enzimleriyle yıkılır. LPS'nin düşük endotoksik aktivitesi de makrofajın alarm vermesini (güçlü sitokin yanıtını) engeller. Sonuç: bakteri kendisini öldürmesi gereken hücrenin içinde yaşar. ==Fagositik öldürmenin engellenmesinin patogenezde merkezde olduğu bakteri *Brucella*'dır.== Sunuma göre öteki Brucella türleri hücre içinde öldürülebilirken *B. melitensis* öldürülemez; bu tür en virülan tür olarak anılır.
+4. **Retiküloendotelyal sisteme yayılma.** Enfekte makrofajlar bakteriyi bölgesel lenf düğümlerine, oradan lenf kanallarıyla kana taşır. Lenf düğümü bakteriyi tutamazsa bakteriyemi olur ve bakteri, fagositlerin yoğun olduğu dokulara dağılır: kemik iliği, dalak, karaciğer, böbrek ve lenf düğümleri (retiküloendotelyal sistem, RES, bakteri ve ölü hücre temizliğiyle uğraşan bu hücre ağıdır). Bu yüzden hastada hepatosplenomegali ve lenfadenopati görülür; bu yüzden de kemik iliği kültürü kandan daha duyarlıdır (6.5).
+5. **Granülom ve gecikmiş tip aşırı duyarlılık.** Öldürülemeyen bakteriyi çevreleyen bağışıklık hücreleri, dokuda bir bakteri deposu gibi duran **granülom** (makrofajlardan oluşan, bakteriyi duvarla çevirmeye çalışan yuvarlak odak) oluşturur. Bu yanıt gecikmiş tip aşırı duyarlılık (T hücrelerinin yönettiği, antikora dayanmayan, saatler-günler içinde gelişen yanıt) biçimindedir; Brusellergen deri testi bu yanıtı ölçer (6.5).
+6. **Bağışıklığın türü: hücresel baskın, humoral yetersiz.** Enfeksiyonun kontrolü T lenfositlerin ürettiği Th1 tipi sitokinlerin (özellikle interferon-gama, IFN-γ) makrofajı uyarıp bakteri öldürme yeteneğini artırmasıyla olur: bağışıklık esas olarak hücreseldir (hücresel > humoral). Antikorlar ise yalnızca hücre dışında dolaşan bakteriye etki eder; hücrenin içindeki bakteri antikorlardan korunur. IgM ilk haftada çıkar, IgG üç hafta içinde yükselir ve toplam antikor artışından sorumlu olan IgG'dir; tedavi ile iyileşenlerde IgG düşer ama IgM yıllarca düşük titrede kalabilir. Antikorun varlığı bağışıklık demek olmadığı için hastalıktan sonra yalnızca kısmi koruma kalır ve tekrarlar sıktır.
+7. **Belirtilerin kaynağı.** Sunuma göre klinik tablodan bakteri lizisiyle ortama çıkan endotoksin sorumludur; bazı belirtilerden otoantikorlar ve immün kompleksler de sorumlu tutulur. Standart kaynaklar Brucella LPS'sinin düşük endotoksik olduğunu, ateşi ve halsizliği asıl olarak konağın iltihap habercisi sitokinlerinin (TNF-α, IL-1, IL-6, IFN-γ) yaptığını belirtir; iki anlatım çelişmez, çünkü ateşin zamanlaması bakterinin hücrelerden toplu salınmasıyla ilişkilidir.
+
+Aşağıdaki tablo her adımın hastadaki karşılığını birleştirir:
+
+|= Hücre içi yaşam hastada neyi açıklar?
+|% 40 60
+| Bakterinin yaptığı | Hastada ve tedavide sonucu
+| Fagozom-lizozom füzyonunu engeller; makrofajda çoğalır | Bakteri bağışıklıktan kaçar; enfeksiyon haftalarca-aylarca sürer ve kronikleşebilir
+| Aralıklarla hücrelerden salınır, yeni hücreleri enfekte eder | Ateş dalgalar hâlinde yükselir (undülan ateş), dalgalar arasında ateşsiz günler olur
+| Kanda serbest dolaşmaz; RES dokularındaki fagositlerde yoğundur | Kan kültürü çoğu kez negatiftir; kemik iliği kültürü daha duyarlıdır; karaciğer, dalak ve lenf düğümleri büyür
+| Hücrenin içindeki bakteri antikordan korunur | Yüksek antikor titresi hastalıktan korumaz; bağışıklık hücreseldir
+| Antibiyotiklerin hücre içi etkisi sınırlıdır | Tek ilaç yetmez; hücreye girebilen iki ilaç en az altı hafta verilir; kesilen tedavide relaps görülür (6.6)
+| Düşük endotoksik LPS; ekzotoksin yok | Septik şok gibi ağır tablo nadirdir; hastalık sinsi başlar
+| Granülom ve gecikmiş tip aşırı duyarlılık | Karaciğerde granülomlu hepatit; brusellergen deri testi
+
+@DIKKAT Virülansın "en önemli" faktörü nedir? | Brucella'nın asıl virülansı ==hücre içinde yaşayıp fagositozdan kaçmasıdır==; zayıf endotoksik LPS ve hücre içi kalıcılık öne çıkar. ==Mide asidine ve dezenfektanlara dayanıklı olmak Brucella'nın en önemli virülans faktörü değildir==: bakteri ısıya ve dezenfektana dayanıksızdır, mide asidini de ancak üreazla kısmen atlatır. Brucella'da ekzotoksin, fimbria ve plazmid yoktur; bu yüzden "virülans faktörü" sorusunun yanıtı bir toksin değil, hücre içi yaşam yeteneğidir.
+
+## 6.4 Klinik: hastanın yaşadığı tablo
+**Seyir ve evreler.** Bakteri alındıktan sonra hastalık genellikle 10-30 gün içinde başlar (kuluçka süresi 1 haftadan birkaç aya kadar uzayabilir). Enfeksiyonlu kişilerin bir kısmında belirti hiç görülmez (subklinik bruselloz). Belirtili hastalık süresine göre ayrılır: **akut** (belirtilerin ilk iki ayı yaklaşık), **subakut** (yaklaşık 2-12 ay) ve **kronik** (tanı konduktan sonra belirtiler bir yıldan uzun sürerse kronik bruselloz denir). Sınırlar kaynaktan kaynağa biraz değişir; amaç, hastalığın ne kadar süredir sürdüğünü ve bakterinin hâlâ etkin olup olmadığını anlamaktır.
+
+**Genel belirtiler.** Hastalık çoğunlukla ateşle başlar: ==ateş dalgalıdır (undülan ateş)==. Ateş akşamları yükselir, geceleri terlemeyle düşer ve birkaç gün sürebilen ateşsiz dönemlerle kesintiye uğrar. Bu dalgalanmanın nedeni bakterinin hücrelerden aralıklarla salınmasıdır (6.3). Ateşe titreme, yaygın kas-eklem ağrısı, baş ağrısı, iştahsızlık, kilo kaybı, halsizlik ve bel ağrısı eşlik eder. Hastalar, ateşin yüksekliğine kıyasla genel durumu görece iyi olan kişilerdir. Muayenede hepatosplenomegali ve lenfadenopati bulunabilir; omurga üzerine basmakla ağrı olması spondilit lehinedir. Subakut dönemde halsizlik, sinirlilik, baş ve bel ağrısı ve dalgalı ateş öne çıkar. Depresyon şiddetlenebilir ve kronik hastada ruhsal yakınmalar belirgin olabilir. Hastalık çoğunlukla öldürücü değildir, ama aylarca süren aralıklı ateş hastayı yıpratır.
+
+**Laboratuvar bulguları.** Lökosit sayısı çoğunlukla düşüktür (lökopeni) ya da normaldir; hafif lökositoz da görülebilir. Lökosit formülünde lenfosit ve monosit oranı artar (lenfomonositoz). Hafif anemi, sedimantasyon ve CRP yüksekliği, transaminazlarda hafif artış sık görülür; pansitopeni nadirdir. Bu bulgular, hücre içi bir bakterinin retiküloendotelyal sistemi (karaciğer, dalak, kemik iliği) etkilemesiyle uyumludur.
+
+**Organ tutulumları.** Brucella retiküloendotelyal sistemden her organa yerleşebilir. Sıklık ve önem sırasıyla:
+
+|= Brusellozda organ tutulumları
+|% 18 12 70
+| Sistem | Sıklık | Bulgular
+| İskelet (osteoartiküler) | ==%20-60; en sık görülen tutulum== | ==Sakroiliit== (genç erişkinde kalçaya ya da kasığa vuran tek taraflı ağrı), spondilit (özellikle bel omurları; omurga üzerine basmakla ağrı, vertebral diskit), periferik artrit (diz, kalça, omuz; çocuklarda daha sık), bursit, tenosinovit. Büyük eklemler ve sakroiliak eklemler tipik olarak tutulur.
+| Genitoüriner | %2-20 | ==Erkekte en sık orşit ve epididimit== (çoğunlukla tek taraflı ağrılı şişlik); kadında seyrek servisit, salpenjit; gebelikte düşük
+| Kardiyovasküler | Nadir (~%1-2) | ==Endokardit==, aort kapağında sık; miyokardit, perikardit. ==Bruselloza bağlı ölümlerin başlıca nedeni endokardittir==
+| Sinir sistemi (nörobruselloz) | ~%3-5 | Menenjit, menengoensefalit, kranial sinir tutulumu (sağırlık), radikülit, miyelit; beyin-omurilik sıvısında (BOS) lenfositoz (6.5)
+| Solunum | ~%7 | Bronşit, pnömoni, nodüler lezyonlar, plevral sıvı, nadiren apse
+| Karaciğer ve dalak | Sık | Hepatit (granülomatöz), hepatosplenomegali; nadiren karaciğer ya da dalak apsesi
+| Cilt | Değişken | Maküler, makülopapüler döküntü, ülser, peteşi ve purpura
+| Göz | Nadir, geç | Üveit, keratit, korneal ülser, optik nörit
+| Kan | Nadir | Anemi, trombositopeni, pansitopeni
+
+**Gebelik, çocuk ve yenidoğan.** Gebelikte bruselloz düşük riskini artırır; *B. melitensis* özellikle gebeliğin ilk üç ayında düşüğe neden olabilir. Erken doğum, ölü doğum ve bakterinin plasenta, doğum ya da emzirme yoluyla bebeğe geçmesi (konjenital bruselloz) görülür. Çocuklarda hastalık erişkine benzer ve çoğu kez daha hafiftir; periferik artrit daha sık, sakroiliit ve spondilit daha seyrektir.
+
+**Relaps ve kronikleşme.** Tedavi tamamlandıktan sonra hastaların küçük bir bölümünde (~%5-15) belirtiler geri gelir; relaps genellikle tedavinin kesilmesinden 3-6 ay sonra, çoğu kez 12 ay içinde görülür. Relaps çoğunlukla antibiyotik direncinden değil, hücre içinde saklanan bakterinin yeterince temizlenmemesinden doğar (6.6). Kronik hastalık sinsi seyreder, nüks atakları ve bir organa yerleşmiş odaklarla (örneğin spondilit, apse) kendini gösterir; antimikrobiyal tedaviye yanıtsızlık, kronikleşmenin ve odaklanmanın işareti sayılır.
+
+@KLINIK Ne zaman bruselloz düşünülmeli? | Aylar süren, dalgalı ya da gece terlemeli ateş ;; Hayvan teması (çoban, veteriner, mezbaha, laboratuvar) ya da pastörize edilmemiş süt ürünü öyküsü ;; Ateşle birlikte eklem, bel ya da kasık ağrısı (sakroiliit, spondilit) ;; Ateş + hepatosplenomegali + lökopeni ;; Genç erkekte ateşle birlikte epididimoorşit ;; Açıklanamayan kültür-negatif endokardit ya da aseptik menenjit ;; Aynı gıdayı yiyen birden çok kişide benzer ateşli hastalık
+
+## 6.5 Tanı: kültür, serolojinin mantığı ve ayırıcı tanı
+**Başlangıç.** Tanı klinik şüpheyle başlar: hayvan ya da süt öyküsü, dalgalı ateş, eklem-bel ağrısı. Genel laboratuvar bulguları (lökopeni, lenfomonositoz, hafif transaminaz yüksekliği; 6.4) şüpheyi artırır ama tanı koydurmaz. Tanı iki koldan yürür: **direkt tanı** bakteriyi gösterir, **indirekt tanı** bakteriye karşı gelişen antikoru ölçer.
+
+**Direkt tanı: kültür.** ==Hasta materyalinden *Brucella* izole etmek kesin tanı koydurur== (örneğin kandan ya da kemik iliğinden *B. melitensis* üretmek). Kan kültürü, kemik iliği kültürü ve gerektiğinde BOS, apse, eklem sıvısı ve doku örnekleri kullanılır. Kültürler %5-10 CO₂'li ortamda 37 °C'de en çok 30 gün tutulur. ==Kemik iliği en kıymetli kültür materyalidir==. Bunun nedeni mekanizmada yatar (6.3): bakteri kanda azdır ve aralıklarla bulunur, asıl olarak retiküloendotelyal organlardaki fagositlerin içinde yoğunlaşır; kemik iliği ise bu dokulardan biridir. İşlem invaziv olduğundan, kan kültürü kolay, seroloji de olanaklı olduğundan kemik iliği her hastada rutin yapılmaz. Kültürün özgüllüğü yüksektir (üreme kesin tanıdır); duyarlılığı ise evreye göre değişir: kan kültürü akut hastalıkta çoğu hastada, kronik hastalıkta daha az pozitiftir, relaps tanısında duyarlılığı düşüktür ve tedavi takibinde kullanılmaz. Kültür örneği laboratuvar personeline aerosolle bulaşabileceğinden laboratuvara Brucella şüphesi bildirilmelidir (6.1). Moleküler yöntemler (PCR: bakteri DNA'sını çoğaltarak arayan test; gerçek zamanlı PCR dahil) hızlı ve duyarlıdır; kültürün negatif kaldığı olgularda ve BOS gibi örneklerde yardımcıdır. Otomatik kimliklendirme sistemleri Brucella'yı *Ochrobactrum anthropi* gibi benzer bakterilerle karıştırabilir; bu yüzden şüphe varsa tür doğrulaması özel testlerle yapılır.
+
+**İndirekt tanı: serolojik testler.** Antikor aramak kültürden hızlı ve kolaydır, ama kendi tuzakları vardır. Önce testlerin tek tek ne yaptığını görelim:
+
+|= Brusellozda serolojik ve diğer indirekt testler
+|% 19 38 43
+| Test | İlkesi | Ne için kullanılır, nasıl yorumlanır
+| Rose Bengal (lam aglütinasyonu) | Boyalı, asidik (pH 3,65) *B. abortus* antijenine hasta serumu damlatılır; kümeleşme olursa pozitiftir | ==Hızlı tarama testi==; duyarlılığı %96-100'dür ama endemik bölgelerde özgüllüğü %76,9'a düşebilir; pozitif sonuç kültür ya da SAT/ELISA ile doğrulanır
+| Spot test | Aynı ilke, tam kanla | Saha taraması
+| Standart tüp aglütinasyonu (SAT, Wright) | Serumun seri sulandırımlarına antijen eklenir; kümeleşen en yüksek sulandırım titredir | ==Pozitiflik sınırı ≥ 1/160==; ==ilk dönemde titre 1/160'ın üzerindeyse serolojik tanı konur==; ==dilüsyonlarda 4 kat artış çok anlamlıdır==; IgM, IgG ve IgA'yı birlikte ölçer, birbirinden ayıramaz
+| ==2-merkaptoetanol (2-ME) testi== | SAT'tan önce serum 2-ME ile işlenir, IgM ve IgA'nın aglütinasyon gücü yok olur | ==IgG'yi ölçer==; IgM ile IgG'yi ayırmak için ve ==reaktivasyon (relaps) ile kronik hastalığı araştırmak için== kullanılır
+| Rivanol testi | 2-ME'ye benzer ilke; rivanol IgM'i çöktürür, kalan IgG ile aglütinasyon yapılır | IgG'yi ölçer; 2-ME ile aynı amaçla kullanılır
+| ==Coombs testi== (antiglobulin) | SAT'ta kümeleşmeyen blokan antikorlara anti-insan globulin eklenerek onlar da kümeleştirilir | ==Blokan (inkomplet) antikorları gösterir==; SAT negatif ama klinik bruselloz düşündürüyorsa tekrarlanır
+| Brucellacapt | Anti-insan globulin kaplı plakada Coombs ilkesini tek aşamada uygular | Blokan antikorları da saptar; SAT negatifken de pozitif olabilir
+| Kompleman birleşmesi testi (CFT) | Antikor-antijen kompleksinin komplemanı bağlaması | Sunuma göre kronik bruselloz tanısında en değerli testtir
+| ELISA (IgM, IgG, IgA) | Sınıfa özgül antikorlar enzimli ölçümle bulunur | Duyarlıdır; komplike olgularda ve BOS'ta yararlıdır
+| İFAT (indirekt immünofloresan) | Floresan işaretli antikorla antikor aranır | İndirekt tanı yöntemlerindendir
+| Brusellergen deri testi | Saflaştırılmış bakteri proteinleri deri içine verilir; 24 saatte 6 mm'den büyük kızarıklık ve sertlik pozitiftir | Gecikmiş tip aşırı duyarlılığı (hücresel bağışıklığı) gösterir; çoğu hastada pozitiftir ama negatif olması bruselloz tanısını dışlamaz
+| Ring (halka) testi | Sütte antikor aranır | Hayvan sürülerinin taranmasında kullanılır (6.7)
+
+==Kan kültürü direkt tanı yöntemidir, indirekt tanı testleri arasında yer almaz.== ELISA, Brucellacapt, İFAT ve deri testi indirekt testlerdir. ==Gruber-Widal testi Brucella serolojisinde kullanılmaz==: o, *Salmonella* (tifo) serolojisidir.
+
+**Antikorların zamanı.** İlk gelen IgM'dir (birinci hafta); IgG üç hafta içinde yükselir ve 6-8 haftada zirve yapar. Tedavi ile iyileşen hastalarda IgG düşer, ama ==IgM yıllarca düşük titrede kalabilir==. IgG yüksekliği süregiden ya da titresi giderek artan hastada enfeksiyonun sürdüğü veya relaps geliştiği düşünülür. Bu yüzden akut hastalıkta SAT titresi 2-ME ile belirgin düşer (IgM ağırlıklı), kronik hastalıkta 2-ME sonrası da yüksek kalır (IgG ağırlıklı). Bir noktayı ayırmak gerekir: sunum, IgG artışını relaps lehine yorumlar; buna karşılık sınav anahtarı ==2-ME/rivanollü Wright'ta "2-4 kat titre artışı IgG yükselmiştir ve relaps var demektir" ifadesini yanlış sayar== (2023-24 S31). Standart kaynaklarda IgG'nin yeniden yükselmesi relapsı destekleyen laboratuvar bulgularından biridir; relaps tanısı ise klinik tablo, tedavinin bitmiş olması ve gerektiğinde kültür pozitifliğiyle birlikte konur (6.6). Bu çelişki Notlar'a kaydedilmiştir.
+
+**Serolojik testlerin tuzakları.** Neden bazı hastalarda test negatif ya da yanıltıcı çıkar?
+
+|= Yalancı sonuçların nedenleri ve çözümü
+|% 28 40 32
+| Sorun | Neden | Ne yapılır?
+| Yalancı negatif: erken dönem | Antikor henüz yapılmamıştır (IgM ilk haftada çıkar) | Testi 1-2 hafta sonra tekrarla; kültür al
+| Yalancı negatif: ==blokan antikor== | IgG ve IgA, antijene bağlanır ama aglütinasyon yapamaz; kümeleşmeyi engeller | ==Coombs testi== (indirekt antiglobulin testi; ==*Brucella abortus* gibi türlerde blokan antikoru göstermek için uygulanır==) ya da Brucellacapt
+| Yalancı negatif: prozon fenomeni | Antikor çok olduğunda düşük sulandırımda kümeler oluşamaz | Serumu daha çok seyrelterek (seri sulandırım) tekrarla
+| Yalancı negatif: ==rough tür== | *B. canis* ve *B. ovis* smooth O-yan zincirini taşımadığından standart antijenle reaksiyon vermez | ==Tanı kültürle konur==; özgül rough antijen kullanılır
+| Yalancı pozitif | Antikorların çapraz reaksiyonu: tularemi geçirenler, kolera aşısı olanlar, *Yersinia enterocolitica* enfeksiyonu geçirenler (LPS yapıları Brucella'nınkine benzer); sunum ayrıca tüberkülozlu ve lenfomalı hastaları sayar | ==SAT'ı 1/320 ve daha yüksek titrelerde çalışmak== yalancı pozitifliği azaltır
+| Endemik bölgede anlamlı pozitiflik | Toplumda geçirilmiş enfeksiyon ya da maruziyete bağlı antikor yaygındır | Titreyi klinik tabloyla birlikte yorumla; titre artışına bak
+| Tedavi sonrası pozitiflik sürer | Antikorlar tedaviden sonra aylarca-yıllarca (özellikle IgM) pozitif kalabilir | Titreyi tek başına tedavi başarısının ölçütü sayma
+
+@DIKKAT *B. canis* ve *B. ovis* neden Wright'ta negatif? | Standart tüp aglütinasyon ve Rose Bengal testlerinin antijeni smooth bir *B. abortus* suşudur ve antikorlar esas olarak O-yan zincirine karşı yapıldığından yakalanır. ==*B. canis* ve *B. ovis* O-yan zincirini taşımayan "rough" suşlardır==; hastanın antikoru varsa bile bu antijenle reaksiyon vermez. Bu yüzden ==Wright aglütinasyonu negatif olan brusellozlu hastada *B. canis* düşünülür== ve ==*B. canis* tanısı kan, kemik iliği ve biyopsi materyalinden kültürle konur==. *B. canis* köpeklerden bulaşır; insanda seyrek ve çoğunlukla hafif seyreder.
+
+**Sinir sistemi tutulumunda tanı.** Nörobruselloz şüphesinde BOS'a bakılır: hücre sayısı orta derecede artar ve lenfosit baskındır (lenfositoz), protein orta derecede yüksektir, glukoz çoğunlukla normal sınırlardadır. BOS kültürü az olguda pozitiftir (%5-30), bu yüzden tanı çoğunlukla BOS ve serumda antikor aramaya dayanır; sunumdaki sıralamayla ELISA > İFAT > Coombs-Brucellacapt > SAT. Gerçek zamanlı PCR hızlı ve duyarlıdır. Ayırıcı tanıda tüberküloz, sifiliz, mantar ve viral menenjitler, multipl skleroz ve malignite akılda tutulur.
+
+**Ayırıcı tanı.** Dalgalı ateş, hepatosplenomegali ve eklem tutulumu başka hastalıklarla karışabilir:
+
+|= Brusellozu taklit eden hastalıklar
+|% 24 40 36
+| Hastalık | Brusellozla ortak yön | Ayırt ettiren özellik
+| Tifo (Salmonella Typhi) | Uzun süren ateş, hepatosplenomegali, lökopeni | Nispi bradikardi, gül lekeleri; kan ve kemik iliği kültüründe Salmonella; Widal testi
+| Tüberküloz | Uzun süren ateş, kilo kaybı, spondilit | Akciğer bulgusu, tüberkülin ve interferon-gama testi, spondilitte Pott deformitesi (gibbus) ve apse; kültürde mikobakteri
+| Enfektif endokardit | Ateş, üfürüm, kültür negatifliği | Ekokardiyografide vejetasyon; kan kültürlerinde Brucella'ya özel uzun inkübasyon
+| Lenfoma | Ateş, kilo kaybı, gece terlemesi, lenfadenopati | Biyopsi; LDH yüksekliği
+| Sıtma | Dalgalı ateş, splenomegali | Kan yaymasında Plasmodium (10.6)
+| Ankilozan spondilit ve diğer romatolojik hastalıklar | Sakroiliit, bel ağrısı | HLA-B27; ateş genellikle yoktur
+| Q ateşi, tularemi, leptospiroz | Hayvan teması + ateş | 6.7'deki karşılaştırma tablosu
+
+@KLINIK Tanıya giden yol | Şüphe: dalgalı ateş + hayvan teması ya da çiğ süt ürünü + eklem/bel ağrısı ;; Kan kültürü ve kemik iliği kültürü al (laboratuvarı uyar; 30 güne kadar) ;; Serolojik tarama: Rose Bengal ya da SAT (≥1/160); negatif ama şüphe yüksekse Coombs ya da Brucellacapt ;; IgM ile IgG ayırımı ve relaps şüphesi için 2-ME ya da rivanol ;; Wright negatifse *B. canis* düşün ve kültür iste ;; Nörolojik belirti varsa BOS'ta hücre, protein, glukoz ve antikor/PCR ;; Odak ara: omurga, sakroiliak eklem, kalp (ekokardiyografi), testis
+
+## 6.6 Tedavi: hücre içi bakteriye hangi ilaç, ne kadar süre?
+Brusellozun tedavisi iki kurala dayanır: **en az iki ilaç** ve **en az altı hafta**. İkisinin nedeni de 6.3'te kurulan mekanizmadır. Bakteri makrofajın içinde, asidik bir keseciğin içinde ve yavaş çoğalarak yaşar. Antibiyotiğin önce hücrenin içine girebilmesi gerekir; bütün antibiyotikler girmez. Giren ilaç da asidik ve yavaş büyüyen bakteriye karşı daha zayıf çalışır, bu yüzden tek ilaç bakterilerin bir kısmını canlı bırakır. Bu artık bakteriler tedavi bitince yeniden çoğalır: relaps. İki ilaç farklı noktalardan saldırarak artığı azaltır; altı hafta ise yavaş çoğalan bakterinin yok olması için gereken süredir. Tek ilaçla ya da kısa süreli tedavide başarısızlık ve relaps belirgin biçimde artar. Hasta ayrıca destek tedavisi (ateş ve ağrı kontrolü, sıvı, dinlenme) alır.
+
+Brucella penisilinlere dirençlidir. Duyarlı olduğu ve hücre içinde işe yarayan gruplar tetrasiklinler (doksisiklin), rifamisinler (rifampisin), aminoglikozitler (streptomisin, gentamisin) ve trimetoprim-sülfametoksazoldür. Aminoglikozitler hücre içine zayıf girer; yine de hücre dışına çıkmış bakteriyi hızla öldürdükleri ve ilacın hücre içi ortağıyla birlikte etkiyi artırdıkları için tedaviye ilk haftalarda eklenir.
+
+|= Brusellozda kullanılan ilaçlar
+|% 15 27 31 27
+| İlaç | Grup ve etki | Brusellozdaki yeri | Dikkat
+| Doksisiklin | Tetrasiklin; 30S ribozoma bağlanıp protein sentezini durdurur; hücre içine iyi girer | Erişkin rejimlerinin temeli: 100 mg günde iki kez, 6 hafta | Gebelikte ve 8 yaşından küçük çocukta kullanılmaz (diş ve kemik gelişimi); güneşe duyarlılık, mide yakınması
+| Streptomisin | Aminoglikozit; 30S ribozoma bağlanır, bakterisidaldir; hücre içine zayıf girer | Doksisiklinle birlikte ilk 2-3 hafta (1 g/gün, kas içi) | Kulakta (işitme ve denge) ve böbrekte toksiktir; yalnız parenteral; gebelikte fetüsün işitmesine zarar verir
+| Gentamisin | Aminoglikozit | Streptomisin yerine kısa süreli (yaklaşık 1-2 hafta) | Böbrek ve işitme toksisitesi
+| Rifampisin | Bakteri RNA polimerazını durdurur; hücre içine çok iyi girer | Doksisiklinle ikili rejim (600-900 mg/gün, 6 hafta); gebelik ve çocuk rejimlerinin parçası | Karaciğer toksisitesi; idrar ve terin turuncuya boyanması; birçok ilacın kandaki düzeyini düşürür (karaciğer enzimlerini uyarır)
+| Trimetoprim-sülfametoksazol (TMP-SMX) | Folik asit sentezini iki basamakta engeller | 8 yaş altı çocukta ve gebelikte rifampisinle birlikte | Döküntü, kemik iliği baskısı; doğuma yakın dönemde yenidoğanda kernikterus (bilirubinin beyinde birikmesi) riski
+| Seftriakson | Üçüncü kuşak sefalosporin; beyin-omurilik sıvısına geçer | Nörobrusellozda doksisiklin ve rifampisine eklenir; tek başına kullanılmaz | Tek başına Brucella'yı yeterince temizlemez
+| Florokinolonlar (siprofloksasin, levofloksasin) | DNA giraz inhibitörü | Doksisiklin kullanılamayan erişkinde rifampisinle yedek seçenek | Tek başına relaps verir; çocukta ve gebede kaçınılır
+| Penisilinler (ampisilin dahil) | Hücre duvarı sentezini engeller | Brucella penisilinlere dirençlidir; sunum gebelerde ampisilini sayar, güncel kılavuzlar önermez (Notlar) | Etkisiz
+
+**Duruma göre rejim.** Hastanın yaşı, gebeliği ve hastalığın yerleşimi ilaç seçimini belirler:
+
+|= Brusellozda duruma göre tedavi
+|% 24 40 36
+| Durum | Rejim | Süre ve notlar
+| Komplike olmayan erişkin | Doksisiklin + streptomisin (tercih edilen) ya da doksisiklin + rifampisin | Doksisiklin ve rifampisin 6 hafta, streptomisin 2-3 hafta; aminoglikozitli ikili, rifampisinli ikiliden daha az relaps verir
+| 8 yaşından büyük çocuk | Doksisiklin + rifampisin (ilk günlerde gentamisin eklenebilir) | 6 hafta
+| 8 yaşından küçük çocuk | TMP-SMX + rifampisin | 6 hafta; doksisiklin diş ve kemik gelişimini bozacağı için verilmez
+| Gebelik | Rifampisin (± TMP-SMX) | 6 hafta; doksisiklin ve aminoglikozit verilmez; doğuma yakın TMP-SMX'ten kaçınılır; erken tedavi düşük ve komplikasyonları azaltır
+| Spondilit ve diğer osteoartiküler odak | İkili ya da üçlü rejim; apse varsa drene edilir | En az 3 ay (odaklı hastalıkta tedavi uzatılır)
+| Nörobruselloz | Doksisiklin + rifampisin + seftriakson | Aylarca (en az 3-6 ay), BOS bulguları düzelene kadar
+| Endokardit | Kapak cerrahisi + doksisiklin + rifampisin + aminoglikozit | En az 3-6 ay; antibiyotik tek başına yetmez
+| Relaps | Aynı rejim yeniden (dirençli suş nadirdir) | Gerekirse süre uzatılır
+
+Sunumda sayılan seçenekler (tetrasiklin + streptomisin, gebelerde ampisilin, çocuklarda TMP-SMX, doksisiklin, rifampisin; süre 21 gün ile 1,5 ay) güncel uygulamayla şöyle bağdaşır: tetrasiklin sınıfından günümüzde doksisiklin kullanılır; 1,5 ay altı haftaya, 21 gün ise aminoglikozit süresine denk gelir; gebelik için ampisilin yerine rifampisin önerilir (Notlar).
+
+**Başarısızlık ve relaps.** Tedavinin sonucu iki ayrı kavramla anlatılır:
+
+|= Tedavi başarısızlığı ve relaps
+|% 22 78
+| Kavram | Tanım
+| Tedavi başarısızlığı | Akut olguda üçüncü haftanın sonunda belirtilerin ve kültür pozitifliğinin sürmesi; subakut ve kronik olguda tedavi sonunda belirti ve bulguların artması, IgG sınıfı antikorun, sedimantasyonun ve CRP'nin yükselmesi
+| Relaps | Tedaviden sonraki 12 ay içinde enfeksiyon belirtilerinin yinelemesi; IgG sınıfı antikorda artış; yeni patolojik ya da radyografik bulgu; yeni kan, kemik iliği ya da doku kültürü pozitifliği. Bakteriyolojik relaps çoğunlukla tedavi kesildikten 3-6 ay sonra görülür
+
+Relapsın nedeni çoğunlukla ilaç direnci değildir; hücre içinde saklanan bakteri tedavi sırasında yeterince temizlenmemiştir. Bu yüzden relaps durumunda genellikle aynı rejim yeniden verilir. Titrenin yavaş düşmesi ve yıllarca pozitif kalması başarısızlık anlamına gelmez; tedavi başarısı klinik iyileşmeyle değerlendirilir, hasta tedavi bittikten sonra en az bir yıl relaps açısından izlenir.
+
+**Aşı suşu maruziyeti.** Veterinerin kazara göze, deriye ya da mukozaya bulaştırdığı canlı aşı suşu insanda hastalık yapabilir. *B. abortus* RB51 suşu rifampisine, *B. melitensis* Rev-1 suşu streptomisine dirençlidir; bu yüzden maruziyetten sonra ilaç seçimi aşı suşuna göre yapılır ve RB51'de rifampisine güvenilmez.
+
+## 6.7 Korunma ve kontrol: bulaşı kaynağında kesmek
+**İnsan için aşı yoktur.** ==Brusellozdan koruyan etkili bir insan aşısı bulunmaz==; korunma bulaşın kaynağına, yani hayvana ve süte yönelir. Bruselloz ortak kaynaklı bir hastalık olduğundan (6.2) halk sağlığı müdahalesi şu halkalara dayanır:
+
+1. **Hayvanda hastalığı denetlemek.** Sürüler serolojik testlerle (Rose Bengal, SAT, ELISA), süt halka (ring) testiyle ve deri testiyle taranır; hasta hayvan ayrılır ya da kesilir (test ve kesim). Aşılama bu çabayı tamamlar.
+2. **Hayvanları aşılamak.** Aşı suşları canlı, zayıflatılmış bakterilerdir:
+
+|= Hayvan aşıları
+|% 14 30 56
+| Aşı | Hedef hayvan | Özellik
+| S19 | Sığır (*B. abortus*) | Canlı atenüe düz (smooth) suş; aşılanan hayvanda oluşan antikor serolojik testlerde gerçek enfeksiyonla karışır
+| RB51 | Sığır (*B. abortus*) | Canlı atenüe pürüzlü (rough) suş; O-yan zinciri olmadığından aşı antikoru standart testlerde görülmez; rifampisine dirençlidir
+| Rev-1 | Koyun, keçi (*B. melitensis*) | Canlı atenüe suş; streptomisine dirençlidir
+
+3. **Gıdayı güvenli hâle getirmek.** İnsana bulaşın en önemli halkası sütün pastörize edilmesidir (6.1'deki canlı kalma süreleri nedeniyle). Çiğ sütün kaynatılması ya da pastörizasyonu bakteriyi öldürür; peyniri tuzlamak ya da kısa süre olgunlaştırmak yetmez (%10 tuzlu peynirde 45 gün canlı kalır). Taze peynir, kaymak ve tereyağı pastörize sütten yapılmalıdır. Ev yapımı çiğ süt ürünleri en büyük risktir.
+4. **Mesleki korunma.** Çoban, veteriner, suni tohumlamacı, kasap ve mezbaha çalışanları eldiven, koruyucu gözlük, maske ve önlük kullanır; ciltteki yara ve çatlaklar kapatılır; düşük materyali ve plasenta çıplak elle tutulmaz. Laboratuvarda kültürler biyogüvenlik kabininde ve BSL-3 koşullarında işlenir (6.1).
+5. **Hasta ve temaslılar.** Hasta izole edilmez; ama ortak kaynağa maruz kalan aile üyeleri ve aynı gıdayı yiyenler de değerlendirilir. Sunumda, bazı hekimlerin hastalık geçene kadar korunmasız cinsel ilişkiden kaçınmayı önerdiği ve cinsel partnerin de izlenmesi gerektiği belirtilir.
+6. **Bildirim ve Tek Sağlık.** Bruselloz bildirimi zorunlu hastalıklardandır (4.5). İnsan, hayvan ve gıda sağlığı kurumlarının birlikte çalışması (Tek Sağlık yaklaşımı, 4.4) hastalığın hayvandaki kaynağını söndürdüğü için insan olgularını gerçekten azaltan tek yoldur.
+
+|= Bruselloz bir bakışta
+|% 22 78
+| Başlık | Özet
+| Etken | *Brucella* (melitensis, abortus, suis, canis): Gram-negatif, hareketsiz kokobasil; oksidaz, katalaz ve üreaz pozitif; makrofaj içinde yaşar; düşük endotoksik LPS
+| Rezervuar | Koyun-keçi (*B. melitensis*, en ağır ve en sık), sığır (*B. abortus*), domuz (*B. suis*), köpek (*B. canis*, rough)
+| Bulaş | Çiğ süt ve süt ürünü (en sık), düşük materyali ve hayvan dokusuyla deri-mukoza teması, aerosol; insandan insana çok nadir
+| Patogenez | Fagozom-lizozom füzyonunu engeller; RES'te (karaciğer, dalak, kemik iliği) yaşar; granülom; bağışıklık esas olarak hücresel
+| Klinik | Kuluçka 10-30 gün; dalgalı (undülan) ateş, terleme, halsizlik; sakroiliit, spondilit, epididimoorşit, endokardit (ölüm nedeni), nörobruselloz; lökopeni, lenfomonositoz
+| Tanı | Kültür (kemik iliği en değerli, kesin tanı); Rose Bengal (tarama); SAT ≥1/160; 2-ME (IgG); Coombs (blokan antikor); *B. canis* ve *B. ovis* için kültür
+| Tedavi | Doksisiklin (6 hafta) + streptomisin (2-3 hafta) ya da rifampisin; <8 yaş TMP-SMX + rifampisin; gebelik rifampisin ± TMP-SMX; komplikeli hastalıkta uzun üçlü rejim
+| Korunma | İnsan aşısı yok; hayvan aşıları (S19, RB51, Rev-1); sütün pastörizasyonu; test ve kesim; mesleki korunma
+| Epidemiyoloji | Türkiye'de endemik; bildirimi zorunlu; ortak kaynaklı aile ve köy salgınları
+
+**Ateşli hasta ve hayvan teması: hangi zoonoz?** Hayvanla temas öyküsü olan ateşli bir hastada birkaç hastalık birbirine benzeyebilir:
+
+|= Ateşle seyreden zoonozları ayırt etme
+|% 15 25 30 30
+| Hastalık | Etken ve bulaş | Ayırt ettiren klinik | Tanı ve tedavi
+| Bruselloz (6) | *Brucella*; çiğ süt, hayvan doku ve sıvıları, aerosol | Dalgalı ateş, sakroiliit, epididimoorşit, aylarca süren seyir | Kültür, SAT, Coombs; doksisiklin + streptomisin ya da rifampisin, ≥6 hafta
+| Q ateşi (7.2) | *Coxiella burnetii*; koyun-keçi-sığır doğum ürünlerinden aerosol, çiğ süt | Atipik pnömoni, hepatit, kültür-negatif endokardit | Serolojik (faz I, faz II), PCR; doksisiklin
+| Tularemi (7.5) | *Francisella tularensis*; yaban tavşanı ve kemirgen, kene, kontamine su | Deri ülseri ve bölgesel lenfadenopati; ülkemizde orofaringeal form | Seroloji, PCR; streptomisin ya da gentamisin
+| Leptospiroz (8.2) | *Leptospira*; kemirgen idrarıyla kirli su ve toprak | Kırmızı göz, baldır ağrısı, sarılık, böbrek yetmezliği (Weil) | MAT, PCR; doksisiklin ya da penisilin
+| Şarbon (8.3) | *B. anthracis* sporu; hasta hayvan, post ve yün | Ağrısız siyah eskar | Gram'da büyük Gram-pozitif çomak, kültür; siprofloksasin ya da doksisiklin
 
 @OZET
-- Brucella: Gram-negatif kokobasil, hareketsiz, oksidaz/katalaz/üreaz (+), hücre içi; LPS'si atipik, düşük endotoksik. "Hareketlidir" yanlıştır.
-- Türler: melitensis (koyun-keçi, en ağır/sık), abortus (sığır, %10 CO₂), suis (domuz), canis (köpek, rough), ovis (koyun, rough). Tür ayrımı: Tb fajı + H₂S + boya (tiyonin/bazik fuksin) + CO₂.
-- Bulaş: çiğ süt/peynir, temas, inhalasyon, laboratuvar; kremada uzun canlı. Patogenez: fagozom-lizozom füzyonunu engelleyip makrofajda yaşar → undülan ateş, relaps.
-- Direkt tanı: kültür (kemik iliği en değerli); kesin tanı. B. canis tanısı kültürle.
-- Seroloji: Rose Bengal (tarama), Wright/SAT (≥1/160; yalancı poz. için 1/320+), 2-ME (IgG/kronisite), Coombs (blokan antikor). Widal Brucella'da kullanılmaz.
-- B. canis/ovis rough → Wright negatif.
+- Brucella: Gram-negatif, hareketsiz kokobasil; oksidaz, katalaz, üreaz pozitif; hücre içi; LPS düşük endotoksik; ekzotoksin, fimbria ve plazmid yok. "Hareketlidir" yanlıştır.
+- Türler: melitensis (koyun-keçi; en ağır ve en sık; H₂S −, boyalara dirençli), abortus (sığır; %10 CO₂; H₂S +; Tb fajı lizisi; tionin ile inhibe), suis (domuz), canis (köpek, rough), ovis (koç, rough; insanda hastalık yapmaz). Tür ayrımı: Tb fajı + H₂S + boya (tionin, bazik fuksin) + CO₂ batarya olarak.
+- Zoonoz: çiğ süt ve süt ürünleri, hayvan teması, aerosol; kremada 142 gün, tereyağında 4 ay, tuzlu peynirde 45 gün canlı; insandan insana çok nadir; mide asidi ve dezenfektan dayanıklılığı en önemli virülans faktörü değildir.
+- Patogenez: nötrofilde MPO–H₂O₂ sistemini bastırır, makrofajda fagozom-lizozom füzyonunu engeller, RES'te yaşar → undülan ateş, kronikleşme, relaps; bağışıklık hücresel > humoral; granülom, gecikmiş tip aşırı duyarlılık.
+- Klinik: kuluçka 10-30 gün; dalgalı ateş; osteoartiküler tutulum en sık (sakroiliit, spondilit); epididimoorşit; ölüm nedeni endokardit; nörobruselloz; lökopeni, lenfomonositoz; gebelikte düşük.
+- Tanı: kültür kesin tanı (kemik iliği en değerli; kan kültürü direkt tanıdır); Rose Bengal tarama; SAT ≥1/160, yalancı pozitiflikte ≥1/320, 4 kat artış anlamlı; 2-ME IgG'yi ölçer (reaktivasyon); Coombs blokan antikoru gösterir; Gruber-Widal Brucella'da kullanılmaz; *B. canis* Wright'ta negatif, tanı kültürle.
+- Tedavi: en az 2 ilaç, en az 6 hafta; doksisiklin + streptomisin ya da rifampisin; <8 yaş TMP-SMX + rifampisin; gebelik rifampisin ± TMP-SMX; komplike hastalıkta uzun üçlü rejim; relaps tanımı: tedaviden sonra 12 ay içinde.
+- Korunma: insan aşısı yok; sütün pastörizasyonu; hayvan aşıları S19, RB51 (*B. abortus*), Rev-1 (*B. melitensis*); RB51 rifampisine, Rev-1 streptomisine dirençli.
 @/OZET
+@YENISORULAR
+@YENISORU
+T: Gebelikte bruselloz tedavisi
+S: Çiğ koyun peyniri tüketen, gebeliğinin 20. haftasındaki bir kadında dalgalı ateş ve bel ağrısı vardır; Rose Bengal pozitif, SAT titresi 1/320'dir. Aşağıdaki tedavilerden hangisi en uygundur?
+A) Doksisiklin + streptomisin
+B) Doksisiklin + rifampisin
+C) Rifampisin (± trimetoprim-sülfametoksazol)
+D) Siprofloksasin tek başına
+E) Penisilin G
+D: C
+X: C doğrudur. Rifampisin hücre içine iyi girer ve gebelikte kullanılabilir; altı hafta süreyle verilir, doğuma yakın dönemde TMP-SMX yenidoğanda kernikterus riski nedeniyle bırakılır.
+X: A yanlıştır: doksisiklin fetüste diş ve kemik gelişimini bozar, streptomisin fetüsün işitme sinirine zarar verir. B yanlıştır: doksisiklin gebelikte kullanılmaz. D yanlıştır: florokinolon gebelikte kaçınılan bir gruptur ve tek ilaç relaps verir. E yanlıştır: Brucella penisilinlere dirençlidir.
+T: Çocukta bruselloz tedavisi
+S: Çiğ süt içme öyküsü olan altı yaşındaki bir çocukta brusellozis tanısı konmuştur. Aşağıdaki tedavilerden hangisi en uygundur?
+A) Doksisiklin + streptomisin
+B) TMP-SMX + rifampisin
+C) Tek doz seftriakson
+D) Ampisilin tek başına
+E) Siprofloksasin tek başına
+D: B
+X: B doğrudur. İki ilaç da hücre içine girer; altı hafta verilir. Doksisiklin sekiz yaşından küçük çocuğun dişlerini boyayacağı ve kemik gelişimini etkileyeceği için kullanılmaz.
+X: A yanlıştır: doksisiklin bu yaşta verilmez. C yanlıştır: hücre içi bakteri tek dozla temizlenmez, haftalarca tedavi gerekir. D yanlıştır: penisilin grubu Brucella'ya etkisizdir. E yanlıştır: tek ilaç relaps verir ve florokinolon çocukta ilk seçenek değildir.
+T: Neden iki ilaç ve altı hafta?
+S: Brusellozda tek ilaçla ve kısa süreli verilen tedavide relaps sık görülür. Bu durumu en iyi açıklayan mekanizma aşağıdakilerden hangisidir?
+A) Bakteri her tedavide hızla antibiyotik direnci kazanır
+B) Bakteri makrofajın içinde, asidik ve yavaş çoğaldığı bir odada saklanır; ilacın etkisi sınırlı kalır ve artık bakteri tedavi bitince yeniden çoğalır
+C) Bakteri ekzotoksin salgılayarak antibiyotiği inaktive eder
+D) Bakteri plazmitle antibiyotik yıkan enzim üretir
+E) Konak antikorları antibiyotiği bağlayıp etkisizleştirir
+D: B
+X: B doğrudur. Hücre içi ortam hem ilacın bakteriye ulaşmasını sınırlar hem de yavaş çoğalan bakteriyi antibiyotiğe daha az duyarlı kılar; iki ilaç ve uzun süre artığı azaltır.
+X: A yanlıştır: relapsın nedeni çoğunlukla direnç değildir, aynı rejim yeniden etkilidir. C yanlıştır: Brucella ekzotoksin yapmaz. D yanlıştır: Brucella plazmid taşımaz. E yanlıştır: antikor antibiyotiği bağlayan bir mekanizma değildir; antikor hücre içindeki bakteriye ulaşamaz.
+T: Brusellozun komplikasyonları
+S: Bruselloza bağlı ölümlerin en sık nedeni aşağıdakilerden hangisidir?
+A) Pnömoni
+B) Menenjit
+C) Endokardit
+D) Granülomatöz hepatit
+E) Septik şok
+D: C
+X: C doğrudur. Brucella kapakları (özellikle aort kapağını) tutar; antibiyotik tek başına yetmez, kapak cerrahisi gerekir. Endokardit nadirdir ama ölümlerin başlıca nedenidir.
+X: A yanlıştır: solunum tutulumu yaklaşık %7'dir ve nadiren öldürür. B yanlıştır: nörobruselloz nadirdir. D yanlıştır: granülomatöz hepatit iyi seyirlidir. E yanlıştır: LPS düşük endotoksik olduğundan septik şok tablosu nadirdir.
+T: Genç erkekte ateş ve testis ağrısı
+S: Aylardır pastörize edilmemiş koyun peyniri yiyen 25 yaşındaki erkek hastada üç haftadır akşamları yükselen ateş, gece terlemesi ve sağ testiste ağrılı şişlik vardır. Lökosit 3200/mm³ ve lenfosit baskındır. En olası tanı ve ilk istenecek tetkik aşağıdakilerden hangisidir?
+A) Testis tümörü, testis biyopsisi
+B) Bruselloz, kan (ve kemik iliği) kültürü ile SAT ve Rose Bengal
+C) Kabakulak orşiti, tükürük bezi ultrasonu
+D) Gonore, üretral akıntı kültürü
+E) Leptospiroz, mikroskobik aglütinasyon testi
+D: B
+X: B doğrudur. Süt ürünü öyküsü, dalgalı ateş, lökopeni ve epididimoorşit bruselloz için tipiktir; kesin tanı kültürle, destek tanı SAT ve Rose Bengal ile konur.
+X: A yanlıştır: ateş ve gece terlemesi tümörden çok enfeksiyonu düşündürür. C yanlıştır: kabakulakta parotit ve ani başlangıç vardır. D yanlıştır: gonore akıntıyla başlar ve ateşle seyretmez. E yanlıştır: leptospirozda kırmızı göz, baldır ağrısı ve sarılık vardır; süt ürünü öyküsü uymaz.
+T: Nörobrusellozda BOS
+S: Brusellozlu bir hastada baş ağrısı, ense sertliği ve işitme kaybı gelişmiştir. Aşağıdaki BOS bulgularından hangisi nörobruselloz ile en uyumludur?
+A) Nötrofil baskın pleositoz ve çok düşük glukoz
+B) Lenfosit baskın hücre artışı, orta derecede yüksek protein, çoğunlukla normal glukoz
+C) Hücre yok, çok yüksek protein
+D) Eozinofil baskın pleositoz
+E) Ksantokromi ve eritrosit
+D: B
+X: B doğrudur. Hücre içi bakteri lenfositik yanıt doğurur; BOS'ta antikor aranır, kültür azı pozitiftir.
+X: A yanlıştır: bakteriyel (piyojen) menenjit tablosudur. C yanlıştır: hücre yokluğu ve yüksek protein Guillain-Barré sendromunu düşündürür. D yanlıştır: eozinofilik pleositoz parazit menenjitlerindedir. E yanlıştır: ksantokromi ve eritrosit subaraknoid kanamayı düşündürür.
+T: Serolojide yalancı pozitiflik
+S: Hayvan teması olmayan, bir ay önce *Yersinia enterocolitica* O:9 gastroenteriti geçiren bir hastada Rose Bengal pozitif ve SAT 1/160 bulunmuştur. Bu pozitifliğin en olası nedeni aşağıdakilerden hangisidir?
+A) Akut bruselloz
+B) Blokan antikor
+C) Çapraz reaksiyon veren antikorlar
+D) Prozon fenomeni
+E) *B. canis* enfeksiyonu
+D: C
+X: C doğrudur. *Y. enterocolitica* O:9 yüzey şekerleri *Brucella*'nınkine benzer; bu bakteriye karşı yapılan antikor Brucella antijeniyle de aglütinasyon verir. Titreyi 1/320 ve üzerinde değerlendirmek ve kültür yapmak yalancı pozitifliği ayırır.
+X: A yanlıştır: öykü ve klinik uymaz. B yanlıştır: blokan antikor aglütinasyonu engelleyerek yalancı negatif verir, pozitiflik değil. D yanlıştır: prozon da yalancı negatif nedenidir. E yanlıştır: *B. canis* rough olduğundan standart testlerde negatiftir.
+T: Wright negatif ama klinik güçlü
+S: Çiğ süt öyküsü, dalgalı ateşi ve sakroiliiti olan bir hastada SAT 1/20 bulunmuştur. Aşağıdakilerden hangisi en uygun sonraki adımdır?
+A) Brusellozu dışlamak
+B) Coombs (antiglobulin) testi ve kan kültürü istemek
+C) Gruber-Widal testi
+D) Yalnızca 2-ME testi
+E) Brusellergen deri testi
+D: B
+X: B doğrudur. Blokan antikor SAT'ı yalancı negatif yapabilir; Coombs testi bunu gösterir, kültür ise kesin tanıyı verir.
+X: A yanlıştır: klinik ve öykü bruselloz lehinedir; tek negatif SAT dışlamaz. C yanlıştır: Gruber-Widal tifo serolojisidir. D yanlıştır: 2-ME IgM'in aglütinasyonunu ortadan kaldırır, titreyi yükseltmez; blokan antikoru göstermez. E yanlıştır: deri testi tanı için güvenilir değildir; negatifliği tanıyı dışlamaz.
+T: Aşı suşu kazası
+S: Sığır aşısı uygulayan bir veteriner, *B. abortus* RB51 aşı suşunu kazara gözüne sıçratmıştır. Maruziyet sonrası tedavide aşağıdakilerden hangisine güvenilmez?
+A) Doksisiklin
+B) Trimetoprim-sülfametoksazol
+C) Rifampisin
+D) Streptomisin
+E) Gentamisin
+D: C
+X: C doğrudur. RB51 suşu rifampisine dirençlidir; bu yüzden doksisiklin ve TMP-SMX gibi etkili ilaçlar seçilir.
+X: A, B, D ve E yanlıştır: bu ilaçlar RB51'e etkilidir (streptomisin ve gentamisin aminoglikozittir; doksisiklin tetrasiklin, TMP-SMX folat antagonistidir).
+T: Relaps
+S: Doksisiklin + rifampisin ile altı hafta tedavi gören brusellozlu hasta, tedavinin bitiminden beş ay sonra yeniden ateşlenmiştir; kan kültüründe *Brucella* üremiştir. Aşağıdakilerden hangisi doğrudur?
+A) Tedavi başarısızlığıdır; üçüncü haftada belirtiler sürmeliydi
+B) Relaps söz konusudur; çoğunlukla direnç nedeni değildir ve aynı rejim genellikle yeniden etkilidir
+C) Yalnızca yeni bir maruziyetle oluşan reenfeksiyondur
+D) Rifampisin direnci kanıtlanmıştır
+E) Tedavi gerekmez, titre izlenir
+D: B
+X: B doğrudur. Tedaviden sonra 12 ay içinde belirtilerin ve kültür pozitifliğinin yinelemesi relapstır; bakteri hücre içinde artık olarak kalmıştır, dirençli suş seyrektir.
+X: A yanlıştır: tedavi başarısızlığı tedavi sırasında belirtilerin ve kültür pozitifliğinin sürmesidir. C yanlıştır: yeni maruziyet öyküsü yoksa relaps düşünülür. D yanlıştır: direnç kanıtlanmamıştır ve nadirdir. E yanlıştır: kültür pozitif, aktif hastalık vardır.
+T: Tür ayrımı
+S: Bir hastanın kanından izole edilen *Brucella*'nın ilk izolasyonda CO₂ gerektirdiği, H₂S ürettiği, tionin içeren besiyerinde üremediği ve Tbilisi fajı tarafından eritildiği saptanmıştır. Bu tür aşağıdakilerden hangisidir?
+A) *B. melitensis*
+B) *B. abortus*
+C) *B. suis*
+D) *B. canis*
+E) *B. ovis*
+D: B
+X: B doğrudur. CO₂ gereksinimi, H₂S üretimi, tionin duyarlılığı ve Tb fajı lizisi birlikte *B. abortus*'u tarif eder.
+X: A yanlıştır: *B. melitensis* CO₂ istemez, H₂S üretmez, boyalara dirençlidir ve faj tarafından eritilmez. C yanlıştır: *B. suis* tionine dirençlidir ve faj tarafından eritilmez. D yanlıştır: *B. canis* rough türdür ve standart antijenle aglütinasyon vermez. E yanlıştır: *B. ovis* insanda hastalık yapmaz.
+T: Gıda yoluyla korunma
+S: Bir köyde aynı hafta içinde on kişi ateş ve eklem ağrısıyla hastalanmış, hepsinin evde yapılan taze peyniri yediği anlaşılmıştır. Gıda yoluyla bulaşın önlenmesinde aşağıdakilerden hangisi en etkilidir?
+A) Peyniri %10 tuzlu salamurada saklamak
+B) Peyniri iki hafta bekletmek
+C) Sütü kaynatmak ya da pastörize etmek
+D) Peyniri dondurmak
+E) Peyniri suda yıkamak
+D: C
+X: C doğrudur. Isı bakteriyi öldürür (60 °C'de 10 dakika; pastörizasyon 63 °C'de 30 dakika ya da 72 °C'de 15 saniye) ve ürün sonradan bulaştırmaz.
+X: A yanlıştır: bakteri %10 tuzlu peynirde 45 gün canlı kalır. B yanlıştır: kısa süreli bekletme bakteriyi öldürmez. D yanlıştır: soğuk bakteriyi öldürmez, dondurmada bile bir ay canlı kalır. E yanlıştır: bakteri peynirin içindedir, yıkamak ürünü temizlemez.
+@/YENISORU
 @SORULAR
