@@ -1,0 +1,51 @@
+# MSD-8 "tek ev" yeniden yapılandırma planı (Aralık 2026)
+# Kullanıcı geri bildirimi: "çıkan sorulara yönelik konu anlatımı yapmışsın; aynı konu (ör. sıtma) birçok yerde azar azar geçiyor;
+# bazı şeyler sadece bahsetmek için bahsediliyor; yeni sorulara hazır hissetmiyorum."
+# Kurallar: .claude/skills/ders-kitabi/references/anlatim-tarzi.md › "Tek ev kuralı", "Hastalık paneli şablonu", "Yüzeysel anma yasağı".
+# Araçlar: harita_arac.py (küme taşı), kontrol.py (tutarlilik / dagilim / kapsam / bos), uret.py --bolum N (deneme).
+# Bu dosya compaction'a karşı ilerleme kaydıdır: her bölüm bitince [x] işaretle, commit'le.
+
+## YENİ BÖLÜM YAPISI (14 bölüm; numaralar korunur)
+1  Ateş                                   (1.1-1.6, değişmez; hastalık ayrıntısı yerine gönderme)
+2  Nedeni belli olmayan ateş (NBA)        (2.1-2.2)
+3  Hepatosplenomegali                     (3.1-3.3; neden listesi özet + gönderme)
+4  Vektör ve zoonoz epidemiyolojisi: genel kavramlar
+     4.1 Vektör, rezervuar, bulaş tipleri
+     4.2 VBH neden artıyor (küresel yük)
+     4.3 Vektörle mücadele                 (eski 4.5)
+     4.4 Zoonoz kavramı ve kontrolü        (eski 8.5)
+     [eski 4.3 sıtma epi -> 10.1 ; eski 4.4 şark çıbanı epi -> 11.1]
+5  Vektör artropodlar: biyoloji ve ektoparazit hastalıkları
+     5.1 Sivrisinekler ve tatarcıklar (biyoloji)  5.2 Keneler  5.3 Pire, bit, kan emen sinekler  5.4 Akar, uyuz, miyaz, tahtakurusu
+     [hastalığa özgü etkileşim (veba tıkacı, tifüs dışkısı, anofelde sporogoni...) hastalık evinde]
+6  Bruselloz (tam panel)
+7  Riketsiyozlar, Q ateşi, Anaplasma/Ehrlichia, Bartonella, tularemi (tam paneller)
+8  Borrelia, Leptospira, şarbon, veba, diğer zoonotik bakteriler (tam paneller)
+9  Viral zoonozlar/arbovirüsler: KKKA, hanta, dang, chik/Zika, sarı humma+diğer arbovirüsler, Toskana, VHF/Ebola, MERS
+10 SITMA VE BABESİYOZ (tek ev): epi, Anopheles, döngü, patogenez, klinik, tanı, antimalaryal ilaçlar+tedavi, profilaksi/korunma/aşı, Babesia
+11 Layşmanyaz, tripanozomiyaz, toksoplazmoz (epi, vektör, ilaçlar dahil tek ev)
+12 Doku helmintleri (filarya, ekinokok/sestod, trematod, doku nematod; ilaçlarıyla)
+13 Lümen/ürogenital protozoonlar ve nitroimidazoller (amip, Giardia, Trichomonas, Cryptosporidium..., Pneumocystis)
+14 Karşılaştırma atlası ve ilaç özet tabloları (yalnız özet+gönderme; kartsız)
+
+## ESKİ -> YENİ sid DÖNÜŞÜMÜ (harita.txt'de küme taşımak için)
+4.3 -> 10.1 (+10.x)      4.4 -> 11.1        4.5 -> 4.3        8.5 -> 4.4
+5.1 'L. donovani vektörü' kümesi (2023-24-34) -> 11.1
+10.1/10.2/10.3 -> 10.x (yeni numaralar); 13.1/13.2/13.3 -> 10.x (ilaç/tedavi/profilaksi)
+11.1 -> 11.1 ; 11.2 -> 11.2 ; 11.3 -> 11.3(+ 14.3 toksoplazma tedavisi)
+11.4 (lümen) + 14.1 (amebiyaz/nitroimidazol) -> 13.x ; 14.2 (uyku hastalığı/Chagas/layşmanya ilaçları) -> 11.1/11.2 ; 14.3 Pneumocystis -> 13.x
+
+## İLERLEME (tamamlananı [x] yap)
+[x] kontrol.py / harita_arac.py yazıldı
+[x] @YENISORU yönergesi (uret.py) + bölüm sonu "Yeni sorulara hazırlık"
+[x] 10 Sıtma + Babesia tek ev (b10.txt, 42 sayfa; Notlar kayıtları henüz dogrulama.txt'ye eklenmedi: a-j listesi aşağıda)
+[ ] 11 Layşmanya / tripanozoma / toksoplazma tek ev
+[ ] 4 + 5 genel kavram / biyoloji
+[ ] 6 Bruselloz   [ ] 7 Riketsiyozlar...   [ ] 8 Borrelia...   [ ] 9 Viral
+[ ] 12 Helmintler   [ ] 13 Lümen protozoonları   [ ] 14 Atlas
+[ ] 1-3 gönderme + yüzeysel anma denetimi
+[ ] test.txt, giris.txt, dogrulama.txt (Notlar), @OZET blokları
+[ ] kontrol.py dagilim (önce/sonra), kapsam, tutarlilik; tam derleme; QA; commit/push; teslim
+
+## ÖNCE (Aralık 2026 başı) dağınıklık: sıtma B4:34 B5:20 B10:32 B13:78 | layşmanya B4:25 B5:27 B9:10 B11:28 B14:23 |
+##   tripanozoma B5:20 B11:34 B14:31 | toksoplazma B11:14 B14:16 | riketsiyoz B5:19 B7:42 | veba B5:20 B8:11 | filarya B5:20 B12:35 | tularemi B4:8 B5:10 B7:7

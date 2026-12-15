@@ -29,6 +29,7 @@ class Ctx:
         self.baslik = {}        # sid -> baslik
         self.cites = set()      # metindeki {atif}'lar
         self.bolum_adlari = {}  # n -> baslik
+        self.yeni_no = {}       # bolum -> yeni soru sayaci
         self.sorun = []
 
 # ====================================================================== sekiller
@@ -139,6 +140,50 @@ def kart(k):
     t.setStyle(TableStyle(sty))
     t.spaceAfter = 7
     return t
+
+def yeni_soru_karti(d, no, etiket=""):
+    """Çıkmış sorularda olmayan bir noktadan yazılmış yeni soru: kök, şıklar, doğru şık, her şıkkın açıklaması."""
+    bas = fb(f'<font name="Sans-Sb" size="8.6" color="{HEX(INK)}">Yeni soru {no}</font>  '
+             f'<font name="Sans-Sb" size="6.6" color="white" backColor="{HEX(TEAL)}"> ÇIKMAMIŞ NOKTA </font>'
+             + (f'  <font name="Sans" size="7.4" color="{HEX(GREY)}">{html.escape(etiket, quote=False)}</font>' if etiket else ""), "sans")
+    rows = [Paragraph(bas, ParagraphStyle("yh", leading=11))]
+    rows.append([Paragraph(mk(x, "serif"), ST["cStem"]) for x in d["kok"]])
+    op = []
+    for h, t in d["sik"]:
+        ok = (h == d["dogru"])
+        op.append(Paragraph(mk(f"**{h})** " + t + (" ✓" if ok else ""), "serif"), ST["cOptOk" if ok else "cOpt"]))
+    if op: rows.append(op)
+    for j, p in enumerate(d["acik"]):
+        if j == 0 and not p.startswith("**"):
+            p = re.sub(r"^(.+?\.)( |$)", r"**\1** ", p, count=1)
+        rows.append(Paragraph(mk(p, "serif"), ST["cBody"]))
+    t = Table([[r] for r in rows], colWidths=[CW])
+    m = len(rows)
+    t.setStyle(TableStyle([("BACKGROUND", (0, 0), (-1, -1), colors.HexColor("#F3F8F8")), ("BOX", (0, 0), (-1, -1), 0.4, RULE),
+                           ("LINEBEFORE", (0, 0), (0, -1), 3, TEAL), ("LEFTPADDING", (0, 0), (-1, -1), 11), ("RIGHTPADDING", (0, 0), (-1, -1), 10),
+                           ("TOPPADDING", (0, 0), (-1, -1), 2.2), ("BOTTOMPADDING", (0, 0), (-1, -1), 2.2),
+                           ("TOPPADDING", (0, 0), (-1, 0), 7), ("BOTTOMPADDING", (0, m - 1), (-1, m - 1), 7),
+                           ("NOSPLIT", (0, 0), (-1, -1))]))
+    t.spaceAfter = 7
+    return t
+
+def yeni_sorulari_ayikla(sat):
+    """@YENISORU bloğu: S: kök / A) .. E) şıklar / D: doğru harf / X: açıklama paragrafları (birden çok soru art arda gelebilir)."""
+    out = []; cur = None; etk = ""
+    for l in sat:
+        l = l.strip()
+        if l.startswith("T: "):
+            etk = l[3:].strip()
+        elif l.startswith("S: "):
+            cur = dict(kok=[l[3:].strip()], sik=[], dogru="", acik=[], etiket=etk); out.append(cur); etk = ""
+        elif cur is None:
+            continue
+        elif re.match(r"^[A-E]\) ", l): cur["sik"].append((l[0], l[3:].strip()))
+        elif l.startswith("D: "): cur["dogru"] = l[3:].strip()
+        elif l.startswith("X: "): cur["acik"].append(l[3:].strip())
+        elif not cur["sik"] and not cur["acik"]: cur["kok"].append(l)
+        elif cur["acik"]: cur["acik"].append(l)
+    return out
 
 def sorular_bolumu(n, ctx):
     gruplar = veri.kumeler_bolum(n)
@@ -258,6 +303,20 @@ def parse(lines, ctx, hedef_bolum=None):
                     flow.append(KeepTogether(parts)); flow.append(Spacer(1, 4))
                 else:
                     ctx.sorun.append(f"gorsel yok: {p[0]}")
+            elif ad == "YENISORULAR":
+                # @YENISORULAR  -> bölüm sonu: çıkmış sorularda olmayan noktalardan yeni sorular (başlık + giriş)
+                flow.append(TocPara2(f"Yeni sorulara hazırlık · Bölüm {chap}", f"yeni{chap}"))
+                flow.append(P("Çıkmış sorular konunun yalnızca bir kısmını yoklamış olabilir; bir sonraki sınavda aynı konunun henüz sorulmamış bir noktası gelebilir. "
+                              "Aşağıdaki sorular, bu bölümde anlatılan ama çıkmış sorularda **hiç sorulmamış** noktalardan yazıldı. "
+                              "Önce şıklara bakmadan cevabı düşünün; altta her şıkkın neden doğru ya da yanlış olduğu açıklanır."))
+                flow.append(Spacer(1, 3))
+            elif ad == "YENISORU":
+                # @YENISORU etiket / S: kök / A)..E) / D: harf / X: açıklama ... @/YENISORU
+                sat = blok("YENISORU")
+                for d in yeni_sorulari_ayikla(sat):
+                    for x in d["kok"] + [t for _, t in d["sik"]] + d["acik"]: cites_bul(ctx, x)
+                    ctx.yeni_no[chap] = ctx.yeni_no.get(chap, 0) + 1
+                    flow.append(yeni_soru_karti(d, ctx.yeni_no[chap], d.get("etiket") or rest))
             elif ad == "SORULAR":
                 flow += sorular_bolumu(int(chap), ctx)
             elif ad == "BOLUMGRAFIK":

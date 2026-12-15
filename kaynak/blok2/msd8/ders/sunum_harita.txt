@@ -17,7 +17,6 @@
 3.3 | var | Hepatosplenomegali
 4.1 | var | Vektörler + Epidemiyoloji
 4.2 | var | Epidemiyoloji
-4.3 | var | Epidemiyoloji
 4.4 | var | Epidemiyoloji
 4.5 | var | Epidemiyoloji
 5.1 | var | Vektörler
@@ -42,9 +41,16 @@
 9.3 | var | Vektörler + Epidemiyoloji
 9.4 | var | Vektörler
 9.5 | var | Vektörler
-10.1 | var | Antiprotozoal + Vektörler
-10.2 | var | Antiprotozoal + Vektörler
-10.3 | var | Vektörler
+10.1 | var | Epidemiyoloji (+ Antiprotozoal)
+10.2 | kismen | Vektörler (sivrisinek biyolojisi var; Anopheles'e özgü bulaş koşulları ve endemisite yok)
+10.3 | kismen | Antiprotozoal (evreler ilaç sınıflamasında geçer; döngü ayrıntısı ve sporogoni sunumda yok)
+10.4 | kismen | Antiprotozoal (sitokinler); sekestrasyon, bağışıklık ve genetik direnç sunumda yok
+10.5 | kismen | Epidemiyoloji + Antiprotozoal (ateş ritmi var; ağır sıtma ve komplikasyonlar sunumda yok)
+10.6 | yok | sıtma tanısı (yayma, boyalar, tür morfolojisi) gönderilen sunumlarda yok
+10.7 | var | Antiprotozoal
+10.8 | var | Antiprotozoal
+10.9 | kismen | Antiprotozoal (profilaksi ilaçları); vektör kontrolü Vektörler/Epidemiyoloji; aşı ve SMC sunumda yok
+10.10 | kismen | Antiprotozoal (klindamisin) + Vektörler (Ixodes); tanı ve klinik sunumda yok
 11.1 | var | Vektörler + Antiprotozoal
 11.2 | var | Vektörler
 11.3 | kismen | Antiprotozoal (tedavi var; tanı/biyoloji sınırlı)

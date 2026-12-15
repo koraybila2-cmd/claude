@@ -55,21 +55,6 @@ Burada sınavın sürekli kullandığı tuzak, listeye **artışa katkıda bulun
 
 @DIKKAT Tularemi nerede riskli? | Tularemi (*Francisella tularensis*) bir çeldirici olarak sık geçer. Tularemi ==**Kuzey Yarımküre'nin ılıman kuşağının**== hastalığıdır: Kuzey Amerika, Avrupa ve ==Türkiye dahil==. Kemiriciler ve tavşanlar rezervuar, kene ve sinekler vektördür — ve bu canlılar ılıman kuşakta yoğundur. ==Afrika ve Güneydoğu Asya tularemi için riskli bölgeler **değildir**== (bunlar tropik kuşaktır, tularemi coğrafyası değil). "Tularemi riski Afrika ve GD Asya'dadır" ifadesi bu yüzden yanlıştır.
 
-## 4.3 Sıtma epidemiyolojisi
-@GORSEL sitma_dunya.png | 0.74 | Sıtmanın dünyadaki dağılımı. Yük tropik ve subtropik kuşakta, özellikle Sahra-altı Afrika'da yoğunlaşır; ölümlerin büyük kısmı 5 yaş altı çocuklardadır.
-
-Sıtma, bu modülün hem epidemiyoloji hem de ileride parazitoloji (Bölüm 10) açısından eksen hastalığıdır. Epidemiyolojisini dört soruya oturtmak işi netleştirir: etken ne, vektör ne, kim ölüyor, nerede?
-
-**Etken ne?** Sıtmanın en sık sorulan epidemiyoloji noktası aslında bir *etken* sorusudur. ==Sıtmanın etkeni bir bakteri değildir; tek hücreli bir parazit — yani bir **protozoon** — olan *Plasmodium*'dur.== Bu ayrım önemlidir çünkü etkenin bir protozoon olması, tedavisinin de (antibiyotik değil) antiprotozoal ilaçlarla yapılmasını gerektirir; bakteri sanmak baştan yanlış bir tedavi mantığı kurar. İnsanda hastalık yapan başlıca türler *P. falciparum* (en ölümcül), *P. vivax*, *P. ovale* ve *P. malariae*'dir. "Sıtma için yanlış olanı seçin" sorusunda "etkeni bir tür bakteridir" (ya da "etken şistozomadır / leişmanyadır") seçeneği varsa, yanlış ifade odur — çünkü şistozoma bir helminttir, leişmanya başka bir protozoondur, ikisi de sıtma etkeni değildir.
-
-**Vektör ne?** ==Vektör dişi *Anopheles* sivrisineğidir.== Parazit onun içinde eşeyli evresini tamamladığı için bu biyolojik bir bulaştır; sivrisinek hem vektör hem zorunlu konaktır.
-
-**Kim ölüyor, nerede?** ==Sıtmadan ölümler en çok 5 yaş altı çocuklarda ve Afrika kıtasında== görülür. Bunun iki nedeni birlikte işler: küçük çocukların henüz kısmi bağışıklığı yoktur (yetişkinler tekrarlayan maruziyetle kısmi bağışıklık kazanır), ve yükün en ağır olduğu yer Sahra-altı Afrika'dır. Dünya ölümlerinin ezici çoğunluğu (≈%90'ın üzerinde) DSÖ Afrika Bölgesi'ndedir. Bir sınav sorusunda bu rakamlar Avrupa ile Afrika yer değiştirilerek verilir ("ölümlerin %91'i Avrupa Bölgesi'nde"); bu ifade yanlıştır, çünkü gerçekte Avrupa'nın payı yok denecek kadar azdır.
-
-**Türkiye'de durum.** Türkiye eskiden sıtma riski açısından ==stratalara (bölgelere) ayrılmıştı==; farklı bölgeler farklı risk düzeyindeydi ve mücadele buna göre planlanıyordu. Bugünkü tablo farklıdır: ==Türkiye'de yerli (otokton) bulaş kontrol altına alınmıştır ve son yıllarda önem taşıyan şey importe (yurt dışı kaynaklı) vakalardır.== Yurt dışından (çoğunlukla *P. vivax* ya da *P. falciparum* ile) gelen kişiler tanı ve izlem açısından öne çıkar.
-
-@DIKKAT "Eliminasyon" mu "eradikasyon" mu, yerli vaka var mı? | Bu iki terim sınavda tuzak olarak kullanılıyor, çünkü günlük dilde eş anlamlı sanılırlar; oysa epidemiyolojide farklıdırlar. ==**Eliminasyon**== bir hastalığın *belirli bir coğrafyada* (ör. bir ülkede) yerli bulaşının sıfırlanmasıdır — ama etken dünyada sürdüğü için dışarıdan gelebilir, o yüzden izlem sürer. ==**Eradikasyon**== ise etkenin *dünya ölçeğinde* tümüyle yok edilmesidir (bugüne dek yalnızca çiçek hastalığında başarıldı). Dolayısıyla tek bir ülke için "eradikasyon" demek kavramsal olarak yanlıştır; ülke düzeyinde doğru terim eliminasyondur. Türkiye için güncel kabul: ==2012'den beri yerli sıtma vakası görülmemektedir==; bu yüzden hem "hâlâ yerli vakalar görülmektedir" ifadesi yanlıştır, hem de "eradikasyondan söz edilmektedir" ifadesi (ülke için yanlış terim olduğu ve farklı yıl anahtarlarında tutarsız işaretlendiği için) tartışmalıdır. Soru kökünü ve o yılın seçeneklerini birlikte okuyun (bkz. Notlar).
-
 ## 4.4 Şark çıbanı (kutanöz layşmanyaz) epidemiyolojisi
 @GORSEL kl_turkiye.png | 0.7 | Kutanöz layşmanyazın (şark çıbanı) Türkiye'deki dağılımı; yoğunluk güney ve güneydoğuda, son yıllarda daha geniş bir alanda.
 

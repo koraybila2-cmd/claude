@@ -8,7 +8,7 @@ Aşağıdaki sorularda sınav sistemindeki kayıt eksik, baskı hatalı ya da st
 | 2019-20 S6 + Derleme S14 | "Haptoglobin azalması" beklenmez | Haptoglobin pozitif akut faz reaktanıdır, inflamasyonda artar; iki soruda da tutarlı (1.3)
 | Derleme S14 (ürosepsis) | Şıklar arşivde eksik | Yalnız kök ve anahtar kayıtlı; kart köke göre yazıldı (1.3)
 | 2022-23 S18 (vektör mücadele) | A şıkkı "sulak alan" | Baskı hatası; kastedilen "orman alanlarının artışı"dır (4.5)
-| 2018-19 S15 (epidemiyoloji) | "Eradikasyon" yanlış sayılmış | Güncel kullanım "eliminasyon"a yakın; kayıtlar çelişkili (4.5)
+| 2018-19 S15 (sıtma epidemiyolojisi) | "Eradikasyondan söz edilmektedir" yanlış sayılmış | Türkiye'de sözü edilen şey eliminasyondur (yerli vaka yok); eradikasyon küresel yok oluştur. Terim sınavlar arasında tutarsız kullanılmıştır (10.1)
 | 2019-20 S30 (Brucella konak) | B şıkkı "Tavşan/Fog" | Baskı hatası; kastedilen domuz konağıdır (6.1)
 | 2023-24 S31 (Brucella seroloji) | Anahtar D | C şıkkı ("IgM yıllarca pozitif kalır") da tartışmalı; kronisitede kalıcı olan IgG'dir (6.3)
 | 2024-25 S46 (vektör-etken) | Anahtar C (II ve IV) | I (Lutzomyia-B. bacilliformis) ve III (P. papatasi-L. donovani) doğru çiftlerdir; anahtar tutarsız (5.1, 7.4)
@@ -24,8 +24,19 @@ Aşağıdaki sorularda sınav sistemindeki kayıt eksik, baskı hatalı ya da st
 | Derleme S24 (bradizoit kist) | Cevap "takizoit psödokisti" | Bradizoit = gerçek doku kisti (latent); takizoit = psödokist. Arşiv tanımı ikisini karıştırıyor (11.3)
 | 2024-25 S32 (doku/hücre içi) | Anahtar 1-2-3-4 | Sarcoptes bir akardır, epidermiste tünel açar; "hücre içi" gevşek sayılmış (11.4)
 | 2023-24 S44 (fil hastalığı) | "Akdeniz'de Wuchereria" | W. bancrofti Türkiye'de endemik değildir; sorulan mekanizma (lenf tıkanıklığı) yine de doğrudur (12.1)
-| 2019-20 S12 (profilaksi) | Arşivde anahtar yok | İlke gereği en zayıf rejim "klorokin + proguanil" işaretlendi (13.3)
-|= Kayıt/anahtar sorunu olan sorular.
+| 2019-20 S12 (profilaksi) | Arşivde anahtar yok | İlke gereği en zayıf rejim "klorokin + proguanil" işaretlendi: klorokin-dirençli bölgede klorokinin yanındaki proguanil tek başına zayıf bir ilaçtır (10.9)
+| 2019-20 S24 (orak hücre) | "Orak hücrelilerde hastalık yapmayan parazit" = *P. falciparum* | Koruyucu olan HbAS taşıyıcılığıdır; HbSS'de (orak hücreli anemi) sıtma ağır seyredebilir. Soru taşıyıcılığı kastediyor (10.4)
+| 2023-24 S35 (favizm) | "*P. malariae* mortalitesi düşük" = favizm | G6PD eksikliğinin koruyuculuğu esas olarak *P. falciparum* için gösterilmiştir; soru türü *P. malariae* vermiştir (10.4)|= Kayıt/anahtar sorunu olan sorular.
+### Sunum ile standart/güncel bilgi arasındaki farklar
+Aşağıdaki cümleler sunumda aynen geçer; standart kaynaklarla karşılaştırıldığında eksik, kapsamı dar ya da güncel kılavuzdan farklıdır. Kitap hem sunumun söylediğini hem standart bilgiyi birlikte verir.
+| Konu | Sunumda | Standart / güncel bilgi ve kitaptaki yeri
+|% 20 34 46
+| Sıtmada en sık tür | "Dünyada en sık görülen tip *P. vivax*" | *P. vivax* coğrafi olarak en geniş yayılımlı türdür (Amerika, Güneydoğu Asya, Doğu Akdeniz); küresel olgu sayısında *P. falciparum* çoğunluktadır (Afrika'da >%90). DSÖ 2025 raporu: 2024'te ~282 milyon olgu, 610 000 ölüm (10.1)
+| Ağır sıtmada oral ilaç | "IV artesunat yoksa şiddetli hastalıkta tercih edilen oral ilaç artemeter-lumefantrin" | Kılavuzlar ağır sıtmada parenteral artesunatı esas alır; oral ACT komplike olmayan olguya aittir. Sunum yalnızca ilacın bulunmadığı ve hastanın ağızdan alabildiği durumu anlatır; 2018-19 S11 anahtarı ("Coartem öncelikli değil") bu nedenle doğrudur (10.8)
+| Sulfadoksin–pirimetamin ve gebelik | "Gebeliğin son trimestrinde, emzirmede ve yenidoğanda verilmez" | DSÖ'nün gebelikte aralıklı önleyici tedavisi (IPTp-SP) 13. gebelik haftasından (2. trimestr) doğuma kadar, en az bir ay arayla her antenatal ziyarette verilir; ilk trimester ve yenidoğan dönemi çekincelidir. Endemik Afrika'da 3. trimestrde de kullanılır (10.9)
+| Primakinin mekanizması | "ROS ve elektron taşıma zinciri" (anahtar da öyle) | Primakinin kesin mekanizması bilinmemektedir; metabolitlerinin oksidatif stres oluşturduğu kabul edilir. Sınavda sunumdaki ifade esas alınır (10.7)
+| Türkiye'nin DSÖ sertifikasyonu | Yerli vaka 2012'den beri yok; eliminasyon aşaması | Sertifikasyon için üç yıl yerli vaka olmaması ve DSÖ'ye başvuru gerekir; Türkiye'nin güncel sertifikasyon durumu bu çalışmada doğrulanamadı, kitapta "DSÖ listesinden kontrol edilmelidir" denmiştir (10.1)
+|= Sunum ile standart bilgi arasındaki farklar (sıtma).
 ### Sunumlarda yer almayan ve kısmen geçen çıkmış sorular
 Gönderilen 9 sunum: Vektörler I-IV ve Epidemiyoloji (Ergin), Ateş-NBA (Tüzün), Hepatosplenomegali (Yılmaz), Brusella (Şengül), Antiprotozoal (Doğan). Her başlığın şeridindeki **SUNUM** satırı, o başlığın sunumda olup olmadığını gösterir. Aşağıdaki tablo, 397 sorunun başlık düzeyindeki dağılımıdır.
 | Bölüm | Sunumda var | Kısmen | Sunumda yok

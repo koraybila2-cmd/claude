@@ -1,61 +1,401 @@
-# 10 | Sıtma (Plasmodium) ve Babesia | s10
-@KANCA Sıtma paraziti iki ayrı canlıyı kullanır: insanda gizlice çoğalır, sivrisinekte sevişir. Ateşin tam da belli aralıklarla gelmesi bir tesadüf değil — eritrositlerin aynı anda patlamasının saatidir. || Modül 8 · Sıtma sunumu
-@HEDEF Plasmodium'un insan (eşeysiz) ve sivrisinek (eşeyli) evrelerini adım adım kurmak ;; Sporozoit, merozoit, trofozoit, şizont, gametosit ve hipnozoit formlarını yerleştirmek ;; P. falciparum'u diğer türlerden (morfoloji, serebral sıtma, karasu humması) ayırmak ;; Sıtmaya genetik direnci ve Babesia'nın sıtmadan farkını (kene, tetrad, karaciğer evresi yok) açıklamak
+# 10 | Sıtma (malarya) ve Babesiyoz: tek panel | s10
+@KANCA Sıtma paraziti iki ayrı canlıyı kullanır: insanda gizlice çoğalır, sivrisinekte çiftleşir. Ateşin tam 48 ya da 72 saatte bir gelmesi tesadüf değildir; eritrositlerin aynı anda patlamasının saatidir. Bu bölüm sıtmayla ilgili her şeyi tek yerde toplar: sıtma nerede ve kimde görülür, parazit hangi yollardan geçer, hasta neden hastalanır, hangi ilaç döngünün hangi noktasını vurur. İlacı anlamak için döngüyü, döngüyü anlamak için sivrisineği bilmek gerekir; bu yüzden hepsi art arda ve aynı yerde. || Modül 8 · Sıtma, Antiprotozoal ve Vektörler sunumları
+@HEDEF Sıtmanın etkenini, vektörünü, dünyadaki ve Türkiye'deki durumunu açıklamak ;; Plasmodium'un insan (eşeysiz) ve sivrisinek (eşeyli) evrelerini adım adım kurmak ;; Ateş, anemi, sekestrasyon ve ağır sıtmayı parazitin davranışından türetmek ;; Beş türü mikroskopide ve klinikte ayırmak, tanı yöntemlerini seçmek ;; Her antimalaryalin döngünün neresini vurduğunu ve hangi hastaya hangisinin verileceğini söylemek ;; Babesia'yı sıtmadan ayırmak
 @KAVRAMLAR
-Şizogoni | Eşeysiz çoğalma; insanda olur (karaciğer ve eritrosit içinde). Bir hücre bölünüp çok sayıda merozoit verir.
-Sporogoni | Eşeyli çoğalma; sivrisinekte olur. Gametlerden zigot → ookinet → ookist → sporozoit.
-Sporozoit | Sivrisinek tükürüğünden insana giren, karaciğeri enfekte eden bulaştırıcı form.
-Merozoit | Şizontun parçalanmasıyla çıkan, yeni eritrositleri enfekte eden form.
-Hipnozoit | P. vivax ve P. ovale'de karaciğerde uykuya yatan dormant form; nükslerden (relaps) sorumludur.
+Parazitemi | Kandaki eritrositlerin yüzde kaçında parazit bulunduğu. Sıtmanın ağırlığını ve tedaviye yanıtı izlemenin temel ölçüsüdür.
+Şizogoni | Eşeysiz çoğalma: tek bir hücre bölünüp çok sayıda yavru hücre (merozoit) verir. İnsanda önce karaciğerde, sonra eritrositlerde olur.
+Sporogoni | Eşeyli çoğalma: döllenmeyle zigot oluşur ve sonunda yeni sporozoitler üretilir. Sivrisinekte olur.
+Sporozoit | Sivrisineğin tükürüğüyle insana geçen, karaciğeri enfekte eden bulaştırıcı form.
+Merozoit | Şizontun parçalanmasıyla çıkan, yeni bir hücreye (hepatosit ya da eritrosit) girmeye hazır form.
+Trofozoit / halka (ring) | Eritrositin içinde beslenip büyüyen evre. Mikroskopta ince bir halka (taşlı yüzük) gibi göründüğü için "halka" denir.
+Şizont | Olgunlaşmış, bölünmeye hazır parazit; içinde merozoitler oluşmuştur. Patlayınca eritrositten merozoitler çıkar.
+Gametosit | Cinsiyetli (erkek ya da dişi) form. İnsanda hastalık yapmaz; sivrisinek alınca eşeyli evreyi başlatır.
+Hipnozoit | Yalnızca P. vivax ve P. ovale'de karaciğerde uykuya yatan form. Aylar ya da yıllar sonra uyanıp hastalığı yeniden başlatır.
+Nüks (relaps) ve rekrudesans | Relaps: kan tamamen temizlendikten sonra karaciğerdeki hipnozoitlerden yeni bir atak (yalnız vivax/ovale). Rekrudesans: kandaki az sayıda parazitin yeniden çoğalması (yetersiz tedavi ya da P. malariae).
+Hemozoin | Parazit hemoglobini yerken ortaya çıkan zehirli hemin, parazitin zararsız hemozoin kristallerine çevirdiği "sıtma pigmenti". Birçok antimalaryal bu basamağı bozar.
+Otokton / importe | Otokton (yerli): hastalık o ülkede bulaşmıştır. Importe: yurt dışında bulaşıp ülkeye gelen vaka.
+Kan şizontosidi, doku şizontosidi, gametositosit | Sırasıyla eritrosit içindeki parazite, karaciğerdeki forma (hipnozoit dahil) ve kandaki gametositlere etkili ilaç.
+ACT | Artemisinin temelli kombinasyon tedavisi: hızlı ama kısa etkili bir artemisinin, uzun etkili bir ortak ilaçla birlikte verilir.
 @/KAVRAMLAR
 
-## 10.1 Plasmodium'un iki konaklı döngüsü
+## 10.1 Sıtma nedir? Etkenler, dünya ve Türkiye
+@GORSEL sitma_dunya.png | 0.74 | Sıtmanın dünyadaki dağılımı. Yük tropik ve subtropik kuşakta, özellikle Sahra-altı Afrika'da yoğunlaşır; ölümlerin büyük kısmı 5 yaş altı çocuklardadır.
+**Sıtma (malarya)**, *Plasmodium* cinsi tek hücreli parazitlerin yol açtığı, ==dişi *Anopheles* sivrisineğinin ısırığıyla bulaşan== ateşli bir enfeksiyondur. Hastalığın üç ana bulgusu periyodik ateş, kansızlık ve dalak büyümesidir; bunların her birinin kaynağı parazitin eritrositlerde çoğalmasıdır (10.4 ve 10.5).
+
+Etkenin ne olduğunu doğru yerleştirmek tedavi mantığını da belirler. ==Sıtmanın etkeni bir bakteri değildir; *Plasmodium* adlı bir protozoondur==, yani tek hücreli bir ökaryottur. Bakteriye karşı geliştirilmiş antibiyotikler paraziti büyük ölçüde etkilemez; bu yüzden ilaçlar ayrı bir grup olan antimalaryallerdir (10.7). Aynı şekilde etkenin *Leishmania* (Bölüm 11) ya da şistozoma (Bölüm 12) olduğunu söyleyen bir ifade de yanlıştır: o iki canlı başka hastalıkların etkenidir.
+
+İnsanda hastalık yapan beş tür vardır:
+
+|= İnsanda sıtma yapan Plasmodium türleri
+|% 17 30 22 31
+| Tür | Nerede? | Karaciğerde uykuya yatar mı? | Özellik
+| *P. falciparum* | Tropik Afrika (olguların ezici çoğunluğu), Güneydoğu Asya, Latin Amerika | Hayır | ==En ölümcül tür==; serebral sıtma, karasu humması, yüksek parazitemi
+| *P. vivax* | Asya, Latin Amerika, Doğu Afrika; ılıman kuşakta da bulaşabilen tek tür | ==Evet (hipnozoit)== | En geniş coğrafya; hipnozoit nedeniyle nüks; Duffy antijeni taşımayan eritrositleri enfekte edemez
+| *P. ovale* | Çoğunlukla Batı Afrika | ==Evet (hipnozoit)== | Nadir; iki alt türü vardır; vivax'a benzer hafif seyir
+| *P. malariae* | Seyrek, tropikler | Hayır | 72 saatlik (kuartana) ateş; düşük parazitemi ama yıllarca süren kronik enfeksiyon
+| *P. knowlesi* | Güneydoğu Asya ormanları | Hayır | Esasen makak maymunlarının parazitidir, insana zoonoz olarak geçer; 24 saatte bir ateş, hızlı parazitemi artışı
+
+**Neden vivax soğuk iklimlere de ulaşabiliyor?** İki neden birleşir. Birincisi, sivrisinekte sporogoninin tamamlanması için gereken en düşük sıcaklık vivax'ta daha düşüktür (yaklaşık 15 °C), falciparum'da daha yüksektir (yaklaşık 18-20 °C); yani vivax daha serin iklimde sivrisinek içinde olgunlaşabilir. İkincisi, hipnozoit sayesinde vivax kışı insanın karaciğerinde "uyuyarak" geçirir ve sivrisinek mevsimi gelince uyanır. Bu yüzden Türkiye'nin ve Avrupa'nın tarihsel sıtması vivax'tır. Sunumda "dünyada en sık görülen tip *P. vivax*, en ölümcül tip *P. falciparum*" denir; bu, coğrafi yayılım için doğrudur. Yıllık olgu ve ölüm sayısında ise (özellikle Afrika'nın yüküyle) ezici çoğunluk *P. falciparum*'a aittir (bkz. Notlar).
+
+**Dünyada durum.** Sunumdaki rakamlar 2019 yılına aittir: yaklaşık 229 milyon sıtma vakası ve 409.000 ölüm; ölümlerin ==%67'si (274.000) 5 yaş altı çocuklarda==; vakaların ve ölümlerin ==%94'ü DSÖ Afrika Bölgesi'nde==; Nijerya, Demokratik Kongo Cumhuriyeti, Tanzanya, Burkina Faso, Mozambik ve Nijer dünya ölümlerinin yaklaşık yarısını oluşturur. DSÖ'nün güncel raporunda (Dünya Sıtma Raporu 2025, 2024 verileri) tablo biraz daha ağırdır: yaklaşık 282 milyon vaka ve 610.000 ölüm; Afrika Bölgesi vakaların yaklaşık %94'ünü, ölümlerin yaklaşık %95'ini taşır ve bölgedeki ölümlerin yaklaşık dörtte üçü 5 yaş altındadır. Önceki yıllarda da aynı dağılım geçerliydi: 2016 verilerinde sıtma ölümlerinin ==yaklaşık %90'ı DSÖ Afrika Bölgesi'nde==, yaklaşık %6-7'si Güneydoğu Asya Bölgesi'ndeydi; Avrupa'nın payı yok denecek kadar azdır. Bu rakamların "Avrupa %91, Afrika %6" biçiminde ters çevrilmiş hâli yanlıştır.
+
+**Neden Afrika ve neden küçük çocuklar?** Dört etki üst üste biner. (1) Afrika'da en ölümcül tür olan *P. falciparum* egemendir. (2) Oradaki vektörler (*Anopheles gambiae* kompleksi, *A. funestus*) insan kanını çok sever, evde dinlenir ve uzun yaşar; uzun yaşayan sivrisinek parazitin sivrisinek içindeki gelişimini bitirip bulaştırabilmesi demektir (10.2). (3) Sıcak ve nemli iklim sporogoniyi hızlandırır ve sivrisineği yıl boyu üretir. (4) Sağlık hizmetine erişim sınırlıdır. Küçük çocukların ise henüz ==edinilmiş (kısmi) bağışıklığı== yoktur: bağışıklık yıllarca süren tekrarlı enfeksiyonla kazanılır, yetişkinde ağır hastalığı önler ama çocukta henüz gelişmemiştir (10.4). Bu yüzden bulaşın sürekli olduğu bölgelerde ağır sıtma çocuk hastalığıdır; bulaşın düşük olduğu ve bağışıklığın gelişmediği bölgelerde ise (ve gebelerde) her yaşta ağır olabilir.
+
+**Türkiye.** Cumhuriyetin ilk yıllarında sıtma ülkenin en büyük halk sağlığı sorunlarındandı; sunumdaki 1917-1925 verileri Ege, Akdeniz (Çukurova) ve Güneydoğu'daki kentlerde sıtmalı hasta oranının çok yüksek olduğunu gösterir. Mücadele Sağlık Bakanlığı'nın Sıtma Savaş Dairesi eliyle yürütüldü ve ülke, yerel risk düzeyine göre ==stratalara (bölgelere) ayrıldı==; her strata için farklı sıklıkta vaka arama, ilaçlama ve izlem yapıldı. Sonuç olarak ==2012'den beri Türkiye'de yerli (otokton) sıtma vakası görülmemektedir==. Bugün önem taşıyan, yurt dışında bulaşıp ülkeye gelen ==importe vakalardır==; eskiden yerli vakalar neredeyse tamamen *P. vivax* iken importe olgularda *P. falciparum*'un payı zamanla artmıştır. Yerli bulaşın kesilmesi sıtmanın sorununun bittiği anlamına gelmez, çünkü Türkiye'de vektör olan anofeller (en sık *A. sacharovi*) hâlâ bulunur ve importe hasta kanı bu sivrisinekler için yeni bir kaynak olabilir; bu nedenle vaka bildirimi, hızlı tanı ve vektör izlemi sürer.
+
+Sunumdaki programlama basamakları da aynı mantığı izler: *kontrol → pre-eliminasyon → eliminasyon → yeni girişin önlenmesi → sıtmasız bölge sertifikası*. Sertifika için ==en az 3 yıl== üst üste yerli olgunun görülmemesi, ardından ülkenin başvurusu ve bağımsız bir danışma grubunun incelemesi gerekir; Türkiye için güncel sertifikasyon durumu DSÖ'nün "sıtmasız ilan edilen ülkeler" listesinden kontrol edilmelidir.
+
+@DIKKAT Eliminasyon ile eradikasyon aynı şey değildir | ==**Eliminasyon**==, bir hastalığın *belirli bir coğrafyada* (örneğin bir ülkede) yerli bulaşının sıfırlanmasıdır; etken dünyada sürdüğü için dışarıdan yeniden gelebilir, bu yüzden izlem sürer. ==**Eradikasyon**== ise etkenin *dünya ölçeğinde* tümüyle yok edilmesidir; bugüne dek yalnızca çiçek hastalığında başarıldı. Tek bir ülke için doğru terim eliminasyondur. Bu yüzden "Türkiye'de sıtmanın eradikasyonundan söz edilmektedir" ifadesi terim olarak yanlıştır; yine de sınav anahtarları bu noktada yıldan yıla tutarsızdır (bkz. Notlar).
+
+**Bulaş yolları.** Doğal ve en önemli yol dişi anofelin ısırığıdır. Parazit kanda olduğu için kan nakli, organ nakli ve ortak enjektör kullanımıyla ve gebelikte anneden bebeğe (konjenital) da geçebilir; bu yollarda karaciğer evresi yoktur, yani hipnozoit oluşmaz ve nüks beklenmez. Nadir olarak, sıtmalı bölgeden gelen uçakla taşınan anofelin havalimanı çevresinde ısırmasıyla "havalimanı sıtması" görülür.
+
+## 10.2 Vektör: Anopheles sivrisineği ve bulaşın koşulları
+Sıtmanın vektörü **dişi *Anopheles*** sivrisineğidir; vektör hem taşıyıcı hem de parazitin zorunlu ikinci konağıdır, çünkü parazitin eşeyli evresi yalnızca onun içinde tamamlanır (biyolojik bulaş, Bölüm 4). Neden dişi? Yumurtaların gelişmesi için gereken protein kandan sağlanır; erkekler yalnızca bitki nektarıyla beslenir ve kan emmez. Dolayısıyla yalnızca dişiler hastalık bulaştırabilir.
+
+Anofeli diğer sivrisineklerden (*Culex*, *Aedes*) ayıran özellikler, onunla mücadelenin de mantığını verir:
+
+|= Anopheles, Culex ve Aedes: yaşam biçimi farkları
+|% 18 30 26 26
+| Özellik | *Anopheles* | *Culex* | *Aedes*
+| Taşıdığı hastalıklar | ==Sıtma==, lenfatik filaryaz (bazı bölgelerde) | Batı Nil, Japon ensefaliti, lenfatik filaryaz | Dang, chikungunya, Zika, sarı humma
+| Isırma zamanı | Gece (alacakaranlıktan şafağa) | Gece | Gündüz (sabah erken ve akşamüstü)
+| Yumurta | Tek tek, su yüzeyinde yüzer | Sal (kayık) biçiminde öbek | Tek tek, kuru yüzeye bırakılır
+| Larva | Su yüzeyine paralel yatar, solunum borusu yok | Yüzeyden baş aşağı asılır, solunum borusu var | Baş aşağı, kısa solunum borusu
+| Erişkin dinlenme duruşu | Karnı yukarı kalkık, gövde yüzeyle açılı | Gövde yüzeye paralel (hafif kambur) | Gövde yüzeye paralel
+| Üreme yeri | Temiz, durgun ya da yavaş akan, güneşli su | Kirli, organik maddeli su | Kap kacak, lastik, küçük su birikintileri
+
+Türkiye'de en sık görülen vektör *A. sacharovi*'dir (sunum). Hangi sivrisineğin hangi su kaynağında ürediği vektör kontrolünün temelidir: anofel kirli çukurda değil temiz, durgun ya da yavaş akan suyda üredikleri için bulaş, bataklık, sulama kanalı, pirinç tarlası ve gölet çevresinde yoğunlaşır.
+
+**Bulaşın koşulları.** Bir anofelin sıtmayı bulaştırabilmesi için dört şey gerekir: hasta kanını emmiş olmak, parazitin sivrisinek içinde olgunlaşması için yeterli süre yaşamak, olgunlaşma için yeterince sıcak bir ortamda bulunmak ve sonra yeniden insana ısırmak. Bu zincirin kritik halkası sporogoni süresidir (dış inkübasyon): ==sporogoni süresi sıcaklığa bağlıdır== (yaklaşık 27 °C'de falciparum için 10 gün civarı; sıcaklık düştükçe uzar; 16-18 °C'nin altında falciparum'da hiç tamamlanmaz). Doğada bir dişi anofelin ömrü genellikle birkaç haftayı geçmez; sporogoni 10 gün sürüyorsa bulaştırıcı olabilenler yalnızca bu süreyi atlatan yaşlı dişilerdir. İşte bu yüzden vektör kontrolünün asıl etkisi sivrisinek sayısını azaltmaktan çok *ömrünü kısaltmaktır*: böcek ilaçlı cibinlik ve duvar ilaçlaması, sivrisineğin günlük yaşama olasılığını biraz azaltsa bile, parazitin tamamlaması gereken ~10 günü atlatan yaşlı dişi sayısını katlanarak düşürür. Sıcaklık ve yağış da bulaşı mevsimselleştirir: ılıman iklimlerde sıtma yaz ve sonbaharda, tropikte yağmur mevsimini izleyerek görülür.
+
+Bulaş sürekli (endemik, "stabil") olan bölgelerde halk her yıl yeniden enfekte olduğu için bağışıklık gelişir, olgular çoğunlukla çocuktadır ve salgın görülmez. Bulaşın az olduğu, kararsız ("unstable") bölgelerde ise toplum bağışıklık kazanamaz; yağış ya da göçle bulaş artınca her yaşta hasta çıkar ve salgın olur.
+
+## 10.3 Plasmodium'un iki konaklı yaşam döngüsü
 @GORSEL malarya_dongu.png | 0.68 | Sıtma döngüsü: insanda eşeysiz (karaciğer + eritrosit şizogonisi), sivrisinekte eşeyli (sporogoni) evre.
-Sıtmayı anlamanın tek yolu döngüyü **adım adım** izlemektir. İki konak vardır: insan (eşeysiz çoğalmanın, şizogoninin yeri) ve dişi *Anopheles* sivrisineği (eşeyli çoğalmanın, sporogoninin yeri).
+Parazitin yaşamı iki konakta geçer ve her konakta ayrı bir iş görür: ==insanda eşeysiz çoğalma (şizogoni)==, ==sivrisinekte eşeyli çoğalma (sporogoni)==. Döngüyü bir yönde izlemek, hem klinik tabloyu hem de hangi ilacın hangi evreyi vurduğunu açıklar.
 
-**İnsanda (eşeysiz evre):**
-1. Sivrisinek kan emerken tükürüğüyle ==**sporozoitleri**== insana verir. Yani ==insana giren, sivrisinekte bulduğumuz form sporozoittir.==
-2. Sporozoitler kana karışıp ==karaciğere== gider; hepatositlerde çoğalır (ekzoeritrositik/hepatik şizogoni) ve ==**merozoitlere**== dönüşür.
-3. ==*P. vivax* ve *P. ovale*'de bazı parazitler karaciğerde **hipnozoit** olarak uykuya yatar==; aylar-yıllar sonra uyanıp **nüks (relaps)** yapar. *P. falciparum* ve *P. malariae*'de hipnozoit **yoktur**.
-4. Merozoitler kana çıkıp ==eritrositleri== enfekte eder (eritrositik şizogoni): ==trofozoit (taşlı yüzük) → şizont → yeni merozoitler==. Eritrosit patlar, merozoitler yeni eritrositlere girer. ==Eritrositlerin eş zamanlı patlaması ateş nöbetini== yaratır.
-5. Bazı parazitler eşeysiz çoğalmak yerine ==**gametosit**== (erkek/dişi) hâline gelir — bu, sivrisineğe geçecek olan "tohum"dur.
+**İnsanda: karaciğer evresi (ekzoeritrositik / pre-eritrositik döngü).**
+1. Sivrisinek kan emerken tükürüğüyle ==**sporozoitleri**== insana enjekte eder. ==İnsana giren form sporozoittir.== Kandaki ömürleri kısadır: birkaç on dakika içinde karaciğere ulaşırlar. Bu yüzden sporozoit evresini ısırıktan sonra bir ilaçla yakalamak olanaksızdır; sporozoite yönelen aşıların da ısırık anında kanda hazır yüksek antikor düzeyi bulması gerekir (10.9).
+2. Sporozoitler ==karaciğer hücrelerine (hepatosit)== girer. Burada çoğalır (hepatik şizogoni); tek bir sporozoitten binlerce (falciparum'da ~30.000'e kadar) ==**merozoit**== oluşur. Bu evre belirti vermez: enfekte hepatosit sayısı çok azdır ve parazit hücrenin içinde bağışıklık sisteminden büyük ölçüde saklanır. Süre türe göre yaklaşık 6-15 gündür.
+3. ==*P. vivax* ve *P. ovale*'de bazı sporozoitler hemen bölünmez, hepatositin içinde **hipnozoit** olarak uykuya yatar.== Aylar hatta yıllar sonra uyanıp bölünürler ve kana merozoit salarak hastalığı yeniden başlatırlar: buna **nüks (relaps)** denir. ==*P. falciparum* ve *P. malariae*'de hipnozoit yoktur== ve karaciğer evresi tek seferliktir; karaciğer temizlendikten sonra kandaki parazit tedaviyle yok edilirse hastalık geri dönmez (yetersiz tedavide kandaki az sayıda parazit yeniden çoğalırsa buna rekrudesans denir, nüks değildir).
+4. Hepatositler yırtılınca merozoitler kana geçer; karaciğer evresi biter ve eritrosit evresi başlar.
 
-**Sivrisinekte (eşeyli evre, sporogoni):**
-6. Sivrisinek enfekte insanı ısırınca ==**gametositleri** alır==; mide ortamında gametlere dönüşürler. ==Gametositler, anofelin midesinde sindirilmeden mide duvarına geçerek döngüyü sürdüren formdur.==
-7. Döllenmeyle ==zigot → hareketli ookinet → mide duvarında ookist== oluşur; ookist içinde ==**sporozoitler**== olgunlaşır ve tükürük bezine göçer. Döngü başa döner.
+**İnsanda: eritrosit evresi (eritrositik şizogoni).** ==Belirtilerin başladığı evre budur.==
+5. Merozoit eritrosite girer. Her tür eritrosite girmek için kendi reseptörünü kullanır: vivax eritrosit yüzeyindeki ==Duffy antijenine== bağlanır ve ==genç eritrositleri (retikülositleri) tercih eder==; retikülositler eritrositlerin küçük bir kısmı olduğu için vivax düşük parazitemi yapar. Knowlesi de Duffy antijenini kullanır ama her yaştaki eritrositi enfekte edebilir. Falciparum her yaştaki eritrositi enfekte edebilir (glikoforin gibi birkaç reseptör kullanır), bu yüzden parazitemisi çok yüksek olabilir. Malariae yaşlı eritrositleri sever ve en düşük parazitemiyi yapar.
+6. Eritrositin içinde parazit ==**halka (ring)** → **trofozoit** → **şizont**== evrelerinden geçer. Hemoglobin parazitin besinidir: parazit onu sindirir, açığa çıkan hemin zehirlidir ve parazit bunu zararsız ==hemozoin==e (sıtma pigmenti) çevirir. Klorokin ve benzerleri tam bu basamağı bozar (10.7).
+7. Şizont olgunlaşınca eritrosit yırtılır ve içinden 8-32 kadar yeni merozoit çıkar; bunlar yeni eritrositlere girer ve döngü tekrar eder. ==Parazitler bir süre sonra birbiriyle senkronize olur; eritrositlerin eş zamanlı patlaması ateş nöbetini== doğurur. Döngü süresi türe bağlıdır: vivax, ovale ve falciparum için 48 saat, malariae için 72 saat, knowlesi için 24 saat.
+8. Bazı merozoitler eşeysiz çoğalmak yerine ==**gametosit**==e (erkek ya da dişi) dönüşmeye programlanır. Gametositler hastalık yapmaz; yalnızca sivrisineğe geçmeyi bekleyen "tohum"dur. Falciparum gametositlerinin olgunlaşması 1-2 hafta sürer; bu yüzden kanda ilk ateşten bir süre sonra belirirler ve etkili tedaviden sonra bile haftalarca kalabilirler. Olgun falciparum gametositi ==muz (hilal) şeklindedir==.
 
-Bu yüzden ==sivrisinekte (Anopheles'te) bulabileceğimiz formlar sporogoni ürünleridir: zigot, ookinet, ookist, sporozoit== — ama ==**şizont** (insan eritrosit evresi) ve **bradizoit** (Toxoplasma formu) anofelde **bulunmaz**.==
+**Sivrisinekte: sporogoni.** Bu evre yalnızca sivrisinekte gerçekleşir.
+9. Sivrisinek hasta kanını emerken **gametositleri** alır. ==Parazitin sivrisinekte döngüye başladığı form gametosittir.== Eritrosit, merozoit, trofozoit ve şizont gibi diğer formlar sivrisinekte sindirilir ve ölür.
+10. Sivrisineğin midesinde ortam değişir (sıcaklık düşer, pH yükselir); erkek gametosit kamçılı erkek gametlere (ekzflajelasyon), dişi gametosit dişi gamete dönüşür. Döllenme sonucu ==**zigot**== oluşur.
+11. Zigot hareketli ==**ookinet**==e dönüşür. ==Gametosit formlar anofelin midesinde sindirime uğramadan döngüyü sürdüren formdur==: gametosit gamete, gamet zigota, zigot ise mide duvarını aşıp arka duvara geçen ookinete dönüşür.
+12. Midenin dışına doğru sıkışan ookinet ==**ookist**==e dönüşür; ookist birkaç günde büyür ve içinde binlerce ==**sporozoit**== oluşur. Süre sıcaklığa bağlı olarak 9-14 gündür.
+13. Ookist patlar, sporozoitler hemolenfe karışıp tükürük bezlerine göç eder. Sivrisinek bir sonraki ısırıkta tükürüğüyle sporozoit verir; döngü kapanır.
 
-@BIL Ateş neden "saatli" gelir? | Sıtma ateşinin tersiyana (48 saat) ya da kuartana (72 saat) ritmi, eritrositik şizogoninin süresiyle eşzamanlıdır: ==parazitler aynı anda olgunlaşıp eritrositleri aynı anda patlatınca==, açığa çıkan içerik ve sitokinler senkron bir ateş nöbeti başlatır. Ritim, parazitin "iç saatini" ele verir.
+Bu nedenle ==*Anopheles*'te bulabileceğimiz Plasmodium formları sporogoninin ürünleridir: zigot, ookinet, ookist ve sporozoit.== Sahada yakalanan bir anofelin tükürük bezinde ya da midesinde sporozoit aranır; ==şizont, merozoit, trofozoit ve hipnozoit insan evresine aittir== ve anofelde bulunmaz. *Toxoplasma*'nın dokuda yavaş çoğalan formu olan **bradizoit** de (Bölüm 11) sıtma döngüsünde yoktur, dolayısıyla anofelde bulunamaz.
 
-## 10.2 Tür ayrımı, direnç ve tanı
-Dört klasik tür arasında ==*P. falciparum* en tehlikelisidir.== Ayırt edici özellikleri:
-- ==Yüksek parazitemi (%1-2); ince yaymada sadece **taşlı yüzük (ring)** ve **muz şekilli gametosit** görülür== (diğer formlar derin damarlarda sekestre olur).
-- ==Çift kromatinli (“Walkman kulaklığı”) ring, bir eritrositte birden fazla parazit, **Maurer cisimcikleri**==.
-- ==**Serebral sıtma** ve **karasu humması (blackwater fever)** en sık *P. falciparum*== ile olur (masif hemoliz, hemoglobinüri).
-- ==**Band şeklinde trofozoit** *P. falciparum*'un değil, *P. malariae*'nin== özelliğidir (Ziemann noktalanması da P. malariae'ye aittir).
+@BIL Ateş neden saatli gelir? | Eritrositik şizogoni her türde sabit bir sürede biter (48 ya da 72 saat). İlk günlerde farklı kuşak parazitler birbirinden bağımsızdır, bu yüzden ateş düzensiz seyredebilir. Birkaç döngü sonra parazitler senkronize olur, hepsi aynı saatte eritrositi patlatır ve açığa çıkan parazit ürünleri ile hemozoin sitokin salımını tetikleyerek tipik periyodik nöbeti yaratır. Ateşin aralığı bu nedenle parazitin "iç saatini" ele verir: ==48 saatte bir (tersiyana) vivax ve ovale; 72 saatte bir (kuartana) malariae==; falciparum'da ise sunumun da belirttiği gibi 48 saatlik olsa bile ==düzensiz== olabilir.
 
-Sıtmaya **genetik direnç** eritrositi parazite elverişsiz kılan özelliklerden gelir: ==orak hücreli anemi, HbF (fetal hemoglobin), G6PD eksikliği (favizm), Duffy antijeni eksikliği== parazite **direnç** sağlar; buna karşılık ==**retikülositler** (genç eritrositler) dirençli **değildir**== — *P. vivax* tam da retikülositleri tercih eder. "G6PD eksikliği/favizmde sıtma mortalitesi düşüktür" ifadesi bu direnç mantığına dayanır.
+## 10.4 Patogenez ve bağışıklık: hasta neden hastalanır?
+Sıtmanın bulgularının hepsi aynı olaydan, eritrosit içinde çoğalan ve eritrositi yırtan parazitten türer. Dört mekanizmayı ayırmak yeterlidir.
 
-Tanı ==kan yaymasıyla== konur: ==ince yayma ve kalın damla, **Giemsa / May-Grünwald / Wright / hematoksilen**== ile boyanır. ==**Gram boyama** ve **laktofenol pamuk mavisi** (mantar boyası) sıtma yaymasında **kullanılmaz**.== Plasmodium, ince kan yaymasıyla en iyi tanınan protozoondur.
+**1. Ateş.** Eritrositler patlayınca parazit artıkları ve hemozoin kana karışır. Makrofajlar ve monositler bunları yabancı madde olarak algılar ve ==TNF-α ile IL-1== (sunumda IL-2 de sayılır) gibi pirojen sitokinleri salar; bu sitokinler hipotalamusta ısı ayar noktasını yükseltir (Bölüm 1). Ateşin tersiyana-kuartana ritmi, eritrositlerin eş zamanlı patlamasından gelir.
 
-@DIKKAT Sık karışan iki tür özelliği | ==*P. falciparum*:== yüksek parazitemi, çift kromatinli ring, muz gametosit, Maurer cisimciği, serebral sıtma/karasu humması. ==*P. malariae*:== band trofozoit, Ziemann noktalanması, kuartan (72 saat) ateş, düşük parazitemi. Hipnozoit (nüks) ise yalnız ==*P. vivax* ve *P. ovale*=='de vardır.
+**2. Kansızlık.** Anemi birkaç mekanizmanın toplamıdır: parazitin patlattığı eritrositler, dalağın hasta olmayan eritrositleri de erken temizlemesi, sitokinlerin kemik iliğini baskılaması ve falciparum'da (her yaştaki eritrositi enfekte ettiği için) çok daha belirgin olan hemoliz. Dalak, parazitli ve bozulmuş eritrositleri süzerken büyür; bu yüzden **splenomegali** sıtmanın kalıcı bulgusudur.
 
-## 10.3 Babesia: sıtmanın kene kaynaklı taklitçisi
-*Babesia microti* eritrosit içine yerleşen bir protozoondur ve sıtmayı taklit eder, ama farkları kritiktir:
-- ==**Kene (*Ixodes*) ile bulaşan zoonotik protozoondur**== (sıtma sivrisinekle bulaşır).
-- ==**Karaciğer evresi YOKTUR**== (Plasmodium'un hepatik evresinin aksine); doğrudan eritrositi enfekte eder.
-- Eritrosit içinde ==**tetrad ("Malta haçı")** yapısı==; ayrıca rozet/yüzük benzeri formlar ve bazofilik noktalanma.
-- Ağır/semptomatik hastalık ==**asplenik, talasemi majör ve immünsüpresif**== hastalarda görülür (dalak parazitli eritrositleri temizleyemez).
+**3. Sekestrasyon (yalnızca falciparum).** Parazitli eritrositler olgunlaştıkça yüzeylerinde **PfEMP1** adlı yapışkan bir protein sergiler ve damar duvarına (beyin, böbrek, akciğer, plasenta, karaciğer) yapışır. Neden yapışırlar? Dolaşımda kalan olgun parazitli eritrositleri dalak yakalayıp yok eder; damar duvarına tutunan ise dalağın süzgecinden kaçar. Parazit için akıllıca bir kaçış olan bu strateji, konak için bedeldir: yapışan eritrositler kılcal damarları tıkar, doku oksijenlenemez ve organlar hasar görür. Yapışmanın bir sonucu da şudur: ==olgun trofozoit ve şizontlar periferik kanda görülmez, yaymada yalnızca halka formları ve gametositler bulunur== (10.6). PfEMP1 çok sayıda gen tarafından kodlanır ve parazit sürekli farklı bir varyantını sergiler (antijenik varyasyon); bağışıklık sisteminin tam koruma kazanması bu nedenle yıllar alır.
 
-Tanı ==periferik yaymanın May-Grünwald-Giemsa ile boyanıp **tetrad** yapının aranmasıyla== konur. Klinik: kırsalda/hayvancılıkta kene teması sonrası ateş, miyalji, terleme ve hemolitik tablo.
+**4. Sitokin fırtınası ve metabolik etki.** Aşırı TNF ve diğer sitokinler endotel işlevini bozar, kan–beyin bariyerini geçirgenleştirir ve ağır sıtmanın şokuna, hipoglisemisine ve laktik asidozuna katkıda bulunur. Parazit glukozu tüketir, karaciğer glukoz üretemez, dokular oksijensiz kalıp laktat biriktirir.
+
+Bu dört mekanizma **ağır sıtmanın** tablolarını açıklar (10.5): sekestrasyon ve sitokinler beyinde **serebral sıtmaya**, böbrekte tübüler hasara, akciğerde ödeme ve plasentada gebelik komplikasyonlarına yol açar.
+
+**Genetik direnç.** Parazit eritrositin içinde yaşadığı için eritrositi bozuk kişiler korunur. ==Orak hücreli anemi (HbS), fetal hemoglobin (HbF), G6PD eksikliği (favizm), talasemi ve Duffy antijeninin olmaması== sıtmaya karşı kısmen ya da tam direnç sağlar. Mantıkları şöyledir: HbS taşıyıcılarında parazitli eritrosit oksijensiz kalınca orak biçimi alır ve hızla dalakta yok edilir, ayrıca yapışma proteinini sergilemesi bozulur; HbF parazitin hemoglobini sindirmesini güçleştirir (yenidoğanın ilk aylardaki korunmasının bir nedeni); G6PD eksikliğinde oksidatif stres parazitli eritrositi öldürür; Duffy antijeni olmayan eritrositlere *P. vivax* giremez; bu nedenle Batı ve Orta Afrika'da vivax çok seyrektir. ==Retikülositler (genç eritrositler) ise dirençli değildir==; tersine *P. vivax* tam olarak retikülositleri seçer. Sıtmanın bu seçici baskısı HbS, talasemi ve G6PD eksikliği gibi genlerin sıtmalı bölgelerde yaygın kalmasının da nedenidir. Orak hücre geni taşıyanlarda (HbAS) ==*P. falciparum* ağır hastalık yapmaz==; çıkmış soru bunu "orak hücreli anemililerde hastalık yapmayan kan-doku yerleşimli parazit: *P. falciparum*" biçiminde sormuştur (orak hücreli *anemi* hastalığında, yani HbSS'de ise sıtma yine de ağır seyredebilir; bkz. Notlar). "==Favizmde (G6PD eksikliği) sıtma mortalitesi düşüktür==" ifadesi de aynı korumaya dayanır; G6PD eksikliğindeki asıl tehlike primakin gibi oksidan ilaçlardır (10.7).
+
+**Bağışıklık.** İnsan sıtmaya karşı yaşamın ilk aylarında anneden geçen antikorlarla (ve HbF ile) korunur; sonra 6 aydan itibaren korunma azalır ve ağır sıtma riski artar. Tekrarlayan enfeksiyonlar bir süre sonra ağır hastalığa karşı koruyucu, ama parazitin tümüyle temizlenmesini sağlamayan bir ==kısmi (edinilmiş) bağışıklık== kazandırır; bu bağışıklık maruziyet kesilince yıllar içinde kaybolur. Bu yüzden sıtmalı bölgede büyümüş ama yıllardır Avrupa'da yaşayan biri, yeniden gittiğinde bağışık sayılmaz. Gebelikte plasenta parazit için yeni bir yapışma yeri (kondroitin sülfat A) sunar ve ilk gebelikte (primigravida) bağışıklık bu yeni antijene karşı bulunmadığı için hastalık ağırdır.
+
+## 10.5 Klinik tablo ve komplikasyonlar
+**İnkübasyon.** Sivrisinek ısırığından ilk ateşe kadar geçen süre türe bağlıdır: falciparum 9-14 gün, vivax 12-17 gün (bazı suşlarda aylar), ovale 16-18 gün, malariae 18-40 gün. ==*P. vivax*'ta inkübasyon süresi, hepatik dönem ile birinci eritrosit şizogonik dönemin toplamıdır==. Gerekçe şudur: inkübasyon, parazitin vücuda girdiği andan ilk belirtiye kadar geçen süredir; karaciğer evresinin kendisi belirti vermez ve ateş ancak karaciğerden çıkan ilk merozoit nesli eritrositlerde çoğalıp onları patlatınca başlar.
+
+**Tipik nöbet.** Hastada üç evre art arda gelir: (1) *soğuk evre*: şiddetli titreme, 15-60 dakika; vücut ısı ayar noktası yükseldiği için hasta üşür; (2) *sıcak evre*: 39-41 °C ateş, baş ağrısı, bulantı, 2-6 saat; (3) *terleme evresi*: ateş düşer, bol terleme ve yorgunluk. Nöbetler arası hasta kendini iyi hissedebilir. Tersiyana (vivax, ovale) ve kuartana (malariae) bu ritmi gösterir; falciparum'da ritim çoğu zaman düzensizdir ve ateş sürekli kalabilir. Ek olarak baş ağrısı, kas ağrısı, halsizlik, karın ağrısı, kilo kaybı, solukluk, hepatosplenomegali ve genellikle trombositopeni görülür; dalak büyüklüğü olgunun süresi ve tekrar sayısıyla artar.
+
+**Türlere göre seyir.** *P. vivax* ve *P. ovale* genellikle hafif-orta şiddetlidir ama hipnozoit nedeniyle aylar sonra nükseder; vivax'ta dalak rüptürü nadir ama bilinen bir komplikasyondur. *P. malariae*'de ateş 72 saatte bir gelir, parazitemi düşüktür; kronik enfeksiyon yıllarca sürebilir, kuartana nefropatisi (çocuklarda immün kompleks glomerülonefriti ve nefrotik sendrom) ve tropikal splenomegali gibi uzun dönem komplikasyonlara yol açabilir. *P. knowlesi* 24 saatlik döngüsü sayesinde parazitemiyi çok hızlı artırır ve ağır seyredebilir. Mikroskopide *P. malariae*'ye benzediği için moleküler yöntemle (PCR) ayırt edilir.
+
+**Ağır (komplike) sıtma** esas olarak *P. falciparum*'un hastalığıdır ve tedavi edilmezse saatler içinde ölümcüldür. DSÖ ölçütleri bir ya da daha fazlasıdır: bilinç bozukluğu (**serebral sıtma**, koma, konvülsiyon), **ağır anemi**, **akut böbrek hasarı**, **akciğer ödemi/ARDS**, **hipoglisemi**, **metabolik asidoz** (çocuklarda derin, asidotik solunum), **şok** (algid sıtma), **spontan kanama/DIC**, belirgin **sarılık** ve çok yüksek **parazitemi**. Sıvı verilirken akciğer ödemi riski nedeniyle dikkatli olunur.
+
+- ==**Serebral sıtma**: en sık sorumlu tür *P. falciparum*'dur.== Sekestre eritrositler beyin kılcallarını tıkar, sitokinler kan–beyin bariyerini bozar; hasta komaya girer ve retinada kanama görülebilir.
+- ==**Karasu humması (blackwater fever)**: etkeni *P. falciparum*'dur.== Masif intravasküler hemoliz sonucu serbest hemoglobin idrara geçer (hemoglobinüri) ve idrar koyu kırmızı-siyah olur; hemoliz böbrek tübüllerini tıkayıp akut böbrek yetmezliği yapar. Klasik olarak tekrarlayan falciparum enfeksiyonu ve düzensiz kinin kullanımı, G6PD eksikliğinde oksidan ilaçlar tetikler.
+- **Hipoglisemi**: parazitin glukoz tüketimi ve karaciğerin yetersiz glukoz üretimine, tedavide kullanılan kininin pankreastan insülin salgısını artırması da eklenir (10.7).
+- **Gebelikte sıtma**: parazit plasentada yapışıp birikir; düşük, ölü doğum, prematürite, düşük doğum ağırlığı, ağır maternal anemi ve konjenital sıtma görülebilir. Gebe için sıtmanın önlenmesi ayrı bir konudur (10.9).
+- **Tropikal splenomegali sendromu**: sürekli sıtmaya maruz kalan bazı kişilerde IgM düzeyi çok yükselir, dev dalak ve anemi gelişir, antimalaryal tedaviyle gerileyebilir; hepatosplenomegali ayırıcı tanısında (Bölüm 3) yer alır.
+
+@KLINIK Bir ateşli hastada sıtma ne zaman düşünülmeli? | Son bir yıl içinde (özellikle ilk 3 ay) sıtmalı bir bölgeye gitmiş ya da orada yaşamış, ateş, titreme, baş ağrısı ya da kas ağrısı olan her hasta ;; Kan nakli, organ nakli ya da ortak enjektör öyküsü olan ateşli hasta ;; Vivax ya da ovale için yıllar sonra nüks mümkündür; öykü "yıllar önce" olsa da düşünülür ;; Seyahatten dönen hastada ateş + trombositopeni + anemi + splenomegali bir arada ise ;; Sıtma acil bir hastalıktır: falciparum şüphesinde tanı ve tedavi gecikmemelidir
+
+## 10.6 Laboratuvar tanısı ve türlerin ayrımı
+**Temel yöntem: boyalı kan yaymasının mikroskopide incelenmesidir.** Plasmodium, ince kan yaymasıyla en iyi tanınan protozoondur. İki preparat birlikte yapılır:
+
+- **Kalın damla**: bir damla kan geniş bir alana yayılıp kurutulur. Eritrositler boyama sırasında lize olduğu için aynı alanda çok daha fazla kan taranır; bu yüzden **tarama ve parazit varlığını göstermede duyarlıdır** ama eritrosit morfolojisi bozulduğundan tür ayırımı zordur.
+- **İnce yayma**: kan tek katlı yayılır, eritrositlerin biçimi korunur; bu yüzden **tür tayini ve parazitemi yüzdesi** için kullanılır.
+
+==Boyama Giemsa, May-Grünwald-Giemsa, Wright ya da Leishman ile (hematoksilen de kullanılabilir) yapılır.== Gram boyama bakterilerde, laktofenol pamuk mavisi ise mantarlarda kullanılan boyadır; ==**Gram boyama ve laktofenol pamuk mavisi ince yayma ve kalın damla preparatlarının boyanmasında kullanılmaz**== çünkü hücre içi protozoonun kromatinini ve sitoplazmasını göstermezler. Bir yayma negatif çıkarsa hastalık dışlanmış sayılmaz: parazit sayısı o anda düşük ya da sekestre olmuş olabilir; ateşli hastada 12-24 saat arayla en az üç yayma yapılana kadar tanı dışlanmaz.
+
+**Hızlı antijen testleri (RDT).** Parmak ucu kanıyla 15-20 dakikada yanıt verir. *P. falciparum*'a özgü HRP2 antijenini ya da tüm türlerde bulunan parazit laktat dehidrogenazını (pLDH) arar. HRP2 tedaviden sonra haftalarca pozitif kalabilir (tedavi yanıtını izlemek için uygun değildir) ve bazı bölgelerde HRP2 geni silinmiş falciparum suşları yanlış negatif verir. **PCR** ise düşük parazitemide, karışık enfeksiyonda ve *P. knowlesi* gibi mikroskopiyle karıştırılan türlerde tür tayini için kullanılır. Rutin kan sayımında anemi, trombositopeni, yüksek LDH, düşük haptoglobin ve artmış indirekt bilirubin hemolizi gösterir; ağır hastada glukoz, laktat, kreatinin ve karaciğer enzimleri ayrıca bakılır.
+
+**Türlerin mikroskopide ayırımı.** Tür tayini eritrositin büyüklüğüne ve biçimine ve parazitin evrelerine dayanır:
+
+|= Plasmodium türlerinin ince yaymada ayırt edici özellikleri
+|% 14 22 22 21 21
+| | *P. falciparum* | *P. vivax* | *P. ovale* | *P. malariae*
+| Eritrosit | Normal boy, ==birden fazla parazit olabilir== | Büyümüş, soluk | ==Oval, kenarı saçaklı== | Normal ya da küçük
+| Halka / trofozoit | ==Çift kromatinli ince halka (Walkman kulaklığı görünümü)== | Kalın halka; ==ameboid (amipvari) trofozoit== | Vivax'a benzer, daha kompakt | ==Band (şerit) biçimli trofozoit==
+| Eritrosit içi noktalar | ==Maurer cisimcikleri== (nadir) | ==Schüffner noktaları== | Schüffner/James noktaları | ==Ziemann noktaları== (nadir)
+| Şizont | Periferik kanda ==görülmez== (sekestre) | 12-24 merozoit | 8-10 merozoit, rozet | 6-12 merozoit, papatya (rozet)
+| Gametosit | ==Muz (hilal) şeklinde== | Yuvarlak | Yuvarlak | Yuvarlak
+| Parazitemi | ==Yüksek (%1-2'den fazla)== | Düşük (<%2) | Düşük | En düşük
+| Yayma bulgusu | ==Yalnızca halka ve gametosit görülür== | Tüm evreler görülür | Tüm evreler görülür | Tüm evreler görülür
+
+Tablonun en çok karıştırılan satırları şunlardır: ==*P. falciparum*'un en iyi tanısal özelliği yüksek parazitemi (%1-2) ve ince yaymada yalnızca halka ve gametosit görülmesidir==; ==band şeklinde trofozoit *P. falciparum*'a değil *P. malariae*'ye aittir==. Schüffner noktaları ==eritrosit== içindedir (lökosit içinde değil). ==Ziemann noktaları *P. malariae*'nin özelliğidir; "Ziemann granülleri – *P. knowlesi*" eşleşmesi yanlıştır.== Matür şizontu 8-10 merozoitten oluşan rozet olan tür falciparum değil ovale ve malariae'dir.
+
+**Ayırıcı tanı.** Sıtma "ateşli seyahat hastasının" ilk akla gelmesi gereken tanısıdır, ama tek ateş nedeni değildir. Seyahatten dönen hastada dang (Bölüm 9), tifo/paratifo, riketsiyozlar (Bölüm 7), leptospiroz ve dönek ateş (Bölüm 8), bruselloz (Bölüm 6), akut viral hepatit, akut HIV ve sepsis de benzer tablo yapar. Kan yaymasında Borrelia'nın spiroketlerini ya da Babesia'nın eritrosit içi tetradlarını görmek ayırıcı tanıyı kendiliğinden yapar (10.10). Serebral sıtma ile menenjit birbirine benzer; bu yüzden komadaki ateşli seyahat hastasında kan yaymasıyla birlikte lomber ponksiyon ve kan kültürü de düşünülür. Hepatosplenomegali ile giden tabloda sıtma, kala-azar ve bruselloz birbirinden ayrılmalıdır (Bölüm 3).
+
+## 10.7 Antimalaryal ilaçlar: döngünün hangi noktasını vururlar?
+Antimalaryalleri ezberlemek yerine iki soru sormak yeterlidir: **(1)** Bu ilaç parazitin *hangi evresini* öldürür (karaciğer, eritrosit, gametosit, sivrisinekteki evre)? **(2)** Parazitin *hangi işleyişini* bozar (hemin zehirsizleştirmesi, folat sentezi, mitokondri, apikoplast, serbest radikal)? Birinci soru ilacın klinikteki işini (tedavi mi, nüks önleme mi, koruma mı), ikincisi yan etkisini ve direnç mekanizmasını verir.
+
+**Evre açısından dört iş vardır:**
+
+|= Döngüdeki hedef evreye göre antimalaryal ilaçlar
+|% 25 33 42
+| Hedef | İlaçlar | Ne işe yarar?
+| **Kan şizontosidi** (eritrosit içi parazit) | ==Klorokin==, amodiakin, kinin, meflokin, halofantrin, lumefantrin, ==artemisininler==, antifolatlar | Ateşi ve klinik hastalığı durdurur; sıtma tedavisinin omurgasıdır. Doku formlarına etkisizdir.
+| **Primer doku şizontosidi** (karaciğerde yeni girmiş parazit) | Primakin, proguanil, atovakuon | Parazit daha eritrosite geçmeden öldürülür: profilaksinin mantığı.
+| **Sekonder doku şizontosidi** (hipnozoit) | ==**Primakin**== (tafenokin) | *P. vivax* ve *P. ovale*'nin uyuyan karaciğer formunu öldürür: radikal kür, nüksü önler.
+| **Gametositosit** (kandaki eşeyli form) | ==**Primakin**== (tüm türlerde güçlü), artemisininler | Sivrisineğe geçecek parazit kalmaz: bulaşı keser.
+| **Sporontosit** (sivrisinekteki gelişim) | Primetamin, proguanil | Hasta kanıyla alınan ilaç sivrisinekte sporogoniyi bozar.
+
+**Mekanizma açısından altı grup vardır:**
+
+**1) Hemin zehirsizleştirmesini bozanlar: klorokin ailesi ve arilaminoalkoller.** Parazit eritrositin içinde hemoglobini besin vakuolünde sindirir. Hemoglobinin hem kısmı serbest kalınca zehirli ==**ferriprotoporfirin IX (FPIX / hemin)**== olur; parazit onu zararsız hemozoin kristallerine çevirir (hem polimerizasyonu). ==**Klorokin, hidroksiklorokin ve amodiakin** hem polimeraz enzimini inhibe eder, FPIX yıkımını engeller== ve FPIX ile kompleks de yapar; zehirli madde parazitin içinde birikir, parazit kendi atığında boğulur (zar ve DNA hasarı). Neden parazitin içinde birikirler? Klorokin zayıf bir bazdır; besin vakuolü asidik olduğu için ilaç oraya girince protonlanır ve geri çıkamayıp yoğunlaşır. ==Bu ilaçlar kan şizontosididir; *P. vivax* ve *P. ovale*'nin karaciğerdeki hipnozoitini öldürmez.== Kinin, kinidin, meflokin, halofantrin ve lumefantrin de (arilaminoalkoller) benzer biçimde hemin detoksifikasyonunu bozar. Direnç, falciparum'un PfCRT taşıyıcısındaki mutasyonlarla ilacı vakuolden dışarı atmasından kaynaklanır.
+
+**2) Serbest radikal üretenler: artemisininler.** Artemisinin (Artemisia annua, Çin pelinden) bir endoperoksit köprüsü taşır; bu köprü parazitin hemoglobin sindiriminden gelen demir/hem ile açılınca ==**reaktif oksijen türleri (ROS)** oluşur ve parazit proteinlerini denatüre eder==. **Artesunat, artemeter ve dihidroartemisinin** bu gruptadır. Özellikleri: ==hızlı etkili kan şizontosidi==, genç halka formlarını da öldürür (böylece parazit sekestre olmadan yakalanır); ==hepatik (karaciğer) safhaya etkisizdir==; antipiretik etkileri vardır; yarı ömürleri çok kısadır (bir-iki saat). Kısa yarı ömür, tek başına kullanımda parazitin tam temizlenmeden kalmasına ve direnç gelişmesine yol açar; bu yüzden ==tek başına değil, uzun etkili bir ortak ilaçla kombine (ACT)== verilir. Formülasyonlar farklıdır: ==artesunat oral, IV, IM ve rektal; artemeter oral, IM ve rektal; dihidroartemisinin yalnızca oral== kullanılır. Artemeter + lumefantrin = **Coartem** (Riamet), artesunat + amodiakin, artesunat + meflokin, dihidroartemisinin + piperakin başlıca ACT'lerdir.
+
+**3) Folat yolunu bozanlar: antifolatlar.** Parazit DNA yapımı için folata ihtiyaç duyar ve folatı kendi sentezler. ==**Proguanil ve primetamin dihidrofolat redüktazı (DHFR)** inhibe eder (proguanil ayrıca timidilat sentezini bozar)==; ==**sulfadoksin ve dapson dihidropteroat sentazı (DHPS)** inhibe eder== — iki enzim aynı yolun ardışık basamaklarıdır, bu yüzden birlikte sinerjik etki eder: **Fansidar = sulfadoksin + primetamin**. Direnç yaygın olduğu için antifolatlar tek başına kullanılmaz; proguanil ise bir önilaçtır, karaciğerde CYP2C19 ile aktif sikloguanile dönüşür, sivrisinekte sporogoniyi bozar ve karaciğer şizontlarına etkilidir. Sulfadoksin bir artemisinin değildir ve artemisinin grubunda sayılmaz.
+
+**4) Mitokondriyi bozan: atovakuon.** ==Atovakuon parazitin mitokondriyal elektron taşıma zincirini bozar==; hem doku hem eritrosit formlarına etkilidir. ==Proguanil ile kombine== (**Malarone**) hem tedavi hem profilakside kullanılır; yalnız oral'dir. Yan etkiler bulantı, ishal, uykusuzluk ve karaciğer enzim artışıdır. Atovakuon ayrıca toksoplazmoz, Pneumocystis (Bölüm 13) ve babesiyozda (10.10) da etkilidir.
+
+**5) Karaciğer formlarını ve gametositi vuran: primakin.** Primakin bir 8-aminokinolindir. Sunuma göre ROS oluşturup elektron taşınmasını bozar ve ==tek gerçek doku şizontosidi ve güçlü gametositosit== ilaçtır. Eritrosit içi forma etkisiz olduğu için ==klorokin, meflokin ya da kininle kombine== verilir (önce kanı temizleyen ilaç, sonra karaciğer). ==G6PD eksikliğinde şiddetli hemoliz== yapar: G6PD, eritrositi oksidan strese karşı koruyan enzimdir ve ilaç oksidan metabolit ürettiği için G6PD'si olmayan eritrosit patlar. Bu yüzden ilaçtan önce G6PD düzeyi ölçülür. ==Gebede kontrendikedir== (fetüsün G6PD durumu bilinmez, ilaç plasentayı geçer); emzirenlerde de bebeğin G6PD'si bilinmeden verilmez. Diğer yan etkiler bulantı, epigastrik ağrı ve kramplardır. Yeni bir 8-aminokinolin olan **tafenokin** aynı amaçla (hipnozoit eradikasyonu) tek doz kullanılır; kullanmadan önce kantitatif G6PD testi gerekir.
+
+**6) Apikoplast ve protein sentezini bozan antibiyotikler: doksisiklin, tetrasiklin, klindamisin.** Parazitin apikoplastı (bakteriyel kökenli bir organel) kendi protein sentez makinesine sahiptir ve bu antibiyotikler onu durdurur. ==Hemin birikimi yapmazlar== (klindamisinin FPIX birikimine yol açtığını söylemek yanlıştır). Etkileri yavaştır (parazit bir sonraki döngüde ölür) ve doku evrelerine etkisizdir; bu yüzden tek başına kullanılmaz. Kininle birlikte verilince kininin kullanım süresini 7 günden 3 güne indirmeye ve toksisitesini azaltmaya yarar; ağır sıtmada IV kinin, kinidin ya da artesunatla başlanan tedaviyi tamamlayıcı olarak verilir. Doksisiklin ayrıca meflokine bile direncin yaygın olduğu Güneydoğu Asya bölgelerinde profilaksi için standart ilaçtır; gebede ve 8 yaş altı çocukta (diş ve kemik) kullanılmaz. Çocuk ve gebede alternatif klindamisindir.
+
+|= Antimalaryal ilaçlar: mekanizma, hedef ve öne çıkan özellik
+|% 17 28 20 35
+| İlaç | Mekanizma | Hedef evre | Öne çıkan özellik / yan etki
+| Klorokin, hidroksiklorokin, amodiakin | Hem polimeraz inhibisyonu, FPIX birikimi | Kan şizontosidi | Hipnozoite etkisiz; ==gebelikte güvenli==; hidroksiklorokin ayrıca ==romatoid artrit ve lupus== tedavisinde; yan etki: retinopati, QT, bulantı; psoriazis ve porfiri alevlendirir
+| Artesunat, artemeter, dihidroartemisinin | ROS, protein denatürasyonu | Hızlı kan şizontosidi (+ genç gametosit) | Hepatik safhaya etkisiz; ACT'nin parçası; ağır sıtmada IV artesunat; profilakside kullanılmaz
+| Kinin, kinidin | Hemin detoksifikasyonunu bozar (+ nükleik asit/protein sentezi) | Kan şizontosidi | ==Çinkonizm== ve ==hipoglisemi==; profilakside kullanılmaz; IV ağır sıtmada
+| Meflokin | Hemin detoksifikasyonunu bozar | Kan şizontosidi (tüm türler) | Yalnız oral, yarı ömür ~20 gün; ==profilakside==; yan etki nöropsikiyatrik, aritmi
+| Halofantrin, lumefantrin | Hemin detoksifikasyonunu bozar | Kan şizontosidi | Halofantrin: QT uzaması, parenteral formu yok; lumefantrin: Coartem'in ortağı, yağlı yemekle emilir
+| Primakin | ROS, mitokondri | Hipnozoit, gametosit | G6PD eksikliğinde hemoliz; ==gebede kontrendike==
+| Proguanil, primetamin | DHFR (proguanil + timidilat sentaz) | Kan şizontosidi, sporontosit | Atovakuon-proguanil = Malarone
+| Sulfadoksin, dapson | DHPS | Kan şizontosidi | Fansidar = sulfadoksin + primetamin; Stevens-Johnson riski
+| Atovakuon | Mitokondriyal elektron taşıma | Doku + eritrosit | Proguanil ile Malarone; oral
+| Doksisiklin, klindamisin | Apikoplast protein sentezi | Kan şizontosidi (yavaş) | Tek başına kullanılmaz; FPIX birikimi yapmaz; doksisiklin gebede kontrendike
+
+**Kininin iki imzası.** ==Kinin pankreas β hücresini uyararak insülin salgısını artırır; sonuç hipoglisemidir== (özellikle ağır falciparum ve gebelikte; parazit zaten glukoz tüketir ve karaciğer glukoz üretemez, üzerine kinin insülin salgılatır). İkinci imza ==çinkonizm==dir: kulak çınlaması, baş ağrısı, bulantı, görme bulanıklığı, flushing; hızlı IV verildiğinde hipotansiyon ve QT uzaması eklenir. Kininin gebelikte göreceli güvenli olduğu, ama gebede hipoglisemi riskinin daha yüksek olduğu bilinmelidir. Kinidin kininin D-stereoizomeridir.
+
+@DIKKAT Klorokin, primakin ve artemisinin: en çok karışan üçlü | ==**Klorokin**==: hemin birikimi, kan şizontosidi, gebede güvenli, hipnozoite etkisiz. ==**Primakin**==: karaciğer hipnozoiti + gametosit, G6PD eksikliğinde ve gebede kontrendike. ==**Artemisinin**==: ROS, hızlı kan şizontosidi, hepatik safhaya etkisiz, tek başına değil kombine, ağır sıtmada IV artesunat, profilakside kullanılmaz.
+
+## 10.8 Tedavi: hangi hastaya hangi ilaç?
+İlaç seçimi dört şeye bağlıdır: **tür**, **ağırlık** (komplike mi, değil mi), **klorokin direnci** ve **hasta özelliği** (gebelik, G6PD, çocuk). Her satırın mantığı 10.7'deki mekanizmalardan çıkar.
+
+|= Sıtma tedavisinde ilaç seçimi
+|% 31 69
+| Klinik durum | Tedavi ve gerekçe
+| **Ağır / komplike *P. falciparum*** | ==**IV artesunat**== (1. seçim); sağlanamıyorsa ==**kinin** ya da kinidin== (alternatif; kinin doksisiklin ya da klindamisinle). Ağır sıtmada parazit yükünü en hızlı düşüren, sekestrasyondan önce genç halkaları da öldüren ilaç artesunattır; hasta ağızdan alabilince oral bir ACT ile tamamlanır.
+| **Komplike olmayan *P. falciparum*** (klorokin dirençli) | ==**Artemeter-lumefantrin (Coartem)**== 1. basamaktır; atovakuon-proguanil (Malarone) alternatiftir. Klorokin direnci yaygın olduğundan falciparum'da klorokin ilk seçenek değildir.
+| ***P. vivax / P. ovale*** | Önce kanı temizleyen ilaç (klorokin; klorokine dirençli vivax'ta ACT); ardından karaciğerdeki hipnozoitleri öldürmek için ==**primakin**== (radikal kür). Primakinden önce G6PD kontrolü yapılır.
+| ***P. malariae*** | Klorokin; hipnozoit olmadığı için radikal tedavi gerekmez.
+| ***P. knowlesi*** | Hafifse klorokin ya da ACT; ağırsa falciparum gibi IV artesunat.
+| **Gametosit** (bulaşı kesmek) | ==**Primakin + artemisinin**==
+| **Gebelik** | ==Klorokin güvenlidir==; ==primakin kontrendikedir==; doksisiklin/tetrasiklin kullanılmaz; ağır sıtmada artesunat; hipoglisemi izlenir.
+| **Tüm türlere etkili arilaminoalkol** | ==Meflokin== (ağır sıtmada uygun değil)
+
+**Ağır sıtmada neden Coartem öncelikli değildir?** Coartem oral bir ACT'dir: yutamayan ya da bilinci kapalı hastada verilemez ve emilimi yağlı yemeğe bağlıdır; ilk saatlerde parazit yükünü en hızlı düşürmek gereken ağır hastada parenteral artesunat gerekir. ==Bu nedenle komplike ve ağır *P. falciparum*'da öncelikle seçilecek tedavi Coartem değildir== (artesunat, artemeter, kinin ve kinidin seçilir). Sunumda "IV artesunat yoksa şiddetli hastalık için tercih edilen oral ilaç artemeter-lumefantrindir" denir; bu cümle, ağızdan alabilen hastada oral seçeneği tarif eder. IV artesunat sağlandığında oral ilaç kesilir.
+
+**Tek başına kullanılabilen ilaçlar.** ==Ağır ve komplike falciparum'da tek başına kullanılabilen ilaç **kinidin**dir==; kinin ve kinidinle birlikte doksisiklin ya da klindamisin vermenin amacı kullanım süresini ve toksisiteyi azaltmaktır, etkinlik için şart değildir.
+
+**Nüks sorusu.** Tekrarlayan ateş atakları geçiren, her seferinde klorokinle ateşi düşen ve yayması pozitif çıkan hastada eksik halka karaciğerdir: klorokin kanı temizler ama hipnozoit kalır, aylar sonra yeniden kana merozoit salınır. ==Klorokine ek olarak primakin== verilir. Bir vivax hastasında "karaciğerdeki latent formların eradikasyonu" için ilaç soruluyorsa cevap ==primakindir==.
+
+**Falciparum'da hangi ilaçlar kullanılmaz?** Atovakuon-proguanil, meflokin, kinin ve artemeter-lumefantrin falciparum tedavisinde kullanılır; ==eritromisin== kullanılmaz; apikoplast üzerinden yardımcı etki gösteren doksisiklin (ya da tetrasiklin) ve klindamisin kinine eklenir, eritromisin bu amaçla da kullanılmaz.
+
+**Destek tedavisi.** Hipoglisemi (özellikle kinin kullanılıyorsa) kan şekeri sık ölçülerek ve dekstrozla düzeltilir; ağır aneminin transfüzyonu, konvülsiyon tedavisi, antipiretik, böbrek yetmezliğinde diyaliz ve dikkatli sıvı yönetimi (aşırı sıvı akciğer ödemine neden olur) uygulanır. Serebral sıtmada kortikosteroidin yararı yoktur.
+
+@KLINIK Seyahat dönüşü ateşte sıtma tedavisi akış şeması | Yayma pozitif: tür ve parazitemi belirle, ağırlık ölçütlerine bak ;; Ağır ölçüt varsa: hemen IV artesunat başla, glukoz izle, yoğun bakım ;; Falciparum, hafif: Coartem (yağlı yemekle) ya da Malarone ;; Vivax/ovale: klorokin, ardından G6PD ölçümü ve primakin ;; Üç gün sonra yayma ve klinik yanıtı izle; yanıt yoksa direnç ve uyum sorgulanır ;; Gebede primakin ve doksisiklin yok; klorokin güvenli
+
+## 10.9 Korunma: kemoprofilaksi, vektör kontrolü ve aşı
+**Bireysel koruma dört adımdır (ABCD):** (A) riski bil, yani gidilecek bölgenin sıtma durumunu ve klorokin direncini öğren; (B) ısırığı önle; (C) uygun kemoprofilaksi al; (D) dönüşte ateş olursa hemen tanı ara. Isırığı önlemek için alacakaranlıktan şafağa dışarıda kalmamak, uzun kollu giysi, DEET gibi sivrisinek kovucu, permetrinle işlenmiş cibinlik ve klimalı oda önerilir.
+
+**Kemoprofilaksi** bölgeye göre seçilir ve ilaç yanlış zamanda bırakılırsa koruma bozulur. Başlama ve bitirme zamanı mekanizmadan çıkar: karaciğerde yeni giren parazitleri öldüren ilaçlar (atovakuon-proguanil, primakin) bölgeden ayrıldıktan kısa süre sonra kesilebilir; yalnızca kan şizontosidi olanlar (klorokin, meflokin, doksisiklin) ise dönüşte karaciğerden çıkacak son merozoitleri yakalamak için 4 hafta sürdürülür.
+
+|= Sıtma kemoprofilaksisi
+|% 20 20 30 30
+| İlaç | Ne zaman? | Nerede kullanılır? | Dikkat
+| ==**Klorokin**== (veya hidroksiklorokin) | Haftada bir; 1-2 hafta önce başlanır, dönüşten 4 hafta sonra bitirilir | Yalnızca klorokine duyarlı bölgeler | Gebelikte güvenli
+| ==**Meflokin**== | Haftada bir; 2-3 hafta önce başlanır, dönüşten 4 hafta sonra bitirilir | ==Klorokin dirençli bölgeler== | Epilepsi, psikiyatrik hastalık, iletim bozukluğunda kontrendike
+| **Atovakuon-proguanil** (Malarone) | Günde bir; gitmeden 1-2 gün önce başlanır, dönüşten 7 gün sonra bitirilir | Klorokin dirençli bölgeler | Kısa seyahat için uygun; gebelik için yeterli veri yok
+| **Doksisiklin** | Günde bir; 1-2 gün önce başlanır, dönüşten 4 hafta sonra bitirilir | Meflokin direncinin yaygın olduğu bölgeler (Güneydoğu Asya) | Gebe ve 8 yaş altı çocukta kullanılmaz; fotosensitivite
+| **Primakin** | Günde bir; G6PD normal ise | Özellikle vivax ağırlıklı bölgeler | Gebede ve G6PD eksikliğinde kontrendike
+
+- ==**Artesunat (artemisininler) kemoprofilakside kullanılmaz.**== Yarı ömürleri çok kısadır (saatler); koruyucu kan düzeyini sürdürmeleri için sürekli ve sık doz gerekir, ayrıca direnç riskini artırır. Artemisininler tedavide değerlidir, korumada değil.
+- ==**Meflokin profilaksisi *P. vivax* nüksünü önlemez.**== Meflokin yalnızca kandaki parazite etkilidir; karaciğerdeki hipnozoite etkisizdir. Dönüşte aylar sonra vivax atağı geçiren, profilaksi almış bir yolcunun ilacı meflokinse olay şöyle açıklanır: hipnozoit meflokinden korunmuş kalmıştır. Bu yüzden vivax riski yüksek bölgelerden dönenlere ==**meflokin + primakin**== (primakin hipnozoit eradikasyonu için) verilir.
+- **Klorokin dirençli bölgede** klorokin tek başına işe yaramaz; ona eklenen ilacın kendisi de etkili olmalıdır. ==Klorokin + proguanil bu bölgelerde uygun bir rejim değildir==: proguanil tek başına zayıf bir ilaçtır ve klorokin direnci bu zayıflığı kapatacak ikinci bir etkili ilaç bırakmaz. Bu bölgelerde meflokin, atovakuon-proguanil ya da doksisiklin gibi bağımsız etkili ilaçlar seçilir. Çıkmış sorunun anahtarı bu noktada işaretli olmadığı için bu yorum kullanılmıştır (bkz. Notlar).
+- **Gebelik.** Mümkünse sıtmalı bölgeye gidilmez. Gerekliyse ==klorokin güvenlidir==; klorokin dirençli bölgelerde güncel rehberler meflokini önerir (sunumda "gebelikte veri kısıtlı" denir); ==primakin kontrendikedir==; doksisiklin kullanılmaz. Sulfadoksin-primetamin, endemik Afrika'da gebelere gebeliğin ikinci ve üçüncü trimestrinde aralıklı koruyucu tedavi (IPTp) olarak verilir; ilk trimestrde folat antagonisti olduğu için verilmez. (Sunum sulfadoksinin gebeliğin son döneminde, emzirmede ve yenidoğanda verilmemesini söyler: sülfonamidlerin bilirubini albümine bağlı yerinden ayırarak yenidoğanda kernikterus yapabileceği kaygısı; bkz. Notlar.)
+
+**Toplumu koruyan yöntemler** sivrisineği ve parazit kaynağını hedef alır:
+- ==**Böcek ilaçlı cibinlik (ITN/LLIN)**== ve ==**kapalı alan kalıntılı ilaçlama (IRS)**==: yatma saatinde ısırmayı ve evde dinlenen sivrisineğin ömrünü kısaltır (10.2).
+- **Larva kontrolü**: durgun suyun kurutulması, larva yiyen balıklar (*Gambusia*), biyolojik larvasitler, sulama kanallarının düzenlenmesi.
+- **Erken tanı ve tedavi**: hastanın kanındaki gametositi azaltmak bulaş zincirini keser; antroponotik hastalıkta (insan tek kaynak) en etkili stratejidir.
+- **Mevsimsel sıtma kemoprevansiyonu (SMC)** ve **gebelerde IPTp**: yük en ağır olan gruplara koruyucu ilaç.
+- **Aşılar.** İki aşı vardır: ==**RTS,S/AS01 (Mosquirix)**== (DSÖ önerisi 2021) ve ==**R21/Matrix-M**== (2023); ikisi de sporozoitin yüzey proteini **CSP**'ye (circumsporozoite protein) karşı antikor üretir, yani parazitin karaciğer hücresine girmesini engellemeyi hedefler. DSÖ önerisi, sıtmanın yüksek bulaşlı olduğu bölgelerdeki küçük çocuklar içindir. RTS,S dört dozla ağır sıtmaya karşı yaklaşık %30 koruma sağlar; R21/Matrix-M ilk çalışmalarda daha yüksek etkinlik göstermiştir. Aşılar cibinlik ve mevsimsel kemoprevansiyon gibi diğer yöntemlerin yerini almaz, onlara eklenir. Sıtma aşısının neden zor olduğu 10.3 ve 10.4'te anlatılmıştır: sporozoit kanda çok kısa kalır, parazit yaşam döngüsü boyunca çok farklı antijenler sergiler ve yüzey proteinlerini sürekli değiştirir.
+- **İlaç ve böcek ilacı direnci** korunmayı tehdit eder: ==klorokin direnci==, artemisinin direnci (parazit K13 geninde mutasyon; önce Güneydoğu Asya'da, son yıllarda Afrika'da da bildirildi), anofelin piretroidlere direnci. ACT kombinasyonları ve böcek ilacı rotasyonu direnci geciktirmek içindir.
+
+**Türkiye'de uygulama.** Sıtma bildirimi zorunlu bir hastalıktır; her vaka bildirilir, vaka sonrası çevre taraması ve vektör kontrolü yapılır. Yurt dışına çıkacak kişilere kemoprofilaksi önerisi ve ısırık korunması bilgisi verilir.
+
+@BIL Sıtmanın tarihinden iki isim | Sıtmanın ilk etkili ilacı **kinin**dir: Güney Amerika'daki kınakına (cinchona) ağacının kabuğundan 1820'de saflaştırıldı. Artemisinin ise Çin geleneksel tıbbında kullanılan bir pelinden (Artemisia annua) elde edildi ve bulucusu Tu Youyou 2015'te Nobel Tıp Ödülü'nü aldı. İki ilacın da kaynağı bitkidir; ikisi de hemin/demir etkileşimi üzerinden etki eder.
+
+### Bir bakışta: sıtma türleri
+|= Plasmodium türleri: özet karşılaştırma
+|% 15 17 17 17 17 17
+| | *P. falciparum* | *P. vivax* | *P. ovale* | *P. malariae* | *P. knowlesi*
+| Hipnozoit | Yok | Var | Var | Yok | Yok
+| İnkübasyon | 9-14 gün | 12-17 gün | 16-18 gün | 18-40 gün | 9-12 gün
+| Ateş aralığı | 48 saat (düzensiz) | 48 saat | 48 saat | 72 saat | 24 saat
+| Eritrosit tercihi | Her yaş | Retikülosit (Duffy +) | Retikülosit | Yaşlı | Her yaş
+| Parazitemi | Yüksek | Düşük | Düşük | En düşük | Hızla artar
+| Ağır hastalık | Sık (serebral, karasu) | Nadir (dalak rüptürü) | Nadir | Nadir (nefropati) | Olabilir
+| Radikal tedavi | Gerekmez | Primakin | Primakin | Gerekmez | Gerekmez
+| Rezervuar | İnsan | İnsan | İnsan | İnsan | Makak
+
+## 10.10 Babesiyoz: sıtmanın kene kaynaklı taklitçisi
+Babesia, sıtma gibi eritrositin içinde yaşayan bir protozoondur ve ateş, titreme, terleme ve hemolitik kansızlıkla sıtmayı taklit eder; ama bulaş yolu, yaşam döngüsü ve bazı laboratuvar bulguları sıtmadan ayırır. Hemen hemen her ayrım, parazitin "sivrisinek yerine kene, karaciğer evresi yok" iki farkından türer.
+
+**Etken ve bulaş.** Başlıca etkenler *Babesia microti* (Kuzey Amerika'da, rezervuarı fareler ve geyikler), *B. divergens* ve *B. venatorum* (Avrupa; sığır parazitleri) ve *B. duncani*'dir. ==Babesia kene (*Ixodes*) ile bulaşan zoonotik bir protozoondur==; insana *Ixodes* türü kenenin nimfi ısırarak sporozoit verir. Bu keneler Lyme hastalığı (Borrelia) ve anaplazmozu da taşıdığı için bir kene ısırığı birden fazla hastalığı birlikte bulaştırabilir (koenfeksiyon). Parazit ayrıca kan nakliyle ve konjenital olarak geçebilir. Etken hayvanlarda (sığır, koyun) yaygın bir kene kaynaklı hastalık yapar; insana geçiş nadirdir.
+
+**Yaşam döngüsü ve sıtmadan farkı.** Sporozoit doğrudan eritrositi enfekte eder; ==**karaciğer evresi yoktur**== (sıtmada vardır). Eritrositin içinde parazit tomurcuklanarak çoğalır ve eritrositi patlatır. Bu yüzden relaps değil, yetersiz tedavide rekrudesans görülür. Parazit hemozoin yapmaz (hemoglobini sıtma kadar sindirmez), yayma preparatında pigment görülmez.
+
+**Mikroskopide.** Eritrosit içinde ==halka (yüzük) benzeri formlar== ve karakteristik ==**tetrad (Malta haçı)**== yapısı görülür: dört parazit bir eritrositin içinde haç şeklinde dizilir; rozet benzeri granüler formlar da tarif edilir. Hastanın periferik yaymasında eritrositlerde bazofilik noktalanma (stippling) da bulunabilir.
+
+**Kim hasta olur?** Sağlıklı insanda enfeksiyon sessiz ya da hafif geçer. Ağır babesiyoz ==dalağı olmayanlarda (asplenik), talasemi majör hastalarında, immünsüpresiflerde, ileri yaştakilerde== görülür: dalak, parazitli eritrositleri süzüp temizleyen organdır; yoksa parazit sınırsız çoğalır. Hasta kırsalda hayvancılıkla uğraşan, kene teması öyküsü olan, ateş, miyalji, artralji, terleme ve halsizlik tarif eden kişidir. Ağır olguda hemolitik anemi, trombositopeni, ARDS, DIC ve böbrek yetmezliği gelişir.
+
+**Tanı.** ==Periferik yayma May-Grünwald-Giemsa ile boyanıp tetrad yapı aranır== (Giemsa de kullanılır); PCR ve seroloji (IFA) destekleyicidir. Kalın damlada muz şekilli gametositler aranmaz (o falciparum'dur); Grocott gümüş boyası ya da PAS mantar ve Pneumocystis için kullanılır.
+
+**Tedavi.** Hafif-orta olguda ==**atovakuon + azitromisin**==; ağır olguda ==**klindamisin + kinin**== (sunuma göre klindamisin toksoplazmoz ve babesiyozda kombine kullanılır); çok ağır parazitemide eritrosit değişimi yapılır. Sıtmadan farklı olarak klorokin işe yaramaz.
+
+|= Sıtma (Plasmodium) ve babesiyoz: karşılaştırma
+|% 22 39 39
+| | Sıtma | Babesiyoz
+| Vektör | Dişi *Anopheles* sivrisineği | ==*Ixodes* kenesi==
+| Zoonoz mu? | Hayır (knowlesi hariç) | ==Evet==
+| Karaciğer evresi | ==Var== | ==Yok==
+| Hipnozoit / nüks | Vivax ve ovale'de | Yok
+| Eritrosit içi görünüm | Halka, trofozoit, şizont (hemozoin var) | Halka ve ==tetrad (Malta haçı)==, hemozoin yok
+| Ağır seyir kimde? | Çocuk, gebe, bağışıklığı olmayan | ==Asplenik, talasemi majör, immünsüpresif==
+| Tedavi | Antimalaryaller (ACT, klorokin, primakin) | ==Atovakuon + azitromisin==, ağırda klindamisin + kinin
+| Mikroskopide boya | Giemsa kalın damla + ince yayma | Giemsa/May-Grünwald-Giemsa ince yayma
 
 @OZET
-- Döngü: insanda eşeysiz (sporozoit→KC→merozoit→eritrosit: trofozoit→şizont→merozoit; bazıları gametosit); sivrisinekte eşeyli (gametosit→zigot→ookinet→ookist→sporozoit). İnsana giren = sporozoit; sivrisineğe geçen = gametosit.
-- Hipnozoit (nüks) yalnız P. vivax ve P. ovale'de. Şizont ve bradizoit anofelde bulunmaz.
-- P. falciparum: yüksek parazitemi, çift kromatinli ring, muz gametosit, Maurer, serebral sıtma + karasu humması. Band trofozoit/Ziemann = P. malariae.
-- Direnç: orak hücre, HbF, G6PD eksikliği (favizm), Duffy eksikliği. Retikülosit dirençli değil (vivax tercih eder).
-- Tanı: ince yayma + kalın damla, Giemsa/May-Grünwald/Wright. Gram ve laktofenol pamuk mavisi kullanılmaz.
-- Babesia microti: kene ile bulaşan zoonotik protozoon, KARACİĞER EVRESİ YOK, tetrad (Malta haçı); aspleni/talasemi/immünsüpresyonda ağır.
+- Etken Plasmodium (protozoon, bakteri değil); vektör dişi Anopheles; ölümlerin ~%90+'ı Afrika Bölgesi'nde, çoğu 5 yaş altı; Türkiye'de 2012'den beri yerli vaka yok, importe vakalar önemli; eliminasyon (bir ülkede sıfırlama) ≠ eradikasyon (dünyadan silme).
+- Döngü: insana sporozoit girer → karaciğer (hepatik şizogoni; vivax/ovale'de hipnozoit) → eritrosit (halka → trofozoit → şizont; senkron patlama = ateş) → gametosit → sivrisinek: zigot → ookinet → ookist → sporozoit. Anofelde şizont, merozoit, trofozoit, hipnozoit ve bradizoit bulunmaz; sivrisinekte döngüyü gametosit başlatır.
+- Hipnozoit yalnız vivax ve ovale'de; falciparum ve malariae'de yok (nüks yok). Ateş: vivax/ovale 48 saat, malariae 72 saat, falciparum düzensiz, knowlesi 24 saat. Vivax inkübasyonu = hepatik dönem + ilk eritrosit şizogonisi.
+- Falciparum: yüksek parazitemi (%1-2↑), çift kromatinli halka (Walkman kulaklığı), bir eritrositte birden fazla parazit, muz gametosit, Maurer cisimciği, yayma yalnız halka+gametosit (sekestrasyon); serebral sıtma ve karasu humması (hemoglobinüri). Band trofozoit + Ziemann = malariae; Schüffner = vivax (eritrosit içinde).
+- Direnç: HbS, HbF, G6PD eksikliği (favizm), talasemi, Duffy negatifliği; retikülositler dirençli değil (vivax seçer).
+- Tanı: Giemsa/May-Grünwald/Wright ile kalın damla (tarama) + ince yayma (tür, parazitemi); Gram ve laktofenol pamuk mavisi kullanılmaz; RDT: HRP2; PCR.
+- İlaç mekanizması: klorokin, hidroksiklorokin, amodiakin → hem polimeraz inhibisyonu, FPIX birikimi (kan şizontosidi, hipnozoite etkisiz); artemisininler → ROS, hızlı, hepatik safhaya etkisiz, ACT (IV artesunat ağırda); proguanil/primetamin → DHFR; sulfadoksin/dapson → DHPS; atovakuon → mitokondri ETZ (+proguanil = Malarone); doksisiklin/klindamisin → apikoplast (FPIX birikimi yapmaz); primakin → hipnozoit + gametosit (G6PD'de hemoliz, gebede kontrendike).
+- Tedavi: ağır falciparum IV artesunat (yoksa kinin/kinidin; kinidin tek başına kullanılabilir; Coartem öncelikli değil); komplike olmayan klorokin dirençli falciparum Coartem; vivax/ovale klorokin + primakin; gametosit primakin + artemisinin; kinin → hipoglisemi + çinkonizm.
+- Profilaksi: klorokin dirençli bölgede meflokin (vivax nüksünü önlemez; + primakin); artemisinin profilakside kullanılmaz; gebede klorokin güvenli, primakin kontrendike; hidroksiklorokin RA/lupusta da kullanılır; aşılar RTS,S ve R21 (CSP).
+- Babesia: Ixodes ile bulaşan zoonotik protozoon; karaciğer evresi YOK; tetrad (Malta haçı); asplenik, talasemi majör, immünsüpresifte ağır; atovakuon + azitromisin.
 @/OZET
+
+@YENISORULAR
+@YENISORU
+T: Anopheles biyolojisi
+S: Sıtma vektörü olan *Anopheles* sivrisinekleriyle ilgili aşağıdaki ifadelerden hangisi doğrudur?
+A) Larvaları solunum borularıyla suyun yüzeyinden baş aşağı asılı kalır.
+B) Dişiler yalnızca gündüz kan emer.
+C) Yumurtalarını sal biçiminde öbek halinde bırakır.
+D) Larvaları su yüzeyine paralel yatar ve solunum borusu yoktur.
+E) Hem erkekler hem dişiler kan emerek yumurta üretir.
+D: D
+X: D doğrudur. Anofel larvasının solunum borusu (sifon) olmadığı için nefes alabilmek amacıyla gövdesini su yüzeyine paralel tutar; bu, anofel larvasını *Culex* ve *Aedes* larvalarından ayıran temel özelliktir.
+X: A, *Culex* ve *Aedes* larvalarını tarif eder (solunum borusuyla yüzeyden asılı). B yanlıştır: anofel gece (alacakaranlıktan şafağa) ısırır, gündüz ısıran sivrisinek *Aedes*'tir. C *Culex*'e özgüdür; anofel yumurtaları tek tek yüzer. E yanlıştır: yalnızca dişi, yumurta için gereken protein kaynağı olarak kan emer; erkekler nektarla beslenir.
+T: Duffy antijeni
+S: Batı Afrika'da yaşayan ve eritrositlerinde Duffy antijeni bulunmayan bir kişinin eritrositlerine aşağıdaki türlerden hangisi giremez?
+A) *P. falciparum*
+B) *P. vivax*
+C) *P. malariae*
+D) *P. ovale*
+E) Hepsi aynı kolaylıkla girer.
+D: B
+X: B doğrudur. *P. vivax* eritrosite girmek için Duffy antijenini bağlanma noktası olarak kullanır; bu antijeni taşımayan eritrositlere giremez. Duffy negatifliği Batı ve Orta Afrika'da çok yaygın olduğu için vivax bu bölgelerde seyrektir; bu, sıtmanın insan genetiğini şekillendiren seçici baskılarından biridir.
+X: A yanlıştır: falciparum eritrosite birkaç farklı reseptörle girer ve Duffy'ye bağımlı değildir. C ve D yanlıştır: malariae ve ovale Duffy'den bağımsız yollarla eritrosite girer (Batı Afrika'da ovale'nin sık görülmesi bunun bir göstergesidir). E yanlıştır: her türün eritrosit reseptörü farklıdır; reseptörü olmayan hücreye girilemez.
+T: Hipnozoit ve ılıman iklim
+S: Ilıman iklimli ülkelerde sıtma tarihsel olarak çoğunlukla *P. vivax* ile görülmüştür. Bu durumu en iyi açıklayan ifade hangisidir?
+A) Vivax sporozoitleri insan kanında kışı geçirebilir.
+B) Vivax'ın sivrisinekteki gelişimi daha düşük sıcaklıkta tamamlanabilir ve parazit karaciğerde hipnozoit olarak kışı atlatır.
+C) Vivax, anofel yerine *Culex* ile bulaşır.
+D) Vivax'ın gametositleri soğukta ölmez.
+E) Vivax yalnızca retikülositleri enfekte ettiği için bağışıklıktan kaçar.
+D: B
+X: B doğrudur. Sporogoni için gereken en düşük sıcaklık vivax'ta yaklaşık 15 °C, falciparum'da yaklaşık 18-20 °C'dir; yani serin mevsimlerde vivax sivrisinekte olgunlaşabilir. Ayrıca hipnozoit sayesinde parazit insanın karaciğerinde "uyuyarak" soğuk mevsimi geçirir, sivrisinek çıkınca uyanır.
+X: A yanlıştır: sporozoit kanda uzun kalmaz, birkaç on dakikada karaciğere girer. C yanlıştır: bütün insan sıtmasının vektörü anofeldir. D yanlıştır: asıl koruma gametositte değil karaciğerdeki hipnozoittedir. E retikülosit tercihini doğru verir, ama bu tercih düşük parazitemiyi açıklar, ılıman iklimde yaşamayı değil.
+T: Kuartana nefropatisi
+S: Sıtmalı bölgeden gelen 6 yaşındaki çocukta ödem ve masif proteinüri (nefrotik sendrom) saptanıyor. Periferik yaymada eritrositlerde band şeklinde trofozoitler görülüyor. Bu tablodan sorumlu mekanizma hangisidir?
+A) *P. falciparum*'un neden olduğu sekestrasyon ve akut tübüler nekroz
+B) *P. vivax* hipnozoitlerinin glomerüle yerleşmesi
+C) *P. malariae* antijenlerini içeren immün komplekslerin glomerülde birikmesi
+D) Karasu humması nedeniyle gelişen hemoglobinürik tıkanma
+E) Primakinle tetiklenen G6PD'ye bağlı hemoliz
+D: C
+X: C doğrudur. Band trofozoit *P. malariae*'yi gösterir. Malariae yıllarca düşük parazitemiyle kalıcı enfeksiyon yaptığı için parazit antijeni ve antikorlar sürekli immün kompleks oluşturur; bunlar glomerül bazal membranında birikip nefrotik sendromla seyreden "kuartana nefropatisi"ni yapar.
+X: A akut böbrek yetmezliğini açıklar, nefrotik sendromu değil. B yanlıştır: hipnozoit karaciğerdedir, böbrekte değil. D akut hemoglobinürik tıkanmayı anlatır; kronik proteinüriyle ilgisizdir. E, ilaç tetikli hemolizdir ve bu hastada böyle bir ilaç öyküsü yoktur.
+T: Primakin öncesi
+S: Seyahat dönüşü ateşle başvuran 30 yaşındaki erkek hastada yaymada *P. vivax* gösterilmiş ve klorokin tedavisi başlanmıştır. Hipnozoit eradikasyonu için primakin verilmeden önce aşağıdakilerden hangisinin yapılması gerekir?
+A) Kalın damla yaymanın tekrarı
+B) HRP2 hızlı testi
+C) G6PD düzeyinin ölçülmesi
+D) Karaciğer biyopsisi
+E) Kinin düzeyinin ölçülmesi
+D: C
+X: C doğrudur. Primakin oksidan metabolitler ürettiği için G6PD'si eksik eritrositler patlar ve ağır hemoliz gelişir. G6PD eksikliği en sık erkeklerde (X'e bağlı) ve Akdeniz/Afrika/Asya kökenlilerde görüldüğü için ilaç başlamadan önce düzey ölçülür; eksiklik varsa primakin verilmez ya da özel rejimle verilir.
+X: A yeni bir bilgi katmaz, tür ve tedavi zaten belli. B yanlıştır: HRP2 yalnızca falciparum antijenini arar, vivax tanısında işe yaramaz. D hipnozoiti göstermek için kullanılan bir yöntem değildir, gereksiz ve zararlıdır. E klorokin tedavisi ile ilgisizdir; kinin düzeyi rutin ölçülmez.
+T: Kinin ve hipoglisemi
+S: Ağır *P. falciparum* sıtması nedeniyle IV kinin infüzyonuna başlanan hasta altıncı saatte terleme, huzursuzluk ve bilinç bulanıklığı geliştiriyor. İlk yapılması gereken aşağıdakilerden hangisidir?
+A) Kortikosteroid başlamak
+B) Kan şekeri ölçüp dekstroz vermek
+C) Primakin eklemek
+D) Hızlı sıvı yüklemesi yapmak
+E) Meflokin başlamak
+D: B
+X: B doğrudur. Ağır sıtmada hipoglisemi sık bir ölüm nedenidir: parazit glukoz tüketir, karaciğer yeterli glukoz üretemez ve kinin pankreasın β hücresini uyararak ek insülin salgılatır. Terleme, huzursuzluk ve bilinç bulanıklığı hipoglisemi belirtileri olabileceği için ilk adım kan şekeri ölçümü ve düşükse dekstroz verilmesidir.
+X: A yanlıştır: serebral sıtmada kortikosteroidin yararı gösterilmemiştir. C yanlıştır: primakin kan şizontosidi değildir ve ağır hastada işe yaramaz. D yanlıştır: ağır sıtmada aşırı sıvı akciğer ödemine yol açar. E yanlıştır: meflokin ağır sıtmada uygun değildir (oral ve yavaş).
+T: Hızlı antijen testi
+S: Üç hafta önce komplike olmayan falciparum sıtması nedeniyle tedavi edilen ve şimdi ateşsiz olan bir hastada HRP2 temelli hızlı antijen testi pozitif bulunuyor. Bu sonucun yorumu hangisidir?
+A) Tedavi başarısızdır, parazitler hâlâ canlıdır.
+B) HRP2, tedaviden sonra haftalarca kanda kalabileceğinden tedavi yanıtını izlemek için uygun değildir.
+C) Hasta *P. vivax* ile yeniden enfekte olmuştur.
+D) Test yalancı pozitiftir çünkü HRP2 tüm türlerde bulunur.
+E) Hastaya hemen primakin başlanmalıdır.
+D: B
+X: B doğrudur. HRP2 (histidinden zengin protein 2) falciparum'a özgü bir proteindir ve parazit öldükten sonra da kanda haftalarca kalabilir; bu yüzden tedavi sonrası HRP2 pozitifliği otomatik olarak tedavi başarısızlığı anlamına gelmez. Tedavi yanıtı mikroskopiyle izlenir.
+X: A bu nedenle yanlıştır. C yanlıştır: HRP2 falciparum antijenidir, vivax'ı göstermez. D yanlıştır: HRP2 yalnızca falciparum'a özgüdür; tüm türlerde bulunan antijen pLDH'dır. E yanlıştır: primakin vivax/ovale hipnozoiti için kullanılır, falciparum için değil.
+T: Babesia ve sıtma
+S: Dalağı çıkarılmış 62 yaşındaki bir hasta, kırsalda kene ısırığından haftalar sonra ateş, titreme, terleme ve hemolitik anemiyle başvuruyor. Periferik yaymada eritrositlerde dörtlü haç biçiminde (tetrad) yapılar görülüyor. Aşağıdakilerden hangisi bu hastanın tablosu için doğrudur?
+A) Karaciğerde hipnozoit oluşumu nedeniyle nüks görülebilir.
+B) Tedavide birinci seçenek klorokin + primakindir.
+C) Bulaşı sağlayan vektör dişi *Anopheles* sivrisineğidir.
+D) Atovakuon + azitromisin hafif-orta olguda etkili bir tedavidir.
+E) Tanı için ince yayma yerine kalın damlada muz şekilli gametosit aranmalıdır.
+D: D
+X: D doğrudur. Tetrad (Malta haçı) *Babesia*'ya özgüdür; dalaksız hasta ağır babesiyoz için riskli gruptur. Hafif-orta babesiyozda atovakuon + azitromisin verilir, ağırda klindamisin + kinin.
+X: A yanlıştır: Babesia'nın karaciğer evresi yoktur, bu yüzden hipnozoit ve relaps görülmez. B yanlıştır: klorokin ve primakin babesiyozda işe yaramaz. C yanlıştır: vektör sivrisinek değil *Ixodes* kenesidir. E yanlıştır: muz şekilli gametosit *P. falciparum*'a özgüdür; babesiyoz tanısı May-Grünwald-Giemsa ile boyanmış ince yayma üzerinde tetrad aramaktır.
+@/YENISORU
 @SORULAR
