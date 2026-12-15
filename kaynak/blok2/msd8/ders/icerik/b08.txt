@@ -1,12 +1,10 @@
 # 8 | Borrelia, Leptospira ve diğer zoonotik bakteriler | s8
 @KANCA Bir bakteri her birkaç günde bir "kıyafet değiştirerek" bağışıklıktan kaçıyor; başka biri lağım suyundan deriye sızıp karaciğeri ve böbreği vuruyor; bir üçüncüsü toprakta yıllarca spor olarak bekleyip bir çizikle hayata dönüyor. Zoonotik bakteriler, hayvandan insana geçmenin onlarca farklı yolunu bulmuş. || Modül 8 · Zoonotik bakteriler sunumu
-@HEDEF Dönek ateşin antijenik faz varyasyonu mekanizmasını ve Lyme'ı zoonoz örneği olarak açıklamak ;; Leptospirozun bulaş yolunu, Weil hastalığını ve risk mesleklerini kurmak ;; Şarbon (anthrax) ve veba etkenlerini bulaş, lezyon ve virülansıyla ayırmak ;; Ruam/melioidoz, psittakoz, sodoku gibi diğer zoonozları ve "zoonoz olmayan" tuzaklarını tanımak
+@HEDEF Dönek ateşin antijenik faz varyasyonu mekanizmasını ve Lyme'ı zoonoz örneği olarak açıklamak ;; Leptospirozun bulaş yolunu, Weil hastalığını ve risk mesleklerini kurmak ;; Şarbon (anthrax) ve veba etkenlerini bulaş, lezyon ve virülansıyla ayırmak ;; Ruam/melioidoz, psittakoz, sodoku gibi diğer zoonotik bakterileri tanımak (zoonoz kavramı, sınıflaması ve kontrolü Bölüm 4.4'tedir)
 @KAVRAMLAR
 Antijenik faz varyasyonu | Bakterinin yüzey proteinlerini periyodik olarak değiştirmesi. Her yeni varyant bağışıklıktan kaçar → dönek ateşin "ateşli-ateşsiz" döngüsü.
 Weil hastalığı | Leptospirozun ağır formu: sarılık + böbrek yetmezliği + kanama diyatezi.
 Eskar (şarbonda) | Kutanöz şarbonun ortası siyah nekrotik, çevresi ödemli, **ağrısız** lezyonu.
-Zoonoz | Hayvandan insana geçen hastalık. Hayvan rezervuarı olmayan (ör. Legionella, çevresel mantarlar) hastalıklar zoonoz sayılmaz.
-One Health (tek sağlık) | İnsan, hayvan ve çevre sağlığını birlikte ele alan yaklaşım; zoonoz kontrolünün temeli (hayvan aşılaması, gıda güvenliği).
 @/KAVRAMLAR
 
 ## 8.1 Borrelia: dönek ateş ve Lyme
@@ -42,18 +40,10 @@ Bu grup, sınavın "etkeni tanı" ve "doğru eşleştirme" sorularını besler:
 - ==**Zoonotik mikobakteri – *Mycobacterium bovis*:**== zoonotik mikobakteriler içinde en sık izole edilen.
 - ==**Sülük (hirudin) ile – *Aeromonas*:**== tıbbi sülük venöz konjesyon bölgesine yapışırken en sık *Aeromonas* bulaştırır.
 
-## 8.5 Zoonoz kavramı ve kontrolü
-Bir hastalığın zoonoz sayılması için ==hayvan rezervuarından insana geçmesi== gerekir. Bu tanım sınavda "hangisi zoonoz değildir" biçiminde sorulur; zoonoz **olmayanlara** dikkat:
-- ==**Lejyoner hastalığı (Legionella):**== su/çevre kaynaklıdır, hayvan rezervuarı yoktur → zoonoz değildir.
-- ==**Toprak (geofilik) mantarları (*Nannizzia gypseum* gibi):**== doğadan/topraktan bulaşır, hayvandan değil → zoonoz sayılmaz.
-
-Kontrolün temeli **One Health**'tir: ==en etkili yaklaşım hayvan aşılaması ve gıda güvenliği denetimleridir== (yalnız insan aşısı ya da yalnız antibiyotik profilaksisi yetersizdir). Kaynağı (hayvanı ve çevreyi) kontrol etmeden insandaki hastalığı durdurmak güçtür.
-
 @OZET
 - Dönek ateş = Borrelia; antijenik faz varyasyonu her dönemde yeni ateş yapar. Lyme (B. burgdorferi, Ixodes) = vektörle bulaşan zoonozun en iyi örneği.
 - Leptospira: kemirici idrarı/kirli su → deri-mukozadan girer; Weil hastalığı (sarılık+böbrek+kanama). Risk: madenci, mezbaha, lağım, çeltik işçisi. Tanı: 1. hafta kan, sonra idrar.
 - Şarbon: Gram+ sporlu çomak; ağrısız, ödemli, siyah eskar; poli-D-glutamik asit kapsülü; solunum/intestinal/kutanöz bulaş. Etken Bacillus anthracis (Bartonella değil). Veba: Yersinia pestis, sıçan piresi.
 - Ruam=Burkholderia mallei (at); melioidoz=B. pseudomallei; psittakoz=Chlamydophila psittaci (kuş); sodoku=Spirillum minus (kemirgen ısırığı); Vibrio vulnificus=hızlı septisemi; zoonotik mikobakteri=M. bovis; sülük=Aeromonas.
-- Zoonoz değil: Lejyoner hastalığı (Legionella), toprak mantarları (Nannizzia). Kontrol: hayvan aşılaması + gıda güvenliği (One Health).
 @/OZET
 @SORULAR

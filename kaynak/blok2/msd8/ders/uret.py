@@ -440,7 +440,7 @@ def main():
     if tam:
         import son
         story += son.parcalar(ctx, parse)
-    doc = Doc(os.path.abspath(OUT) if tam else "/tmp/claude-0/-home-user-claude/72f5b542-ec0b-5355-a048-f959c8dc876b/scratchpad/deneme_bolum.pdf", title=DOC_TITLE, author="MSD-7 ders kitabı")
+    doc = Doc(os.path.abspath(OUT) if tam else os.environ.get("MSD8_DENEME", os.path.join(os.path.dirname(os.path.abspath(OUT)), "deneme_bolum.pdf")), title=DOC_TITLE, author="MSD-7 ders kitabı")
     os.makedirs(os.path.dirname(os.path.abspath(OUT)), exist_ok=True)
     doc.multiBuild(story) if tam else doc.build(story)
     for s in ctx.sorun: print("UYARI:", s)
