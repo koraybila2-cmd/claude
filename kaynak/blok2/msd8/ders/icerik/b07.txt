@@ -1,72 +1,123 @@
 # 7 | Hücre içi zoonotik bakteriler: Rickettsia, Coxiella, Anaplasma, Bartonella, Francisella | s7
-@KANCA Hepsi bir ortak numarayı paylaşır: konak hücresinin içine girip oradan saldırmak. Ama her biri hücrenin farklı bir odasında saklanır — biri sitoplazmada, biri asit vakuolde, biri akyuvarın içinde. Saklandıkları yer, hem hastalığı hem de tanıyı belirler. || Modül 8 · Vektörler sunumu (Rickettsia ve zoonotik bakteriler)
-@HEDEF Rickettsia, Coxiella ve Anaplasma/Ehrlichia'nın hücre içinde nerede çoğaldığını ve bunun sonuçlarını ayırmak ;; Weil-Felix testini (OX-19/OX-2/OX-K) ve eskar-tache noire bulgusunu kullanmak ;; Bartonella'yı Warthin-Starry boyası ve anjiyogenez (basiller anjiyomatoz, peliozis) ile tanımak ;; Francisella tularensis'in mikrobiyolojisini (Gram-negatif, sistein, düşük doz, A kategori biyoterörizm) kurmak
+@KANCA Hepsi bir ortak numarayı paylaşır: konak hücresinin içine girip oradan saldırmak. Ama her biri hücrenin farklı bir odasında saklanır: biri sitoplazmada, biri asit vakuolde, biri akyuvarın içinde. Saklandıkları yer, hastalığı da, tanıyı da, ilaç seçimini de belirler: hücrenin içine girmeyen antibiyotikler (beta-laktamlar, aminoglikozitlerin çoğu) bu bakterilere ulaşamaz; doksisiklin ise hücre içine geçer. || Modül 8 · Vektörler sunumu (Rickettsia ve zoonotik bakteriler)
+@HEDEF Rickettsia, Coxiella ve Anaplasma/Ehrlichia'nın hücre içinde nerede çoğaldığını ve bunun sonuçlarını ayırmak ;; Tifüs (epidemik, endemik, Brill–Zinsser) ve benekli ateşleri etken, vektör ve bulaş biçimiyle ayırmak ;; Weil-Felix testini (OX-19/OX-2/OX-K) ve eskar-tache noire bulgusunu kullanmak ;; Bartonella türlerini (henselae, quintana, bacilliformis) hastalık ve vektörleriyle eşlemek ;; Francisella tularensis'in mikrobiyolojisini ve tularemi formlarını kurmak
 @KAVRAMLAR
-Rickettsiales | Zorunlu hücre içi, küçük Gram-negatif bakteriler (Rickettsia, Orientia, Anaplasma, Ehrlichia, Coxiella). Çoğu artropod vektörle bulaşır.
+Zorunlu hücre içi bakteri | Yalnızca konak hücresinin içinde çoğalabilen bakteri; yapay besiyerinde üretilemez.
+Rickettsiales | Küçük Gram-negatif, çoğu artropod vektörle bulaşan zorunlu hücre içi bakteriler (Rickettsia, Orientia, Anaplasma, Ehrlichia).
 Weil-Felix testi | *Proteus* bakterisinin OX-19, OX-2, OX-K antijenleriyle çapraz reaksiyon veren riketsiya antikorlarını gösteren eski bir serolojik test.
-Eskar (tache noire) | Kene ısırığı yerinde oluşan, ortası siyah kurutlu (nekrotik), çevresi kırmızı küçük lezyon; benekli ateşlerin tipik bulgusu.
+Eskar (tache noire) | Artropod ısırığı yerinde oluşan, ortası siyah kurutlu (nekrotik), çevresi kırmızı küçük lezyon.
+Transovaryan geçiş | Etkenin artropodun dişisinden yumurtaya, yani yavrulara geçmesi; artropod hem vektör hem rezervuar olur.
 Warthin-Starry boyası | Gümüşleme boyası; Bartonella gibi zor boyanan bakterileri dokuda gösterir.
 Biyoterörizm kategorisi | A kategori: en tehlikeli, kolay yayılan ajanlar (Francisella, Bacillus anthracis). B kategori: orta öncelik (Rickettsia prowazekii gibi).
 @/KAVRAMLAR
 
-## 7.1 Rickettsia ve Orientia
+## 7.1 Rickettsia ve Orientia: tifüsler ve benekli ateşler
+### Tanım ve sınıflama
 @GORSEL rickettsia_dongu.png | 0.6 | Rickettsia bulaş döngüsü. Etken artropod (kene, bit, pire, akar) ile geçer ve endotel hücrelerinde çoğalır.
-Rickettsia'lar ==zorunlu hücre içi, küçük Gram-negatif== bakterilerdir. Patogenezlerinin anahtarı şudur: hücreye alındıktan sonra ==fagozom/fagolizozom zarını eritip **sitoplazmaya kaçar** ve orada serbestçe çoğalırlar.== "Makrofaj fagolizozomundan kaçıp sitoplazmada çoğalan zoonotik patojen" sorusunun yanıtı bu yüzden Rickettsia'dır (ör. *R. conorii*). Hedef hücre çoğunlukla damar endotelidir; bu yüzden hastalıklar **vaskülit, döküntü ve peteşi** ile seyreder.
+Rickettsia'lar ==zorunlu hücre içi, küçük Gram-negatif== bakterilerdir. Üç gruba ayrılır: **benekli ateş grubu** (kene ve akarla bulaşır: *R. rickettsii*, *R. conorii*, *R. africae*, *R. akari*), **tifüs grubu** (bitle ve pireyle bulaşır: *R. prowazekii*, *R. typhi*) ve ayrı bir cins olan *Orientia tsutsugamushi* (akarla bulaşır).
 
-Türleri vektör ve hastalıkla birlikte ezberleyin:
+### Patogenez: hücreye girip sitoplazmaya kaçmak
+1. Artropodun ısırığıyla ya da (tifüste) artropod dışkısının deri çiziğine sürülmesiyle bakteri vücuda girer.
+2. Endotel hücrelerine (damar iç yüzeyi) yapışır ve hücre tarafından fagozom içine alınır.
+3. ==Fagozom/fagolizozom zarını eritip **sitoplazmaya kaçar** ve orada serbestçe çoğalır.== Bu nedenle "makrofaj fagolizozomundan kaçıp sitoplazmada çoğalan zoonotik patojen" Rickettsia'dır (ör. *R. conorii*).
+4. Enfekte endotel hücreleri ölür; damar geçirgenliği artar. Sonuç **vaskülit, döküntü, peteşi ve ödemdir**; ağır olguda akciğer ve beyin tutulur.
 
-|= Rickettsia/Orientia: tür – vektör – hastalık – Weil-Felix
+|= Rickettsia/Orientia: tür, vektör, hastalık ve Weil-Felix
 |% 22 22 30 26
 | Etken | Vektör | Hastalık | Weil-Felix
-| *R. rickettsii* | Kene | Kayalık Dağlar benekli ateşi | OX-19/OX-2
-| *R. conorii* | ==Kene (*Rhipicephalus*)== | ==Benekli Akdeniz ateşi== (eskar) | OX-19/OX-2
+| *R. rickettsii* | Kene (*Dermacentor*) | Kayalık Dağlar benekli ateşi | OX-19, OX-2
+| *R. conorii* | ==Kene (*Rhipicephalus*)== | ==Benekli Akdeniz ateşi== (eskar) | OX-19, OX-2
+| *R. africae* | Kene (*Amblyomma*) | Afrika kene ısırığı ateşi | OX-19, OX-2
 | *R. prowazekii* | ==Vücut biti== | Epidemik tifüs (B kategori biyoterör) | OX-19
-| *R. typhi* / *mooseri* | ==Sıçan piresi== (dışkı) | Endemik (murin) tifüs | OX-19
-| *Orientia tsutsugamushi* | ==Trombikulid akar== | Çalılık (scrub) tifüsü | ==yalnız OX-K==
+| *R. typhi* (*mooseri*) | ==Sıçan piresi== | Endemik (murin) tifüs | OX-19
+| *Orientia tsutsugamushi* | ==Trombikulid akar larvası== | Çalılık (scrub) tifüsü | ==Yalnız OX-K==
 
-Birkaç yüksek verimli nokta:
-- ==**Benekli Akdeniz ateşi** etkeni *R. conorii*=='dir; ==ortası siyah kurutlu, eskar (tache noire)== ve peteşiyal vaskülitik lezyon yapar; ==G6PD eksikliğinde ağır/ölümcül== seyredebilir; Akdeniz havzasında endemiktir (Amazon/Ganj değil). Tedavi doksisiklindir.
-- ==Pire dışkısından deriye giren endemik tifüs etkeni *R. mooseri* (R. typhi)=='dir; enfekte pirenin kaşıntı sonrası sıyrıklardan dışkısıyla bulaşır.
-- ==Vücut biti (*Pediculus humanus corporis*) ile bulaşan, B kategori biyoterörizm ajanı *R. prowazekii*=='dir (epidemik tifüs); salgınları savaş/kıtlık/sıkışık yaşam koşullarında görülür — **su baskını sonrası değil**.
-- ==Weil-Felix'te *Proteus vulgaris* (OX) antijenleri, agarda üremeyen Rickettsia antijenlerine karşı oluşan antikorlarla çapraz reaksiyon== verdiği için kullanılır. ==Yalnız OX-K ile kuvvetli aglütinasyon veren etken *Orientia tsutsugamushi*=='dir.
+### Epidemik tifüs ve Brill–Zinsser hastalığı
+==Vücut biti (*Pediculus humanus corporis*) ile bulaşan, B kategori biyoterörizm ajanı *R. prowazekii*=='dir (epidemik tifüs). Bulaş adımları:
+1. Bit, enfekte kişinin kanını emerken bakteriyi alır; bakteri bitin bağırsak hücrelerinde çoğalır ve bit dışkısıyla atılır (bit birkaç gün içinde ölür).
+2. Bit, insanın iç çamaşırı ve elbise dikişlerinde yaşadığı için insan, bit ısırığının kaşıntısıyla deriyi kaşır.
+3. Kaşıma, bit dışkısını deri çiziklerine sürer. Bulaş **ısırıkla değil, dışkıyla** olur.
+
+Salgınlar savaş, kıtlık, göç ve sıkışık, yıkanamayan yaşam koşullarında görülür; ==su baskını sonrasında değil==. **Klinik:** ani yüksek ateş, şiddetli baş ağrısı, 4-6. günde gövdeden başlayıp uçlara yayılan döküntü, bilinç bulanıklığı (tifüs adı, Yunanca "duman" anlamındaki *typhos*'tan gelir) ve tedavisiz yüksek ölüm. Kalıcı bağışıklık bırakır.
+
+**Brill–Zinsser hastalığı.** Bakteri iyileşen kişinin lenf düğümlerinde yıllarca uyuyabilir; bağışıklık zayıflayınca yeniden çoğalır ve bu kez hafif seyirli bir tifüs (relaps) yapar. Bit olmadığı sürece başkasına bulaşmaz, ama bit varsa yeni bir salgın başlatabilir. **Tanı:** Weil-Felix'te OX-19, IFA, PCR. **Tedavi:** doksisiklin (salgında tek doz yeterlidir).
+
+### Endemik tifüs ve benekli ateşler
+- **Endemik (murin) tifüs:** ==Pire dışkısından deriye giren etken *R. typhi* (*R. mooseri*)=='dir. Sıçan piresi (*Xenopsylla cheopis*) kan emerken dışkılar; kaşıma bu dışkıyı çiziğe sürer. Epidemik tifüsten çok daha hafiftir; liman ve depo çevresinde, kemirgenle yaşayanlarda görülür.
+- **Benekli Akdeniz ateşi (*R. conorii*):** köpek kenesi *Rhipicephalus sanguineus* ile bulaşır. ==Isırık yerinde ortası siyah kurutlu eskar (tache noire)==, sonra avuç içi ve ayak tabanı dahil makülopapüler döküntü gelişir. Akdeniz havzasında, Türkiye'de de endemiktir. ==G6PD eksikliğinde ağır ve ölümcül seyredebilir.== Tedavi doksisiklindir.
+- **Kayalık Dağlar benekli ateşi (*R. rickettsii*):** Amerika kıtasında *Dermacentor* kenesiyle bulaşır; döküntü bileklerden başlayıp merkeze yayılır; tedavide gecikme ölüme götürür.
+- ***R. africae*:** Afrika'da *Amblyomma* kenesiyle bulaşan hafif bir benekli ateştir (Afrika kene ısırığı ateşi).
+- ***R. akari*:** ev faresi akarıyla bulaşır ve çiçeğe benzeyen vezikülleri olan hafif bir hastalık (riketsiyal çiçek) yapar.
+- **Çalılık tifüsü (*Orientia tsutsugamushi*):** Asya ve Pasifik'te trombikulid akar larvasının (chigger) ısırığıyla bulaşır; eskar, lenfadenopati ve ateşle seyreder.
+
+**Weil-Felix testi ve tanı.** Riketsiyalar yapay besiyerinde üretilemediği için eskiden antijen olarak *Proteus vulgaris*'in OX-19, OX-2, OX-K antijenleri kullanıldı: ==*Proteus* OX antijenleri, riketsiya antijenlerine karşı oluşan antikorlarla çapraz reaksiyon== verir. Tifüs grubu OX-19, benekli ateşler OX-19 ve OX-2 ile, ==yalnız OX-K ile kuvvetli aglütinasyon veren etken *Orientia tsutsugamushi*=='dir. Test duyarlılığı ve özgüllüğü düşüktür; bugün IFA ve PCR esastır. Tedavi bütün riketsiyozlarda doksisiklindir; hücre içine giremeyen antibiyotikler etkisizdir.
 
 ## 7.2 Coxiella burnetii (Q ateşi)
-Coxiella, Rickettsia'nın "kurallara uymayan" akrabasıdır ve iki özelliğiyle ayrılır. Birincisi: ==**fagolizozomdan kaçmaz; tam tersine asidik fagolizozom (vakuol) içinde çoğalır**== — asidi sever. İkincisi: ==çoğunlukla **vektörsüz bulaşır**; çok küçük (1 × 0,3 µm), filtrelerden geçebilen ve dirençli bir formu vardır, bu yüzden **toz, aerosol ve damlacıkla** (enfekte hayvan doğum ürünleri, çiğ süt) solunur.== Q humması atipik pnömoni, hepatit ve kronikte endokardit yapar.
+Coxiella, Rickettsia'nın "kurallara uymayan" akrabasıdır ve iki özelliğiyle ayrılır. Birincisi: ==**fagolizozomdan kaçmaz; tam tersine asidik fagolizozom (vakuol) içinde çoğalır**==; asidi sever. İkincisi: ==çoğunlukla **vektörsüz bulaşır**==. Çok küçük (1 × 0,3 µm), filtrelerden geçebilen ve dayanıklı bir formu vardır; ==**toz, aerosol ve damlacıkla** solunur== (enfekte koyun, keçi ve sığırın doğum ürünleri, çiğ süt).
 
-Bu dayanıklılık bir korunma noktası doğurur: ==Coxiella endemik bölgelerden toplanan sütler **pastörizasyonla** güvenli hâle getirilir== — etkeni ısıyla inaktive eden standart yöntem budur.
+**Klinik.** Akut Q ateşi grip benzeri ateş, ==atipik pnömoni== ve ==hepatit== yapar; kronik Q ateşi, kapak hastalığı olanlarda aylar-yıllar sonra kültür negatif **endokardite** yol açar. Gebelikte düşük ve ölü doğum görülebilir. **Tanı:** seroloji (akutta faz II, kronikte faz I antikorları), PCR. **Tedavi:** doksisiklin; kronik formda doksisiklin ve hidroksiklorokin uzun süre.
+
+Bu dayanıklılık bir korunma noktası doğurur: ==Coxiella endemik bölgelerden toplanan sütler **pastörizasyonla** güvenli hâle getirilir==; etkeni ısıyla inaktive eden standart yöntem budur.
 
 ## 7.3 Anaplasma ve Ehrlichia
-Bu iki cins ==**akyuvarların içinde (vakuolde, "morula" denen kümeler halinde) çoğalır**== ve *Ixodes* grubu kenelerle bulaşır:
-- ==*Anaplasma phagocytophilum* → insan **granülositik** anaplazmozu== (nötrofilleri/granülositleri enfekte eder). Vektörü ==kenedir (*Ixodes*), sivrisinek/*Culex* değildir.==
-- ==*Ehrlichia chaffeensis* → insan **monositik** erlihiyozu== (monositleri enfekte eder).
+Bu iki cins ==**akyuvarların içinde (vakuolde, "morula" denen kümeler halinde) çoğalır**== ve kenelerle bulaşır:
+- ==*Anaplasma phagocytophilum* → insan **granülositik** anaplazmozu== (nötrofilleri enfekte eder). Vektörü ==kenedir (*Ixodes*), sivrisinek (*Culex*) değildir.==
+- ==*Ehrlichia chaffeensis* → insan **monositik** erlişiyozu== (monositleri enfekte eder; vektör *Amblyomma* kenesi).
 
-İki ince nokta ayrıca önemlidir: ==bazı Rickettsia ve Ehrlichia türleri kenede **transovaryan geçiş** gösterir== (dişiden yumurtaya) — bu, kenenin etkeni hiç konak olmadan yavrularına aktarabilmesi demektir, yani kene hem vektör hem rezervuar gibi davranır; ve ==bu etkenler fagositleri (akyuvarları) enfekte eden intraselüler bakterilerdir.==
+Klinik tablo ateş, baş ağrısı, kas ağrısı, lökopeni, trombositopeni ve karaciğer enzimlerinde yükselmedir; döküntü seyrektir. Tanıda ateşli dönemde periferik yaymada nötrofil ya da monosit içinde morula görülebilir; PCR ve IFA doğrulayıcıdır. Tedavi doksisiklindir ve bekletilmez.
+
+İki ince nokta daha: ==bazı Rickettsia ve Ehrlichia türleri kenede **transovaryan geçiş** gösterir== (dişiden yumurtaya); kene etkeni hiç konak olmadan yavrularına aktarabildiği için hem vektör hem rezervuar gibi davranır; ve ==bu etkenler fagositleri (akyuvarları) enfekte eden intraselüler bakterilerdir.== (Ehrlichia için bu özellik sunuma dayanır; Notlar.)
 
 ## 7.4 Bartonella
-Bartonella, ==damar yapılarına düşkün== bir bakteridir; eritrositleri ve ==endoteli== enfekte eder, hatta ==anjiyogenezi (yeni damar yapımını) uyarır.== Bu yüzden bastığı yerde damar proliferasyonuyla giden tablolar yapar:
-- ==**Basiller anjiyomatoz**: bakteri invazyonu endotel hücrelerinde== görülür; damar proliferasyonu olur (immünsüpresif hastada).
-- ==**Peliozis hepatis**: immünsüpresiflerde en sık *Bartonella henselae*== yapar (karaciğerde kan dolu boşluklar).
-- Kedi tırmığı hastalığı (*B. henselae*), siper ateşi (*B. quintana*, vücut biti).
+Bartonella, ==damar yapılarına düşkün== Gram-negatif bir bakteridir; eritrositleri ve ==endoteli== enfekte eder ve ==anjiyogenezi (yeni damar yapımını) uyarır==. Bu yüzden bastığı yerde damar proliferasyonuyla giden tablolar yapar. Üç tür sınavda ve klinikte öne çıkar:
 
-Tanıda boya kritik: ==*Bartonella henselae* dokuda **Warthin-Starry gümüşleme boyası**== (ve Gomori gümüşleme) ile gösterilir. "Warthin-Starry ile tanı konan vektörel patojen" sorusunun yanıtı *Bartonella henselae*'dir.
+|= Bartonella türleri
+|% 18 22 25 35
+| Tür | Vektör ve rezervuar | Başlıca hastalık | Not
+| *B. henselae* | Kedi ve kedi piresi | Kedi tırmığı hastalığı; basiller anjiyomatoz; peliozis hepatis | ==Warthin-Starry== ile gösterilir
+| *B. quintana* | ==Vücut biti (dışkısı)== | Siper ateşi; basiller anjiyomatoz; endokardit | Evsizlerde ve savaşta
+| *B. bacilliformis* | *Lutzomyia* (tatarcık) | Oroya ateşi, verruga peruana | And Dağları
 
-@DIKKAT Oroya ateşi ve Lutzomyia türü: anahtar ile standart bilgi | ==Oroya ateşi (*Bartonella bacilliformis*) eş zamanlı olarak eritrosit, endotel ve retikülositleri enfekte eder==; vektörü And Dağları'na özgü bir tatarcıktır. Türkiye'de importe olgular dışında beklenmez, çünkü ==vektör *Lutzomyia*'nın ülkemiz iklimine adaptasyonu yoktur== — döngü tamamlanamaz. Tatarcık türü konusunda bir ayrıntıya dikkat: PAÜ sınavları bu eşlemeyi tutarlı biçimde ==*Lutzomyia longipalpis* – *B. bacilliformis*== diye kurar ve sınavda doğru kabul edilen çift budur; eşleme sorularında bunu işaretleyin. Ancak standart mikrobiyolojide *B. bacilliformis*'in asıl vektörü ==*Lutzomyia verrucarum*=='dur; *L. longipalpis* gerçekte Amerika'da **visseral layşmanyaz** vektörüdür. Bu tutarsızlık Notlar'da kayıtlıdır. (Soru-etken çiftlerinde *Phlebotomus papatasi–L. donovani* de doğru kabul edilir.)
+- **Kedi tırmığı hastalığı (*B. henselae*):** kedi tırmığı ya da ısırığından günler sonra ısırık yerinde papül ve bölgesel lenfadenopati; genellikle kendiliğinden geçer.
+- ==**Basiller anjiyomatoz**: bakteri invazyonu endotel hücrelerinde görülür==; HIV ve diğer ağır immün yetmezlikte kırmızı-mor, kanayan damarsal deri nodülleri yapar.
+- ==**Peliozis hepatis**: immünsüpresiflerde en sık *Bartonella henselae*== yapar; karaciğerde ve dalakta kan dolu kistik boşluklar oluşur.
+- **Siper ateşi (*B. quintana*):** vücut biti dışkısıyla (kaşıma yoluyla) bulaşır; 5 günlük ateş atakları ve bacak (kaval) ağrısı yapar; I. Dünya Savaşı siperlerinde sık görüldü, bugün evsizlerde ve alkolizmde görülür. Endokardit nedeni olabilir.
+- **Oroya ateşi (*B. bacilliformis*):** ==eş zamanlı olarak eritrosit, endotel ve retikülositleri enfekte eder==; akut hemolitik anemi yapar; iyileşenlerde deride kırmızı-mor nodüllerle verruga peruana gelişir.
+
+Tanıda boya kritiktir: ==*Bartonella henselae* dokuda **Warthin-Starry gümüşleme boyası** (ve Gomori gümüşleme) ile gösterilir.== Kültür zordur; seroloji ve PCR kullanılır. Basiller anjiyomatozda eritromisin ya da doksisiklin, siper ateşi endokarditinde doksisiklin ve gentamisin verilir.
+
+@DIKKAT Oroya ateşi ve Lutzomyia türü | Oroya ateşi vektörü And Dağları'na özgü bir tatarcıktır; Türkiye'de ancak ithal olgular görülür, çünkü ==vektör *Lutzomyia*'nın ülkemiz iklimine adaptasyonu yoktur== ve döngü tamamlanamaz. PAÜ sınavları bu eşlemeyi tutarlı biçimde ==*Lutzomyia longipalpis* – *B. bacilliformis*== diye kurar. Standart mikrobiyolojide *B. bacilliformis*'in asıl vektörü ==*Lutzomyia verrucarum*=='dur; *L. longipalpis* ise Amerika'da visseral layşmanyaz vektörüdür. Bu tutarsızlık Notlar'da kayıtlıdır. (Soru-etken çiftlerinde *Phlebotomus papatasi–L. donovani* de doğru kabul edilir.)
 
 ## 7.5 Francisella tularensis (tularemi)
-Francisella, bu bölümün "en tehlikeli" bakteresidir ve mikrobiyolojisi tuzaklarla doludur:
-- ==**Gram-negatif** kokobasildir== (zayıf boyanır); "Gram-pozitif, oksidaz pozitif çomak" tarifi **yanlıştır**.
-- Kültürü için besiyerinde ==**sistein** aminoasidi zorunludur== (Francis besiyeri, sistein-glukozlu kanlı agar).
-- ==**Enfektif dozu çok düşüktür**== (birkaç bakteri yeter); bu yüzden enfekte hayvana temasla bulaş yüksektir ve ==**A kategorisi biyoterörizm** ajanıdır.==
-- ==Makrofaj içinde çoğalır ve hücreyi **apoptoza** uğratır (kaspaz 9/3)==; fagolizozomdan kaçar. Doğadaki serbest amiplerin içinde de yaşayabilir.
+### Etken ve mikrobiyolojisi
+Francisella, bu bölümün "en tehlikeli" bakterisidir:
+- ==**Gram-negatif** kokobasildir== (zayıf boyanır); "Gram-pozitif, oksidaz pozitif çomak" tarifi yanlıştır.
+- Kültürü için besiyerinde ==**sistein** aminoasidi zorunludur== (sistein-glukozlu kanlı agar); yapay besiyerinde zor ürer ve laboratuvarda çalışanı enfekte edebilir.
+- ==**Enfektif dozu çok düşüktür**== (birkaç bakteri yeter); ==**A kategorisi biyoterörizm** ajanıdır.==
+- ==Makrofaj içinde çoğalır ve hücreyi **apoptoza** uğratır (kaspaz 9/3)==; fagolizozomdan kaçar. Doğada serbest amiplerin içinde de yaşar.
 - Antijenik olarak ==*Brucella* O9 ve *Yersinia enterocolitica* ile çapraz reaksiyon== verir.
-- ==Ülkemizde en sık **orofaringeal (orofarengeal)** tularemidir== (kontamine su kaynaklı); glandüler/okuloglandüler diğer formlardır.
 - ==Dokuda **Gram boyama** ile gösterilerek tanı konabilir== (Bartonella'nın Warthin-Starry'sinden farklı olarak).
+
+### Bulaş ve klinik formlar
+Rezervuar yaban tavşanı, kemirgen ve diğer küçük memelilerdir. İnsana şu yollarla geçer: enfekte hayvan dokusuyla temas (deri, konjonktiva), **kene ısırığı** (*Dermacentor*, *Amblyomma*, *Ixodes*), kan emen sineklerin mekanik taşıması, **kontamine su ve gıda** ve toz aerosolünün solunması (saman ve tahıl işleri). İnsandan insana bulaş yoktur. Giriş kapısı klinik formu belirler:
+
+|= Tularemi klinik formları
+|% 26 38 36
+| Form | Giriş ve bulgu | Not
+| Ülseroglandüler | Deri girişi; ısırık yerinde ülser ve bölgesel lenfadenopati | Dünyada en sık form
+| Glandüler | Ülsersiz bölgesel lenfadenopati | Giriş yeri belli olmayabilir
+| Okuloglandüler | Konjonktiva girişi; tek taraflı konjonktivit ve kulak önü lenf nodu | Göze bulaşmış el ya da su sıçraması
+| ==Orofaringeal== | Kontamine su ve gıda; eksüdatif farenjit, tonsillit ve boyun lenfadenopatisi | ==Ülkemizde en sık form==
+| Pnömonik | Aerosol solunması; zatürre | En ağır form; biyoterör senaryosu
+| Tifoidal (septisemik) | Giriş belirsiz; ateş ve halsizlik, lenfadenopati yok | Tanısı geçtir
+
+**Tanı:** seroloji (tüp aglütinasyonu ya da ELISA; ikinci örnekte dört kat artış), PCR; kültür yalnızca biyogüvenlik koşullarında yapılır. **Tedavi:** streptomisin ya da gentamisin (aminoglikozit); hafif olgularda (özellikle orofaringeal) doksisiklin ya da siprofloksasin. Beta-laktamlar etkisizdir. **Korunma:** suyun klorlanması ve kaynatılması, hayvan işlerinde eldiven, etin iyi pişirilmesi ve kene önlemi.
 
 @OZET
 - Rickettsia sitoplazmada çoğalır (fagozomdan kaçar), endotel/vaskülit; Coxiella asidik fagolizozomda çoğalır, vektörsüz (toz/süt), pastörizasyonla önlenir; Anaplasma/Ehrlichia akyuvarda (morula), Ixodes kenesi.
-- R. conorii = Benekli Akdeniz ateşi, kene, eskar/tache noire, G6PD'de ağır. R. mooseri = endemik tifüs, pire dışkısı. R. prowazekii = epidemik tifüs, vücut biti, B kategori biyoterör.
-- Weil-Felix: Proteus OX antijenleri. Orientia tsutsugamushi yalnız OX-K (+).
-- Bartonella: endotel + anjiyogenez (basiller anjiyomatoz, peliozis hepatis = B. henselae); Warthin-Starry/Gomori gümüşleme ile tanı. Oroya ateşi = B. bacilliformis, Lutzomyia; TR'de vektör yok.
-- Francisella tularensis: Gram-negatif, sistein gerektirir, düşük enfektif doz, A kategori biyoterör, makrofajda apoptoz; TR'de orofaringeal tip; Gram boyama ile tanı; Brucella O9/Yersinia çapraz reaksiyon.
+- Epidemik tifüs = R. prowazekii, vücut biti, dışkı + kaşıma (ısırıkla değil), iç çamaşırı dikişleri; savaş, kıtlık, kalabalık (su baskını değil); Brill–Zinsser = yıllar sonra hafif relaps; OX-19; B kategori biyoterör. Endemik tifüs = R. typhi, sıçan piresi dışkısı. R. conorii = Benekli Akdeniz ateşi, kene, eskar/tache noire, G6PD'de ağır. Orientia = trombikulid akar, yalnız OX-K.
+- Weil-Felix: Proteus OX antijenleri riketsiya antikorlarıyla çapraz reaksiyon verir. Tedavi doksisiklin.
+- Bartonella: endotel + anjiyogenez; B. henselae = kedi tırmığı, basiller anjiyomatoz, peliozis hepatis (Warthin-Starry); B. quintana = siper ateşi, vücut biti dışkısı; B. bacilliformis = Oroya ateşi, Lutzomyia, TR'de vektör yok.
+- Francisella tularensis: Gram-negatif, sistein, düşük enfektif doz, A kategori biyoterör, makrofajda apoptoz; TR'de orofaringeal tip (su); ülseroglandüler en sık dünyada; aminoglikozit; Brucella O9 ve Yersinia çapraz reaksiyon; Gram boyama ile tanı.
 @/OZET
 @SORULAR
