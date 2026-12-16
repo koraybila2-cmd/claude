@@ -1,6 +1,6 @@
-# 1 | Ateş: vücut ısısı, pirojenler ve ateş tipleri | s1
+# 1 | Ateş: vücut ısısı, pirojenler, ateş tipleri ve ateşin yönetimi | s1
 @KANCA Ateş bir hastalık değildir; vücudun bilinçli olarak yükselttiği bir ayardır. Termostatı 37'den 39'a kuran biziz — mikrop değil. || Modül 8 · Ateş-NBA sunumu (Tüzün)
-@HEDEF Vücut ısısının nerede, nasıl düzenlendiğini ve ölçüm yerleri arasındaki farkı açıklamak ;; Eksojen pirojenden PGE₂'ye uzanan ateş yolağını adım adım kurmak ;; Akut faz reaktanlarının hangisinin arttığını, hangisinin azaldığını ayırmak ;; Ateş eğrisini ve nabız-ateş ilişkisini tanıya çevirmek; hipertermiyi ateşten ayırmak
+@HEDEF Vücut ısısının nerede, nasıl düzenlendiğini ve ölçüm yerleri arasındaki farkı açıklamak ;; Eksojen pirojenden PGE₂'ye uzanan ateş yolağını adım adım kurmak ;; Ateş, hipertermi, hiperpireksi ve hipotermiyi birbirinden ayırmak ;; Akut faz reaktanlarının hangisinin neden arttığını, hangisinin neden azaldığını söylemek ;; Ateş eğrisini ve nabız-ateş ilişkisini tanıya çevirmek ;; Ateşli hastada öykü ve muayene sırasını kurmak; antipiretiğin ne zaman gerektiğini ve hangi ilacın hangi riski taşıdığını açıklamak
 @KAVRAMLAR
 Set-noktası | Hipotalamusun "olması gereken" diye kabul ettiği hedef vücut ısısı. Termostatın ayar düğmesi gibidir; ateşte bu düğme yukarı çekilir.
 Pirojen | Ateş yapan madde. **Endojen** = vücudun kendi sitokinleri (IL-1, IL-6, TNF). **Eksojen** = dışarıdan gelen (bakteri LPS'si gibi).
@@ -9,22 +9,46 @@ PGE₂ | Prostaglandin E₂. Ateş yolağının son ortak molekülü; set-noktas
 OVLT | Organum vasculosum laminae terminalis. Hipotalamus yakınında kan-beyin engelinin "açık" olduğu, sitokinlerin beyne ulaşabildiği küçük pencere.
 Akut faz reaktanı | İltihapta karaciğerin plazmaya salımını artırdığı (ya da azalttığı) proteinler (CRP, ferritin; albümin).
 Hipertermi | Set-noktası normalken ısının kontrolsüz yükselmesi. Ateşten farkı: antipiretik işe yaramaz.
+Hipotermi | Derin vücut ısısının 35 °C ve altına inmesi.
+Rölatif bradikardi | Ateşe göre beklenenden yavaş nabız. Normalde ateş yükseldikçe kalp hızlanır; bazı hastalıklarda bu uyum bozulur (Faget belirtisi).
+Antipiretik | Ateş düşürücü ilaç (parasetamol, ibuprofen gibi). COX enzimini baskılayarak PGE₂ yapımını azaltır, set-noktasını aşağı çeker.
+NSAİİ | Non-steroid antienflamatuvar ilaç (ibuprofen, naproksen, aspirin). COX-1 ve COX-2'yi birlikte baskılar; ateşi düşürür, ağrıyı ve inflamasyonu azaltır.
+Febril konvülsiyon | Ateşle birlikte gelişen, beyin enfeksiyonu olmayan çocukluk çağı nöbeti.
+Hileli (yapay) ateş | Hastanın kendi yarattığı, gerçek bir hastalığa dayanmayan ateş.
 @/KAVRAMLAR
 
-## 1.1 Vücut ısısı ve termoregülasyon
-Vücut, enzimlerin ve zar işlevlerinin dar bir ısı aralığında çalıştığı kimyasal bir fabrikadır; bu yüzden ısısını ısrarla sabit tutar. ==Isı denetim merkezi hipotalamustur==, ve hipotalamusta düzenlenen ısı ==pratik olarak aort kanının ısısına eşittir==. Bunu bir benzetmeyle düşünün: binanın termostatı kazan dairesine değil, ana dönüş borusundaki suya bakar; çünkü o su tüm binanın ortalama sıcaklığını taşır. Aort kanı da iç organların ısısını taşıyan "ana boru"dur.
+## 1.1 Vücut ısısı, termoregülasyon ve ateşin tanımı
+**Ateş**, enfeksiyon ya da herhangi bir inflamasyon sonucunda vücut ısısının normal sınırların üstüne çıkmasıdır; hastalığa verilen fizyolojik ve karmaşık bir tepkidir. Bu tanımdan üç sonuç çıkar. Birincisi, ateş bir hastalık değil **belirtidir**: arkasında bir neden vardır ve tedavi edilmesi gereken çoğu zaman ateşin kendisi değil o nedendir. İkincisi, ateş vücudun ürettiği bir savunma mekanizmasıdır; bunun gerekçesi 1.6'da anlatılıyor. Üçüncüsü, ateşin oluşabilmesi için bağışıklık sisteminin işler durumda olması gerekir, çünkü ateşi başlatan sitokinleri (1.2) bağışıklık hücreleri yapar; bağışıklığı zayıf kişide aynı enfeksiyon ateşsiz seyredebilir (1.5).
 
-Bu yüzden ölçüm yerine göre bulduğumuz değer değişir. Aort ısısına **en yakın** ölçümler ==kulak zarı (timpanik) ve özofagus== ısılarıdır. Aort ısısıyla karşılaştırıldığında: ==oral ısı yaklaşık 0,25 °C daha düşük==, ==rektal ısı yaklaşık 0,5 °C daha yüksek==, ==koltuk altı (aksiller) ısı ise yaklaşık 0,9 °C daha düşük== okunur. Normal oral ısı 36,8 ± 0,4 °C'dir ve gün içinde sirkadiyen ritimle ==yaklaşık 0,5 °C== oynar (sabah en düşük, öğleden sonra en yüksek).
+Vücut, enzimlerin ve zar işlevlerinin dar bir ısı aralığında çalıştığı kimyasal bir fabrikadır; bu yüzden ısısını ısrarla sabit tutar. Bu işi yapan düzeneğe **termoregülasyon sistemi** denir ve üç görevi vardır: hücre işlevlerinin sürmesini sağlamak, metabolizmanın açığa çıkardığı ısının birikmesini önlemek ve ortam ısısı değişse de derin vücut ısısını korumak. ==Isı denetim merkezi hipotalamustur==, ve hipotalamusta düzenlenen ısı ==pratik olarak aort kanının ısısına eşittir==. Bunu bir benzetmeyle düşünün: binanın termostatı kazan dairesine değil, ana dönüş borusundaki suya bakar; çünkü o su tüm binanın ortalama sıcaklığını taşır. Aort kanı da iç organların ısısını taşıyan "ana boru"dur.
+
+Isı; pulmoner arterden, özofagustan, ağızdan (oral), rektumdan, koltuk altından (aksiller) ve kulak zarından (timpanik membran) ölçülebilir. Ölçüm yerine göre bulduğumuz değer değişir, çünkü her yer aort kanına farklı uzaklıktadır. Aort ısısına **en yakın** ölçümler ==kulak zarı (timpanik) ve özofagus== ısılarıdır. Aort ısısıyla karşılaştırıldığında: ==oral ısı yaklaşık 0,25 °C daha düşük==, ==rektal ısı yaklaşık 0,5 °C daha yüksek==, ==koltuk altı (aksiller) ısı ise yaklaşık 0,9 °C daha düşük== okunur. Normal oral ısı 36,8 ± 0,4 °C'dir ve gün içinde sirkadiyen (gece-gündüz) ritimle ==yaklaşık 0,5 °C== oynar (bazı kişilerde fark 1 °C'ye varır); sabah en düşük, öğleden sonra en yüksektir.
 
 Klinikte ateş eşiği keyfi değil, bu sirkadiyen ritme göre konur. 2026-27 sunumundaki tanım şudur: **ateş, sabahın erken saatlerinde ≥ 37,2 °C (99,0 °F) ya da günün herhangi bir saatinde ≥ 37,8 °C (100 °F) ölçülen ısıdır.** Sabah eşiğinin daha düşük olmasının nedeni basittir: sabah ısı günün en dip noktasındadır; o saatte bile 37,2'yi aşan bir değer, akşama doğru çok daha yükseğe çıkacak demektir. Buna karşılık **38,3 °C (101 °F)** daha katı, "kesin klinik ateş" eşiğidir ve özellikle nedeni bilinmeyen ateş (NBA) tanımında kullanılır (Bölüm 2).
 
 **Dikkat:** 2025-26 sunumu aynı sayıları ters yönden veriyordu: sabah ≤ 37,2 °C ve öğleden sonra ≤ 37,8 °C'yi normalin üst sınırı ("ateş değildir"), ≥ 38,3 °C'yi klinik ateş sayıyordu; bazı kaynaklar da 38,0 °C kullanır. İki tanım çelişmez, farklı amaca hizmet eder: 37,2 / 37,8 "ateş var mı?" sorusunu (duyarlı eşik), 38,3 ise "araştırılması gereken, kesin ateş" sorusunu (özgül eşik) cevaplar.
 
+### Ateşe yol açan durumlar
+Ateş yolağı nedene bakılmaksızın aynıdır (pirojen sitokinler → PGE₂ → set-noktası); nedenler yalnızca sitokinleri harekete geçiren olayda ayrılır. Dokuz grup vardır:
+
+|= Ateşin nedenleri ve her grubun sitokinleri nasıl harekete geçirdiği
+|% 22 34 44
+| Neden grubu | Örnekler | Ateşin kaynağı
+| Enfeksiyon | Bakteri, virüs, mantar ve parazit enfeksiyonları | Mikroorganizma ürünleri (LPS, toksin) makrofajları uyarır; bunlar eksojen pirojendir
+| Neoplazm | Lenfoma, lösemi, böbrek hücreli karsinom | Tümör hücresi pirojen sitokinleri (IL-6 gibi) kendisi üretebilir; tümörün ölen kısmı da inflamasyon başlatır
+| Kollajen-vasküler ve otoimmün hastalıklar | SLE, vaskülitler, erişkin Still hastalığı, romatoid artrit | Bağışıklık kompleksleri ve otoreaktif hücreler sitokin salgılatır
+| İlaç ateşi | Beta-laktamlar, sulfonamidler, fenitoin, metildopa | Çoğu kez aşırı duyarlılık tepkisidir; ilaç kesilince ateş düşer (2.3)
+| Endokrinopati | Hipertiroidi, feokromositoma | Isı üretimi artar (çoğu kez set-noktası yükselmeden; bkz. hipertermi, 1.6)
+| Hematom | Kas içi, retroperitoneal ya da ameliyat alanı kanaması | Dokuda biriken kanın yıkımı ve çevre doku hasarı inflamasyon sitokinlerini salgılatır
+| Doku enfarktüsü | Miyokard enfarktüsü, pulmoner emboli, bağırsak iskemisi | Ölen doku temizlenirken makrofajlar IL-1, IL-6 ve TNF salgılar
+| Travma | Kırık, ezilme yaralanması, cerrahi girişim | Doku hasarı aynı inflamatuvar sitokin zincirini başlatır
+| Hileli (yapay) ateş | Termometreyi ısıtma, kendine pirojen madde enjekte etme | Gerçek bir set-noktası yükselmesi olmayabilir; ısı ile nabız, titreme ve terleme birbirini tutmaz
+
 ## 1.2 Pirojenler ve ateşin oluşumu
 Şimdi en önemli mekanizmayı adım adım kuralım. ==Ateş, termoregülatuvar merkezin set-noktasının yükselmesidir==; vücut bozulmaz, yeni ve yüksek bir hedefe göre çalışır. Yolağı şöyle izleyin:
 
-1. **Eksojen pirojen gelir.** Dışarıdan gelen ateş yapıcılar: ==Gram-negatif bakterilerin lipopolisakkariti (LPS, endotoksin)==, Gram-pozitiflerin peptidoglikan ve teikoik asidi, ekzotoksinler, virüsler, BCG, bazı antijenler, enflamatuvar ajanlar (asbest-silika) ve bazı ilaçlar. Bunlar ateşi **doğrudan** yapmaz; aracıyı uyarır.
-2. **Makrofaj ve monositler uyarılır.** Eksojen pirojeni tanıyan bu hücreler kendi sinyal moleküllerini üretir.
+1. **Eksojen pirojen gelir.** Dışarıdan gelen ateş yapıcılar: ==Gram-negatif bakterilerin lipopolisakkariti (LPS, endotoksin)==, Gram-pozitiflerin peptidoglikan ve teikoik asidi, ekzotoksinler, virüsler (hemaglütinin ve çift sarmallı RNA gibi bileşenleri), mantarlar, bitki lektinleri, BCG gibi antijenler, enflamatuvar ajanlar (asbest-silika) ve bazı ilaçlar. Bunlar ateşi **doğrudan** yapmaz; aracıyı uyarır.
+2. **Makrofaj ve monositler uyarılır.** Eksojen pirojeni tanıyan bu hücreler (lenfosit, nötrofil, endotel ve glia hücreleri de katkı verir) kendi sinyal moleküllerini üretir.
 3. **Endojen pirojenler salınır.** Bunlar ==IL-1, IL-6, TNF-α (ve TNF-β), interferonlardır==. "Endojen" denmesinin nedeni vücudun kendi ürettiği maddeler olmasıdır. Monosit ve makrofajlardan salınıp sitokin olarak davranır, kan yoluyla hipotalamusa gider.
 4. **Beyne iki yoldan haber ulaşır.** Birincisi **humoral yol**: sitokinler kan dolaşımıyla gelir ama kan-beyin engelini geçemez; bu yüzden engelin açık olduğu pencereden, ==OVLT ve preoptik alandan== etki ederler. İkincisi **nöral yol**: kana karışan pirojenle ilk karşılaşan hücreler karaciğerin makrofajları olan **Kupffer hücreleridir**; bunlar yerinde PGE₂ üretir ve bu sinyal **vagus sinirinin hepatik dalı** üzerinden beyne taşınır. Nöral yol, kandaki sitokin düzeyi yükselmeden önce bile ateşi başlatabildiği için ateşin neden bu kadar hızlı çıktığını açıklar.
 5. **COX-2 → PGE₂.** Sitokinler hipotalamusta ==siklooksijenaz-2 (COX-2) enzimini== aktive eder; araşidonik asitten ==prostaglandin E₂ (PGE₂)== sentezlenir. PGE₂ ateşin **anahtar, son ortak molekülüdür**.
@@ -33,20 +57,40 @@ Klinikte ateş eşiği keyfi değil, bu sirkadiyen ritme göre konur. 2026-27 su
 
 @SEKIL ates_yolagi | Ateşin oluşum yolağı: eksojen pirojen → makrofaj → endojen pirojen (IL-1/IL-6/TNF) → OVLT → COX-2 → PGE₂ → set-noktası. Her ok bir sonraki basamağı tetikler.
 
-İşte buradan çok işe yarayan bir klinik gözlem çıkar: **ateş yükselirken hasta neden üşür ve titrer?** Çünkü set-noktası bir anda 39'a çıkmıştır ama vücut hâlâ 37'dedir; beyin "ben üşüyorum" sanır ve ısı üretmek için titretir, damarları kasar. Isı 39'a ulaşınca titreme durur. Antipiretik (parasetamol, NSAİİ) ==COX enzimini bloke edip PGE₂'yi keserek set-noktasını düşürür==; bu kez gerçek ısı set-noktasının üstünde kalır ve vücut terleyerek, damarları açarak ısı atar.
+Vücudun davranışı, gerçek ısı ile set-noktası arasındaki farka göre belirlenir; bu yüzden ateşin üç evresinde hasta farklı hisseder. **Ateş yükselirken hasta neden üşür ve titrer?** Çünkü set-noktası bir anda 39'a çıkmıştır ama vücut hâlâ 37'dedir; beyin "ben üşüyorum" sanır, ısı üretmek için titretir, ısı kaybını azaltmak için deri damarlarını daraltır ve terlemeyi durdurur.
 
-Son olarak sayısal iki kural ezberlenmelidir: ==her 1 °C ateş metabolizmayı ~%10, nabzı ~10-20/dk artırır.==
+|= Ateşin üç evresi: vücut set-noktasını nasıl kovalar?
+|% 14 28 34 24
+| Evre | Set-noktası ile gerçek ısı | Vücut ne yapar? | Hasta ne yaşar?
+| Yükselme | Set-noktası yüksek, gerçek ısı onun altında | Deri damarları büzülür (ısı kaybı azalır), titreme ısı üretir, terleme baskılanır | Üşüme, titreme; cilt soğuk ve soluk
+| Plato | Gerçek ısı set-noktasına ulaşmıştır | Isı üretimi ile kaybı dengededir | Titreme durur; hasta sıcak hisseder
+| Düşme | Set-noktası aşağı inmiştir (pirojen çekilmiş ya da antipiretik verilmiştir); gerçek ısı onun üstünde | Deri damarları genişler, terleme başlar | Terleme; cilt sıcak ve kırmızı
 
-@BIL Ateş neden "akıllı" bir savunmadır? | Ateş rastgele bir arıza değil, ==organizmanın bilinçli ayarladığı bir savunma yanıtıdır==. Pek çok mikrobun üreme hızı 37 °C'ye göre optimize olmuştur; birkaç derecelik artış hem onları yavaşlatır hem de bağışıklık hücrelerini hızlandırır.
+Üşüme ve titreme ateşin çıktığını, terleme düştüğünü gösterir. Antipiretik (parasetamol, NSAİİ) ==COX enzimini bloke edip PGE₂'yi keserek set-noktasını düşürür==; bu kez gerçek ısı set-noktasının üstünde kalır ve vücut terleyerek, damarlarını açarak ısı atar. Antipiretiklerin ayrıntısı 1.8'dedir.
 
 ## 1.3 Akut faz yanıtı
 Aynı sitokinler (IL-1, IL-6, TNF) karaciğere de ulaşır ve bir grup plazma proteininin üretimini yeniden ayarlar. Buna **akut faz yanıtı** denir. Mantığı basittir: vücut savaşa hazırlanırken bazı proteinleri çoğaltır, bazılarını ise öncelik dışı bırakıp azaltır.
 
 ==Artan (pozitif) akut faz reaktanları==: CRP, ferritin, hepsidin, **prokalsitonin**, haptoglobin, fibrinojen, serüloplazmin, serum amiloid A, kompleman, α₁-antitripsin. ==Azalan (negatif) akut faz reaktanları==: **albümin, transferrin**, transtiretin (prealbümin), IGF-1, tiroksin bağlayan globulin (TBG), faktör XII.
 
-Mekanizmayı "neden" ile bağlayın: demiri ortamdan çekmek bakteriyi aç bırakır, bu yüzden demir depolayan **ferritin** ve demir emilimini kısan **hepsidin** artar, demir taşıyan **transferrin** azalır. **Prokalsitonin** özellikle bakteriyel enfeksiyonda belirgin yükselir ve viralden ayırmada kullanılır.
+Mekanizmayı "neden" ile bağlayın: demiri ortamdan çekmek bakteriyi aç bırakır, bu yüzden demir depolayan **ferritin** ve demir emilimini kısan **hepsidin** artar, demir taşıyan **transferrin** azalır. Her reaktanın yönünün bir gerekçesi vardır:
 
-@DIKKAT Haptoglobin tuzağı: "azalması beklenmez" | Haptoglobin bir ==**pozitif** akut faz reaktanıdır==; enfeksiyon/inflamasyonda (infektif endokardit, ürosepsis) karaciğerden yapımı artar, yani **yükselir**. Bu yüzden "endokarditte/sepsiste beklenmeyen laboratuvar bulgusu" sorusunda cevap ==haptoglobin azalması==dır — çünkü azalması değil artması beklenir. "Artan akut faz reaktanı hangisidir?" sorusunda ise cevap ==prokalsitonindir==. (Gerçek dünyada belirgin hemoliz olursa haptoglobin serbest hemoglobine bağlanıp tükenebilir; ama bu modülün sorularında çıpa hemoliz değil akut faz yanıtıdır — soru kökünü dikkatle okuyun.)
+|= Akut faz reaktanları: yön ve gerekçe
+|% 24 11 65
+| Reaktan | Yön | Neden bu yönde?
+| CRP (C-reaktif protein) | Artar | Mikrobun yüzeyindeki fosforilkolini tanıyıp bağlanır, kompleman sistemini uyarır ve fagositozu kolaylaştırır; IL-6 uyarısıyla karaciğerde birkaç saat içinde yapılır, enfeksiyon tedavi edilince hızla düşer
+| Prokalsitonin | Artar | Bakteriyel enfeksiyonda belirgin yükselir; viral enfeksiyonda interferon yapımı salımını baskıladığı için çok az yükselir, bu yüzden bakteriyel-viral ayrımına yardım eder
+| Ferritin, hepsidin | Artar | Demiri hücre içinde tutarak bakteriye demir sağlanmasını engeller
+| Haptoglobin | Artar | Serbest hemoglobine bağlanarak demiri bakteriden saklar
+| Fibrinojen | Artar | Pıhtı ağıyla enfeksiyon odağını sınırlar; eritrositlerin birbirine yapışıp çabuk çökmesine (sedimantasyon hızının yükselmesine) yol açar
+| Serüloplazmin, serum amiloid A, kompleman, α₁-antitripsin | Artar | Serüloplazmin bakır taşır ve antioksidan etki yapar; kompleman mikrobu işaretleyip yok eder; α₁-antitripsin proteaz inhibitörüdür ve doku hasarını sınırlar; serum amiloid A uzun süren inflamasyonda AA amiloidozunun öncüsüdür
+| Albümin | Azalır | Karaciğer üretimini savunma proteinlerine kaydırır; kılcal geçirgenlik arttığı için albümin dokuya sızar
+| Transferrin | Azalır | Demir taşıyıcısı azalınca bakteriye demir sunulmaz
+| Transtiretin, IGF-1, TBG, faktör XII | Azalır | Karaciğerin üretimi öncelik dışı proteinlerden kısılır
+
+CRP ile eritrosit sedimantasyon hızı (ESR) aynı olayı farklı hızlarda gösterir. CRP inflamasyonun ilk saatlerinde yükselir ve tedaviyle günler içinde düşer. ESR ise tüpte kırmızı hücrelerin çökme hızıdır; fibrinojen ve immünglobülinler eritrositleri birbirine yapıştırıp "rulo" yaptığında hücreler daha hızlı çöker. Bu birikim yavaş oluştuğu için ESR günlerde yükselir ve haftalarda düşer.
+
+@DIKKAT Haptoglobin: neden azalması beklenmez? | Haptoglobin bir ==**pozitif** akut faz reaktanıdır==; enfeksiyon ve inflamasyonda karaciğerden yapımı artar, yani plazmada **yükselir**. Bu nedenle infektif endokardit ya da ürosepsis gibi inflamatuvar tablolarda ==haptoglobin azalması== beklenen bir bulgu değildir; beklenen artmasıdır. Haptoglobinin düşmesi başka bir olaya işaret eder: belirgin hemolizde serbest hemoglobine bağlanıp tükenir. Plazmada artan akut faz reaktanlarına örnek olarak ==prokalsitonin==, CRP, ferritin ve fibrinojen verilir.
 
 ## 1.4 Ateş tipleri (paternler)
 Ateşin gün içindeki eğrisi (ısı grafiği) çoğu zaman tanıya yol gösterir. Dört temel paterni ve klinik karşılıklarını ayırın:
@@ -58,34 +102,280 @@ Ateşin gün içindeki eğrisi (ısı grafiği) çoğu zaman tanıya yol göster
 
 Ek olarak ==**undulan (dalgalı) ateş**== (*febris undulans*; yavaşça yükselir, birkaç gün yüksek kalır, yavaşça düşer, birkaç gün normal seyredip yeniden yükselir; klasik olarak **bruselloz**, ayrıca Hodgkin hastalığı) ve **subfebril ateş** (37-37,7 °C arası; tüberküloz, fokal enfeksiyonlar, bazı maligniteler) tanınmalıdır.
 
-@SEKIL ates_tipleri | Ateş tiplerinin eğrileri. Remittan ve intermittan ayrımı sınavda en sık sorulandır: fark remittanda ısının normale inmemesi, intermittanda en az bir kez inmesidir.
+@SEKIL ates_tipleri | Ateş tiplerinin eğrileri. Remittan ile intermittanı ayıran tek ölçüt ısının normale inip inmemesidir: remittanda hiç inmez, intermittanda günde en az bir kez iner.
+
+|= Ateş tipleri bir bakışta
+|% 14 30 18 38
+| Tip | Gün içi fark ve seyir | Normale iner mi? | Tipik örnekler
+| Kontinü | 1 °C'den az; haftalarca yüksek | Hayır | Tifo, tularemi, psittakoz, bruselloz, kızıl, infektif endokardit, riketsiyozlar, lober pnömoni, ilaç ateşi
+| Remittan | 1 °C'den fazla | Hayır, hiç inmez | Üst solunum yolu enfeksiyonu, tüberküloz, Lejyoner hastalığı, mikoplazma
+| İntermittan | 1 °C'den fazla (hektik: 3-5 °C) | Evet, günde en az bir kez | Sıtma, kala-azar, Still hastalığı, miliyer tüberküloz, piyojenik apse, septisemi
+| Rekürren | 3-5 gün yüksek, aniden düşer; ateşsiz dönemden sonra tekrarlar | Evet, ateşsiz dönemde | *Borrelia* (dönek ateş), bruselloz, sarı humma, fare ısırığı hastalığı
+| Undulan | Yavaş yükselir, yavaş düşer; dalgalar haftalarca sürer | Dalgalar arasında normale iner | Bruselloz, Hodgkin hastalığı
+| Subfebril | 37-37,7 °C arasında kalır | Ateş eşiğine hiç çıkmaz | Tüberküloz, fokal enfeksiyonlar, bazı maligniteler
 
 ## 1.5 Nabız–ateş ilişkisi
-Normalde ateş yükseldikçe nabız da artar (her 1 °C için ~10-18/dk). Bu beklentinin bozulması tanı ipucudur.
+Normalde ateş yükseldikçe nabız da artar (her 1 °C için ~10-20/dk). Bunun nedeni basittir: ısı arttıkça metabolizma hızlanır, doku oksijen ihtiyacı yükselir ve kalp debiyi artırmak için hızlanır. Bu beklentinin bozulması tanı ipucudur.
 
-==**Rölatif bradikardi (Faget belirtisi):**== Ateş yüksek ama nabız beklenenden ==düşük==. Nabzı yükseltmesi gereken ateşe karşı nabzın "tembel" kalması, etkenin kalbi uyaran mekanizmayı baskıladığını düşündürür. Görüldüğü durumlar: **tifo (S. Typhi), bruselloz, Lejyoner hastalığı, leptospiroz, Q humması, ilaç ateşi, santral (beyin kaynaklı) ateş ve yapay (factitious) ateş**. Akut endokarditte rölatif bradikardi **beklenmez** (kalp zaten taşikardiktir).
+==**Rölatif bradikardi (Faget belirtisi):**== Ateş yüksek ama nabız beklenenden ==düşük==. Nabzı yükseltmesi gereken ateşe karşı nabzın "tembel" kalması, etkenin ya da toksininin kalp hızını belirleyen düzeneği etkilediğini düşündürür; kesin mekanizma tam açık değildir. Görüldüğü durumlar: **tifo (*S.* Typhi), tularemi, epidemik tifüs, Lejyoner hastalığı, leptospiroz, psittakoz, bruselloz, mikoplazma pnömonisi, kabakulak, sarı humma ve Q humması**; bunların çoğu hücre içinde yaşayan etkenlerdir. Enfeksiyon dışı nedenler **santral (beyin kaynaklı) ateş, lenfoma, ilaç ateşi ve yapay (factitious) ateştir**. **Kafa içi basıncı artmış bakteriyel menenjitte** de bradikardi görülür; burada neden etkenin kendisi değil beyin basıncıdır: basınç beyin kan akımını azaltınca vazomotor merkez kan basıncını yükseltir, baroreseptör refleksi kalbi yavaşlatır (Cushing refleksi). Akut endokarditte rölatif bradikardi **beklenmez** (kalp zaten taşikardiktir).
 
-==**Rölatif taşikardi:**== Ateşe göre nabız **aşırı** yüksek. Klasik örnekler **difteri** (toksinin miyokarda etkisi) ve **Klostridium sepsisi/miyonekrozudur**.
+==**Rölatif taşikardi:**== Ateşe göre nabız **aşırı** yüksek. Enfeksiyonlarda nadirdir; klasik örnekler **difteri** (toksin doğrudan kalp kasını bozar, miyokardit yapar) ve **klostridiyum sepsisidir** (toksinlerin kalp kasını ve dolaşımı çökertmesi).
 
-@KLINIK Ateşi yükselmeyen hasta | Bazı gruplarda enfeksiyona rağmen ateş cevabı **zayıf ya da yok**tur; ateşin olmaması enfeksiyonu dışlamaz. Bu gruplar: ==ileri yaş, üremik hastalar (kronik böbrek yetmezliği)==, yenidoğanlar, kortikosteroid/immünsüpresif alanlar, alkolikler ve ağır sepsisin son evresi. Bu hastalarda enfeksiyonu lökositoz, CRP/prokalsitonin ve klinik bozulma ile yakalarsınız.
+|= Nabız-ateş uyumu: beklenen, rölatif bradikardi ve rölatif taşikardi
+|% 22 40 38
+| Durum | Hangi tablolarda? | Neden?
+| Beklenen uyum | Akut endokardit ve çoğu bakteriyel enfeksiyon | Isı ve inflamasyon kalbi hızlandırır
+| Rölatif bradikardi | Tifo, tularemi, epidemik tifüs, Lejyoner hastalığı, leptospiroz, psittakoz, bruselloz, mikoplazma pnömonisi, kabakulak, sarı humma, Q humması; kafa içi basıncı artmış menenjit; santral ateş, lenfoma, ilaç ateşi, yapay ateş | Hücre içi etkenlerde toksin ve sitokinlerin kalp hızı düzenini etkilemesi öne sürülür; menenjitte Cushing refleksi
+| Rölatif taşikardi | Difteri, klostridiyum sepsisi | Toksin kalp kasına doğrudan etki eder
 
-## 1.6 Ateşin etkileri, hipertermi ve hiperpireksi
-**Ateşin yararları** (neden bazen dokunmayız): interferon üretimini ve etkinliğini artırır, ==T hücre proliferasyonunu artırır==, demiri ortamdan çekerek bakteriyi aç bırakır, lökosit göçü ve fagositozu hızlandırır, bazı mikropların üremesini doğrudan baskılar. **Zararları**: metabolik ve kardiyak yük, dehidratasyon, deliryum, febril konvülsiyon, protein katabolizması. Sınav tam da bu ayrımı sorar: ==interferon sentezinde artış ve T hücre proliferasyonunda artış ateşin ZARARLI etkisi değildir==, yararıdır.
+@KLINIK Ateşi yükselmeyen hasta | Bazı gruplarda enfeksiyona rağmen ateş cevabı **zayıf ya da yok**tur; ateşin olmaması enfeksiyonu dışlamaz. Ateşi başlatan sitokin yanıtı sağlam bir bağışıklığa dayandığı için bu gruplar: ==ileri yaş, üremik hastalar (kronik böbrek yetmezliği)==, yenidoğanlar, kortikosteroid/immünsüpresif alanlar, alkolikler ve ağır sepsisin son evresidir. Bu hastalarda enfeksiyonu lökositoz, CRP/prokalsitonin ve klinik bozulma ile yakalarsınız. Yaşlıda ateş eşiğinin neden daha düşük alındığı 2.3'te anlatılıyor.
 
-**Hipertermi ateş değildir.** Hipertermide ==set-noktası normaldir==; sorun, ısı üretiminin ya da çevreden gelen ısının, vücudun ısı atma kapasitesini aşmasıdır. En kritik ayırt edici özellik: ==hipertermide antipiretikler işe yaramaz== (çünkü set-noktası zaten normaldir, düşürecek bir şey yoktur). Tedavi fiziksel soğutma ve nedene yöneliktir. Nedenler: sıcak çarpması, ağır egzersiz, hipertiroidi, feokromositoma, malign hipertermi ve malign nöroleptik sendrom.
+## 1.6 Ateşin etkileri, hipertermi, hiperpireksi ve hipotermi
+### Ateşin metabolik etkileri
+Isı arttıkça hücrelerdeki kimyasal tepkimeler hızlanır; bu yüzden ==her 1 °C ateş metabolizmayı ~%10, nabzı ~10-20/dk artırır.== Ateşle terleme ve solunumla buharlaşma da artar: su kaybı her derece için günde 300-500 mL/m² kadardır ve terlemeyle elektrolit kaybı eklenir. Dehidratasyon, çocuklarda ve yaşlılarda ateşin ilk ve en kolay önlenebilir zararıdır.
 
-==**Malign hipertermi:**== Otozomal dominant, kalıtsal bir **kas** hastalığı. Zemin ==RYR1 (riyanodin reseptörü) kalsiyum kanalı defektidir==. Tetikleyici: ==inhalasyon anestezikleri + depolarizan kas gevşetici (süksinilkolin)==. Mekanizma: iskelet kasında sarkoplazmik retikulumdan kontrolsüz kalsiyum salınır → ==sürekli kasılma → hipermetabolizma==. ==En erken bulgu ETCO₂'nin (soluk sonu CO₂) hızlı yükselmesidir==; hipertermi, rijidite ve asidoz daha geç gelir. Tedavi dantrolendir.
+### Ateşin yararları ve zararları
+**Yararları** (neden bazen dokunmayız): lökosit mobilizasyonunu ve fagositozla mikrop öldürmeyi artırır, ==T hücre proliferasyonunu artırır==, ==interferon sentezini artırarak antiviral etkiye katkıda bulunur==, antikor üretimini artırır, serum demirini düşürerek bakteriyi aç bırakır, bazı mikropların üremesini doğrudan baskılar ve antimikrobiyal ilaçların etkinliğini artırabilir.
 
-==**Nöroleptik malign sendrom (NMS):**== ==Dopamin blokajına (antipsikotik ilaçlar) bağlı== ağır reaksiyon. Klinik: yüksek ateş, =="kurşun boru" kas rijiditesi==, otonomik instabilite (taşikardi, değişken kan basıncı, terleme) ve bilinç değişikliği. Malign hipertermiden farkı: tetikleyici ilaç farklıdır, daha **yavaş** gelişir ve genetik değildir.
+@BIL Ateş neden "akıllı" bir savunmadır? | Ateş rastgele bir arıza değil, ==organizmanın bilinçli ayarladığı bir savunma yanıtıdır==. Pek çok mikrobun üreme hızı 37 °C'ye göre optimize olmuştur; birkaç derecelik artış hem onları yavaşlatır hem de bağışıklık hücrelerini hızlandırır.
 
-**Hiperpireksi** ısının 41 °C'yi aşmasıdır; ağır enfeksiyon, SSS kanaması, sıcak çarpması, MH/NMS'de görülür. ==Adrenal yetmezlikte hiperpireksi beklenmez== (aksine hipotermi eğilimi vardır).
+**Zararları:** ==dehidratasyon==, ==deliryum ve konvülsiyon==, ==kardiyopulmoner yetmezlik== (artan oksijen talebi kalp ve akciğer hastasında rezervi aşar), bazal metabolizma ve protein yıkımında artış, organ işlevlerinde bozulma ve ==teratojenik etki== (gebeliğin erken döneminde yüksek ısı fetüs gelişimine zarar verebilir). ==İnterferon sentezindeki artış ve T hücre çoğalmasındaki artış== ateşin **yararlı** etkileridir; zararlı etkiler arasında yer almazlar.
+
+### Hipertermi ve hiperpireksi
+**Hipertermi ateş değildir.** Hipertermide ==set-noktası normaldir==; sorun, ısı üretiminin ya da çevreden gelen ısının, vücudun ısı atma kapasitesini aşmasıdır. En kritik ayırt edici özellik: ==hipertermide antipiretikler işe yaramaz== (çünkü set-noktası zaten normaldir, düşürecek bir şey yoktur). Tedavi fiziksel soğutma ve nedene yöneliktir. Nedenler: ağır egzersiz, sıcak çarpması (sıcak ya da nemli ortamda ısı atılamayınca çekirdek ısının yaklaşık 40 °C'yi aşması ve bilincin bozulması), hipertiroidi (tiroid hormonu metabolizmayı hızlandırır), feokromositoma (kateşolaminler ısı üretimini artırır), malign hipertermi ve malign nöroleptik sendrom.
+
+**Hiperpireksi** ısının 41 °C'yi aşmasıdır; ağır enfeksiyon, SSS kanaması, sıcak çarpması ve aşırı ısı üreten ilaç sendromlarında görülür: ==malign hipertermi, malign nöroleptik sendrom, serotonin sendromu== ve ==feokromositoma==. ==Adrenal yetmezlikte hiperpireksi beklenmez== (aksine hipotermi eğilimi vardır).
+
+### İlaçla ortaya çıkan hipertermi sendromları
+Üç ilaç sendromu birbirine benzer biçimde yüksek ısı yapar; ayrımı tetikleyici ilaç ve kasın durumu sağlar.
+
+==**Malign hipertermi:**== Otozomal dominant, kalıtsal bir **kas** hastalığı. Zemin ==RYR1 (riyanodin reseptörü) kalsiyum kanalı defektidir==. Tetikleyici: ==inhalasyon anestezikleri + depolarizan kas gevşetici (süksinilkolin)==. Mekanizma: iskelet kasında sarkoplazmik retikulumdan kontrolsüz kalsiyum salınır → ==sürekli kasılma → hipermetabolizma==. ==En erken bulgu ETCO₂'nin (soluk sonu CO₂) hızlı yükselmesidir==; çünkü hızlanan metabolizma CO₂ üretimini artırır. Taşikardi, rijidite ve asidoz buna eşlik eder, hipertermi geç bir bulgudur. Tedavi RYR1 kanalını kapatan dantrolendir.
+
+==**Nöroleptik malign sendrom (NMS):**== ==Dopamin blokajına (antipsikotik ilaçlar) bağlı== ağır reaksiyon. Dopamin blokajı hem kas tonusunu kontrol eden sistemi hem de hipotalamustaki ısı düzenini bozar. Klinik: yüksek ateş (41 °C'ye çıkabilir), =="kurşun boru" kas rijiditesi== ve ekstrapiramidal bulgular (katatoni, distoni), otonomik instabilite (taşikardi, değişken kan basıncı, dispne, terleme) ve bilinç değişikliği. Malign hipertermiden farkı: tetikleyici ilaç farklıdır, daha **yavaş** (günler içinde) gelişir ve genetik değildir.
+
+**Serotonin sendromu:** Serotonerjik ilaçların (örneğin SSRI'ların MAO inhibitörleri, tramadol ya da linezolid ile birlikte kullanımı) beyinde serotonin etkisini aşırı artırmasıyla gelişir. Saatler içinde başlar; ajitasyon, tremor, aşırı canlı refleksler (hiperrefleksi) ve klonus (ayağın istemsiz ritmik kasılması), ishal, geniş gözbebeği ve terleme görülür. Tedavide ilaçlar kesilir, benzodiazepin verilir; serotonin reseptörünü bloke eden siproheptadin kullanılabilir.
+
+|= İlaç kaynaklı yüksek ısı: üç sendromun ayrımı
+|% 16 28 30 26
+| Sendrom | Tetikleyici ve mekanizma | Başlangıç ve kas bulgusu | Tedavi
+| Malign hipertermi | İnhalasyon anestezikleri + süksinilkolin; RYR1 defekti, kontrolsüz kalsiyum salınımı | Anestezi sırasında hızlı; kas rijiditesi, en erken ETCO₂ artışı | Dantrolen
+| Nöroleptik malign sendrom | Antipsikotikler (dopamin blokajı) | Günler içinde yavaş; kurşun boru rijiditesi, bilinç değişikliği | İlacı kesmek, soğutma, destek tedavisi
+| Serotonin sendromu | Serotonerjik ilaç kombinasyonu | Saatler içinde; hiperrefleksi, klonus, tremor, ishal | İlacı kesmek, benzodiazepin, siproheptadin
+
+### Hipotermi
+**Hipotermi**, derin vücut ısısının 35 °C ve altına düşmesidir. Ateşin tersidir ama aynı mantıkla anlaşılır: ısı üretimi azalır, ısı kaybı artar ya da ısı merkezinin kendisi bozulur.
+
+|= Hipotermi nedenleri ve mekanizması
+|% 26 74
+| Neden | Isı neden düşer?
+| Sepsis | Damarlar yaygın genişler ve ısı kaybı artar; ağır sepsiste ısı üretimi de çöker (ateş yerine hipotermi kötü gidiş işaretidir)
+| Hipotiroidi | Tiroid hormonu azaldığı için metabolizma ve ısı üretimi düşer
+| Hipofiz yetmezliği | TSH ve ACTH eksikliği tiroid ve adrenal hormonları azaltır; ısı üretimi düşer
+| Adrenal yetmezlik | Kortizol eksikliğinde yakıt (glukoz) üretimi ve damar tonusu bozulur; ==hiperpireksi değil hipotermi eğilimi== olur
+| Hipoglisemi | Titreme ve ısı üretimi için glukoz gerekir; hipotalamus da glukozsuz kalır
+| Serebrovasküler hastalık | Hipotalamustaki termoregülasyon merkezi hasar görür
+| Siroz | Karaciğer glukoz üretimini ve ısı üretimini yeterince sürdüremez, damarlar genişlemiştir
+| Pankreatit | Yaygın inflamasyon ve sıvı kaybı şok ve damar genişlemesi yapar
+| Miyokard enfarktüsü | Kalp debisi düşer, periferik dolaşım bozulur
+
+## 1.7 Ateşli hastaya ilk yaklaşım
+Ateşin nedenini bulmak üç adımda ilerler: öykü, fizik muayene ve ilk laboratuvar. Öykü, ateşin şeklini ve olası bulaş kaynaklarını sorgular; çoğu zaman tanıyı pahalı bir cihazdan önce o koydurur.
+
+**Öykü.** Ateşin başlangıcı ve şekli, enfeksiyonlu biriyle temas, kullanılan ilaçlar, hastanede yatma, transfüzyon, ek hastalıklar, cerrahi girişim, aile öyküsü ve son seyahat sorulur. Ardından doğadaki uğraşlar, böcek sokması, hayvanlarla temas, çiğ süt ya da ondan yapılmış besin tüketimi, alkol ve uyuşturucu kullanımı, hobiler, aşı öyküsü, yaşanılan coğrafya, cinsel davranış özellikleri ve kilo kaybı gelir. Her sorunun bir amacı vardır:
+
+|= Öykü ipuçları ve düşündürdükleri
+|% 36 64
+| Öykü | Neden sorulur?
+| Çiğ süt, taze peynir, koyun-keçi teması | Bruselloz bulaş yolları (Bölüm 6)
+| Kene ısırığı, doğada geçirilen zaman | Kene kaynaklı hastalıklar: riketsiyozlar, Q ateşi, tularemi, Lyme (Bölüm 7 ve 8)
+| Sıtma bölgesine seyahat | Sıtma (Bölüm 10)
+| Kemirgen ya da hayvan teması, kirli su | Leptospiroz, veba, tularemi (Bölüm 7 ve 8)
+| Yeni başlanan ilaç | İlaç ateşi (2.3)
+| Hastane yatışı, kateter, transfüzyon, cerrahi | Nozokomiyal enfeksiyon, kateter enfeksiyonu, kan yoluyla bulaşan virüsler
+| Cinsel davranış ve uyuşturucu | HIV, hepatit B ve C, endokardit
+| Aşı öyküsü | Aşıyla önlenebilen hastalıkları dışlamak
+
+**Fizik muayene** tam bir sistemik muayenedir ve gizli odakları arar: ağız ve dişler (diş apsesi), göz ve göz dibi (endokarditte retina kanamaları, koryoretinit), tüm deri ve tırnak yatağı (splinter hemorajiler, döküntü, eskar), lenf bezleri, karaciğer ve dalak (Bölüm 3), karın kitlesi ve hassasiyeti, kalp muayenesi (yeni üfürüm endokarditi düşündürür), kasların hassasiyeti (miyozit, polimiyalji) ve dış genital organlar (epididimit, prostatit).
+
+**İlk laboratuvar:** tam kan sayımı, periferik kan yayması, tam idrar analizi, akciğer grafisi, kan-idrar ve diğer vücut sıvılarının kültürü; MSS bulgusu varsa lomber ponksiyon; gerektiğinde ultrasonografi, BT, MRI ve PET. Ateş 3 haftadan uzun sürüyor ve bu ilk incelemeyle açıklanamıyorsa nedeni bilinmeyen ateş (NBA) basamaklı yaklaşımı başlar (Bölüm 2).
+
+## 1.8 Ateşin tedavisi: ne zaman, hangi ilaçla?
+### Ateşe müdahale etmek ne zaman gerekir?
+Ateş bir savunma mekanizması olduğu için sağlam bir hastada genellikle ateşe müdahale etmemenin doğru olacağı savunulur: hem ateşin yararlarından vazgeçilmez hem de ateş eğrisi tanı ve izlem için kullanılabilir kalır. Ateş oksijen talebini artırdığından, bu avantajın bedeli yüksek olan gruplarda tedavi gerekir:
+
+- Kalp yetmezliği, solunum yetmezliği, nörolojik hastalığı ya da bozulmuş metabolik durumu olanlar ve pulmoner ya da kardiyopulmoner hastalığı olan yaşlılar: artan oksijen talebini karşılayacak rezervleri yoktur.
+- 3-4 yaşından küçük ve febril konvülsiyon öyküsü olan çocuklar: sunum bu grubu ateşi düşürülecek hastalar arasında sayar; ilaç çocuğun ve ailenin rahatı içindir, çünkü antipiretiğin sonraki nöbetleri önlediği gösterilememiştir (aşağıya bakın).
+- Toksik ensefalopati ya da deliryum: ateşle mental bozukluk artar.
+- Gebeler: yüksek ısı fetüs için zararlıdır (özellikle erken gebelikte).
+- Ateş 40-41 °C'yi aştığında: hiperpireksi organ hasarı yapabilir.
+
+Sepsis ve septik şoktaki hastalar sunumda normotermik düzeylerde tutulması gereken grup olarak verilir; sepsiste yüksek ateşin oksijen tüketimini ve kalbin yükünü artırması bunun gerekçesidir. Yoğun bakımda enfeksiyonlu ve ateşli hastalarla yapılan randomize çalışmalarda ateşi parasetamolle düşürmek ölüm oranını ya da yoğun bakımda kalış süresini değiştirmemiştir; yani normotermi hedefi, sağ kalımı artırdığı gösterilmiş bir uygulamadan çok, hastanın oksijen yükünü azaltan destekleyici bir önlem olarak düşünülmelidir.
+
+### Antipiretik ilaçlar
+|= Antipiretikler: etki, avantaj ve riskleri
+|% 17 29 25 29
+| İlaç | Etki mekanizması | Avantaj | Önemli risk ve kısıtlar
+| Parasetamol (asetaminofen) | Esas olarak merkezi sinir sisteminde COX'u baskılar; antienflamatuvar etkisi zayıftır | Tedavi dozunda antipiretikler arasında en güvenilir olandır; mideyi ve böbrek kan akımını belirgin etkilemez; çocukta ve gebede kullanılır | Aşırı dozda karaciğer yetmezliği; alkolizm ve malnütrisyonda daha düşük doz sınırı
+| Ibuprofen, naproksen (nonselektif NSAİİ) | COX-1 ve COX-2'yi baskılar; hem merkezde hem periferde etkilidir | Antipiretik, analjezik ve antienflamatuvar etki birlikte | Mide mukozası hasarı ve kanama, dehidratasyonda akut böbrek hasarı, trombosit işlevinde bozulma, astımda bronkospazm
+| Aspirin | COX'u geri dönüşsüz baskılar | Trombosit inhibisyonu (kardiyovasküler korunma) | Çocuk ve ergende viral enfeksiyon sırasında Reye sendromu; kanama
+| Kortikosteroidler | Fosfolipaz A₂ ve COX-2 ifadesini baskılar, IL-1 ve IL-6 yapımını azaltır | Ateşi düşürür | Ateş tedavisi için kullanılmaz: enfeksiyon belirtilerini maskeler, enfeksiyonu ağırlaştırır, NBA'da tanıyı geciktirir
+
+**Parasetamol doz aşımının mekanizması.** Normalde parasetamolün büyük kısmı karaciğerde glukuronik asit ve sülfatla eşleşip idrarla atılır; küçük bir kısmı CYP2E1 yoluyla **NAPQI** adlı toksik bir ara ürüne çevrilir ve glutatyonla zararsız hâle getirilir. Aşırı dozda eşleşme yolları doyar, NAPQI birikir, glutatyon tükenir ve NAPQI hepatosit proteinlerine bağlanarak karaciğer hücresini öldürür (merkezi lobüler nekroz). Alkoliklerde ve aç ya da malnütrisyonlu kişilerde glutatyon depoları az olduğu için toksisite daha düşük dozda başlar. Antidot **N-asetilsisteindir**: glutatyon öncüsüdür ve NAPQI'yi bağlar; ne kadar erken verilirse karaciğer o kadar korunur.
+
+**NSAİİ'ler neden mideyi ve böbreği etkiler?** Prostaglandinler midede mukus ve bikarbonat salgısını ve mukoza kan akımını sürdürür; böbrekte afferent (giren) arteriyolü genişleterek glomerül süzümünü korur. COX-1 ve COX-2'yi birlikte kapatan NSAİİ bu korumayı kaldırır: mukoza ülserleşir; ateş ve dehidratasyon yüzünden böbrek perfüzyonu zaten düşükse akut böbrek hasarı gelişir. Bu nedenle dehidrate hastada ve kanama eğilimi olan hastada NSAİİ'den kaçınılır; kanama riski nedeniyle dang humması şüphesinde de NSAİİ ve aspirin kullanılmaz (Bölüm 9).
+
+**Reye sendromu.** Çocuk ve ergende influenza ya da suçiçeği gibi viral bir enfeksiyon sırasında aspirin verilirse ortaya çıkabilen, beyin ödemi ve karaciğerde yağlanmayla seyreden ağır bir tablodur; mitokondri hasarı sorumlu tutulur. Bu yüzden çocuklarda ateş düşürmek için aspirin verilmez.
+
+**Fiziksel soğutma.** Hipertermide (set-noktası normal) tek etkili yöntem fiziksel soğutmadır: soğuk su teması, buharlaştırma, buz paketleri. Ateşte ise set-noktası yüksektir; dışarıdan soğutulan hasta ısı kaybını durdurmak için titrer, damarlarını daraltır ve bu mücadele hem rahatsız eder hem ısı üretimini artırır. Bu yüzden ateşte tek başına soğuk uygulama faydasızdır.
+
+### Febril konvülsiyon
+Febril konvülsiyon, ateşle birlikte (genellikle ateşin yükseldiği ilk günde) gelişen, beyin enfeksiyonu ya da metabolik bozukluk gibi başka bir nedeni olmayan nöbettir; en sık 6 ay-5 yaş arasında görülür ve çocukların yaklaşık yüzde 2-5'inde olur. **Basit** febril konvülsiyon jeneralizedir, 15 dakikadan kısa sürer ve 24 saat içinde tekrarlamaz; **kompleks** olan odaklı (fokal) başlar, 15 dakikadan uzun sürer ya da 24 saat içinde tekrar eder. İlk nöbetten sonra çocukların yaklaşık üçte birinde yeni bir nöbet olur. Ateş düşürücülerin sonraki febril nöbetleri önlediği gösterilememiştir; bu nedenle antipiretik nöbeti önlemek için değil, çocuğun rahatı için verilir.
+
+## 1.9 Bölüm 1'in ayırt etme tabloları
+Ateş, hipertermi, hiperpireksi ve hipotermi aynı eksende (set-noktası ve ısı) farklı yerlere düşer:
+
+|= Isı artışının ve düşüşünün dört hâli
+|% 17 21 24 38
+| Durum | Set-noktası | Antipiretik etkisi | Tipik örnekler ve yönetim
+| Ateş | Yüksek | Etkili | Enfeksiyon, inflamasyon, neoplazm; nedeni tedavi et, gerektiğinde antipiretik ver
+| Hipertermi | Normal | Etkisiz | Sıcak çarpması, ağır egzersiz, hipertiroidi, feokromositoma, malign hipertermi, nöroleptik malign sendrom; fiziksel soğutma ve neden
+| Hiperpireksi | Yüksek ya da normal (41 °C üstü) | Ateşe bağlıysa kısmen | Ağır enfeksiyon, SSS kanaması, sıcak çarpması, ilaç sendromları; acil soğutma ve neden
+| Hipotermi | Normal ya da bozulmuş | Uygulanmaz | Sepsis, hipotiroidi, hipofiz ve adrenal yetmezlik, hipoglisemi, SVH, siroz, pankreatit, miyokard enfarktüsü; ısıtma ve neden
+
+Ateş eğrisi, nabız ve ateşin kaynağı birlikte okunursa etken daralır:
+
+|= Eğri ve nabız birlikte: hangi hastalığı düşündürür?
+|% 30 26 44
+| Ateş tipi | Nabız | Düşünülecek tablolar
+| Kontinü | Rölatif bradikardi | Tifo, tularemi, psittakoz, bruselloz
+| Kontinü | Beklenen hızlı nabız | İnfektif endokardit, lober pnömoni, kızıl
+| Remittan | Rölatif bradikardi | Lejyoner hastalığı, mikoplazma
+| İntermittan (hektik) | Beklenen | Sıtma, kala-azar, piyojenik apse, miliyer tüberküloz
+| Undulan | Rölatif bradikardi | Bruselloz (Hodgkin hastalığı da undulan seyredebilir)
+| Rekürren | Değişken | *Borrelia* (dönek ateş), fare ısırığı hastalığı, sarı humma
+| Ateşe göre aşırı hızlı nabız | Rölatif taşikardi | Difteri, klostridiyum sepsisi
 
 @OZET
-- Isı merkezi hipotalamustur; düzenlenen ısı aort kanına eşittir. Kulak zarı/özofagus aort kanına en yakın; oral −0,25, rektal +0,5, aksiller −0,9 °C. Ateş: sabah ≥ 37,2 / herhangi bir saatte ≥ 37,8 °C (2026-27 sunumu); kesin klinik ateş ve NBA eşiği ≥ 38,3 °C.
-- Ateş yolağı: eksojen pirojen (LPS…) → makrofaj → endojen pirojen (IL-1, IL-6, TNF, IFN) → OVLT/preoptik → COX-2 → PGE₂ → set-noktası ↑. Her 1 °C: metabolizma %10, nabız 10-20/dk ↑.
-- Artan akut faz: CRP, ferritin, hepsidin, prokalsitonin, haptoglobin, fibrinojen. Azalan: albümin, transferrin, transtiretin, TBG, faktör XII.
-- Remittan normale inmez; intermittan en az bir kez iner; kontinü <1 °C dalga; undulan = bruselloz; dönek = Borrelia/sıtma.
-- Rölatif bradikardi: tifo, bruselloz, Lejyoner, leptospiroz, Q humması, ilaç/santral ateş. Rölatif taşikardi: difteri, klostridium.
-- Hipertermide set-noktası normal, antipiretik etkisiz. Malign hipertermi: RYR1 + anestezik/süksinilkolin, en erken ETCO₂ ↑. NMS: dopamin blokajı.
+- Ateş hastalık değil belirtidir; savunma yanıtıdır ve sağlam bir bağışıklık gerektirir. Isı merkezi hipotalamustur; düzenlenen ısı aort kanına eşittir. Kulak zarı/özofagus aort kanına en yakın; oral −0,25, rektal +0,5, aksiller −0,9 °C. Ateş: sabah ≥ 37,2 / herhangi bir saatte ≥ 37,8 °C (2026-27 sunumu); kesin klinik ateş ve NBA eşiği ≥ 38,3 °C.
+- Ateş nedenleri: enfeksiyon, neoplazm, kollajen-vasküler ve otoimmün hastalık, ilaç, endokrinopati, hematom, doku enfarktüsü, travma, hileli ateş.
+- Ateş yolağı: eksojen pirojen (LPS…) → makrofaj → endojen pirojen (IL-1, IL-6, TNF, IFN) → OVLT/preoptik (ve Kupffer-vagus) → COX-2 → PGE₂ → set-noktası ↑. Yükselirken titreme-soluk cilt, düşerken terleme-sıcak cilt. Her 1 °C: metabolizma %10, nabız 10-20/dk, su kaybı 300-500 mL/m²/gün.
+- Artan akut faz: CRP, ferritin, hepsidin, prokalsitonin, haptoglobin, fibrinojen. Azalan: albümin, transferrin, transtiretin, TBG, faktör XII. CRP saatlerde, ESR günlerde yükselir.
+- Remittan normale inmez; intermittan en az bir kez iner; kontinü <1 °C dalga; undulan = bruselloz; dönek = Borrelia.
+- Rölatif bradikardi: tifo, tularemi, bruselloz, Lejyoner, leptospiroz, psittakoz, Q humması, sarı humma, ilaç/santral ateş. Rölatif taşikardi: difteri, klostridiyum.
+- Hipertermide set-noktası normal, antipiretik etkisiz. Malign hipertermi: RYR1 + anestezik/süksinilkolin, en erken ETCO₂ ↑, dantrolen. NMS: dopamin blokajı, kurşun boru rijiditesi. Serotonin sendromu: klonus ve hiperrefleksi. Hipotermi ≤ 35 °C; adrenal yetmezlikte hiperpireksi yok.
+- Antipiretik: parasetamol en güvenli (aşırı dozda NAPQI → karaciğer, antidot N-asetilsistein); NSAİİ mide-böbrek-kanama riski; aspirin çocukta Reye. Gerekli gruplar: kalp-akciğer hastası yaşlı, febril konvülsiyon öyküsü, deliryum, gebe, ateş > 40-41 °C. Antipiretik febril konvülsiyonu önlemez.
 @/OZET
+@YENISORULAR
+@YENISORU
+T: Ateşin evreleri
+S: Ateşi yükselmekte olan bir hastada cilt soğuk ve soluktur, hasta titremektedir. Bu evrede aşağıdakilerden hangisi gerçekleşmektedir?
+A) Set-noktası düşmüştür ve vücut ısı atmaya çalışır
+B) Set-noktası gerçek ısının üstündedir; vazokonstriksiyon ve titreme ısı üretimini artırır
+C) Set-noktası normaldir, ısı üretimi kontrolsüz artmıştır
+D) Terleme ve deri damarlarında genişleme başlamıştır
+E) Hipotalamus işlevini yitirmiştir ve set-noktası yoktur
+D: B
+X: B doğrudur. PGE₂ set-noktasını yukarı çekmiştir ama gerçek ısı henüz o düzeye çıkmamıştır; beyin vücudu "soğuk" sayar, damarları daraltıp ısı kaybını azaltır ve titremeyle ısı üretir.
+X: A ve D yanlıştır: bunlar ateşin düşme evresini anlatır (set-noktası aşağı inince terleme ve damar genişlemesi başlar). C yanlıştır: set-noktasının normal olması hipertermiyi anlatır. E yanlıştır: ateşte merkez bozulmaz, yalnızca yeni ve yüksek bir hedefe göre çalışır.
+T: Rektal-oral-aksiller ısı sırası
+S: Aort kanı ısısı 38,0 °C olan bir hastada oral, rektal ve aksiller ölçümler yaklaşık hangi değerleri verir?
+A) Oral 37,75 °C, rektal 38,5 °C, aksiller 37,1 °C
+B) Oral 38,5 °C, rektal 37,75 °C, aksiller 37,1 °C
+C) Oral 37,1 °C, rektal 37,75 °C, aksiller 38,5 °C
+D) Üçü de 38,0 °C
+E) Oral 38,5 °C, rektal 38,5 °C, aksiller 37,75 °C
+D: A
+X: A doğrudur. Oral ısı aort ısısından yaklaşık 0,25 °C düşük (37,75), rektal yaklaşık 0,5 °C yüksek (38,5), aksiller yaklaşık 0,9 °C düşüktür (37,1).
+X: B, C ve E yanlıştır: rektal ölçüm aort kanından yüksek, oral ve özellikle aksiller ölçüm daha düşük okunur; sıralama ters çevrilemez. D yanlıştır: ölçüm yerleri aort kanına farklı uzaklıktadır, bu yüzden aynı değeri vermez.
+T: Parasetamol doz aşımı
+S: İntihar amacıyla çok miktarda parasetamol içen hastada karaciğer hasarının mekanizması ve antidot hangisidir?
+A) NAPQI birikimi ve glutatyon tükenmesi; N-asetilsistein
+B) COX-1 inhibisyonu ve mide ülseri; omeprazol
+C) Opioid reseptör aktivasyonu; naloksan
+D) Benzodiazepin reseptör aktivasyonu; flumazenil
+E) Kolinesteraz inhibisyonu; atropin
+D: A
+X: A doğrudur. Aşırı dozda glukuronidasyon ve sülfatlama yolları doyar; CYP2E1 ile oluşan toksik NAPQI glutatyon tükenince hepatosit proteinlerine bağlanır. N-asetilsistein glutatyon öncüsüdür ve NAPQI'yi bağlar.
+X: B yanlıştır: mide ülseri NSAİİ riskidir, parasetamolün değil. C, D ve E yanlıştır: bunlar sırasıyla opioid, benzodiazepin ve organofosfat zehirlenmesinin antidotlarıdır.
+T: Çocukta ateş düşürücü seçimi
+S: İnfluenza tanısı almış 8 yaşındaki bir çocukta ateşi düşürmek için aşağıdakilerden hangisinden kaçınılmalıdır?
+A) Parasetamol
+B) Aspirin
+C) Ibuprofen ile yeterli sıvı
+D) Ilık ortam ve bol sıvı
+E) Hafif giysi
+D: B
+X: B doğrudur. Viral enfeksiyon sırasında aspirin alan çocukta beyin ödemi ve karaciğerde yağlanmayla seyreden Reye sendromu görülebilir.
+X: A, C, D ve E yanlıştır: parasetamol çocukta güvenli antipiretiktir; ibuprofen de kullanılabilir (dehidratasyonda dikkatli olunur); ılık ortam, bol sıvı ve hafif giysi destekleyici önlemlerdir ve zararsızdır.
+T: Febril konvülsiyon
+S: 18 aylık bir çocuk ateşin başladığı ilk gün, 3 dakika süren, jeneralize bir nöbet geçiriyor; nöbetten sonra kısa sürede uyanıyor ve 24 saatte tekrar yok. Aşağıdakilerden hangisi doğrudur?
+A) Kompleks febril konvülsiyondur
+B) Basit febril konvülsiyondur; ateş düşürücü sonraki nöbetleri önlediği gösterilmemiştir
+C) Menenjit tanısı kesindir, antibiyotik ve lomber ponksiyon şarttır
+D) Epilepsi tanısı konup antiepileptik başlanır
+E) Hipoglisemiye bağlı nöbettir
+D: B
+X: B doğrudur. Nöbet jeneralize, 15 dakikadan kısa ve 24 saatte tekrarlamıyor; bu basit febril konvülsiyondur. Ateş düşürücüler sonraki nöbetleri önlemediği için çocuğun rahatı için kullanılır.
+X: A yanlıştır: kompleks olması için odaklı, 15 dakikadan uzun ya da 24 saat içinde tekrarlayan nöbet gerekir. C yanlıştır: beyin enfeksiyonu belirtisi (bilinç bulanıklığı, ense sertliği) yok. D yanlıştır: tek basit febril nöbet epilepsi anlamına gelmez. E yanlıştır: nöbet ateşle ilişkilidir, metabolik neden belirtilmemiştir.
+T: Hipotermi nedenleri
+S: Aşağıdaki durumlardan hangisinde hipotermi değil, ısı üretiminin artmasına bağlı yüksek ısı beklenir?
+A) Hipotiroidi
+B) Adrenal yetmezlik
+C) Hipoglisemi
+D) Feokromositoma
+E) Hipofiz yetmezliği
+D: D
+X: D doğrudur. Feokromositomada kateşolaminler metabolizmayı ve ısı üretimini artırır; set-noktası yükselmeden ısı artabilir (hipertermi) ve hiperpireksi görülebilir.
+X: A, B, C ve E yanlıştır: tiroid hormonu, kortizol ya da glukoz eksikliği ısı üretimini düşürür; hipofiz yetmezliği ise TSH ve ACTH eksikliğiyle tiroid ve adrenal hormonları azaltır. Dördünde de hipotermi eğilimi vardır.
+T: Nöroleptik malign sendrom
+S: Haloperidol başlanan bir hastada üçüncü günde ateş 40,5 °C, "kurşun boru" tarzında kas sertliği, bilinç bulanıklığı, terleme ve taşikardi gelişiyor; kreatin kinaz yüksek. Bu tablonun altında yatan temel mekanizma hangisidir?
+A) RYR1 kalsiyum kanal defektiyle sarkoplazmik retikulumdan kontrolsüz kalsiyum salınımı
+B) Dopamin reseptör blokajı
+C) Aşırı serotonin etkisi
+D) PGE₂ yapımında artış
+E) Antikolinerjik etkiyle terlemenin tamamen durması
+D: B
+X: B doğrudur. Antipsikotikler dopamin D₂ reseptörlerini kapatır; bu hem kas tonusunu hem hipotalamusun ısı düzenini bozar. Tablo günlerde gelişir ve kurşun boru rijiditesi ayırt edicidir.
+X: A yanlıştır: bu malign hipertermiyi (anestezik ve süksinilkolin sonrası) anlatır. C yanlıştır: serotonin sendromunda klonus ve hiperrefleksi öne çıkar ve saatler içinde gelişir. D yanlıştır: ateşte PGE₂ artar, ama bu tablo set-noktası değişimi değil ısı üretiminin kontrolsüzlüğüdür. E yanlıştır: antikolinerjik toksisitede cilt kuru ve kırmızıdır, kas rijiditesi olmaz.
+T: Akut faz göstergelerinin hızı
+S: Bakteriyel bir enfeksiyonun başlangıcından birkaç saat sonra plazmada en erken yükselen ve tedavi başarılıysa günler içinde hızla düşen gösterge hangisidir?
+A) Eritrosit sedimantasyon hızı
+B) C-reaktif protein
+C) Albümin
+D) Transferrin
+E) Transtiretin
+D: B
+X: B doğrudur. CRP, IL-6 uyarısıyla karaciğerde birkaç saatte yapılır ve enfeksiyon baskılanınca hızla azalır; bu nedenle tedaviyi izlemede ESR'den daha duyarlıdır.
+X: A yanlıştır: ESR fibrinojen ve immünglobülin birikimine dayandığı için günlerde yükselir, haftalarda düşer. C, D ve E yanlıştır: bunlar negatif akut faz reaktanlarıdır, akut inflamasyonda azalır.
+T: Antipiretik gereken hasta
+S: Aşağıdaki hastalardan hangisinde ateşin düşürülmesi için gerekçe en güçlüdür?
+A) Sağlıklı genç erişkin, 38,2 °C, viral üst solunum yolu enfeksiyonu
+B) Ağır kalp yetmezliği olan yaşlı hasta, 38,8 °C, pnömoni
+C) İyileşme döneminde, 37,4 °C ateşi olan sağlıklı erişkin
+D) Aktif, iyi sıvı alan ve nöbet öyküsü olmayan 8 yaşında sağlıklı çocuk, 38,0 °C
+E) Sabah ölçümü 37,3 °C olan sağlıklı genç
+D: B
+X: B doğrudur. Ateş oksijen tüketimini ve kalbin yükünü artırır; kalp ve akciğer rezervi azalmış yaşlı hastada bu yük kısa sürede dekompansasyona yol açabilir.
+X: A, C, D ve E yanlıştır: bu hastalarda ne kalp-akciğer rezervi sorunu, ne nöbet öyküsü, deliryum ya da gebelik, ne de çok yüksek ısı vardır; ateşin yararları (bağışıklık yanıtını güçlendirmesi) zararlarından ağır basar ve ateşe müdahale etmemek savunulur.
+T: Ateş-nabız uyumsuzluğu ve ateş tipi
+S: Birkaç gündür sabah-akşam farkı 1,5 °C olan ancak hiç normale inmeyen ateşi, nabzı ateşe oranla yavaş, kuru öksürüğü ve gastrointestinal yakınmaları olan hastada pnömoni saptanmıştır. Bu bulguları birlikte en iyi açıklayan etken hangisidir?
+A) *Legionella pneumophila*
+B) Difteri basili
+C) *Clostridium perfringens*
+D) *Plasmodium falciparum*
+E) *Staphylococcus aureus* (akut endokardit)
+D: A
+X: A doğrudur. Remittan ateş (1 °C'den fazla fark, hiç normale inmeme) ve rölatif bradikardi Lejyoner hastalığının klasik birlikteliğidir; pnömoni ve gastrointestinal belirtiler de tabloya uyar.
+X: B ve C yanlıştır: difteri ve klostridiyum sepsisi rölatif taşikardi yapar. D yanlıştır: sıtma intermittan ateş yapar ve pnömoni ile gastrointestinal tablo ön planda değildir. E yanlıştır: akut endokarditte nabız ateşle uyumlu hızlıdır, rölatif bradikardi beklenmez.
+T: Hiperpireksi ve ısı çarpması
+S: Sıcak bir günde maraton koşan 24 yaşındaki bir kişide çekirdek ısı 41,5 °C, bilinç bulanıklığı vardır. Terleme azalmıştır. İlk ve en etkili girişim hangisidir?
+A) Hızlı fiziksel soğutma
+B) Yalnızca parasetamol
+C) Yalnızca ibuprofen
+D) Kortikosteroid
+E) Antibiyotik
+D: A
+X: A doğrudur. Isı çarpmasında set-noktası normaldir; ısı yükü vücudun atma kapasitesini aşmıştır. Antipiretikler etkisizdir, ısıyı doğrudan düşüren hızlı fiziksel soğutma gerekir.
+X: B ve C yanlıştır: antipiretikler set-noktasını düşürür, hipertermide set-noktası zaten normaldir. D yanlıştır: steroid ısı çarpmasında yararsızdır. E yanlıştır: enfeksiyon olmadan antibiyotik gerekmez.
+@/YENISORU
 @SORULAR
