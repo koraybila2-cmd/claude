@@ -199,6 +199,33 @@ def sorular_bolumu(n, ctx):
     return out
 
 # ====================================================================== isaretleme cozumleyici
+UZUN_TABLO = 0.5 * (PH - TM - BM)   # bundan yuksek tablolar tek parca tutulmaz
+
+def bagla_basliklar(flow):
+    """Basliklari (keepWithNext) hemen ardindan gelen KeepTogether kutusu/tablosuyla birlestirir.
+    reportlab keepWithNext'i bir KeepTogether'a baglamaz (_ktAllow), baslik sayfa sonunda yetim kalir;
+    bu yuzden baslik zincirini KeepTogether'in icerigine katiyoruz."""
+    out = []; i = 0; n = len(flow)
+    while i < n:
+        j = i; zincir = []
+        while j < n and not isinstance(flow[j], KeepTogether) and flow[j].getKeepWithNext():
+            zincir.append(flow[j]); j += 1
+        if zincir and j < n and isinstance(flow[j], KeepTogether):
+            out.append(KeepTogether(zincir + list(flow[j]._content)))
+            i = j + 1
+        elif zincir and j < n and getattr(flow[j], "_uzun", False):
+            # bolunebilir uzun tablo: baslik zinciri + ust satir + ilk satir icin yer yoksa sayfa atla
+            tb = flow[j]; gerek = 14
+            for f in zincir:
+                gerek += f.wrap(CW, 10 ** 6)[1]; f.keepWithNext = 0
+            gerek += sum(tb._rowHeights[:2])
+            out.append(CondPageBreak(gerek))
+            out.extend(zincir)
+            i = j     # tablonun kendisi sonraki turda eklenir
+        else:
+            out.append(flow[i]); i += 1
+    return out
+
 def parcala(s, ayr=";;"):
     return [x.strip() for x in s.split(ayr) if x.strip()]
 
@@ -337,9 +364,11 @@ def parse(lines, ctx, hedef_bolum=None):
                 rows.append([c.strip() for c in l.strip("|").split("|")])
             hdr, body = rows[0], rows[1:]
             tb = table(hdr, body, widths=widths)
-            if len(body) <= 9:
+            yuk = tb.wrap(CW, 10 ** 6)[1]
+            if len(body) <= 9 and yuk <= UZUN_TABLO:
                 flow.append(KeepTogether([tb] + ([caption(kap)] if kap else []))); flow.append(Spacer(1, 4))
             else:
+                tb._uzun = True   # satir sinirlarindan bolunebilir; ust satir her sayfada tekrarlanir
                 flow.append(tb)
                 if kap: flow.append(caption(kap))
                 else: flow.append(Spacer(1, 4))
@@ -351,9 +380,11 @@ def parse(lines, ctx, hedef_bolum=None):
         if m:
             if liste and liste[0] != "n": flush()
             liste = ("n", (liste[1] if liste else []) + [m.group(2)]); continue
-        flush(); flow.append(P(s))
+        flush(); par = P(s)
+        if s.rstrip().endswith(":") or re.fullmatch(r"\*\*[^*]{3,80}\*\*", s): par.keepWithNext = 1   # giris cumlesi / kalin etiket kendi listesinden ayrilmasin
+        flow.append(par)
     flush()
-    return flow
+    return bagla_basliklar(flow)
 
 BOLUM_ADLARI = {}
 

@@ -145,7 +145,7 @@ Bu dört mekanizma **ağır sıtmanın** tablolarını açıklar (10.5): sekestr
 
 |= Plasmodium türlerinin ince yaymada ayırt edici özellikleri
 |% 14 22 22 21 21
-| | *P. falciparum* | *P. vivax* | *P. ovale* | *P. malariae*
+| Özellik | *P. falciparum* | *P. vivax* | *P. ovale* | *P. malariae*
 | Eritrosit | Normal boy, ==birden fazla parazit olabilir== | Büyümüş, soluk | ==Oval, kenarı saçaklı== | Normal ya da küçük
 | Halka / trofozoit | ==Çift kromatinli ince halka (Walkman kulaklığı görünümü)== | Kalın halka; ==ameboid (amipvari) trofozoit== | Vivax'a benzer, daha kompakt | ==Band (şerit) biçimli trofozoit==
 | Eritrosit içi noktalar | ==Maurer cisimcikleri== (nadir) | ==Schüffner noktaları== | Schüffner/James noktaları | ==Ziemann noktaları== (nadir)
@@ -265,7 +265,7 @@ Antimalaryalleri ezberlemek yerine iki soru sormak yeterlidir: **(1)** Bu ilaç 
 ### Bir bakışta: sıtma türleri
 |= Plasmodium türleri: özet karşılaştırma
 |% 15 17 17 17 17 17
-| | *P. falciparum* | *P. vivax* | *P. ovale* | *P. malariae* | *P. knowlesi*
+| Özellik | *P. falciparum* | *P. vivax* | *P. ovale* | *P. malariae* | *P. knowlesi*
 | Hipnozoit | Yok | Var | Var | Yok | Yok
 | İnkübasyon | 9-14 gün | 12-17 gün | 16-18 gün | 18-40 gün | 9-12 gün
 | Ateş aralığı | 48 saat (düzensiz) | 48 saat | 48 saat | 72 saat | 24 saat
@@ -292,7 +292,7 @@ Babesia, sıtma gibi eritrositin içinde yaşayan bir protozoondur ve ateş, tit
 
 |= Sıtma (Plasmodium) ve babesiyoz: karşılaştırma
 |% 22 39 39
-| | Sıtma | Babesiyoz
+| Özellik | Sıtma | Babesiyoz
 | Vektör | Dişi *Anopheles* sivrisineği | ==*Ixodes* kenesi==
 | Zoonoz mu? | Hayır (knowlesi hariç) | ==Evet==
 | Karaciğer evresi | ==Var== | ==Yok==
