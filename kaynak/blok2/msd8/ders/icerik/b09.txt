@@ -1,57 +1,449 @@
 # 9 | Vektörle bulaşan virüsler ve viral kanamalı ateşler | s9
-@KANCA Aynı sivrisinek bir kişiye yalnız ateş, diğerine kalıcı eklem ağrısı, bir gebeye ise bebeğinde mikrosefali bırakabilir. Virüsün ailesi ve vektörü, hastalığın adını ve korkusunu belirler. || Modül 8 · Viral zoonozlar ve KKKA sunumu
-@HEDEF KKKA'nın vektörünü, coğrafyasını, risk gruplarını ve virüs ailesini doğru kurmak ;; Hantavirüsün bulaşını ve renal (HFRS) sendromunu açıklamak ;; Dang, chikungunya ve Zika'yı klinikleriyle ayırmak (kemik ağrısı, uzun artrit, mikrosefali) ;; Toskana/tatarcık humması ve genel VHF patofizyolojisini (DIC, rezervuarlar) tanımak ;; Sarı hummayı (iki döngü, evreler, canlı aşı ve kontrendikasyonları) ve diğer arbovirüsleri (Batı Nil, Japon ensefaliti, kene kaynaklı ensefalit, Sindbis, Oropouche, Rift Vadisi) vektör ve aileleriyle eşlemek
+@KANCA Aedes cinsi sivrisinekler, taşıdıkları virüse göre bir kişide birkaç günlük ateş, bir başkasında aylarca süren eklem ağrısı, bir gebede ise bebeğin küçük kafalı doğması demektir. Kenenin ya da kemiricinin taşıdığı virüsler ise çoğu zaman damar duvarını bozar ve kanamayla şoka götürür. Bu bölüm, hangi virüsün hangi canlıyla geldiğini ve neden öyle davrandığını hastalık hastalık açıklar. || Modül 8 · Viral zoonozlar ve KKKA sunumu
+@HEDEF KKKA'nın etkenini, kene vektörünü, bulaş yollarını, Türkiye'deki dağılımını, patogenezini, evrelerini, tanısını, tedavisini ve korunmasını tek bir bütün olarak anlatmak ;; Hantavirüsün kemiriciden bulaşını, iki sendromunu (HFRS ve HPS), Türkiye'de görülen türlerini ve tedavisini açıklamak ;; Dang, chikungunya ve Zika'yı etken, vektör, patogenez, klinik, tanı ve korunma bakımından birbirinden ayırmak ;; Tatarcık humması ile Toskana virüsünün vektörünü, mevsimini, Türkiye'deki dağılımını ve nörolojik seyrini tanımak ;; Viral kanamalı ateşlerin ortak patofizyolojisini (endotel hasarı, DIC, şok) ve Ebola, Marburg ile Lassa gibi arenavirüsleri aile, rezervuar ve korunma bakımından eşlemek ;; Sarı hummayı ve diğer arbovirüsleri (Batı Nil, Japon ensefaliti, kene kaynaklı ensefalit, Sindbis, Oropouche, Rift Vadisi) vektör ve ailelerine göre sınıflamak ;; MERS-CoV ile zoonotik influenzanın (kuş gribi) kaynağını, bulaşını ve kliniğini kurmak
 @KAVRAMLAR
-Arbovirüs | Artropod (sivrisinek, kene, tatarcık) ile bulaşan virüslerin ortak adı (arthropod-borne).
-Viral kanamalı ateş (VHF) | Damar geçirgenliği ve pıhtılaşma bozulan, kanama ile seyreden viral tablolar (KKKA, Ebola, hantavirüs, dang, sarı humma).
-Bunyaviridae | KKKA, hantavirüs ve tatarcık humması (Toskana) virüslerinin ailesi. RNA virüsleridir.
-HFRS | Hemorajik ateş–renal sendrom: hantavirüsün böbrek ön planda olan formu (Puumala, Dobrava).
+Arbovirüs | Artropodlarla (sivrisinek, kene, tatarcık) taşınan virüslerin ortak adı; "arthropod-borne virus" sözünün kısaltmasıdır. Virüs vektörün içinde de çoğalır, bu yüzden vektör yalnızca taşıyıcı değil, ikinci bir konaktır.
+Viral kanamalı ateş (VHF) | Ateş, kanama ve şokla seyreden virüs hastalıklarının genel adı. Etkenler dört ayrı virüs ailesindendir (Bunyaviridae, Filoviridae, Arenaviridae, Flaviviridae); ortak nokta damarı döşeyen endotelin ve pıhtılaşmanın bozulmasıdır.
+Endotel | Damarların iç yüzeyini döşeyen tek sıra hücre tabakası. Sıvıyı damar içinde tutar ve pıhtılaşmayı dengeler; hasar görünce hem sıvı damar dışına sızar hem de kanama başlar.
+Bunyaviridae | Zarflı, negatif polariteli, üç parçalı RNA genomlu virüs ailesi (güncel sınıflamada Bunyavirales takımı). KKKA, hantavirüs, tatarcık humması ve Rift Vadisi humması virüsleri bu gruptadır.
+RNA polaritesi | Genomun ribozom tarafından doğrudan okunup okunamaması. Pozitif polariteli RNA (dang, Zika, sarı humma, Batı Nil, chikungunya) hücrede hemen mRNA gibi çevrilir; negatif polariteli RNA (bunyavirüsler, filovirüsler, influenza) önce virüsün kendi RNA polimerazıyla pozitif kopyaya çevrilmek zorundadır, bu yüzden virüs partikülü bu enzimi içinde taşır.
+Viremi | Virüsün kanda dolaştığı dönem. Kandan virüs RNA'sı arayan testler en iyi bu dönemde pozitiftir; hastalığın ilk günlerine denk gelir.
+RT-PCR | Önce RNA'yı ters transkriptaz enzimiyle DNA kopyasına çeviren, sonra bu kopyayı çoğaltan test. PCR'ın polimerazı yalnız DNA çoğalttığı için RNA virüslerinin genomunu aramak bu ek basamağı gerektirir.
+DIC | Yaygın damar içi pıhtılaşma. Küçük damarlarda her yerde pıhtı oluşurken pıhtılaşma faktörleri ve trombositler tükenir; hasta aynı anda hem pıhtılaşır hem kanar.
+Nozokomiyal | Hastanede, bakım sırasında kazanılan enfeksiyon; hastaya ya da sağlık çalışanına geçebilir.
+Transstadyal ve transovaryan geçiş | Virüsün kenede bir gelişim evresinden ötekine (larva, nimf, erişkin) ve yumurtaya geçmesi. Bu sayede kene yalnızca vektör değil, aynı zamanda rezervuar olur.
+Rezervuar konak | Virüsü hasta olmadan uzun süre taşıyan ve çevreye saçan canlı (kemirici, kene, yarasa, deve gibi).
+HFRS ve HPS | Hantavirüsün iki sendromu: böbrek tutulumlu hemorajik ateş–renal sendrom (HFRS) ve akciğer tutulumlu hantavirüs kardiyopulmoner sendromu (HPS).
 Mikrosefali | Bebeğin baş çevresinin anormal küçük olması; Zika'nın konjenital en korkulan sonucu.
 Amplifikatör konak | Virüsün, vektöre geçebilecek kadar yüksek düzeyde çoğaldığı konak (kuş, domuz); insan ve at çoğu kez çıkmaz sokaktır.
 Orman ve kentsel döngü | Aynı virüsün ormanda hayvan–sivrisinek arasında, kentte insan–sivrisinek arasında dolaşması (sarı humma).
+Biyogüvenlik düzeyi (BSL) | Laboratuvarın tehlikeli bir mikroorganizmayı güvenle işleyebilme düzeyi (1-4). En yüksek düzey olan BSL-4, KKKA ve Ebola gibi virüslerin üretilmesinde kullanılır.
 @/KAVRAMLAR
 
 ## 9.1 Kırım-Kongo kanamalı ateşi (KKKA)
-@GORSEL hyalomma_harita.png | 0.64 | Hyalomma kenesinin ve KKKA'nın Türkiye'deki dağılımı; İç Anadolu-Karadeniz geçişi (Kelkit vadisi) yoğun bölgedir.
-KKKA, ülkemizde halk sağlığı açısından en önemli vektörel virüstür. Sabitlenmesi gereken gerçekler:
-- ==Vektörü **kenedir (*Hyalomma marginatum*)**; sivrisinek **değildir**== — en sık "yanlış ifade" tuzağı budur.
-- ==Virüs ailesi **Bunyaviridae**=='dir (Nairovirus); bir ==**RNA** virüsüdür== — "DNA'sının PCR ile tanısı" ifadesi yanlıştır (RNA amplifiye edilir). Arenavirüs/Filovirüs **değildir**.
-- Türkiye'de ==ilk kez 2002-2003'te== tanımlandı; klasik olarak ==İç Anadolu-Karadeniz geçişinde (Kelkit vadisi çevresi)== yoğundur, Ege/Akdeniz'de seyrektir; son yıllarda ==alan genişlemiş==, her bölgeden sporadik vaka bildirilir.
-- ==Aşısı yoktur (çalışmalar sürüyor); "aşı epidemiyolojiyi değiştirdi" ifadesi yanlıştır.==
+KKKA, *Hyalomma* cinsi kenelerin taşıdığı bir virüsün yaptığı ve ateş, kanama ve şokla seyredebilen akut bir zoonozdur. Ülkemizde halk sağlığı bakımından en önemli vektörel virüs hastalığıdır: 2002'den bu yana her yıl yüzlerce olgu bildirilir; yalnızca 2002-2008 arasında 1820 olgu laboratuvarla doğrulanmıştır. Hastalığı anlamak için sırasıyla virüse, kenenin virüsü nasıl taşıdığına, insana hangi yollarla geçtiğine, vücutta ne yaptığına ve nasıl tanınıp tedavi edildiğine bakılır.
+@GORSEL hyalomma_harita.png | 0.62 | Avrupa ve Akdeniz çevresinde Hyalomma marginatum kenesinin dağılımı (kırmızı: kenenin yerleşik olduğu bölgeler; yeşil: kenenin bulunmadığı kuzey bölgeleri). KKKA'nın coğrafyası kenenin coğrafyasını izler.
 
-Risk grupları bulaş yolunu yansıtır (kene teması + enfekte kan/doku): ==tarım-hayvancılıkla uğraşanlar, kasap/mezbaha çalışanları, veteriner hekimler ve sağlık personeli==. ==Sağlık çalışanları için **risk vardır** (nozokomiyal kan teması)==; "risk oluşturmaz" ifadesi yanlıştır. Buna karşılık ==50. paralelin üzerinde yaşayanlar ya da kayak tatili yapanlar risk grubunda **değildir**== (kene aktivitesi bu koşullarda düşüktür).
+### Etken
+==KKKA virüsü Bunyaviridae ailesindendir (Nairovirus cinsi); arenavirüs ya da filovirüs değildir.== Zarflı, küresel, negatif polariteli ve üç parçalı (S, M, L) bir ==RNA virüsüdür==: S parçası nükleoproteini, M parçası zarf glikoproteinlerini (konak hücreye girişi sağlayan yüzey proteinleri), L parçası virüsün RNA polimerazını kodlar. Aile eşleşmesi ayırt etmek için işe yarar: KKKA, hanta ve tatarcık humması Bunyaviridae; Ebola ve Marburg Filoviridae; dang, sarı humma ve Zika Flaviviridae; Lassa Arenaviridae ailesindendir.
+
+Genom RNA olduğu için tanıda kullanılan PCR bir ek basamak taşır: polimeraz yalnız DNA'yı çoğaltabildiğinden RNA önce ters transkriptazla DNA kopyasına çevrilir (RT-PCR). ==Viremi döneminde kandan virüsün RNA'sı PCR ile çoğaltılır; DNA'sının PCR ile gösterilmesi söz konusu olamaz.==
+
+### Tarihçe ve adın kaynağı
+==Hastalık 1944-45'te, II. Dünya Savaşı'nın sonunda Kırım'da çalışan Sovyet askerlerinde ve tarım işçilerinde "Kırım hemorajik ateşi" adıyla tanımlandı.== 1956'da Kongo'da (bugünkü Kongo Demokratik Cumhuriyeti) bir hastadan ayrı bir virüs izole edildi ve "Kongo virüsü" dendi; 1969'da bu ikisinin aynı virüs olduğu anlaşıldı ve hastalık iki yerin adıyla Kırım-Kongo kanamalı ateşi oldu.
+
+### Epidemiyoloji: virüs kenenin gittiği yere gider
+Virüs, kene dağıldığı sürece her yerde bulunabilir. *Hyalomma* kenesi sıcak, yazları kurak ve kışları kısa bölgeleri sever; bu yüzden KKKA Afrika'da, Balkanlar'da, Orta Doğu'da ve Asya'da, yaklaşık 30 ülkede görülür ve yayılımı kuzeyde kabaca 50. paralelde sona erer (kene soğuk ve karla örtülü ortamda yaşayamaz). Haritadaki kırmızı alanlar bu sıcak kuşağı gösterir.
+
+Türkiye'de olgular ==2002-2003'te ilk kez== Tokat çevresinde tanımlandı. Hastalık ==ilk salgının başladığı Kelkit vadisi çevresinde (Tokat, Çorum, Yozgat, Sivas, Erzurum) halen en sık görüldüğü bölgedir; ülkemizde sıklıkla İç Anadolu-Karadeniz geçişinde yoğunlaşır, Ege ve Akdeniz'de seyrektir.== Neden bu kuşakta yoğunlaştığı kenenin ve hayvancılığın dağılımıyla açıklanır: geniş meralarda büyükbaş-küçükbaş hayvan yetiştirilen, kenenin bol olduğu iç bölgelerde hem kene hem hayvan teması fazladır. Aşağıdaki harita 2002-2008 olgularının yoğunlaştığı alanı gösterir.
+
+@GORSEL kkka_kelkit.png | 0.7 | KKKA olgularının çoğunun bildirildiği Kelkit vadisi bölgesi (Çorum, Yozgat, Tokat, Sivas ve Erzurum çevresi); 2002-2008 arasında 1820 doğrulanmış olgu.
+
+==Zamanla hastalığın görüldüğü alan genişlemiştir; bugün her bölgeden sporadik (dağınık, tek tük) olgu bildirilir.== Olgular mevsimseldir: Haziran-Temmuz'da zirve yapar, çünkü erişkin kenelerin aktivitesi bu aylarda yüksektir ve insanlar tarla, mera ve ağıl işleriyle bu dönemde en çok dışarıdadır.
+
+Ölüm oranı dünyada %10-50 arasında bildirilir (sunumda %30, aralık %2-50); Türkiye'de bildirilen oran yaklaşık %5'tir. Bu geniş aralığın bir nedeni, hastaneye ulaşan ağır olguların buzdağının görünen kısmı olmasıdır: belirtisiz ya da hafif geçirilen enfeksiyonlar tanı almaz.
+
+Risk grupları, bulaş yolunu doğrudan yansıtır: ya kene teması ya da viremik hayvanın ya da hastanın kanı ile temas vardır.
+
+|= KKKA risk grupları ve nedenleri
+|% 38 62
+| Grup | Neden risk altında
+| ==Tarım ve hayvancılıkla uğraşanlar== (çiftlik çalışanları, çobanlar) | Kene dolu mera ve ağılda çalışırlar; hayvanın kenesini elle çıkarırlar
+| ==Kasaplar, mezbaha çalışanları==, et ürünleri market işçileri, deri fabrikası çalışanları | Kesim sırasında viremik hayvanın kanı ve dokusuyla temas ederler
+| ==Veteriner hekimler== ve hasta hayvanla teması olanlar | Hayvan muayenesi ve doğumunda kan, doku ve kene teması
+| ==Sağlık çalışanları== ve hasta yakınları | Hastanın kan ve vücut sıvılarıyla temas (nozokomiyal bulaş)
+| Askerler, kamp yapanlar | Kenenin yaşadığı arazide açıkta bulunurlar
+
+==Risk grubunda olmayanlar== da vardır: ==50. paralelin üzerinde yaşayanlar ve kayak tatili yapanlar== risk altında değildir, çünkü soğuk ve karlı ortamda kene yaşamaz ve aktif olmaz. ==Sağlık çalışanları için risk vardır; "risk oluşturmaz" demek yanlıştır.== Kanama dönemindeki hastanın kanı, kusmuğu ve diğer sıvıları çok miktarda virüs taşır; iğne batması ya da mukozaya sıçrama bulaşa yeter.
+
+### Kene, rezervuar ve bulaş
+==KKKA'nın vektörü kenedir (Hyalomma marginatum, ülkemizdeki başlıca tür); sivrisinek değildir.== ==KKKA ülkemizde en sık *Hyalomma* keneleriyle yayılır.== Sunumda Hyalomma dışında *Amblyomma variegatum*, *Boophilus decoloratus* ve *Rhipicephalus* türleri de virüsü taşıyabilen kene olarak sayılır; ülkemizdeki yük ise Hyalomma'dadır. Yumuşak keneler (*Ornithodoros*, *Argas*) KKKA vektörü değildir (Bölüm 5).
+
+Kene hem vektör hem rezervuardır. Bunun nedeni virüsün kenede gelişim evreleri boyunca ve yumurtaya geçmesidir: enfekte dişi kene yumurtasına virüsü aktarır (transovaryan geçiş), larvadan nimfe, nimften erişkine geçerken virüs kenede kalır (transstadyal geçiş). Böylece virüs, kene yaşadıkça ve nesilden nesile kenede sürer; kene bir kez enfekte olunca ömür boyu taşır. Larva ve nimfler küçük omurgalılarda (yaban tavşanı, kirpi, yere konan kuşlar) beslenir ve onları enfekte eder; erişkin keneler sığır, koyun ve keçi gibi büyük hayvanlarda beslenir. Göçmen kuşlar çok sayıda larva ve nimfi uzun mesafeler taşıyarak kenenin ve virüsün coğrafi yayılmasına katkıda bulunur.
+
+Enfekte hayvan hasta olmaz, ama kanında birkaç gün virüs taşır (viremi). Virüs bu hayvanlarda hastalık yapmadığı için çiftlik hayvanları fark edilmeden bir virüs deposuna dönüşür; kesim sırasında kanı ve dokusu insanı enfekte edebilir.
+
+|= KKKA'nın insana bulaş yolları
+|% 30 40 30
+| Yol | Nasıl gerçekleşir | Kimde görülür
+| Kene ısırığı | Kene kan emerken tükürüğüyle virüsü deri altına verir | Tarım, hayvancılık, kamp, asker
+| ==Kenenin çıplak elle ezilmesi== | Kenenin içeriği çatlak ya da yaralı cilde, mukozaya bulaşır; kene çıkarılırken ezilirse virüs geçer | Hayvanının kenesini elle çıkaran çiftçi
+| Viremik hayvanın kanı ve dokusu | Kesim, yüzme, veteriner muayenesi sırasında kan temas eder | Kasap, mezbaha, veteriner
+| Hastanın kan ve vücut sıvıları | Kan, kusmuk, dışkı ve diğer sıvılarla yakın temas; iğne batması | Hasta yakını, sağlık çalışanı (nozokomiyal)
+
+Kuluçka süresi bulaşma yoluna bağlıdır. Kene ısırığından sonra 1-3 gün (en çok 9 gün), kan ya da doku temasından sonra 5-6 gün (en çok 13 gün) sürer; kuluçka toplam 1-14 gün arasında değişir.
+
+### Patogenez: virüs savunma hücresine yerleşir, damarı bozar
+Virüsün vücuttaki yolculuğu birkaç basamakta anlatılabilir; her basamak bir klinik bulguyu açıklar.
+
+@GORSEL vhf_patogenez.png | 0.72 | Viral kanamalı ateşlerin patogenezi (sunum şeması). a) Hücresel düzey: enfekte makrofajlar ve dendritik hücreler kemokin ve çözünür mediyatör salgılar, lenfositler apoptoza gider, doku faktörü ve endotel geçirgenliği artar. b) Organ düzeyi: karaciğer hücre nekrozu pıhtılaşma faktörü ve albümin yapımını bozar; adrenal korteks enfeksiyonu steroid sentezini azaltır ve hipotansiyona katkıda bulunur.
+
+1. **Giriş ve ilk hedef.** Kene ısırığıyla ya da kanla giren virüs önce deri ve dokudaki makrofajları ve dendritik hücreleri enfekte eder; çünkü bu hücreler bağışıklığın "nöbetçileridir" ve zarar gören dokuyu ilk karşılar. Virüs onları ele geçirince hem kendini çoğaltır hem de savunmanın başlamasını geciktirir.
+2. **Yayılım.** Enfekte hücreler virüsü lenf düğümlerine taşır; oradan kana geçen virüs (viremi) karaciğer, dalak, böbrek ve adrenal bezlere ulaşır.
+3. **Mediyatör salımı.** Enfekte makrofajlar kemokinler ve çözünür mediyatörler (TNF-α, IL-6 gibi sitokinler) salar. Bu moleküller yeni makrofajları bölgeye çağırır (virüse yeni hedef hücre sağlar) ve endoteli uyarır; lenfositler apoptozla ölür.
+4. **Endotel hasarı.** Endotel hem virüs tarafından doğrudan enfekte edilir hem de sitokinlerle aktive olur. Aktive endotel hücreleri arasındaki bağlar gevşer: plazma damar dışına sızar (kapiller kaçak), ödem, hemokonsantrasyon (kanın kalınlaşması) ve hipotansiyon gelişir. Bu yüzden KKKA'nın temel sorunu hastanın kanının "sulanması" (hemodilüsyon) ya da bağışıklığın yetersiz kalması değil, kanın damar dışına kaçması ve pıhtılaşmanın bozulmasıdır.
+5. **Pıhtılaşma bozulması.** Hasarlı endotel ve enfekte makrofajlar doku faktörünü açığa çıkarır; doku faktörü dış pıhtılaşma yolunu başlatır ve küçük damarlarda pıhtılar oluşur. ==Bu yaygın damar içi pıhtılaşma (DIC) Ebola ve KKKA enfeksiyonlarında sık görülür.== Pıhtılar trombositleri ve pıhtılaşma faktörlerini tüketir; kemik iliğinin baskılanması ve trombosit işlev bozukluğu da eklenir. Karaciğer hücreleri enfeksiyonla ölünce faktör ve albümin yapımı da azalır.
+6. **Kanama ve şok.** Kanama, azalan trombosit ve pıhtılaşma faktörlerinin, hasarlı damar duvarının ortak sonucudur. Şok ise kapiller kaçağın, damar tonusunun bozulmasının ve adrenal korteks enfeksiyonunun (kortizol yapımı azalınca kan basıncı tutunamaz) birleşiminden doğar.
+7. **Hemofagositoz.** Kemik iliğinde makrofajlar kan hücrelerini yutar (hemofagositoz); bu da trombosit ve beyaz küre düşüşünü derinleştirir ve ağır olgularda sık görülür.
+
+### Klinik
+Hastalık dört evrede ilerler: kuluçka, prehemorajik, hemorajik ve iyileşme.
+
+|= KKKA'nın klinik evreleri
+|% 18 16 66
+| Evre | Süre | Bulgular
+| Prehemorajik | 1-7 gün | Ani ateş, şiddetli baş ağrısı, kas ve eklem ağrısı (miyalji, artralji), halsizlik, bulantı-kusma, karın ağrısı, ishal; yüz ve boyunda kızarıklık, konjonktiva kızarıklığı, yumuşak damakta peteşi (deride iğne başı kırmızı kanama noktaları)
+| Hemorajik | 2-3 gün (hastalığın 3-5. gününden itibaren) | Peteşi ve ekimoz (daha geniş morluk), burun (epistaksis) ve diş eti kanaması, kan kusma (hematemez), siyah katran gibi dışkı (melena), idrarda kan (hematüri), kanlı balgam (hemoptizi); karaciğer büyümesi; hipotansiyon ve şok
+| İyileşme | 10-20 gün | Uzun süren halsizlik, saç dökülmesi, nörolojik yakınmalar; çoğu hasta tam iyileşir
+
+Ölüm genellikle hastalığın ikinci haftasında kanama, şok ve çoklu organ yetmezliğiyle olur.
+
+Laboratuvar bulguları patogenezi yansıtır:
+- Trombositopeni (en belirgin bulgu): DIC ve kemik iliği baskısı.
+- Lökopeni (beyaz küre düşüklüğü): virüsün kemik iliğini ve makrofajları baskılaması; ağır olgularda daha sonra yükselebilir.
+- AST ve ALT yüksekliği (AST genellikle ALT'den belirgin yüksektir); LDH ve CK yüksekliği: karaciğer hücresi ve kas ile endotel hasarı; AST hem karaciğerde hem kasta bulunduğu için daha çok yükselir.
+- PT ve aPTT uzar, fibrinojen düşer, D-dimer ve fibrin yıkım ürünleri artar: DIC.
+- Yüksek viral yük, çok düşük trombosit, çok yüksek transaminaz ve uzamış aPTT kötü gidiş belirteçleridir.
+
+Gebelikte KKKA ağırdır: küçük serilerde anne ölümü yaklaşık üçte bir, fetüs ve yenidoğan ölümü yarıdan fazla bildirilmiştir; ayrıca doğumda kan ve sıvılarla sağlık çalışanlarına bulaş riski vardır.
+
+### Ayırıcı tanı
+Hastada ateş, trombositopeni ve kanama birlikte olduğunda başka etkenler de düşünülür; kene ve hayvan teması öyküsü bu ayrımı kolaylaştırır.
+
+|= KKKA'nın ayırıcı tanısı
+|% 24 38 38
+| Hastalık | Ortak yönü | KKKA'dan ayıran
+| Leptospiroz (8.2) | Ateş, kanama, böbrek ve karaciğer tutulumu | Sarılık ve böbrek yetmezliği baskındır; kemirici idrarı ve su teması öyküsü vardır; antibiyotiğe yanıt verir
+| Q humması (7.2) | Ateş, hepatit, trombositopeni | Atipik pnömoni ve hepatit baskın; kanama nadir; koyun-keçi doğumu ve süt ürünü öyküsü
+| Listeriyoz | Ateş, sepsis | *Listeria monocytogenes* Gram-pozitif basildir; menenjit ve gebelikte sepsis ağırlıklıdır; bulaş kontamine gıdadandır
+| Erlişiyoz (7.3) | Kene ısırığı, ateş, lökopeni, trombositopeni | Kanama nadir; lökosit içinde morula (dut görünümü) görülebilir; doksisikline yanıt verir
+| Diğer viral kanamalı ateşler (9.2, 9.5) | Ateş, kanama, şok | Coğrafya ve temas öyküsü (kemirici, seyahat) ayırır
+| Menenjokoksemi, TTP, ITP, sepsis | Peteşi, trombositopeni | Kene teması yok; kültür ve yayma bulguları ayırır
+
+### Tanı
+Tanı klinik şüphe, epidemiyolojik öykü ve laboratuvar doğrulamasının birleşiminden oluşur. Sunumdaki olgu tanımı üç ayaktan kurulur:
+- **Klinik tanımlama:** ateş, ani başlayan baş ağrısı, kas-eklem ağrısı, halsizlik, bulantı-kusma, karın ağrısı-ishal.
+- **Destekleyici bulgular:** hemorajik ya da purpurik döküntü, burun kanaması, kan kusma, kanlı balgam, melena gibi kanamalar.
+- **Epidemiyolojik öykü:** kene teması, kırsal kesim, hayvancılık işi, çevrede benzer vakalar.
+
+Bunlara göre **şüpheli vaka**, klinik tanıma uyan ve başka bir nedenle açıklanamayan vakadır; **olası vaka**, şüpheli tanımına ek olarak epidemiyolojik öyküye uyan ve destekleyici bulgulardan en az ikisi bulunan (ya da bir bölgede açıklanamayan birden çok vaka görülürken klinik tanıma uyan) vakadır; **kesin vaka**, klinik tanıma uyan ve laboratuvar ölçütlerinden en az biriyle doğrulanan ya da kesin bir vakayla epidemiyolojik bağı olan vakadır.
+
+Laboratuvar doğrulaması üç yolla yapılır:
+- **RT-PCR:** viremi döneminde kanda virüs RNA'sını gösterir; hastalığın ilk günlerinde pozitiftir ve en hızlı kesin tanı yoludur.
+- **Serolojik testler (ELISA):** IgM ilk haftanın sonundan itibaren, IgG biraz sonra ortaya çıkar; iyileşmede serokonversiyon ya da titre artışı tanı koydurur.
+- **Virüs izolasyonu:** hücre kültüründe virüs üretmek en yüksek biyogüvenlik düzeyini (BSL-4) gerektirir; rutin tanı için kullanılmaz.
+
+RT-PCR'ın erken, serolojinin geç pozitifleşmesinin nedeni basittir: virüs kanda ilk günlerde çoktur, antikor ise bağışıklık yanıtı kurulduktan sonra (yaklaşık 5-7. günden sonra) yapılır. Ağır hastalar antikor yanıtı gelişmeden öldüğü için bu olgularda tanıyı yalnız RT-PCR koydurur.
+
+Virüsün bulaştırıcılığı yüksek olduğu için ağır hastalar özel izolasyon odalarında izlenir, nakil gerektiğinde şeffaf taşıma izolatörleriyle taşınır, virüs izolasyonu en yüksek güvenlikli (Tip 4) biyogüvenlik kabinlerinde yapılır.
+
+### Tedavi
+Tedavinin temeli **destek tedavisidir**: sıvı ve elektrolit dengesi, organ desteği ve kanama için kan ürünleri (trombosit süspansiyonu, taze donmuş plazma, eritrosit). Kanamalı hastada kas içi enjeksiyondan kaçınılır (hematom riski); aspirin ve diğer NSAİİ'ler trombosit işlevini bozduğu için verilmez.
+
+**Ribavirin**, bir nükleozit (guanozin) analoğudur ve virüsün RNA sentezini bozar; hastalığın erken döneminde (ilk günlerde) oral ya da damar yoluyla verilir. Kanıt düzeyi tartışmalıdır: gözlemsel çalışmaların çoğu erken başlanan ribavirinde yarar gösterirken, kontrollü çalışmalar ve sistematik derlemeler etkinliği kanıtlamakta yetersiz kalmıştır (Notlar). Türkiye'de ribavirin klinik uygulamada yaygın kullanılır. Yüksek riskli temas sonrasında (iğne batması, mukozaya kan sıçraması) ribavirin ile temas sonrası profilaksi uygulanır.
+
+### Korunma ve kontrol
+- **Kene temasından korunma:** uzun kollu ve açık renkli giysi (kene açık renkte daha kolay fark edilir), pantolon paçalarının çorabın içine sokulması, kene kovucu (repellent) ve permetrin emdirilmiş giysi, dışarıdan dönünce vücudun kene açısından taranması.
+- **Kenenin doğru çıkarılması:** çıplak elle ezmeden, cımbızla ağız parçalarına yakın tutulup gövdeye baskı yapmadan düzgünce çekilir; ezmek hem virüsü deriye bulaştırır hem de ağız parçalarını deride bırakır.
+
+@GORSEL kene_cikarma.png | 0.8 | Kenenin cımbızla çıkarılması: cımbız kenenin deriye yakın kısmından tutulur ve gövde ezilmeden dik, düzgün çekilir. Elle ezmek virüsün bulaşmasına neden olur.
+
+- **Hayvan ve mezbaha önlemleri:** hayvanların kenelere karşı ilaçlanması; kesimde eldiven ve koruyucu giysi; kesilen hayvan etinin pişirilmeden kan ve doku temasıyla işlenmemesi.
+- **Hastanede:** standart önlemlere ek olarak kan ve vücut sıvısı sıçramasına karşı eldiven (tercihen çift), önlük, maske ve gözlük ya da yüz siperliği; kesici-delici alet güvenliği; hasta tek kişilik odada izlenir; atıklar ve çamaşırlar güvenli yönetilir; ölü hastanın cenazesi bulaşma riskine karşı özel işlem gerektirir.
+- **Bildirim:** KKKA bildirimi zorunlu hastalıklar arasındadır (Bölüm 4).
+- **Aşı:** ==KKKA'nın kullanımda bir aşısı yoktur; aşı çalışmaları sürmektedir.== "Aşı epidemiyolojiyi değiştirmiştir" ifadesi yanlıştır; hastalığa karşı korunma kene ve kan temasının önlenmesine dayanır.
+
+@DIKKAT KKKA'da "DNA'sının PCR ile gösterilmesi" olmaz | KKKA'nın genomu RNA'dır. PCR'ın çoğalttığı molekül DNA'dır; RNA'nın çoğaltılması için ters transkriptazla DNA kopyası yapılması gerekir. Kandaki virüsü arayan test bu nedenle RT-PCR'dır ve viremi döneminde RNA'yı gösterir.
+
+|= KKKA bir bakışta
+|% 22 78
+| Başlık | Özet
+| Etken | Bunyaviridae, Nairovirus; negatif polariteli, üç parçalı RNA virüsü
+| Vektör ve rezervuar | *Hyalomma marginatum* (sert kene); kene aynı zamanda rezervuardır (transstadyal ve transovaryan geçiş)
+| Bulaş | Kene ısırığı, kenenin elle ezilmesi, viremik hayvanın kanı ve dokusu, hastanın kan ve sıvıları (nozokomiyal)
+| Coğrafya | Afrika, Balkanlar, Orta Doğu, Asya (50. paralelin güneyi); Türkiye'de Kelkit vadisi, İç Anadolu-Karadeniz geçişi; Haziran-Temmuz zirvesi
+| Kuluçka | Kene ısırığı sonrası 1-3 gün (en çok 9); kan teması sonrası 5-6 gün (en çok 13)
+| Klinik | Ateş, baş ve kas ağrısı; 3-5. günden sonra peteşi, ekimoz, mukozal ve GİS kanama, şok
+| Laboratuvar | Trombositopeni, lökopeni, AST>ALT, LDH ve CK yüksekliği, aPTT-PT uzaması, fibrinojen düşüklüğü (DIC)
+| Tanı | RT-PCR (erken), IgM ELISA (geç), virüs izolasyonu (BSL-4)
+| Tedavi | Destek (sıvı, trombosit, plazma); erken ribavirin (kanıt sınırlı); yüksek riskli temasta profilaksi
+| Korunma | Kene temasından korunma, doğru kene çıkarma, mesleki önlemler, hastane önlemleri; aşı yok
+| Ölüm oranı | Dünyada %10-50; sunumda %30 (%2-50); Türkiye'de yaklaşık %5
 
 ## 9.2 Hantavirüs
-@GORSEL hantavirus_tablo.png | 0.6 | Hantavirüs serotipleri, rezervuar kemiriciler ve klinik sendromlar.
-Hantavirüs de Bunyaviridae ailesindendir ama bulaşı KKKA'dan farklıdır: ==vektör yoktur; **kemiricilerin (fare) idrar, dışkı ve salyasının aerosolü** solunarak bulaşır.== Türkiye açısından önemli bir ayrıntı: ==hantavirüs, ülkemizde **importe olgu olmaksızın** görülen viral kanamalı humma etkenidir.==
+@GORSEL hantavirus_tablo.png | 0.62 | Hantavirüs türleri, taşıyıcı kemirici, bulundukları bölge ve yaptıkları sendrom. Avrupa ve Asya türleri böbrek tutulumlu sendromu (RSKA, yani HFRS), Amerika türleri akciğer tutulumlu sendromu (HPS) yapar.
+Hantavirüs, kemiricilerden insana geçen bir virüstür ve hastalığı iki yüzle gelir: Avrupa ve Asya'da böbreği vuran ve kanamayla seyreden HFRS, Amerika'da akciğeri vuran HPS. Bunyaviridae ailesinin öteki üyelerini artropodlar taşır (KKKA'yı kene, tatarcık humması virüslerini tatarcık, Rift Vadisi humması virüsünü sivrisinek); hantavirüs ise vektör kullanmayan tek cinstir: ==vektör yoktur; kemiricilerin idrar, dışkı ve tükürüğünün kurup tozlaşmasıyla havaya karışan aerosolü solunarak bulaşır.==
 
-İki klinik sendrom vardır. ==**HFRS (hemorajik ateş–renal sendrom)**: böbrek ön plandadır; etkenler **Puumala, Dobrava, Tula**== (Avrupa/Türkiye). HPS (kardiyopulmoner sendrom) ise Amerika'da, rezervuarı ==*Peromyscus maniculatus* (geyik faresi)== olan Sin Nombre virüsüyle görülür. Türkiye'de renal tutulumlu olgulardan ==Puumala ve Dobrava== izole edilir.
+### Etken ve tarihçe
+Hantavirüs zarflı, negatif polariteli, üç parçalı (S, M, L) bir RNA virüsüdür. Adını Güney Kore'deki Hantaan nehrinden alır: Kore Savaşı'nda (1950-53) binlerce askerde "Kore hemorajik ateşi" görülmüş, etken 1970'lerin sonunda nehir çevresindeki çizgili tarla faresinden izole edilmiştir. 1993'te ABD'nin güneybatısında, sağlıklı genç insanlarda aniden gelişen solunum yetmezliği salgını yaşandı; etken Sin Nombre virüsüydü ve hastalığa hantavirüs kardiyopulmoner sendromu (HPS) adı verildi.
+
+### Rezervuar: her virüsün kendi kemiricisi
+Hantavirüsler kemiricilerle uzun süre birlikte evrimleşmiştir; her virüs çoğunlukla tek bir kemirici türünde kalıcı (persistan) enfeksiyon yapar. Kemirici hasta olmaz, idrar, dışkı ve tükürükle virüsü aylarca saçar. Sonuç olarak insan hastalığının coğrafyası kemiricinin coğrafyasını izler ve hangi hantavirüsün hangi sendromu yapacağı rezervuara bağlıdır: Avrupa ve Asya türleri böbrek, Amerika türleri akciğer sendromu yapar. Kemiriciler memelilerin en çok türü olan grubudur ve zoonotik hastalık rezervuarlarının orantısız büyük bir bölümünü oluşturur; hantavirüsler bunun en bilinen örneğidir.
+
+|= Başlıca hantavirüsler, rezervuarları ve sendromları
+|% 15 29 21 35
+| Virüs | Rezervuar | Bölge | Sendrom
+| ==Puumala== | Orman faresi (*Myodes glareolus*) | Avrupa; Türkiye'nin kuzeyi | ==HFRS==; hafif seyreder (nefropatia epidemika)
+| ==Dobrava== | Sarı boyunlu fare (*Apodemus flavicollis*) | Balkanlar, Türkiye | ==HFRS==; ağır seyreder
+| Saaremaa | Çizgili tarla faresi (*Apodemus agrarius*) | Avrupa | HFRS; hafif-orta
+| ==Tula== | Tarla faresi (*Microtus arvalis*) | Avrupa | ==HFRS==; nadir ve hafif
+| Hantaan | Çizgili tarla faresi (*Apodemus agrarius*) | Asya | HFRS; ağır
+| Seoul | Sıçan (*Rattus norvegicus*) | Dünya geneli, liman kentleri | HFRS; orta
+| ==Sin Nombre== | ==Geyik faresi (*Peromyscus maniculatus*)== | Kuzey Amerika | HPS
+| Andes | Uzun kuyruklu pirinç faresi (*Oligoryzomys longicaudatus*) | Güney Amerika | HPS; insandan insana bulaşabilen tek hantavirüs
+
+==Puumala, Dobrava ve Tula renal tutulumun ön planda olduğu hantavirüs serotipleridir (HFRS).== Geyik faresi (*Peromyscus maniculatus*) ise Amerika'da Sin Nombre virüsünün ve HPS'nin ana konağıdır. Bu üç Avrupa virüsü ile geyik faresi aynı rezervuar listesine ait değildir; bir soruda *Peromyscus maniculatus* ile Puumala ve Dobrava birlikte verilmiş ve doğru yanıt yine hantavirüs olarak kabul edilmiştir (Notlar).
+
+### Epidemiyoloji
+Dünyada HFRS yılda yüz binlerce kişide görülür (Asya ve Avrupa'da sunuma göre yılda yaklaşık 100 000 olgu; çoğu Çin'dedir). HPS Amerika'da yılda onlarca-yüzlerce olguyla çok daha seyrektir ama çok daha ölümcüldür.
+
+Türkiye'de hantavirüs bulaşı kemirici türlerinin dağılımıyla belirlenir. Ülkemizde Puumala, Dobrava, Saaremaa, Seoul ve Tula virüslerini taşıyabilen kemirici türlerinin hepsi bulunur; ilk HFRS olguları 2009'da Karadeniz bölgesinde tanımlanmış, Giresun'da sağlıklı kişilerde yapılan serolojik taramada yaklaşık %3 pozitiflik saptanmış ve ormanlık alanda ya da kerpiç evde yaşayanlarda bu oran belirgin yüksek bulunmuştur. ==Hantavirüs, ülkemizde importe (dışarıdan gelen) olgu olmaksızın, yerli olarak görülen viral kanamalı humma etkenidir.== Ebola ve sarı humma ülkemizde yalnızca dışarıdan gelen hastalarda görülebilir; H5N1 ve Batı Nil ise kanamalı humma etkeni değildir.
+
+|= Türkiye'de saptanan ya da karşılaşılması olası hantavirüsler
+|% 20 32 48
+| Virüs | Taşıyıcı | Türkiye'deki bölgeler
+| Puumala | *Myodes glareolus* | 40. enlemin kuzeyinde kalan Karadeniz bölgesi ve Marmara'nın doğusu (Bursa, Bilecik, Yalova, İzmit, Adapazarı)
+| Dobrava | *Apodemus flavicollis* | Tüm Türkiye
+| Saaremaa | *Apodemus agrarius* | Trakya'nın kuzeyi
+| Seoul | *Rattus norvegicus* | Tüm Türkiye
+| Tula | *Microtus arvalis* | Tuz Gölü'nün doğusunda kalan Anadolu (Karadeniz bölgesi hariç)
+| Seewis | Sivri burunlu fare (*Sorex araneus*, böcekçil) | Bulunduğu bölgede kemirici ve böcekçil türler arasında; insan hastalığındaki rolü kesin değil
+
+==Ülkemizde böbrek tutulumlu (HFRS) hantavirüs olgularından Dobrava ve Puumala izole edilir.==
+
+### Bulaş
+Bulaşın temeli tozdur. Hastalık kemiriciden doğrudan ısırıkla da geçebilir ama asıl yol şudur: kemiricinin idrarı, dışkısı ve tükürüğü kuruyup toza karışır; kapalı, havalandırılmayan bir yerde (çatı arası, depo, kulübe, yayla evi, mağara, kamp çadırı) süpürürken ya da eşya taşırken havaya kalkan bu toz solunur. Kontamine gıda ve su, yaralı deriden bulaş da bildirilmiştir. Hantavirüs insandan insana geçmez (Güney Amerika'daki Andes virüsü bu kuralın tek istisnasıdır). Risk altındakiler çiftçiler, ormancılar, ev, depo ve ahır temizleyenler, yayla ve kamp yapanlar, askerler ve kemirici laboratuvarı çalışanlarıdır.
+
+### Patogenez: hastalık virüsten değil, bağışıklık yanıtından gelir
+1. **Giriş.** Solunan virüs akciğer alveollerindeki makrofajları ve kılcal damarların endotel hücrelerini enfekte eder; virüs endotel yüzeyindeki integrin adlı moleküllere bağlanarak hücreye girer. Virüs akciğerden böbrek ve diğer organlara endotel yoluyla yayılır.
+2. **Hücreyi öldürmeden çoğalma.** Hantavirüs, endotel hücresini parçalamaz; doğrudan sitopatik değildir. Hasarın büyük bölümü virüsün kendisinden değil, enfekte hücreleri hedef alan T lenfositlerin ve sitokinlerin (TNF-α, IFN-γ gibi) yarattığı iltihaptan doğar: endotel hücreleri arasındaki bağlar gevşer ve kapiller geçirgenlik artar.
+3. **Sonuç: plazma kaçağı.** Sıvı damar dışına çıkar; kan kalınlaşır (hemokonsantrasyon), tansiyon düşer, organlarda ödem oluşur. Trombositler hasarlı endotelde tüketildiği için trombositopeni gelişir.
+4. **Organ farkı.** HFRS'de en çok böbrek hasar görür: tübüllerin ve interstisyumun iltihabı (akut tübülointerstisyel nefrit) böbrek yetmezliğine yol açar; büyük miktarda protein idrara kaçar. HPS'de ise akciğer kılcal damarlarının geçirgenliği artar: alveoller sıvıyla dolar (kalp yetmezliğine bağlı olmayan, "non-kardiyojenik" akciğer ödemi) ve miyokard çalışması bozulur.
+5. **Zamanlama.** Kuluçka haftalar sürer (2-4 hafta; en çok altı hafta) ve viremi bu sırada çıkıp azalır. Belirtiler başladığında antikor yanıtı çoktan kurulmuştur. ==Bu yüzden hantavirüs bulguları en çok viremi döneminde ortaya çıkmaz; hastalık bağışıklık aracılıdır.== KKKA, Ebola ve dang gibi viral kanamalı ateşlerde ise tablo viremi döneminde gelişir.
+
+### Klinik
+**HFRS beş evrede ilerler:**
+
+|= HFRS'nin evreleri
+|% 18 14 68
+| Evre | Süre | Ne olur ve neden
+| Ateşli (febril) | 3-7 gün | Ani yüksek ateş, baş, bel ve karın ağrısı; yüz, boyun ve gövdede kızarıklık, konjonktiva kızarıklığı, damakta peteşi; bulanık görme ve geçici miyopi (özellikle Puumala'da); trombositopeni başlar
+| Hipotansif | Saatler-2 gün | Kapiller kaçak yüzünden tansiyon düşer, şok gelişebilir; ölümlerin önemli bölümü bu evrede olur
+| Oligürik | 3-7 gün | Böbrek yetmezliği: idrar miktarı azalır, üre ve kreatinin yükselir, hipertansiyon ve aşırı sıvı yükü olur, kanama görülür
+| Diürik | Günler-haftalar | Hasarlı böbrek idrarı yoğunlaştıramadığı için günde litrelerce idrar yapılır; sıvı ve elektrolit kaybı (özellikle potasyum) tehlikelidir
+| İyileşme | Haftalar-aylar | Güç kaybı ve böbrek işlevinin yavaş düzelmesi
+
+HFRS'de ölüm oranı virüse göre %1'in altından %15'e kadar değişir: Puumala hafif, Hantaan ve Dobrava ağır seyreder. Laboratuvarda trombositopeni, lökositoz, yüksek protein içeren idrar (belirgin proteinüri) ve hematüri, yükselmiş kreatinin görülür.
+
+**HPS** daha farklı seyreder. Kuluçka 1-5 haftadır; 3-5 gün süren prodrom dönemde ateş, kas ağrısı, baş ağrısı ve bulantı-ishal gibi özgül olmayan belirtiler vardır. Sonra birkaç saat içinde öksürük, nefes darlığı ve akciğer ödemi gelişir; kalp debisi düşer, kardiyojenik şok ortaya çıkar. Hemokonsantrasyon, lökositoz, trombositopeni, atipik lenfositler ve LDH yüksekliği tipiktir; böbrek tutulumu hafiftir. Ölüm oranı yaklaşık %35-40'tır; hastalar yoğun bakıma erken alınırsa yaşama şansı artar.
+
+### Tanı
+- **Serolojik tanı:** IgM ELISA, belirtiler başladığında genellikle zaten pozitiftir; bunun nedeni hastalığın bağışıklık aracılı olmasıdır. İmmünoblot ve nötralizasyon testi türler arasında çapraz reaksiyonu ayırt etmeye yarar (Puumala ile Dobrava arasında çapraz reaksiyon yaygındır).
+- **RT-PCR:** viral RNA'yı gösterir; viremi dönemi kısa olduğu için belirtiler başladıktan sonra duyarlılığı düşebilir, ağır HPS'de kanda daha sık bulunur.
+- **Ayırıcı tanı:** HFRS için leptospiroz (kemirici idrarı ile bulaşır; ateş, böbrek yetmezliği ve trombositopeni benzerdir; sarılık ve nötrofil artışı leptospirozu, belirgin proteinüri ve hipotansif evre hantavirüsü işaret eder), KKKA, dang, riketsiyozlar, akut glomerülonefrit, sepsis. HPS için ARDS, influenza ve atipik pnömoniler.
+
+### Tedavi
+- **HFRS:** destek tedavisidir. Hipotansif evrede sıvı gerekir, ama kapiller kaçak olduğundan aşırı sıvı akciğer ödemini kötüleştirir; oligürik evrede sıvı kısıtlanır ve gerektiğinde diyaliz yapılır; diürik evrede kayıplar yerine konur. Ribavirin, ilk günlerde başlanırsa HFRS'de ölümü ve ağır böbrek komplikasyonlarını azalttığı bildirilmiş bir antivirüs ilacıdır (kontrollü bir çalışmada).
+- **HPS:** yoğun bakım desteğidir (inotrop, mekanik ventilasyon, gerekirse ECMO). Ribavirinin HPS'de yararı gösterilememiştir; aşırı sıvı yüklemesi akciğer ödemini artırdığı için sıvı dikkatle verilir.
+
+### Korunma
+- **Kemirici kontrolü:** ev, ahır ve depoların kemirici girişine kapatılması; yiyeceğin kapalı kapta saklanması; çöpün uzaklaştırılması.
+- **Kemirici dışkısı olan kapalı alanın temizliği:** önce kapı ve pencereler açılıp havalandırılır; dışkı ve idrar süpürülmez, elektrikli süpürge kullanılmaz (toz havalanır); dezenfektanla (sulandırılmış çamaşır suyu) ıslatılıp nemli bezle silinir; eldiven ve solunum maskesi (FFP2/N95) kullanılır.
+- **Kamp ve orman:** çadır kemirici yuvalarından uzağa kurulur, yiyecek kemiricilerin erişemeyeceği biçimde saklanır.
+- **Aşı:** Güney Kore ve Çin'de HFRS'ye karşı ölü (inaktive) aşılar kullanılır; Türkiye, Avrupa ve ABD'de ruhsatlı hantavirüs aşısı yoktur.
+- **Bildirim:** hantavirüs bildirimi zorunlu hastalıklar arasındadır (Bölüm 4).
+
+|= Hantavirüsün iki sendromu
+|% 22 39 39
+| Özellik | HFRS | HPS
+| Bölge | Avrupa, Asya (Türkiye dahil) | Amerika kıtası
+| Virüsler | ==Puumala, Dobrava, Tula==, Hantaan, Seoul, Saaremaa | ==Sin Nombre==, Andes, diğer Amerika virüsleri
+| Rezervuar | Orman faresi, sarı boyunlu fare, tarla faresi, sıçan | ==Geyik faresi (*Peromyscus maniculatus*)==, pirinç faresi
+| Hedef organ | Böbrek (tübülointerstisyel nefrit) | Akciğer (non-kardiyojenik ödem) ve kalp
+| Ölüm oranı | %1'in altı - %15 | %35-40
+| Ribavirin | Erken başlanırsa yararlı bildirilmiştir | Yararı gösterilememiştir
+
+|= Hantavirüs bir bakışta
+|% 22 78
+| Başlık | Özet
+| Etken | Bunyaviridae (hantavirüs cinsi); negatif polariteli, üç parçalı RNA virüsü
+| Rezervuar | Kemiriciler (her virüsün kendi türü); hastalık yapmayan kalıcı enfeksiyon
+| Bulaş | Kemirici idrar, dışkı ve tükürüğünün aerosolü; vektör yok; insandan insana yok (Andes hariç)
+| Türkiye | Yerli olgular; Puumala (Karadeniz), Dobrava, Saaremaa, Seoul, Tula; ilk olgular 2009
+| Patogenez | Endotel enfeksiyonu; hasar bağışıklık aracılı; kapiller kaçak
+| Klinik | HFRS: ateş, hipotansiyon, oligüri, poliüri evreleri; HPS: ani akciğer ödemi ve şok
+| Tanı | IgM ELISA, RT-PCR, nötralizasyon testi
+| Tedavi | Destek; HFRS'de erken ribavirin; HPS'de yoğun bakım
+| Korunma | Kemirici kontrolü, ıslak temizlik, maske; Türkiye'de aşı yok
 
 ## 9.3 Dang, chikungunya ve Zika: üç Aedes virüsü
-Bu üçü de ==*Aedes* sivrisinekleriyle== bulaşır ama klinikleri ayrılır. Ayrımı mekanizma ve baskın bulguyla kurun:
+Bu üç hastalığın ortak yanı vektördür: üçünü de gündüz ısıran *Aedes* cinsi sivrisinekler taşır (*Ae. aegypti* ve *Ae. albopictus*; Bölüm 5). Vektör aynı olduğundan coğrafyaları örtüşür, hastalıklar aynı kişide birlikte ya da art arda görülebilir. Klinikleri ise virüsün hangi hücreyi sevdiğine göre birbirinden ayrılır: dang virüsü endotele ve kan hücrelerine yönelir (kapiller kaçak, trombositopeni, kanama), chikungunya eklem ve deri dokusuna (şiddetli artralji), Zika ise gelişmekte olan sinir sistemi öncül hücrelerine (mikrosefali, Guillain-Barré sendromu). Dang ve Zika flavivirüstür (pozitif polariteli RNA); chikungunya bir alfavirüstür (Togaviridae), o da pozitif polariteli RNA taşır.
 
-|= Üç arboviral ateşin ayrımı
-|% 20 24 56
-| Virüs | Aile | Ayırt eden klinik
-| **Dang** | Flavivirus | ==Retroorbital + **kemik ağrısı** (breakbone), peteşi/ekimoz, lökopeni-trombositopeni==
-| **Chikungunya** | Alphavirus | ==Şiddetli, **haftalar-aylar süren artrit/artralji**==, döküntü
-| **Zika** | Flavivirus | Hafif; ama gebede ==**konjenital mikrosefali**==
+|= Dang, chikungunya ve Zika: ayırt eden özellikler
+|% 16 28 28 28
+| Özellik | Dang | Chikungunya | Zika
+| Aile | Flavivirüs | Alfavirüs (Togaviridae) | Flavivirüs
+| Kuluçka | 4-10 gün | 3-7 gün | 3-14 gün
+| Baskın bulgu | ==Retroorbital ağrı, kemik ağrısı==, kapiller kaçak, kanama eğilimi | Çok şiddetli eklem ağrısı ve artrit | Hafif ateş, döküntü, konjonktivit; gebede mikrosefali
+| Ateş | Yüksek, 2-7 gün; ateş düşerken kritik evre | Ani, yüksek (38,5 °C üzeri), 2-5 gün | Yok ya da hafif
+| Eklem | Orta; kas ve kemik ağrısı baskın | En belirgin; haftalar-aylar sürebilir | Hafif; el ve ayak küçük eklemleri
+| Döküntü | Makülopapüler; peteşi ve ekimoz | Yaygın makülopapüler | Kaşıntılı makülopapüler
+| Kanama | Var (ağır formda) | Nadir | Yok
+| Kan sayımı | ==Lökopeni==, trombositopeni, hematokrit artışı | Lenfopeni, hafif trombositopeni | Genellikle normal
+| Önemli komplikasyon | Şok, ağır kanama | Kronik artrit, yenidoğan ensefaliti | Konjenital Zika sendromu, Guillain-Barré sendromu
+| Aşı | Sınırlı (Dengvaxia, TAK-003) | Yeni aşılar; rutin kullanımda değil | Yok
 
-Yüksek verimli noktalar:
-- ==**Zika** bir **virüstür** (parazit değil), **sivrisinekle** bulaşır (kene değil)==; ilk 1947'de Uganda Zika ormanında tanımlandı; ==2014 Brezilya salgınında **mikrosefali**== ile ünlendi; ==değişik salgınlarda değişik klinik== verir ("hep aynı klinik" ifadesi yanlıştır). Konjenital mikrosefaliyle ilişkili vektörel etken Zika'dır.
-- ==**Chikungunya**: akut dönemi takiben haftalarca-aylarca süren artrit/artralji==; ani yüksek ateş + şiddetli eklem ağrısı + döküntü. "Uzun süren artralji" tarifi Chikungunya'yı işaret eder.
-- ==**Dang**: retroorbital ağrı, kemik ağrısı, döküntü, peteşi-ekimoz ve lökopeni==; ağır formu hemorajiktir.
+### Dang (dengue)
+**Etken ve bulaş.** Dang virüsünün dört serotipi vardır (DENV-1, 2, 3, 4). Bir serotipe yakalanmak o serotipe ömür boyu bağışıklık, diğerlerine ise birkaç aylık geçici koruma bırakır; bu ayrıntı hastalığın ağırlaşmasını açıklar. Virüs insan-sivrisinek-insan döngüsüyle kentlerde dolaşır: dişi *Aedes* sivrisineği (gündüz ısırır; su depoları, lastik ve saksı altlığı gibi temiz durgun sularda ürer) viremik bir kişiyi ısırınca enfekte olur, virüs sivrisinekte çoğalır ve tükürüğüyle başka bir kişiye geçer. İnsandan insana doğrudan bulaş yoktur. Hastalık tropik ve subtropik bölgelerde 100'den fazla ülkede yılda yüz milyonlarca enfeksiyon yapar; çoğu belirtisizdir. Türkiye'de yerli dang yoktur, ithal olgular görülür.
+
+**Patogenez: ikinci enfeksiyon neden daha ağır?** Kuluçka 4-10 gündür. İlk enfeksiyon çoğunlukla hafif geçer. Aynı kişi sonradan farklı bir serotiple enfekte olursa, ilk enfeksiyondan kalan antikorlar yeni virüsü etkisizleştirmek yerine ona bağlanır ve Fc reseptörlü (antikorun kuyruk bölümünü tanıyan reseptörü taşıyan) monosit ve makrofajlara taşır. Virüs bu hücrelere antikor aracılığıyla daha çok girer ve daha çok çoğalır (antikor bağımlı artış, ADE); daha çok enfekte hücre, daha yüksek viral yük ve daha çok sitokin demektir. Aşırı aktive olmuş T hücreleri ve sitokinler endotel geçirgenliğini artırır; virüsün NS1 proteini de endotelin yüzeyindeki koruyucu şeker tabakasını (glikokaliks) bozar. Plazma damar dışına kaçar, trombositler azalır, kanama başlar. Kritik evre ateşin düştüğü günlere (hastalığın 3.-7. günü) denk gelir, çünkü o günlerde virüs yükü azalmıştır ama bağışıklık aracılı endotel hasarı en yüksek düzeydedir; hasta bu nedenle düzeliyormuş gibi görünürken şoka girebilir.
+
+**Klinik (DSÖ 2009 sınıflaması).** Hastalık üç evrede ilerler: ateşli evre (2-7 gün), kritik evre (24-48 saat) ve iyileşme evresi.
+- **Ateşli evre:** ani yüksek ateş ve ==baş ağrısı, retroorbital ağrı (gözün arkasında, göz hareketiyle artan ağrı), miyalji, kemik ağrısı ("kemik kıran ateş"), döküntü== ile birlikte artralji ve yüzde kızarıklık görülür; deride ==peteşi ve ekimoz== çıkabilir, turnike testi (kolun birkaç dakika sıkılması sonrası deride peteşi çıkması) pozitifleşebilir; kan sayımında ==lökopeni== ve trombositopeni vardır.
+- **Kritik evre:** plazma kaçağı (plevral sıvı, asit, hematokrit artışı), şok ve ağır kanama bu evrede görülür. Dang üç sınıfa ayrılır: alarm belirtisi olmayan dang, alarm belirtili dang (karın ağrısı ve hassasiyeti, sürekli kusma, sıvı birikimi, mukozal kanama, uyuşukluk ya da huzursuzluk, karaciğer büyümesi, hızlı trombosit düşüşüyle hematokrit artışı) ve ağır dang (şok, ağır kanama ya da ağır organ tutulumu).
+- **İyileşme evresi:** sıvı geri emilir; sık görülen kaşıntılı döküntü, "beyaz adacıklı kırmızı deniz" görünümlüdür.
+
+**Tanı.** Hastalığın ilk 5-7 gününde NS1 antijeni ve RT-PCR virüsü gösterir; 5. günden sonra IgM ELISA pozitifleşir (2-3 ay kalır). İkinci enfeksiyonda IgG hızlı ve yüksek düzeyde yükselir. Dang serolojisi diğer flavivirüslerle (Zika, sarı humma, Japon ensefaliti) çapraz reaksiyon verdiği için seroloji tek başına yetmeyebilir. Ayırıcı tanı: sıtma (seyahat öyküsünde ilk dışlanması gereken hastalıktır), tifo, leptospiroz, riketsiyoz, chikungunya, Zika, influenza ve KKKA.
+
+**Tedavi.** Özgül antiviral yoktur. Destek tedavisi esastır: oral sıvı; alarm belirtisi ve şokta hematokrit izlenerek dikkatli damar içi izotonik sıvı. Ateş ve ağrı için parasetamol verilir; ==aspirin ve diğer NSAİİ'ler kanama riskini artırdığı ve trombosit işlevini bozduğu için kaçınılır==. Önemli kanamada kan ürünü verilir.
+
+**Korunma.** Vektör kontrolü esastır: üreme alanlarının (su kapları, lastik) yok edilmesi, repellent ve uzun kollu giysi. Cibinlik gece uyuyanı korur; *Aedes* gündüz ısırdığı için tek başına yetersizdir. Aşılar: Dengvaxia (CYD-TDV) yalnızca daha önce dang geçirmiş kişilerde kullanılır (seronegatif kişide ağır dang riskini artırdığı için), TAK-003 (Qdenga) bazı ülkelerde ruhsatlıdır; Türkiye'de kullanımda aşı yoktur.
+
+### Chikungunya
+**Ad ve etken.** Adı Makonde dilinde "bükülen, kıvrılan" anlamına gelir; hastalar eklem ağrısı yüzünden iki büklüm yürür. Etken bir alfavirüstür (Togaviridae; pozitif polariteli RNA); zarfında E1 ve E2 glikoproteinleri bulunur. Virüs 1952'de Tanzanya'da tanımlandı; Afrika'da maymun-sivrisinek döngüsüyle, Asya ve Amerika'da insan-sivrisinek döngüsüyle dolaşır; 2004-2006'da Hint Okyanusu'nda ve 2013'ten sonra Amerika'da büyük salgınlar yaptı.
+
+**Vektör.** Birincil vektör *Ae. aegypti*'dir. Hint Okyanusu soyunda virüsün E1 zarf proteinindeki tek amino asit değişikliği (A226V) virüsü *Ae. albopictus* sivrisineğinde çok daha iyi çoğalır ve yayılır hale getirdi; bu mutasyon, soğuğa daha dayanıklı olan kaplan sivrisineğinin Avrupa ve Hint Okyanusu salgınlarındaki payını artırdı (örneğin 2007'de İtalya). ==Sınav anahtarı, chikungunya'nın dünyada en yaygın vektörünün *Aedes albopictus* olduğunu doğru saymıştır==; standart kaynaklarda birincil vektör *Ae. aegypti*'dir (Notlar).
+
+**Patogenez.** Kuluçka 3-7 gündür (1-12). Virüs deri altında çoğalır, kana geçer ve çok yüksek viremi yapar; bu yüzden enfekte kişilerin büyük çoğunluğu belirtilidir (dangdan farklı olarak belirtisiz seyir azdır). Virüs eklemleri döşeyen sinovyal hücrelere (makrofajlar ve fibroblastlar) yerleşir; ağrının şiddeti ve haftalarca sürmesi, virüsün ya da virüs artıklarının sinovyada uzun süre kalıp iltihabı sürdürmesiyle açıklanmaya çalışılır.
+
+**Klinik.** ==Ani başlayan yüksek ateş (38,5 °C üzeri), şiddetli artralji ve artrit, baş ağrısı, kas ağrısı ve yaygın döküntü== tipik tablodur. Eklem ağrısı çok şiddetlidir ve simetriktir (el bileği, parmaklar, ayak bileği, diz); tendon kılıfı iltihabı (tenosinovit) sık eşlik eder. Ateş birkaç günde düşer, ama ==akut dönemi takiben haftalarca-aylarca süren artrit ve artralji== hastalığı tanıtan özelliktir. Eklem şikâyeti 3 haftayı aşarsa subakut (3 aya kadar), 3 ayı aşarsa kronik evre denir. Kan sayımında lenfopeni belirgindir, trombositopeni hafiftir, kanama nadirdir (kanama dangı düşündürür). Yenidoğanda (doğum sırasında anne viremik ise) ağır ensefalopati, yaşlılarda ağır seyir bildirilir. Seyahat öyküsü olan, aniden ateşi çıkan ve açıklanamayan şiddetli eklem ağrısı yakınan hasta chikungunyayı düşündürür.
+
+**Tanı.** İlk 5-7 günde RT-PCR; dördüncü günden sonra IgM ELISA; nötralizasyon testi ile doğrulama. Diğer alfavirüslerle (o'nyong-nyong, Mayaro, Sindbis) çapraz reaksiyon olabilir.
+
+**Tedavi ve korunma.** Özgül antiviral yoktur. Parasetamol, dinlenme ve kademeli egzersizle semptomlar yönetilir; NSAİİ'ler dang dışlandıktan sonra kullanılabilir; kronik inflamatuvar artritte kısa süreli kortikosteroid ya da metotreksat gibi hastalık modifiye edici ilaçlar verilir. Korunma vektör kontrolüne dayanır; Türkiye'de kullanımda aşı yoktur.
+
+### Zika
+**Tarihçe ve etken.** Zika, bir flavivirüstür (pozitif polariteli RNA); parazit değil virüstür. ==Virüs ilk kez 1947'de Uganda'daki Zika ormanında sarı humma gözetimi için tutulan bir rhesus maymununda saptandı==; 1952'de insanda tanımlandı, 1954'te Nijerya'da insandan izole edildi. Uzun yıllar hafif bir hastalık sayıldı. 2007'de Yap Adası'nda (Mikronezya), 2013-14'te Fransız Polinezyası'nda salgın yaptı; Fransız Polinezyası'nda Guillain-Barré sendromu artışı görüldü. ==Virüs 2014'te Brezilya'ya ulaştı; Brezilya salgını doğuştan mikrosefali ile ünlendi== (mikrosefali artışı 2015'in sonunda fark edildi). Dünya Sağlık Örgütü bu nedenle 1 Şubat 2016'da Zika'yı uluslararası kamu sağlığı acil durumu (PHEIC) ilan etti. ==Zika bugün çok sayıda ülkeden bildirilmektedir.==
+
+**Bulaş.** ==Zika *Aedes* sivrisineğiyle bulaşır, kene ile değil==; ayrıca cinsel temasla (virüs meni içinde haftalarca-aylarca kalır), anneden bebeğe plasenta yoluyla ve kan nakliyle geçebilir. Kuluçka 3-14 gündür.
+
+**Klinik: neden "değişik salgınlarda değişik klinik"?** Enfekte kişilerin yaklaşık %80'i belirtisizdir; belirti varsa hafiftir: düşük dereceli ateş, kaşıntılı makülopapüler döküntü, iltihapsız (nonpürülan) konjonktivit, el-ayak küçük eklemlerinde ağrı, kas ve baş ağrısı; 2-7 gün sürer. ==Zika salgınları aynı klinik tabloyu vermemiştir; "hep aynı klinik bulgular" ifadesi yanlıştır==: Yap Adası'nda hafif bir döküntülü hastalık, Fransız Polinezyası'nda Guillain-Barré sendromu, Brezilya'da konjenital sendrom öne çıkmıştır. Bu farkların nedeni tam bilinmemektedir; virüsün genetik varyantları, toplumun daha önce başka flavivirüslerle karşılaşmışlığı ve hangi komplikasyonun araştırıldığı rol oynayabilir.
+
+**Komplikasyonlar.**
+- **Guillain-Barré sendromu:** virüse karşı oluşan antikorların sinirleri de tanıyıp saldırması sonucu gelişen, ayaklardan başlayıp yukarı doğru ilerleyen kas güçsüzlüğüdür; enfeksiyondan günler-haftalar sonra görülür.
+- ==Konjenital mikrosefali:== gebelikte virüs plasentayı geçer ve bebeğin gelişmekte olan beynindeki nöral progenitör hücreleri (bölünerek korteksi oluşturan öncül hücreler) enfekte eder; bu hücreler ölür ya da bölünemez, korteks küçük kalır, baş çevresi gelişmez. Konjenital Zika sendromunda mikrosefaliye ek olarak kafatası kemiklerinin çökmesi, beyinde kalsifikasyonlar, ventrikül genişlemesi, göz bulguları (makula bozuklukları, optik sinir hipoplazisi), eklem kontraktürleri (artrogripozis) ve nöbetler görülür. Risk her trimesterde vardır, en çok ilk trimesterde enfekte gebelerde bildirilmiştir.
+
+**Tanı.** Serum ve idrarda RT-PCR (idrarda virüs RNA'sı serumdan daha uzun süre pozitif kalır); IgM ELISA (dang ve diğer flavivirüslerle çapraz reaksiyon verir; nötralizasyon testiyle doğrulanır). Gebelerde ultrasonla fetal baş çevresi izlenir; amniyon sıvısında RT-PCR yapılabilir.
+
+**Tedavi ve korunma.** ==Özgül tedavi ve aşı yoktur==; destek tedavisi yapılır. Korunmada sivrisinek ısırığından kaçınma (gündüz), gebelerin salgın bölgelerine gitmemesi ve cinsel yolla geçişe karşı bariyer yöntemi öne çıkar.
+
+@KLINIK Seyahatten dönen ateşli hasta: dang, chikungunya, Zika ve sıtma | Önce sıtma (periferik yayma ve hızlı test) ve gerekirse tifo dışlanır, çünkü tedavi edilmezse hızla ölümcüldür ;; Retroorbital ve kemik ağrısı + peteşi + lökopeni + trombositopeni: dang ;; Çok şiddetli simetrik artralji ve ani yüksek ateş: chikungunya ;; Hafif ateş + kaşıntılı döküntü + konjonktivit (özellikle gebede): Zika ;; Üçü de gündüz ısıran Aedes ile gelir ve serolojik çapraz reaksiyon verebilir; kesin tanı RT-PCR ile konur
 
 ## 9.4 Tatarcık humması ve Toskana virüsü
-Tatarcık (kum sineği) yalnız layşmanyaz değil, bir virüs grubunu da taşır: ==**tatarcık humması (üç gün humması, sand fly fever)**; etkenler **Toskana, Napoli, Sicilya** virüsleridir ve **Bunyaviridae** ailesindendir==; vektör ==*Phlebotomus*=='tur. Türkiye'de ==Adana/Çukurova (pamuk tarlaları) bölgesinde yaz aylarında== sık görülür.
+Tatarcık (kum sineği, *Phlebotomus*) yalnızca layşmanyaz (Bölüm 11) değil, bir virüs grubunu da taşır. Hastalığın adı tatarcık humması ya da üç gün humması'dır (İngilizcesi sandfly fever; eski adı pappataci humması): üç gün süren, kendiliğinden geçen ateşli bir hastalıktır. Aynı virüs ailesinin bir üyesi olan Toskana virüsü ise ateşin ötesine geçip sinir sistemine yerleşebildiği için ayrıca önemlidir.
 
-Önemli bir alt tip: ==**Toskana virüsü nörolojik tutulum (menenjit) ve sekel bırakabilen** Bunyaviridae üyesidir.== Uzun süren, ek bulgu vermeyen artralji ve nörolojik seyir Toskana'yı düşündürür. Chikungunya'nın en yaygın vektörü ise ==*Aedes albopictus*=='tur.
+### Etken
+Etkenler *Phlebovirus* cinsindendir: ==tatarcık humması virüsünün klinik bakımdan önemli alt serotipleri Toskana, Napoli ve Sicilya virüsleridir ve üçü de Bunyaviridae ailesindendir== (güncel sınıflamada Phenuiviridae). Hepsi zarflı, negatif polariteli, üç parçalı (S, M, L) RNA virüsüdür; KKKA ve hantavirüsle aynı büyük aileye ait olsalar da vektörleri ve klinikleri farklıdır.
 
-## 9.5 Viral kanamalı ateşlerde ortak patofizyoloji, Ebola ve MERS
-@GORSEL mers_bulas.png | 0.6 | MERS-CoV bulaş döngüsü; en büyük rezervuar konak develerdir (dromedary).
-Viral kanamalı ateşlerin ortak paydası **damar hasarı ve pıhtılaşma bozukluğudur**. ==Ebola ve KKKA enfeksiyonlarında yaygın damar içi pıhtılaşma (DIC) sıklıkla görülür.== Aile ayrımını karıştırmayın: ==Ebola **Filoviridae**=='dir (Flaviviridae değil); KKKA **Bunyaviridae**'dir (Filoviridae değil).
+|= Tatarcık humması virüsleri
+|% 18 32 50
+| Virüs | Başlıca vektör | Klinik
+| Sicilya | *P. papatasi* | Üç gün humması; kendiliğinden düzelir
+| Napoli | *P. papatasi* | Üç gün humması; kendiliğinden düzelir
+| ==Toskana== | *P. perniciosus*, *P. perfiliewi* | Üç gün humması ve ==aseptik menenjit, ensefalit==
 
-Rezervuar tuzağına dikkat: ==**MERS-CoV**'un en büyük rezervuar konağı **develerdir** (dromedary)==; "babun/primat" ifadesi yanlıştır. MERS bir koronavirüstür ve solunum yoluyla ağır alt solunum yolu enfeksiyonu yapar.
+### Epidemiyoloji: yaz hastalığı
+==Vektör *Phlebotomus*'tur==; tatarcıklar sıcak aylarda aktiftir, bu yüzden hastalık Haziran-Eylül arasında görülür. Virüs tatarcıkta yumurtaya geçebildiği (transovaryan geçiş) için kış boyunca vektörün içinde korunur. Tatarcık küçüktür (2-3 mm), alacakaranlıkta ve gece ısırır ve sivrisinek cibinliğinin gözeneklerinden geçer.
+
+Hastalık Akdeniz havzasında, Balkanlar'da, Orta Doğu'da ve Orta Asya'da görülür. Bölgede doğup büyüyenler çocuklukta hafif geçirip bağışıklık kazandığı için hastalığı asıl geçirenler bölgeye sonradan giden turistler, askerler ve çalışanlardır; bu yüzden seyahat öyküsü önemli bir ipucudur. ==Türkiye'de tatarcık humması (üç gün humması) en sık Adana ve Çukurova bölgesinde (pamuk tarlaları), yaz aylarında görülür==; tatarcık yoğunluğunun yüksek olduğu bu bölgede pamuk tarlaları ve sulak alanlar vektör için uygun ortamdır. Toskana virüsünün A genotipinin yalnızca Akdeniz kıyısında değil, Orta Anadolu'da da (Ankara) dolaştığı gösterilmiştir.
+
+### Patogenez
+Tatarcığın ısırığıyla deri altına verilen virüs önce yerel olarak çoğalır, sonra kana geçer (viremi) ve ateşle birlikte baş ve kas ağrısına neden olur. Sicilya ve Napoli virüsleri burada durur; bağışıklık yanıtı kısa sürede virüsü temizler. Toskana virüsü ise sinir dokusunu sever (nörotropizm): kandan kan-beyin bariyerini geçip meninkslere ve beyin dokusuna ulaşır ve bu yüzden menenjit ve ensefalit yapabilir.
+
+### Klinik
+- **Üç gün humması (Sicilya, Napoli, Toskana):** kuluçka 3-6 gündür. Ani yüksek ateş (39-40 °C), şiddetli baş ağrısı, gözün arkasında ağrı ve göz hareketiyle artan ağrı (retroorbital ağrı), ışık korkusu (fotofobi), kas-eklem ağrısı, yüz kızarıklığı ve konjonktiva kızarıklığı görülür. Ateş yaklaşık üç gün sürer, hastalık kanama ya da ölüm yapmaz; birkaç hafta halsizlik kalabilir. Kan sayımında beyaz küre düşüklüğü (lökopeni) bulunabilir.
+- **Toskana virüsü menenjiti:** yaz aylarında ateş, baş ağrısı, ense sertliği, bulantı-kusma ile gelir; beyin omurilik sıvısında (BOS) lenfosit ağırlıklı hafif hücre artışı, hafif protein yükselmesi ve normal glikoz bulunur (aseptik, yani bakteri üretilmeyen menenjit paterni). Daha nadir olarak ensefalit gelişir. ==Toskana virüsü, nörolojik tutulum (menenjit) yapan ve sekel bırakabilen bir Bunyaviridae üyesidir==; hastaların çoğu tam iyileşir, ama nadiren kalıcı nörolojik hasar kalır.
+
+Ayırıcı tanıda yazın aseptik menenjit yapan başka virüsler düşünülür: enterovirüsler (en sık), herpes simpleks, Batı Nil virüsü (*Culex*), kene kaynaklı ensefalit virüsü (*Ixodes*); ayrıca leptospiroz ve bakteriyel menenjit dışlanmalıdır.
+
+@DIKKAT Tatarcık humması mı, Chikungunya mı? | Aylarca süren, ek bulgusu olmayan artralji ve kaşıntısız papüler döküntü tarif eden seyahat öyküsü olan bir vakada sınav anahtarı Toskana virüsünü işaretlemiştir (==aylarca süren ek bulgusuz artralji ve kaşıntısız papüler döküntü, kültür negatifliği: Toskana==). Standart bilgi, uzayan artraljiyi ve döküntüyü Toskana'nın değil chikungunyanın klasik kliniği sayar (9.3); Toskana'nın tipik tablosu yazın ateş ve aseptik menenjittir. Anahtar kaydı Notlar'dadır.
+
+### Tanı
+Tanı klinik şüphe ve epidemiyolojik öykü ile konur: yaz mevsimi, endemik bölge ya da seyahat. Toskana virüsü için BOS ve serumda RT-PCR (ilk günlerde) ve IgM ile IgG antikorlarının serolojik gösterilmesi (IFA, ELISA) kullanılır. Üç virüs birbirine yakın olduğundan serolojik çapraz reaksiyon sık görülür; kesin ayrım nötralizasyon testi ya da RT-PCR ile yapılır.
+
+### Tedavi ve korunma
+Özgül antiviral yoktur; destek tedavisi (ağrı kesici, ateş düşürücü, sıvı) yeterlidir; menenjitte hasta hastanede izlenir. Korunmada ince gözenekli ve insektisit emdirilmiş cibinlik, kovucular, alacakaranlıkta dışarıda kalmamama, evlerin çevresindeki çatlak, ahır ve çöp birikintilerinin (tatarcığın ürediği yerler) düzenlenmesi önemlidir. Aşı yoktur.
+
+|= Tatarcık humması ve Toskana bir bakışta
+|% 22 78
+| Başlık | Özet
+| Etken | Phlebovirus; Bunyaviridae; Toskana, Napoli, Sicilya virüsleri
+| Vektör | *Phlebotomus* (tatarcık); transovaryan geçiş
+| Mevsim ve coğrafya | Yaz; Akdeniz; Türkiye'de Adana/Çukurova (pamuk tarlaları), Orta Anadolu
+| Klinik | Üç gün humması; Toskana: aseptik menenjit, ensefalit, nadiren sekel
+| Tanı | RT-PCR, IgM/IgG (çapraz reaksiyon); BOS
+| Tedavi ve korunma | Destek; cibinlik, kovucu; aşı yok
+
+## 9.5 Viral kanamalı ateşlerin ortak yönleri, Ebola ve arenavirüsler
+Viral kanamalı ateşler (VHF), farklı virüs ailelerinin aynı klinik tabloya, yani ateş, kanama ve şoka yol açmasıdır. Bu bölümde önce ortak mekanizma, sonra Ebola ve Marburg (filovirüsler), Lassa ve diğer arenavirüsler ele alınır. KKKA (9.1), hantavirüs (9.2), dang ve sarı humma (9.3, 9.6) kendi bölümlerindedir.
+
+|= Viral kanamalı ateş yapan virüs aileleri
+|% 17 33 25 25
+| Aile | Virüsler | Rezervuar ve vektör | Coğrafya
+| ==Bunyaviridae== | KKKA, hantavirüs, Rift Vadisi humması | Kene, kemirici, sivrisinek | Afrika, Balkanlar, Orta Doğu, Asya, Avrupa
+| ==Filoviridae== | ==Ebola==, Marburg | Meyve yarasaları | Orta ve Batı Afrika
+| Arenaviridae | Lassa, Junin, Machupo, Guanarito, Sabiá, Chapare | Kemiriciler | Batı Afrika, Güney Amerika
+| Flaviviridae | Dang, sarı humma, Omsk hemorajik ateşi, Kyasanur orman hastalığı | Sivrisinek, kene | Tropikler, Sibirya, Hindistan
+
+==KKKA arenavirüs ya da filovirüs değil, Bunyaviridae ailesindendir; Ebola Filoviridae'dir, Flaviviridae değildir.== Ebola'nın rezervuarı kemirici değil, meyve yarasalarıdır. Hendra ve Nipah virüsleri (Paramyxoviridae) de yarasalardan gelir; at ya da domuz aracılığıyla insana geçer, ama kanamalı ateşten çok ensefalit ve solunum hastalığı yapar.
+
+### Ortak patofizyoloji: neden hepsi aynı tabloya çıkar?
+Virüsler farklı ailelerdendir, ama hepsi aynı iki hedefi bozar: damarı döşeyen endoteli ve pıhtılaşma dengesini. Sunuma göre ortak özellikler şunlardır:
+1. **Çok düşük bulaştırıcı doz.** Hemorajik ateşlerde hastalık yapmak için 1-10 virüs yeter. Bu nedenle laboratuvar çalışanları ve sağlık personeli çok risk altındadır, virüs izolasyonu BSL-4 gerektirir.
+2. **Hastalık viremi döneminde başlar.** Hantavirüs dışında bütün viral kanamalı ateşlerde bulgular virüsün kanda çoğaldığı dönemde ortaya çıkar (hantavirüste hastalık bağışıklık aracılıdır, 9.2). Bu nedenle ilk günlerde RT-PCR en değerli testtir.
+3. **Ortak kardinal bulgular: ateş, kanama ve şok.**
+4. **DIC.** ==Ebola, Marburg, Rift Vadisi humması ve KKKA enfeksiyonlarında yaygın damar içi pıhtılaşma sıklıkla görülür.==
+5. **Damar geçirgenliği artar.** Plazma damar dışına çıkar; bu, gözün çevresinde ödem (periorbital ödem) ya da kanın kalınlaşması (hemokonsantrasyon) olarak görülür. Kan sulanmaz, tersine kalınlaşır.
+6. **Kalp debisi düşer, sıvıya yanıt zayıftır.** ==Sunuma göre viral kanamalı ateşlerde kardiyak output (kalp debisi) düşüktür ve sıvı tedavisine yanıt zayıftır.== Nedeni iki katmanlıdır: plazma damar dışına kaçtığı için kalbe dönen kan azalır, miyokard ise virüs ve sitokinlerden etkilenir. Verilen sıvı da kaçak damardan dışarı sızdığı için tansiyonu kalıcı olarak yükseltmez. Bu bir kuraldan çok eğilimdir (Notlar).
+7. **İnflamatuvar yanıt yok ya da zayıftır.** Virüsler makrofaj ve dendritik hücreleri ele geçirip savunmanın başlamasını (interferon yanıtını, antijen sunumunu) bozar; lenfositler ölür. Dokuda klasik iltihap hücresi birikimi bu yüzden azdır; hasar iltihaptan çok virüsün hücre işlevini bozması ve salgılanan mediyatörlerle oluşur.
+
+|= Ortak mekanizmadan klinik bulguya
+|% 42 58
+| Mekanizma | Klinik sonuç
+| Makrofaj ve dendritik hücre enfeksiyonu, interferon yanıtının bozulması | Virüs kontrolsüz çoğalır, viremi yüksek olur
+| Endotel aktivasyonu ve hasarı | Kapiller kaçak: ödem, hemokonsantrasyon, hipotansiyon
+| Doku faktörü artışı | DIC: mikrotrombüsler, faktör ve trombosit tüketimi
+| Karaciğer hücre nekrozu | Pıhtılaşma faktörü ve albümin yapımı azalır: kanama eğilimi, ödem
+| Adrenal korteks enfeksiyonu | Steroid yapımı azalır: hipotansiyon
+| Kalp debisinin düşmesi ve plazma kaçağı | Sıvıya yanıtsız şok
+
+### Ebola ve Marburg (Filoviridae)
+**Etken.** Filovirüsler (Latince *filum*, iplik) ipliksi biçimli, zarflı, negatif polariteli, tek parçalı RNA virüsleridir. Ebola türleri Zaire (en ölümcül; 2014-2016 Batı Afrika salgınının etkeni), Sudan, Bundibugyo ve Taï Forest'tir; Reston virüsü Filipinler'de maymunlarda bulunur, insanda hastalık yapmaz. Marburg virüsü 1967'de Marburg, Frankfurt ve Belgrad'da, Uganda'dan getirilen yeşil Afrika maymunlarının dokularıyla çalışan laboratuvar çalışanlarında tanındı.
+
+**Rezervuar ve bulaş.** Doğal rezervuar meyve yarasalarıdır (Marburg için mağara yarasası *Rousettus aegyptiacus*). Yarasada virüs hastalık yapmadan kalır (enzootik döngü). Hayvan-insan geçişi, hasta ya da ölü şempanze, goril ve antilop gibi hayvanların eti ve kanıyla temas (avcılık, yaban hayvanı eti) yoluyla olur; sonrasında insandan insana bulaş salgını büyütür (epizootik döngü). İnsandan insana bulaş, hastanın kan ve vücut sıvılarıyla (kusmuk, dışkı, tükürük, ter, meni) hasarlı deri ya da mukozanın doğrudan teması, kontamine iğne ve cenaze törenlerinde ölü bedenle temas yoluyla gerçekleşir. Belirtisiz kişi bulaştırmaz; bulaştırıcılık belirtilerle başlar ve hastalık ağırlaştıkça artar, ölü beden en bulaştırıcıdır. İyileşen hastalarda virüs bağışıklığın ulaşamadığı yerlerde (meni, göz) aylarca kalabilir. Aerosolle yaygın bulaşma beklenmez.
+
+**Kuluçka ve klinik.** Kuluçka 2-21 gündür. Ani ateş, halsizlik, baş-kas ağrısı ve boğaz ağrısıyla başlar. Üçüncü-beşinci günlerde bulantı, kusma, karın ağrısı ve günde birkaç litre sıvı kaybettiren sulu ishal eklenir; hastalar bu nedenle ağır dehidratasyon ve elektrolit bozukluğuyla gelir. Beşinci-yedinci günlerde makülopapüler döküntü, konjonktiva kızarıklığı, hıçkırık ve kanama (hastaların yarısından azında görünür kanama: sindirim sistemi, mukozalar, damar yolu giriş yerleri) ortaya çıkar. Ağır olgularda şok, çoklu organ yetmezliği ve ensefalopati gelişir; ölümler genellikle ikinci haftada olur. Ölüm oranı tür ve bakım koşullarına göre yaklaşık %25-90 arasındadır (Zaire türünde %60-90'a kadar). Laboratuvarda lökopeni (sonradan nötrofili), trombositopeni, AST'nin ALT'den yüksek olması, kreatinin artışı ve pıhtılaşma bozukluğu görülür.
+
+**Tanı.** Kanda RT-PCR belirtilerin ilk günlerinde negatif olabilir ve yaklaşık üçüncü günden sonra pozitifleşir; viremi azalırken IgM, sonra IgG yükselir (ELISA). Antijen testi ve virüs izolasyonu (BSL-4) da kullanılır. Ayırıcı tanıda endemik bölgede en önemli hastalık sıtmadır (birlikte de bulunabilir); tifo, kolera, Lassa, KKKA, sarı humma, menenjokoksemi, leptospiroz ve dang da düşünülür.
+
+**Tedavi.** Destek tedavisi hayat kurtarır: oral ya da damar yoluyla sıvı ve elektrolit yerine konması, ishalin yönetimi, ağrı ve ateş tedavisi, kanama için kan ürünleri, birlikte bulunan sıtma ve bakteriyel enfeksiyonun tedavisi. Zaire ebolavirüs için özgül tedavi vardır: monoklonal antikorlar (atoltivimab-maftivimab-odesivimab ve ansuvimab) ölüm oranını belirgin azaltır; diğer filovirüsler için onaylı özgül tedavi yoktur.
+
+**Korunma.** Erken tanı, hastanın ayrı izolasyonu, temaslıların 21 gün izlenmesi, tam kişisel koruyucu ekipman (tulum ya da kapalı önlük, çift eldiven, maske, gözlük ya da yüz siperliği, galoş) ve güvenli cenaze uygulamaları salgını durdurur. Yarasa ve yaban hayvanı eti ile temastan kaçınılır. Zaire türüne karşı rVSV-ZEBOV aşısı (Ervebo; Ebola glikoproteininin eklendiği veziküler stomatit virüsü) vardır ve "halka aşılama" ile (hasta temaslıları ve onların temaslıları aşılanır) kullanılır; diğer türlere ve Marburg'a karşı onaylı aşı yoktur. Türkiye'de Ebola olgusu bildirilmemiştir; şüpheli olgu yüksek izolasyonlu referans merkezlerinde izlenir.
+
+### Lassa ve diğer arenavirüsler (Arenaviridae)
+Arenavirüsler zarflı, iki parçalı RNA virüsleridir ve hantavirüs gibi kemiricilerle uzun süre birlikte evrimleşmiştir: her virüsün kendi kemirici konağı vardır, kemirici hasta olmadan virüsü idrar ve dışkıyla saçar. İnsana kemirici idrarıyla kirlenmiş gıda ve ev eşyası, kuru dışkının aerosolü, kemirici avlama ve yeme, bazı türlerde insandan insana kan ve vücut sıvısı ve hastane yoluyla bulaşır. Bölgeleri kemiricinin coğrafyasıdır, bu yüzden Türkiye'de dolaşmazlar; yalnızca seyahatle gelen hastada akla gelirler.
+
+|= Arenavirüsler ve hastalıkları
+|% 13 17 22 18 30
+| Virüs | Hastalık | Rezervuar | Bölge | Önemli özellik
+| Lassa | Lassa ateşi | Çok memeli sıçan (*Mastomys natalensis*) | Batı Afrika (Nijerya, Sierra Leone, Liberya, Gine) | Çoğu olgu hafif ya da belirtisizdir; ağır olgularda kanama ve şok; iyileşenlerde sık işitme kaybı; erken ribavirin; aşı yok
+| Junin | Arjantin kanamalı ateşi | *Calomys musculinus* | Arjantin | Canlı atenüe aşı (Candid #1) vardır; immün plazma
+| Machupo | Bolivya kanamalı ateşi | *Calomys callosus* | Bolivya (Beni) | Ribavirin; kemirici kontrolü
+| Guanarito | Venezuela kanamalı ateşi | *Zygodontomys brevicauda* | Venezuela | Arjantin kanamalı ateşine benzer tablo
+| Sabiá, Chapare | Brezilya ve Bolivya kanamalı ateşleri | Bilinmiyor | Brezilya, Bolivya | Az sayıda ağır hepatitli olgu bildirilmiştir
+| LCMV | Lenfositik koriomenenjit | Ev faresi (*Mus musculus*) | Dünya geneli | Aseptik menenjit; gebelikte hidrosefali ve koriyoretinit riski, gebeler kemiriciden uzak durmalıdır
+
+Lassa ateşinde ağır olguların ayırıcı tanısında Ebola, KKKA, sarı humma, sıtma ve tifo vardır; Lassa'da ensefalopatiye ve kanamaya ek olarak tipik olarak iyileşme döneminde sağırlık görülür. Önlem olarak kemirici kontrolü, gıdanın kapalı saklanması ve hastanede katı izolasyon uygulanır.
 
 ## 9.6 Sarı humma ve diğer arbovirüsler
 ### Sarı humma
@@ -86,12 +478,225 @@ Sarı humma dışında, vektör ve konak çiftleri bakımından birbirine benzey
 
 Dang, Zika, sarı humma ve Batı Nil **flavivirüs**; chikungunya ve Sindbis **alfavirüs**; KKKA, hanta, tatarcık humması, Oropouche ve Rift Vadisi **bunyavirüs** ailesindendir. Ailenin RNA polaritesi ve vektörü, arbovirüsün hangi sınıfa girdiğini belirler: ==Batı Nil virüsü (+) polariteli RNA virüsüdür, (-) polariteli değildir.==
 
+## 9.7 MERS-CoV ve zoonotik influenza (kuş gribi)
+Bu bölümde hayvandan insana geçen iki solunum virüsü ele alınır: Arap Yarımadası'nda devenin taşıdığı MERS-CoV ve yabani su kuşlarından kümes hayvanlarına, oradan insana geçen influenza A virüsleri. İkisi de vektör kullanmaz; solunum yoluyla ya da doğrudan temasla geçer ve akciğeri vurur. Kanamalı ateş değillerdir, ama ateşli zoonozların ayırıcı tanısında yer alırlar.
+
+### MERS-CoV
+**Etken.** MERS (Middle East respiratory syndrome, Orta Doğu solunum sendromu) bir koronavirüsün (Betacoronavirus cinsi, Merbecovirus alt cinsi) yaptığı hastalıktır. Virüs zarflı, pozitif polariteli, yaklaşık 30 kb uzunluğunda tek zincirli bir RNA taşır; bu, RNA virüsleri arasında bilinen en büyük genomlar arasındadır. Yarasa koronavirüsleri HKU4 ve HKU5 ile akrabadır. Yüzeydeki spike (S) proteini hücrede DPP4 (CD26) molekülüne bağlanarak girer; SARS-CoV ve SARS-CoV-2 ise ACE2'yi kullanır. DPP4 akciğer alveol hücrelerinde ve böbrekte bol bulunur; MERS'te sık görülen böbrek hasarı kısmen bununla açıklanır.
+
+**Tarihçe.** Virüs 2012'de Suudi Arabistan'ın Cidde kentinde, pnömoni ve böbrek yetmezliğinden ölen bir hastadan izole edildi; Ürdün'de aynı yıl geriye dönük olarak tanımlanan bir hastane kümelenmesi bilinen en eski olgulardır.
+
+@GORSEL mers_bulas.png | 0.55 | MERS-CoV'un hayvandan insana olası bulaş yolları (sunum şeması): develerin salgıları, sağım, et hazırlama ve yakın temas; yarasa barınakları, hurma ağaçları ve havaya kalkan toz; şemada babun da olası bir konak olarak çizilmiştir, ancak kanıt en büyük rezervuar olarak deveyi gösterir.
+
+**Rezervuar ve bulaş.** ==MERS-CoV'un en büyük rezervuar konağı develerdir (dromedary, tek hörgüçlü deve); babun ya da başka bir primat değildir.== Devede virüs hafif bir üst solunum yolu enfeksiyonu (burun akıntısı) yapar; hayvanlar bu yüzden hasta görünmeden virüsü saçar. Yarasalar virüsün kökensel (evrimsel) rezervuarı olabilir, ama insan olgularının çoğunun doğrudan kaynağı deve olarak kabul edilir. İnsana geçiş, develerin salgılarıyla yakın temas, çiğ deve sütü ve idrarı (halk arasında şifa için içilir), yetersiz pişmiş et ve hasta deve bakımıyla olur. İnsandan insana bulaş sınırlıdır ve uzun, yakın temas gerektirir; büyük kümelenmeler hastanelerde ve aile içinde görülmüştür (2015'te Güney Kore'de bölgeden dönen bir hastayla başlayan hastane salgını gibi).
+
+**Epidemiyoloji.** Olguların çoğu Suudi Arabistan başta olmak üzere Arap Yarımadası'ndadır. ==Türkiye'deki ilk MERS-CoV olgusu== Ekim 2014'te bildirildi (DSÖ duyurusu 24 Ekim 2014): Cidde'de çalışan 42 yaşında bir Türk vatandaşı, 25 Eylül'de başlayan belirtilerinden sonra önce Suudi Arabistan'da bakım gördü; belirtileri ağırlaşınca 6 Ekim'de Cidde'den Hatay'a doğrudan uçuşla geldi, yerel bir hastaneye yatırıldı, 8 Ekim'de Hatay'daki üniversite hastanesine sevk edildi ve 11 Ekim'de öldü. Olgu, bölgeden dönen ateşli solunum yolu hastasında MERS'in akla gelmesi gerektiğini gösterir. Ölüm oranı yaklaşık %35'tir.
+
+**Klinik.** Kuluçka 2-14 gündür (ortalama 5). Ateş, öksürük ve nefes darlığıyla başlar; viral pnömoni ve ARDS gelişir. Bir bölümünde ishal, sık olarak akut böbrek hasarı görülür. Yaşlılar, diyabetikler, kronik böbrek ve akciğer hastaları ile bağışıklığı baskılanmış kişiler ağır seyreder; hafif ve belirtisiz olgular da vardır.
+
+**Tanı, tedavi ve korunma.** Tanı, solunum yolu örneğinde (alt solunum yolu örneği daha duyarlıdır) RT-PCR ile konur; serolojik testlerde diğer koronavirüslerle çapraz reaksiyon olur. Özgül tedavi ve aşı yoktur; destek tedavisi uygulanır (interferon ile ribavirin ya da lopinavir/ritonavir deneysel kullanılmıştır). Korunmada deve ve deve ürünlerinden (çiğ süt, idrar) kaçınma, el hijyeni, bölgeden dönüşte ateşli solunum hastalığında erken başvuru; hastanede damlacık ve temas önlemleri, aerosol oluşturan işlemlerde solunum maskesi kullanılır.
+
+|= Üç zoonotik koronavirüsün karşılaştırması
+|% 17 27 27 29
+| Özellik | SARS-CoV | MERS-CoV | SARS-CoV-2
+| Ortaya çıkış | 2002-2003, Güney Çin | 2012, Suudi Arabistan | 2019, Wuhan (Çin)
+| Hastalık | SARS | MERS | COVID-19
+| Hücre reseptörü | ACE2 | DPP4 (CD26) | ACE2
+| Kökensel rezervuar | Yarasa | Yarasa (muhtemel) | Yarasa (muhtemel)
+| İnsana geçiş | Misk kedisi (ara konak) | ==Dromedary deve== (başlıca kaynak) | Ara konak kesin değil (pangolin gibi hipotezler)
+| Ölüm oranı | Yaklaşık %10 | Yaklaşık %35 | Yaklaşık %1-3 (çok bulaşıcıdır)
+
+### Zoonotik influenza (kuş gribi)
+**Etken.** İnfluenza A virüsü Orthomyxoviridae ailesindendir: zarflı, negatif polariteli ve sekiz parçalı bir RNA virüsüdür. Zarfındaki iki protein alt tipi belirler: hemaglutinin (HA) virüsün hücrenin yüzeyindeki sialik asit reseptörüne bağlanıp girmesini, nöraminidaz (NA) yeni virüslerin hücreden ayrılmasını sağlar. Alt tipler H ve N numaralarıyla adlandırılır (H1N1, H3N2, H5N1); kuşlarda çok sayıda HA ve NA alt tipi dolaşır (sunum şemasında yabani su kuşları için H1-15 ve N1-9 gösterilmiştir; güncel kaynaklarda kuş HA alt tipi sayısı 16'dır).
+
+@GORSEL kus_gribi_dongu.png | 0.6 | İnfluenza A virüsünün konakları ve alt tipleri (sunum şeması): doğal konak yabani su kuşlarıdır (H1-15; N1-9); tavuk, bıldırcın, domuz, at, kedi ve kaplan, gelincik (ferret), fok, balina ve insanda görülen alt tipler gösterilmiştir. İnsanda yerleşik dolaşan alt tipler H1N1, H2N2 ve H3N2'dir; kuştan insana geçen alt tipler arasında H5N1, H9N2 ve H7N7 sayılmıştır.
+
+**Rezervuar ve konaklar.** Doğal konak yabani su kuşlarıdır (ördek, kaz, martı): virüs bağırsaklarında çoğalır, dışkıyla suya saçılır ve kuşlar çoğu kez hasta olmaz. Virüs buradan kümes hayvanlarına (tavuk, hindi, bıldırcın), domuza, ata, kedi ve deniz memelilerine ve insana geçebilir. Göçmen kuşlar virüsü uzak bölgelere taşır; sunumdaki kuş gribi risk haritasında Türkiye'ye ulaşan göç yolları bu nedenle gösterilmiştir.
+
+**Neden kuş virüsü insanda zor yayılır ama ağır hastalık yapar?** HA'nın bağlandığı sialik asit, kuşlarda ve insanın derin akciğerinde (alveol) α2,3 bağlıdır; insanın üst solunum yolunda ise α2,6 bağlı sialik asit bulunur. Kuş virüsü bu yüzden insanın burun ve boğazına kolay tutunamaz, öksürükle kolay yayılamaz (insandan insana bulaşı güçtür); ama derin akciğere ulaşırsa alveolleri tutar ve ağır pnömoni yapar. Mevsimsel H1N1 gibi insan virüsleri ise üst solunum yoluna bağlandığından kolay yayılır ve çoğu zaman ağır seyretmez (sunum şeması: H1N1 "kolay yayılır, nadiren ölümcül"; H5N1 "yavaş yayılır, sık ölümcül").
+
+**Pandemi nasıl doğar? Antijenik kayma.** İnfluenza genomu sekiz parça olduğundan, iki farklı virüs aynı hücreyi enfekte ederse yavru virüsler segmentleri karıştırarak yeni bir HA ve NA kombinasyonu alabilir (yeniden düzenlenme, reassortment). Buna antijenik kayma (shift) denir ve topluluğun hiç karşılaşmadığı bir alt tip doğurabilir; bu durumda pandemi (birden çok kıtaya yayılan salgın) başlayabilir. Domuz hem α2,3 hem α2,6 reseptörü taşıdığı için kuş ve insan virüsleriyle aynı anda enfekte olabilir ve "karıştırma kabı" işlevi görür. Mutasyonlarla biriken küçük değişikliklere ise antijenik sürüklenme (drift) denir; mevsimsel gribin ve aşının her yıl güncellenmesinin nedeni budur.
+
+**H5N1 ve insan hastalığı.** İnsana bulaş, hasta ya da ölü kümes hayvanıyla yakın temasla (kesme, tüy yolma, temizleme, çocukların avludaki kümesle temasları) olur; insandan insana bulaş çok sınırlıdır. Kuluçka 2-5 gündür. Ateş, öksürük ve nefes darlığı hızla pnömoni ve ARDS'ye ilerler; ishal de görülebilir. Bildirilen olgularda ölüm oranı yaklaşık %50'dir. Ülkemizde Aralık 2005-Ocak 2006'da Doğu Anadolu'da (Van çevresinde) hasta ya da ölü tavukla temas eden çocuklarda H5N1 pnömonisi görüldü; Van'da başvuran sekiz çocuğun dördü öldü, hızlı influenza antijen testleri negatifti ve tanı RT-PCR ile kondu.
+
+**Tanı ve tedavi.** Tanı burun-boğaz sürüntüsünde ya da alt solunum yolu örneğinde RT-PCR ile konur; hızlı antijen testlerinin duyarlılığı düşüktür ve negatif sonuç tanıyı dışlamaz. Tedavide nöraminidaz inhibitörleri (oseltamivir; mümkün olduğunca erken başlanır; zanamivir, peramivir), gerektiğinde baloksavir ve destek tedavisi (ARDS'de mekanik ventilasyon) kullanılır.
+
+**Korunma.** Hasta kümes hayvanlarının itlafı ve bölgenin karantinası, hasta ya da ölü kuşa çıplak elle dokunmama ve bildirme, kümes çalışanlarında koruyucu ekipman (eldiven, maske, gözlük), et ve yumurtanın iyi pişirilmesi korunma yollarıdır. Mevsimsel grip aşısı kuş gribine karşı koruma sağlamaz, ancak aynı kişide iki virüsün karışma riskini azaltır; H5 aşıları pandemiye hazırlık için stoklanır. H5N1 bildirimi zorunlu hastalıklar listesinde yer alır (Bölüm 4).
+
+## 9.8 Bölüm 9'un ayırt etme tabloları
+Bölümdeki virüsler üç ölçüte göre ayrılır: hangi aileden olduğu, hangi canlıyla insana geldiği ve hangi klinik tabloyu yaptığı. Önce virüsleri taşıyan canlılara, sonra hastalıkların yan yana karşılaştırmasına bakılır.
+
+|= Virüsler ve vektörleri
+|% 30 70
+| Vektör ya da konak | Virüsler
+| *Hyalomma* (sert kene) | KKKA
+| *Ixodes* (sert kene) | Kene kaynaklı ensefalit
+| *Aedes* | Dang, chikungunya, Zika, sarı humma (kentsel döngü)
+| *Culex* | Batı Nil, Japon ensefaliti, Sindbis
+| *Phlebotomus* (tatarcık) | Sicilya, Napoli ve Toskana virüsleri
+| Kemirici (vektörsüz) | Hantavirüs, Lassa ve diğer arenavirüsler
+| Yarasa, deve, su kuşu (vektörsüz) | Ebola (yarasa), MERS-CoV (deve), influenza A (su kuşu)
+
+|= Ateşli ve kanamalı viral zoonozların karşılaştırması
+|% 12 14 15 21 20 18
+| Hastalık | Aile | Vektör, rezervuar | Ayırt eden klinik | Tanı | Özgül tedavi, aşı
+| KKKA | Bunyaviridae | *Hyalomma* kenesi | Ateş, 3-5. günde kanama, trombositopeni, AST yüksekliği | RT-PCR (erken), IgM | Erken ribavirin (kanıt sınırlı); aşı yok
+| Hantavirüs (HFRS) | Bunyaviridae | Kemirici (aerosol) | Hipotansif evre, oligüri, belirgin proteinüri | IgM ELISA, RT-PCR | Destek; erken ribavirin; aşı yok (Türkiye)
+| Ebola | Filoviridae | Yarasa; hasta sıvıları | Sulu ishal, kanama, şok | RT-PCR, antijen | Monoklonal antikor ve aşı (Zaire)
+| Lassa | Arenaviridae | Çok memeli sıçan | Hafif seyir çoğunlukta; iyileşenlerde sağırlık | RT-PCR | Erken ribavirin; aşı yok
+| Dang | Flaviviridae | *Aedes* | Retroorbital ve kemik ağrısı, lökopeni, kritik evre | NS1, RT-PCR, IgM | Destek; aşı sınırlı
+| Sarı humma | Flaviviridae | *Aedes*, *Haemagogus* | Sarılık, Faget belirtisi, üç evre | RT-PCR, IgM | Destek; canlı atenüe 17D aşısı
+
 @OZET
-- KKKA: Bunyaviridae (RNA); vektör Hyalomma kenesi (sivrisinek değil); TR'de 2002-2003, İç Anadolu-Kelkit; aşı yok. Risk: tarım/hayvancılık, kasap, veteriner, sağlık personeli. Risk değil: 50. paralel üstü, kayakçılar.
-- Hantavirüs: Bunyaviridae; kemirici idrar/dışkı aerosolü (vektörsüz); TR'de importsuz VHF; HFRS (Puumala, Dobrava) renal. Peromyscus maniculatus = Sin Nombre/HPS rezervuarı.
-- Aedes virüsleri: Dang (kemik ağrısı, peteşi, lökopeni), Chikungunya (uzun artrit), Zika (gebede mikrosefali; virüs, sivrisinek).
-- Tatarcık humması = Toskana/Napoli/Sicilya (Bunyaviridae, Phlebotomus); TR'de Adana/Çukurova; Toskana nörolojik sekel. Chikungunya vektörü Aedes albopictus.
-- Sarı humma: flavivirüs; orman (maymun, Haemagogus) ve kentsel (Aedes aegypti) döngü; Faget belirtisi, üç evre; canlı atenüe 17D aşısı immün baskılanmada ve 6 aydan küçük bebekte kontrendike. Batı Nil: flavivirüs, (+) RNA, Culex, kuş. Japon ensefaliti: Culex, domuz. TBE: Ixodes. Sindbis: alfavirüs. Oropouche: Culicoides.
-- VHF'de damar hasarı; Ebola ve KKKA'da DIC. Ebola=Filoviridae, KKKA=Bunyaviridae. MERS-CoV rezervuarı deve (babun değil).
+- KKKA: Bunyaviridae (Nairovirus), negatif polariteli RNA virüsü; vektör ve rezervuar *Hyalomma* kenesi (sivrisinek değil); bulaş: kene ısırığı, kenenin elle ezilmesi, viremik hayvanın kanı ve dokusu, hastanın kanı (sağlık çalışanı risk altında); Türkiye'de 2002-2003'ten beri, Kelkit vadisi ve İç Anadolu-Karadeniz geçişi (Ege ve Akdeniz'de seyrek), Haziran-Temmuz zirvesi; risk grupları: tarım ve hayvancılık, kasap, veteriner, sağlık çalışanı; risk altında olmayanlar: 50. paralelin üstünde yaşayanlar ve kayakçılar; ateşin 3-5. gününden sonra peteşi-kanama, trombositopeni, AST yüksekliği, DIC; tanı RT-PCR (viral RNA, DNA değil; erken) ve IgM ELISA (geç); destek tedavisi, ribavirinin yararı tartışmalıdır, temas sonrası profilaksi; aşı yok.
+- Hantavirüs: Bunyaviridae, vektörsüz; kemirici idrar-dışkı aerosolü; Türkiye'de yerli olgular görülür (ilk HFRS olguları 2009, Karadeniz); HFRS (Puumala, Dobrava, Hantaan, Seoul; böbrek; evreler ateşli, hipotansif, oligürik, diürik, iyileşme; ölüm %1'in altı-%15) ve HPS (Sin Nombre; rezervuar *Peromyscus maniculatus*; akciğer, ölüm %35-40); hasar bağışıklık aracılıdır, bulgular viremide değil; tanı IgM ELISA; destek tedavisi, HFRS'de erken ribavirin; kapalı mekânı süpürmek yerine ıslak temizlik.
+- Dang (Flavivirus; *Aedes*; retroorbital ve kemik ağrısı, peteşi, lökopeni, trombositopeni; ateş düşerken kritik evre; ikinci serotipte antikor bağımlı artış; aspirin ve NSAİİ verilmez), chikungunya (alfavirüs; ani ateş, şiddetli simetrik artralji, haftalarca-aylarca süren artrit; sınav anahtarı en yaygın vektör olarak *Ae. albopictus*'u kabul eder, birincil vektör *Ae. aegypti*'dir; Notlar), Zika (flavivirüs; *Aedes*; çoğu hafif seyreder; gebelikte konjenital mikrosefali, erişkinde Guillain-Barré sendromu; 1947 Uganda, 2014 Brezilya). Mikrosefalinin etkeni virüstür, sivrisinek değildir.
+- Tatarcık humması (üç gün humması): *Phlebovirus*, Bunyaviridae; Toskana, Napoli, Sicilya virüsleri; *Phlebotomus*; yaz; Türkiye'de Adana/Çukurova; Toskana: aseptik menenjit, ensefalit, nörolojik sekel.
+- VHF ortak: düşük bulaştırıcı doz, hastalık viremi döneminde başlar (hanta hariç), ateş-kanama-şok, DIC (Ebola, Marburg, Rift Vadisi humması, KKKA), kapiller kaçak ve hemokonsantrasyon, düşük kalp debisi, zayıf inflamatuvar yanıt; Ebola ve Marburg Filoviridae, rezervuar yarasa, kuluçka 2-21 gün, vücut sıvılarıyla bulaş, RT-PCR, Zaire için aşı ve monoklonal antikor; Lassa Arenaviridae (*Mastomys natalensis*, iyileşenlerde sağırlık, ribavirin).
+- Sarı humma: flavivirüs; orman (maymun, *Haemagogus*) ve kentsel (*Aedes aegypti*) döngü; Faget belirtisi, üç evre; canlı atenüe 17D aşısı immün baskılanmada ve 6 aydan küçük bebekte kontrendike. Batı Nil: flavivirüs, (+) RNA, *Culex*, kuş. Japon ensefaliti: *Culex*, domuz. TBE: *Ixodes*. Sindbis: alfavirüs. Oropouche: *Culicoides*.
+- MERS-CoV: koronavirüs, hücreye DPP4 (CD26) ile girer; en büyük rezervuar deve (babun değil); Türkiye'deki ilk olgu 2014 (Cidde dönüşü, Hatay); ölüm yaklaşık %35. İnfluenza A: sekiz parçalı negatif RNA; doğal konak yabani su kuşu; kuş virüsü α2,3 reseptörü (derin akciğer) nedeniyle zor yayılır ama ağır seyreder; antijenik kayma pandemi, sürüklenme mevsimsel grip nedenidir; domuz karıştırma kabıdır; H5N1 ölüm yaklaşık %50; oseltamivir.
 @/OZET
+@YENISORULAR
+@YENISORU
+T: KKKA'da erken tanı testi
+S: Tokat'ta çiftlikte çalışan 38 yaşındaki bir erkek, üç gündür süren ani ateş, şiddetli baş ağrısı ve kas ağrısıyla başvuruyor. Dünden beri burun kanaması olmuş ve ön kolunda peteşiler çıkmış; deride kene izi var. Trombosit 28.000/mm³, AST 340 U/L ve aPTT uzamıştır. Hastalığın bu döneminde tanıyı en hızlı ve kesin koydurabilecek test hangisidir?
+A) Kan ve idrar kültürü
+B) Brusella tüp aglütinasyon (Wright) testi
+C) Kandan RT-PCR ile viral RNA aranması
+D) Kandan KKKA IgG antikor düzeyi
+E) Virüsün hücre kültüründe üretilmesi
+D: C
+X: C doğrudur. Hastalığın üçüncü günü viremi dönemidir; virüs RNA'sı kanda en çok bu dönemde bulunur ve RT-PCR hem hızlı hem kesin tanı koydurur.
+X: A yanlıştır: etken virüstür, bakteri kültürü tanı koydurmaz. B yanlıştır: Wright bruselloz testidir; brusellozda kanama ve bu kadar düşük trombosit beklenmez. D yanlıştır: IgG ilk günlerde yoktur, iyileşme döneminde yükselir; ağır hastalar antikor yapamadan ölebilir. E yanlıştır: virüs izolasyonu en yüksek biyogüvenlik düzeyini (BSL-4) gerektirir ve rutin tanıda kullanılmaz.
+T: KKKA'lı hastadan iğne yaralanması
+S: Kanamalı KKKA hastasından kan alırken iğneyi parmağına batıran bir hemşire için aşağıdakilerden hangisi en uygun yaklaşımdır?
+A) Hiçbir işlem gerekmez; belirti çıkarsa başvurması söylenir
+B) Aşı yapılır
+C) Hepatit B immünoglobulini verilir
+D) Yara yıkanır, olay yüksek riskli temas sayılır, ribavirin ile temas sonrası profilaksi başlanır ve ateş izlenir
+E) Penisilin profilaksisi başlanır
+D: D
+X: D doğrudur. İğne batması virüsü doğrudan kana verir; kuluçka kısadır (kan temasında 5-6 gün, en çok 13 gün), bu yüzden hemşire izlenir ve virüs çoğalmadan başlanan ribavirinin enfeksiyonu önleyebildiği bildirilmiştir.
+X: A yanlıştır: hastalık hızla ilerleyebilir, izlem ve profilaksi gerekir. B yanlıştır: KKKA'nın kullanımda aşısı yoktur. C yanlıştır: hepatit B'ye özgüdür. E yanlıştır: etken virüstür, penisilin etkisizdir.
+T: Viral kanamalı ateşte şok
+S: Ağır KKKA'lı bir hastada tansiyon düşüktür; yüzünde ve gözlerinin çevresinde ödem, kanında hemokonsantrasyon vardır ve hızlı sıvı yüklemesine rağmen tansiyon kalıcı olarak yükselmemektedir. Bu tablonun en uygun açıklaması hangisidir?
+A) Bakteriyel süperenfeksiyonla gelişen septik şok
+B) Aşırı sıvı alımına bağlı hemodilüsyon
+C) Antikorların antibiyotiği bağlaması
+D) Endotel hasarına bağlı kapiller kaçak ve kalp debisinin düşmesi; verilen sıvının damar dışına kaçması
+E) Böbrek tübüllerinin virüs tarafından doğrudan yıkılması
+D: D
+X: D doğrudur. Endotel virüs ve sitokinlerle hasar görünce plazma damar dışına çıkar (ödem, hemokonsantrasyon), kalbe dönen kan azalır ve kalp debisi düşer; verilen sıvı da kaçak damardan sızar.
+X: A yanlıştır: bu tabloyu başlatan mekanizma bakteriyel sepsis değildir. B yanlıştır: kan sulanmaz, tersine kalınlaşır. C yanlıştır: antikor-antibiyotik etkileşimi söz konusu değildir. E yanlıştır: asıl hasar endotelde ve pıhtılaşma sistemindedir.
+T: Depo temizliği sonrası ateş ve böbrek yetmezliği
+S: Karadeniz kıyısındaki bir köyde uzun süre kapalı kalmış depoyu süpürerek temizleyen 40 yaşındaki bir çiftçi, iki hafta sonra ani ateş, bel ağrısı, yüzde kızarıklık ve bulanık görmeyle başvuruyor. Trombosit 45.000/mm³, idrarda +++ protein vardır; iki gün sonra tansiyonu düşüyor, ardından idrar miktarı azalıyor. En olası tanı ve bulaş yolu hangisidir?
+A) KKKA; kene ısırığı
+B) Hantavirüs (HFRS; Puumala ya da Dobrava); kemirici idrar ve dışkısının tozunun solunması
+C) Leptospiroz; kemirici idrarıyla kirlenmiş suyla temas
+D) Dang; Aedes ısırığı
+E) Toskana virüsü; tatarcık ısırığı
+D: B
+X: B doğrudur. Kapalı depoyu süpürmek kemirici dışkısı ve idrarının tozunu havaya kaldırır. Ateşli evrenin ardından hipotansif evre, sonra oligürik evre, belirgin proteinüri ve trombositopeni HFRS'dir; Karadeniz'de bu tabloyu Puumala ve Dobrava yapar.
+X: A yanlıştır: kene öyküsü yoktur; KKKA'da kanama ve transaminaz yüksekliği ön plandadır, belirgin proteinüri beklenmez. C yanlıştır: leptospirozda su teması, sarılık ve konjonktiva kızarıklığı vardır. D yanlıştır: dang seyahat ve Aedes bulunan bölge gerektirir; Türkiye'de yerli dang yoktur. E yanlıştır: Toskana yaz mevsiminde menenjit yapar, böbreği tutmaz.
+T: Hantavirüste bulguların zamanı
+S: Hantavirüs enfeksiyonunda belirtiler başladığında antikor testlerinin sıklıkla pozitif, viral RNA aramasının ise daha az duyarlı olmasını en iyi hangi mekanizma açıklar?
+A) Virüs konak hücreyi doğrudan parçalar, bu yüzden belirtiler viremiyle eşzamanlı başlar
+B) Virüs yalnızca idrarda bulunur
+C) Hantavirüs bir DNA virüsüdür ve PCR ile gösterilemez
+D) Virüs bağışıklık sistemini tamamen baskılar
+E) Hasar büyük ölçüde bağışıklık yanıtına bağlıdır; belirtiler viremi azalırken ve antikorlar yükselirken ortaya çıkar
+D: E
+X: E doğrudur. Hantavirüs endotel hücresini öldürmez; T hücreleri ve sitokinler kapiller geçirgenliği artırır. Kuluçka haftalarca sürer, viremi bu sırada gelip geçer; belirtiler başladığında IgM çoktan yükselmiştir.
+X: A yanlıştır: virüs hücreyi doğrudan parçalamaz (sitopatik değildir) ve bulgular en çok viremi döneminde ortaya çıkmaz. B yanlıştır: virüs kanda dolaşır; kemiricinin idrarında saçılması bulaş yoludur. C yanlıştır: hantavirüs negatif polariteli RNA virüsüdür. D yanlıştır: tablo bağışıklığın baskılanmasından değil, bağışıklık yanıtının kendisinden gelir.
+T: İkinci dang enfeksiyonu
+S: Daha önce dang geçirmiş bir kişi yıllar sonra farklı bir serotiple enfekte oluyor ve ağır dang geliştiriyor. Bu ağırlaşmanın en olası mekanizması hangisidir?
+A) Virüsün bakteriyel toksin salgılaması
+B) Konağın ilk enfeksiyonda hiç antikor yapmaması
+C) İlk enfeksiyondan kalan antikorların yeni serotipi etkisizleştirmek yerine ona bağlanıp Fc reseptörlü hücrelere taşıması (antikor bağımlı artış)
+D) Aedes sivrisineğinin bu kişiye daha çok virüs vermesi
+E) Virüsün genomunun konak DNA'sına girmesi
+D: C
+X: C doğrudur. Antikorlar yeni serotipi nötralize edemez; virüs-antikor kompleksi monosit ve makrofajların Fc reseptörlerine bağlanıp virüsü hücreye taşır, enfekte hücre sayısı ve viral yük artar, sitokin yanıtı güçlenir ve plazma kaçağı gelişir.
+X: A yanlıştır: dang toksin salgılamaz. B yanlıştır: ilk enfeksiyonda antikor yapılır, sorun bunların yeni serotipe uygun olmamasıdır. D yanlıştır: sivrisinek verdiği virüs miktarıyla değil, konağın yanıtıyla belirlenir. E yanlıştır: dang bir RNA virüsüdür ve konak genomuna girmez.
+T: Dang şüphesinde ateş ve ağrı tedavisi
+S: Seyahatten dönen ve retroorbital ağrı, kemik ağrısı, lökopeni ve trombositopenisi olan hastada dang düşünülüyor. Ateş ve ağrı için en uygun seçim hangisidir?
+A) Parasetamol ve oral sıvı
+B) Aspirin
+C) İbuprofen
+D) Kas içine diklofenak
+E) Deksametazon
+D: A
+X: A doğrudur. Parasetamol kanama riskini artırmaz; hastaya oral sıvı verilir, alarm bulgularında dikkatli damar içi sıvı gerekir.
+X: B ve C yanlıştır: aspirin ve diğer NSAİİ'ler trombosit işlevini bozar ve mide kanaması riskini artırır. D yanlıştır: hem NSAİİ'dir hem de kas içi enjeksiyon trombositopenik hastada hematom yapar. E yanlıştır: dang'da kortikosteroidin yararı gösterilmemiştir.
+T: Seyahat dönüşü eklem ağrısı
+S: Hint Okyanusu adalarından dönen 35 yaşındaki bir kadında ani başlayan 39 °C ateş, el bileği, parmak ve ayak bileklerinde şiddetli simetrik ağrı ve şişlik ile gövdede makülopapüler döküntü vardır. Lökosit 3400/mm³ (lenfopeni), trombosit 150.000/mm³, kanama yoktur. Ateş üç günde düşmüş, ancak eklem ağrısı üç haftadır sürmektedir. En olası tanı hangisidir?
+A) Dang
+B) Zika
+C) Sarı humma
+D) Chikungunya
+E) Toskana virüsü enfeksiyonu
+D: D
+X: D doğrudur. Ani yüksek ateş, şiddetli simetrik küçük eklem tutulumu, döküntü ve akut dönem sonrası haftalarca süren artralji chikungunyanın tipik tablosudur; trombosit hafif düşük, kanama yoktur.
+X: A yanlıştır: dangda retroorbital ve kemik ağrısı, belirgin trombositopeni ve kanama eğilimi vardır; eklem ağrısı bu kadar uzamaz. B yanlıştır: Zika hafif seyreder, ateş yoktur ya da düşüktür. C yanlıştır: sarı humma Afrika ve Güney Amerika'da sarılık ve kanamayla seyreder. E yanlıştır: Toskana yaz mevsiminde menenjit yapar.
+T: Zika ve mikrosefali
+S: Brezilya'ya seyahat eden gebe bir kadında 12. haftada hafif ateş, döküntü ve konjonktivit olmuş; 28. haftada fetal ultrasonda mikrosefali ve beyinde kalsifikasyonlar saptanmıştır. Bu tablonun en olası mekanizması hangisidir?
+A) Annedeki antikorların fetüsün beynine saldırması
+B) Virüsün plasentayı geçip fetüste gelişen sinir sistemi öncül hücrelerini enfekte etmesi
+C) Sivrisinek tükürüğündeki toksinin fetüse geçmesi
+D) Virüsün fetüs kemiklerine yerleşmesi
+E) Gebelikte kullanılan ateş düşürücü ilacın etkisi
+D: B
+X: B doğrudur. Virüs plasentayı geçer, bölünmekte olan nöral progenitör hücreleri hedefler; hücreler ölür ya da bölünemez, korteks küçük kalır; kalsifikasyonlar ve ventrikül genişlemesi eşlik eder.
+X: A yanlıştır: bağışıklık sisteminin sinirlere yönelmesi (otoimmünite) Guillain-Barré sendromuyla ilişkilendirilir; fetal mikrosefalinin mekanizması bu değildir. C yanlıştır: sivrisinek tükürüğü toksin değil virüs verir. D yanlıştır: virüsün hedefi kemik değil nöral öncül hücrelerdir. E yanlıştır: parasetamol mikrosefali yapmaz.
+T: Yaz menenjiti ve tatarcık
+S: Ağustos ayında Adana'da pamuk tarlasında çalışan 28 yaşındaki bir işçide üç gündür ateş, şiddetli baş ağrısı, fotofobi ve ense sertliği vardır. BOS'ta lenfosit ağırlıklı 120 hücre/mm³, hafif yüksek protein ve normal glikoz saptanmış; Gram boyası ve kültür negatiftir. Aşağıdaki etken-vektör eşleşmelerinden hangisi en olasıdır?
+A) Batı Nil virüsü – *Ixodes*
+B) Kene kaynaklı ensefalit virüsü – *Culex*
+C) Toskana virüsü – *Phlebotomus*
+D) KKKA virüsü – *Aedes*
+E) *Brucella* – *Anopheles*
+D: C
+X: C doğrudur. Yaz, Adana/Çukurova, tatarcık ve aseptik menenjit Toskana virüsünü gösterir; virüs *Phlebotomus perniciosus* ve *P. perfiliewi* ile bulaşır ve tatarcık humması virüsleri içinde sinir sistemine en çok yerleşendir.
+X: A yanlıştır: Batı Nil virüsü *Culex* ile geçer. B yanlıştır: kene kaynaklı ensefalit *Ixodes* ile geçer. D yanlıştır: KKKA *Hyalomma* kenesiyle geçer ve kanamayla seyreder. E yanlıştır: Brucella bakteridir ve vektörü yoktur; kültür de negatiftir.
+T: Ebola hakkında yanlış ifade
+S: Ebola virüs hastalığıyla ilgili aşağıdaki ifadelerden hangisi yanlıştır?
+A) Etken Filoviridae ailesindendir
+B) Hava yoluyla uzak mesafelere aerosol olarak kolayca bulaşır
+C) Doğal rezervuar meyve yarasalarıdır
+D) Zaire türüne karşı aşı ve monoklonal antikor tedavisi vardır
+E) Temaslılar 21 gün izlenir
+D: B
+X: B yanlıştır (yanlış olan ifade budur). Ebola hastanın kan ve vücut sıvılarıyla doğrudan temasla geçer; belirtisiz kişi bulaştırmaz ve aerosolle yaygın bulaşma beklenmez.
+X: A doğrudur: Ebola ve Marburg Filoviridae'dir (Flaviviridae değil). C doğrudur: rezervuar yarasadır, kemirici değil. D doğrudur: rVSV-ZEBOV aşısı ve atoltivimab-maftivimab-odesivimab ile ansuvimab Zaire türüne yöneliktir. E doğrudur: kuluçka 2-21 gündür.
+T: Deve ve solunum yetmezliği
+S: Riyad'da deve çiftliğinde çalışan, diyabetik ve kronik böbrek hastası 62 yaşındaki bir erkek ateş, öksürük ve nefes darlığıyla başvuruyor; ishali ve akut böbrek hasarı gelişiyor. Akciğer grafisinde iki taraflı infiltratlar vardır. En olası etken ve hücreye giriş yolu hangisidir?
+A) SARS-CoV-2; ACE2 reseptörü
+B) İnfluenza A (H5N1); sialik asit reseptörü
+C) KKKA virüsü; kene ısırığı
+D) *Coxiella burnetii*; solunan toz
+E) MERS-CoV; DPP4 (CD26) reseptörü
+D: E
+X: E doğrudur. Deve teması, yaşlı diyabetik hasta, pnömoni, ishal ve akut böbrek hasarı MERS'i gösterir; MERS-CoV'un spike proteini DPP4'e bağlanır (DPP4 böbrekte de bol bulunur).
+X: A yanlıştır: SARS-CoV-2 ACE2 kullanır ve deve temasıyla ilişkili değildir. B yanlıştır: H5N1 kümes hayvanı temasıyla geçer. C yanlıştır: KKKA kene ile geçer ve kanamayla seyreder. D yanlıştır: Q ateşi hayvan doğumu ve toz ile ilişkilidir ve MERS'teki akut böbrek hasarı tablosu beklenmez.
+T: Kuş gribi neden zor yayılır ama ağır seyreder?
+S: H5N1 virüsünün insanlar arasında kolay yayılmadığı, ama insanı enfekte ettiğinde ağır pnömoni yaptığı bilinmektedir. Bu durumu en iyi hangi mekanizma açıklar?
+A) Kuş virüsü yalnızca DNA genomu taşıdığı için insan hücresinde çoğalamaz
+B) İnsan bağışıklık sistemi kuş virüsünü hiç tanımaz
+C) Kuş virüsünün nöraminidazı yoktur
+D) Kuş virüsünün HA'sı kuş bağırsağında ve insanın derin akciğerinde bulunan α2,3 bağlı sialik asite bağlanır; insanın üst solunum yolunda ise α2,6 bağlı sialik asit baskındır
+E) İnsan hücrelerinde sialik asit bulunmaz
+D: D
+X: D doğrudur. Kuş virüsü insanın burun ve boğazına kolay tutunamadığı için öksürükle yayılması güçtür; derin akciğerde (alveol) α2,3 reseptörüne bağlandığında ise alveolleri tutar ve ağır pnömoni yapar.
+X: A yanlıştır: influenza A sekiz parçalı negatif polariteli bir RNA virüsüdür. B yanlıştır: bağışıklık sistemi tanır, ancak yeni HA'ya karşı koruyucu antikor yoktur. C yanlıştır: nöraminidaz virüsün hücreden ayrılmasını sağlar ve bütün influenza A virüslerinde bulunur. E yanlıştır: insan hücrelerinde sialik asit vardır; fark bağlanma tipindedir.
+T: Virüs ailesi eşleştirmesi
+S: Aşağıdaki virüs-aile eşleştirmelerinden hangisi yanlıştır?
+A) Lassa virüsü – Bunyaviridae
+B) KKKA virüsü – Bunyaviridae
+C) Toskana virüsü – Bunyaviridae
+D) Dang virüsü – Flaviviridae
+E) Chikungunya virüsü – Togaviridae (alfavirüs)
+D: A
+X: A yanlıştır (yanlış olan eşleştirme budur). Lassa virüsü, kemirici rezervuarlı Arenaviridae ailesindendir; Bunyaviridae'de KKKA, hanta, Toskana ve Rift Vadisi virüsleri bulunur.
+X: B, C, D ve E doğrudur: KKKA ve Toskana, sunumdaki eski sınıflamayla Bunyaviridae'dir (günümüzde Bunyavirales takımı içinde ayrı ailelerde yer alırlar; Notlar); dang flavivirüstür; chikungunya alfavirüstür (Togaviridae).
+@/YENISORU
 @SORULAR
