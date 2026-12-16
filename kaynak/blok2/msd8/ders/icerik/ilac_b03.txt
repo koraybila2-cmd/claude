@@ -1,0 +1,33 @@
+# 3 | Antiviral ilaçlar | s03
+@KANCA Bakteri kendi hücresine sahiptir; ilaç bu hücrenin konak hücrede bulunmayan bir parçasını vurabilir. Virüs ise konak hücrenin makinesini kullanarak çoğalır ve ona özgü bir hedef bulmak zordur. Bu yüzden Modül 8'deki virüs hastalıklarının çoğunda (dang, chikungunya, Zika, hantavirüs akciğer sendromu, sarı humma) özgül ilaç yoktur; tedavi organ işlevini ayakta tutmaktır. || Modül 8 · Vektörler sunumu
+@KAVRAMLAR
+Nükleozid analoğu | Genetik materyalin yapı taşına benzeyen sahte yapı taşı. Virüsün polimerazı onu kopyaya eklerse zincir durur ya da kopya hatalı olur. Ribavirin böyle bir ilaçtır.
+Polimeraz | Virüsün genomunu kopyalayan enzim. Antiviral ilaçların başlıca hedeflerinden biridir.
+Nöraminidaz | İnfluenza virüsünün yüzeyindeki, çoğalmış virüsün hücreden ayrılmasını sağlayan enzim.
+Monoklonal antikor | Tek bir virüs proteinine bağlanmak üzere laboratuvarda üretilmiş antikor; virüsü etkisiz kılar.
+Destekleyici tedavi | Virüsü öldürmeyen, organ işlevini koruyan bakım: sıvı, elektrolit, kan ürünü, oksijen, yoğun bakım.
+@/KAVRAMLAR
+
+## 3.1 Elimizdeki az sayıda ilaç: ribavirin, nöraminidaz inhibitörleri, Ebola antikorları
+**Ribavirin** guanozine benzeyen bir nükleozid analoğudur. Hücrede fosforlanarak etkin hâle gelir ve RNA virüslerine birkaç noktadan saldırır: virüs polimerazını bozar, virüs genomuna eklenince yanlış eşleşme yaparak kopyaları hatalarla doldurur ve hücrede GTP yapımını (IMP dehidrogenazı) azaltır. Başlıca kullanımı KKKA, hantavirüsün böbrek sendromu (HFRS) ve Lassa ateşidir; hepsinde yararı hastalığın ilk günlerinde başlanmasına bağlıdır ve kanıt sınırlıdır. KKKA'da yüksek riskli temasta (kontamine iğne batması gibi) koruyucu olarak da verilir. Ribavirin eritrositte birikir, hücreyi oksidatif olarak yıpratır ve **hemolitik anemi** yapar; hayvan çalışmalarında teratojendir, bu yüzden **gebelikte kontrendikedir**.
+
+**Oseltamivir, zanamivir ve peramivir** influenza virüsünün nöraminidazını bloke eder. Basamaklar: virüs hücrede çoğalıp yüzeye çıkar; yeni virüsler hücreye hemaglutininle bağlı kaldığı için ancak nöraminidaz sialik asit bağlarını keserse ayrılır; ilaç bu enzimi kapatınca virüsler hücre yüzeyinde yığılır ve yeni hücreleri enfekte edemez. Bu yüzden ilaç virüs yayılmaya başlamadan, belirtilerin ilk 48 saatinde en yararlıdır. Oseltamivir ağızdan, zanamivir soluyarak, peramivir damardan verilir.
+
+**Ebola** (*Zaire ebolavirus*) için iki monoklonal antikor ölümü belirgin azaltır: ansuvimab ve atoltivimab + maftivimab + odesivimab karışımı. İkisi de virüsün yüzey glikoproteinine bağlanır; virüs hücre reseptörüne tutunup içeri giremez. Aşı (rVSV-ZEBOV) korunma içindir.
+
+|= Vektörle ve hayvandan bulaşan virüs hastalıklarında özgül tedavi
+|% 25 29 46
+| Hastalık | Özgül ilaç | Not
+| KKKA | Ribavirin (erken, kanıt sınırlı) | Yüksek riskli temas sonrası profilaksi; trombosit, kan ürünü ve sıvı desteği
+| Hantavirüs böbrek sendromu (HFRS) | Ribavirin (erken) | Hantavirüs akciğer sendromunda (Amerika) özgül ilaç yok; yoğun bakım
+| Lassa ateşi | Ribavirin (erken) | Erken başlanması esastır
+| Ebola (Zaire) | Ansuvimab ya da atoltivimab + maftivimab + odesivimab | Glikoproteini bağlayan antikorlar; sıvı ve elektrolit desteği
+| Dang, chikungunya, Zika, sarı humma | Yok | Destek; ateş ve ağrıda parasetamol, NSAİİ ve aspirin verilmez (kanama riski, 1.1)
+| MERS | Yok | Destek
+| İnfluenza (kuş gribi dahil) | Oseltamivir (zanamivir, peramivir) | Belirtilerin ilk 48 saatinde
+
+@OZET
+- Virüse özgü hedef az olduğundan Modül 8 virüs hastalıklarının çoğunda tedavi destekleyicidir (dang, chikungunya, Zika, sarı humma, MERS: özgül ilaç yok).
+- Ribavirin (KKKA, HFRS, Lassa; erken ve kanıtı sınırlı) hemolitik anemi yapar ve gebelikte kontrendikedir.
+- Oseltamivir nöraminidazı kapatarak virüsün hücreden ayrılmasını engeller; ilk 48 saatte başlanır. Ebola (Zaire) için glikoproteine karşı monoklonal antikorlar kullanılır.
+@/OZET

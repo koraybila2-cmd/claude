@@ -1,0 +1,60 @@
+# 6 | Bağırsak protozoon ilaçları | s06
+@KANCA Amip, giardia ve trikomonas oksijensiz ya da oksijeni çok az ortamda yaşar. Bu özellik parazitin zayıf noktasıdır ve nitroimidazollerin seçici olmasının nedenidir: ilaç yalnızca oksijensiz ortamda zehre dönüşür, oksijenli insan hücresinde zararsız kalır. || Modül 8 · Antiprotozoal sunumu
+@KAVRAMLAR
+Anaerop / mikroaerofilik | Oksijensiz ya da çok az oksijenli ortamda yaşayan. Amip, giardia ve trikomonas enerjiyi mitokondri solunumuyla değil, oksijene bağımlı olmayan yollarla üretir.
+Ferredoksin | Elektron taşıyan küçük bir protein. Anaerop parazitte piruvat yıkımından aldığı elektronu ilaca verir ve ilacı etkinleştirir.
+Trofozit ve kist | Trofozit: beslenen, çoğalan, hareketli form. Kist: dış ortama dayanıklı, bulaştıran form. Nitroimidazoller kiste etkisizdir.
+Doku amebisidi, lümen amebisidi | Sırasıyla bağırsak duvarına ve karaciğere geçmiş amipleri öldüren ilaç; bağırsak boşluğundaki (lümen) amip ve kistleri öldüren ilaç.
+Disülfiram benzeri etki | Alkolle birlikte alınınca asetaldehitin birikmesiyle gelen bulantı, kusma, kızarma ve çarpıntı.
+*Pneumocystis* | Bağışıklığı baskılı kişide akciğerde pnömoni yapan, uzun süre protozoon sanılmış mantar. Zarında ergosterol yerine kolesterol bulunduğundan amfoterisin B ve azollere yanıt vermez.
+@/KAVRAMLAR
+
+## 6.1 Nitroimidazoller: metronidazol ve akrabaları
+**Nitroimidazoller** yapısında nitro grubu taşıyan bir ilaç ailesidir: metronidazol, tinidazol, ornidazol, seknidazol. Mekanizma dört adımdır:
+1. İlaç, etkin olmayan bir ön ilaç olarak ağızdan emilir ve parazit hücresine pasif difüzyonla girer.
+2. Anaerop ve mikroaerofilik parazitte (*Giardia*, *Trichomonas*, *Entamoeba*) düşük redoks potansiyelli enzim sistemleri (piruvat:ferredoksin oksidoredüktaz ve ferredoksin) nitro grubuna elektron verir; ilaç indirgenir.
+3. İndirgenmiş ilaç kararsız serbest radikaller (reaktif oksijen türleri) üretir; bunlar ==DNA ipliklerini keser== ve parazit ölür. Elektron taşıma zinciri ve enerji metabolizması da bozulur (ornidazolde bu etki ayrıca vurgulanır).
+4. İnsan hücresi oksijenli ortamda yaşar ve bu enzim sistemlerine sahip değildir; ilacı indirgeyemez. Aerop bakteriler de etkilenmez. Seçicilik buradan gelir.
+
+Etki alanı üç gruptur: protozoonlar (*E. histolytica*: ==doku ve lümen trofozitleri==, *Giardia*, *Trichomonas*), anaerop bakteriler (*Bacteroides*, *C. difficile*, diş ve karın içi anaerop enfeksiyonlar, bakteriyel vajinoz) ve *H. pylori* kombinasyonları. ==Nitroimidazoller yalnızca antiprotozoal değil, güçlü antibakteriyeldir== (seknidazol yalnızca antiprotozoal kullanılır). Kistlere etkisizdirler. Tinidazol ve ornidazol metronidazolden daha lipofiliktir, daha yavaş yıkılır ve daha uzun süren plazma düzeyi sağlar; seknidazolün yarı ömrü en uzundur (yaklaşık 17 saat).
+
+**Yan etkiler.** Sık görülenler metalik tat, bulantı ve baş ağrısıdır; kalp ve damar yan etkisi sık değildir. Seyrek olarak lökopeni, uzun kullanımda periferik nörit, nadiren ensefalopati ve koyu idrar görülür. **Alkol:** nitroimidazol aldehit dehidrojenazı baskılar, asetaldehit birikir ve disülfiram benzeri tablo (bulantı, kusma, kızarma, çarpıntı) gelişir; tedavi sırasında ve sonrasında 24-72 saat alkol alınmaz (tinidazolde süre daha uzundur). **Gebelik:** geleneksel öğreti ilk trimesterde kaçınmaktır; güncel kılavuzlar trikomoniyaz ve bakteriyel vajinozda gerektiğinde metronidazolün kullanılabileceğini belirtir.
+
+@MIT
+Metronidazol amebiyazda yalnızca lümende etkilidir. | Hem dokudaki hem lümendeki trofozitlere etkilidir; kiste etkisizdir, lümendeki kistleri temizlemek için lümen amebisidi eklenir (6.2).
+Metronidazol trikomoniyazda ve giardiyazda kontrendikedir. | Bu iki hastalıkta ilk tercih edilen ilaçlardandır; asıl kısıtlama alkolle birlikte kullanımdır (disülfiram benzeri tablo). İlk trimesterde kaçınma geleneksel bir öğretidir; güncel kılavuzlar gerektiğinde kullanılabileceğini bildirir.
+Metronidazol sık kardiyovasküler yan etki yapar. | Sık yan etkileri metalik tat, bulantı ve baş ağrısıdır.
+Nitroimidazoller kalsiyum girişini artırarak öldürür. | Mekanizma kalsiyum değil, indirgenme sonucu serbest radikal oluşumu ve DNA hasarıdır.
+Metronidazol yalnızca antiprotozoal kullanılır. | Aynı zamanda anaerop bakterilere (*Bacteroides*, *C. difficile*) ve diş apselerine karşı güçlü bir antibakteriyeldir.
+@/MIT
+
+## 6.2 Amebiyaz, giardiyaz, trikomoniyaz ve diğerleri: ilaç seçimi
+**Amebiyazda tedavinin iki katmanı vardır:** dokudaki amibi öldürmek ve lümende kalan amip ve kistleri temizlemek. Metronidazol, tinidazol ve ornidazol hem dokudaki hem lümendeki trofozitleri öldürür ama kistlere etkisizdir ve ince bağırsakta büyük kısmı emildiği için kolon lümenine ulaşan miktar sınırlıdır. Bu yüzden invaziv amebiyazda önce nitroimidazol, ardından **lümen amebisidi** (paromomisin ya da diloksanid furoat) verilir; kistler temizlenir ve yeniden bulaşın kaynağı kapanır. Kist atan taşıyıcıda yalnız lümen amebisidi yeter.
+
+|= Bağırsak ve ürogenital protozoonlarda ilaç seçimi
+|% 22 36 42
+| Hastalık | İlaç | Nasıl çalışır, dikkat
+| **İnvaziv amebiyaz** (kolit, karaciğer apsesi) | Metronidazol, tinidazol ya da ornidazol; ardından paromomisin ya da diloksanid furoat | Birincisi doku ve lümen trofozitini, ikincisi lümendeki amip ve kisti öldürür; paromomisin emilmez, gebede kullanılabilir
+| **Metronidazole yanıt vermeyen amebik karaciğer apsesi** | Klorokin eklenir | Karaciğerde yoğunlaşır; ==kolonik amebiyazda etkisizdir==
+| **Ağır amebik hepatit ve apse (yedek)** | Dihidroemetin, emetin | Ribozomda protein sentezini durdurur; kardiyotoksiktir; ==intestinal amebiyazda kullanılmaz==
+| **Giardiyaz** | ==Metronidazol (ilk tercih)==, tinidazol (tek doz), ornidazol | Dirençte kinakrin (DNA'ya girer, nükleik asit sentezini bozar); gebede paromomisin
+| **Trikomoniyaz** | Metronidazol ya da tinidazol | Cinsel partner belirtisiz olsa da eşzamanlı tedavi edilir; yeniden bulaşın en sık nedeni budur; alkol alınmaz
+| **Kriptosporidyoz** | Nitazoksanid, sıvı ve elektrolit | AIDS'te asıl tedavi antiretroviral tedaviyle bağışıklığı düzeltmektir
+| **Cyclospora, Cystoisospora** | TMP-SMX | Folat yolunu kapatır
+| **Balantidium** | Tetrasiklin ya da metronidazol | Kolonda ülser ve dizanteri yapan siliyeli protozoon
+| **Naegleria (birincil amebik meningoensefalit)** | Amfoterisin B + miltefosin ve diğer ilaçlar | Çok ağır, hızlı seyirli; erken tedavi gerekir
+
+Dihidroemetin ve emetin, doku amebisidi olarak bir zamanlar kullanılmış kardiyotoksik ilaçlardır; bugün yeri yedektir ve ==intestinal (bağırsak) amebiyazda kullanılmazlar==. Klorokin yalnızca karaciğerde yoğunlaştığı için ==kolonik amebiyaza etkisizdir== ve metronidazole yanıt vermeyen karaciğer apsesine eklenir. Giardiyazda ilk tercih metronidazoldür ve bu, nitroimidazollerin giardiyazda kontrendike olduğu şeklindeki yanlış ifadeyi (6.1) çürütür.
+
+## 6.3 Pneumocystis tedavisi
+*Pneumocystis jirovecii* (eski kaynaklarda *P. carinii*; o ad sıçan etkenine ayrıldı) alveolde çoğalan bir mantardır. HIV'de CD4 sayısı 200'ün altına indiğinde, ayrıca steroid, transplantasyon ve hematolojik kanser tedavisinde pnömoni yapar. Zarında ergosterol yerine kolesterol bulunduğu için amfoterisin B ve azoller işe yaramaz; tedavi folat yolunu hedefler.
+
+**TMP-SMX ilk seçenektir** (21 gün). Sülfametoksazol dihidropteroat sentazı, trimetoprim dihidrofolat redüktazı kapatır; aynı yolun ardışık iki basamağı kesildiğinden etki sinerjiktir. Orta ve ağır olguda (PaO<sub>2</sub> 70 mmHg altında) **kortikosteroid eklenir**: ilaçla ölen organizmaların parçaları akciğerde iltihabı artırır ve oksijenlenmeyi geçici olarak kötüleştirir; steroid bu tepkiyi baskılar.
+
+==Alternatifler: pentamidin (izetiyonat), atovakuon==, trimetoprim-dapson ve primakin-klindamisin. Pentamidin damardan verilir; pankreatit, hipoglisemi ve böbrek toksisitesi yapabilir. ==Atovakuon== (4.4) hafif ve orta olgularda kullanılır, yağlı yemekle emilir. Dapson ve primakin G6PD eksikliğinde hemoliz yapar (4.5). ==Albendazol Pneumocystis tedavisinde tercih edilmez==: bir antihelmintiktir (7.1) ve mantara etkisi yoktur. Korunma: CD4 sayısı 200'ün altındaki HIV'li hastada TMP-SMX profilaksisi.
+
+@OZET
+- Nitroimidazoller (metronidazol, tinidazol, ornidazol, seknidazol) ön ilaçtır; anaerop parazitte indirgenip serbest radikalle DNA'yı keser. Doku ve lümen trofozitini öldürür, kiste etkisizdir; aynı zamanda anaerop bakteriye etkili antibakteriyeldir; kardiyovasküler yan etkisi sık değildir; alkolle disülfiram benzeri tablo yapar.
+- İnvaziv amebiyazda nitroimidazol + lümen amebisidi (paromomisin, diloksanid); klorokin kolonik amebiyazda etkisiz, dihidroemetin intestinal amebiyazda kullanılmaz; giardiyazda ilk tercih metronidazol; trikomoniyazda partner de tedavi edilir.
+- Pneumocystis (mantar): TMP-SMX 21 gün (+ steroid PaO2 <70); alternatif pentamidin izetiyonat, atovakuon; albendazol tercih edilmez.
+@/OZET

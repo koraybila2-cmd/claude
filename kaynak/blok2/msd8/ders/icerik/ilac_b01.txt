@@ -1,0 +1,61 @@
+# 1 | Ateş düşürücüler | s01
+@KANCA Ateşli çocuğa verilen parasetamol ısıyı düşürür; sıcak yaz gününde kapalı arabada kalan çocuğa verilen aynı ilaç ise hiçbir işe yaramaz. İki çocuğun da vücut ısısı yüksektir. Fark, hipotalamusta kurulu ısı ayarının yüksek mi yoksa normal mi olduğundadır: ateş düşürücü ilaç, yalnızca yükselmiş bir ayarı geri çevirebilir. || Modül 8 · Ateş sunumu
+@KAVRAMLAR
+Pirojen | Ateş yaptıran madde. Dıştan gelen (bakteri duvarındaki lipopolisakkarit gibi) ya da vücudun kendi salgıladığı (IL-1, IL-6, TNF-α) olabilir.
+Set-noktası (ısı ayarı) | Hipotalamusun "vücut ısısı şu olmalı" diye kurduğu hedef. Termostat gibi çalışır: ısı hedefin altındaysa ısıtır, üstündeyse soğutur.
+Prostaglandin E<sub>2</sub> (PGE<sub>2</sub>) | Pirojenlerin hipotalamusa ilettiği son haberci; set-noktasını yukarı iten madde.
+COX (siklooksijenaz) | Araşidonik asitten prostaglandin yapan enzim. COX-1 midede ve trombositte sürekli çalışır ve koruyucudur; COX-2 enflamasyonda ve ateşte artar.
+NSAİİ | Steroid yapıda olmayan antienflamatuvar ilaçlar (ibuprofen, naproksen, aspirin). COX'u baskılar.
+Hipertermi | Isı ayarı normal kalırken ısı üretiminin ya da kazanımının ısı atımını aşması (sıcak çarpması, malign hipertermi, bazı ilaçlar). Vücut fazla ısıyı atamaz.
+Febril konvülsiyon | Beyin enfeksiyonu gibi başka bir nedeni olmayan, ateşle gelen çocukluk çağı nöbeti (en sık 6 ay-5 yaş).
+@/KAVRAMLAR
+
+## 1.1 Antipiretik ilaçlar: ısı ayarını nasıl geri çevirirler?
+Tüm ateş düşürücüler aynı noktaya saldırır: PGE<sub>2</sub> yapımına. Bunun nedeni, ateşin oluşum zincirini adım adım izleyince görünür:
+1. Bakteri ya da virüs ürünleri (pirojenler) makrofajları uyarır; makrofajlar IL-1, IL-6 ve TNF-α salgılar.
+2. Bu sitokinler hipotalamusun hemen yanındaki damar duvarına ulaşır ve oradaki hücrelerde COX-2 yapımını artırır.
+3. COX-2 araşidonik asitten PGE<sub>2</sub> üretir; PGE<sub>2</sub> hipotalamusa geçerek ısı ayarını örneğin 37 °C'den 39 °C'ye kaydırır.
+4. Hipotalamus artık vücudu "soğuk" sayar: deri damarları daralır (ısı kaybı azalır), titreme başlar (ısı üretimi artar), hasta üşür. Isı yeni hedefe ulaşana kadar bu sürer.
+5. Antipiretik COX'u baskılar, PGE<sub>2</sub> düşer, ayar normale döner. Hipotalamus şimdi vücudu "fazla sıcak" sayar: deri damarları genişler, terleme başlar ve ısı düşer.
+
+Zincirden iki sonuç çıkar. İlaç yalnızca yükselmiş ayarı geri çevirdiği için ateşli hastanın ısısını normale getirir, normal ısılı kişinin ısısını düşürmez. Ayarı PGE<sub>2</sub> yükseltmiyorsa (hipertermi) ilacın etki edeceği bir şey de yoktur (1.2).
+
+|= Antipiretikler: etki, üstünlük ve sınırlılık
+|% 15 29 27 29
+| İlaç | Nasıl etki eder? | Üstünlüğü | Sınırlılığı ve riski
+| **Parasetamol** (asetaminofen) | Esas olarak beyinde COX'u baskılar. İltihaplı dokuda ortamın peroksit düzeyi yüksek olduğundan çevrede COX'u zor baskılar; bu yüzden antienflamatuvar etkisi zayıftır | Mideyi, trombositi ve böbrek kan akımını etkilemez; çocukta ve gebede kullanılır | Aşırı dozda karaciğer yetmezliği; alkolizmde ve malnütrisyonda güvenli doz sınırı daha düşüktür
+| **İbuprofen, naproksen** | COX-1 ve COX-2'yi hem beyinde hem çevrede baskılar | Ateşi, ağrıyı ve iltihabı birlikte giderir | Mide ülseri ve kanaması, dehidrate hastada akut böbrek hasarı, trombosit işlevinde bozulma, astımda bronkospazm; kanama riski taşıyan hastada ve dangda verilmez
+| **Aspirin** | COX'a asetil grubu bağlayarak geri dönüşsüz baskılar | Trombosit kümelenmesini engeller (damar koruması) | Çocuk ve ergende viral enfeksiyon sırasında Reye sendromu; kanama
+| **Kortikosteroid** | Fosfolipaz A<sub>2</sub>'yi ve COX-2 yapımını baskılar; IL-1 ve IL-6 yapımını azaltır | Ateşi düşürür | Ateş için kullanılmaz: enfeksiyonu ağırlaştırır ve belirtilerini örter; nedeni bilinmeyen ateşte (NBA) tanıyı geciktirir
+
+**Parasetamol doz aşımında karaciğer neden hasar görür?** Normal dozda ilacın büyük kısmı karaciğerde glukuronik asit ve sülfatla eşleşip idrarla atılır; küçük bir kısmı CYP2E1 enzimiyle **NAPQI** adlı zehirli bir ara ürüne dönüşür ve glutatyonla zararsız hâle getirilir. Aşırı dozda eşleşme yolları doyar, NAPQI birikir, glutatyon tükenir ve NAPQI karaciğer hücresinin proteinlerine bağlanıp hücreyi öldürür. Alkolikte ve aç ya da malnütrisyonlu kişide glutatyon deposu az olduğundan hasar daha düşük dozda başlar. Antidot **N-asetilsisteindir**: glutatyon yapımının öncüsüdür ve NAPQI'yi bağlar; ne kadar erken verilirse karaciğer o kadar korunur.
+
+**NSAİİ neden mideyi ve böbreği etkiler?** Prostaglandinler midede mukus ve bikarbonat salgısını ve mukoza kan akımını sürdürür; böbrekte süzme damarının girişini (afferent arteriyol) genişleterek süzümü korur. COX-1'i de kapatan NSAİİ bu iki korumayı kaldırır: mukoza ülserleşir ve kanar; ateş ve dehidratasyon böbrek kan akımını zaten düşürdüğünden akut böbrek hasarı gelişir. Bu yüzden dehidrate hastada ve kanama riski taşıyan dang humması şüphesinde NSAİİ ile aspirin yerine parasetamol seçilir.
+
+**Aspirin.** COX'a asetil grubunu kalıcı bağlar. Trombosit çekirdeksizdir ve yeni enzim yapamaz; bu yüzden tek dozun trombosit etkisi trombositin ömrü (7-10 gün) kadar sürer. İnfluenza ya da suçiçeği geçiren çocukta verilirse **Reye sendromu** (beyin ödemi ve karaciğerde yağlanma; mitokondri hasarı sorumlu tutulur) görülebilir; bu yüzden çocukta ateş için aspirin kullanılmaz.
+
+## 1.2 Ateşi ne zaman ve kimde düşürmeli? Hipertermide ilaç neden işe yaramaz?
+Ateş bir savunma düzeneğidir: ısı artışı bazı mikropların çoğalmasını yavaşlatır ve bağışıklık hücrelerinin işlevini hızlandırır; ateş eğrisi de tanıya ve izleme bilgi verir. Bu yüzden sağlam bir hastada ateşe genellikle müdahale edilmez. Her 1 °C artış metabolizmayı ve oksijen tüketimini yaklaşık %10-13 artırır; bu bedeli kaldıramayacak hastada ateş düşürülür:
+- **Kalp, akciğer, metabolik ya da nörolojik hastalığı olanlar:** artan oksijen talebine rezervleri yetmez.
+- **Febril konvülsiyon öyküsü olan küçük çocuk:** ilaç rahatlık içindir; ateş düşürücünün sonraki nöbeti önlediği gösterilememiştir, çünkü nöbet ısının yükseldiği ilk saatlerde de gelişebilir.
+- **Toksik ensefalopati, deliryum:** ateşle zihinsel bozukluk artar. **Gebe:** yüksek ısı fetüse zarar verir. **40-41 °C üstü (hiperpireksi):** organ hasarı olabilir.
+- **Sepsis ve septik şok:** ısıyı normal tutmak oksijen tüketimini ve kalbin yükünü azaltır; ancak sağ kalımı artırdığı gösterilmemiştir, destekleyici bir önlemdir.
+
+**Ateş ve hipertermi aynı şey değildir.** Ateşte ısı ayarı yukarı kaydırılmıştır ve vücut yeni hedefe ulaşmak için çalışır. Hipertermide ayar normaldir; ısı, vücudun atabileceğinden fazla üretildiği ya da kazanıldığı için yükselir.
+
+|= Ateş ve hipertermi
+|% 22 39 39
+| Özellik | Ateş | Hipertermi
+| Isı ayarı | Pirojen ve PGE<sub>2</sub> yüzünden yükselmiştir | ==Normaldir==; ayar değişmemiştir
+| Isı neden yükselir? | Vücut yüksek hedefe ulaşmak için ısı üretir ve korur | Isı üretimi ya da kazanımı atımı aşar: sıcak çarpması, kapalı arabada kalma, malign hipertermi, uyarıcı ilaç zehirlenmesi
+| Antipiretik | Etkilidir | ==Etkisizdir==: yükselmiş bir ayar, yani geri çevrilecek PGE<sub>2</sub> yoktur
+| Soğutma | Hasta titrer, damarlarını daraltır, ısı üretimi artar; yararsızdır | Vücut karşı çıkmaz; tek etkili yöntemdir (soğuk su, buharlaştırma, buz paketi)
+
+Ateşte soğutmanın başarısız olması mekanizmadan çıkar: dışarıdan soğutulan hastanın hipotalamusu hedefin altına düştüğünü sanır ve kaybedilen ısıyı geri kazanmak için titretir. Hipertermide hedef normaldir, soğutma hedefle çatışmaz. ==Bu yüzden hipertermi sendromunda antipiretik etkisizdir.==
+
+@OZET
+- Antipiretikler COX'u baskılayıp PGE<sub>2</sub> yapımını azaltarak yükselmiş ısı ayarını geri çevirir; normal ısıyı düşürmezler.
+- Parasetamol en güvenli seçenektir (aşırı dozda NAPQI karaciğeri öldürür, antidot N-asetilsistein); NSAİİ mideyi ve böbreği, aspirin Reye sendromu ve kanamayı riske atar; kortikosteroid ateş için kullanılmaz.
+- ==Hipertermide ısı ayarı normaldir, antipiretik etkisizdir; tedavi fiziksel soğutmadır.==
+- Ateş düşürücü febril nöbeti önlemez; kalp-akciğer hastası, gebe ve çok yüksek ateşte ateş düşürülür, sepsiste düşürmek destekleyici bir önlemdir (sağ kalımı artırdığı gösterilmemiştir).
+@/OZET

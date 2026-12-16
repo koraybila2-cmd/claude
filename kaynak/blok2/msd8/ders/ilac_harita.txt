@@ -1,0 +1,23 @@
+# MSD-8 Ilac Kitabi konu haritasi: "sid: kume anahtarlari" (her kume yalniz bir konuda; anahtarlar ana kitaptaki sorular.json/atama.json kumeleridir)
+# Bolum 1: ates dusuruculer
+1.2: 2018-19-6
+# Bolum 4: antimalaryal ilaclar
+4.1: 2021-22-1 2022-23-2 2023-24-5 2024-25-9 2025-26-15
+4.2: 2021-22-2 2022-23-3 2023-24-4 2025-26-11
+4.3: 2019-20-11 2018-19-10
+4.4: 2024-25-8 2024-25-13
+4.5: 2019-20-7 2019-20-9 2021-22-3 2025-26-18 2023-24-8
+4.6: 2018-19-11 2022-23-1 2023-24-6 2025-26-14
+4.7: 2018-19-13 2019-20-12 2022-23-8 2024-25-11
+# Bolum 5: layismanya, tripanozom, toksoplazma ilaclari
+5.1: 2022-23-5 2023-24-1 2024-25-10 2025-26-16 derleme-45
+5.2: 2018-19-14 2025-26-13
+5.3: 2021-22-5 2022-23-7 2023-24-7 2024-25-12 2025-26-12
+5.4: 2023-24-3 2024-25-14 derleme-36
+# Bolum 6: bagirsak/urogenital protozoonlar, Pneumocystis
+6.1: 2019-20-10 2022-23-6 2023-24-2 2024-25-7 2025-26-17 derleme-44
+6.2: 2019-20-13 2021-22-7 2021-22-8
+6.3: 2018-19-12 2018-19-8 2019-20-8
+# Bolum 8: ektoparaziter tedavi
+8.1: 2022-23-23
+8.2: 2025-26-10

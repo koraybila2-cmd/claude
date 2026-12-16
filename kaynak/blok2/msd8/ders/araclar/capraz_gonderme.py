@@ -15,7 +15,7 @@ bolpat = re.compile(r'Bölüm\s+(\d{1,2})\b(?!\.\d)')
 sorun = []
 for f in sorted(glob.glob(D + '*.txt')):
     ad = os.path.basename(f)
-    if ad.startswith(('ek_', 'coz_', 'ders_')): continue
+    if ad.startswith(('ek_', 'coz_', 'ders_', 'ilac_')): continue   # ilac kitabi: araclar/ilac_capraz_gonderme.py
     for n, l in enumerate(open(f, encoding='utf-8'), 1):
         for m in pat.finditer(l):
             for t in tok.findall(m.group(1)):

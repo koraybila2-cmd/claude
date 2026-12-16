@@ -1,0 +1,71 @@
+# 2 | Antibakteriyel ilaçlar | s02
+@KANCA *Brucella*, *Rickettsia*, *Coxiella* ve *Francisella*'nın ortak yanı, konak hücrenin içinde yaşamalarıdır. Hücreye giremeyen bir antibiyotik kanda ne kadar güçlü olursa olsun bu bakterilere ulaşamaz. Bu bölümdeki ilaç seçimlerinin çoğu bu tek gerçekten çıkar. || Modül 8 · Brusella ve Vektörler sunumları
+@KAVRAMLAR
+Hücre içi bakteri | Konak hücrenin içinde çoğalan bakteri (*Brucella*, *Rickettsia*, *Coxiella*, *Francisella*). İlaç önce hücre zarını geçmeli, sonra hücre içinde yeterli derişimde kalmalıdır.
+Fagolizozom | Makrofajın yuttuğu bakteriyi sindirmek için kullandığı asidik kese (pH yaklaşık 4,5-5). *Coxiella* orada yaşar, *Brucella* da asidik bir keseciğe saklanır; asit birçok antibiyotiğin etkisini zayıflatır.
+Bakteriyostatik / bakterisit | Bakterinin çoğalmasını durduran / bakteriyi öldüren etki. Bağışıklık hücreleri çalışıyorsa bakteriyostatik ilaç da yeter.
+Ribozom (30S, 50S) | Bakterinin protein yapan makinesi; iki alt birimden oluşur. Tetrasiklin ve aminoglikozitler 30S'ye, makrolidler 50S'ye bağlanır.
+Relaps | Tedavi bittikten sonra, hücre içinde canlı kalan bakterilerden hastalığın geri dönmesi.
+Jarisch-Herxheimer tepkisi | Spiroket (dönek ateşi, Lyme, sifiliz) antibiyotikle bir anda ölünce salınan ürünlerin ilk saatlerde yaptığı ateş, titreme ve tansiyon düşmesi. Antibiyotik alerjisi değildir.
+@/KAVRAMLAR
+
+## 2.1 Hangi ilaç sınıfı hücrenin içine ulaşır?
+Bir antibiyotiğin hücre içi bakteriye etkili olması üç şarta bağlıdır: hücre zarını geçmek, asidik keseciğin içinde etkisini korumak ve yavaş çoğalan bakteriye uzun süre derişimde kalmak. **Beta-laktamlar** (penisilin, sefalosporin) büyük ve suda çözünen moleküllerdir, hücre içine zor girer; bu yüzden *Brucella*, *Rickettsia*, *Coxiella* ve *Francisella*'ya etkisizdirler. Doksisiklin, rifampisin, makrolid ve florokinolon yağda çözünür, zarı geçip hücre içinde birikir. **Aminoglikozitler** suda çözünür ve hücre içine zayıf girer; yine de hücre dışındaki bakteriyi hızla öldürdükleri için hücre içi ilaçla birleştirilirler. **Spiroketler** (*Borrelia*, *Leptospira*) hücre dışında yaşar; bu yüzden onlarda doğru ilaç penisilin ve seftriaksondur.
+
+|= Zoonotik ve vektörle bulaşan bakterilerde kullanılan ilaç sınıfları
+|% 14 26 29 31
+| Sınıf | Nasıl durdurur? | Hücre içi etki ve kullanım | Yan etki; kimde verilmez
+| **Doksisiklin** (tetrasiklin) | 30S ribozoma bağlanır, yeni aminoasit taşıyan tRNA'nın ribozoma girmesini engeller; protein yapılamaz (bakteriyostatik) | Hücre içine iyi girer: bruselloz, riketsiyoz, Q ateşi, Bartonella, Lyme, tularemi, veba, leptospiroz, psittakoz | Diş ve kemikte birikir: gebede ve 8 yaş altında verilmez (riketsiyozda çocukta da verilir); güneşe duyarlılık, yemek borusu tahrişi
+| **Aminoglikozit** (streptomisin, gentamisin) | 30S ribozoma bağlanır, yanlış protein yaptırır; bakterisittir | Hücre içine zayıf girer, hücre dışındaki bakteriyi hızla öldürür: tularemi ve vebada ilk seçenek; bruselloz ve siper ateşinde doksisiklinin ortağı | Böbrek ve iç kulak (işitme, denge) hasarı; yalnız enjeksiyonla verilir; gebelikte fetüsün işitmesini bozar
+| **Rifampisin** | Bakterinin RNA polimerazına bağlanır, RNA yapımını durdurur | Hücre içine çok iyi girer: bruselloz (doksisiklinle), Buruli ülseri (klaritromisinle) | Karaciğer enzimlerini uyarıp birçok ilacın düzeyini düşürür; idrar, ter ve gözyaşını turuncu-kırmızıya boyar; hepatit
+| **TMP-SMX** (trimetoprim-sülfametoksazol) | Folat yolunun ardışık iki enzimini (DHPS ve DHFR) kapatır; bakteri DNA için folat yapamaz | Bruselloz (8 yaş altı çocuk, gebe), gebede Q ateşi, melioidozda idame | Döküntü, hiperkalemi, kemik iliği baskısı; doğuma yakın dönemde yenidoğanda kernikterus (bilirubinin beyinde birikmesi) riski
+| **Makrolid** (azitromisin, eritromisin, klaritromisin) | 50S ribozoma bağlanır, peptit zincirinin uzamasını durdurur | Hücre içinde yoğunlaşır: Bartonella, psittakoz (gebe ve çocukta), Buruli ülseri | QT uzaması, bulantı; eritromisin ve klaritromisin CYP3A4'ü baskılayarak ilaç etkileşimi yapar
+| **Florokinolon** (siprofloksasin) | DNA giraz ve topoizomeraz IV'ü bloke eder; DNA kopyalanamaz (bakterisit) | Hücre içine iyi girer: şarbon, hafif tularemi, veba, *Aeromonas* | Tendon yırtılması, QT uzaması; kıkırdak hasarı nedeniyle çocukta ve gebede kaçınılır
+| **Beta-laktam** (penisilin, seftriakson, seftazidim, meropenem) | Hücre duvarı peptidoglikanının çapraz bağlarını bozar (bakterisit) | Hücre içi bakteride etkisiz; hücre dışı spiroketlerde (Lyme, leptospiroz, dönek ateşi) ve melioidozda etkili | Alerji (döküntü, anafilaksi); seftriakson safrada çamur yapabilir
+
+**Neden iki ilaç verilir?** Yavaş çoğalan hücre içi bakteriye tek ilaç yetmez: bakterilerin bir kısmı canlı kalır ve tedavi bitince yeniden çoğalır (relaps); tek ilaç ayrıca direnç seçer. İki ilaç farklı noktalardan saldırır: doksisiklin protein yapımını, rifampisin RNA yapımını durdurur; streptomisin ilk haftalarda hücre dışına çıkan bakteriyi hızla öldürür.
+
+**Q ateşinde doksisiklin neden hidroksiklorokinle birleştirilir?** *Coxiella*'nın yaşadığı fagolizozom asidiktir ve doksisiklin asit ortamda bakterisit gücünü yitirir. Hidroksiklorokin zayıf bir bazdır; keseciğe girince pH'ı yükseltir ve doksisikline bakteriyi öldürme gücünü geri verir. Kronik Q ateşi (endokardit) bu yüzden doksisiklin + hidroksiklorokinle en az 18 ay tedavi edilir.
+
+**Jarisch-Herxheimer tepkisi neden olur?** Spiroket penisilin ya da doksisiklinle ani ölünce yapısındaki lipoproteinler kana dökülür ve makrofajları bir anda uyarır; TNF-α, IL-6 ve IL-8 salgılanır. Sonuç tedavinin ilk saatlerinde ateş, titreme ve tansiyon düşmesidir. Tepki dönek ateşinde sık görülür; hastaya alerji gibi davranılıp ilaç kesilmez.
+
+## 2.2 Hastalıktan ilaca: zoonotik ve vektörle bulaşan bakteriler
+Aşağıdaki tablonun her satırı 2.1'deki mantıktan çıkar: hücre içi bakteride doksisiklin, rifampisin, florokinolon ve makrolid; hücre dışı spiroketlerde beta-laktam; hızlı ve ölümcül hastalıkta (tularemi, veba) bakterisit aminoglikozit.
+
+|= Zoonotik ve vektörle bulaşan bakteriyel hastalıklarda ilaç seçimi
+|% 20 34 46
+| Hastalık (etken) | İlk seçenek | Özel durum ve gerekçe
+| **Bruselloz** (*Brucella*) | Doksisiklin + streptomisin ya da doksisiklin + rifampisin | En az iki ilaç, en az 6 hafta; rejimler aşağıdaki tabloda
+| **Q ateşi** (*Coxiella burnetii*) | Akut: doksisiklin yaklaşık 2 hafta. Kronik: doksisiklin + hidroksiklorokin, en az 18 ay | Gebede TMP-SMX; kronik tedavide hidroksiklorokin keseciği alkali yapar
+| **Riketsiyozlar** (*Rickettsia*: benekli humma, tifüs) | Doksisiklin; klinik şüphe yeter, sonuç beklenmez | Çocukta da verilir: tedavi gecikmesi ölümcüldür, kısa kürde diş boyanması riski küçüktür; beta-laktam işe yaramaz
+| **Bartonelloz** (*Bartonella*) | Eritromisin ya da doksisiklin; siper ateşi (*B. quintana*): doksisiklin + gentamisin | Hücre içi, damar endoteli bakterisi
+| **Tularemi** (*Francisella*) | Ağırda streptomisin ya da gentamisin; hafifte doksisiklin ya da siprofloksasin | Aminoglikozit bakterisittir; doksisiklin bakteriyostatiktir ve daha çok relaps verir
+| **Veba** (*Yersinia pestis*) | Streptomisin ya da gentamisin; alternatif doksisiklin, siprofloksasin | Hızlı seyreder: akciğer vebasında tedavi ilk saatlerde başlar
+| **Şarbon** (*Bacillus anthracis*) | Siprofloksasin ya da doksisiklin; penisiline duyarlıysa penisilin | Sistemik ve inhalasyon şarbonunda kombinasyon gerekir
+| **Lyme** (*Borrelia burgdorferi*) | Erken: doksisiklin; gebe ve çocukta amoksisilin; sinir ve kalp tutulumu: seftriakson | Spiroket hücre dışındadır, beta-laktam etkilidir
+| **Dönek ateşi** (*Borrelia recurrentis*) | Doksisiklin; gebe ve çocukta penisilin ya da eritromisin | Jarisch-Herxheimer tepkisi sık
+| **Leptospiroz** (*Leptospira*) | Hafif: doksisiklin ya da amoksisilin; ağır: penisilin G ya da seftriakson | Hücre dışı spiroket; Jarisch-Herxheimer olabilir
+| **Melioidoz** (*Burkholderia pseudomallei*) | Seftazidim ya da meropenem en az 10-14 gün; ardından TMP-SMX 12-20 hafta | İkinci basamak bakteriyi hücre içinden temizler, relapsı önler
+| **Psittakoz** (*Chlamydia psittaci*) | Doksisiklin; gebe ve çocukta azitromisin | Hücre içi bakteri; doksisiklin gebede verilmez
+| ***Vibrio vulnificus*** | Doksisiklin + seftriakson; ölü dokunun debridmanı | Hızlı yayılan yumuşak doku enfeksiyonu
+| **Buruli ülseri** (*M. ulcerans*) | Rifampisin + klaritromisin yaklaşık 8 hafta | Yavaş çoğalan mikobakteri, iki ilaç gerekir
+| **Fare ısırığı ateşi** (*Streptobacillus*) | Penisilin | Hücre dışı bakteri
+| **Sülük ve su yarası** (*Aeromonas*) | Siprofloksasin ya da TMP-SMX | Birçok beta-laktamı yıkan enzim üretir
+
+|= Brusellozda duruma göre rejim
+|% 24 40 36
+| Durum | Rejim | Süre ve gerekçe
+| Komplike olmayan erişkin | Doksisiklin + streptomisin ya da doksisiklin + rifampisin | Doksisiklin ve rifampisin 6 hafta, streptomisin 2-3 hafta; aminoglikozitli ikili daha az relaps verir
+| 8 yaşından büyük çocuk | Doksisiklin + rifampisin | 6 hafta
+| 8 yaşından küçük çocuk | TMP-SMX + rifampisin | 6 hafta; doksisiklin diş ve kemik gelişimini bozar
+| Gebelik | Rifampisin ± TMP-SMX | Doksisiklin ve aminoglikozit verilmez; doğuma yakın TMP-SMX'ten kaçınılır
+| Spondilit, nörobruselloz, endokardit | Doksisiklin + rifampisin (+ aminoglikozit); nörobrusellozda seftriakson eklenir | En az 3 ay (nörobruselloz ve endokardit 3-6 ay); endokarditte kapak cerrahisi, apsede drenaj
+
+*Brucella* penisilinlere dirençlidir. Relaps çoğunlukla direnç değil, hücre içinde saklanan bakterinin yeterince temizlenmemesidir; bu yüzden aynı rejim yeniden verilir ve hasta tedaviden sonra en az bir yıl izlenir. Veterinerin kazara bulaştırdığı canlı aşı suşları için ilaç aşı suşuna göre seçilir: *B. abortus* RB51 rifampisine, *B. melitensis* Rev-1 streptomisine dirençlidir.
+
+@OZET
+- Hücre içi bakteride (Brucella, Rickettsia, Coxiella, Francisella) beta-laktamlar etkisizdir; doksisiklin, rifampisin, makrolid ve florokinolon hücre içine girer, aminoglikozit hücre dışındaki bakteriyi öldürür.
+- Bruselloz: en az iki ilaç, en az 6 hafta; çocuk ve gebede doksisiklin yerine rifampisin ve TMP-SMX.
+- Q ateşi kronik: doksisiklin + hidroksiklorokin (keseciğin asitliğini düşürür), en az 18 ay; riketsiyozda doksisiklin çocukta da ve klinik şüpheyle hemen verilir.
+- Spiroketlerde (Lyme, leptospiroz, dönek ateşi) beta-laktam etkilidir; tedavi sonrası Jarisch-Herxheimer tepkisi alerji değildir.
+@/OZET

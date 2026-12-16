@@ -1,0 +1,107 @@
+# 9 | İlaç seçimi: hastaya, yan etkiye ve hedefe göre | s09
+@KANCA İlaç seçimi iki soruyla yapılır. Hasta kim: gebe mi, çocuk mu, G6PD eksikliği var mı, böbreği ya da karaciğeri bozuk mu? Parazit nerede: kanda mı, karaciğerde mi, bağırsakta mı, dokuda mı? İlk soru ilaçları eler, ikinci soru kalanlar arasından doğrusunu seçtirir. Bu bölüm önceki sekiz bölümün bilgisini bu iki soruya göre yeniden dizer; her satırın gerekçesi, parantezde numarası verilen bölümdedir. || Bu bölüm önceki bölümlerin derlemesidir; gebelik ve G6PD uyarıları sunumlarda dağınık geçer
+@KAVRAMLAR
+G6PD eksikliği | Eritrositi oksidanlardan koruyan enzimin eksikliği. Oksidan bir ilaç alınca eritrositler patlar (hemoliz); anemi, sarılık ve koyu idrar çıkar.
+Teratojenik | Fetüste doğum kusuru yapan.
+Kernikterus | Yenidoğanda bilirubinin beyne geçip beyin hasarı yapması.
+QT uzaması | EKG'de ventrikülün gevşeme süresinin uzaması; torsades de pointes denen ölümcül ritim bozukluğuna yol açabilir.
+CYP3A4 | Karaciğerde birçok ilacı yıkan enzim. Onu uyaran ilaçlar (rifampisin, karbamazepin) birlikte verilen ilacın düzeyini düşürür; baskılayanlar (eritromisin, klaritromisin) yükseltir.
+@/KAVRAMLAR
+
+## 9.1 Hastaya ve yan etkiye göre ilaç seçimi
+Bir ilacın belli bir hastada kullanılamamasının nedeni, ilacın mekanizmasından ya da vücutta yıkımından çıkar; bu yüzden aşağıdaki gerekçe sütunu ezber yerine anlam kurar. Parantezdeki numara ilacın evini gösterir.
+
+|= Hastaya göre ilaç seçimi
+|% 15 24 36 25
+| Durum | Kullanılmayan ilaç | Gerekçe | Seçenek
+| Gebelik | Primakin, tafenokin | Plasentayı geçer; fetüsün G6PD durumu bilinemez, eksikse hemoliz olur (4.5) | Klorokin (duyarlı bölge), klorokine dirençli bölgede meflokin (4.7)
+| Gebelik | Doksisiklin | Diş ve kemikte birikir (2.1) | Bruselloz: rifampisin; Lyme: amoksisilin; psittakoz: azitromisin (2.2)
+| Gebelik | Miltefosin, ribavirin | Teratojeniktir (5.1, 3.1) | Layşmanyazda lipozomal amfoterisin B; viral kanamalı ateşte destek
+| Gebelik | Primetamin (ilk trimester) | Folat sentezini baskılar; fetüste anomali (5.4) | Spiramisin (5.4)
+| Gebelik | Albendazol (ilk 3 ay), ivermektin, DEC | Albendazol ilk trimesterde teratojeniktir; ivermektin ve DEC'in gebelikte güvenliği kanıtlanmamıştır (7.1) | Tedavi doğuma ertelenir; prazikuantel gerekirse verilebilir
+| Gebelik | Aminoglikozit | Fetüsün işitmesini bozar (2.1) | Bruselloz: rifampisin
+| Doğuma yakın dönem | TMP-SMX | Sülfonamid bilirubini albümininden ayırır; yenidoğanda kernikterus (2.1) | Rifampisin
+| Çocuk | Doksisiklin (8 yaş altı), florokinolon | Kemik, diş ve kıkırdak hasarı (2.1); riketsiyozda ölüm riski bu riskten büyük olduğu için doksisiklin yine verilir | Bruselloz: TMP-SMX + rifampisin; Lyme: amoksisilin (2.2)
+| Çocuk, viral hastalık | Aspirin | Reye sendromu (karaciğer ve beyin hasarı) (1.1) | Parasetamol
+| Çocuk | İvermektin (15 kg altı) | Güvenlik verisi yetersiz (7.1) | Uyuzda permetrin (8.1)
+| G6PD eksikliği | Primakin, tafenokin, dapson | Oksidan metabolit eritrositin glutatyon sistemini aşar; hemoglobin çöker, eritrosit patlar (4.5) | Vivaxta klorokin kanı temizler; hipnozoit tedavisi uzman kararıdır
+| Böbrek hastalığı | Amfoterisin B, pentamidin, aminoglikozit, NSAİİ | Tübül hasarı; NSAİİ böbrek kan akımını da azaltır (5.1, 1.1) | Lipozomal amfoterisin B; ateşte parasetamol
+| Karaciğer hastalığı, alkolizm | Parasetamol (yüksek doz), albendazol | NAPQI birikimi (1.1); enzim yükselmesi (7.1) | Parasetamol dozu sınırlanır; enzimler izlenir
+
+|= Başlıca yan etkiler ve nedenleri
+|% 20 34 46
+| Yan etki | İlaçlar | Nedeni
+| Hemoliz | Primakin, tafenokin, dapson; ribavirin | İlk üçünde G6PD eksikliğinde oksidan hasar (4.5); ribavirin G6PD'den bağımsız hemolitik anemi yapar (3.1)
+| QT uzaması | Klorokin, hidroksiklorokin, kinin, halofantrin, antimon bileşikleri, makrolid, florokinolon | Repolarizasyonu sağlayan potasyum kanalı bloke olur; torsades de pointes çıkabilir (4.1, 4.3, 5.1, 2.1)
+| Hipoglisemi | Kinin, pentamidin | Pankreas β hücresinden insülin salgılatırlar (4.3, 5.3)
+| Nöropsikiyatrik | Meflokin | Kabus, anksiyete, psikoz; epilepsi ve psikiyatrik hastalıkta verilmez (4.3)
+| Kemik iliği baskısı | Primetamin, eflornitin, TMP-SMX | Folat yolu ya da poliamin sentezi bozulur; hızlı bölünen hücre etkilenir (5.3, 5.4); primetamin folinik asitle birlikte verilir
+| Böbrek ve işitme hasarı | Aminoglikozit, paromomisin (enjeksiyon) | Tübül ve iç kulak hücresinde birikir (2.1, 5.1)
+| Pankreatit | Antimon bileşikleri, pentamidin | Dozla artar (5.1, 6.3)
+| Güneşe duyarlılık | Doksisiklin | Fototoksik reaksiyon (2.1)
+| Alkolle reaksiyon | Metronidazol, tinidazol | Aldehit dehidrojenaz baskılanır, asetaldehit birikir (6.1)
+| Reaktif ensefalopati | Melarsoprol | Arsenikli ilaçtır; ölümcül olabilir (5.3)
+| Jarisch-Herxheimer | Spiroket tedavisi | Ölen spiroketlerin lipoproteinleri sitokin salgılatır; alerji değildir (2.1)
+| Mazzotti | DEC (onkoserkiyazda) | Ölen mikrofilaryalar (7.1)
+
+**İlaç etkileşimleri.** Rifampisin ve karbamazepin gibi CYP3A4'ü uyaran ilaçlar prazikuantelin düzeyini düşürür (7.1); eritromisin ve klaritromisin CYP3A4'ü baskıladığı için birlikte kullanılan ilaçların düzeyini yükseltir (2.1). QT'yi uzatan ilaçlar (klorokin, kinin, makrolid, florokinolon) birlikte verilmez; potasyum ve magnezyum eksikliği riski artırır.
+
+## 9.2 Hedefe ve hastalığa göre tek bakış
+Aynı hedefe etki eden ilaçlar aynı yan etkiyi ve aynı çapraz direnci paylaşır; bu yüzden hedef bilinince ilaç ailesi de tahmin edilir.
+
+|= Hedefe göre ilaç aileleri
+|% 30 33 24 13
+| Hedef | İlaçlar | Hastalık | Bölüm
+| Hemin zehirsizleştirmesi (hem polimeraz) | Klorokin ailesi, kinin, meflokin, lumefantrin | Sıtma, kan evresi | 4.1, 4.3
+| Endoperoksit köprüsü, demirle radikal üretir | Artemisininler | Sıtma | 4.2
+| Folat yolu (DHPS, DHFR) | Sulfadoksin, dapson, sülfametoksazol; proguanil, primetamin, trimetoprim | Sıtma, toksoplazma, *Pneumocystis*, bakteri | 4.4, 5.4, 6.3
+| Mitokondri solunumu | Atovakuon | Sıtma, babesiyoz, *Pneumocystis* | 4.4
+| Apikoplast protein sentezi | Doksisiklin, klindamisin, azitromisin | Sıtma, babesiyoz | 4.4, 4.8
+| Hipnozoit (oksidan metabolit) | Primakin, tafenokin | *P. vivax*, *P. ovale* | 4.5
+| İndirgenip radikal yapan ilaçlar | Metronidazol, tinidazol, benznidazol, nifurtimoks | Amebiyaz, giardiyaz, trikomoniyaz, Chagas | 5.2, 6.1
+| Ergosterol (zar) | Amfoterisin B | Layşmanya, *Naegleria* | 5.1
+| Parazit enerji metabolizması | Antimon (fosfofruktokinaz), melarsoprol (piruvat kinaz) | Layşmanya, uyku hastalığı | 5.1, 5.3
+| Poliamin sentezi | Eflornitin | Uyku hastalığı | 5.3
+| β-tübülin | Albendazol, mebendazol, triklabendazol | Helmint, kistler | 7.1
+| Kalsiyum kanalı | Prazikuantel | Trematod, sestod | 7.1
+| Glutamat kapılı klor kanalı | İvermektin | *Strongyloides*, onkoserkiyaz, uyuz, bit | 7.1, 8.1
+| Voltaj kapılı sodyum kanalı | Permetrin, DDT | Uyuz, bit, vektör | 8.1, 8.2
+| Asetilkolinesteraz | Malatiyon, organofosfat, karbamat | Bit, vektör | 8.1, 8.2
+| COX | Parasetamol, NSAİİ, aspirin | Ateş | 1.1
+
+|= Hastalığa göre ilk seçenek
+|% 28 56 16
+| Hastalık | İlk seçenek | Bölüm
+| Bruselloz | Doksisiklin + rifampisin ya da streptomisin, en az 6 hafta | 2.2
+| Q ateşi | Akut doksisiklin; kronik doksisiklin + hidroksiklorokin, en az 18 ay | 2.1
+| Riketsiyoz | Doksisiklin, klinik şüphede hemen (çocukta da) | 2.2
+| Tularemi, veba | Streptomisin ya da gentamisin | 2.2
+| Lyme, leptospiroz, dönek ateşi | Doksisiklin; ağırda penisilin G ya da seftriakson | 2.2
+| KKKA, HFRS, Lassa | Ribavirin (erken) | 3.1
+| Ebola | Monoklonal antikor | 3.1
+| Ağır falciparum | IV artesunat (yoksa kinin) | 4.6
+| Komplike olmayan falciparum | Artemeter-lumefantrin | 4.6
+| Vivax, ovale | Klorokin + primakin (G6PD kontrolü) | 4.6
+| Babesiyoz | Atovakuon + azitromisin; ağırda klindamisin + kinin | 4.8
+| Visseral layşmanya | Lipozomal amfoterisin B (bölgeye göre antimon, miltefosin) | 5.1
+| Chagas (akut, konjenital) | Benznidazol (alternatif nifurtimoks) | 5.2
+| Uyku hastalığı | Evre ve türe göre; ilaç tablosunda | 5.3
+| Toksoplazma | Primetamin + sulfadiazin + folinik asit; gebede spiramisin | 5.4
+| Amebiyaz | Metronidazol, ardından paromomisin | 6.2
+| Giardiyaz, trikomoniyaz | Metronidazol ya da tinidazol | 6.2
+| *Pneumocystis* | TMP-SMX 21 gün (PaO<sub>2</sub> 70 altında steroid) | 6.3
+| Bağırsak nematodu | Albendazol ya da mebendazol | 7.2
+| *Strongyloides*, onkoserkiyaz | İvermektin (onkoserkiyazda DEC yok) | 7.2
+| Şistozomiyaz, bağırsak tenyası | Prazikuantel | 7.2
+| *Fasciola* | Triklabendazol | 7.2
+| Hidatik kist, nörosistiserkoz | Albendazol (hidatikte cerrahi ya da PAIR; nörosistiserkozda steroid) | 7.2
+| Uyuz | Permetrin %5, 1-2 hafta sonra tekrar; ev halkı aynı gün | 8.1
+| Baş biti | Permetrin %1 ya da dimetikon %4, 7-10 gün sonra tekrar | 8.1
+| Miyaz, tungiyaz | Larvayı bütün çıkarmak; tungiyazda dimetikon | 8.1
+
+@OZET
+- Gebelikte primakin, tafenokin, doksisiklin, miltefosin, ribavirin kullanılmaz; ilk trimesterde primetamin ve albendazol kaçınılır; klorokin güvenlidir. G6PD eksikliğinde primakin, tafenokin ve dapson hemoliz yapar.
+- Çocukta 8 yaş altı doksisiklin (riketsiyoz hariç), viral hastalıkta aspirin (Reye) ve 15 kg altı ivermektin kaçınılır; doğuma yakın dönemde TMP-SMX kernikterus riski taşır.
+- QT uzaması: klorokin, kinin, halofantrin, antimon, makrolid, florokinolon; meflokin nöropsikiyatrik, kinin hipoglisemi, nitroimidazol alkolle reaksiyon yapar.
+- Aynı hedefi vuran ilaçlar çapraz direnç paylaşır (DDT ve piretroid aynı sodyum kanalına bağlanır); ilaç ailesi hedefinden tahmin edilir.
+@/OZET

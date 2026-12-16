@@ -1,0 +1,97 @@
+# 8 | Ektoparazit ilaçları, insektisitler ve repellentler | s08
+@KANCA Uyuz akarını, biti ve sivrisineği öldüren ilaçların çoğu aynı yere vurur: sinir sistemindeki sodyum kanalına, asetilkolinesteraza ya da klor kanalına. Bu üç hedef bilinince hastanın derisine sürülen ilaçlar (8.1) ile duvara, cibinliğe ve giysiye uygulanan ilaçlar (8.2) aynı mantıkla okunur; direncin ve çapraz direncin nedeni de buradan çıkar. || Uyuz, bit, miyaz ve tungiyaz tedavisi gönderilen sunumlarda yer almaz; vektör mücadelesinin kimyasal yöntemleri kısmen vardır
+@KAVRAMLAR
+Ektoparazit | Vücudun yüzeyinde (deri, saç, giysi dikişi) yaşayan parazit: uyuz akarı, bit, kum piresi. İlaç bu yüzden doğrudan deriye sürülebilir.
+Skabisit, pedikülisit | Uyuz akarını (skabisit) ve biti (pedikülisit) öldüren ilaç. Çoğu yumurtayı tam öldürmez; tedavi 7-14 gün sonra yinelenir.
+İnsektisit, larvasit | Böceği öldüren kimyasal; larvasit yalnız larvaya etkir.
+Repellent | Böceği öldürmez; insanı kokuyla bulmasını bozarak uzak tutar.
+Çapraz direnç | Bir ilaca dirençli popülasyonun aynı hedefe etki eden başka ilaca da dirençli olması.
+Sinerjist | Kendisi öldürmeyen, başka ilacın etkisini artıran madde (örneğin PBO).
+Magot | Yara temizliği için laboratuvarda üretilen steril sinek larvası.
+@/KAVRAMLAR
+
+## 8.1 Deri ve saç ektoparazitlerinin tedavisi
+Uyuz akarı derinin en dış tabakasında, bit saçta ve giysi dikişinde yaşar; ilaç cilde sürülür ve parazitin sinir sistemine buradan ulaşır. Tedavinin dört ilkesi uyuzda da bitte de aynıdır:
+1. **Sinir sistemini vuran bir ilaç kullanılır.** Permetrin akarın ya da bitin voltaj kapılı sodyum kanalını açık tutar; sinir hücresi sürekli ateşlenir ve parazit felç olur. İvermektin glutamat kapılı klor kanalını açar (7.1). Malatiyon asetilkolinesterazı baskılar; asetilkolin birikir ve kas sürekli kasılır. Permetrin insanda güvenlidir; çünkü deriden az emilir ve emilen kısım memelide hızla yıkılır.
+2. **İlaç yumurtayı tam öldürmez.** Yumurtadan sonradan çıkan akarı ya da nimfi yakalamak için uygulama 7-14 gün sonra yinelenir.
+3. **Temaslılar tedavi edilir.** Uyuzda ev halkı ve yakın temaslılar belirtisiz olsalar da aynı gün tedavi edilir; çünkü kuluçka haftalar sürer ve belirtisiz kişi de akarı taşır. Bitte yalnız bit saptananlar tedavi edilir.
+4. **Çevre temizlenir.** Çamaşır ve yatak takımı en az 50-60 °C'de yıkanıp sıcak havayla kurutulur; yıkanamayanlar kapalı poşette bekletilir (uyuzda 72 saat; konaksız akar 2-3 günde ölür).
+
+|= Uyuz tedavisinde ilaçlar
+|% 17 30 34 19
+| İlaç | Etki | Uygulama | Özellik
+| Permetrin %5 krem | Sodyum kanalı açık kalır; akar felç olur | Boyundan aşağı bütün vücuda, 8-14 saat sonra yıkanır; 1-2 hafta sonra tekrar | İlk seçenek; gebelikte, emzirmede ve 2 aydan büyük bebekte kullanılır
+| Oral ivermektin | Glutamat kapılı klor kanalı açılır | 200 µg/kg, 7-14 gün sonra ikinci doz | Yumurtaya etkisizdir, ikinci doz şarttır; 15 kg altında ve gebelikte standart değil; kabuklu uyuzda ve toplu uygulamada tercih edilir
+| Benzil benzoat %10-25 | Akarın sinir sistemine toksik | Gece boyunca sürülür | Yakıcı; çocukta seyreltilir; alternatif
+| Kükürt %5-10 merhem | Keratolitik; akarı öldürür | Üç gece art arda | Ucuz; bebek ve gebede güvenli; kokulu
+| Krotamiton %10 | Zayıf akarisit | Günlük | Kaşıntıyı hafifletir, etkisi sınırlı
+| Malatiyon %0,5 | Asetilkolinesterazı baskılar | Tek uygulama, tekrar | Alternatif
+
+**Kabuklu uyuzda** akar sayısı çok olduğu için tedavi birleşiktir: ivermektin birden çok dozda (gün 1, 2, 8; gerekirse 9 ve 15), topikal skabisit, kabukları yumuşatan keratolitik (salisilik asit ya da üre) ve hasta izolasyonu. Başarısızlığın çoğu ilacın değil uygulamanın başarısızlığıdır: ev halkının tedavi edilmemesi, parmak aralarının atlanması, ikinci dozun unutulması, ölü akara karşı bağışıklık yanıtı yüzünden tedaviden sonra haftalarca süren kaşıntının başarısızlık sanılması.
+
+|= Baş biti tedavisinde ilaçlar
+|% 18 31 31 20
+| İlaç | Etki | Uygulama | Özellik
+| Permetrin %1 durulama | Sodyum kanalı açık kalır, felç | Nemli saça 10 dakika; 7-10 gün sonra tekrar | Direnç yaygındır (*kdr* mutasyonu); yumurtayı tam öldürmez
+| Dimetikon %4 losyon | Silikon yağı soluk deliklerini kaplar, su dengesini bozar (fiziksel) | Kuru saça bir gece (~8 saat); 7 gün sonra tekrar | Etki fizikseldir, direnç gelişmez
+| Malatiyon %0,5 | Asetilkolinesterazı baskılar | 8-12 saat; 7-9 gün sonra tekrar | Yanıcıdır
+| İvermektin %0,5 losyon | Glutamat kapılı klor kanalı | Kuru saça tek uygulama, 10 dakika | 6 aydan büyüklerde
+| Spinosad %0,9 | Sinir sisteminde hiperaktivite | 10 dakika; gerekirse 7 gün sonra | 4 yaş ve üzeri
+| Benzil alkol %5 | Soluk deliklerini tıkar | 10 dakika; 7 gün sonra tekrar | Yumurtaya etkisiz
+| Oral ivermektin | Glutamat kapılı klor kanalı | 200-400 µg/kg, 7-10 gün arayla iki doz | Dirençli olguda
+| Islak tarama | Mekanik | Balsamlı ıslak saçta 3-4 günde bir, iki hafta | İlaç istenmediğinde
+
+**Vücut bitinde** asıl tedavi giysi ve yatak takımının en az 60 °C'de yıkanması ve kişinin yıkanmasıdır; **kasık bitinde** permetrin %1 kıllı bölgelere sürülür ve partnerler aynı anda tedavi edilir.
+
+**Miyaz.** Larva canlı ve bütün çıkarılır; kırılan ya da dokuda ölen larva yabancı cisim tepkisi ve enfeksiyon yapar. Furunküler miyazda larvanın solunum deliği vazelin ya da yapışkan bantla kapatılır; larva oksijensiz kalınca nefes için delikten dışarı ilerler ve forsepsle alınır. Oral ivermektin (200 µg/kg, tek doz) larvayı öldürür ve çıkarmayı kolaylaştırabilir. Yara miyazında larvalar tek tek alınır, ölü doku temizlenir, tetanoz profilaksisi yapılır ve yaranın nedeni düzeltilir.
+
+**Magot tedavisi.** ==İnsan ve hayvan yaralarının temizlenmesinde kullanılan steril sinek larvalarına magot denir==; laboratuvarda steril üretilen yeşil şişe sineği *Lucilia sericata* larvaları kullanılır. Bu larva fakültatif miyaz grubundadır: yalnızca ölü (nekrotik) dokuyu yer, sağlam dokuya dokunmaz; oysa *Cochliomyia* gibi zorunlu miyaz larvaları canlı dokuyu da yıkar. Dört işlev görür:
+1. **Debridman.** Salgıladığı proteolitik enzimler nekrotik dokuyu sıvılaştırır; larva bunu emer ve yara bıçaksız, seçici biçimde temizlenir.
+2. **Antimikrobiyal etki.** Salgıdaki amonyak yarayı alkalileştirir; larva ayrıca lusifensin gibi antimikrobiyal peptitler üretir (MRSA dahil birçok bakteriye etkilidir) ve bakterileri yutar.
+3. **Granülasyon.** Larvanın hareketi ve salgıları yeni granülasyon dokusunu uyarır.
+4. **Biyofilm yıkımı.** Larva enzimleri bakteri tabakasını dağıtır.
+
+Endikasyon, cerrahi debridmanın zor ya da riskli olduğu ve antibiyotiğe dirençli enfeksiyonun bulunduğu iyileşmeyen yaralardır (venöz ve arteriyel ülser, diyabetik ayak, basınç yarası); kuru yara ve büyük damara ya da vücut boşluğuna açılan yara uygun değildir, çünkü larva nemli ortam ister.
+
+**Tungiyaz, Demodex ve tahtakurusu.** Tungiyazda **dimetikon** lezyonu kaplar, derideki pirenin arka ucundaki solunum deliğini tıkar ve pireyi boğar; etkisi fizikseldir, direnç gelişmez. Diğer seçenek pirenin steril iğneyle kesesiyle birlikte bütün çıkarılmasıdır (parçalanırsa enfeksiyon olur); tetanoz profilaksisi unutulmaz. *Demodex* blefaritinde lotilaner %0,25 damla (parazitin GABA kapılı klor kanalını bloke eder; günde 2 kez 6 hafta) ve çay ağacı yağı ile kirpik temizliği kullanılır; yüzde topikal ivermektin, metronidazol ya da permetrin eklenir. Tahtakurusunda piretroid direnci çok yaygın olduğundan asıl tedavi çevredir (yıkama, ısı, buhar); ilaçlama tek başına yetmez.
+
+## 8.2 İnsektisitler, direnç ve repellentler
+Vektöre uygulanan ilaçlar da çoğunlukla sinir sistemini vurur. Hedef bilinirse hangi iki ilacın çapraz direnç vereceği de öngörülür.
+
+|= Başlıca insektisit sınıfları
+|% 16 22 38 24
+| Sınıf | Örnek | Etki | Not
+| Organoklor | DDT | Sodyum kanalının kapanmasını geciktirir; sinir tekrar tekrar ateşlenir, böcek felç olur | Kalıcıdır, yağda çözünür, besin zincirinde birikir
+| Organofosfat | Malatiyon, temefos, pirimifos-metil | Asetilkolinesterazı geri dönüşsüz baskılar; asetilkolin birikir | Temefos larvasittir
+| Karbamat | Propoksur, bendiyokarb | Asetilkolinesterazı geri dönüşümlü baskılar | İç ortam ilaçlamasında
+| Piretroid | Permetrin, deltametrin, alfa-sipermetrin | Sodyum kanalını açık tutar; yere düşürme ve ölüm | Cibinlik ve giysi emdirmede ana sınıf; memelide düşük toksisite
+| Böcek büyüme düzenleyici | Piriproksifen, metopren (juvenil hormon taklidi); diflubenzuron (kitin sentezini engeller) | Kabuk değiştirmeyi bozar, erişkin çıkmaz | Yalnız larva ve pupaya etkili
+| Yeni sınıflar | Kloroperfenapir (pirol); klotianidin (neonikotinoid) | Kloroperfenapir mitokondride oksidatif fosforilasyonu ayırır; klotianidin nikotinik asetilkolin reseptörünü sürekli uyarır | Piretroide dirençli sivrisineğe karşı
+| Biyolojik larvasit | *Bti* | Kristal toksini larva bağırsağında delik açar | Larvanın yutması gerekir
+
+DDT ile piretroid farklı kimyasal gruplardır, ama ikisi de aynı sodyum kanalına bağlanır; kanaldaki tek bir mutasyon ikisine birden direnç verir (çapraz direnç). DDT bit ve sıtma mücadelesinde dönüm noktası olmuştur, ama doğada bozunmadığı ve besin zincirinde biriktiği için Stockholm Sözleşmesi kullanımını sınırlar; sıtma vektörüne karşı iç ortam ilaçlaması için istisna tanınır.
+
+**Direnç dört yoldan gelişir.** İlaçtan sağ kalan az sayıda birey ürer ve direnç genleri yayılır:
+1. **Hedef bölge direnci.** Sodyum kanalındaki *kdr* mutasyonları DDT ve piretroid direnci verir; asetilkolinesterazdaki *ace-1* mutasyonu organofosfat ve karbamata direnç verir.
+2. **Metabolik direnç.** Böcek insektisiti parçalayan enzimleri (sitokrom P450, esteraz, glutatyon S-transferaz) artırır; ilaç hedefine ulaşmadan yıkılır. En yaygın yoldur.
+3. **Davranışsal direnç.** Böcek ilaçlı duvara konmaz ya da cibinliğe girmeden önce, evin dışında ısırır.
+4. **Kütiküler direnç.** Kalınlaşan kütikül ilacın girişini yavaşlatır.
+
+**PBO** (piperonil bütoksit) P450 enzimlerini baskılayan bir sinerjisttir; metabolik direnci olan sivrisineklerde piretroidin etkisini geri getirir. Direnci geciktirmek için ilaç sınıfları dönüşümlü ya da birlikte kullanılır.
+
+**Vektörle mücadelede kimyasal yöntemin yeri.** Dört yöntem birlikte kullanılır: fiziksel engel (pencereye tel, cibinlik), biyolojik mücadele (larva yiyen balık, *Bti*), kimyasal mücadele (insektisit) ve konağın korunması (riskli bölgeye seyahatte kemoprofilaksi, örneğin klorokin). ==Yapılmaması gereken yöntem, tüm sulak alanların kurutulmasıdır==. Hedef, vektörün ürediği küçük, durgun ve kontrol edilebilir su noktalarıdır; bütün sulak alanları kurutmak balık, kuş, su döngüsü ve tarımı taşıyan ekosistemi yıkar, larva yiyen doğal düşmanları da ortadan kaldırır ve pratikte uygulanamaz. İnsektisit uygun bir yöntemdir, ama tek başına kullanılırsa direnç seçer.
+
+**Repellentler** öldürmez; sivrisineğin ve kenenin ter, CO<sub>2</sub> ve cilt kokusunu algılayan alıcılarını bozarak insana yönelmesini ya da konmasını engeller. En iyi kanıtlananlar DEET (yetişkinde %20-50; 2 aylıktan itibaren), ikaridin (pikaridin), IR3535 ve limon okaliptus yağının etkin maddesi PMD'dir (3 yaşından küçüklerde kullanılmaz). Etki birkaç saat sürer; ter ve suyla azalır, yenilenmesi gerekir. **Permetrin** cilde değil giysiye emdirilir; giysi sivrisinek ve keneyi hem uzaklaştırır hem öldürür.
+
+@MIT
+Permetrin cilde sürülerek sivrisinek ve kene kovucu olarak kullanılır. | Permetrin giysiye emdirilir (hem uzaklaştırır hem öldürür); cilde DEET, ikaridin ya da IR3535 sürülür.
+Repellent böceği öldürür. | Öldürmez; koku algılayıcılarını bozarak insana yönelmesini ve konmasını engeller; etkisi birkaç saatte azalır.
+Uyuz tedavisinde ilacı bir kez sürmek yeter. | İlaç yumurtayı tam öldürmez; 1-2 hafta sonra tekrarlanır ve ev halkı aynı gün tedavi edilir.
+@/MIT
+
+@OZET
+- Permetrin sodyum kanalını açık tutar (uyuz %5, bit %1; 1-2 hafta sonra tekrar); ivermektin glutamat kapılı klor kanalını açar; malatiyon asetilkolinesterazı baskılar; dimetikon fiziksel etki yapar, direnç gelişmez.
+- Miyazda larva canlı ve bütün çıkarılır; magot (steril *Lucilia sericata* larvası) iyileşmeyen yarayı ölü dokudan temizler; tungiyazda dimetikon ya da steril çıkarma.
+- İnsektisit sınıfları: organoklor (DDT), organofosfat, karbamat, piretroid, böcek büyüme düzenleyici, *Bti*. Direnç: hedef bölge (*kdr*), metabolik, davranışsal, kütiküler; PBO metabolik direnci aşar.
+- Vektörle mücadelede tüm sulak alanlar kurutulmaz (8 sınavda soruldu); tel ve cibinlik, biyolojik mücadele, insektisit ve kemoprofilaksi uygundur. Repellent: DEET, ikaridin, IR3535, PMD; permetrin giysiye.
+@/OZET

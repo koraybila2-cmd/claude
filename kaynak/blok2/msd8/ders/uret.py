@@ -17,6 +17,10 @@ DOC_SUB = "Vektörle bulaşan hastalıklar, zoonozlar, ateş ve antiprotozoal te
 DOC_KIND = "Ders kitabı · Dönem 3 · Blok 2 · Modül 8 (MSD-8)"
 RUNNING = "MSD-8 · Ders kitabı"
 DATE = "Aralık 2026"
+BOLUM_ARA = lambda: [PageBreak()]   # bolum basinda ne konur (ilac kitabi bunu CondPageBreak ile degistirir)
+BOLUM_AYAK_H = 92                # bolum basi yil grafiginin yuksekligi (ilac kitabi kucultur)
+OZET_KUTUSU = True               # bolum sonundaki @OZET kutusu gosterilsin mi (ezber ozetine her durumda girer)
+SIFIR_SORU_NOTU = False          # cikmis sorusu olmayan bolumde bos grafik yerine kisa not (yalniz ilac kitabi True yapar)
 OUT = os.path.join(HERE, "..", "..", "..", "..", "ciktilar", "blok2", "MSD8_Ders_Kitabi_2026-27.pdf")
 ICERIK = os.path.join(HERE, "icerik")
 GORSEL = os.path.join(HERE, "gorsel")
@@ -59,6 +63,14 @@ def yil_grafigi(counts, w, h):
 
 def bolum_ayak(n):
     counts, nsoru, nfark, en = veri.ayak_bolum(n)
+    if not nsoru and SIFIR_SORU_NOTU:     # bolumde hic cikmis soru yok (ilac kitabinin bazi bolumleri): bos grafik yerine kisa not
+        t0 = Table([[Paragraph(fb(f'<font name="Sans-Sb" size="6.8" color="{HEX(GREY)}">BU BÖLÜMDEN ÇIKAN SORULAR · 8 SINAV</font>  '
+                                  f'<font name="Sans" size="8.4" color="{HEX(GREY)}">Bu bölümden doğrudan soru çıkmadı; yeni sorulara hazırlık ve konuyu bütün olarak öğrenmek için yazıldı.</font>', "sans"),
+                              ParagraphStyle("a0", fontName="Sans", fontSize=8.4, leading=11))]], colWidths=[CW])
+        t0.setStyle(TableStyle([("BACKGROUND", (0, 0), (-1, -1), colors.HexColor("#FAF8F4")), ("BOX", (0, 0), (-1, -1), 0.5, RULE),
+                                ("LEFTPADDING", (0, 0), (-1, -1), 8), ("TOPPADDING", (0, 0), (-1, -1), 3.5), ("BOTTOMPADDING", (0, 0), (-1, -1), 4)]))
+        t0.spaceBefore = 2; t0.spaceAfter = 9
+        return t0
     sik = []
     for sid, ks in veri.kumeler_bolum(n):
         for k in ks:
@@ -70,7 +82,7 @@ def bolum_ayak(n):
         sol.append(Paragraph(fb(f'<font name="Sans-Sb" size="6.6" color="{HEX(GREY)}">EN SIK TEKRAR EDENLER</font>', "sans"), ParagraphStyle("a3", leading=10, spaceBefore=3)))
         for k in sik:
             sol.append(Paragraph(fb(f'<font name="Sans-Sb" size="7.8" color="{HEX(ACC)}">{len(veri.KUME[k])}×</font> <font name="Sans" size="7.8" color="{HEX(INK2)}">{html.escape(veri.baslik(k, 52), quote=False)}</font>', "sans"), ParagraphStyle("a4", leading=9.8)))
-    t = Table([[sol, yil_grafigi(counts, CW * 0.52 - 10, 92)]], colWidths=[CW * 0.48, CW * 0.52])
+    t = Table([[sol, yil_grafigi(counts, CW * 0.52 - 10, BOLUM_AYAK_H)]], colWidths=[CW * 0.48, CW * 0.52])
     t.setStyle(TableStyle([("BACKGROUND", (0, 0), (-1, -1), colors.HexColor("#FAF8F4")), ("BOX", (0, 0), (-1, -1), 0.5, RULE),
                            ("VALIGN", (0, 0), (-1, -1), "MIDDLE"), ("LEFTPADDING", (0, 0), (-1, -1), 9), ("RIGHTPADDING", (0, 0), (-1, -1), 6),
                            ("TOPPADDING", (0, 0), (-1, -1), 7), ("BOTTOMPADDING", (0, 0), (-1, -1), 7)]))
@@ -274,7 +286,7 @@ def parse(lines, ctx, hedef_bolum=None):
             chap = num
             if num != "*":
                 ctx.bolum_adlari[int(num)] = title
-                flow += [PageBreak(), Paragraph(f"BÖLÜM {num}", ST["h1num"]), TocPara(title, key)]
+                flow += BOLUM_ARA() + [Paragraph(f"BÖLÜM {num}", ST["h1num"]), TocPara(title, key)]
             else:
                 flow += [PageBreak(), TocPara(title, key)]
             continue
@@ -309,7 +321,7 @@ def parse(lines, ctx, hedef_bolum=None):
             elif ad == "OZET":
                 sat = blok("OZET"); items = [l.strip()[2:] for l in sat if l.strip().startswith("- ")]
                 if chap and chap != "*": ctx.ozet[int(chap)] = items
-                flow.append(ozet_kutusu(items))
+                if OZET_KUTUSU: flow.append(ozet_kutusu(items))
             elif ad == "SEKIL":
                 p = [x.strip() for x in rest.split("|")]
                 dr = sekil_getir(p[0]); dr.hAlign = "CENTER"
