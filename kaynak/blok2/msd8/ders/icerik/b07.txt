@@ -1,6 +1,6 @@
 # 7 | Hücre içi zoonotik bakteriler: Rickettsia, Coxiella, Anaplasma, Bartonella, Francisella | s7
 @KANCA Hepsi bir ortak numarayı paylaşır: konak hücresinin içine girip oradan saldırmak. Ama her biri hücrenin farklı bir odasında saklanır: biri sitoplazmada, biri asit vakuolde, biri akyuvarın içinde. Saklandıkları yer, hastalığı da, tanıyı da, ilaç seçimini de belirler: hücrenin içine girmeyen antibiyotikler (beta-laktamlar, aminoglikozitlerin çoğu) bu bakterilere ulaşamaz; doksisiklin ise hücre içine geçer. || Modül 8 · Vektörler sunumu (Rickettsia ve zoonotik bakteriler)
-@HEDEF Rickettsia, Coxiella ve Anaplasma/Ehrlichia'nın hücre içinde nerede çoğaldığını ve bunun sonuçlarını ayırmak ;; Tifüs (epidemik, endemik, Brill–Zinsser) ve benekli ateşleri etken, vektör ve bulaş biçimiyle ayırmak ;; Weil-Felix testini (OX-19/OX-2/OX-K) ve eskar-tache noire bulgusunu kullanmak ;; Bartonella türlerini (henselae, quintana, bacilliformis) hastalık ve vektörleriyle eşlemek ;; Francisella tularensis'in mikrobiyolojisini ve tularemi formlarını kurmak
+@HEDEF Rickettsia, Coxiella ve Anaplasma/Ehrlichia'nın hücre içinde nerede çoğaldığını ve bunun sonuçlarını ayırmak ;; Tifüs (epidemik, endemik, Brill–Zinsser) ve benekli ateşleri etken, vektör ve bulaş biçimiyle ayırmak ;; Weil-Felix testini (OX-19/OX-2/OX-K) ve eskar-tache noire bulgusunu kullanmak ;; Bartonella türlerini (henselae, quintana, bacilliformis) hastalık ve vektörleriyle eşlemek ;; Francisella tularensis'in mikrobiyolojisini, tularemi formlarını ve Türkiye'deki su kaynaklı salgınları kurmak ;; Q ateşini ve anaplazmoz/erlişiyozu mekanizma, klinik, tanı ve tedaviyle öğrenmek ;; Kene ısırığı sonrası ateşin Türkiye'deki nedenlerini (benekli Akdeniz ateşi, KKKA, anaplazmoz, Lyme, tularemi) ayırmak
 @KAVRAMLAR
 Zorunlu hücre içi bakteri | Yalnızca konak hücresinin içinde çoğalabilen bakteri; yapay besiyerinde üretilemez.
 Rickettsiales | Küçük Gram-negatif, çoğu artropod vektörle bulaşan zorunlu hücre içi bakteriler (Rickettsia, Orientia, Anaplasma, Ehrlichia).
@@ -9,6 +9,10 @@ Eskar (tache noire) | Artropod ısırığı yerinde oluşan, ortası siyah kurut
 Transovaryan geçiş | Etkenin artropodun dişisinden yumurtaya, yani yavrulara geçmesi; artropod hem vektör hem rezervuar olur.
 Warthin-Starry boyası | Gümüşleme boyası; Bartonella gibi zor boyanan bakterileri dokuda gösterir.
 Biyoterörizm kategorisi | A kategori: en tehlikeli, kolay yayılan ajanlar (Francisella, Bacillus anthracis). B kategori: orta öncelik (Rickettsia prowazekii gibi).
+Fagolizozom | Hücrenin yuttuğu bakteriyi içine aldığı kesecik (fagozom) ile sindirim enzimli lizozomun kaynaşmasıyla oluşan, asidik ve öldürücü bölme.
+Morula | Ehrlichia ve Anaplasma'nın akyuvarın içindeki vakuolde oluşturduğu, dut biçimli bakteri kümesi.
+Faz I ve faz II (Coxiella) | Faz I: doğadaki virülan biçim; faz II: laboratuvarda hücre kültüründe pasajla elde edilen zayıf biçim. Akut Q ateşinde faz II, kronik Q ateşinde faz I antikorları yüksektir.
+Kültür negatif endokardit | Kan kültüründe üreme olmayan endokardit; Coxiella ve Bartonella gibi zor üreyen hücre içi bakteriler başlıca nedenlerindendir.
 @/KAVRAMLAR
 
 ## 7.1 Rickettsia ve Orientia: tifüsler ve benekli ateşler
@@ -50,23 +54,71 @@ Salgınlar savaş, kıtlık, göç ve sıkışık, yıkanamayan yaşam koşullar
 - ***R. akari*:** ev faresi akarıyla bulaşır ve çiçeğe benzeyen vezikülleri olan hafif bir hastalık (riketsiyal çiçek) yapar.
 - **Çalılık tifüsü (*Orientia tsutsugamushi*):** Asya ve Pasifik'te trombikulid akar larvasının (chigger) ısırığıyla bulaşır; eskar, lenfadenopati ve ateşle seyreder.
 
+**Türkiye'de benekli Akdeniz ateşi.** Hastalık özellikle köpek kenesinin aktif olduğu yaz aylarında görülür; Trakya'da 2003-2009 arasında 128 olgu laboratuvarla doğrulanmıştır ve hastalık Türkiye'de sık gözden kaçar. Tipik tablo yüksek ateş, baş ağrısı, avuç içi ve ayak tabanını da tutan makülopapüler döküntü ve ısırık yerinde eskardır; ancak eskar her olguda bulunmaz ve ağır olgu sepsise ya da viral kanamalı ateşe (örneğin KKKA, Bölüm 9.1) benzeyebilir. Ateş, trombositopeni ve kene öyküsü birlikteyse doksisiklin laboratuvar sonucu beklenmeden başlanır. Tanıda eskar ya da döküntüden alınan deri biyopsisinde PCR, serolojide çift serum IFA (ikinci örnekte dört kat artış) kullanılır.
+
 **Weil-Felix testi ve tanı.** Riketsiyalar yapay besiyerinde üretilemediği için eskiden antijen olarak *Proteus vulgaris*'in OX-19, OX-2, OX-K antijenleri kullanıldı: ==*Proteus* OX antijenleri, riketsiya antijenlerine karşı oluşan antikorlarla çapraz reaksiyon== verir. Tifüs grubu OX-19, benekli ateşler OX-19 ve OX-2 ile, ==yalnız OX-K ile kuvvetli aglütinasyon veren etken *Orientia tsutsugamushi*=='dir. Test duyarlılığı ve özgüllüğü düşüktür; bugün IFA ve PCR esastır. Tedavi bütün riketsiyozlarda doksisiklindir; hücre içine giremeyen antibiyotikler etkisizdir.
 
 ## 7.2 Coxiella burnetii (Q ateşi)
-Coxiella, Rickettsia'nın "kurallara uymayan" akrabasıdır ve iki özelliğiyle ayrılır. Birincisi: ==**fagolizozomdan kaçmaz; tam tersine asidik fagolizozom (vakuol) içinde çoğalır**==; asidi sever. İkincisi: ==çoğunlukla **vektörsüz bulaşır**==. Çok küçük (1 × 0,3 µm), filtrelerden geçebilen ve dayanıklı bir formu vardır; ==**toz, aerosol ve damlacıkla** solunur== (enfekte koyun, keçi ve sığırın doğum ürünleri, çiğ süt).
+### Etken: riketsiya gibi görünen ama farklı çalışan bakteri
+Q ateşinin adındaki "Q", 1930'larda Avustralya'da mezbaha işçilerinde görülen, nedeni bilinmeyen ateşli hastalık için kullanılan "query" (soru) sözcüğünden gelir. Etken *Coxiella burnetii* uzun süre riketsiyalarla birlikte sınıflandı; bugün *Legionella*'ya daha yakın sayılır ve onunla ortak bir özelliği vardır: ikisi de konak hücrenin içindeki bir vakuolde yaşar. Coxiella'yı bu bölümdeki öteki bakterilerden ayıran dört özellik şunlardır:
+1. ==Çok küçüktür (yaklaşık 1 × 0,3 µm) ve filtrelerden geçebilir.==
+2. İki biçimi vardır: dış ortamda aylarca canlı kalan, spor benzeri dayanıklı **küçük hücre biçimi** (solunarak bulaşan biçimdir) ve konak hücrenin içinde bölünen **büyük hücre biçimi**.
+3. İki antijenik evresi vardır: doğada bulunan, virülan **faz I** ve laboratuvarda hücre kültüründe art arda pasajla elde edilen, zayıf **faz II**. Bu ayrım tanıda kullanılır.
+4. ==Fagolizozomdan kaçmaz; tersine asidik fagolizozom (vakuol) içinde çoğalır.== Rickettsia'nın zehirli bölmeden sitoplazmaya kaçmasının tersine, Coxiella için asit ortam bir tehdit değil, metabolizmasını uyandıran bir sinyaldir.
 
-**Klinik.** Akut Q ateşi grip benzeri ateş, ==atipik pnömoni== ve ==hepatit== yapar; kronik Q ateşi, kapak hastalığı olanlarda aylar-yıllar sonra kültür negatif **endokardite** yol açar. Gebelikte düşük ve ölü doğum görülebilir. **Tanı:** seroloji (akutta faz II, kronikte faz I antikorları), PCR. **Tedavi:** doksisiklin; kronik formda doksisiklin ve hidroksiklorokin uzun süre.
+### Epidemiyoloji ve bulaş
+Rezervuar koyun, keçi ve sığırdır; hayvanlar çoğunlukla belirtisiz taşır. En yoğun bulaşıcılık doğum sırasındadır: plasenta, amniyon sıvısı ve doğum artıkları çok sayıda bakteri içerir; kuruyup toza karışır ve rüzgârla uzaklara taşınır. İnsan ==toz, aerosol ve damlacıkla solunum yoluyla== enfekte olur; çiğ süt ve süt ürünleri ile enfekte hayvanın derisi ve yünüyle temas ikinci yoldur. Kenelerde de etken bulunur ve hayvanlar arasındaki döngüde kene rol oynar, ama insana asıl yol solunumdur: ==bulaş çoğunlukla vektörsüzdür==. İnsandan insana bulaş çok nadirdir.
 
-Bu dayanıklılık bir korunma noktası doğurur: ==Coxiella endemik bölgelerden toplanan sütler **pastörizasyonla** güvenli hâle getirilir==; etkeni ısıyla inaktive eden standart yöntem budur.
+Risk altındakiler çiftçi, çoban, veteriner, mezbaha ve süt işçisi ile laboratuvar çalışanıdır; salgınlar hayvan doğumlarının yoğun olduğu çiftliklerin rüzgâr yönündeki yerleşimlerinde de görülür (Hollanda'da 2007-2010 arasında keçi çiftlikleri çevresinde dört binden fazla olguluk bir salgın yaşanmıştır). Türkiye'de Q ateşi hayvanlarda ve insanlarda uzun süredir endemiktir. Samsun'da 2002'deki salgından sonra sağlıklı kişilerde antikor pozitifliği %13,5 (bunun %8,1'i geçirilmiş enfeksiyon), Erzincan'da %8,7 bulunmuştur; risk faktörleri sığır besleme, doğum artıklarıyla temas, avcılık ve hayvan kesimidir. Enfeksiyonların çoğu belirtisiz geçtiği için olgular büyük ölçüde tanınmaz.
+
+### Patogenez ve klinik
+1. Solunan küçük hücre biçimi akciğerde alveol makrofajlarına girer.
+2. Makrofaj bakteriyi yutar ve fagozom lizozomla kaynaşır; ortam asitleşir. Bakteri bu asit ortamda çoğalır ve hücrede büyük vakuoller oluşturur.
+3. Hücre ölünce bakteri yeni hücrelere geçer; bağışıklık yanıtı granülom yapar (karaciğerde ortasında yağ vakuolü, çevresinde fibrin halkası bulunan "halka granülom" tipiktir).
+4. Bağışıklık yeterliyse enfeksiyon kendiliğinden sınırlanır; kalp kapağı ya da damar duvarı önceden hasarlıysa bakteri orada kalıcı olur (kronik enfeksiyon).
+
+**Akut Q ateşi.** Enfekte kişilerin yaklaşık yüzde altmışı belirtisizdir. Belirti verenlerde grip benzeri ateş, şiddetli baş ağrısı ve kas ağrısı; ==atipik pnömoni== ve ==hepatit== görülür (bölgeye göre pnömoni ya da hepatit baskındır). Gebelikte düşük, ölü doğum ve erken doğum yapabilir.
+
+**Kronik (kalıcı) Q ateşi.** Akut olguların küçük bir bölümünde, özellikle kalp kapak hastalığı, damar protezi ya da anevrizması olanlarda aylar-yıllar sonra gelişir ve en sık kan kültüründe üreme olmayan (kültür negatif) endokarditle ortaya çıkar; tedavisiz öldürücüdür. Akut enfeksiyondan sonra aylarca süren yorgunluk (Q ateşi sonrası yorgunluk sendromu) da görülebilir.
+
+### Tanı, tedavi ve korunma
+**Tanı.** Kültür laboratuvar çalışanı için tehlikeli olduğundan rutinde yapılmaz. Esas test serolojidir: akut enfeksiyonda faz II antikorları (IgG ve IgM), kronik enfeksiyonda faz I IgG yüksek bulunur. PCR, antibiyotik başlanmadan önce ve erken dönemde yararlıdır. **Ayırıcı tanı:** atipik pnömonide *Legionella* ve *Mycoplasma*, hepatitte viral hepatitler, hayvan temaslı ateşte bruselloz (Bölüm 6); Q ateşinde pnömoni ve hepatit, brusellozda eklem, sakroiliit ve orşit öne çıkar.
+
+**Tedavi.** Akut enfeksiyonda doksisiklin (yaklaşık iki hafta); gebelikte doksisiklin kullanılmaz, trimetoprim-sulfametoksazol verilir. Kronik enfeksiyonda ve endokarditte doksisiklin ile hidroksiklorokin birlikte, en az 18 ay (uygulamada çoğu hastada iki yıl dolayında) verilir; ağır kapak hasarında cerrahi eklenir. Hidroksiklorokinin işi, vakuolün asitliğini azaltmaktır: asit ortamda etkisi zayıflayan doksisiklin, vakuol alkali olunca yeniden bakteriyi öldürür (bu rejimin kanıtı gözlemsel çalışmalara dayanır).
+
+**Korunma.** ==Endemik bölgelerden toplanan süt pastörizasyonla güvenli hale getirilir==; Coxiella sütteki en ısıya dirençli sporsuz bakteri olduğu için pastörizasyon koşulları onu yok edecek biçimde belirlenir. Ayrıca hayvanların aşılanması, plasenta ve doğum artıklarının güvenle imhası, çiğ süt ve süt ürünlerinden kaçınma ve toz oluşturan işlerde maske kullanma önerilir.
 
 ## 7.3 Anaplasma ve Ehrlichia
-Bu iki cins ==**akyuvarların içinde (vakuolde, "morula" denen kümeler halinde) çoğalır**== ve kenelerle bulaşır:
-- ==*Anaplasma phagocytophilum* → insan **granülositik** anaplazmozu== (nötrofilleri enfekte eder). Vektörü ==kenedir (*Ixodes*), sivrisinek (*Culex*) değildir.==
-- ==*Ehrlichia chaffeensis* → insan **monositik** erlişiyozu== (monositleri enfekte eder; vektör *Amblyomma* kenesi).
+### Etkenler, hedef hücre ve vektör
+Anaplasma ve Ehrlichia, Rickettsiales düzeninin Anaplasmataceae ailesinden, ==akyuvarların içinde çoğalan== zorunlu hücre içi bakterilerdir ve kenelerle bulaşır. Çoğaldıkları yer, boyalı kan yaymasında bakteri kümesinin dut (Latince *morus*) biçimli görünmesi nedeniyle **morula** denen vakuoldür. Hangi akyuvarı seçtikleri hastalığın adını belirler:
 
-Klinik tablo ateş, baş ağrısı, kas ağrısı, lökopeni, trombositopeni ve karaciğer enzimlerinde yükselmedir; döküntü seyrektir. Tanıda ateşli dönemde periferik yaymada nötrofil ya da monosit içinde morula görülebilir; PCR ve IFA doğrulayıcıdır. Tedavi doksisiklindir ve bekletilmez.
+|= Anaplasma ve Ehrlichia: hedef hücre, vektör ve hastalık
+|% 22 18 24 36
+| Etken | Hedef hücre | Vektör | Hastalık ve not
+| *Anaplasma phagocytophilum* (eski adı *Ehrlichia phagocytophila*) | ==Nötrofil (granülosit)== | ==*Ixodes* kenesi==; *Culex* sivrisineği değil | ==İnsan granülositik anaplazmozu (HGA)==; Lyme ve babesiyozla aynı kene taşıdığı için birlikte görülebilir
+| *Ehrlichia chaffeensis* | ==Monosit== ve makrofaj | *Amblyomma americanum* | ==İnsan monositik erlişiyozu (HME)==; ABD'nin güneydoğusu ve ortası
+| *Anaplasma marginale* | Sığır eritrositi | Kene; tabanid sineği (mekanik) | Sığır hastalığı; insanda hastalık yapmaz
+| *Ehrlichia canis* | Köpek monositi | *Rhipicephalus sanguineus* | Köpek erlişiyozu; insanda çok nadirdir
 
-İki ince nokta daha. Birincisi: ==bazı Rickettsia ve Ehrlichia türleri kenede **transovaryan geçiş** gösterir== (dişiden yumurtaya); kene etkeni hiç konak olmadan yavrularına aktarabildiği için hem vektör hem rezervuar gibi davranır. Bu cümle çıkmış soruların anahtarındaki dildir: anahtar *R. rickettsii* ile birlikte *Ehrlichia chaffeensis*'in (bir başka yılda *Anaplasma phagocytophilum*'un) da transovaryan geçiş gösterdiğini doğru sayar. Standart kaynaklarda ise transovaryan geçiş *Rickettsia* için tipiktir; *E. chaffeensis* için gösterilememiş, *A. phagocytophilum* için yalnızca istisnai bildirimler yapılmıştır (Notlar). İkincisi: ==bu etkenler fagositleri (akyuvarları) enfekte eden intraselüler bakterilerdir.==
+### Patogenez: akyuvarın içinde vakuolde saklanmak
+1. Enfekte kene kan emmeye başladıktan yaklaşık bir gün sonra bakteriyi tükürükle konağa verir (bakteri kenenin tükürük bezine geçmek için zaman ister; ısırık erken fark edilip kene çıkarılırsa bulaş azalır).
+2. Bakteri dolaşımdaki nötrofilin (*Anaplasma*) ya da monositin (*Ehrlichia*) yüzeyine yapışır ve hücre tarafından fagozom içine alınır.
+3. Bakteri fagozomun lizozomla kaynaşmasını engeller. Kaynaşma olmadığı için bakteri ne sindirilir ne de asit bir ortamla karşılaşır; fagozom içinde bölünerek morulayı oluşturur. Bu strateji Coxiella'nınkinden (asidik fagolizozomda çoğalmak) ve Rickettsia'nınkinden (fagozomdan sitoplazmaya kaçmak) farklıdır.
+4. Enfekte akyuvar işlevini yitirir: nötrofilde apoptoz gecikir, fagositoz ve oksidatif patlama bozulur; bağışıklık yanıtı kontrolsüz sitokin salınımıyla aşırı artar. Sonuç ateş, kan hücre sayılarında düşme (lökopeni, trombositopeni), karaciğer enzimlerinde yükselme ve ikincil enfeksiyonlara yatkınlıktır.
+
+### Klinik, tanı ve tedavi
+Kuluçka 5-14 gündür. Ani ateş, titreme, şiddetli baş ağrısı ve kas ağrısıyla başlar; laboratuvar üçlüsü ==lökopeni, trombositopeni ve AST-ALT yüksekliğidir==. Döküntü HGA'da seyrektir (olguların yüzde onundan azında), HME'de özellikle çocuklarda daha sıktır; bu yüzden döküntü yokluğu tanıyı dışlamaz. Çoğu olgu kendini sınırlar; yaşlı, immünsüpresif ve tedavisi geciken hastada solunum ve böbrek yetmezliği, fırsatçı enfeksiyonlar ve (özellikle HME'de) menenjit-ensefalit gelişebilir. Ölüm oranı HGA'da %1'in altında, HME'de yaklaşık %3'tür.
+
+**Ayırıcı tanı.** Kene ısırığı, ateş, lökopeni ve trombositopeni birlikteliği KKKA'ya (Bölüm 9.1), döküntü varsa benekli ateşlere (7.1), kene ve ateşle Lyme hastalığına (8.1) ve babesiyoza (Bölüm 10) benzer; *Ixodes*'in yaygın olduğu bölgelerde Lyme ya da babesiyozla birlikte bulunabilir.
+
+**Tanı.** Ateşli dönemde Giemsa ya da Wright boyalı periferik yaymada nötrofil (HGA) ya da monosit (HME) içinde morula aranır; duyarlılığı düşüktür ve olguların ancak bir bölümünde görülür. Erken dönemde PCR en duyarlı testtir; IFA ile çift serum örneğinde dört kat titre artışı tanıyı geriye dönük doğrular. Kültür rutin değildir.
+
+**Tedavi.** ==Doksisiklin== ilk seçenektir (Lyme'dan farklı olarak çocuklarda da); tanı laboratuvar sonucu beklenmeden, klinik şüpheyle başlanır ve ateş düştükten sonra en az üç gün sürdürülür (toplam 7-14 gün). Beta-laktamlar, aminoglikozitler ve makrolidler etkisiz ya da güvenilmezdir; kloramfenikol ve rifampisin *Ehrlichia*'da güvenilir değildir (rifampisin HGA'da gebede seçenek olabilir). Korunma kene önlemleridir; aşı yoktur.
+
+**Türkiye'de.** Etkenler kene ve hayvanlarda gösterilmiştir: insanlardan çıkarılan *I. ricinus* kenelerinde *A. phagocytophilum*, Trakya'da köpek ve köpek kenelerinde *E. canis*, sığırlarda *A. marginale* ve *A. phagocytophilum*'a benzeyen suşlar saptanmıştır. İnsan olgusu bildirimi çok azdır; ateş, lökopeni ve trombositopeni ile gelen kene ısırıklı hastada KKKA yanında bu hastalıklar da düşünülmelidir.
+
+### Transovaryan geçiş: vektör ile rezervuar arasındaki ince çizgi
+==Bazı Rickettsia ve Ehrlichia türleri kenede **transovaryan geçiş** gösterir== (dişiden yumurtaya); kene etkeni hiç konak olmadan yavrularına aktarabildiği için hem vektör hem rezervuar gibi davranır. Bu cümle çıkmış soruların anahtarındaki dildir: anahtar *R. rickettsii* ile birlikte *Ehrlichia chaffeensis*'in (bir başka yılda *Anaplasma phagocytophilum*'un) da transovaryan geçiş gösterdiğini doğru sayar. Standart kaynaklarda ise transovaryan geçiş *Rickettsia* için tipiktir; *E. chaffeensis* için gösterilememiş, *A. phagocytophilum* için yalnızca istisnai bildirimler yapılmıştır (Notlar). Bu etkenlerin ortak yanı da sorulmuştur: ==bunlar fagositleri (akyuvarları) enfekte eden intraselüler bakterilerdir.==
 
 ## 7.4 Bartonella
 Bartonella, ==damar yapılarına düşkün== Gram-negatif bir bakteridir; eritrositleri ve ==endoteli== enfekte eder ve ==anjiyogenezi (yeni damar yapımını) uyarır==. Bu yüzden bastığı yerde damar proliferasyonuyla giden tablolar yapar. Üç tür sınavda ve klinikte öne çıkar:
@@ -85,6 +137,8 @@ Bartonella, ==damar yapılarına düşkün== Gram-negatif bir bakteridir; eritro
 - **Oroya ateşi (*B. bacilliformis*):** ==eş zamanlı olarak eritrosit, endotel ve retikülositleri enfekte eder==; akut hemolitik anemi yapar; iyileşenlerde deride kırmızı-mor nodüllerle verruga peruana gelişir.
 
 Tanıda boya kritiktir: ==*Bartonella henselae* dokuda **Warthin-Starry gümüşleme boyası** (ve Gomori gümüşleme) ile gösterilir.== Kültür zordur; seroloji ve PCR kullanılır. Basiller anjiyomatozda eritromisin ya da doksisiklin, siper ateşi endokarditinde doksisiklin ve gentamisin verilir.
+
+**Kedi tırmığı hastalığının mekanizması ve tedavisi.** Kedi piresi (*Ctenocephalides felis*) kediler arasında *B. henselae*'yi dışkısıyla yayar; kediler çoğunlukla belirtisizdir ve aylarca kanlarında bakteri taşır. Pire dışkısıyla kirlenen tırnak ya da diş, tırmık veya ısırıkla bakteriyi insan derisine bırakır; kediden insana asıl yol pire ısırığı değil tırmıktır. Bölgesel lenf düğümü büyür ve ağrılı olur; hastalık çoğunlukla kendiliğinden sınırlanır, ağır ya da yaygın olguda ve immünsüpresifte azitromisin verilir.
 
 @DIKKAT Oroya ateşi ve Lutzomyia türü | Oroya ateşi vektörü And Dağları'na özgü bir tatarcıktır; Türkiye'de ancak ithal olgular görülür, çünkü ==vektör *Lutzomyia*'nın ülkemiz iklimine adaptasyonu yoktur== ve döngü tamamlanamaz. PAÜ sınavları bu eşlemeyi tutarlı biçimde ==*Lutzomyia longipalpis* – *B. bacilliformis*== diye kurar. Standart mikrobiyolojide *B. bacilliformis*'in asıl vektörü ==*Lutzomyia verrucarum*=='dur; *L. longipalpis* ise Amerika'da visseral layşmanyaz vektörüdür. Bu tutarsızlık Notlar'da kayıtlıdır. (Soru-etken çiftlerinde *Phlebotomus papatasi–L. donovani* de doğru kabul edilir.)
 
@@ -113,11 +167,166 @@ Rezervuar yaban tavşanı, kemirgen ve diğer küçük memelilerdir. İnsana şu
 
 **Tanı:** seroloji (tüp aglütinasyonu ya da ELISA; ikinci örnekte dört kat artış), PCR; kültür yalnızca biyogüvenlik koşullarında yapılır. **Tedavi:** streptomisin ya da gentamisin (aminoglikozit); hafif olgularda (özellikle orofaringeal) doksisiklin ya da siprofloksasin. Beta-laktamlar etkisizdir. **Korunma:** suyun klorlanması ve kaynatılması, hayvan işlerinde eldiven, etin iyi pişirilmesi ve kene önlemi.
 
+### Türkiye'de tularemi ve ayırıcı tanı
+Tularemi Türkiye'de 1936-1953 arasında dört salgınla görülmüş, uzun bir aradan sonra 1988'de Bursa çevresinde yeniden ortaya çıkmış ve kuzeybatı Anadolu'dan başlayarak ülkenin birçok bölgesine yayılmıştır; bugüne kadar binin üzerinde olgu serolojiyle doğrulanmıştır. ==Olguların hemen hepsi orofaringeal formdadır==: sorumlu olan, klorlanmamış ya da klorlaması bozulmuş içme ve kullanma suyunun (kaynak suyu, kuyu, arızalı klor cihazlı musluk suyu) kemirgen ölüleri ya da dışkısıyla kirlenmesidir. Örneğin 2013 yazında bir musluk suyu sisteminde klor cihazının arızalanması ve yüzey suyunun karışması 55 kişilik bir salgına yol açmıştır. Türkiye ve Avrupa'daki etken *F. tularensis* alt türü *holarctica*'dır (B tipi, daha hafif seyirli); Kuzey Amerika'da dolaşan *tularensis* alt türü (A tipi) daha virülandır.
+
+Hastalar boğaz ağrısı, ateş ve boyunda büyümüş, çoğu kez tek taraflı bir lenf düğümüyle başvurur ve tonsillit ya da farenjit sanılarak beta-laktam antibiyotik alırlar; yanıtsızlık tanıyı düşündürür (bir salgında tanı ortalama altı hafta gecikmiştir). Gecikme iyileşmeyi aylarca uzatır; lenf düğümü irinleşebilir ve cerrahi drenaj gerekebilir. Ülseroglandüler formda şarbon, veba, kedi tırmığı hastalığı ve tüberküloz lenfadeniti (skrofüla) ile; orofaringeal formda streptokok farenjiti, enfeksiyöz mononükleoz ve tüberküloz lenfadeniti ile karışır.
+
+## 7.6 Bölüm 7'nin ayırt etme tabloları
+Bu bölümdeki bakteriler üç soruyla ayrılır: hücrenin neresinde saklanıyor, insana hangi yoldan geliyor, kene sonrası ateşte hangi bulgular eşlik ediyor. Aşağıdaki üç tablo bu soruları yan yana cevaplar.
+
+|= Hücre içinde saklandıkları yer ve sonuçları
+|% 16 17 30 37
+| Bakteri | Hedef hücre | Hücre içindeki yer | Sonuç: ipucu, tanı ve ilaç
+| *Rickettsia*, *Orientia* | Endotel | ==Fagozomdan sitoplazmaya kaçar== ve orada çoğalır | Vaskülit, döküntü, eskar; IFA ve PCR (Weil-Felix eski); doksisiklin
+| *Coxiella* | Alveol makrofajı | ==Asidik fagolizozomda çoğalır== | Solunumla bulaşır, vektörsüzdür; atipik pnömoni, hepatit; faz I ve faz II serolojisi; doksisiklin (kronikte hidroksiklorokinle)
+| *Anaplasma*, *Ehrlichia* | Nötrofil, monosit | Fagozomda, lizozomla kaynaşmayı engelleyerek (morula) | Lökopeni, trombositopeni, AST-ALT yüksekliği; yayma ve PCR; doksisiklin
+| *Francisella* | Makrofaj | Fagolizozomdan kaçar; makrofajı apoptoza götürür | Ülser ve lenfadenopati, Türkiye'de orofaringeal form; Gram boyası, sistein; aminoglikozit
+| *Bartonella* | Eritrosit, endotel | Hücre içinde ve dışında; yeni damar yapımını uyarır | Damar proliferasyonu (basiller anjiyomatoz, peliozis hepatis); Warthin–Starry; eritromisin ya da doksisiklin
+
+|= Vektör, rezervuar ve bulaş yolu
+|% 25 20 30 25
+| Etken ve hastalık | Vektör | Bulaş biçimi | Rezervuar
+| *R. prowazekii* (epidemik tifüs) | Vücut biti | Bit dışkısı ve kaşıma (ısırıkla değil) | İnsan
+| *R. typhi* (endemik tifüs) | Sıçan piresi | Pire dışkısı ve kaşıma | Sıçan
+| *R. conorii* (Akdeniz benekli ateşi) | *Rhipicephalus sanguineus* | Kene ısırığı | Köpek ve kene
+| *Orientia* (çalılık tifüsü) | Trombikulid akar larvası | Larva ısırığı | Akar (transovaryan), kemirgen
+| *C. burnetii* (Q ateşi) | Yok (kene hayvan döngüsünde) | Toz, aerosol, çiğ süt | Koyun, keçi, sığır
+| *A. phagocytophilum*, *E. chaffeensis* | *Ixodes*, *Amblyomma* | Kene ısırığı | Kemirgen, geyik
+| *B. henselae* | Kedi piresi (kediler arasında) | Kedi tırmığı ya da ısırığı | Kedi
+| *B. quintana* | Vücut biti | Bit dışkısı ve kaşıma | İnsan
+| *B. bacilliformis* | *Lutzomyia* | Tatarcık ısırığı | İnsan
+| *F. tularensis* | Kene, kan emen sinekler (mekanik) | Hayvan teması, kontamine su (Türkiye'de en sık), aerosol, kene | Yaban tavşanı, kemirgen
+
+|= Kene ısırığı sonrası ateş: Türkiye'de nasıl ayrılır?
+|% 17 22 22 21 18
+| Hastalık | Kene | Deri bulgusu | Kan sayımı | Tedavi
+| Akdeniz benekli ateşi | *Rhipicephalus sanguineus* (köpek kenesi) | Isırık yerinde tache noire; avuç içi ve ayak tabanını da tutan döküntü | Trombositopeni olabilir | Doksisiklin
+| KKKA | *Hyalomma* | Peteşi, ekimoz, kanama | Lökopeni, belirgin trombositopeni | Destek tedavisi; ribavirin tartışmalı (Bölüm 9.1)
+| Anaplazmoz, erlişiyoz | *Ixodes*, *Amblyomma* | Döküntü seyrek | Lökopeni, trombositopeni, AST-ALT yüksek; yaymada morula | Doksisiklin
+| Lyme hastalığı | *Ixodes* | Eritema migrans | Genellikle normal | Doksisiklin (Bölüm 8.1)
+| Tularemi | *Dermacentor*, *Ixodes*, *Amblyomma* (Türkiye'de çoğu olgu sudan) | Ülser ya da boyunda lenfadenopati | Belirleyici değil | Aminoglikozit; hafif olguda doksisiklin ya da siprofloksasin
+
 @OZET
-- Rickettsia sitoplazmada çoğalır (fagozomdan kaçar), endotel/vaskülit; Coxiella asidik fagolizozomda çoğalır, vektörsüz (toz/süt), pastörizasyonla önlenir; Anaplasma/Ehrlichia akyuvarda (morula), Ixodes kenesi.
-- Epidemik tifüs = R. prowazekii, vücut biti, dışkı + kaşıma (ısırıkla değil), iç çamaşırı dikişleri; savaş, kıtlık, kalabalık (su baskını değil); Brill–Zinsser = yıllar sonra hafif relaps; OX-19; B kategori biyoterör. Endemik tifüs = R. typhi, sıçan piresi dışkısı. R. conorii = Benekli Akdeniz ateşi, kene, eskar/tache noire, G6PD'de ağır. Orientia = trombikulid akar, yalnız OX-K.
-- Weil-Felix: Proteus OX antijenleri riketsiya antikorlarıyla çapraz reaksiyon verir. Tedavi doksisiklin.
-- Bartonella: endotel + anjiyogenez; B. henselae = kedi tırmığı, basiller anjiyomatoz, peliozis hepatis (Warthin-Starry); B. quintana = siper ateşi, vücut biti dışkısı; B. bacilliformis = Oroya ateşi, Lutzomyia, TR'de vektör yok.
-- Francisella tularensis: Gram-negatif, sistein, düşük enfektif doz, A kategori biyoterör, makrofajda apoptoz; TR'de orofaringeal tip (su); ülseroglandüler en sık dünyada; aminoglikozit; Brucella O9 ve Yersinia çapraz reaksiyon; Gram boyama ile tanı.
+- Hücre içi yer: Rickettsia ve Orientia fagozomdan sitoplazmaya kaçar (endotel, vaskülit); Coxiella asidik fagolizozomda çoğalır; Anaplasma ve Ehrlichia akyuvarda vakuolde (morula), fagozom-lizozom kaynaşmasını engeller; Francisella fagolizozomdan kaçar, makrofajı apoptoza götürür; Bartonella eritrosit ve endotelde, anjiyogenez. Hücreye girmeyen antibiyotikler etkisizdir; ortak ilaç doksisiklindir (tularemide aminoglikozit).
+- Epidemik tifüs = R. prowazekii, vücut biti, dışkı + kaşıma (ısırıkla değil), savaş-kıtlık-kalabalık (su baskını değil); Brill–Zinsser = yıllar sonra hafif relaps; B kategori biyoterör; OX-19. Endemik tifüs = R. typhi, sıçan piresi dışkısı. Akdeniz benekli ateşi = R. conorii, Rhipicephalus sanguineus, tache noire, avuç-taban döküntüsü, G6PD'de ağır; Türkiye'de Trakya'da 2003-2009 arasında 128 olgu; KKKA ile karışabilir. Orientia = trombikulid akar, yalnız OX-K.
+- Weil-Felix: Proteus OX antijenleri riketsiya antikorlarıyla çapraz reaksiyon verir; Coxiella, Bartonella, Ehrlichia ve Anaplasma'da tanı değeri yoktur. Tedavi doksisiklin.
+- Q ateşi: C. burnetii; 1 × 0,3 µm, filtreden geçer; asidik fagolizozom; koyun, keçi, sığır doğum ürünleri ve çiğ süt; toz-aerosol, vektörsüz; atipik pnömoni ve hepatit, gebelikte düşük; kronik = kültür negatif endokardit. Akutta faz II, kronikte faz I antikoru. Tedavi doksisiklin (kronikte hidroksiklorokinle en az 18 ay); korunma pastörizasyon.
+- Anaplasma/Ehrlichia: A. phagocytophilum (nötrofil, Ixodes, HGA), E. chaffeensis (monosit, Amblyomma, HME); morula; lökopeni + trombositopeni + AST-ALT yüksekliği; döküntü seyrek; doksisiklin beklemeden (çocukta da); transovaryan geçiş Rickettsia için tipiktir.
+- Bartonella: endotel + anjiyogenez; B. henselae = kedi tırmığı, basiller anjiyomatoz, peliozis hepatis (Warthin–Starry, Gomori); B. quintana = siper ateşi, vücut biti dışkısı; B. bacilliformis = Oroya ateşi, Lutzomyia, Türkiye'de vektör yok.
+- Francisella tularensis: Gram-negatif kokobasil, sistein, çok düşük enfektif doz, A kategori biyoterör, makrofajda apoptoz; Brucella O9 ve Yersinia ile çapraz reaksiyon; Gram boyamayla tanı; Türkiye'de orofaringeal form (su kaynaklı, holarctica); beta-laktam yanıtsız boğaz enfeksiyonu + servikal lenfadenopati; aminoglikozit.
 @/OZET
+@YENISORULAR
+@YENISORU
+T: Hücre içi yerleşim
+S: Aşağıdaki bakterilerden hangisi konak hücrede fagozom ile lizozom kaynaştıktan sonra oluşan asidik bölmede çoğalır?
+A) *Rickettsia conorii*
+B) *Coxiella burnetii*
+C) *Francisella tularensis*
+D) *Anaplasma phagocytophilum*
+E) *Orientia tsutsugamushi*
+D: B
+X: B doğrudur. *C. burnetii* asidik fagolizozomda çoğalır; asit ortam bakterinin metabolizmasını uyandırır, yani hücrenin öldürücü bölmesi onun için çoğalma odasıdır.
+X: A ve E yanlıştır: *Rickettsia* ve *Orientia* fagozomdan sitoplazmaya kaçar. C yanlıştır: *Francisella* da fagolizozomdan kaçıp sitoplazmada çoğalır. D yanlıştır: *Anaplasma* fagozom-lizozom kaynaşmasını engeller; bakteri asit bir ortamla hiç karşılaşmaz.
+T: Kronik Q ateşinde serolojik bulgu
+S: Kalp kapak protezi olan, koyun doğumlarına yardım eden 60 yaşındaki bir çiftçide aylardır süren ateş ve halsizlik vardır; kan kültürlerinde üreme olmamıştır, ekokardiyografide vejetasyon görülmüştür. Kronik Q ateşi düşünülürse serolojide hangi bulgu beklenir?
+A) Yalnızca faz II IgM yüksekliği
+B) Yüksek faz I IgG
+C) *Proteus* OX-K ile kuvvetli aglütinasyon
+D) *Proteus* OX-19 ile aglütinasyon
+E) Seroloji negatif kalır
+D: B
+X: B doğrudur. Akut Q ateşinde faz II antikorları yükselir; kalıcı enfeksiyonda ve endokarditte bakteri vücutta sürdüğü için doğal virülan biçime (faz I) karşı IgG yüksek bulunur.
+X: A yanlıştır: yalnızca faz II IgM akut enfeksiyonu gösterir. C ve D yanlıştır: Weil-Felix testi riketsiya ve *Orientia* içindir; *Coxiella Proteus* antijenleriyle çapraz reaksiyon vermez. E yanlıştır: seroloji bu hastalıkta tanının temelidir.
+T: Kültür negatif endokardit ve tedavi
+S: Aynı hastada (kapak protezi, koyun doğumu öyküsü, kültür negatif endokardit, yüksek faz I IgG) en uygun tedavi hangisidir?
+A) Seftriakson ile gentamisin, dört hafta
+B) Doksisiklin ile hidroksiklorokin, en az 18 ay
+C) Tek doz doksisiklin
+D) Streptomisin, iki hafta
+E) Amoksisilin-klavulanat, altı hafta
+D: B
+X: B doğrudur. *C. burnetii* hücre içi bakteridir; doksisiklin hücreye girer ama asit vakuolde etkisi zayıflar, hidroksiklorokin vakuolü alkalileştirerek onu yeniden bakterisidal yapar. Rejim uzun sürer çünkü bakteri kalp kapağında kalıcı olur ve kısa kürde nüks eder.
+X: A yanlıştır: bu rejim hücre içi bakteriyi yok edemez. C yanlıştır: tek doz yalnızca epidemik tifüs salgınında yeterlidir. D yanlıştır: streptomisin tularemi ve veba ilacıdır. E yanlıştır: beta-laktamlar hücre içine geçmez.
+T: Anaplazmoz tanısı ve tedavisi
+S: Ormanlık bölgede kene ısırdıktan on gün sonra ateş, titreme, şiddetli baş ağrısı ve kas ağrısı gelişen 45 yaşındaki hastada lökosit ve trombosit sayıları düşük, AST ve ALT yüksektir; döküntü yoktur. Periferik yaymada nötrofil içinde dut biçimli bakteri kümeleri görülmüştür. Aşağıdakilerden hangisi doğrudur?
+A) Etken *Ehrlichia chaffeensis*'tir ve hasta monositleri enfekte eder
+B) Döküntü olmadığı için tanı dışlanır
+C) Etken *Anaplasma phagocytophilum*'dur; doksisiklin laboratuvar sonucu beklenmeden başlanır
+D) Amoksisilin-klavulanat uygun tedavidir
+E) Vektör *Culex* sivrisineğidir
+D: C
+X: C doğrudur. Nötrofil içindeki morula granülositik anaplazmozu (*A. phagocytophilum*; vektör *Ixodes*) gösterir; hastalık ağırlaşabildiği için doksisiklin klinik şüpheyle hemen başlanır.
+X: A yanlıştır: *E. chaffeensis* monositleri enfekte eder. B yanlıştır: anaplazmozda döküntü seyrektir, yokluğu tanıyı dışlamaz. D yanlıştır: beta-laktamlar hücre içine geçmez. E yanlıştır: vektör kenedir (*Ixodes*), sivrisinek değil.
+T: Akdeniz benekli ateşi
+S: Haziran ayında Edirne'de bir köyde köpeğinin üzerindeki kenelerle uğraşan 38 yaşındaki bir kişide yüksek ateş, baş ağrısı, avuç içi ve ayak tabanını da tutan makülopapüler döküntü ve baldırında ortası siyah kurutlu bir lezyon gelişmiştir; trombosit sayısı düşüktür. Aşağıdakilerden hangisi doğrudur?
+A) KKKA'dır; kene *Hyalomma*'dır ve tedavi ribavirindir
+B) Benekli Akdeniz ateşidir; etken *R. conorii*, vektör *Rhipicephalus sanguineus*; doksisiklin ve eskar ya da döküntüden PCR
+C) Q ateşidir; vektör yoktur
+D) Endemik tifüstür; etken *R. typhi*, vektör sıçan piresidir
+E) Çalılık tifüsüdür; Weil-Felix'te yalnız OX-K pozitiftir
+D: B
+X: B doğrudur. Köpek kenesi teması, tache noire, avuç ve tabanı da tutan döküntü ve trombositopeni benekli Akdeniz ateşini (*R. conorii*) gösterir; hastalık Trakya'da yaz aylarında görülür, doksisiklinle tedavi edilir ve tanıda eskar ya da döküntü biyopsisinde PCR kullanılır.
+X: A yanlıştır: KKKA'da eskar ve avuç-taban döküntüsü olmaz, kanama bulguları ve *Hyalomma* öyküsü bulunur. C yanlıştır: Q ateşinde eskar ve döküntü beklenmez. D yanlıştır: endemik tifüs pire dışkısıyla bulaşır ve eskar yapmaz. E yanlıştır: çalılık tifüsü Asya'dadır ve trombikulid akar larvasıyla bulaşır.
+T: Weil-Felix testinin sınırı
+S: Aşağıdaki hastalıklardan hangisinin tanısında Weil-Felix testi hiçbir değer taşımaz?
+A) Epidemik tifüs
+B) Endemik tifüs
+C) Benekli Akdeniz ateşi
+D) Q ateşi
+E) Çalılık tifüsü
+D: D
+X: D doğrudur. Weil-Felix, *Proteus* OX antijenlerinin riketsiya antikorlarıyla çapraz reaksiyonuna dayanır; *Coxiella* bu antijenleri paylaşmadığı için Q ateşinde test anlamsızdır (tanı faz I ve faz II serolojisi ve PCR iledir).
+X: A yanlıştır: epidemik tifüste OX-19 pozitiftir. B yanlıştır: endemik tifüste de OX-19 pozitiftir. C yanlıştır: benekli ateşlerde OX-19 ve OX-2 pozitiftir. E yanlıştır: çalılık tifüsünde yalnız OX-K pozitiftir.
+T: HIV hastasında kanayan deri nodülleri
+S: CD4 sayısı çok düşük, HIV enfeksiyonlu bir kişide kırmızı-mor, kolay kanayan deri nodülleri gelişmiş; biyopside gümüşleme boyası (Warthin–Starry) ile endotel hücrelerinde bakteri kümeleri gösterilmiştir. En uygun yaklaşım hangisidir?
+A) Kaposi sarkomu; yalnızca antiretroviral tedavi
+B) Basiller anjiyomatoz (*Bartonella henselae* ya da *B. quintana*); eritromisin ya da doksisiklin
+C) Kutanöz şarbon; siprofloksasin
+D) Riketsiyal çiçek (*R. akari*); streptomisin
+E) Kedi tırmığı hastalığı; hiçbir tedavi gerekmez
+D: B
+X: B doğrudur. *Bartonella* endotel hücrelerini enfekte eder ve yeni damar yapımını (anjiyogenez) uyarır; bu nedenle immün yetmezlikte damarlı, kanayan nodüller oluşur. Dokuda gümüşleme boyası bakteriyi gösterir; tedavi eritromisin ya da doksisiklindir.
+X: A yanlıştır: Kaposi sarkomu klinik olarak benzer ama gümüşleme boyasıyla bakteri göstermez. C yanlıştır: şarbon ağrısız siyah eskar yapar ve etken büyük Gram-pozitif çomaktır. D yanlıştır: *R. akari* ev faresi akarıyla bulaşan hafif veziküler bir hastalık yapar. E yanlıştır: immünsüpresifte hastalık yaygındır ve tedavi gerekir.
+T: Tularemi: boğaz ağrısı ve servikal lenfadenopati
+S: Karadeniz kıyısında bir köyde kaynak suyunu içen 25 yaşındaki hasta on gündür devam eden boğaz ağrısı, ateş ve sol boyunda ağrılı, büyük bir lenf düğümüyle başvuruyor; kullandığı amoksisilin-klavulanat ve seftriakson yanıt vermemiştir. Aşağıdakilerden hangisi doğrudur?
+A) Etken Gram-pozitif kokdur; penisilin dozu artırılmalıdır
+B) Etken *Francisella tularensis*'tir; seroloji ile tanı konur ve aminoglikozit ya da (hafif olguda) doksisiklin veya siprofloksasin verilir
+C) Etken *Yersinia pestis*'tir; hasta izole edilir
+D) Etken *Streptococcus pyogenes*'tir; beta-laktam yeterlidir
+E) Etken *Brucella*'dır; hayvan kontrolü yapılmalıdır
+D: B
+X: B doğrudur. Su kaynaklı orofaringeal tularemi Türkiye'de en sık görülen formdur ve tonsillit sanılarak beta-laktam verilen, yanıt alınamayan olgularda akla gelmelidir; beta-laktamlar hücre içi *Francisella*'ya etkisizdir. Tanı seroloji (ikinci örnekte dört kat artış) ve PCR ile konur.
+X: A ve D yanlıştır: etken Gram-negatif kokobasildir ve beta-laktamlara yanıt vermez. C yanlıştır: veba kemirgen piresiyle bulaşır ve boğaz tutulumu yapmaz. E yanlıştır: bruselloz süt ve hayvan temasıyla geçer, *Brucella* ile *Francisella* arasında yalnızca serolojik çapraz reaksiyon vardır.
+T: Coxiella hakkında yanlış ifade
+S: *Coxiella burnetii* ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?
+A) Filtrelerden geçebilecek kadar küçüktür
+B) Asidik fagolizozom içinde çoğalır
+C) İnsana en sık kene ısırığıyla bulaşır
+D) Süt pastörizasyonla güvenli hale gelir
+E) Gebelikte düşüğe neden olabilir
+D: C
+X: C yanlıştır (yanlış olan ifade budur). Kene hayvanlar arasındaki döngüde rol oynar ama insana asıl yol solunumdur: enfekte koyun, keçi ve sığırın doğum ürünlerinden havaya karışan toz ve aerosol solunur.
+X: A doğrudur: bakteri yaklaşık 1 × 0,3 µm'dir. B doğrudur: asit ortam bakterinin çoğalması için gereklidir. D doğrudur: Coxiella sütteki en ısıya dirençli sporsuz bakteri olduğundan pastörizasyon koşulları ona göre belirlenir. E doğrudur: plasentada çoğalıp düşük, ölü doğum ve erken doğuma yol açabilir.
+T: Yanlış eşleştirmeyi bulma
+S: Aşağıdaki bakteri ve hücre içindeki yer eşleştirmelerinden hangisi yanlıştır?
+A) *Rickettsia*: fagozomdan sitoplazmaya kaçar
+B) *Coxiella*: asidik fagolizozomda çoğalır
+C) *Anaplasma*: nötrofilde, lizozomla kaynaşmayı engelleyerek fagozomda çoğalır
+D) *Francisella*: fagolizozomdan kaçıp sitoplazmada çoğalır
+E) *Bartonella*: yalnızca nötrofil içinde çoğalır
+D: E
+X: E yanlıştır (yanlış olan eşleştirme budur). *Bartonella* eritrositleri ve endotel hücrelerini enfekte eder ve yeni damar yapımını uyarır; nötrofil içinde değil, bu hücrelerde yaşar.
+X: A, B, C ve D doğrudur: bunlar bölümde anlatılan dört farklı hücre içi saklanma stratejisidir.
+T: Brill–Zinsser hastalığı
+S: Yıllar önce savaş sırasında epidemik tifüs geçirmiş 70 yaşındaki bir kişi, kortikosteroid tedavisi sırasında ateş, baş ağrısı ve hafif bir döküntüyle başvuruyor; evinde bit yoktur. Aşağıdakilerden hangisi doğrudur?
+A) Yeni bir *R. typhi* enfeksiyonudur; sıçan piresi aranmalıdır
+B) Brill–Zinsser hastalığıdır; bakterinin lenf düğümlerinde uykuda kalıp bağışıklık zayıflayınca yeniden çoğalmasıdır ve tedavi doksisiklindir
+C) Bu hasta bitlerle yeniden enfekte olmuş olmalıdır; başkalarına doğrudan bulaştırır
+D) Çalılık tifüsüdür; yalnız OX-K ile tanı konur
+E) Q ateşidir; pastörizasyon gerekir
+D: B
+X: B doğrudur. *R. prowazekii* iyileşen kişinin lenf düğümlerinde yıllarca kalabilir; steroid ve yaşlanma gibi bağışıklık zayıflığı bakteriyi yeniden harekete geçirir ve hafif seyirli bir tifüs yapar. Bit yoksa başkasına geçmez.
+X: A yanlıştır: *R. typhi* pire dışkısıyla geçer ve öykü epidemik tifüsü işaret eder. C yanlıştır: bakteri hastanın içinden gelmiştir ve bit olmadığı sürece bulaşmaz. D yanlıştır: *Orientia* Asya'da akarlarla geçer. E yanlıştır: Q ateşinin kaynağı hayvan doğum ürünleridir.
+@/YENISORU
 @SORULAR
