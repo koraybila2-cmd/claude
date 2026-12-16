@@ -1,43 +1,296 @@
 # 2 | Nedeni bilinmeyen ateş (NBA) | s2
 @KANCA Ateş var, üç haftadır sürüyor ve bir yığın tetkike rağmen hâlâ sebep yok. Bu bir "tanı" değil, bir **bilmece etiketidir**: NBA, aramayı durduran değil, yönlendiren bir başlıktır. || Modül 8 · Ateş-NBA sunumu (Tüzün)
-@HEDEF Klasik NBA'nın üç ölçütünü (eşik ısı, süre, tanısızlık) ve dört klinik sınıfını saymak ;; NBA'nın büyük neden gruplarını (enfeksiyon, malignite, inflamatuvar, diğer) ve meslek/temas öyküsünün ağırlığını açıklamak ;; Tanısal araştırmayı "önce ucuz ve non-invaziv, sonra invaziv" mantığıyla basamaklamak ;; Kemik iliği gibi invaziv tetkiklerin neden birinci basamakta olmadığını gerekçelendirmek
+@HEDEF Klasik NBA'nın üç ölçütünü (eşik ısı, süre, tanısızlık) ve beş klinik sınıfını saymak ;; Ateşe eşlik eden belirtilerden (titreme ve gece terlemesi, miyalji ve artralji, kilo kaybı) neden grubunu tahmin etmek ;; Tanısal araştırmayı dört aşamada, "önce ucuz ve girişimsiz, sonra invaziv" mantığıyla basamaklamak ve her testin ne gösterdiğini söylemek ;; NBA'nın büyük neden gruplarını (enfeksiyon, malignite, inflamatuvar, diğer), Türkiye'de öne çıkanları ve ilaç ateşini açıklamak ;; Ampirik antibiyotiğin neden başlanmadığını ve hangi durumlarda hemen başlanması gerektiğini gerekçelendirmek
 @KAVRAMLAR
 NBA (nedeni bilinmeyen ateş) | Belirli bir eşiği aşan, uzun süren ve standart ilk incelemeyle açıklanamayan ateş. "Henüz tanı konmadı" demektir, "tanı konamaz" değil.
-Klasik NBA | Bağışıklığı normal, hastane dışı bir kişideki NBA. Diğer üç sınıf: nozokomiyal (hastanede yatarken başlayan), nötropenik (nötrofili düşük hastada), HIV ile ilişkili.
+Klasik NBA | Bağışıklığı normal, hastane dışı bir kişideki NBA. Diğer dört sınıf: nozokomiyal (hastanede yatarken başlayan), nötropenik (nötrofili düşük hastada), HIV ile ilişkili ve transplant ilişkili.
 Zoonoz | Hayvandan insana geçen hastalık. NBA'da meslek/temas öyküsü (çobanlık, çiğ süt, kene) doğrudan etkene götürebilir.
 Basamaklı tanı | Önce ucuz, zararsız ve yüksek verimli testler; tanı çıkmazsa giderek daha invaziv ve pahalı testler. Amaç: hastayı gereksiz girişimden korumak.
+ESR | Eritrosit sedimantasyon hızı: kırmızı hücrelerin tüpte çökme hızı. İnflamasyonda fibrinojen ve immünglobülinler arttığı için yükselir (1.3).
+HLH | Hemofagositik lenfohistiyositoz: bağışıklık hücrelerinin denetimsiz aktive olup kan hücrelerini yuttuğu, ateş, sitopeni, büyük dalak ve çok yüksek ferritinle giden ağır tablo.
+PET-BT | Glukoza benzeyen radyoaktif bir madde (FDG) verilip vücutta tutulduğu yerlerin görüntülendiği tetkik; tümör, vaskülit ve enfeksiyon odakları glukozu çok tükettiği için parlak görünür.
+ARB | Asido-rezistan basil: tüberküloz basilinin (mikobakteri) özel boyada (Ehrlich-Ziehl-Neelsen) kırmızı boyanan hâli.
+PPD ve IGRA | Tüberküloz temasını gösteren iki test: PPD, deri altına tüberkülin verilip bağışıklığın deri reaksiyonuna bakılan tüberkülin deri testidir; IGRA, kanda T hücrelerinin tüberküloz antijenine verdiği interferon-gama yanıtını ölçen kan testidir.
+TORCH | Toksoplazma, rubella, sitomegalovirüs, herpes ve sifiliz gibi fetüse geçebilen enfeksiyonların serolojik paneli.
+GGK ve TİİAB | GGK: gaitada gizli kan. TİİAB: ince iğne aspirasyon biyopsisi (ince iğneyle kitleden hücre örneği alınması).
+Terapötik deneme | Tanı konamadığında bir hastalığı varsayıp tedaviye başlamak ve yanıta göre tanıyı doğrulamak (örneğin antitüberküloz tedavi).
 @/KAVRAMLAR
 
 ## 2.1 NBA nedir, nasıl sınıflanır?
-Ateşin çoğu nedeni birkaç günde kendini belli eder. Ama bazı ateşler **uzar ve gizlenir**; işte NBA bu inatçı ateşleri tanımlayan bir çerçevedir. Klasik tanım (Petersdorf ve Beeson) üç koşulu birlikte arar: ==birden çok ölçümde ateşin ≥ 38,3 °C olması==, ==ateşin ≥ 3 hafta sürmesi== ve ==uygun bir ilk incelemeye rağmen tanının konamamış olması==. Üçüncü koşul zamanla modernleşti: eskiden "bir hafta hastanede yatış" şartı aranırken, bugün üç gün hastane incelemesi ya da üç poliklinik ziyareti / bir haftalık akılcı ayaktan araştırma yeterli sayılır.
+Ateşin çoğu nedeni birkaç günde kendini belli eder. Ama bazı ateşler **uzar ve gizlenir**; işte NBA bu inatçı ateşleri tanımlayan bir çerçevedir. Klasik tanım (Petersdorf ve Beeson, 1961) üç koşulu birlikte arar: ==birden çok ölçümde (sunuma göre en az üç kez) ateşin ≥ 38,3 °C olması==, ==ateşin ≥ 3 hafta sürmesi== ve ==uygun bir ilk incelemeye rağmen tanının konamamış olması==. Her koşulun bir nedeni vardır: 38,3 °C eşiği hafif, geçici ve ölçüm hatasına açık yükselmeleri dışarıda bırakır; üç hafta, kendiliğinden geçen virüs enfeksiyonları gibi sık ve zararsız nedenleri eler; tanısızlık koşulu da "önce bilinen yaygın nedenleri aradık" demektir.
 
-NBA tek bir tablo değildir; hastanın zeminine göre dört sınıfa ayrılır, çünkü her zeminde olası etkenler farklıdır:
+Üçüncü koşul zamanla modernleşti: Petersdorf ve Beeson "bir hafta hastanede inceleme" şartı arıyordu; Durack ve Street (1991) bunu "üç gün hastane incelemesi ya da üç poliklinik ziyareti ya da bir haftalık akılcı ayaktan araştırma" biçiminde güncelledi. 2026-27 sunumu bu koşulu "1 hafta hastane değerlendirmesine veya 3 gün ayaktan tetkike rağmen" diye aktarır (bkz. Notlar).
 
-|= NBA'nın dört klinik sınıfı
+NBA tek bir tablo değildir; hastanın zeminine göre beş sınıfa ayrılır, çünkü bağışıklığın hangi kolu bozuksa o koldan korunan etkenler öne çıkar: nötropenide hücre savunması (nötrofil) yoktur, HIV'de ve nakil sonrası ilaçlarda T hücre bağışıklığı bozulmuştur, hastanede ise damar yolu ve cihazlar yeni kapılar açar.
+
+|= NBA'nın beş klinik sınıfı
+|% 19 34 47
 | Sınıf | Zemin | Tipik nedenler
-| **Klasik NBA** | Bağışıklığı normal, toplumdan gelen hasta | Enfeksiyon, malignite, inflamatuvar hastalıklar
-| **Nozokomiyal NBA** | Hastaneye yatışta ateşi yokken ≥ 48 saat sonra başlayan | Kateter/çizgi enfeksiyonu, C. difficile, ilaç ateşi, tromboflebit
-| **Nötropenik NBA** | Nötrofil sayısı düşük (kemoterapi vb.) | Fırsatçı mantar ve bakteriler; acil geniş spektrumlu tedavi gerekir
-| **HIV ile ilişkili NBA** | HIV pozitif hasta | Tüberküloz, atipik mikobakteri, CMV, lenfoma
+| **Klasik NBA** | Bağışıklığı normal, toplumdan gelen hasta | Enfeksiyon, malignite, inflamatuvar hastalıklar (2.3)
+| **Nozokomiyal (sağlık hizmeti ilişkili) NBA** | Hastaneye yatışta ateşi ve kuluçkadaki bir enfeksiyonu yokken, yatış sırasında ateş başlayan hasta | Kateter ve çizgi enfeksiyonu, *C. difficile* kolit, ilaç ateşi, tromboflebit ve derin ven trombozu, pulmoner emboli
+| **Nötropenik NBA** | Nötrofil sayısı belirgin düşük (örneğin 500/mm³'ün altında; kemoterapi vb.) | Fırsatçı mantar ve bakteriler; hızlı geniş spektrumlu tedavi gerekir (2.4)
+| **HIV ile ilişkili NBA** | HIV pozitif hasta | Tüberküloz, atipik mikobakteri, CMV, *Pneumocystis*, kriptokok, lenfoma
+| **Transplant ilişkili NBA** | Organ ya da kemik iliği nakli yapılmış, immünsüpresif ilaç alan hasta | CMV ve EBV, fırsatçı mantar ve *Pneumocystis*, greft reddi, ilaç ateşi
 
-Klasik NBA'nın nedenlerini dört büyük kutuda düşünün: ==**enfeksiyonlar**== (gizli apseler, tüberküloz, ==bruselloz==, infektif endokardit, osteomiyelit), ==**maligniteler**== (lenfoma, lösemi, böbrek hücreli karsinom), ==**non-enfeksiyöz inflamatuvar hastalıklar**== (SLE, dev hücreli arterit, erişkin Still hastalığı) ve **diğer** (ilaç ateşi, pulmoner emboli, yapay ateş). Yaşa ve coğrafyaya göre ağırlık değişir: ülkemizde enfeksiyonlar, özellikle bruselloz ve tüberküloz öne çıkar.
+### Eşlik eden belirtiler neden grubunu yönlendirir?
+Ateşin yanındaki yakınmalar, aramayı hangi yöne çevireceğinizi söyler:
 
-@BIL Öykü, en güçlü "tetkik"tir | NBA'da tanıyı çoğu zaman pahalı bir cihaz değil, **iyi alınmış bir öykü** koydurur. Meslek, hayvan teması, seyahat, çiğ süt/peynir tüketimi, ilaç listesi ve kene ısırığı — bunların her biri olası etken listesini bir çırpıda daraltır. ==Koyun-keçi çobanlığı, çiğ süt ve taze peynir öyküsü doğrudan Brusella'yı== düşündürür; bruselloz klasik, uzamış, undulan ateşiyle NBA'nın en sevilen enfeksiyöz nedenlerindendir.
+|= Ateşe eşlik eden belirtiler ve düşündürdükleri
+|% 22 40 38
+| Neden grubu | Eşlik eden belirtiler | Neden bu belirtiler?
+| Enfeksiyon | Titreme ve gece terlemesi; iştahsızlık olmadan kilo kaybı | Odaktan pirojen dalgalar hâlinde karıştığında titreme gelir; sitokinler metabolizmayı ve protein yıkımını hızlandırır, iştah genellikle korunur
+| Romatolojik ve inflamatuvar hastalık | Kas ağrısı (miyalji), eklem ağrısı (artralji), gezici göğüs ve karın ağrısı | Plevra, periton ve eklem zarının inflamasyonu yer değiştirerek ataklar yapar
+| Neoplazm | Halsizlik, erken dönemde kilo kaybı ya da belirgin iştah kaybı, gece terlemesi | Tümörün sitokin üretimi ve metabolik yükü iştahı bozar ve vücudu tüketir
+
+@BIL Öykü, en güçlü "tetkik"tir | NBA'da tanıyı çoğu zaman pahalı bir cihaz değil, **iyi alınmış ve tekrar alınmış bir öykü** koydurur. Meslek, hayvan teması, seyahat, çiğ süt/peynir tüketimi, ilaç listesi ve kene ısırığı gibi sorular (liste 1.7'de) olası etken listesini bir çırpıda daraltır. ==Koyun-keçi çobanlığı, çiğ süt ve taze peynir öyküsü doğrudan Brusella'yı== düşündürür; bruselloz klasik, uzamış, undulan ateşiyle NBA'nın en sevilen enfeksiyöz nedenlerindendir (Bölüm 6). NBA'da fizik muayene de bir kez değil, tekrar tekrar yapılır: yeni çıkan bir üfürüm, deri lezyonu ya da lenf bezi tanıyı bir günde değiştirebilir.
 
 ## 2.2 NBA'da tanısal yaklaşım: basamak basamak
 NBA'da acele bir kemik iliği ya da gelişigüzel bir "tam vücut taraması" değil, **mantıklı bir sıra** izlenir. Kural şudur: ==önce ucuz, zararsız ve bilgi verimi yüksek testler; tanı çıkmazsa giderek daha invaziv testler.== Bunun nedeni hem hastayı gereksiz riskten korumak hem de çoğu tanının ilk basamakta zaten ortaya çıkmasıdır.
 
-**Birinci basamak (zorunlu, non-invaziv):** ayrıntılı öykü ve tekrarlayan fizik muayene, ==tam kan sayımı ve periferik yayma==, ==serum biyokimyası ve karaciğer fonksiyon testleri==, akut faz göstergeleri (CRP, sedimantasyon), tam idrar tetkiki, kan ve idrar kültürleri, ==akciğer grafisi==, HIV testi ve temel otoantikorlar (RF, ANA). Bu basamak girişimsizdir; iğne gerektiren ya da genel anestezi isteyen hiçbir işlem içermez.
+|= NBA'da dört aşamalı tetkik
+|% 11 59 30
+| Aşama | Testler | Mantığı
+| 1. aşama | Öykü ve tekrarlayan fizik muayene; ==tam kan sayımı ve periferik yayma==, CRP, ESR, ferritin; ==serum biyokimyası ve karaciğer fonksiyon testleri== (AST, ALT, ALP, GGT), üre ve kreatinin, LDH, CK; tam idrar tetkiki ve idrar kültürü; en az 3 set kan kültürü; HIV, HBsAg, anti-HCV; ==akciğer grafisi== ve karın ultrasonografisi | Girişimsiz ve ucuz; her hastada anlamlı; çoğu tanı burada çıkar
+| 2. aşama | Tiroid fonksiyon testleri; ANA, anti-dsDNA; HIV ve hepatit belirteçleri, TORCH, VDRL; vitamin B12 ve folik asit; PPD, idrarda ARB; tümör belirteçleri ve GGK; sakroiliak eklem grafisi; batın-toraks BT, kranial BT, paranazal BT; ==kemik iliği aspirasyonu==; diş, KBB, romatoloji ve kadın doğum konsültasyonları | Odağa yönelik, daha pahalı ya da kısmen girişimli; ilk aşama ipucu verdikten sonra
+| 3. aşama | Tüm vücut sintigrafisi, kranial MR; gastroskopi; intravenöz piyelografi; TİİAB; karaciğer biyopsisi; lenf bezi biyopsisi; periton ve plevra biyopsisi; lomber ponksiyon ve BOS incelemesi | Belirli bir organa ait güçlü ipucu varken doku örneklemesi
+| 4. aşama | Temporal arter biyopsisi; laparotomi | Son çare; şüphe çok yüksekken ya da tüm incelemeler sonuçsuzken
 
-**İleri basamaklar (seçilmiş hastada, giderek invaziv):** hedefe yönelik serolojiler (bruselloz, salmonella), batın-toraks ultrasonu ve bilgisayarlı tomografi, ekokardiyografi, ve gerektiğinde ==PET/BT==. ==Kemik iliği aspirasyonu ve biyopsisi== ile doku biyopsileri **en son**, yani ipuçları bu yöne işaret ettiğinde yapılır — bunlar invaziv oldukları için birinci basamakta yer almazlar.
+Aşamalar katı değildir: ipucu güçlüyse sıra atlanır. Örneğin yeni başlayan baş ağrısı ve çok yüksek ESR'si olan yaşlı hastada dev hücreli arterit düşünülür ve temporal arter biyopsisi doğrudan istenir (steroid biyopsiyi beklemeden başlanır, çünkü körlük riski vardır; 2.3).
 
-@KLINIK Sınav tuzağı: "birinci basamakta yer almaz" | NBA tetkik sorusunda tam kan sayımı, periferik yayma, biyokimya/KCFT ve akciğer grafisi **her zaman** ilk sıradadır. ==Kemik iliği aspirasyonu/biyopsisi birinci basamakta yer almaz==; invazivdir ve ancak ilk basamak yönlendirirse yapılır. Soru "ilk basamakta istenmez" derse cevap neredeyse her zaman invaziv olanı (kemik iliği) işaret eder.
+### İlk aşama testlerinin yorumu
+|= İlk aşama testleri neyi gösterir?
+|% 22 20 58
+| Test | Bulgu | Düşündürdüğü ve nedeni
+| Tam kan sayımı | Lökositoz | Enfeksiyon; nötrofil üretimi artar
+| Tam kan sayımı | Lökopeni | Viral enfeksiyon ya da ilaç; kemik iliği baskılanır
+| Tam kan sayımı | Anemi | Malignite ve kronik hastalık; inflamasyon demiri hapseder (hepsidin, 1.3) ve kemik iliğini baskılar
+| Tam kan sayımı | Trombositopeni | Sepsis ve viral enfeksiyon; trombosit tüketimi ya da yapım baskısı
+| CRP ve ESR | Yüksek | Enfeksiyon ya da otoimmün hastalık; ikisinin birden normal olması ciddi bakteriyel enfeksiyon olasılığını azaltır
+| Ferritin | Çok yüksek | Erişkin Still hastalığı, HLH, lenfoma; aktive makrofajlar ferritin salgılar
+| Karaciğer fonksiyon testleri | Yüksek | Hepatit ya da infiltratif karaciğer hastalığı (granülom, lenfoma, tüberküloz, Q ateşi, bruselloz)
+| Üre ve kreatinin | Yüksek | Böbreği tutan sistemik hastalık (vaskülit, SLE gibi)
+| LDH | Yüksek | Lenfoma (hızlı hücre dönüşümü) ya da hemoliz
+| CK | Yüksek | Viral miyozit ya da inflamatuvar kas hastalığı
+| Tam idrar tetkiki | Piyüri | Üriner sistem enfeksiyonu
+| Tam idrar tetkiki | Hematüri | Vaskülit ya da glomerülonefrit
+| Kan kültürü | Üreme | Bakteriyemi ve endokardit
+
+Kan kültürünün **en az üç set** alınmasının nedeni, endokardit gibi aralıklı ya da düşük yoğunlukta bakteriyemide tek örneğin negatif çıkabilmesidir: ayrı zamanlarda ve ayrı venlerden alınan üç set tanı olasılığını artırır ve cilt bakterisi bulaşmasını gerçek etkenden ayırmaya yardım eder (aynı bakteri birden çok sette üremişse gerçektir).
+
+### Görüntüleme: ucuzdan pahalıya
+|= NBA'da görüntüleme sırası
+|% 22 44 34
+| Yöntem | Ne gösterir? | Yeri
+| Akciğer grafisi | Tüberküloz, pnömoni, malignite ipuçları | İlk bakılması gereken görüntüleme
+| Ultrasonografi | Karaciğer, dalak, lenf bezleri, böbrek ve apse odakları; plevral ve periton sıvısı | Hızlı ve ucuz; sıvı varsa örnekleme yolunu gösterir
+| BT | Lenfadenopati (LAP; lenf bezi büyümesi), solid organ lezyonu, karın içi apse, akciğer nodülleri | NBA'da en sık kullanılan ileri görüntüleme
+| BT anjiyo ve toraks BT | Pulmoner emboli, mediastinal lenfadenopati, interstisyel akciğer hastalığı | Bu üç soru öne çıkınca
+| PET-BT | Malignite, vaskülit ve enfeksiyon odağı | ≥ 3 haftalık NBA'da ilk görüntülemeler negatifse önerilir
+
+PET-BT'nin mantığı şudur: tümör hücreleri ile aktive inflamatuvar hücreler glukozu çok tüketir; verilen glukoz benzeri madde (FDG) bu dokularda birikir ve görüntüde parlak odak olarak görünür. Bu nedenle tek bir görüntülemede hem tümör, hem vaskülit, hem de gizli enfeksiyon odağını bulabilir; ancak ucuz ve girişimsiz testler tükenmeden istenmez.
+
+@KLINIK Kemik iliği neden birinci basamakta değil? | Kemik iliği aspirasyonu ve biyopsisi kemiğe iğneyle girilen, ağrılı ve kanama ile enfeksiyon riski taşıyan bir girişimdir; verimi de sınırlıdır, çünkü yalnızca iliği tutan hastalıkları (lösemi, ilik tutulumlu lenfoma, miliyer tüberküloz, kala-azar, HLH) gösterir. İlk aşama bu yöne ipucu verirse (sitopeni, yaymada patolojik hücre, çok yüksek ferritin, büyük dalak) yapılır. Bu yüzden ==tam kan sayımı, periferik yayma, biyokimya ve karaciğer fonksiyon testleri ile akciğer grafisi== her hastada ilk sıradadır; ==kemik iliği aspirasyonu/biyopsisi birinci basamakta yer almaz==, ipucuna göre ikinci aşamada istenir.
+
+### ESR 100 mm/saatin üzerindeyse
+ESR'nin bu kadar yükselmesi, fibrinojen ve immünglobülinlerin çok arttığı güçlü ve uzun süren bir inflamasyonu gösterir ve listeyi kısaltır: osteomiyelit, apse, erişkin Still hastalığı, polimiyalji romatika, temporal (dev hücreli) arterit, geç başlangıçlı romatoid artrit, SLE, poliarteritis nodosa, Takayasu arteriti, Kikuchi hastalığı ve ailevi Akdeniz ateşi. Bu hastalıkların ayırt edici ipuçları 2.3'te verilmiştir.
+
+## 2.3 NBA'nın nedenleri
+Klasik NBA'nın nedenlerini dört büyük kutuda düşünün: ==**enfeksiyonlar**== (gizli apseler, tüberküloz, ==bruselloz==, infektif endokardit, osteomiyelit), ==**maligniteler**== (lenfoma, lösemi, böbrek hücreli karsinom), ==**non-enfeksiyöz inflamatuvar hastalıklar**== (SLE, dev hücreli arterit, erişkin Still hastalığı) ve **diğer** (ilaç ateşi, pulmoner emboli, yapay ateş). Enfeksiyonlar, kollajen-vasküler hastalıklar ve maligniteler çalışmalara göre değişen oranlarla ilk üç sırayı paylaşır. Gelişmiş ülkelerde maligniteler, gelişmekte olan ülkelerde enfeksiyonlar ilk sıradadır; çünkü tüberküloz ve bruselloz gibi enfeksiyonlar bu ülkelerde hâlâ yaygındır. **Ülkemizde en sık NBA nedeni enfeksiyonlardır, özellikle tüberkülozdur, ve bunların içinde de akciğer dışı tüberküloz öndedir.**
+
+### Enfeksiyonlar
+- **Tüberküloz.** Akciğer dışı yerleşimler (miliyer, lenfadenit, kemik ve eklem, karın içi, ürogenital, menenjit) az sayıda basil içerir; akciğer grafisi normal olabilir ve tüberkülin testi (PPD) bağışıklığı zayıf kişide (yaşlı, miliyer hastalık, HIV) yalancı negatif çıkabilir; tanı bu yüzden zordur ve tüberküloz NBA'nın en sık ve en gizli enfeksiyon nedenlerindendir. Gece terlemesi, kilo kaybı, subfebril ya da intermittan ateş tipiktir; tanı doku biyopsisinde granülom, ARB ve kültürle konur.
+- **Bruselloz.** Çiğ süt, taze peynir ve hayvan teması öyküsü; undulan ateş, terleme, rölatif bradikardi ve sakroiliit; tanı serolojik testler ve kan kültürüyle konur (Bölüm 6).
+- **İnfektif endokardit** (özellikle protez kapakta). Pirojen sürekli kana karışır ama belirti vermeyebilir; kültür negatif kalabilirse etkenler arasında HACEK (kültürde yavaş üreyen Gram-negatif basil grubu), *Coxiella* (7.2), *Bartonella* (7.4) ve *Brucella* düşünülür; ekokardiyografi şarttır.
+- **Gizli odaklar:** protez kapak endokarditi, prostatit, diş apsesi, sinüzit, kolanjit ve karın içi apse. Odak kapalı bir boşlukta olduğu için dışarıdan belirti vermez ama sürekli pirojen salgılar; BT ve ultrasonografi arar.
+- **Viral enfeksiyonlar:** EBV (enfeksiyöz mononükleoz), CMV ve akut HIV enfeksiyonu; ateş, lenfadenopati, hepatosplenomegali ve periferik yaymada atipik lenfositle gelir.
+- **Bu kitabın vektör ve zoonoz hastalıkları:** Q ateşi (7.2), tularemi (7.5), riketsiyozlar (7.1), Lyme (8.1), leptospiroz (8.2), sıtma (Bölüm 10), kala-azar (11.4) ve toksoplazmoz (11.13). Bunların hepsini seyahat, hayvan ya da kene öyküsü ortaya çıkarır.
+
+### Maligniteler
+**Lenfoma** NBA'nın klasik maligniteleridir. Hodgkin ve non-Hodgkin lenfomada **B semptomları** (açıklanamayan ≥ 38 °C ateş, gece terlemesi, 6 ayda vücut ağırlığının %10'undan fazla kaybı) tümörün kendi sitokinlerinin sonucudur; Hodgkin hastalığında haftalarca süren ateşli dönemlerin ateşsiz dönemlerle dönüşümlü gittiği (Pel-Ebstein) ateş, nadir ama klasiktir (1.4'teki undulan ateş). **Lösemide** sitopeni ve yayma bulguları yol gösterir. **Böbrek hücreli karsinom** pirojen bir sitokin olan IL-6'yı kendisi üretebilir; hematüri, yan ağrısı, kitle ya da anemi/polisitemi eşlik eder. Kolon tümörü sessiz kanama yaptığı için demir eksikliği anemisi ve gaitada gizli kanla ilişkilidir. **Atriyal miksoma** (sol kulakçıkta jelatinimsi iyi huylu tümör) IL-6 üretir; ateşe emboli ve üfürüm eşlik eder, ekokardiyografi tanı koydurur.
+
+### Enfeksiyon dışı inflamatuvar hastalıklar
+Bu grupta bağışıklık sistemi mikropsuz inflamasyon yapar; ateş, ESR ve CRP yüksekliği ile birlikte gelir. Yaşlılarda multisistem hastalıkları en sık NBA nedenidir ve bunların başında dev hücreli arterit gelir.
+
+|= Enfeksiyon dışı inflamatuvar NBA nedenleri ve ayırt eden ipuçları
+|% 24 44 32
+| Hastalık | Ayırt eden ipuçları | Tanı ve tedavi ucu
+| Dev hücreli (temporal) arterit | 50 yaş üstü; yeni baş ağrısı, çene ağrısı (çiğneme sırasında), görme kaybı riski; ESR çok yüksek | Temporal arter biyopsisi (4. aşama); steroid biyopsiyi beklemeden başlanır
+| Polimiyalji romatika | 50 yaş üstü; omuz ve kalça kuşağında ağrı ve sabah tutukluğu | ESR ve CRP yüksek; steroide çok hızlı yanıt
+| Erişkin Still hastalığı | Günde bir-iki kez 39 °C'yi aşan ateş zirvesi, ateşle gelip geçen somon rengi döküntü, artrit, boğaz ağrısı, ferritin çok yüksek | Dışlama tanısı; RF ve ANA negatiftir
+| SLE | Genç kadın, yüz döküntüsü, eklem ağrısı, sitopeni, hematüri | ANA ve anti-dsDNA
+| Poliarteritis nodosa | Orta çaplı damar vasküliti; mononörit multipleks, hipertansiyon, karın ağrısı; hepatit B ile ilişkili olabilir | Biyopsi ve anjiyografi
+| Takayasu arteriti | Genç kadın, büyük damar vasküliti; kol nabızlarında azalma, kollar arasında kan basıncı farkı | Damar görüntülemesi
+| Geç başlangıçlı romatoid artrit | İleri yaşta başlayan eklem tutulumu, sistemik belirtiler | Klinik ve seroloji
+| Kikuchi hastalığı | Genç kadında ateş ve hassas boyun lenf bezleri; kendiliğinden geçer | Lenf bezi biyopsisinde nekrotizan histiyositik lenfadenit
+| Sarkoidoz, Crohn hastalığı, granülomatöz hepatit | Doku granülomlarıyla giden hastalıklar (granülomatöz hepatitte Q ateşi, bruselloz ve tüberküloz da ayırıcı tanıdadır) | Biyopsi
+| Ailevi Akdeniz ateşi | Bir-üç gün süren ateş atakları, karın ya da göğüs ağrısı, bacakta erizipel benzeri kızarıklık; ataklar arasında sağlıklı | Klinik ve *MEFV* analizi; kolşisin (aşağıda)
+
+**Ailevi Akdeniz ateşi (FMF)** Türkiye'de sık görülen, otozomal resesif geçişli bir hastalıktır; *MEFV* genindeki mutasyon, enflamazom adlı sitokin düzeneğini denetleyen pirin proteinini bozar ve bu düzenek IL-1'i aşırı salgılatır, yani ateş yolağı (1.2) enfeksiyon olmadan çalışır. Klinik, bir-üç gün süren ateşli ataklardır; atağa peritonit (akut karın ağrısı), plörit, artrit ve bacakta erizipele benzeyen kızarıklık eşlik eder; ataklar arasında hasta sağlıklıdır, CRP ve ESR yalnızca atakta yüksektir. En önemli komplikasyon AA amiloidozdur: serum amiloid A (1.3) birikip böbrek yetmezliğine yol açar. Kolşisin hem atakları hem amiloidozu önler.
+
+### İlaç ateşi
+İlaç ateşi, bir ilacın kendisine bağlı ateştir. Ateş çoğu hastada ilaç başlandıktan yaklaşık 7-10 gün sonra çıkar (daha önce ilaç almış duyarlı kişide saatler içinde de çıkabilir); ilaç kesildikten sonra çoğunlukla 48-72 saatte düşer. İki temel mekanizma vardır: **aşırı duyarlılık** (bağışıklık sistemi ilacı ya da ilaç-protein birleşimini yabancı sayar ve sitokin salgılar; en sık nedendir) ve ilacın **doğrudan farmakolojik etkisi** (örneğin tiroid hormonu ve amfetamin ısı üretimini artırır, antikolinerjikler terlemeyi azaltır).
+
+Klasik suçlular beta-laktam antibiyotikler, sulfonamidler, antikonvülsanlar (fenitoin, karbamazepin), kalp ilaçları (prokainamid, kinidin, metildopa, hidralazin), allopurinol, amfoterisin B, bleomisin, interferon ve heparindir. Hasta genellikle ateşine göre iyi görünür; nabız ateşe göre yavaştır (**rölatif bradikardi**, 1.5); döküntü ve eozinofili eşlik edebilir ama yokluğu tanıyı dışlamaz. Bunun yanı sıra "antibiyotik tedavisinin yedinci-onuncu gününde yeniden çıkan ateş" bir enfeksiyonun nüksünden çok antibiyotiğe bağlı ilaç ateşini düşündürür. Tanı dışlamayla konur ve doğrulaması ilaç kesilince ateşin düşmesidir.
+
+### Diğer nedenler
+Tromboembolizm (derin ven trombozu ve pulmoner emboli; doku enfarktüsü sitokin salgılatır, 1.1), hipertiroidi ve tiroidit (ısı üretimi artar ya da tiroid dokusu inflamasyonla hasar görür) ve gizli hematomlar bu kutuya girer. **Hileli (yapay) ateş**: hasta ısıyı kendi ısıtır ya da pirojen madde enjekte eder; ısı çok yüksek olduğu hâlde hasta iyi görünür, nabız ve terleme-titreme ısıyla uyumsuzdur ve CRP ile ESR normaldir; ölçümü gözlem altında tekrarlamak tanıyı koydurur.
+
+### Yaşlı hastada NBA
+Yaşlıda ateş yanıtı zayıftır; bu yüzden yaşlı hastada vücut ısısının en az 37,5-38,3 °C arasında olması ateş sayılır ve 38,3 °C eşiğini beklemek tanıyı geciktirir. Hastalık atipik seyredebilir, "ateş" net olmayabilir ve immünolojik, serolojik ve mikrobiyolojik testler sık negatif çıkar. Deri testleri (örneğin PPD) yaşlıda yalancı negatif de yalancı pozitif de olabilir; bu nedenle testin olumsuzluğuna güvenilmez.
+
+## 2.4 NBA'da tedavi: ampirik antibiyotik başlanır mı?
+NBA'da genel kural: **ampirik antibiyotik başlanmaz.** Gerekçe üç adımdır. Birincisi, antibiyotik ateşin nedenini saklar: kısmen tedavi edilmiş bir enfeksiyonda kan kültürü negatifleşir, endokardit ve kemik-eklem enfeksiyonu belirsizleşir; bazı antibiyotikler (örneğin florokinolonlar) tüberküloz basiline de etki ederek hastayı geçici olarak düzeltir ve tanıyı geciktirir. İkincisi, NBA'nın büyük bölümü enfeksiyon değildir (malignite, vaskülit); antibiyotiğe yanıt vermeyen ateş sırf zaman kaybettirir. Üçüncüsü, gereksiz antibiyotik ilaç ateşi ve yan etki riskini artırır.
+
+Beklemenin kabul edilemeyeceği beş durumda ise kan kültürü alındıktan **hemen sonra** geniş spektrumlu antibiyotik başlanır, çünkü beklemenin bedeli (ölüm) tanı gecikmesinin bedelinden büyüktür:
+
+- **Hemodinamik instabilite ya da şok:** dolaşım çökmesi saatler içinde ölüme gider.
+- **Nötropeni** (nötropenik ateş): nötrofil olmadığı için enfeksiyon belirti vermeden hızla yayılır.
+- **Şiddetli immünsüpresyon:** HIV'de CD4 sayısı 200/mm³'ün altında olması, steroid kullanımı ya da kemoterapi; bağışıklık savunması yokken enfeksiyon hızla ilerler.
+- **Endokardit şüphesi güçlüyse:** tedavi gecikirse kapak yıkımı ve emboli gelişir.
+- **Sepsis bulguları varsa.**
+
+Seçilmiş hastada, kapsamlı araştırmaya rağmen tanı konamıyor ve hasta kötüleşiyorsa **terapötik deneme** düşünülebilir (örneğin ağır tüberküloz kuşkusunda antitüberküloz tedavi). Steroid ise tanıyı örtebileceği için (lenfoma, tüberküloz) ancak bunlar dışlandıktan sonra ve dev hücreli arterit gibi tanıda ertelenemeyen durumlarda kullanılır. Stabil ve tanısı konamayan hastada izlem de bir seçenektir: ateş çoğu hastada zamanla kendiliğinden geçer ve hasta periyodik olarak yeniden değerlendirilir.
+
+## 2.5 Bölüm 2'nin ayırt etme tabloları
+Aşağıdaki tablo ipucundan tanıya giden yolu gösterir ve her hastalığın evine gönderir:
+
+|= NBA'da ipucundan tanıya
+|% 36 26 38
+| İpucu | Düşünülecek tanı | İlk yönlendirici test
+| Koyun-keçi teması, çiğ süt, undulan ateş, terleme, sakroiliit | Bruselloz (Bölüm 6) | Serolojik test ve kan kültürü
+| Gece terlemesi, kilo kaybı; akciğer dışı bulgu (lenfadenit, sırt ağrısı, steril piyüri) | Akciğer dışı tüberküloz | PPD ya da IGRA, ARB ve kültür, doku biyopsisi
+| Kapak hastalığı ya da protez, yeni üfürüm, Osler nodülü, splinter hemoraji | İnfektif endokardit | Üç set kan kültürü, ekokardiyografi
+| Gece terlemesi, kilo kaybı, ağrısız lenfadenopati, büyük dalak, LDH yüksek | Lenfoma | Lenf bezi biyopsisi, BT ya da PET-BT
+| Günlük yüksek ateş zirvesi, geçici somon döküntü, artrit, ferritin çok yüksek | Erişkin Still hastalığı | Dışlama tanısı
+| 50 yaş üstü, yeni baş ağrısı, çene ağrısı, ESR çok yüksek | Dev hücreli arterit | Temporal arter biyopsisi; steroid beklemeden
+| 1-3 gün süren ateş atakları, karın veya göğüs ağrısı, aile öyküsü | Ailevi Akdeniz ateşi | Klinik ve *MEFV* analizi; kolşisin yanıtı
+| Yeni bir ilaç, iyi görünümlü hasta, nabız-ateş uyumsuzluğu, eozinofili | İlaç ateşi | İlacı kesmek; ateşin 48-72 saatte düşmesi
+| Endemik bölgeye seyahat, periyodik titreme-ateş, büyük dalak | Sıtma (Bölüm 10) | Kalın damla ve ince yayma
+| Güneydoğu veya Akdeniz bölgesi, uzamış ateş, masif splenomegali, pansitopeni | Visseral layşmanyoz (11.4) | Kemik iliği ya da dalak aspirasyonu, serolojik test
+| Hayvan ya da kene teması, granülomatöz hepatit | Q ateşi (7.2), tularemi (7.5), bruselloz | Seroloji ve PCR
+| Ateş, hepatosplenomegali, sitopeni, çok yüksek ferritin | HLH | Ferritin, kemik iliğinde hemofagositoz
+| Bacak şişliği, ani nefes darlığı, plöretik ağrı | Venöz tromboembolizm | D-dimer ve BT anjiyo
+| Isı yüksek ama nabız, terleme ve titreme uyumsuz; CRP ve ESR normal | Hileli ateş | Ölçümü gözlem altında tekrarlamak
 
 @OZET
-- Klasik NBA = ateş ≥ 38,3 °C (birden çok ölçüm) + ≥ 3 hafta süre + uygun ilk incelemeye rağmen tanısızlık.
-- Dört sınıf: klasik, nozokomiyal, nötropenik, HIV ile ilişkili — her birinin olası etkenleri farklı.
-- Klasik NBA nedenleri: enfeksiyon (bruselloz, TB, apse, endokardit), malignite (lenfoma/lösemi), inflamatuvar (SLE, dev hücreli arterit, Still), diğer (ilaç ateşi, PE).
-- Koyun-keçi/çiğ süt öyküsü + uzamış ateş → Brucella melitensis.
-- Tanı basamaklıdır: önce non-invaziv (TKS, yayma, biyokimya/KCFT, kültür, akciğer grafisi); kemik iliği biyopsisi invazivdir, birinci basamakta yer almaz.
+- Klasik NBA = ateş ≥ 38,3 °C (birden çok, en az üç ölçüm) + ≥ 3 hafta süre + uygun ilk incelemeye rağmen tanısızlık. Beş sınıf: klasik, nozokomiyal, nötropenik, HIV ile ilişkili, transplant ilişkili.
+- Eşlik eden belirtiler: titreme-gece terlemesi-iştahsızlık olmadan kilo kaybı = enfeksiyon; miyalji-artralji-gezici göğüs ve karın ağrısı = romatolojik; yorgunluk-kilo kaybı-iştah kaybı = neoplazm.
+- Tanı basamaklıdır: 1. aşama non-invaziv (TKS, yayma, CRP/ESR, ferritin, biyokimya/KCFT, LDH, CK, idrar, 3 set kan kültürü, HIV/hepatit, akciğer grafisi, USG); 2. aşama ANA, TFT, PPD, tümör belirteci, BT, kemik iliği; 3. aşama biyopsiler, LP, MR; 4. aşama temporal arter biyopsisi, laparotomi. Kemik iliği birinci basamakta yer almaz.
+- Görüntüleme: AKG → USG → BT; PET-BT ≥ 3 haftalık NBA'da ilk görüntülemeler negatifse. ESR > 100: osteomiyelit, apse, erişkin Still, PMR, dev hücreli arterit, SLE, PAN, Takayasu, Kikuchi, FMF.
+- Nedenler: enfeksiyon (Türkiye'de ilk sırada, özellikle akciğer dışı tüberküloz; bruselloz, endokardit, gizli odaklar), malignite (lenfoma, lösemi, böbrek hücreli karsinom, atriyal miksoma), inflamatuvar (SLE, dev hücreli arterit, Still, PMR, FMF), diğer (ilaç ateşi, emboli, hileli ateş). Koyun-keçi/çiğ süt öyküsü + uzamış ateş → *Brucella melitensis*.
+- Yaşlıda ateş eşiği 37,5-38,3 °C; testler atipik ve sık negatif. NBA'da ampirik antibiyotik başlanmaz; şok, nötropeni, şiddetli immünsüpresyon (CD4 < 200, steroid, kemoterapi), güçlü endokardit şüphesi ve sepsiste kan kültürü sonrası hemen başlanır.
 @/OZET
+@YENISORULAR
+@YENISORU
+T: Klasik NBA ölçütleri
+S: Aşağıdaki hastalardan hangisinde klasik NBA tanımı karşılanmıştır?
+A) 38,5 °C ateşi 10 gündür süren, ilk incelemeleri normal olan sağlam kişi
+B) 38,6 °C ateşi birden çok ölçümde saptanan, 4 haftadır süren ve uygun ilk incelemeye rağmen tanı konamayan bağışıklığı normal kişi
+C) 37,4 °C ateşi altı aydır süren kişi
+D) Kemoterapi sonrası nötropenik, ateşi iki gündür süren hasta
+E) Pnömoni nedeniyle yatışının beşinci gününde ateşi başlayan hasta
+D: B
+X: B doğrudur. Eşik ısı (≥ 38,3 °C, birden çok ölçüm), süre (≥ 3 hafta) ve uygun incelemeye rağmen tanısızlık koşulları birlikte vardır; bağışıklık normal olduğu için sınıf klasiktir.
+X: A yanlıştır: süre üç haftadan kısadır. C yanlıştır: ısı eşiğin altındadır, subfebril bir tablodur. D yanlıştır: nötropenik sınıf ayrıdır ve süre ölçütü henüz dolmamıştır. E yanlıştır: yatış sırasında başlayan ateş nozokomiyal sınıftadır, klasik NBA değildir.
+T: NBA sınıfı ve nedenleri
+S: Böbrek nakli yapılmış, takrolimus ve mikofenolat kullanan bir hastada dört haftadır ≥ 38,3 °C ateş vardır ve ilk incelemeler tanı koydurmamıştır. NBA sınıfı ve en olası nedenler hangisidir?
+A) Klasik NBA; bruselloz ve tüberküloz
+B) Nozokomiyal NBA; kateter enfeksiyonu
+C) Nötropenik NBA; Gram-negatif sepsis
+D) Transplant ilişkili NBA; CMV, EBV, fırsatçı mantar ve *Pneumocystis*, greft reddi, ilaç ateşi
+E) HIV ile ilişkili NBA; *Pneumocystis* ve kriptokok
+D: D
+X: D doğrudur. Nakil sonrası immünsüpresif ilaçlar T hücre bağışıklığını baskılar; bu zeminde CMV, EBV ve fırsatçı enfeksiyonlar ile greft reddi ve ilaç ateşi öne çıkar.
+X: A yanlıştır: bağışıklık normal değildir. B yanlıştır: ateş yatış sırasında başlamamıştır. C yanlıştır: nötropeni belirtilmemiştir. E yanlıştır: hasta HIV pozitif değildir.
+T: Eşlik eden belirtilere göre neden grubu
+S: Dört haftadır ateşi olan bir hastada kas ve eklem ağrıları, gezici göğüs ve karın ağrıları vardır; iştah ve kilo korunmuştur. Hangi neden grubu en çok düşünülmelidir?
+A) Enfeksiyöz
+B) Neoplastik
+C) Romatolojik-inflamatuvar
+D) İlaç ateşi
+E) Hileli ateş
+D: C
+X: C doğrudur. Miyalji, artralji ve gezici serözit ağrıları plevra, periton ve eklem zarlarının inflamasyonunun yer değiştirerek ataklar yapmasıdır; iştah ve kilonun korunması neoplaziyi ve kronik enfeksiyonu daha az olası kılar.
+X: A yanlıştır: enfeksiyonda titreme, gece terlemesi ve iştah kaybı olmadan kilo kaybı beklenir. B yanlıştır: neoplazide yorgunluk, erken kilo kaybı ve iştahsızlık öne çıkar. D ve E yanlıştır: bu tabloyu açıklamazlar.
+T: ESR > 100 nedenleri
+S: Aşağıdakilerden hangisi ESR'nin 100 mm/saatin üzerine çıkabildiği nedenlerden biri değildir?
+A) Dev hücreli arterit
+B) Polimiyalji romatika
+C) Erişkin Still hastalığı
+D) Ailevi Akdeniz ateşi (atak sırasında)
+E) Komplikasyonsuz viral üst solunum yolu enfeksiyonu
+D: E
+X: E yanlıştır (soruda aranan seçenek budur). Komplikasyonsuz viral enfeksiyon, fibrinojen ve immünglobülin birikimini ESR'yi 100'ün üstüne çıkaracak kadar artırmaz.
+X: A, B, C ve D doğru ifadelerdir (ESR > 100 listesinde yer alırlar): bunlarda güçlü ve uzun süren inflamasyon fibrinojen ve immünglobülinleri çok artırır; ESR 100'ün üzerine çıkabilir.
+T: Kan kültüründe üç set
+S: NBA araştırmasında kan kültürünün en az üç set alınmasının asıl nedeni hangisidir?
+A) Aralıklı ya da düşük yoğunlukta bakteriyemide tanı olasılığını artırmak ve cilt bakterisi bulaşmasını gerçek etkenden ayırmak
+B) Antibiyotik duyarlılığını daha ucuza saptamak
+C) Viral etkenleri üretmek
+D) Kan basıncını düşürmek
+E) Eritrosit sedimantasyon hızını normalleştirmek
+D: A
+X: A doğrudur. Endokardit gibi durumlarda tek örnek negatif çıkabilir; ayrı zamanda ve ayrı venden alınan üç set duyarlılığı artırır, aynı bakterinin birden çok sette üremesi gerçek bakteriyemiyi gösterir.
+X: B yanlıştır: duyarlılık testi üreme olduktan sonra yapılır ve çoklu set maliyeti azaltmaz. C yanlıştır: virüsler kan kültüründe üretilmez. D ve E yanlıştır: kültürün bu işlevleri yoktur.
+T: PET-BT'nin yeri
+S: Aşağıdaki ifadelerden hangisi PET-BT'nin NBA'daki yerini en doğru anlatır?
+A) Her NBA hastasında ilk istenen testtir
+B) Yalnızca enfeksiyon odağını arar
+C) ≥ 3 haftalık NBA'da ilk görüntülemeler (akciğer grafisi, ultrasonografi, BT) tanı koydurmamışsa malignite, vaskülit ve enfeksiyon odağını aramak için önerilir
+D) Kemik iliği biyopsisinin yerine geçer
+E) Yalnızca hamilelerde yapılır
+D: C
+X: C doğrudur. Tümör ve aktive inflamatuvar hücreler glukozu çok tükettiği için FDG tutulumu hem malignite hem vaskülit hem enfeksiyon odağını gösterir; ucuz testler tükenmeden istenmez.
+X: A yanlıştır: ucuz ve girişimsiz testler önce gelir. B yanlıştır: yalnızca enfeksiyon değil, malignite ve vaskülit de gösterir. D yanlıştır: ilik hücresini incelemez. E yanlıştır: radyasyon nedeniyle gebelikte kaçınılır.
+T: NBA'da antibiyotik kararı
+S: NBA araştırması süren aşağıdaki hastalardan hangisinde kan kültürü alındıktan hemen sonra geniş spektrumlu antibiyotik başlanmalıdır?
+A) Üç haftalık ateşi olan, genel durumu iyi, stabil sağlam genç
+B) Brusella şüphesi olan stabil hasta
+C) Kemoterapi sonrası ateşi olan, nötrofil sayısı 300/mm³ hasta
+D) Subfebril ateşi altı aydır süren hasta
+E) Polimiyalji romatika şüphesi olan yaşlı hasta
+D: C
+X: C doğrudur. Nötropenide enfeksiyon belirti vermeden saatler içinde yayılır; bu nedenle beklenmeden geniş spektrumlu tedavi başlanır.
+X: A ve D yanlıştır: stabil hastada ampirik antibiyotik tanıyı örter. B yanlıştır: bruselloz düşünülüyorsa seroloji ve kültür beklenir, hedefe yönelik tedavi verilir. E yanlıştır: polimiyalji romatika inflamatuvar bir hastalıktır, antibiyotik işe yaramaz.
+T: Dev hücreli arterit
+S: 74 yaşındaki bir hastada iki aydır 37,9 °C ateş, yeni başlayan şakak baş ağrısı, çiğneme sırasında çene ağrısı ve ESR 112 mm/saat saptanmıştır. En doğru yaklaşım hangisidir?
+A) Ampirik geniş spektrumlu antibiyotik
+B) Temporal arter biyopsisini beklemeden yüksek doz kortikosteroid başlamak
+C) Yalnızca ateş düşürücü ve izlem
+D) Kemik iliği biyopsisi
+E) Laparotomi
+D: B
+X: B doğrudur. Tablo dev hücreli arteritle uyumludur ve tedavi gecikirse görme kaybı gelişebilir; steroid biyopsi beklenmeden başlanır, biyopsi tanıyı doğrular.
+X: A ve C yanlıştır: enfeksiyon belirtisi yoktur ve tedavi beklenemez. D yanlıştır: ipucu iliği göstermez. E yanlıştır: laparotomi son basamaktır.
+T: Ailevi Akdeniz ateşi
+S: Türk kökenli 19 yaşındaki bir gençte iki gün süren ateş ve karın ağrısı atakları ayda bir tekrarlıyor; atak sırasında CRP yüksek, ataklar arasında normaldir. Kardeşinde benzer yakınmalar var. Aşağıdakilerden hangisi doğrudur?
+A) Hastalık otozomal dominanttır ve *MEFV* ile ilgisizdir
+B) Kolşisin atakları ve AA amiloidoz riskini azaltır
+C) Antibiyotik tedavisi atakları önler
+D) Hastalık sıtmanın bir formudur
+E) Kemik iliği transplantasyonu birinci seçenektir
+D: B
+X: B doğrudur. *MEFV* mutasyonuyla pirin bozulur, enflamazom aşırı çalışır ve IL-1 yükselir; kolşisin ataklarını ve amiloid birikimini önler.
+X: A yanlıştır: kalıtım otozomal resesiftir ve *MEFV* sorumludur. C yanlıştır: ateş enfeksiyon kaynaklı değildir. D yanlıştır: bu bir otoinflamatuvar hastalıktır. E yanlıştır: kolşisin birinci basamaktır.
+T: İlaç ateşi
+S: Pnömoni nedeniyle beta-laktam antibiyotik başlanan hastada tedavinin sekizinci gününde ateş yeniden yükselmiştir; hasta ateşine göre iyi görünümlüdür, nabzı 72/dk, kan sayımında eozinofili vardır, kültürlerde üreme yoktur. En uygun yaklaşım hangisidir?
+A) Antibiyotiği artırıp ikinci bir geniş spektrumlu ilaç eklemek
+B) Şüpheli ilacı kesmek veya değiştirmek ve ateşin 48-72 saatte düşmesini beklemek
+C) Kemik iliği biyopsisi
+D) Hemen laparotomi
+E) Antipiretik dozunu artırarak izlemek
+D: B
+X: B doğrudur. Gecikmiş ateş, rölatif bradikardi ve eozinofili aşırı duyarlılığa bağlı ilaç ateşini düşündürür; ilaç kesilince ateş çoğunlukla 48-72 saatte düşer, bu da tanıyı doğrular.
+X: A yanlıştır: ilaç ateşi varken yeni antibiyotik ateşi sürdürür. C ve D yanlıştır: invaziv girişim gerekmez. E yanlıştır: antipiretik ateşi örter, nedeni ortadan kaldırmaz.
+T: NBA'da kemik iliğinin yeri
+S: NBA'nın tanısal yaklaşımıyla ilgili aşağıdakilerden hangisi yanlıştır?
+A) Kemik iliği aspirasyonu birinci aşamada yer alır
+B) Birinci aşamada tam kan sayımı, periferik yayma ve akciğer grafisi istenir
+C) En az üç set kan kültürü alınır
+D) Temporal arter biyopsisi ve laparotomi son aşamadadır
+E) PET-BT, ilk görüntülemeler negatifse önerilir
+D: A
+X: A yanlıştır (yanlış olan ifade budur). Kemik iliği aspirasyonu invaziv olduğu için birinci aşamada yer almaz; sunuma göre ikinci aşamadadır ve ilk aşamanın ipucuna göre istenir.
+X: B, C, D ve E doğru ifadelerdir: birinci aşama girişimsiz testlerden oluşur; üç set kan kültürü bakteriyemi ve endokarditi yakalamak için gereklidir; temporal arter biyopsisi ve laparotomi dördüncü aşamadır; PET-BT ilk görüntülemelerden sonra gelir.
+@/YENISORU
 @SORULAR
