@@ -52,6 +52,19 @@ class Dosya:
         """alt metnini turuncu isaretle (satir numarasi gerekmez)"""
         i = self.tek(alt)
         if i: self.degis(i, alt, "~~" + alt + "~~")
+    def turs(self, *alts):
+        """her alt metni (tek satirda benzersiz bulunursa) turuncu isaretle; bulunamayani yalnizca bildir"""
+        for alt in alts:
+            adaylar = [i for i, s in self._gecerli() if alt in s]
+            if len(adaylar) != 1:
+                print(f"  [turs atlandi] {len(adaylar)} satir: {alt[:60]}"); continue
+            i = adaylar[0]; sat = self.yeni.get(i, self.L[i-1])
+            a = sat.index(alt)
+            # sari ya da turuncu icindeyse atla
+            ont = sat[:a]
+            if ont.count("==") % 2 == 1 or ont.count("~~") % 2 == 1:
+                print(f"  [turs atlandi: vurgu icinde] {alt[:60]}"); continue
+            self.yeni[i] = sat.replace(alt, "~~" + alt + "~~", 1)
     def ara_degis(self, eski, yeni):
         i = self.tek(eski)
         if i: self.degis(i, eski, yeni)

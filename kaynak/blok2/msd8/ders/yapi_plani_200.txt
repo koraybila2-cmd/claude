@@ -15,3 +15,5 @@ Bolum hedefleri (sayfa): 1:9 2:3.5 3:6.5 4:9 5:12 6:10.5 7:7.5 8:8 9:16.5 10:13 
 Ilerleme
 - b01 tamam (9 sf), b02 tamam (4.7), b03 tamam (6.5), b04 tamam (10.7; hedefin ustunde, gerekirse ikinci tur)
 - siradaki: b05, b11, b09, b08, b06, b10, b12, b07, b13, b14; sonra giris/test/Notlar/ezber, tam derleme.
+
+[İlerleme] b05 (18 sf), b11 (28 sf), b09 (21 sf) kırpıldı; uret_kisa.py birlestir_h3 (alt başlık + paragraf birleştirme) eklendi. Sıradaki: b08, b06, b10, b12, b07, b13, b14; sonra giris/test/Notlar/ezber, tam derleme.

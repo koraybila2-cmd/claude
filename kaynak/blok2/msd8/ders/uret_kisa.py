@@ -345,7 +345,24 @@ class DocKisa(uret.Doc):
                 self.notify("TOCEntry", (f.toc_level, mk(f.toc_text, "sans"), self.page, f.toc_key))
 
 # ====================================================================== yama ve derleme
+def birlestir_h3(flow):
+    """### alt baslik, hemen ardindan duz paragraf geliyorsa paragrafin basina kalin etiket olarak katilir (satir kazandirir)."""
+    from reportlab.platypus import Paragraph as _P
+    out = []; i = 0
+    while i < len(flow):
+        f = flow[i]
+        if (isinstance(f, _P) and f.style.name == "h3" and i + 1 < len(flow)
+                and isinstance(flow[i + 1], _P) and flow[i + 1].style.name in ("body", "bodyL")):
+            b = flow[i + 1]; et = f.text.strip()
+            if et and et[-1] not in ".?!:": et += "."
+            out.append(_P(f'<font name="Sans-Md" color="{yazi.HEX(yazi.TEAL)}">{et}</font>&nbsp; {b.text}', b.style))
+            i += 2; continue
+        out.append(f); i += 1
+    return out
+
 def yamalar():
+    _parse0 = uret.parse
+    uret.parse = lambda *a, **k: birlestir_h3(_parse0(*a, **k))
     yazi._box_table = _box_table_kisa
     yazi.table = uret.table = table_kisa
     yazi.kavram_tablosu = uret.kavram_tablosu = kavram_tablosu_kisa
