@@ -1,6 +1,5 @@
 # 14 | İlaç atlası ve hastalık dizini: hedefe ve eve göre tek bakış | s14
 @KANCA Bir ilacın adını duyduğunuzda aklınıza önce hastalık gelir: klorokin, sıtma; benznidazol, Chagas; prazikuantel, şistozomiyaz. Oysa aynı ilaç çoğu kez birkaç hastalığa girer (atovakuon sıtmada, babesiyozda ve Pneumocystis'te) ve aynı hastalık birkaç ilaçla tedavi edilir. İlacı hedefi üzerinden düşünürseniz hangi parazite etkili olacağını, hangi yan etkiyi yapacağını ve hangi hastada kullanılmayacağını tahmin edebilirsiniz. Bu bölüm yeni bilgi eklemez; önceki bölümlerde hastalıkların evinde anlatılan ilaçları hedeflerine göre tek tabloda, hastalıkları da evlerine göre tek listede toplar. || Modül 8 · Antiprotozoal sunumu
-@HEDEF Antiparaziter ilaçları hedef ve mekanizmaya göre gruplayıp hangi hastalıkta kullanıldığını söylemek ;; Gebelik, G6PD eksikliği ve çocukluk gibi hasta özelliklerinin ilaç seçimini nasıl değiştirdiğini açıklamak ;; Bir klinik ipucundan hastalığı ve hastalığın anlatıldığı bölümü bulmak
 @KAVRAMLAR
 Seçici toksisite | İlacın parazitte bulunan ya da parazitte farklı olan bir hedefi vurup konak hücresini koruması.
 Hedef | İlacın bağlanıp etkisini yaptığı molekül: enzim, iyon kanalı ya da reseptör.
@@ -101,16 +100,6 @@ Bir hastalığın bütün bilgisi tek yerde bulunur; başka bölümler yalnızca
 
 @YENISORULAR
 @YENISORU
-T: Primakin
-S: *P. vivax* sıtması geçiren bir hastaya karaciğerdeki uyuyan formları öldürmek için ilaç verilecektir. Başlamadan önce hangi test yapılmalıdır ve neden?
-A) Böbrek işlevi; ilaç böbrekten atılır
-B) G6PD düzeyi; eritrosit hemolizi riski
-C) HLA-B*5701; aşırı duyarlılık riski
-D) TPMT düzeyi; kemik iliği baskılanması
-E) Serum amilaz; pankreatit riski
-D: B
-X: B doğrudur. Primakin oksidatif stres oluşturur; G6PD eksik eritrosit bu strese dayanamaz ve parçalanır.
-X: A yanlıştır: primakinde böbrek ayarı ön plana çıkmaz. C yanlıştır: HLA-B*5701 abakavir içindir. D yanlıştır: TPMT azatiyoprin içindir. E yanlıştır: pankreatit antimon bileşiklerinin yan etkisidir.
 T: Uyku hastalığı ilaçları
 S: *T. b. gambiense* ile evre 2 (merkezî sinir sistemi tutulumlu) uyku hastalığı olan bir hastada ornitin dekarboksilazı (poliamin sentezini) baskılayan ilaç hangisidir?
 A) Suramin
@@ -141,25 +130,5 @@ E) Albendazol
 D: B
 X: B doğrudur. Spiramisin plasentada yoğunlaşır ve anneden bebeğe geçişi azaltır; fetüsü tedavi etmez.
 X: A yanlıştır: bu rejim fetüs enfekte olduğunda gebelikte verilir ve ilk trimesterde primetamin kullanılmaz. C yanlıştır: metronidazol *Toxoplasma*'ya etkili değildir. D yanlıştır: klorokin sıtma ilacıdır. E yanlıştır: albendazol helmint ilacıdır ve gebelikte kaçınılır.
-T: Atovakuon
-S: Atovakuon aşağıdaki hastalıkların hangisinde kullanılmaz?
-A) Sıtma (proguanille birlikte)
-B) Babesiyoz (azitromisinle birlikte)
-C) *Pneumocystis jirovecii* pnömonisi (alternatif)
-D) Afrika uyku hastalığı evre 2
-E) Toksoplazmoz (alternatif)
-D: D
-X: D doğrudur (kullanılmayandır). Evre 2 uyku hastalığı melarsoprol, eflornitin, NECT ya da fexinidazolla tedavi edilir.
-X: A, B, C ve E doğrudur: atovakuon mitokondriyal elektron taşınmasını bozar ve bu etkenlerde kullanılır.
-T: Antihelmintik–mekanizma
-S: Hangi ilaç, solucanın kas hücresinde glutamat kapılı klor kanalını açık tutarak felç yapar?
-A) Prazikuantel
-B) Albendazol
-C) İvermektin
-D) Pirantel pamoat
-E) DEC
-D: C
-X: C doğrudur. İvermektin glutamat kapılı klor kanalına bağlanır; hücre hiperpolarize olur, solucan felç olur.
-X: A yanlıştır: prazikuantel kalsiyum kanalını açar. B yanlıştır: albendazol β-tübülini bozar. D yanlıştır: pirantel nikotinik reseptörü uyarır. E yanlıştır: DEC konak bağışıklığı üzerinden etki eder.
 @/YENISORU
 @SORULAR

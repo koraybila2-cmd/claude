@@ -1,6 +1,5 @@
 # 8 | Borrelia, Leptospira ve diğer zoonotik bakteriler | s8
 @KANCA Bir bakteri her birkaç günde bir "kıyafet değiştirerek" bağışıklıktan kaçıyor; başka biri lağım suyundan deriye sızıp karaciğeri ve böbreği vuruyor; bir üçüncüsü toprakta yıllarca spor olarak bekleyip bir çizikle hayata dönüyor; dördüncüsü bir pirenin midesini tıkayarak insana geçiyor. Zoonotik bakteriler, hayvandan insana geçmenin onlarca farklı yolunu bulmuştur ve her yol, hastalığın nasıl önleneceğini de belirler. || Modül 8 · Zoonotik bakteriler sunumu
-@HEDEF Lyme hastalığının kene döngüsünü, evrelerini, tanı ve tedavisini kurmak ;; Dönek ateşin antijenik faz varyasyonunu ve bit ile kene kaynaklı biçimlerini ayırmak ;; Leptospirozun bulaş yolunu, evrelerini ve Weil hastalığını açıklamak ;; Şarbon ve vebayı etken, bulaş, klinik form ve tedaviyle ayırmak ;; Ruam, melioidoz, psittakoz, sodoku ve Haverhill ateşi, *V. vulnificus*, zoonotik mikobakteriler ve sülükle bulaşan *Aeromonas*'ı kaynak, mekanizma, klinik ve tedaviyle öğrenmek ;; Zoonotik bakterileri kaynak hayvana ve çevreye göre ayırmak (zoonoz kavramı, sınıflaması ve kontrolü Bölüm 4.4'tedir)
 @KAVRAMLAR
 Spiroket | İnce, sarmal ve hareketli bakteri (Borrelia, Leptospira, Treponema); standart Gram boyasıyla iyi görülmez.
 Antijenik faz varyasyonu | Bakterinin yüzey proteinlerini periyodik olarak değiştirmesi; her yeni varyant bağışıklıktan kaçar.
@@ -31,23 +30,17 @@ Lyme, ==vektörle bulaşan zoonozun en tipik örneğidir==: kene (vektör) + hay
 5. Kene ısırıkta yapışık kaldığı süre önemlidir: bakteri kenenin bağırsağında beklediği için, kene kan emmeye başladıktan 1-2 gün sonra bakteri tükürük bezine geçer. Bu yüzden kenenin erken çıkarılması bulaşı büyük ölçüde engeller (çıkarma tekniği 5.2'dedir). Ixodes'in yaygın olduğu bölgelerde, ısırıktan sonra 72 saat içinde tek doz doksisiklin bazı kılavuzlarca önerilir.
 
 ### Lyme hastalığı: klinik, tanı ve tedavi
-- **Erken lokalize evre (3-30 gün):** ısırık yerinden dışa doğru genişleyen, çapı 5 cm'den büyük, ortası açılabilen kırmızı halka (**eritema migrans**); olguların çoğunda (yaklaşık dörtte üçünde) görülür, ağrısızdır; halsizlik ve hafif ateş eşlik edebilir.
+- **Erken lokalize evre (3-30 gün):** ısırık yerinden dışa doğru genişleyen, çapı 5 cm'den büyük, ortası açılabilen kırmızı halka (**eritema migrans**); ~~olguların çoğunda (yaklaşık dörtte üçünde) görülür, ağrısızdır~~; halsizlik ve hafif ateş eşlik edebilir.
 - **Erken yaygın evre (haftalar-aylar):** çoklu eritema migrans, yüz sinir felci (iki taraflı olabilir), aseptik menenjit, radikülonörit, kalpte AV blok (Lyme karditi).
 - **Geç evre (aylar-yıllar):** büyük eklemlerde (özellikle diz) aralıklı artrit; *B. afzelii*'ye bağlı olarak deride kalınlaşıp incelen akrodermatit; nadiren ensefalopati.
 
-**Tanı.** Tipik eritema migrans varsa tanı klinik olarak konur ve laboratuvar beklenmez; çünkü erken evrede antikorlar henüz çıkmamış olabilir ve negatif bir test hastalığı dışlamaz. Diğer evrelerde iki basamaklı seroloji kullanılır: duyarlı ama özgül olmayan ELISA önce yapılır (sifiliz, Epstein–Barr virüsü ve diğer spiroketlerle çapraz reaksiyon verebilir), pozitif ya da şüpheli çıkarsa Western blotla doğrulanır. **Tedavi.** Eritema migrans ve çoğu evrede doksisiklin; sekiz yaş altı çocuk ve gebede amoksisilin; menenjit, karditte ve ileri nörolojik tutulumda seftriakson.
+**Tanı.** ~~Tipik eritema migrans varsa tanı klinik olarak konur ve laboratuvar beklenmez~~; çünkü erken evrede antikorlar henüz çıkmamış olabilir ve negatif bir test hastalığı dışlamaz. Diğer evrelerde iki basamaklı seroloji kullanılır: duyarlı ama özgül olmayan ELISA önce yapılır (sifiliz, Epstein–Barr virüsü ve diğer spiroketlerle çapraz reaksiyon verebilir), ~~pozitif ya da şüpheli çıkarsa Western blotla doğrulanır~~. **Tedavi.** ~~Eritema migrans ve çoğu evrede doksisiklin; sekiz yaş altı çocuk ve gebede amoksisilin; menenjit, karditte ve ileri nörolojik tutulumda seftriakson~~.
 
-**Ayırıcı tanı.** Eritema migrans bakteriyel selülitten ağrısız, sıcak olmayan ve ateşsiz seyri, günler içinde genişlemesi ve çoğu kez ortasının açılmasıyla; kene ısırığına alerjik reaksiyondan ise ısırıktan saatler sonra başlayıp birkaç günde küçülmesi yerine büyümesiyle ayrılır. **Korunma.** Ormanlık alanda uzun kollu açık renk giysi, deriye ve giysiye kene kovucu, dönüşte vücut taraması ve kenenin erken çıkarılması korur; insanda kullanılan bir aşı yoktur.
+**Ayırıcı tanı.** Eritema migrans bakteriyel selülitten ağrısız, sıcak olmayan ve ateşsiz seyri, günler içinde genişlemesi ve çoğu kez ortasının açılmasıyla; kene ısırığına alerjik reaksiyondan ise ısırıktan saatler sonra başlayıp birkaç günde küçülmesi yerine büyümesiyle ayrılır. **Korunma.** Ormanlık alanda uzun kollu açık renk giysi, deriye ve giysiye kene kovucu, dönüşte vücut taraması ve kenenin erken çıkarılması korur; ~~insanda kullanılan bir aşı yoktur~~.
 
 ### Lyme hastalığı: Türkiye ve dünyada görülme
 Lyme borreliyozu Kuzey Yarımküre'nin ılıman, nemli ormanlık bölgelerinde görülür; ABD'de ve Avrupa'da en sık bildirilen vektörle bulaşan hastalıktır. Olgular, nimflerin aktif olduğu yaz aylarında ve ormanla, çalılık ve çayırlıkla temas edenlerde (orman çalışanı, avcı, kampçı, hayvancılıkla uğraşanlar) artar. Türkiye'de *Ixodes ricinus* nemli ormanlık bölgelerde yaygındır; serolojik taramalarda orman köyü sakinlerinde ve hayvancılık yapanlarda antikor pozitifliği yüzde iki ile altı arasında bulunmuştur (Erzincan'da ELISA ile %4,1, doğrulama testiyle %2,2; Düzce'nin orman köylerinde Western blotla yaklaşık %6). Antikor pozitifliği hastalık demek değildir: kene temasıyla karşılaşmış ama hasta olmamış kişiler de pozitif çıkar. Doğrulanmış klinik olgu sayısı azdır (1990-2022 arasında literatürde yaklaşık seksen olgu bildirilmiştir) ve yanlış pozitif sonuçlar aşırı tanıya yol açar; bu yüzden tanı seroloji tek başına değil, kene teması ve tipik klinik tabloyla birlikte konur.
 
-|= Lyme hastalığı bir bakışta
-|% 18 15 37 30
-| Evre | Zaman | Başlıca bulgu | Tedavi
-| Erken lokalize | 3-30 gün | Eritema migrans (5 cm'den büyük, ağrısız, genişleyen halka); halsizlik, hafif ateş | Doksisiklin 10 gün (sekiz yaş altı ve gebede amoksisilin)
-| Erken yaygın | Haftalar-aylar | Çoklu eritema migrans; yüz sinir felci, aseptik menenjit, radikülonörit; kalpte AV blok (karditis) | Yalnız yüz felcinde ağızdan doksisiklin; menenjitte ve yüksek dereceli AV blokta damar yoluyla seftriakson
-| Geç | Aylar-yıllar | Diz gibi büyük eklemde aralıklı artrit; akrodermatit (*B. afzelii*); nadiren ensefalopati | Artritte ağızdan doksisiklin ya da amoksisilin yaklaşık 28 gün; nörolojik tutulumda seftriakson
 
 ### Dönek ateşler: ateşli ve ateşsiz dönemler neden tekrarlar?
 ==Borrelia yüzey antijenlerini periyodik olarak değiştirir (antijenik faz varyasyonu).== Bağışıklık sistemi dolaşımdaki bir varyanta karşı antikor yapıp onu temizlerken, bakterilerin küçük bir kısmı yüzey proteinini değiştirmiş olur ve bu yeni varyant antikorlardan kaçarak çoğalır. ==Her yeni antijenik varyant yeni bir ateşli dönem== yaratır; ateşsiz dönem, bağışıklığın o anki varyantı bastırdığı aradır. Etken antijenik olarak kararlı olsaydı tek bir ateş dalgası görülür ve bağışıklık sistemi bakteriyi bitirirdi.
@@ -62,7 +55,7 @@ Lyme borreliyozu Kuzey Yarımküre'nin ılıman, nemli ormanlık bölgelerinde g
 | Nüks sayısı | Çoğunlukla bir ya da iki | Birçok
 | Ortam | Savaş, göç, kalabalık, bit | Mağara, kulübe, harabe
 
-**Klinik ve tanı.** Ateş ani başlar, titreme, baş ve kas ağrısı eşlik eder; hepatosplenomegali ve trombositopeni görülebilir. Ateşli dönemde alınan kan yaymasında (Giemsa) spiroket görülür; ateşsiz dönemde bakteri dolaşımdan çekildiği için yayma negatif olabilir. Ateşin periyodik olması nedeniyle sıtmayla karışır (Bölüm 10); aynı Giemsa yaymasında sıtmada alyuvarın içinde parazit, dönek ateşte alyuvarların arasında sarmal bakteri görülür. **Tedavi** doksisiklin ya da penisilindir; tedavinin ilk saatlerinde **Jarisch–Herxheimer reaksiyonu** (ateş, titreme, hipotansiyon) sık görülür ve izlem gerektirir.
+**Klinik ve tanı.** Ateş ani başlar, titreme, baş ve kas ağrısı eşlik eder; hepatosplenomegali ve trombositopeni görülebilir. Ateşli dönemde alınan kan yaymasında (Giemsa) spiroket görülür; ~~ateşsiz dönemde bakteri dolaşımdan çekildiği için yayma negatif olabilir~~. Ateşin periyodik olması nedeniyle sıtmayla karışır (Bölüm 10); ~~aynı Giemsa yaymasında sıtmada alyuvarın içinde parazit, dönek ateşte alyuvarların arasında sarmal bakteri görülür~~. **Tedavi** doksisiklin ya da penisilindir; tedavinin ilk saatlerinde **Jarisch–Herxheimer reaksiyonu** (ateş, titreme, hipotansiyon) sık görülür ve izlem gerektirir.
 
 ## 8.2 Leptospira ve Weil hastalığı
 ### Etken, rezervuar ve bulaş
@@ -75,18 +68,13 @@ Leptospira ince, kıvrımlı, uçları kancalı bir spirokettir; Gram boyasıyla
 4. Hastaların küçük bir bölümünde ==**Weil hastalığı**: sarılık + akut böbrek yetmezliği + kanama diyatezi== gelişir.
 
 ### Tanı ve tedavi
-==Etken ilk haftada **kandan**, ikinci haftadan itibaren **idrardan** saptanır==: ilk hafta kan kültürü ve PCR, ikinci haftadan sonra idrar ve mikroskobik aglütinasyon testi (MAT) ile seroloji. Hafif olguda doksisiklin ya da amoksisilin; ağır olguda intravenöz penisilin G ya da seftriakson verilir; antibiyotiğin ilk saatlerinde Jarisch–Herxheimer reaksiyonu leptospirozda da görülebilir. Risk gruplarında doksisiklin profilaksisi, hayvanlarda aşı, kemirici kontrolü ve koruyucu giysi önleyicidir.
+==Etken ilk haftada **kandan**, ikinci haftadan itibaren **idrardan** saptanır==: ilk hafta kan kültürü ve PCR, ikinci haftadan sonra idrar ve mikroskobik aglütinasyon testi (MAT) ile seroloji. ~~Hafif olguda doksisiklin ya da amoksisilin; ağır olguda intravenöz penisilin G ya da seftriakson verilir~~; antibiyotiğin ilk saatlerinde Jarisch–Herxheimer reaksiyonu leptospirozda da görülebilir. ~~Risk gruplarında doksisiklin profilaksisi~~, hayvanlarda aşı, kemirici kontrolü ve koruyucu giysi önleyicidir.
 
-### Epidemiyoloji, ayırıcı tanı ve bir bakışta
-Leptospiroz tropik ve ılıman bölgelerde yaygın bir zoonozdur; dünyada yılda yaklaşık bir milyon olgu ve altmış bin dolayında ölüm tahmin edilir. Yağışlı mevsimde ve sel sonrasında, çeltik ve tarım işçilerinde, madenlerde, mezbahada ve kanalizasyon çalışmasında olgular artar. Çoğu olgu hafif, grip benzeri seyreder ve tanınmaz; ağır form (Weil) olguların küçük bir bölümündedir ve ölüm oranı yüksektir.
+### Epidemiyoloji ve ayırıcı tanı
+Leptospiroz tropik ve ılıman bölgelerde yaygın bir zoonozdur; ~~dünyada yılda yaklaşık bir milyon olgu ve altmış bin dolayında ölüm tahmin edilir~~. Yağışlı mevsimde ve sel sonrasında, çeltik ve tarım işçilerinde, madenlerde, mezbahada ve kanalizasyon çalışmasında olgular artar. Çoğu olgu hafif, grip benzeri seyreder ve tanınmaz; ağır form (Weil) olguların küçük bir bölümündedir ve ölüm oranı yüksektir.
 
-**Ayırıcı tanı.** Ateş, baldır ağrısı ve kırmızı gözün birlikteliği dang ve diğer arbovirüs enfeksiyonlarını (Bölüm 9.3), sıtmayı (Bölüm 10) ve böbrek tutulumuyla hantavirüs enfeksiyonunu (Bölüm 9.2) taklit eder. Sarılık eklendiğinde viral hepatitle karışır; ayırıcı ipucu, bilirubinin çok yükselmesine karşın transaminazların ancak hafif yükselmesi, böbrek yetmezliği ve trombositopeni ile birlikte bulunmasıdır (karaciğer hücresi ölümünden çok safra akışının bozulması söz konusudur).
+**Ayırıcı tanı.** Ateş, baldır ağrısı ve kırmızı gözün birlikteliği dang ve diğer arbovirüs enfeksiyonlarını (Bölüm 9.3), sıtmayı (Bölüm 10) ve böbrek tutulumuyla hantavirüs enfeksiyonunu (Bölüm 9.2) taklit eder. Sarılık eklendiğinde viral hepatitle karışır; ayırıcı ipucu, ~~bilirubinin çok yükselmesine karşın transaminazların ancak hafif yükselmesi~~, böbrek yetmezliği ve trombositopeni ile birlikte bulunmasıdır (karaciğer hücresi ölümünden çok safra akışının bozulması söz konusudur).
 
-|= Leptospiroz bir bakışta
-|% 20 16 36 28
-| Evre | Zaman | Bulgu | Tanı örneği
-| Leptospiremik | 1. hafta | Ani ateş, baş ve baldır ağrısı, konjonktival sufüzyon (kırmızı göz) | Kan kültürü, PCR
-| İmmün | 2. hafta ve sonrası | Aseptik menenjit, üveit; ağır olguda Weil (sarılık, böbrek yetmezliği, kanama) | İdrar (PCR, kültür), serumda MAT
 
 ## 8.3 Şarbon (anthrax) ve veba
 ### Şarbon: toprakta bekleyen spor
@@ -95,14 +83,14 @@ Leptospiroz tropik ve ılıman bölgelerde yaygın bir zoonozdur; dünyada yıld
 **Virülans (adım adım).**
 1. Spor deriden, solunum ya da sindirim yolundan girer ve makrofaja alınır.
 2. Makrofaj içinde sporlar çimlenir; bakteri çoğalır ve ==**poli-D-glutamik asit kapsülü**== fagositozdan korur.
-3. Üç toksin birlikte çalışır: koruyucu antijen (hücreye giriş kapısı açar), ödem faktörü (hücre içi cAMP'yi artırıp doku ödemi yapar) ve letal faktör (makrofajı öldürür, bağışıklığı çökertir).
+3. Üç toksin birlikte çalışır: ~~koruyucu antijen (hücreye giriş kapısı açar), ödem faktörü (hücre içi cAMP'yi artırıp doku ödemi yapar) ve letal faktör (makrofajı öldürür, bağışıklığı çökertir)~~.
 
 **Klinik formlar.**
-- **Kutanöz (olguların yaklaşık %95'i):** küçük kaşıntılı papül, vezikül, ardından ==ortası siyah nekrotik, çevresi ödemli, hızla ilerleyen **ağrısız** lezyon (eskar)==; halk arasında "kara kabuk" ya da şarbon. Ağrısızlık ayırıcı tanıda önemlidir (stafilokok ve streptokok ülserleri ağrılıdır); kesin mekanizma bilinmez, doku nekrozunun ve toksinlerin sinir uçlarını etkilediği düşünülür.
+- **Kutanöz (olguların yaklaşık %95'i):** küçük kaşıntılı papül, vezikül, ardından ==ortası siyah nekrotik, çevresi ödemli, hızla ilerleyen **ağrısız** lezyon (eskar)==; halk arasında "kara kabuk" ya da şarbon. ~~Ağrısızlık ayırıcı tanıda önemlidir (stafilokok ve streptokok ülserleri ağrılıdır)~~; kesin mekanizma bilinmez, doku nekrozunun ve toksinlerin sinir uçlarını etkilediği düşünülür.
 - **Gastrointestinal:** az pişmiş hasta hayvan eti; ateş, kanlı ishal ya da orofaringeal ülser; ölüm oranı yüksektir.
 - **İnhalasyon:** spor soluma; mediastende genişleme, hemorajik menenjit; çok ağır seyreder (yün ve post işçilerinde klasik; biyolojik silah senaryosu).
 
-**Tanı ve tedavi.** Eskar kenarından alınan örnekte Gram boyamada büyük Gram-pozitif çomaklar; kültür; PCR. Tedavi siprofloksasin ya da doksisiklindir (duyarlı suşta penisilin); ağır olguda birden fazla antibiyotik ve antitoksin eklenir. Korunma: hayvan aşılaması, ölü hayvanın açılmaması (hava ile temas sporu oluşturur), enfekte leşin yakılması ya da kireçle gömülmesi, risk altındaki kişilere aşı.
+**Tanı ve tedavi.** Eskar kenarından alınan örnekte Gram boyamada büyük Gram-pozitif çomaklar; kültür; PCR. ~~Tedavi siprofloksasin ya da doksisiklindir (duyarlı suşta penisilin)~~; ağır olguda birden fazla antibiyotik ve antitoksin eklenir. Korunma: hayvan aşılaması, ~~ölü hayvanın açılmaması (hava ile temas sporu oluşturur)~~, enfekte leşin yakılması ya da kireçle gömülmesi, risk altındaki kişilere aşı.
 
 **Türkiye ve ayırıcı tanı.** Şarbon Türkiye'de bugün de sürer; olgular çoğunlukla kutanöz biçimdedir ve hayvancılığın yoğun olduğu bölgelerde, hasta hayvanı kesen, yüzen ya da etini ve derisini işleyen kişilerde görülür. Eskar yapan başka hastalıklarla karışır (Akdeniz benekli ateşi, ülseroglandüler tularemi, çalılık tifüsü, deri layşmanyozu); şarbonu ayıran ağrısızlık, çevredeki belirgin ödem ve eskar kenarındaki büyük Gram-pozitif çomaklardır. Karşılaştırmalı tablo 8.5'tedir.
 
@@ -113,7 +101,6 @@ Leptospiroz tropik ve ılıman bölgelerde yaygın bir zoonozdur; dünyada yıld
 3. Aç kalan pire kan emmeye çalışır ama kanı yutamaz; kanı ve bakterileri yeniden konağın derisine kusar. Tıkanmış pire daha çok ısırır ve daha çok bulaştırır.
 4. Enfekte kemirgen ölünce pireler soğuyan cesedi terk eder ve insana geçer; bu yüzden salgınlar kemirgen ölümleriyle başlar.
 
-@GORSEL veba_dunya.png | 0.7 | Vebanın (Yersinia pestis) dünyadaki odakları. Veba sıçan piresiyle (Xenopsylla) bulaşır; bubon ve pnömonik formları vardır.
 
 **Klinik formlar:**
 - **Bubonik:** en sık; pire ısırığının yerel lenf nodunda (kasık, koltuk altı) ağrılı, sıcak, büyük şişlik (**bubo**) ve ateş.
@@ -121,18 +108,8 @@ Leptospiroz tropik ve ılıman bölgelerde yaygın bir zoonozdur; dünyada yıld
 - **Pnömonik:** solunum damlacıklarıyla insandan insana geçer; **en bulaşıcı ve en ölümcül** formdur ve ilk 24 saatte tedavi gerektirir.
 - **Gastrointestinal:** nadir; kontamine, az pişmiş etle.
 
-Tedavisiz bubonik vebanın ölüm oranı yaklaşık %30-60'tır; septisemik ve pnömonik form tedavisiz neredeyse her zaman ölümcüldür. **Tanı:** bubo aspiratı, kan ve balgam kültürü, Gram ya da Giemsa ile bipolar boyanma, F1 antijen testi, PCR. **Tedavi:** streptomisin ya da gentamisin; doksisiklin ve siprofloksasin alternatiftir; temaslıya doksisiklin profilaksisi. **Korunma:** salgın bölgesinde önce pireler öldürülür, sonra kemirgen kontrolüne geçilir; kemirgenler önce öldürülürse aç kalan pireler yeni konak olarak insana geçer. Pnömonik vebalı hasta damlacık önlemiyle izole edilir. **Ayırıcı tanı.** Bubo; ülseroglandüler tularemi, kedi tırmığı hastalığı, stafilokok lenfadeniti ve lenfogranüloma venereum ile karışır; endemik bölgeye seyahat, kemirgen ve pire teması ve çok hızlı seyir vebayı düşündürür. Veba bugün Afrika (özellikle Madagaskar ve Demokratik Kongo Cumhuriyeti) ve Peru'da sürmektedir: 2010-2015 yılları arasında dünyada 3248 olgu ve 584 ölüm bildirilmiştir.
+~~Tedavisiz bubonik vebanın ölüm oranı yaklaşık %30-60'tır~~; septisemik ve pnömonik form tedavisiz neredeyse her zaman ölümcüldür. **Tanı:** bubo aspiratı, kan ve balgam kültürü, Gram ya da Giemsa ile bipolar boyanma, F1 antijen testi, PCR. **Tedavi:** ~~streptomisin ya da gentamisin; doksisiklin ve siprofloksasin alternatiftir; temaslıya doksisiklin profilaksisi~~. **Korunma:** salgın bölgesinde önce pireler öldürülür, sonra kemirgen kontrolüne geçilir; ~~kemirgenler önce öldürülürse aç kalan pireler yeni konak olarak insana geçer~~. Pnömonik vebalı hasta damlacık önlemiyle izole edilir. **Ayırıcı tanı.** Bubo; ülseroglandüler tularemi, kedi tırmığı hastalığı, stafilokok lenfadeniti ve lenfogranüloma venereum ile karışır; endemik bölgeye seyahat, kemirgen ve pire teması ve çok hızlı seyir vebayı düşündürür. Veba bugün Afrika (özellikle Madagaskar ve Demokratik Kongo Cumhuriyeti) ve Peru'da sürmektedir: 2010-2015 yılları arasında dünyada 3248 olgu ve 584 ölüm bildirilmiştir.
 
-|= Şarbon ve veba bir bakışta
-|% 18 41 41
-| Özellik | Şarbon (*B. anthracis*) | Veba (*Y. pestis*)
-| Bakteri | Büyük Gram-pozitif, sporlu, kapsüllü çomak | Gram-negatif kokobasil; uçlarından koyu boyanır ("güvenlik iğnesi")
-| Kaynak | Hasta otçul hayvan, derisi, yünü ve eti; toprakta yıllarca bekleyen spor | Kemirgen ve sıçan piresi (*Xenopsylla cheopis*)
-| İnsana geçiş | Deri teması, sporun solunması, az pişmiş et; insandan insana geçmez | Pire ısırığı (bubonik); damlacık (pnömonik, insandan insana)
-| En sık form | Kutanöz (yaklaşık %95) | Bubonik
-| Tipik bulgu | Ağrısız siyah eskar ve çevresinde ödem | Ağrılı, sıcak, büyük lenf nodu (bubo)
-| İlaç | Siprofloksasin ya da doksisiklin | Streptomisin ya da gentamisin
-| Korunma | Hayvan aşısı; hasta leşin açılmaması; risk altındaki kişiye insan aşısı | Önce pire sonra kemirgen kontrolü; temaslıya doksisiklin
 
 ## 8.4 Diğer zoonotik bakteriler
 Bu başlıkta, önceki başlıklara girmeyen yedi konu birlikte ele alınır: at kaynaklı ruam, toprak ve sudan geçen melioidoz, evcil kuşlardan psittakoz, kemirgen ısırığı hastalıkları, ılık deniz suyu ve çiğ deniz ürünüyle bulaşan *Vibrio vulnificus*, sığır sütü ve sığırla geçen zoonotik mikobakteriler ve tıbbi sülükle bulaşan *Aeromonas*. Her birinin kaynağı farklıdır; bu yüzden her biri önce kaynağıyla, sonra mekanizmasıyla öğrenilir. Bölüm sonundaki 8.5, hepsini kaynak, etken, klinik ipucu ve tedavi sırasıyla yan yana koyar.
@@ -164,16 +141,15 @@ Ateş, titreme, kas ağrısı ve burun mukozasında ülser eşlik edebilir. Tan�
 - Beyne yerleşirse **menenjit, ensefalit** ya da beyin apsesi olur.
 ==Hepatosplenomegali, artrit ve menenjitle seyreden, biyolojik silah olarak anılan ağır tablo melioidozdur (*B. pseudomallei*).==
 
-**Tanı.** Kan, balgam, apse sıvısı, boğaz sürüntüsü ve idrardan kültür esastır; selektif besiyeri (Ashdown) kullanılır. Ticari tanımlama sistemleri *B. pseudomallei*'yi sıklıkla *Pseudomonas* ya da başka bir *Burkholderia* türü olarak yanlış adlandırabildiği için laboratuvara melioidozdan şüphelenildiği söylenmelidir. Seroloji ve PCR rutin kullanım için yeterince duyarlı ve özgül değildir.
+**Tanı.** Kan, balgam, apse sıvısı, boğaz sürüntüsü ve idrardan kültür esastır; ~~selektif besiyeri (Ashdown) kullanılır~~. Ticari tanımlama sistemleri *B. pseudomallei*'yi sıklıkla *Pseudomonas* ya da başka bir *Burkholderia* türü olarak yanlış adlandırabildiği için laboratuvara melioidozdan şüphelenildiği söylenmelidir. Seroloji ve PCR rutin kullanım için yeterince duyarlı ve özgül değildir.
 
 **Tedavi.** Melioidoz iki aşamada tedavi edilir; bunun nedeni bakterinin dokulardan kolay silinmemesi ve tedavi erken bırakılırsa yeniden çoğalmasıdır (nüks):
-1. **Yoğun faz (en az 10-14 gün):** damar yoluyla seftazidim ya da bir karbapenem (meropenem); septik şokta ve sinir sistemi tutulumunda meropenem tercih edilir. Apseler boşaltılır.
-2. **Eradikasyon fazı** (bakteriyi vücuttan tamamen temizleme; toplam tedavi 12-20 hafta, yani yaklaşık 3-6 ay): ağızdan trimetoprim-sulfametoksazol (bazı rejimlerde doksisiklinle birlikte). Faz kısa tutulursa nüks sık olur.
+1. **Yoğun faz (en az 10-14 gün):** ~~damar yoluyla seftazidim ya da bir karbapenem (meropenem)~~; septik şokta ve sinir sistemi tutulumunda meropenem tercih edilir. Apseler boşaltılır.
+2. **Eradikasyon fazı** (bakteriyi vücuttan tamamen temizleme; toplam tedavi 12-20 hafta, yani yaklaşık 3-6 ay): ~~ağızdan trimetoprim-sulfametoksazol (bazı rejimlerde doksisiklinle birlikte)~~. Faz kısa tutulursa nüks sık olur.
 Ruamda da seftazidim, karbapenem ve trimetoprim-sulfametoksazol kullanılır; ancak ruam çok seyrek olduğu için bu tedavinin kanıtı sınırlıdır.
 
 **Korunma.** İkisi için de aşı yoktur. Melioidozun endemik olduğu bölgelerde diyabetli ve yaralı kişilerin çamurlu su ve toprakla çıplak temastan kaçınması, çeltik tarlasında koruyucu bot ve eldiven kullanması gerekir. Ruamda hasta hayvanların bulunması, itlafı ve hayvan hareketlerinin denetimi, laboratuvarda biyogüvenlik önlemleri esastır.
 
-@DIKKAT Ruam ile melioidoz karıştırılır | İki hastalığın adı birbirine benzer, etkenleri aynı cinstendir ve ikisi de Gram-negatif, oksidaz pozitif çomaktır; ayırmanın yolu kaynağı eşleştirmektir. *B. mallei* ("mallei", at hastalığı için kullanılan "malleus" sözcüğünden gelir) hareketsizdir, ata bağlıdır ve deride nodül-ülser-apse yapar. *B. pseudomallei* ("sahte mallei": *B. mallei*'ye benzeyen ama ayrı bir tür) hareketlidir, toprak ve sudan gelir, diyabetlide pnömoni ve iç organ apseleri yapar.
 
 ### Psittakoz (papağan hastalığı)
 **Etken ve neden hücre içine giren ilaç gerekir.** Psittakozun etkeni *Chlamydia psittaci*'dir; eski sınıflamada ve sunumda aynı bakteri *Chlamydophila psittaci* adıyla geçer. "*Legionella psittaci*" diye bir etken yoktur; *Legionella* su sistemlerinden bulaşan ayrı bir cinstir. Klamidyalar zorunlu hücre içi bakterilerdir (konak hücrenin dışında çoğalamazlar) ve iki biçimde yaşar:
@@ -190,9 +166,9 @@ Bakteri hücrenin içinde yaşadığı için ilacın hücreye girebilmesi gereki
 - Ağır olguda miyokardit, endokardit, ensefalit ve çoklu organ yetmezliği görülür.
 Atipik pnömonide tablo, etkenin hücre içinde olması ve akciğer dışı organlara da yayılması nedeniyle penisilinlere yanıt vermez; zoonotik atipik pnömoni etkenleri üçtür: *C. psittaci* (kuş), *F. tularensis* (tavşan, kene; Bölüm 7.5) ve *C. burnetii* (koyun, keçi, sığır; Bölüm 7.2). Toplum kökenli pnömonilerin yaklaşık %1'i psittakozdur; kuşla temas öyküsü tanıyı akla getiren tek ipucudur.
 
-**Tanı.** Kuş teması öyküsü, çift serum örneğinde mikroimmünfloresan ya da kompleman birleşmesi ile antikor titresinde dört kat artış ve solunum örneğinde PCR ile konur. Kültür laboratuvar çalışanları için tehlikeli olduğundan rutinde yapılmaz.
+**Tanı.** Kuş teması öyküsü, ~~çift serum örneğinde mikroimmünfloresan ya da kompleman birleşmesi ile antikor titresinde dört kat artış~~ ve solunum örneğinde PCR ile konur. ~~Kültür laboratuvar çalışanları için tehlikeli olduğundan rutinde yapılmaz~~.
 
-**Tedavi ve korunma.** Tedavi **doksisiklindir** (gebe ve çocukta makrolid, örneğin azitromisin). Kuşlar karantinaya alınır ve tedavi edilir; kafes temizlenirken yüzey ıslatılır ve maske kullanılır; kuş ticaretinde denetim, hasta kuşların hastaneye bildirilmesi korunma önlemleridir. ==Kuş ticaretiyle ilişkili zoonozun etkeni *Chlamydia (Chlamydophila) psittaci*'dir.==
+**Tedavi ve korunma.** Tedavi **doksisiklindir** (~~gebe ve çocukta makrolid, örneğin azitromisin~~). Kuşlar karantinaya alınır ve tedavi edilir; kafes temizlenirken yüzey ıslatılır ve maske kullanılır; kuş ticaretinde denetim, hasta kuşların hastaneye bildirilmesi korunma önlemleridir. ==Kuş ticaretiyle ilişkili zoonozun etkeni *Chlamydia (Chlamydophila) psittaci*'dir.==
 
 ### Kemirgen ısırığı hastalıkları: sodoku ve Haverhill ateşi
 Fare ve sıçan ısırığıyla (ya da tırmığıyla) insana iki farklı bakteri geçer ve ikisi de aynı adla, "fare ısırığı hastalığı", anılır:
@@ -220,7 +196,7 @@ Fare ve sıçan ısırığıyla (ya da tırmığıyla) insana iki farklı bakter
 - **Yara enfeksiyonu:** açık yaranın ılık deniz suyuyla ya da deniz ürünü artıklarıyla teması; ==hızlı ilerleyen selülit, nekrotizan fasiit ve septisemi==.
 - **Sınırlı gastroenterit:** karın ağrısı ve ishal; ağır tablo değildir.
 
-**Tedavi ve korunma.** Hiç gecikmeden (şüphe yeterlidir) **doksisiklin ile üçüncü kuşak sefalosporin (seftriakson ya da sefotaksim)** ya da florokinolon başlanır; yara enfeksiyonunda ilk 12-24 saatte cerrahi debridman ve gerekirse fasiyotomi yapılır, çünkü geç cerrahi ölüm riskini artırır. Karaciğer hastalarının çiğ istiridye yememesi, açık yarayla deniz suyuna girmemesi ve deniz ürünlerinin iyi pişirilmesi korur.
+**Tedavi ve korunma.** Hiç gecikmeden (şüphe yeterlidir) **doksisiklin ile üçüncü kuşak sefalosporin (seftriakson ya da sefotaksim)** ya da florokinolon başlanır; ~~yara enfeksiyonunda ilk 12-24 saatte cerrahi debridman ve gerekirse fasiyotomi yapılır~~, çünkü geç cerrahi ölüm riskini artırır. Karaciğer hastalarının çiğ istiridye yememesi, açık yarayla deniz suyuna girmemesi ve deniz ürünlerinin iyi pişirilmesi korur.
 
 ### Zoonotik ve çevresel mikobakteriler
 Mikobakteriler, hücre duvarı mikolik asitçe zengin, asido-rezistan çomaklardır. Bunlardan yalnızca biri, ==*Mycobacterium bovis*, zoonotik mikobakteriler arasında en sık izole edilen==dir; geri kalanların çoğu çevresel bakteridir ve hayvandan bulaşmaz. Aşağıdaki tablo hangisinin nereden geldiğini ayırır:
@@ -243,7 +219,7 @@ Mikobakteriler, hücre duvarı mikolik asitçe zengin, asido-rezistan çomaklard
 
 **Etken ve öteki hastalıkları.** *Aeromonas*, tatlı sularda (göl, nehir, kuyu) yaşayan Gram-negatif, oksidaz pozitif, fermentatif ve hareketli bir çomaktır. Yalnızca sülükte değil, tatlı su ile kirlenmiş yaralarda (selülit, miyonekroz) ve su ya da gıdayla bulaşan sulu ya da kanlı ishalde de etkendir.
 
-**Tedavi ve korunma.** Sülük uygulanan hastaya **antibiyotik profilaksisi** verilir. Sülük kaynaklı *Aeromonas* suşları florokinolonlara (siprofloksasin), trimetoprim-sulfametoksazole, aminoglikozitlere ve üçüncü kuşak sefalosporinlere duyarlıdır; amoksisilin-klavulanata ve ikinci kuşak sefalosporinlere dirençli olabildiği için profilakside bu ilaçlar seçilmez. Tedavi aynı ilaçlarla yapılır; bölgenin temizliği ve enfeksiyon bulgularının yakın izlemi gerekir.
+**Tedavi ve korunma.** Sülük uygulanan hastaya **antibiyotik profilaksisi** verilir. Sülük kaynaklı *Aeromonas* suşları florokinolonlara (siprofloksasin), trimetoprim-sulfametoksazole, aminoglikozitlere ve üçüncü kuşak sefalosporinlere duyarlıdır; ~~amoksisilin-klavulanata ve ikinci kuşak sefalosporinlere dirençli olabildiği için profilakside bu ilaçlar seçilmez~~. Tedavi aynı ilaçlarla yapılır; bölgenin temizliği ve enfeksiyon bulgularının yakın izlemi gerekir.
 
 ## 8.5 Bölüm 8'in ayırt etme tabloları
 Zoonotik bakteri sorularının çoğu aynı yoldan çözülür: önce kaynak (hangi hayvan, hangi çevre, hangi vektör), sonra etken, sonra klinik ipucu ve tedavi. Aşağıdaki üç tablo bu sırayı izler.
@@ -312,16 +288,6 @@ E) Tedavi gerekmez, kendiliğinden geçer
 D: B
 X: B doğrudur. Eritema migrans Lyme hastalığının tipik deri bulgusudur ve tanı klinik olarak konur; erken evrede antikorlar henüz çıkmamış olabilir, bu yüzden serolojiyi beklemek tedaviyi geciktirir. Doksisiklin erken lokalize hastalıkta yeterlidir.
 X: A yanlıştır: seroloji erken evrede negatif olabilir. C yanlıştır: damar yolu seftriakson menenjit, karditte ve ileri nörolojik tutulumda gerekir; burada yoktur. D yanlıştır: aminoglikozit Borrelia'ya etkisizdir. E yanlıştır: tedavi edilmeyen enfeksiyon geç evrede artrit, karditis ve sinir sistemi hastalığına ilerleyebilir.
-T: Lyme döngüsünde yanlış ifade
-S: Lyme hastalığının döngüsü ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?
-A) İnsana en çok kenenin nimf evresi bulaştırır
-B) Küçük kemirgenler bakterinin rezervuarıdır
-C) Geyik bakterinin başlıca rezervuarıdır
-D) Kenenin birkaç gün yapışık kalması bulaş riskini artırır
-E) Larva bakteriyi ilk kan emişinde kemirgenden alır
-D: C
-X: C yanlıştır (yanlış olan ifade budur). Geyik erişkin kenenin beslenip çiftleştiği üreme konağıdır, bakterinin rezervuarı değildir; bakteriyi kemirgen ve kuşlar taşır ve larva bu konaklardan alır.
-X: A doğrudur: nimf haşhaş tohumu kadar küçük olduğundan fark edilmez. B doğrudur: kemirgenler asıl rezervuardır. D doğrudur: bakteri kenenin bağırsağında beklediği için kene kan emmeye başladıktan 1-2 gün sonra tükürük bezine geçer; erken çıkarma bulaşı büyük ölçüde engeller. E doğrudur: transovaryan geçiş çok azdır, larva bakteriyi ilk kan emişinde alır.
 T: Dönek ateşte ateşsiz dönem
 S: Savaş bölgesinden gelen mülteci kampındaki bir hastada ani ateş, titreme ve baş ağrısı vardır; ateşli dönemde periferik yaymada spiroket görülmüştür. Beş gün sonra ateşi düşen hasta bir hafta sonra yeniden ateşlenmiştir. Ateşin tekrarlamasını en iyi hangi mekanizma açıklar?
 A) Bakteri bulundukları dokuda gizlenir ve her hafta yeniden çoğalır
@@ -342,26 +308,6 @@ E) Beyin-omurilik sıvısında Gram boyası
 D: B
 X: B doğrudur. Hastalığın ilk haftasında bakteri kanda dolaşır (leptospiremi); bu dönemde kan kültürü ve PCR tanı koydurur, antikorlar henüz oluşmamıştır.
 X: A yanlıştır: MAT bir antikor testidir; antikorlar ancak birinci haftanın sonunda çıkar, üçüncü günde sonuç negatif olabilir. İdrarda etken de ikinci haftadan itibaren saptanır. C yanlıştır: leptospira gaitayla atılmaz. D yanlıştır: etken asido-rezistan değildir ve akciğerde yerleşmez. E yanlıştır: ilk evrede BOS tanıya katkı vermez ve etken Gram boyasıyla görülemez.
-T: Şarbonda eskar ve tedavi
-S: Hayvan postu işleyen 45 yaşındaki bir işçinin elinde iki gün önce kaşıntılı bir papül olarak başlayan, şimdi ortası siyah, çevresi belirgin ödemli, ağrısız bir lezyon vardır. Lezyonun kenarından alınan örnekte büyük Gram-pozitif çomaklar görülmüştür. En uygun tedavi hangisidir?
-A) Gentamisin
-B) Streptomisin
-C) Siprofloksasin ya da doksisiklin
-D) Vankomisin
-E) Trimetoprim-sulfametoksazol
-D: C
-X: C doğrudur. Tablo kutanöz şarbonu (*Bacillus anthracis*) gösterir; siprofloksasin ya da doksisiklin birinci basamak ilaçlardır (duyarlı suşta penisilin de kullanılır).
-X: A yanlıştır: aminoglikozitler şarbonda ilk seçenek değildir. B yanlıştır: streptomisin vebada kullanılır. D yanlıştır: Gram-pozitif çomaklar olmasına rağmen birinci basamak ilaç değildir. E yanlıştır: şarbon için standart tedavi değildir.
-T: Vebanın bulaşı
-S: Madagaskar'a seyahat eden bir kişide kasıkta ağrılı, büyük, sıcak lenf düğümü ve ateş gelişmiştir. Aspirat örneğinde Gram-negatif, uçlarından koyu boyanan kokobasiller görülmüştür. Aşağıdakilerden hangisi doğrudur?
-A) Etken kemirgenlerin idrarıyla kirli suyla bulaşır
-B) Bakteri pirenin ön midesinde çoğalıp geçidi tıkar; aç kalan pire kan emerken bakteriyi konağa geri kusar
-C) Bulaş yalnızca kene ısırığıyla olur
-D) İnsandan insana bulaşabilen tek form bubonik formdur
-E) İlk seçilecek tedavi seftazidimdir
-D: B
-X: B doğrudur. Tıkanmış pire kanı yutamaz, kanı ve bakterileri ısırdığı konağa geri kusar; tıkanmış pire daha çok ısırdığı için bulaşı artırır. Tablo bubonik vebadır (*Yersinia pestis*).
-X: A yanlıştır: bu leptospirozun bulaşıdır. C yanlıştır: vebanın vektörü sıçan piresidir. D yanlıştır: insandan insana damlacıkla geçen form pnömonik vebadır. E yanlıştır: tedavi streptomisin ya da gentamisindir; seftazidim melioidoz ilacıdır.
 T: Melioidozda etken ve tedavi
 S: Kuzeydoğu Tayland'da çeltik tarlasında çalışan, kontrolsüz diyabeti olan 55 yaşında bir erkek yüksek ateş ve pnömoni ile başvuruyor. Karaciğerde apseler saptanıyor. Kan kültüründe Gram-negatif, oksidaz pozitif, hareketli çomak üremiş; ticari sistem "Pseudomonas" demiştir. En olası etken ve tedavi hangisidir?
 A) *B. mallei*; yalnızca doksisiklin
@@ -372,26 +318,6 @@ E) *Francisella tularensis*; gentamisin
 D: B
 X: B doğrudur. Toprak ve su teması, diyabet, pnömoni, iç organ apsesi ve hareketli oksidaz pozitif çomak melioidozu (*B. pseudomallei*) gösterir; ticari sistemler bu bakteriyi sık sık Pseudomonas diye adlandırır. Tedavi iki aşamalıdır: damar yoluyla seftazidim ya da meropenemle yoğun faz, sonra nüksü önlemek için uzun süreli trimetoprim-sulfametoksazol.
 X: A yanlıştır: *B. mallei* hareketsizdir ve ata bağlıdır; tek başına doksisiklin yetersizdir. C yanlıştır: çeltik tarlası ve diyabet öyküsü, pnömoni ve iç organ apsesi *B. pseudomallei*'yi gösterir; ticari sistemin "Pseudomonas" demesi bu bakteride bilinen bir yanılgıdır ve ağır enfeksiyonda tek başına siprofloksasin yeterli tedavi değildir. D yanlıştır: *Y. pestis* hareketsiz ve oksidaz negatiftir, kaynağı pire ve kemirgendir. E yanlıştır: *F. tularensis* küçük kokobasildir, sistein içeren besiyeri ister ve kaynağı tavşan, kemirgen ve kenedir.
-T: Evcil kuştan gelen pnömoni
-S: Pet dükkânında çalışan 40 yaşındaki bir kadında beş gündür ateş, titreme, baş ağrısı ve kuru öksürük vardır. Muayenede dalağı palpe ediliyor, ateşine göre nabzı yavaştır; akciğer grafisinde tek lobda konsolidasyon, beyaz küre normaldir. Penisilin G'ye yanıt alınamamıştır. En olası etken ve tedavi hangisidir?
-A) *Streptococcus pneumoniae*; yüksek doz penisilin
-B) *Chlamydia (Chlamydophila) psittaci*; doksisiklin
-C) *Legionella psittaci*; ampisilin
-D) *Mycoplasma pneumoniae*; seftriakson
-E) *Coxiella burnetii*; amoksisilin
-D: B
-X: B doğrudur. Evcil kuşlarla temas, atipik pnömoni, splenomegali, ateşe göre göreceli bradikardi ve beta-laktama yanıtsızlık psittakozu gösterir; hücre içi bakteri olduğu için doksisiklin gibi hücreye geçen bir ilaç gerekir.
-X: A yanlıştır: pnömokok penisiline yanıt verir ve beyaz küre yüksektir. C yanlıştır: "Legionella psittaci" diye bir etken yoktur ve ampisilin hücre içi bakteriye etkisizdir. D yanlıştır: seftriakson hücre içi bakteriye etkisizdir. E yanlıştır: Q ateşinde hayvan doğumu ve süt öyküsü vardır; amoksisilin etkisizdir.
-T: Fare ısırığı sonrası ateş
-S: Evinde evcil sıçan besleyen bir kişi ısırıldıktan iki hafta sonra, iyileşmiş görünen ısırık yerinin yeniden şiştiğini, ülserleştiğini ve bölgesel lenfadenopati ile ateş ataklarının başladığını fark ediyor. Etkenle ilgili aşağıdakilerden hangisi doğrudur?
-A) Etken yapay besiyerinde kolayca üretilir
-B) Etken *Spirillum minus*'tur; yapay besiyerinde üretilemez ve tedavide penisilin kullanılır
-C) Etken *Pasteurella multocida*'dır; ilk 24 saatte tablo gelişir
-D) Etken *Bartonella henselae*'dir; tedavide doksisiklin zorunludur
-E) Etken yalnızca kedilerden bulaşır
-D: B
-X: B doğrudur. Kemirgen ısırığı, kuluçka döneminden sonra iyileşmiş yaranın yeniden ülserleşmesi ve ateş atakları sodokuyu (*S. minus*) gösterir; bu spiral bakteri kültürde üremediği için karanlık alanda ya da boyalı yaymada aranır.
-X: A yanlıştır: *S. minus* üretilemez. C yanlıştır: *Pasteurella* kedi ve köpek ısırığında ilk 24 saatte hızlı selülit yapar. D yanlıştır: *B. henselae* kedi tırmığı hastalığının etkenidir. E yanlıştır: sodoku kemirgenden geçer.
 T: Çiğ istiridye sonrası şok
 S: Alkole bağlı sirozu olan 58 yaşındaki bir hasta, çiğ istiridye yedikten bir gün sonra ani ateş, titreme ve tansiyon düşüklüğü ile getiriliyor; bacaklarında hemorajik büller vardır. Aşağıdakilerden hangisi en uygun yaklaşımdır?
 A) *V. cholerae*; yalnızca oral sıvı
@@ -402,35 +328,5 @@ E) *Listeria*; ampisilin
 D: B
 X: B doğrudur. Sirozlu kişide çiğ istiridye sonrası septik şok ve hemorajik büller *V. vulnificus* septisemisini gösterir; ölüm ilk 48-72 saatte olabildiği için tedavi şüpheyle ve hemen başlanır, yumuşak doku tutulumunda erken debridman yapılır.
 X: A yanlıştır: kolera ishalle seyreder ve sepsis yapmaz. C yanlıştır: *Salmonella* bu tabloyu hemorajik bül ile yapmaz ve gentamisin ilk seçenek değildir. D yanlıştır: *Aeromonas* tatlı su ve sülükle ilişkilidir. E yanlıştır: *Listeria* süt ürünleri, gebelik ve ileri yaşta menenjit yapar.
-T: Zoonotik tüberküloz ve ilaç
-S: Her gün pastörize edilmemiş süt içen 46 yaşındaki bir çiftçide servikal lenfadenit saptanıyor ve kültürde *Mycobacterium tuberculosis* kompleksi izole ediliyor; tür *M. bovis* olarak belirlenmiştir. Standart dört ilaçlı rejimde hangi ilaç etkisizdir?
-A) İzoniyazid
-B) Rifampisin
-C) Etambutol
-D) Pirazinamid
-E) Streptomisin
-D: D
-X: D doğrudur. *M. bovis* pirazinamide doğal (kalıtsal) dirençlidir; bu yüzden tedavi izoniyazid, rifampisin ve etambutolle daha uzun süre verilir.
-X: A, B, C ve E yanlıştır: bu ilaçlar *M. bovis*'e etkilidir; doğal direnç yalnızca pirazinamide aittir.
-T: Sülük uygulanan hastada enfeksiyon
-S: Parmak replantasyonu yapılan bir hastada venöz konjesyon için tıbbi sülük uygulanıyor. Üçüncü günde replante parmakta selülit ve ateş gelişiyor. En olası etken ve profilaksi seçeneği hangisidir?
-A) *Staphylococcus aureus*; hiçbir profilaksi gerekmez
-B) *Aeromonas*; siprofloksasin, trimetoprim-sulfametoksazol ya da üçüncü kuşak sefalosporin
-C) *Pseudomonas aeruginosa*; yalnızca amoksisilin-klavulanat
-D) *Bacillus anthracis*; penisilin
-E) *Vibrio vulnificus*; doksisiklin
-D: B
-X: B doğrudur. Sülüğün bağırsağında yaşayan simbiyont *Aeromonas* yaraya geçer; sülük kaynaklı suşlar florokinolonlara, trimetoprim-sulfametoksazole, aminoglikozitlere ve üçüncü kuşak sefalosporinlere duyarlıdır.
-X: A yanlıştır: sülük kaynaklı enfeksiyonda en sık etken *Aeromonas*'tır ve profilaksi verilir. C yanlıştır: amoksisilin-klavulanata dirençli olabilir. D yanlıştır: şarbon hayvan ve spor kaynaklıdır. E yanlıştır: *V. vulnificus* deniz suyu ve deniz ürünüyle ilişkilidir.
-T: Isırık ve etken eşleştirmesi
-S: Splenektomili, alkol kullanan 60 yaşındaki bir erkek, köpeği tarafından ısırıldıktan iki gün sonra ateş, peteşi-purpura, hipotansiyon ve DIC tablosuyla yoğun bakıma alınıyor. Kan kültüründe yavaş üreyen ince, uzun Gram-negatif çomaklar görülmüştür. En olası etken hangisidir?
-A) *Pasteurella multocida*
-B) *Capnocytophaga canimorsus*
-C) *Bartonella henselae*
-D) *Streptobacillus moniliformis*
-E) *Erysipelothrix rhusiopathiae*
-D: B
-X: B doğrudur. Köpek ısırığından sonra asplenik ya da alkolik kişide fulminan sepsis ve DIC *Capnocytophaga canimorsus*'u gösterir; dalak kapsüllü bakterileri temizlemekte kritiktir ve yokluğunda bakteri kontrolsüz çoğalır.
-X: A yanlıştır: *Pasteurella* ilk 24 saatte hızlı selülit yapar, yavaş üreyen çomak değildir. C yanlıştır: kedi tırmığı hastalığının etkenidir ve lenfadenopati yapar. D yanlıştır: kemirgen ısırığından gelir. E yanlıştır: domuz, balık ve kümes hayvanıyla deri yaralanması sonrası erizipeloid yapar.
 @/YENISORU
 @SORULAR

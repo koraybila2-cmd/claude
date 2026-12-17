@@ -1,6 +1,5 @@
 # 13 | Lümen ve ürogenital protozoonlar, nitroimidazoller ve Pneumocystis | s13
 @KANCA Bir ilaç hem amipi, hem Giardia'yı, hem de dişçideki apse bakterisini öldürür; üstelik yanına bir kadeh şarap içerseniz sizi fena çarpar. Metronidazol tam böyle bir ilaçtır ve bu bölümün hastalıklarının çoğunu aynı ilaç tedavi eder. Önceki bölümlerin protozoonları kana ve dokuya girer; bu bölümdekiler ise çoğunlukla bağırsağın ya da genital yolun içinde, yani lümende kalır. Lümende yaşayan bir parazit için dışkıyı, kanda yaşayan için kanı incelersiniz; hangi ilacın hangi parazite yetip hangisine yetmeyeceğini de parazitin nerede yaşadığı belirler. || Modül 8 · Antiprotozoal sunumu
-@HEDEF Bir protozoonun kan-doku mu lümen mi olduğunu ve bunun tanı, bulaş ve ilaç seçimini nasıl belirlediğini açıklamak ;; Amebiyaz, giardiyaz, trikomoniyaz ve kriptosporidiyazı etken, bulaş, patogenez, klinik, tanı ve tedavi olarak ayırt etmek ;; Nitroimidazollerin mekanizmasını, kullanım alanlarını, yan etkilerini ve alkol etkileşimini kurmak ;; Amebiyazda doku ve lümen amibisitlerini ayırmak ;; Pneumocystis'in mantar olduğunu ve tedavisinin protozoon ilaçlarından farkını açıklamak
 @KAVRAMLAR
 Lümen | Bağırsağın ya da genital yolun iç boşluğu. Lümende yaşayan parazit dokuya girmez, kana geçmez.
 Kist | Protozoonun dış ortama dayanıklı, bulaştırıcı formu; çoğu lümen protozoonu kistle bulaşır.
@@ -24,7 +23,7 @@ Bir protozoonun nerede yaşadığı dört şeyi belirler: tanı için hangi örn
 
 Bu ayrımdan çıkan sonuçlar şunlardır. ==*Plasmodium falciparum* kan ve doku protozoonudur==; *Leishmania*, *Toxoplasma* ve *Babesia* da doku ve hücre içi yerleşimli protozoonlardır. ==*Giardia intestinalis* kan ve doku protozoonu değildir==: ince bağırsak lümeninde kalır, kana ve dokuya geçmez (13.3). ==*Balantidium coli* bir lümen protozoonudur==; kan-doku yerleşimli zoonozlar arasında sayılmaz, domuzdan dışkı-ağız yoluyla bulaşır (13.5). ==*Cryptosporidium parvum* transfüzyonla bulaşmaz==, çünkü transfüzyonla yalnızca kanda yaşayan etkenler geçer (*Plasmodium*, *Toxoplasma*, *Babesia*, *L. donovani*, *Trypanosoma cruzi*, *Wuchereria* mikrofilaryası); *Cryptosporidium* ince bağırsak epitelinde yaşar (13.5). ==*Enterobius vermicularis* kanda yerleşip yaşamaz==; bu bir protozoon değil, bağırsak lümeninde yaşayan bir helminttir (kıl kurdu), dişisi geceleri anüs çevresine yumurta bırakır.
 
-Sınıflamada aldatıcı iki etken vardır. *Entamoeba histolytica* iki yüzlüdür: lümende yaşayan çoğu amipten farklı olarak dokuya da girer. *Sarcoptes scabiei* ise protozoon değil bir akardır ve hücre içinde yaşamaz; derinin ölü hücre tabakasında tünel açar (5.4). Bazı sınavlarda "doku ve hücre içi yerleşimli" etkenler arasında sayılması, deride yaşıyor olmasındandır; bu tanım standart sınıflamayla uyuşmaz (Notlar).
+Sınıflamada aldatıcı iki etken vardır. *Entamoeba histolytica* iki yüzlüdür: ==hem dokuda hem bağırsak lümeninde yerleşir==; lümende yaşayan çoğu amipten farklı olarak dokuya da girer. *Sarcoptes scabiei* ise protozoon değil bir akardır ve hücre içinde yaşamaz; derinin ölü hücre tabakasında tünel açar (5.4). Bazı sınavlarda "doku ve hücre içi yerleşimli" etkenler arasında sayılması, deride yaşıyor olmasındandır; bu tanım standart sınıflamayla uyuşmaz (Notlar).
 
 ## 13.2 Amebiyaz: Entamoeba histolytica
 ### Tanım ve önem
@@ -37,7 +36,7 @@ Sınıflamada aldatıcı iki etken vardır. *Entamoeba histolytica* iki yüzlüd
 3. Trofozitler kalın bağırsak lümeninde yaşar ve çoğalır; çoğu kişide bu aşamada kalır (asemptomatik taşıyıcı).
 4. Lümende koşullar değişince trofozitler kist oluşturur ve kistler dışkıyla atılır; asıl bulaşıcı form budur. Trofozit mide asidiyle ve dış ortamda hızla ölür.
 
-Kist klorlamaya ve soğuğa dayanıklıdır; bu yüzden klorlu su yetmez, su filtre edilmeli ya da kaynatılmalıdır.
+~~Kist klorlamaya ve soğuğa dayanıklıdır; bu yüzden klorlu su yetmez, su filtre edilmeli ya da kaynatılmalıdır~~.
 
 ### Epidemiyoloji ve bulaş
 Bulaş dışkı-ağız yoluyladır: kontamine su, çiğ sebze, el; oral-anal cinsel temas da bulaştırır. Türkiye'de *E. histolytica* görülür, ama seyrektir. Enfekte kişilerin çoğu belirti vermez; yalnızca %10-20'sinde invaziv hastalık gelişir.
@@ -52,8 +51,8 @@ Bulaş dışkı-ağız yoluyladır: kontamine su, çiğ sebze, el; oral-anal cin
 - **Asemptomatik taşıyıcılık:** kist atılır; en sık görünümdür.
 - **Amebik kolit (dizanteri):** kanlı mukuslu ishal, kramp, tenezm; ateş genellikle azdır.
 - **Fulminan kolit:** toksik megakolon ve perforasyon.
-- **Ameboma:** kolonda (en sık çekum ve çıkan kolonda) kitle gibi granülomatöz doku; kolon kanseriyle karışır.
-- **Karaciğer apsesi:** ateş ve sağ üst kadran ağrısı; geçmiş kolit öyküsü olmayabilir. Akciğer, perikard ve beyin tutulumu nadirdir.
+- **Ameboma:** ==kolonda (en sık çekum ve çıkan kolonda)== kitle gibi granülomatöz doku; kolon kanseriyle karışır.
+- **Karaciğer apsesi:** ateş ve sağ üst kadran ağrısı; ~~geçmiş kolit öyküsü olmayabilir~~. Akciğer, perikard ve beyin tutulumu nadirdir.
 
 ### Tanı
 - Dışkı mikroskopisi kist ve trofozit gösterir, ama *E. histolytica* ile *E. dispar*'ı ayıramaz.
@@ -75,22 +74,11 @@ Tedavinin iki katmanı vardır: dokudaki amibi öldürmek ve lümende kalan amip
 | Klorokin | Yalnızca karaciğer (doku) | DNA baz çiftleri arasına girer; karaciğerde yoğunlaşır | Metronidazole yanıt vermeyen amebik karaciğer apsesinde eklenir. ==Kolonik amebiyazda etkisizdir==
 | Dihidroemetin, emetin | Doku (ağır amebik hepatit ve apse) | Ribozomal protein sentezini baskılar | Kardiyotoksik, kas güçsüzlüğü yapar; yedek ilaçtır. ==İntestinal amebiyazda kullanılmaz==
 
-Karaciğer apsesinde nitroimidazolün süresi 5-10 gündür; yanıt 5-7 günde gelmezse, apse büyükse (>5 cm) ya da yırtılma tehdidi varsa iğne aspirasyonu ya da drenaj eklenir. Asemptomatik kist taşıyıcısında yalnızca lümen amibisiti verilir.
+~~Karaciğer apsesinde nitroimidazolün süresi 5-10 gündür~~; yanıt 5-7 günde gelmezse, apse büyükse (>5 cm) ya da yırtılma tehdidi varsa iğne aspirasyonu ya da drenaj eklenir. ~~Asemptomatik kist taşıyıcısında yalnızca lümen amibisiti verilir~~.
 
 ### Korunma
 Güvenli içme suyu (kaynatma ya da filtre), el yıkama, sebze ve meyvenin yıkanması ve sanitasyon. Aşı yoktur.
 
-### Bir bakışta: amebiyaz
-|= Amebiyaz bir bakışta
-|% 22 78
-| Başlık | Özet
-| Etken | *Entamoeba histolytica* (kist: 4 çekirdek; trofozit eritrosit yutar)
-| Yerleşim | Kolon lümeni; invazyonda kolon duvarı ve karaciğer: ==hem dokuda hem bağırsak lümeninde yerleşir==
-| Bulaş | Kist; dışkı-ağız
-| Klinik | Dizanteri, ==ameboma en sık kolonda==, karaciğer apsesi
-| Tanı | Dışkı mikroskopisi, antijen, PCR; seroloji (apse)
-| Tedavi | Metronidazol, tinidazol ya da ornidazol artı lümen amibisiti (paromomisin, diloksanid)
-| Korunma | Temiz su, el hijyeni
 
 ## 13.3 Giardiyaz: Giardia intestinalis
 ### Tanım ve önem
@@ -104,19 +92,19 @@ Trofozit, iki çekirdeği ve ventral yüzünde **emme diski** olan, armut biçim
 4. Bağırsağın alt kısımlarında kist oluşur ve dışkıyla atılır.
 
 ### Epidemiyoloji ve bulaş
-Bulaş kontamine su (özellikle dere ve kuyu suyu), kamp ve gezi yoluyla, çocuk bakım evlerinde elle ve oral-anal cinsel temasla olur. Kist soğuk suda aylarca canlı kalır ve klora dirençlidir. Hayvanlar (kedi, köpek, sığır, kunduz) enfekte olabilir; bazı genotipler zoonotiktir.
+Bulaş kontamine su (özellikle dere ve kuyu suyu), kamp ve gezi yoluyla, çocuk bakım evlerinde elle ve oral-anal cinsel temasla olur. ~~Kist soğuk suda aylarca canlı kalır ve klora dirençlidir~~. Hayvanlar (kedi, köpek, sığır, kunduz) enfekte olabilir; bazı genotipler zoonotiktir.
 
 ### Patogenez ve klinik
-Parazit doku yıkımı yapmaz; hastalık yüzeye yapışmasının sonucudur: mikrovillusları kısaltır, disakkaridaz (laktaz) eksikliğine yol açar ve safra tuzlarını bozarak yağ emilimini engeller. Sonuç malabsorpsiyondur.
+Parazit doku yıkımı yapmaz; hastalık yüzeye yapışmasının sonucudur: ~~mikrovillusları kısaltır, disakkaridaz (laktaz) eksikliğine yol açar ve safra tuzlarını bozarak yağ emilimini engeller~~. Sonuç malabsorpsiyondur.
 - **Akut:** bulantı, şişkinlik, kramp ve **kötü kokulu, yağlı, köpüklü ishal**; ateş ve kanlı dışkı yoktur.
 - **Kronik:** aralıklı ishal, kilo kaybı, laktoz intoleransı, çocuklarda büyüme geriliği.
 - Birçok kişide belirtisizdir.
 
 ### Tanı
-Dışkıda kist ve trofozit mikroskopisi (atılım aralıklıdır; üç ayrı gün örnek alınır); dışkı antijen testi ve PCR en duyarlıdır; gerekirse duodenal aspirasyon.
+Dışkıda kist ve trofozit mikroskopisi (atılım aralıklıdır; üç ayrı gün örnek alınır); ~~dışkı antijen testi ve PCR en duyarlıdır~~; gerekirse duodenal aspirasyon.
 
 ### Tedavi
-==Giardiyazda ilk tercih edilen ilaç metronidazoldür== (250 mg günde 3 kez 5-7 gün); tinidazol (tek doz 2 g) ve ornidazol aynı grubun alternatifleridir. Dirençli olgularda kinakrin kullanılabilir; DNA'ya girerek nükleik asit sentezini bozar ve enerji metabolizmasını etkiler. Gebelikte paromomisin tercih edilir. Nitroimidazollerin ayrıntısı 13.6'dadır.
+==Giardiyazda ilk tercih edilen ilaç metronidazoldür== (250 mg günde 3 kez 5-7 gün); ~~tinidazol (tek doz 2 g) ve ornidazol aynı grubun alternatifleridir~~. Dirençli olgularda kinakrin kullanılabilir; DNA'ya girerek nükleik asit sentezini bozar ve enerji metabolizmasını etkiler. ~~Gebelikte paromomisin tercih edilir~~. Nitroimidazollerin ayrıntısı 13.6'dadır.
 
 ### Korunma
 Güvenli su (kaynatma ya da filtre), el yıkama; çocuk bakım evlerinde hijyen.
@@ -126,7 +114,7 @@ Güvenli su (kaynatma ya da filtre), el yıkama; çocuk bakım evlerinde hijyen.
 **Trikomoniyaz**, *Trichomonas vaginalis*'in genital yolda yerleşmesiyle oluşan, dünyada en sık görülen virüs dışı cinsel yolla bulaşan enfeksiyondur. Kadında vajinit ve servisit, erkekte üretrit yapar; gebelikte erken doğuma ve düşük doğum ağırlığına, HIV bulaş riskinde artışa yol açar.
 
 ### Etken ve bulaş
-Etken kamçılı, armut biçimli bir trofozittir (dört serbest kamçı ve dalgalı bir zar). ==*T. vaginalis*'in kist formu yoktur; yalnız trofozit vardır==. Çoğu protozoon dış ortama dayanıklı kistle bulaşır; trofozit ise dış ortamda kısa yaşar. Bu yüzden *T. vaginalis* trofozitiyle ve doğrudan cinsel temasla bulaşır. Çamaşır ve tuvalet oturağıyla bulaşma çok seyrektir.
+Etken kamçılı, armut biçimli bir trofozittir (dört serbest kamçı ve dalgalı bir zar). ==*T. vaginalis*'in kist formu yoktur; yalnız trofozit vardır==. Çoğu protozoon dış ortama dayanıklı kistle bulaşır; trofozit ise dış ortamda kısa yaşar. Bu yüzden *T. vaginalis* trofozitiyle ve doğrudan cinsel temasla bulaşır. ~~Çamaşır ve tuvalet oturağıyla bulaşma çok seyrektir~~.
 
 ### Klinik
 - **Kadın:** köpüklü, sarı-yeşil, kötü kokulu akıntı; vulvovajinal kaşıntı ve yanma; disüri; vajinal pH yüksektir (>4,5); serviksin çilek benzeri görünümü (kolpitis makülaris).
@@ -136,7 +124,7 @@ Etken kamçılı, armut biçimli bir trofozittir (dört serbest kamçı ve dalga
 Vajinal sıvıdan yaş preparatta hareketli trofozit görülür; nükleik asit amplifikasyon testleri en duyarlıdır; kültür de kullanılır.
 
 ### Tedavi
-Metronidazol ya da tinidazol verilir (metronidazol tek doz 2 g ya da 7 gün boyunca günde 2-3 kez 250-500 mg; tinidazol tek doz 2 g). Cinsel partnerler belirtisiz olsalar da eşzamanlı tedavi edilir; yeniden bulaşın en sık nedeni budur. Tedavi sırasında ve sonrasında alkol alınmaz (13.6). Diğer cinsel yolla bulaşan enfeksiyonlar taranır.
+Metronidazol ya da tinidazol verilir (metronidazol tek doz 2 g ya da 7 gün boyunca günde 2-3 kez 250-500 mg; tinidazol tek doz 2 g). ~~Cinsel partnerler belirtisiz olsalar da eşzamanlı tedavi edilir; yeniden bulaşın en sık nedeni budur~~. Tedavi sırasında ve sonrasında alkol alınmaz (13.6). Diğer cinsel yolla bulaşan enfeksiyonlar taranır.
 
 ## 13.5 Kriptosporidiyaz ve diğer bağırsak protozoonları
 ### Kriptosporidiyaz: *Cryptosporidium*
@@ -146,7 +134,7 @@ Metronidazol ya da tinidazol verilir (metronidazol tek doz 2 g ya da 7 gün boyu
 3. Parazit çoğalır; bir kısmı ince çeperli ookist oluşturur ve bu ookistler aynı kişide yeniden açılarak enfeksiyonu sürdürür (otoenfeksiyon).
 4. Kalın çeperli ookistler dışkıyla atılır.
 
-**Klinik:** bağışıklığı normal kişide sulu ishal birkaç gün-iki hafta sürer ve kendiliğinden geçer. Bağışıklığı baskılanmış kişide (AIDS, CD4 <100) kronik, kolera benzeri, günde litrelerce su kaybettiren ishal ve safra yolu tutulumu yapabilir. **Tanı:** ookistler dışkıda ==asidorezistan (ARB)== boyanır (modifiye Ziehl-Neelsen; kırmızı, 4-6 µm); antijen testi ve PCR de kullanılır. **Tedavi:** sıvı ve elektrolit; nitazoksanid; AIDS'te antiretroviral tedaviyle bağışıklığı düzeltmek asıl tedavidir. **Korunma:** havuz ve içme suyu güvenliği, hayvanla temas sonrası el yıkama.
+**Klinik:** bağışıklığı normal kişide sulu ishal birkaç gün-iki hafta sürer ve kendiliğinden geçer. ~~Bağışıklığı baskılanmış kişide (AIDS, CD4 <100) kronik, kolera benzeri, günde litrelerce su kaybettiren ishal ve safra yolu tutulumu yapabilir~~. **Tanı:** ookistler dışkıda ==asidorezistan (ARB)== boyanır (modifiye Ziehl-Neelsen; kırmızı, 4-6 µm); antijen testi ve PCR de kullanılır. **Tedavi:** sıvı ve elektrolit; nitazoksanid; AIDS'te antiretroviral tedaviyle bağışıklığı düzeltmek asıl tedavidir. **Korunma:** havuz ve içme suyu güvenliği, hayvanla temas sonrası el yıkama.
 
 ### Diğer bağırsak protozoonları
 |= Diğer lümen protozoonları
@@ -175,11 +163,11 @@ Metronidazol ya da tinidazol verilir (metronidazol tek doz 2 g ya da 7 gün boyu
 - Kistlere etkisizdir.
 
 ### Farmakokinetik ve ilaçlar
-Metronidazol oral iyi emilir ve merkezi sinir sistemi dahil dokulara girer (beyin apsesi). Tinidazol ve ornidazol metronidazolden daha lipofiliktir, enzimatik olarak daha yavaş yıkılır ve daha yüksek, daha uzun süren plazma düzeyi sağlar; seknidazolün yarı ömrü en uzundur (yaklaşık 17 saat).
+Metronidazol oral iyi emilir ve merkezi sinir sistemi dahil dokulara girer (beyin apsesi). ~~Tinidazol ve ornidazol metronidazolden daha lipofiliktir~~, enzimatik olarak daha yavaş yıkılır ve daha yüksek, daha uzun süren plazma düzeyi sağlar; seknidazolün yarı ömrü en uzundur (yaklaşık 17 saat).
 
 ### Yan etkiler ve tuzaklar
 - **Sık:** metalik tat, bulantı, baş ağrısı. **Daha az sık:** lökopeni, periferik nörit (uzun süreli kullanımda), nadiren ensefalopati; koyu renkli idrar.
-- **Disülfiram benzeri etki:** nitroimidazol alkolle birlikte alınırsa aldehit dehidrogenaz baskılanır, asetaldehit birikir ve bulantı, kusma, kızarma ve çarpıntı olur. Bu yüzden tedavi sırasında ve sonrasında 24-72 saat alkol alınmaz (tinidazolde süre daha uzundur).
+- **Disülfiram benzeri etki:** nitroimidazol alkolle birlikte alınırsa aldehit dehidrogenaz baskılanır, asetaldehit birikir ve ~~bulantı, kusma, kızarma ve çarpıntı olur~~. Bu yüzden tedavi sırasında ve sonrasında 24-72 saat alkol alınmaz (tinidazolde süre daha uzundur).
 - **Gebelik:** geleneksel öğreti ilk trimesterde kaçınmaktır; güncel kılavuzlar trikomoniyaz ve bakteriyel vajinozda gerektiğinde metronidazolün kullanılabileceğini belirtir.
 - **Kalp:** sık kardiyovasküler yan etki yapmaz.
 
@@ -195,9 +183,9 @@ Metronidazol yalnızca antiprotozoal olarak kullanılır. | Aynı zamanda anaero
 ### Pneumocystis pnömonisi (PCP)
 ==*Pneumocystis jirovecii*== (eski adlar: *P. carinii*, sıçan; insan etkeni *P. jirovecii*'dir) uzun süre protozoon sanıldı; genetik incelemeler **mantar** olduğunu gösterdi. Alveol içinde çoğalır ve bağışıklığı baskılanmış kişilerde (HIV, CD4 <200; steroid, transplantasyon, hematolojik kanser tedavisi) pnömoni yapar; AIDS hastalarının önemli bir bölümünde bu enfeksiyon görülür. Sağlıklı kişilerde etkenin solunumla alınması belirti vermez. Hücre zarında ergosterol yerine kolesterol bulunduğundan amfoterisin B ve azoller etkisizdir.
 
-**Klinik:** ateş, kuru öksürük ve giderek artan nefes darlığı (AIDS'te yavaş, haftalar içinde); hipoksemi, LDH ve (1→3)-β-D-glukan yüksekliği; akciğer grafisinde iki yanlı yaygın buzlu cam görünümü. **Tanı:** bronkoalveoler lavaj ya da indüklenmiş balgamda gümüş boyası, immünofloresan ya da PCR ile etkenin gösterilmesi.
+**Klinik:** ateş, kuru öksürük ve giderek artan nefes darlığı (AIDS'te yavaş, haftalar içinde); hipoksemi, LDH ve ~~(1→3)-β-D-glukan yüksekliği~~; akciğer grafisinde iki yanlı yaygın buzlu cam görünümü. **Tanı:** bronkoalveoler lavaj ya da indüklenmiş balgamda gümüş boyası, immünofloresan ya da PCR ile etkenin gösterilmesi.
 
-**Tedavi:** ilk seçenek **TMP-SMX**'tir (21 gün); iki ilaç folat yolunda ardışık iki basamağı baskılar (sülfametoksazol dihidropteroat sentazı, trimetoprim dihidrofolat redüktazı). Orta-ağır olguda (PaO<sub>2</sub> <70 mmHg) kortikosteroid eklenir. ==Alternatifler: pentamidin (izetiyonat), atovakuon==, trimetoprim-dapson ve primakin-klindamisin. ==Pneumocystis'te tercih edilmeyen ilaç albendazoldür==: bir antihelmintiktir ve parazit ya da mantar etkisi yoktur. Pentamidin pankreatit, hipoglisemi ve nefrotoksisite yapabilir; atovakuon yağlı yemekle emilir ve hafif-orta olgular içindir; dapson ve primakin G6PD eksikliğinde hemoliz yapar. **Korunma:** CD4 <200 olan HIV'li hastalarda TMP-SMX profilaksisi.
+**Tedavi:** ~~ilk seçenek **TMP-SMX**'tir (21 gün)~~; iki ilaç folat yolunda ardışık iki basamağı baskılar (sülfametoksazol dihidropteroat sentazı, trimetoprim dihidrofolat redüktazı). ~~Orta-ağır olguda (PaO<sub>2</sub> <70 mmHg) kortikosteroid eklenir~~. ==Alternatifler: pentamidin (izetiyonat), atovakuon==, trimetoprim-dapson ve primakin-klindamisin. ==Pneumocystis'te tercih edilmeyen ilaç albendazoldür==: bir antihelmintiktir ve parazit ya da mantar etkisi yoktur. Pentamidin pankreatit, hipoglisemi ve nefrotoksisite yapabilir; atovakuon yağlı yemekle emilir ve hafif-orta olgular içindir; dapson ve primakin G6PD eksikliğinde hemoliz yapar. **Korunma:** CD4 <200 olan HIV'li hastalarda TMP-SMX profilaksisi.
 
 ### Lophomonas blattarum
 ==*Lophomonas blattarum*==, doğal konağı hamam böceği olan kamçılı bir protozoondur; insana hamam böceği dışkısındaki kistlerin solunmasıyla bulaştığı düşünülür ve bu nedenle hamam böceği bu etken için vektör olarak anılır. Bronkoalveoler lavajda ==oval, tabanından çıkan çok sayıda düzensiz kamçı demeti olan, **terminal çubuğu (aksostili) bulunmayan**== hücreler görülür; terminal çubuğun olmaması onu *Trichomonas*'tan ayırır. Bronkopulmoner enfeksiyon yapar; tedavide nitroimidazol kullanılır.
@@ -233,36 +221,6 @@ E) Dihidroemetin tek başına
 D: B
 X: B doğrudur. Nitroimidazol dokudaki trofozitleri öldürür; kistleri öldürmediği için lümen amibisiti eklenir ve yeniden bulaşın kaynağı kapatılır.
 X: A yanlıştır: paromomisin lümende kalır, dokudaki amibe etkisizdir. C yanlıştır: klorokin yalnızca nitroimidazole yanıt vermeyen apselerde ek ilaç olarak kullanılır. D yanlıştır: bunlar helmint ilaçlarıdır. E yanlıştır: dihidroemetin kardiyotoksik bir yedek ilaçtır.
-T: Kist taşıyıcısı
-S: Dışkısında *E. histolytica* kisti saptanan, tamamen belirtisiz bir hasta için hangisi uygun tedavidir?
-A) Hiç tedavi gerekmez
-B) Yalnızca lümen amibisiti (ör. diloksanid furoat ya da paromomisin)
-C) Yalnızca metronidazol
-D) Klorokin
-E) Dihidroemetin
-D: B
-X: B doğrudur. Belirtisiz taşıyıcıda amip lümendedir; lümen amibisiti kistleri ve lümen trofozitlerini temizler, bulaşı keser.
-X: A yanlıştır: taşıyıcı bulaştırıcıdır ve bir kısmında invaziv hastalık gelişebilir. C yanlıştır: metronidazol kistleri öldürmez. D ve E yanlıştır: ikisi de doku ilacıdır; kolonik amebiyazda yararlı değildir.
-T: Giardiyaz
-S: Kamp yaparken dere suyu içen bir gençte iki haftadır kötü kokulu, yağlı ve köpüklü ishal, şişkinlik ve kilo kaybı vardır; ateş ve kanlı dışkı yoktur. En olası tanı ve ilk tercih ilaç hangisidir?
-A) Amebiyaz; paromomisin
-B) Giardiyaz; metronidazol
-C) Kriptosporidiyaz; albendazol
-D) Trikomoniyaz; tinidazol
-E) Sıtma; klorokin
-D: B
-X: B doğrudur. Parazit emme diskiyle enterosite yapışır, yağ emilimini bozar ve yağlı ishal yapar; ilk tercih metronidazoldür.
-X: A yanlıştır: amebiyazda kanlı mukuslu dizanteri beklenir. C yanlıştır: kriptosporidiyazda ishal sulu olur ve albendazol etkili değildir. D yanlıştır: trikomoniyaz genital enfeksiyondur. E yanlıştır: sıtma kan paraziti olup ishalle seyretmez.
-T: Trikomoniyaz tedavisi
-S: Vajinal akıntı ve kaşıntıyla gelen kadında yaş preparatta hareketli, kamçılı trofozitler görülmüştür. Aşağıdakilerden hangisi doğrudur?
-A) Etken kist formuyla bulaşır
-B) Metronidazol ya da tinidazol verilir; cinsel partner de eşzamanlı tedavi edilir
-C) Tedavi yalnızca kadına uygulanır
-D) Tedavi sırasında alkol alınabilir
-E) Albendazol ilk seçenektir
-D: B
-X: B doğrudur. Partner tedavi edilmezse yeniden bulaş olur.
-X: A yanlıştır: *T. vaginalis*'in kisti yoktur. C yanlıştır: erkek çoğu kez belirtisiz taşıyıcıdır. D yanlıştır: nitroimidazol alkolle disülfiram benzeri etki yapar. E yanlıştır: albendazol helmint ilacıdır.
 T: Nitroimidazol mekanizması
 S: Metronidazolün antiprotozoal etkisi aşağıdakilerden hangisiyle açıklanır?
 A) Parazit içine kalsiyum girişini artırması
@@ -273,16 +231,6 @@ E) Hemozoin oluşumunu engellemesi
 D: B
 X: B doğrudur. Ön ilaç parazit içinde indirgenir; radikaller DNA'yı hasarlar. İnsan hücresi ilacı indirgemediği için seçicidir.
 X: A yanlıştır: mekanizma kalsiyum geçişi değildir. C yanlıştır: dihidrofolat redüktazı trimetoprim baskılar. D yanlıştır: ergosterol sentezini azoller engeller. E yanlıştır: hemozoin oluşumunu klorokin engeller.
-T: Metronidazol ve alkol
-S: Metronidazol tedavisi alan bir hastada bir kadeh şarap sonrası bulantı, kusma, yüzde kızarma ve çarpıntı gelişmiştir. Bu tablonun nedeni aşağıdakilerden hangisidir?
-A) Aldehit dehidrogenazın baskılanması ve asetaldehit birikmesi
-B) Alkol dehidrogenazın hızlanması
-C) İlacın alkolle birleşerek kalp kasını doğrudan zedelemesi
-D) Metronidazolün karaciğerde alkole dönüşmesi
-E) İlaca bağlı anafilaksi
-D: A
-X: A doğrudur. Disülfiram benzeri etkidir; bu nedenle tedavi sırasında ve sonrasında alkol alınmaz.
-X: B yanlıştır: hızlanma değil baskılanma vardır ve baskılanan enzim aldehit dehidrogenazdır. C yanlıştır: kalp kasına doğrudan etki sık bir yan etki değildir. D yanlıştır: ilaç alkole dönüşmez. E yanlıştır: anafilaksi nadirdir; bu tablo asetaldehit birikimine bağlıdır.
 T: Kriptosporidiyaz
 S: AIDS'li (CD4 sayısı 50) bir hastada haftalardır süren, litrelerce su kaybettiren ishal vardır. Dışkının modifiye Ziehl-Neelsen boyasında 4-6 µm kırmızı yuvarlak yapılar görülmüştür. Hangisi doğrudur?
 A) Etken *Giardia*'dır; tedavi metronidazoldür
@@ -303,15 +251,5 @@ E) Albendazol
 D: E
 X: E doğrudur (uygun olmayandır). Albendazol bir antihelmintiktir; *Pneumocystis* üzerinde etkisi yoktur.
 X: A ilk seçenektir. B ve C alternatiftir. D, PaO<sub>2</sub> <70 mmHg olan orta-ağır olguda yaşam süresini uzatır.
-T: Yerleşim sınıflaması
-S: Aşağıdaki parazitlerden hangisi hem bağırsak lümeninde hem dokuda yerleşebilir?
-A) *Giardia intestinalis*
-B) *Entamoeba coli*
-C) *Entamoeba histolytica*
-D) *Balantidium coli*
-E) *Trichomonas vaginalis*
-D: C
-X: C doğrudur. *E. histolytica* kolonda kolonize olur ve kolon duvarına ve karaciğere yayılır.
-X: A yanlıştır: *Giardia* ince bağırsak lümeninde kalır. B yanlıştır: *E. coli* komensaldir ve dokuya girmez. D yanlıştır: *B. coli* kolonda ülser yapabilir ama kana geçmez ve lümen protozoonu olarak sınıflanır. E yanlıştır: *T. vaginalis* genital yol lümenindedir.
 @/YENISORU
 @SORULAR

@@ -25,8 +25,8 @@ PT = 28.35      # 1 cm
 # ====================================================================== geometri ve stiller
 def geometri():
     for m in (yazi, uret):
-        m.LM = m.RM = 1.7 * cm
-        m.TM, m.BM = 2.0 * cm, 1.8 * cm
+        m.LM = m.RM = 1.55 * cm
+        m.TM, m.BM = 1.95 * cm, 1.7 * cm
         m.CW = m.PW - m.LM - m.RM
     uret.UZUN_TABLO = 8.5 * PT          # bundan yuksek tablolar sayfalar arasinda bolunebilir (ust satir tekrarlanir)
     uret.BOLUM_ARA = lambda: [CondPageBreak(7 * PT), Spacer(1, 10)]    # bolumler yeni sayfadan baslamaz; sayfanin son 7 cm'sinde basliyorsa alta gecer
@@ -41,13 +41,13 @@ def geometri():
 def stil_kisa():
     """ParagraphStyle ust stili olusturma aninda kopyalar; bu yuzden alt stiller tek tek ayarlanir."""
     for ad, sa in (("body", 4.4), ("bodyL", 4.4), ("bullet", 2.0), ("num", 2.0)):
-        st = ST[ad]; st.fontSize, st.leading, st.spaceAfter = 10.5, 13.6, sa
+        st = ST[ad]; st.fontSize, st.leading, st.spaceAfter = 10.3, 13.0, sa
     ST["bullet"].leftIndent = 13; ST["num"].leftIndent = 15
     for ad in ("box", "boxB"):
-        ST[ad].fontSize, ST[ad].leading = 10.0, 12.8
+        ST[ad].fontSize, ST[ad].leading = 9.8, 12.4
     ST["boxT"].fontSize, ST["boxT"].leading = 9.2, 11.6
     for ad in ("cell", "cellB"):
-        ST[ad].fontSize, ST[ad].leading = 8.0, 9.9
+        ST[ad].fontSize, ST[ad].leading = 7.8, 9.5
     ST["cellH"].fontSize, ST["cellH"].leading = 8.1, 10
     ST["cellS"].fontSize, ST["cellS"].leading = 9.5, 11.7
     ST["cap"].fontSize, ST["cap"].leading, ST["cap"].spaceBefore, ST["cap"].spaceAfter = 7.8, 9.6, 2, 6
@@ -57,18 +57,18 @@ def stil_kisa():
     h3 = ST["h3"]; h3.fontSize, h3.leading, h3.spaceBefore, h3.spaceAfter = 10.3, 12.6, 5, 2.2
     q = ST["quote"]; q.fontSize, q.leading = 11, 14.4
     ST["quoteSrc"].fontSize, ST["quoteSrc"].leading = 8, 10
-    t1 = ST["toc1"]; t1.fontSize, t1.leading, t1.spaceBefore = 9.2, 11.4, 2.2
-    t2 = ST["toc2"]; t2.fontSize, t2.leading = 7.7, 9.2
+    t1 = ST["toc1"]; t1.fontSize, t1.leading, t1.spaceBefore = 8.8, 10.2, 1.2
+    t2 = ST["toc2"]; t2.fontSize, t2.leading = 7.3, 8.0
     # kartlar
-    S("kStem", fontName="Serif-Bd", fontSize=9.8, leading=12, textColor=colors.HexColor("#1B1B1B"), spaceAfter=1.2)
-    S("kOpt", fontName="Serif", fontSize=9.4, leading=11.6, spaceAfter=1.6)
-    S("kAns", fontName="Serif", fontSize=9.4, leading=11.7, alignment=TA_JUSTIFY, spaceAfter=0.8, allowWidows=0, allowOrphans=0)
-    S("kVar", fontName="Serif-It", fontSize=9, leading=11, textColor=INK2, spaceAfter=0.8)
+    S("kStem", fontName="Serif-Bd", fontSize=9.4, leading=11.5, textColor=colors.HexColor("#1B1B1B"), spaceAfter=1.2)
+    S("kOpt", fontName="Serif", fontSize=9.0, leading=11.0, spaceAfter=1.3)
+    S("kAns", fontName="Serif", fontSize=9.0, leading=11.1, alignment=TA_JUSTIFY, spaceAfter=0.8, allowWidows=0, allowOrphans=0)
+    S("kVar", fontName="Serif-It", fontSize=8.6, leading=10.4, textColor=INK2, spaceAfter=0.8)
     S("kGiris", fontName="Serif", fontSize=9.6, leading=12, spaceAfter=2)
     # kapanis bolumleri
     S("qs", parent=ST["q"], fontSize=9.9, leading=12.1, spaceAfter=1.3)
     S("ans", parent=ST["box"], fontSize=9.5, leading=11.7)
-    S("ezb", parent=ST["bullet"], fontSize=9.3, leading=11.3, spaceAfter=1.3, leftIndent=21, bulletIndent=0,
+    S("ezb", parent=ST["bullet"], fontSize=8.8, leading=10.6, spaceAfter=1.1, leftIndent=21, bulletIndent=0,
       bulletFontName="Sans", bulletFontSize=6.8, bulletColor=GREY)
 
 # ====================================================================== kompakt kutular, tablolar, alinti
@@ -316,8 +316,8 @@ def ezber_kisa(ctx):
     """Ezber ozeti: bolum ozeti + kume basina tek satirlik dogru kalip; konu numarasi satirin basinda (alt baslik yok)."""
     h2e = ParagraphStyle("h2e", parent=ST["h2"], spaceBefore=6, spaceAfter=2.5, keepWithNext=1)
     out = [CondPageBreak(10 * PT), Spacer(1, 6), Paragraph("SON TEKRAR", ST["h1num"]), TocPara("Ezber özeti", "ezber"),
-           P("Sınavdan önce kitabın tamamını tek oturumda tekrar etmek için: her bölümün özeti, ardından o bölümde çıkmış soruların **tek satırlık doğru kalıpları** (satır başındaki sayı kaç kez çıktığını, soldaki numara hangi başlıkta anlatıldığını gösterir). "
-             "Yabancı gelen satırın başlığını açıp okuyun; ezber, anlamadan sonra yapılır.")]
+           P("Sınavdan önce kitabın tamamını tek oturumda tekrar etmek için: her bölümün özeti, ardından o bölümde **birden çok kez çıkmış** soruların tek satırlık doğru kalıpları (satır başındaki sayı kaç kez çıktığını, soldaki numara hangi başlıkta anlatıldığını gösterir). "
+             "Yalnız bir kez çıkmış soruların doğru cevapları ve gerekçeleri bölüm sonlarındaki kartlardadır. Yabancı gelen satırın başlığını açıp okuyun; ezber, anlamadan sonra yapılır.")]
     for n in range(1, son.NBOLUM + 1):
         if n not in ctx.bolum_adlari: continue
         out.append(CondPageBreak(4.2 * PT))
@@ -327,6 +327,7 @@ def ezber_kisa(ctx):
         for sid, ks in veri.kumeler_bolum(n):
             ilk = True
             for k in ks:
+                if len(veri.KUME[k]) < 2: continue          # 200 sayfa: yalniz tekrar eden kaliplar; 1x olanlar kartlarda
                 a = veri.A[k]; q = veri.D[k]
                 e = a["e"] or ("Cevap: " + veri.temiz(veri.dogru_metin(q)))
                 out.append(Paragraph(mk(f"**{len(veri.KUME[k])}×** {e}"), ST["ezb"], bulletText=sid if ilk else ""))

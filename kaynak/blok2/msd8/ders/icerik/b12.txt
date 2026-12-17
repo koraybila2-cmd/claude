@@ -1,6 +1,5 @@
 # 12 | Doku helmintleri ve antihelmintik ilaçlar | s12
 @KANCA Bazı solucanlar bağırsakta durmaz; kana, lenfe, karaciğere, mesaneye, hatta beyne göçer. Bir bacağı fil hortumuna çeviren de, mesanede kansere yol açan da, karaciğerde su dolu bir balon büyüten de bu doku helmintleridir. Her birinin nerede yaşadığı, hangi canlıyla ya da hangi yiyecekle bulaştığı ve hangi ilaçla öldürüldüğü birbirine bağlıdır: hedefin yerini ve yapısını bilen, ilacı da tahmin eder. Bu bölüm önce dört solucan grubunu hastalık hastalık anlatır, sonra antihelmintik ilaçları tek yerde toplar. || Modül 8 · Vektörler sunumu
-@HEDEF Filaryaları (lenfatik filaryaz, onkoserkiyaz, loiaz) yerleşim, vektör, klinik ve tedaviyle ayırt etmek ;; Echinococcus ve Taenia'nın yaşam döngüsünü, bulaşını ve hasarını kurmak ;; Schistosoma, Clonorchis, Fasciola, Paragonimus ve Dicrocoelium'u yerleşim, ara konak ve ilaçla eşlemek ;; Trichinella ve Dracunculus'un bulaş ve klinik özelliklerini açıklamak ;; Antihelmintik ilaçların mekanizmasını ve hangi solucana hangisinin etkili olduğunu söylemek
 @KAVRAMLAR
 Helmint | Çok hücreli, gözle görülebilen parazit solucanların genel adı; nematod, sestod ve trematod olmak üzere üç gruptur.
 Nematod | Yuvarlak, silindirik, ayrı eşeyli solucan (filaryalar, Trichinella, Dracunculus).
@@ -44,7 +43,7 @@ Mikrofilarya insanda L3'e dönüşemediği için kişiden kişiye doğrudan bula
 ### Lenfatik filaryaz
 **Etken ve yaygınlık.** Tropik ve subtropik bölgelerde yüz milyonlarca kişi risk altındadır; olguların çoğu *W. bancrofti* ile enfektedir. Türkiye'de endemik değildir; Afrika, Güney ve Güneydoğu Asya, Pasifik adaları ve Latin Amerika'nın bazı bölgelerinde görülür.
 
-**Gece kanı neden?** *W. bancrofti* mikrofilaryaları çoğunlukla gece (yaklaşık 22.00-02.00) çevre kanda çoğalır; gündüz akciğer kılcallarında bekler. Vektör sivrisinekler geceleri kan emdiği için bu zamanlama parazitin bulaşma şansını artırır. Pasifik'te *Aedes* gündüz ısırdığı için orada mikrofilarya gündüz de bulunur.
+**Gece kanı neden?** ~~*W. bancrofti* mikrofilaryaları çoğunlukla gece (yaklaşık 22.00-02.00) çevre kanda çoğalır; gündüz akciğer kılcallarında bekler~~. Vektör sivrisinekler geceleri kan emdiği için bu zamanlama parazitin bulaşma şansını artırır. ~~Pasifik'te *Aedes* gündüz ısırdığı için orada mikrofilarya gündüz de bulunur~~.
 
 **Patogenez.** Erişkin kurtlar lenf damarlarında (bacak, kasık, erkekte skrotum ve spermatik kord) yaşar. Yaşayan kurt lenf damarını genişletir ve lenf akışını bozar; ölen kurt ve kurdun içindeki *Wolbachia* konak bağışıklığını uyararak iltihap ve fibrozis yapar. Sonuçta lenf drenajı tıkanır ve tıkanan bölgenin **distalinde** protein ve sıvı birikir: lenfödem. Tekrarlayan bakteriyel selülitler ve derinin kalınlaşmasıyla ödem kalıcı olur ve **elefantiyazis** (fil hastalığı) gelişir. ==Mikrofilaryalar lenf düğümlerinde toplanarak lenf drenajını engeller, tıkanan lenf nodunun distalinde ödem oluşur== biçimindeki ifade, sınav anahtarında "fil hastalığı" adının nedenidir; standart kaynaklarda tıkanıklığın asıl sorumlusu erişkin kurtlardır (Notlar). Adın nedeni ödemli bacağın ya da skrotumun fil uzvuna benzemesidir; natriüretik faktör ya da glukokortikoid artışı gibi hormonal mekanizmalar bu tabloyu açıklamaz.
 
@@ -56,7 +55,7 @@ Mikrofilarya insanda L3'e dönüşemediği için kişiden kişiye doğrudan bula
 
 **Tanı.** Gece alınan kanda kalın damla ya da filtrasyonla mikrofilarya; çevre kanındaki dolaşan filarya antijeni (*W. bancrofti* için; saatten bağımsız bakılabilir); skrotum ve kasık ultrasonunda canlı erişkin kurtların hareketi ("filaria dance"); PCR.
 
-**Tedavi ve korunma.** DEC (dietilkarbamazin) mikrofilaryaları öldürür ve erişkinlere kısmen etkilidir; albendazol eklenir (12.5). Doksisiklin *Wolbachia*'yı öldürerek erişkin kurtları zayıflatır. Kronik lenfödemde asıl önlem, derinin düzenli yıkanması ve bakımıdır; bu, tekrarlayan selülitleri engeller. Hidrosel cerrahiyle tedavi edilir. Toplum düzeyinde risk bölgelerinde yılda bir kez toplu albendazol ve DEC (ya da ivermektin) uygulanır; hedef mikrofilaryayı kanda öldürerek vektörün enfekte olmasını önlemektir.
+**Tedavi ve korunma.** DEC (dietilkarbamazin) mikrofilaryaları öldürür ve erişkinlere kısmen etkilidir; albendazol eklenir (12.5). ~~Doksisiklin *Wolbachia*'yı öldürerek erişkin kurtları zayıflatır~~. Kronik lenfödemde asıl önlem, derinin düzenli yıkanması ve bakımıdır; bu, tekrarlayan selülitleri engeller. ~~Hidrosel cerrahiyle tedavi edilir~~. Toplum düzeyinde risk bölgelerinde yılda bir kez toplu albendazol ve DEC (ya da ivermektin) uygulanır; hedef mikrofilaryayı kanda öldürerek vektörün enfekte olmasını önlemektir.
 
 ### Onkoserkiyaz (nehir körlüğü)
 **Etken ve bulaş.** *Onchocerca volvulus*, kara sinekle (*Simulium*) bulaşır. Kara sinekler hızlı akan, oksijenli nehirlerde ürediği için hastalık nehir kıyısında yaşayanlarda görülür; bu yüzden "nehir körlüğü" denir. Afrika'da yoğun, Yemen ve Latin Amerika'da daha sınırlıdır.
@@ -67,7 +66,7 @@ Mikrofilarya insanda L3'e dönüşemediği için kişiden kişiye doğrudan bula
 
 **Tanı.** Deri parçasının (skin snip) ıslak preparatta mikroskopisi; nodül biyopsisi; göz muayenesinde ön kamarada mikrofilarya; antikor testi.
 
-**Tedavi.** İvermektin mikrofilaryayı öldürür ama erişkini öldürmez; erişkin kurt yıllarca mikrofilarya üretmeye devam ettiği için ivermektin her 6-12 ayda yinelenir. Doksisiklin *Wolbachia*'yı yok ederek erişkini sterilize eder. ==DEC onkoserkiyazda **kullanılmaz**==: çok sayıda mikrofilaryanın birden ölmesi **Mazzotti reaksiyonu**na ve gözde ağırlaşmaya yol açar (12.5).
+**Tedavi.** İvermektin mikrofilaryayı öldürür ama erişkini öldürmez; erişkin kurt yıllarca mikrofilarya üretmeye devam ettiği için ~~ivermektin her 6-12 ayda yinelenir~~. ~~Doksisiklin *Wolbachia*'yı yok ederek erişkini sterilize eder~~. ==DEC onkoserkiyazda **kullanılmaz**==: çok sayıda mikrofilaryanın birden ölmesi **Mazzotti reaksiyonu**na ve gözde ağırlaşmaya yol açar (12.5).
 
 ### Loiaz
 *Loa loa* Batı ve Orta Afrika yağmur ormanlarında **at sineği** (*Chrysops*) ile bulaşır; sinek gündüz ısırır, mikrofilaryalar da gündüz kanda bulunur. Erişkin kurt deri altı dokuda gezer. Klinik: kol ve bacakta ağrısız, geçici, birkaç gün süren **Calabar şişlikleri**; kurt gözün konjonktivası altından geçerse görülür ve çıkarılabilir ("göz kurdu"). Tanı gündüz alınan kanda mikrofilaryadır. Tedavi DEC'dir, ama kanda mililitrede yaklaşık 30.000'in üzerinde mikrofilarya varsa **ivermektin ve DEC ağır ensefalopatiye** yol açabilir; bu yüzden önce mikrofilarya yükü ölçülür (12.5).
@@ -78,21 +77,13 @@ Mikrofilarya insanda L3'e dönüşemediği için kişiden kişiye doğrudan bula
 ### Birlikte sorulan arbovirüs bilgileri
 Lenfatik filaryaz vektörleri bir soruda üç arbovirüs bilgisiyle birlikte verilmiştir; bu bilgilerin evleri 9.3 ve 9.6'dadır: ==*Wuchereria*'nın vektörü şehirde *Culex*, Afrika ve Pasifik'te *Anopheles*'tir==; ==dengede ateşle birlikte kaşıntılı döküntü ve göz arkası (retroorbital) ağrı tipiktir== (9.3); ==sarı humma aşısı canlı atenüe olduğu için immün baskılanma ve yetmezlikte kontrendikedir==; ==Batı Nil virüsü bir arbovirüstür ve (+) polaritelidir==, (-) polariteli değildir (9.6).
 
-|= Filaryalar bir bakışta
-|% 20 28 26 26
-| Soru | *W. bancrofti* | *O. volvulus* | *L. loa*
-| Vektör | Sivrisinek | Kara sinek | At sineği
-| Hasar | Lenf tıkanıklığı: lenfödem, hidrosel | Deri ve göz: körlük | Geçici şişlik, göz kurdu
-| Tanı | Gece kanı, antijen | Deri parçası | Gündüz kanı
-| DEC | Kullanılır | Kullanılmaz | Yük düşükse kullanılır
-| İvermektin | Toplu tedavide | İlk seçenek | Yük yüksekse kullanılmaz
 
 ## 12.2 Sestodlar: Echinococcus, Taenia ve diğer tenyalar
 ### Sestodların ortak yapısı ve döngüsü
 Sestodlar sindirim sistemi olmayan yassı solucanlardır. Başlarında (**skoleks**) vantuz ve çengelle bağırsak duvarına tutunurlar; arkada, kesitlerden oluşan bir gövde (**strobila**) uzanır. Her kesit (**proglottid**) kendi üreme organlarını taşır; olgun kesitler yumurtayla dolar ve dışkıyla atılır. Yumurtanın içinde **onkosfer** denen altı çengelli larva bulunur. Döngü iki konak ister: kesin konakta erişkin kurt bağırsakta yaşar, ara konakta larva dokuya yerleşip kist yapar. İnsan, türe göre hem kesin konak (tenyalar) hem ara konak (*Echinococcus*, *T. solium* yumurtası) olabilir. Bu yüzden insanın bir sestodu **etle** ya da **yumurtayla** alması çok farklı hastalıklar doğurur.
 
 ### Kistik ekinokokkoz (kist hidatik)
-**Etken ve bulaş.** ==Hidatidoz etkeni *Echinococcus granulosus*'tur.== Kesin konak **köpektir**; erişkin kurt (3-6 mm) köpeğin ince bağırsağında yaşar ve yumurtaları dışkıyla atılır. Ara konak koyun, sığır, keçi gibi otlayan hayvanlardır; ==insan, enfekte **köpek dışkısındaki yumurtayı** yutarak enfekte olur== (köpekle temas, kirli el, yeşillik, su). İnsan bu döngünün çıkmaz sokağıdır, çünkü kisti köpeğe geçiremez. Hayvanların enfekte organlarını (karaciğer, akciğer) köpeğe yedirmek döngüyü sürdürür.
+**Etken ve bulaş.** ==Hidatidoz etkeni *Echinococcus granulosus*'tur.== Kesin konak **köpektir**; erişkin kurt (3-6 mm) köpeğin ince bağırsağında yaşar ve yumurtaları dışkıyla atılır. Ara konak koyun, sığır, keçi gibi otlayan hayvanlardır; ==insan, enfekte **köpek dışkısındaki yumurtayı** yutarak enfekte olur== (köpekle temas, kirli el, yeşillik, su). ~~İnsan bu döngünün çıkmaz sokağıdır, çünkü kisti köpeğe geçiremez~~. Hayvanların enfekte organlarını (karaciğer, akciğer) köpeğe yedirmek döngüyü sürdürür.
 
 **Yaşam döngüsü ve patogenez (adım adım).**
 1. Yumurta yutulur; ince bağırsakta yumurtadan **onkosfer** çıkar.
@@ -105,9 +96,9 @@ Sestodlar sindirim sistemi olmayan yassı solucanlardır. Başlarında (**skolek
 
 **Klinik.** Kist yıllarca belirtisiz kalır. Karaciğerde kitle, sağ üst kadran ağrısı, safra yolunu ya da damarı sıkarak sarılık yapabilir; akciğerde öksürük, göğüs ağrısı ve hemoptizi görülür. Kist yırtılırsa (travma, cerrahi, ponksiyon) kist sıvısındaki yabancı antijenler **ürtiker ve anafilaksiye** yol açar; yayılan protoskoleksler yeni kistler kurar (sekonder hidatidoz). Kist bakteriyel enfeksiyon da alabilir.
 
-**Tanı.** Ultrason ilk basamaktır; BT ve MR kist yapısını (kız veziküller, zar ayrılması) gösterir. ELISA gibi seroloji destekleyicidir, ama negatif sonuç dışlamaz. ==Kist sıvısında protoskoleks (ve çengeller) görülmesi *Echinococcus* enfeksiyonu için tanı koydurucudur.==
+**Tanı.** Ultrason ilk basamaktır; BT ve MR kist yapısını (kız veziküller, zar ayrılması) gösterir. ~~ELISA gibi seroloji destekleyicidir, ama negatif sonuç dışlamaz~~. ==Kist sıvısında protoskoleks (ve çengeller) görülmesi *Echinococcus* enfeksiyonu için tanı koydurucudur.==
 
-**Tedavi.** Seçenekler kistin evresine ve yerine göre belirlenir: cerrahi (kistin çıkarılması), **PAIR** (ponksiyon, aspirasyon, skolisidal ajan enjeksiyonu, yeniden aspirasyon), tek başına albendazol ve inaktif kistlerde izleme. Albendazol işlemden önce ve sonra verilir. ==Hidatik kiste rastgele iğne batırılmaz==: kist sıvısı karına ya da dokuya kaçarsa anafilaksi ve sekonder hidatidoz gelişir; PAIR bu riski albendazol örtüsü altında, uygun kistlerde, tecrübeli merkezde ve skolisidal madde (hipertonik salin ya da etanol) kullanarak azaltır.
+**Tedavi.** Seçenekler kistin evresine ve yerine göre belirlenir: cerrahi (kistin çıkarılması), **PAIR** (ponksiyon, aspirasyon, skolisidal ajan enjeksiyonu, yeniden aspirasyon), tek başına albendazol ve inaktif kistlerde izleme. ~~Albendazol işlemden önce ve sonra verilir~~. ==Hidatik kiste rastgele iğne batırılmaz==: kist sıvısı karına ya da dokuya kaçarsa anafilaksi ve sekonder hidatidoz gelişir; PAIR bu riski albendazol örtüsü altında, uygun kistlerde, tecrübeli merkezde ve skolisidal madde (hipertonik salin ya da etanol) kullanarak azaltır.
 
 **Korunma.** Köpeklere hayvan sakatatı yedirmemek, köpeklerin düzenli antihelmintik (prazikuantel) tedavisi, el ve sebze hijyeni, mezbaha denetimi. Türkiye'de hidatik kist endemiktir.
 
@@ -116,24 +107,13 @@ Sestodlar sindirim sistemi olmayan yassı solucanlardır. Başlarında (**skolek
 ### Taenia: teniazis ve sistiserkoz
 *Taenia saginata* (sığır tenyası) ve *Taenia solium* (domuz tenyası) insanın bağırsağında erişkin olarak yaşar (**teniazis**); bulaş, ara konağın (sığır ya da domuz) etindeki larvanın (**sistiserk**) az pişmiş etle yutulmasıyladır. Erişkin tenya çoğu kez hafif karın ağrısı yapar; kişi dışkıda proglottid görerek hekime başvurur. Tedavi **prazikuantel** (ya da niklozamid) tek dozdur.
 
-*T. solium*'un kendine özgü tehlikesi şudur: ==**sistiserkoz etkeni *Taenia solium*'dur**==. Tenyalı kişinin dışkısındaki yumurta (kendi ya da başkasının) yutulursa, insan ara konak gibi davranır. Onkosfer bağırsaktan kana geçip kas, deri altı, göz ve **beyne** yerleşir ve orada **sistiserk** (kist içinde skoleks taşıyan balonumsu larva) oluşturur. *T. saginata* yumurtası insanda sistiserkoz yapmaz.
+*T. solium*'un kendine özgü tehlikesi şudur: ==**sistiserkoz etkeni *Taenia solium*'dur**==. Tenyalı kişinin dışkısındaki yumurta (kendi ya da başkasının) yutulursa, insan ara konak gibi davranır. Onkosfer bağırsaktan kana geçip kas, deri altı, göz ve **beyne** yerleşir ve orada **sistiserk** (kist içinde skoleks taşıyan balonumsu larva) oluşturur. ~~*T. saginata* yumurtası insanda sistiserkoz yapmaz~~.
 
-**Nörosistiserkoz** gelişmekte olan ülkelerde edinsel epilepsinin başlıca nedenidir. Beyinde canlı kistler başlangıçta sessizdir; ölürken konağın bağışıklık yanıtı iltihap ve ödem yaparak nöbet, baş ağrısı ve (BOS yolunu tıkarsa) hidrosefali doğurur. Görüntülemede kistin içinde skoleksi gösteren bir nokta ("deliğin içinde nokta") ve kalsifiye lezyonlar görülür. **Tedavi:** albendazol (gerekirse prazikuantelle birlikte), ödemi azaltmak için kortikosteroid, nöbetler için antiepileptik; hidrosefalide önce BOS drenajı. Gözde sistiserk varsa antihelmintik verilmeden önce cerrahi düşünülür, çünkü ölen kistin yaptığı iltihap görmeyi tehdit eder.
+**Nörosistiserkoz** ~~gelişmekte olan ülkelerde edinsel epilepsinin başlıca nedenidir~~. Beyinde canlı kistler başlangıçta sessizdir; ölürken konağın bağışıklık yanıtı iltihap ve ödem yaparak nöbet, baş ağrısı ve (BOS yolunu tıkarsa) hidrosefali doğurur. ~~Görüntülemede kistin içinde skoleksi gösteren bir nokta~~ ("deliğin içinde nokta") ve kalsifiye lezyonlar görülür. **Tedavi:** albendazol (gerekirse prazikuantelle birlikte), ödemi azaltmak için kortikosteroid, nöbetler için antiepileptik; hidrosefalide önce BOS drenajı. Gözde sistiserk varsa antihelmintik verilmeden önce cerrahi düşünülür, çünkü ölen kistin yaptığı iltihap görmeyi tehdit eder.
 
 ### Hymenolepis, Dipylidium ve Diphyllobothrium
 ==*Hymenolepis*==, pire ve un böceği gibi artropodları ara konak olarak kullanabilen, **yutulmayla** bulaşan ve bağırsakta onkosferleri açılan **cüce tenya**dır; yumurtası yuvarlak-oval, çift çeperli, içinde altı çengelli onkosfer taşır (*H. nana*'da çeperler arasında kutup filamentleri vardır). *H. nana* insanda ara konak gerektirmeden döngüsünü tamamlayabilir: yumurta kişinin kendi bağırsağında açılabildiği için kendi kendine bulaşma (otoenfeksiyon) olur. ==*H. diminuta* kemirgen tenyasıdır; ara konağı un böceği (*Tribolium*) ya da pire==, insan rastlantısal konaktır ve **nem almış un ya da tahılla** böceği yutarak enfekte olur; ==dışkı incelemesinde yumurtasıyla tanınır==. *Dipylidium caninum* köpek ve kedi tenyasıdır; pire larvası yumurtayı yutar, çocuk hayvanıyla oynarken pireyi yutarak enfekte olur ve dışkıda hareketli, pirinç tanesi gibi proglottid görülür. *Diphyllobothrium latum* (balık tenyası) çiğ ya da az pişmiş tatlı su balığıyla bulaşır; önce kopepod, sonra balık ara konaktır. Tenya B<sub>12</sub> vitaminini bağırsakta tükettiği için **megaloblastik anemi** yapabilir. Hepsinin tedavisi prazikuantel iledir (12.5).
 
-|= Sestodlar bir bakışta
-|% 18 14 17 22 29
-| Etken | Kesin konak | Ara konak | İnsan nasıl enfekte olur | Hastalık
-| *E. granulosus* | Köpek | Koyun, sığır | Köpek dışkısındaki yumurta | Hidatik kist (karaciğer, akciğer)
-| *E. multilocularis* | Tilki, köpek | Küçük kemirgen | Yumurta | Alveolar ekinokokkoz
-| *T. saginata* | İnsan | Sığır | Az pişmiş sığır eti | Bağırsak tenyası
-| *T. solium* | İnsan | Domuz (insan da) | Az pişmiş domuz eti ya da yumurta | Teniazis; sistiserkoz, nörosistiserkoz
-| *H. nana* | İnsan | Gerekmez (böcek olabilir) | Yumurta (otoenfeksiyon) | Cüce tenya
-| *H. diminuta* | Kemirgen | Pire, un böceği | Böceği yutmak | Çoğu kez belirtisiz
-| *D. caninum* | Köpek, kedi | Pire | Piresi yutmak (çocuk) | Hafif; pirinç tanesi gibi proglottid
-| *D. latum* | İnsan | Kopepod, sonra tatlı su balığı | Çiğ balık | B<sub>12</sub> eksikliği, megaloblastik anemi
 
 ## 12.3 Trematodlar: Schistosoma, karaciğer ve akciğer fluke'ları
 ### Ortak yapı ve döngü
@@ -164,11 +144,11 @@ Bu yüzden her trematodun bulaşını serkeryanın nerede beklediği belirler: d
 
 **Hasar kimden gelir?** Erişkin kurtlar bağışıklık sisteminden kaçtıkları için çoğunlukla zarar vermez. Hasarı dokuda sıkışan **yumurtalar** yapar: etraflarında bağışıklık hücreleri **granülom** kurar. Karaciğerde yumurtalar portal ven dallarını tıkar; periportal fibroz ("boru sapı fibrozu") ve **portal hipertansiyon** (özofagus varisi, splenomegali) gelişir, hepatosit işlevi uzun süre korunur. Mesanede granülom, ülser, kalsifikasyon ve hematüri oluşur. Yıllarca süren iltihap, mesane epitelinin yassı epitele dönmesine (metaplazi) ve sonunda ==*S. haematobium*'a bağlı mesane yassı hücreli karsinomuna (SCC)== yol açar.
 
-**Klinik.** Akut tabloda (enfeksiyondan 2-8 hafta sonra, yumurta üretimi başlarken) **Katayama sendromu**: ateş, ürtiker, öksürük, karın ağrısı, eozinofili. Kronik tabloda *S. mansoni* ve *S. japonicum*'da kanlı ishal ve hepatosplenomegali; *S. haematobium*'da **terminal hematüri**, disüri, hidronefroz.
+**Klinik.** ~~Akut tabloda (enfeksiyondan 2-8 hafta sonra, yumurta üretimi başlarken)~~ **Katayama sendromu**: ateş, ürtiker, öksürük, karın ağrısı, eozinofili. Kronik tabloda *S. mansoni* ve *S. japonicum*'da kanlı ishal ve hepatosplenomegali; *S. haematobium*'da **terminal hematüri**, disüri, hidronefroz.
 
-**Tanı.** Dışkıda (*S. mansoni*, *S. japonicum*) ya da öğlen toplanan idrarda (*S. haematobium*; yumurta atımı öğlen en yüksektir) yumurta; rektal ya da mesane biyopsisi; seroloji akut dönemde henüz negatif olabilir.
+**Tanı.** Dışkıda (*S. mansoni*, *S. japonicum*) ya da öğlen toplanan idrarda (*S. haematobium*; ~~yumurta atımı öğlen en yüksektir~~) yumurta; rektal ya da mesane biyopsisi; seroloji akut dönemde henüz negatif olabilir.
 
-**Tedavi ve korunma.** **Prazikuantel** olgun kurtlara etkilidir, genç şistozomüllere etkisizdir; bu yüzden akut enfeksiyonda tedavi 4-6 hafta sonra tekrarlanır. Katayama sendromunda steroid gerekebilir. Korunma güvenli su, riskli göl ve nehirde yüzmemek, salyangoz mücadelesi ve toplu prazikuantel uygulamasıdır; aşı yoktur.
+**Tedavi ve korunma.** **Prazikuantel** ~~olgun kurtlara etkilidir, genç şistozomüllere etkisizdir; bu yüzden akut enfeksiyonda tedavi 4-6 hafta sonra tekrarlanır~~. ~~Katayama sendromunda steroid gerekebilir~~. Korunma güvenli su, riskli göl ve nehirde yüzmemek, salyangoz mücadelesi ve toplu prazikuantel uygulamasıdır; aşı yoktur.
 
 ### Karaciğer ve akciğer fluke'ları
 |= Karaciğer ve akciğer trematodları
@@ -181,7 +161,7 @@ Bu yüzden her trematodun bulaşını serkeryanın nerede beklediği belirler: d
 
 **Clonorchis ve Opisthorchis.** ==*Clonorchis sinensis* çiğ ya da iyi pişmemiş balığın metaserkeryasıyla bulaşan bir **safra yolları** parazitidir.== Metaserkerya duodenumda kistten çıkar, Vater ampullasından safra yollarına tırmanır ve yıllarca yaşar. Safra yolu epitelinin sürekli uyarılması kolanjit, safra taşı ve fibroza, en sonunda ==**kolanjiokarsinom**==a (safra yolu kanserine) yol açar. Doğu Asya (*Clonorchis*) ile Güneydoğu Asya ve Doğu Avrupa'da (*Opisthorchis*) görülür; Türkiye'de endemik değildir (Notlar).
 
-**Fasciola.** Larva bağırsağı delip karın boşluğundan karaciğer kapsülünü geçer ve parankimde ilerler: akut dönemde ateş, sağ üst kadran ağrısı, hepatomegali ve eozinofili; kronik dönemde safra yollarına yerleşir ve tıkanma yapar. Türkiye'de görülür. Triklabendazol seçilmiş ilaçtır; prazikuantel burada etkisizdir (12.5).
+**Fasciola.** Larva bağırsağı delip karın boşluğundan karaciğer kapsülünü geçer ve parankimde ilerler: akut dönemde ateş, sağ üst kadran ağrısı, hepatomegali ve eozinofili; kronik dönemde safra yollarına yerleşir ve tıkanma yapar. Türkiye'de görülür. ~~Triklabendazol seçilmiş ilaçtır; prazikuantel burada etkisizdir~~ (12.5).
 
 **Paragonimus.** Çiğ yengeç ve kerevitle alınan metaserkeryalar bağırsaktan karın boşluğuna, diyaframdan plevraya ve akciğere ulaşır; akciğerde fibröz kapsüllü kistlerde yaşar. ==Diyare, karın ağrısı, ateş, öksürük, hepatosplenomegali, pulmoner lezyon ve eozinofili== ile birlikte balgamda kapaklı yumurta görülmesi tanıyı koydurur; öksürük ve hemoptizi tüberküloza benzer.
 
@@ -198,7 +178,7 @@ Bu yüzden her trematodun bulaşını serkeryanın nerede beklediği belirler: d
 
 ## 12.4 Doku nematodları, parazit–kanser ilişkisi ve yumurtalardan tanı
 ### Dracunculus medinensis (Gine solucanı)
-==*Dracunculus medinensis* kontamine suyun içilmesiyle bulaşan zoonotik nematoddur.== Larvalar su piresi (kopepod) içinde gelişir. Kişi larvalı kopepodları içen suyla alınca mide asidi kopepodu öldürür, larva serbest kalır, bağırsak duvarını geçip karın arkasında erişkin olur. Dişi kurt (60-100 cm) bir yıl kadar sonra, genellikle bacakta, deri altında göç eder; deride yanıcı bir kabarcık ve ülser oluşturur. Kişi ağrıyı dindirmek için bacağını suya soktuğunda kurt larvalarını suya bırakır ve döngü kapanır. Kurt yavaş yavaş (günler, haftalar) bir çubuğa sarılarak çıkarılır; ikincil enfeksiyon ve tetanoz riski için yara bakımı ve tetanoz aşısı yapılır; özgül ilaç yoktur. Korunma, suyun süzülmesi (bez filtre) ve kopepodların kontrolüdür; hastalık eradikasyona yaklaşmıştır.
+==*Dracunculus medinensis* kontamine suyun içilmesiyle bulaşan zoonotik nematoddur.== Larvalar su piresi (kopepod) içinde gelişir. ~~Kişi larvalı kopepodları içen suyla alınca mide asidi kopepodu öldürür, larva serbest kalır, bağırsak duvarını geçip karın arkasında erişkin olur~~. Dişi kurt (60-100 cm) bir yıl kadar sonra, genellikle bacakta, deri altında göç eder; deride yanıcı bir kabarcık ve ülser oluşturur. Kişi ağrıyı dindirmek için bacağını suya soktuğunda kurt larvalarını suya bırakır ve döngü kapanır. Kurt yavaş yavaş (günler, haftalar) bir çubuğa sarılarak çıkarılır; ikincil enfeksiyon ve tetanoz riski için yara bakımı ve tetanoz aşısı yapılır; özgül ilaç yoktur. Korunma, suyun süzülmesi (bez filtre) ve kopepodların kontrolüdür; hastalık eradikasyona yaklaşmıştır.
 
 ### Trichinella spiralis
 ==*Trichinella* çiğ ya da az pişmiş domuz eti (yaban domuzu, ayı eti de) ile bulaşır; larvalar çizgili kasa yerleşir.== Adımlar:
@@ -206,7 +186,7 @@ Bu yüzden her trematodun bulaşını serkeryanın nerede beklediği belirler: d
 2. Dişiler yeni larva doğurur; larvalar lenf ve kanla dolaşır.
 3. Larvalar **çizgili kas** hücrelerine girer ve hücreyi besleyici bir kapsüle çevirir (kalıcı yerleşim).
 
-**Klinik.** Bağırsak evresinde ishal ve karın ağrısı; kas evresinde ateş, kas ağrısı ve güçsüzlük, **göz çevresinde ödem**, tırnak altı ve konjonktiva kanamaları ve **yüksek eozinofili**. Kas enzimleri (CK) yükselir. Miyokardit ve ensefalit ağır komplikasyonlardır. **Tanı:** eozinofili ve CK yüksekliği, ==özgül antikorun saptanması== (haftalar sonra pozitifleşir) ve ==kas biyopsisinde larval formların gösterilmesi==. **Tedavi:** albendazol ya da mebendazol; ağır olguda kortikosteroid. **Korunma:** etin yeterli pişirilmesi.
+**Klinik.** Bağırsak evresinde ishal ve karın ağrısı; kas evresinde ateş, kas ağrısı ve güçsüzlük, **göz çevresinde ödem**, tırnak altı ve konjonktiva kanamaları ve **yüksek eozinofili**. ~~Kas enzimleri (CK) yükselir~~. Miyokardit ve ensefalit ağır komplikasyonlardır. **Tanı:** eozinofili ve CK yüksekliği, ==özgül antikorun saptanması== (haftalar sonra pozitifleşir) ve ==kas biyopsisinde larval formların gösterilmesi==. **Tedavi:** albendazol ya da mebendazol; ağır olguda kortikosteroid. **Korunma:** etin yeterli pişirilmesi.
 
 ### Parazit–kanser ilişkileri
 |= Paraziter enfeksiyon ve kanser
@@ -244,7 +224,7 @@ Solucanlar insan hücresine benzeyen ama bazı yönleriyle farklı hücrelerden 
 3. Solucanın bağırsak hücrelerinde glukoz alımı ve besin taşınması durur; glikojen depoları tükenir ve ATP üretimi düşer.
 4. Solucan günler içinde yavaşça ölür; bu yüzden etki hemen görülmez.
 
-**Kinetik ve kullanım.** Albendazol yağlı yemekle iyi emilir ve karaciğerde aktif metaboliti olan albendazol sülfoksite dönüşür; bu metabolit dokulara geçtiği için albendazol **doku helmintlerinde** (hidatik kist, sistiserk, *Trichinella* larvası) etkilidir. Mebendazol neredeyse emilmez; yalnızca bağırsak lümenindeki solucanlara etkir. **Triklabendazol** ==*Fasciola*'nın ilacıdır==, hem erişkin hem genç kurda etkilidir. Albendazol ayrıca *Encephalitozoon* gibi mikrosporidyumlara ve kutanöz larva migrans'a da etkilidir. **Yan etki:** karaciğer enzimlerinde yükselme ve (uzun kürde) nötropeni, bu yüzden uzun kullanımda izlenir; gebelikte, özellikle ilk üç ayda, kaçınılır.
+**Kinetik ve kullanım.** Albendazol yağlı yemekle iyi emilir ve karaciğerde aktif metaboliti olan albendazol sülfoksite dönüşür; bu metabolit dokulara geçtiği için albendazol **doku helmintlerinde** (hidatik kist, sistiserk, *Trichinella* larvası) etkilidir. ~~Mebendazol neredeyse emilmez; yalnızca bağırsak lümenindeki solucanlara etkir~~. **Triklabendazol** ==*Fasciola*'nın ilacıdır==, hem erişkin hem genç kurda etkilidir. Albendazol ayrıca *Encephalitozoon* gibi mikrosporidyumlara ve kutanöz larva migrans'a da etkilidir. **Yan etki:** karaciğer enzimlerinde yükselme ve (uzun kürde) nötropeni, bu yüzden uzun kullanımda izlenir; gebelikte, özellikle ilk üç ayda, kaçınılır.
 
 ### Prazikuantel
 **Mekanizma (adım adım).**
@@ -263,26 +243,16 @@ Solucanlar insan hücresine benzeyen ama bazı yönleriyle farklı hücrelerden 
 
 İnsanda benzer işi GABA kapılı kanallar görür; ivermektin kan-beyin bariyerindeki pompa (P-glikoprotein) nedeniyle merkezî sinir sistemine geçmediği için güvenlidir. Bariyer dışında kalan bu koruma, *Loa loa*'nın çok yüksek mikrofilarya yükünde bozulur (aşağı bak).
 
-**Kullanım.** ==*Strongyloides*'te ilk seçenektir==. Onkoserkiyazda ==mikrofilaryayı öldürür, erişkin kurtları öldürmez==; erişkinler yıllarca mikrofilarya üretmeye devam ettiği için doz **6-12 ayda bir** yinelenir. Lenfatik filaryazda toplu tedavide DEC ya da albendazolle birlikte kullanılır. Uyuz ve bitte ilaç olarak bölüm 5'te verilmiştir. Gebelikte ve küçük çocukta (yaklaşık 15 kg altı) kaçınılır; *Loa loa* mikrofilarya yükü yüksekse verilmez.
+**Kullanım.** ==*Strongyloides*'te ilk seçenektir==. Onkoserkiyazda ==mikrofilaryayı öldürür, erişkin kurtları öldürmez==; erişkinler yıllarca mikrofilarya üretmeye devam ettiği için doz **6-12 ayda bir** yinelenir. Lenfatik filaryazda toplu tedavide DEC ya da albendazolle birlikte kullanılır. Uyuz ve bitte ilaç olarak bölüm 5'te verilmiştir. ~~Gebelikte ve küçük çocukta (yaklaşık 15 kg altı) kaçınılır~~; *Loa loa* mikrofilarya yükü yüksekse verilmez.
 
 ### DEC (dietilkarbamazin)
-DEC, mikrofilaryaları doğrudan öldürmekten çok konağın bağışıklığına dayanır: mikrofilaryanın yüzeyini fagositlerin tanıyabileceği hâle getirir ve dolaşımdan temizlenmesini sağlar (kesin mekanizma tam bilinmez). **Kullanım:** lenfatik filaryaz, loiaz ve tropikal pulmoner eozinofili. ==Onkoserkiyazda **kontrendikedir**==: çok sayıda mikrofilaryanın aniden ölmesi **Mazzotti reaksiyonu**na (ateş, kaşıntı, döküntü, tansiyon düşmesi) ve gözde ağırlaşmaya yol açar. *Loa loa*'da mikrofilarya yükü çok yüksekse DEC de ağır ensefalopatiye neden olabilir. Gebelikte kullanılmaz.
+DEC, mikrofilaryaları doğrudan öldürmekten çok konağın bağışıklığına dayanır: ~~mikrofilaryanın yüzeyini fagositlerin tanıyabileceği hâle getirir ve dolaşımdan temizlenmesini sağlar~~ (kesin mekanizma tam bilinmez). **Kullanım:** lenfatik filaryaz, loiaz ve tropikal pulmoner eozinofili. ==Onkoserkiyazda **kontrendikedir**==: çok sayıda mikrofilaryanın aniden ölmesi **Mazzotti reaksiyonu**na (ateş, kaşıntı, döküntü, tansiyon düşmesi) ve gözde ağırlaşmaya yol açar. *Loa loa*'da mikrofilarya yükü çok yüksekse DEC de ağır ensefalopatiye neden olabilir. Gebelikte kullanılmaz.
 
 ### Pirantel, niklozamid ve doksisiklin
 - **Pirantel pamoat:** solucanın kas hücresindeki nikotinik asetilkolin reseptörünü sürekli uyarır (depolarizan blok) ve spastik felç yapar; solucan dışkıyla atılır. Emilmez; bağırsak nematodlarında (*Enterobius*, *Ascaris*, kancalı kurtlar) kullanılır.
 - **Niklozamid:** tenyanın oksidatif fosforilasyonunu bozarak ATP üretimini durdurur; emilmez, bağırsak tenyalarında bir alternatiftir.
 - **Doksisiklin:** filaryaların içindeki *Wolbachia*'yı (30S ribozomunu bağlayarak) öldürür; solucan bu bakteri olmadan yaşayamaz ya da üreyemez. Onkoserkiyaz ve lenfatik filaryazda 4-6 haftalık kür olarak verilir; gebelikte ve sekiz yaşından küçük çocukta kullanılmaz.
 
-|= Antihelmintiklerin hedefleri
-|% 22 28 26 24
-| İlaç | Hedef | Sonuç | Başlıca kullanım
-| Albendazol, mebendazol, triklabendazol | β-tübülin | Mikrotübül oluşmaz; glukoz alımı durur; yavaş ölüm | Bağırsak nematodları, doku kistleri; *Fasciola* (triklabendazol)
-| Prazikuantel | Ca<sup>2+</sup> kanalı (kas, tegüman) | Spastik felç, tegüman hasarı | Trematod ve sestod
-| İvermektin | Glutamat kapılı Cl<sup>-</sup> kanalı | Hiperpolarizasyon, felç | *Strongyloides*, onkoserkiyaz, uyuz
-| DEC | Konak bağışıklığı üzerinden | Mikrofilarya klirensi | Lenfatik filaryaz, loiaz
-| Pirantel | Nikotinik asetilkolin reseptörü | Depolarizan felç | Bağırsak nematodları
-| Niklozamid | Oksidatif fosforilasyon | ATP düşer | Bağırsak tenyaları
-| Doksisiklin | *Wolbachia* | Erişkin kurt sterilize olur, ölür | Onkoserkiyaz, lenfatik filaryaz
 
 ### Hangi solucana hangi ilaç?
 Bağırsak helmintlerinin hastalık anlatımı bu kitapta yoktur; ilaç seçimi için tabloya alınmıştır.
@@ -325,16 +295,6 @@ Hidatik kiste tanı için iğne ile girmek zararsızdır | Kist sıvısı kaçar
 
 @YENISORULAR
 @YENISORU
-T: Lenfatik filaryaz tanısı
-S: Endemik bir bölgeden dönen erkek hastada skrotumda hidrosel ve bacakta lenfödem vardır; gündüz alınan kan yaymasında mikrofilarya görülmemiştir. Aşağıdakilerden hangisi en uygun sonraki adımdır?
-A) Gündüz örneği yeterli olduğundan filaryazı dışlamak
-B) Gece (yaklaşık 22.00-02.00) kan örneğinde mikrofilarya ya da dolaşan filarya antijeni aramak
-C) Deri parçasında (skin snip) mikrofilarya aramak
-D) Balgamda kapaklı yumurta aramak
-E) Öğlen idrarında yumurta aramak
-D: B
-X: B doğrudur. *W. bancrofti* mikrofilaryaları gece çevre kanındadır; antijen testi saatten bağımsız bakılabilir.
-X: A yanlıştır: gündüz örneğinde mikrofilarya görülmemesi filaryazı dışlamaz. C yanlıştır: deri parçası onkoserkiyaz tanısıdır. D yanlıştır: balgamda kapaklı yumurta *Paragonimus*'tur. E yanlıştır: öğlen idrarında yumurta *S. haematobium* tanısıdır.
 T: Onkoserkiyaz tedavisi
 S: Nehir kıyısında yaşayan, şiddetli kaşıntısı, deri altı nodülleri ve görme azalması olan, deri parçasında mikrofilarya gösterilen bir hastada aşağıdakilerden hangisi uygun değildir?
 A) İvermektin her 6-12 ayda bir
@@ -375,16 +335,6 @@ E) Pirantel pamoat
 D: B
 X: B doğrudur. Triklabendazol erişkin ve genç *Fasciola*'ya etkilidir.
 X: A yanlıştır: prazikuantel *Fasciola*'da etkisizdir. C yanlıştır: ivermektin *Strongyloides* ve onkoserkiyaz ilacıdır. D yanlıştır: DEC mikrofilaryaya etkilidir. E yanlıştır: pirantel bağırsak nematodlarında kullanılır.
-T: Katayama sendromu
-S: Afrika'da bir gölde yüzen turistte beş hafta sonra ateş, ürtiker, öksürük ve eozinofili gelişiyor; dışkı ve idrarda yumurta görülmüyor. Aşağıdakilerden hangisi doğrudur?
-A) Bulaş ağızdan alınan yumurtayla olmuştur.
-B) Tablo Katayama sendromudur; yumurta üretimi başlamadığı için erken dönemde dışkı ve idrarda yumurta görülmeyebilir.
-C) Prazikuantel genç şistozomüllere tek dozda da tam etkilidir.
-D) Ara konak kenedir.
-E) Etken bir filaryadır.
-D: B
-X: B doğrudur. Yumurta atımı başlamadan önce gelişen immün yanıt bu tabloyu yapar; prazikuantel genç kurda etkisiz olduğu için tedavi 4-6 hafta sonra tekrarlanır.
-X: A yanlıştır: serkerya deriden girer. C yanlıştır: genç şistozomüle etkisizdir. D yanlıştır: ara konak tatlı su salyangozudur. E yanlıştır: *Schistosoma* trematoddur.
 T: İlaç ve hedef
 S: Aşağıdaki ilaç–hedef eşleştirmelerinden hangisi doğrudur?
 A) Albendazol – glutamat kapılı klor kanalı
@@ -395,35 +345,5 @@ E) DEC – ergosterol sentezi
 D: C
 X: C doğrudur. Klor kanalı açık kalır; solucan felç olur.
 X: A yanlıştır: albendazolün hedefi β-tübülindir. B yanlıştır: prazikuantel kalsiyum kanalını açar. D yanlıştır: pirantel nikotinik reseptörü uyarır; dihidrofolat redüktaz trimetoprimin hedefidir. E yanlıştır: ergosterol sentezini azoller engeller.
-T: Loiaz ve ivermektin
-S: Orta Afrika'dan gelen, gözde kurt hareketi ve geçici kol şişlikleri bildiren bir hastada kanda mililitrede 50.000 mikrofilarya saptanıyor. Aşağıdakilerden hangisi doğrudur?
-A) İvermektin ilk seçenektir.
-B) DEC ve ivermektin ağır ensefalopatiye yol açabileceğinden mikrofilarya yükü düşürülmeden verilmemelidir.
-C) Tanı için deri parçası en uygun testtir.
-D) Vektör kara sineğidir.
-E) DEC, Mazzotti reaksiyonu yüzünden loiazda kullanılmaz.
-D: B
-X: B doğrudur. Çok sayıda mikrofilaryanın ölmesi beyin kılcallarında iltihap ve ensefalopati yapar.
-X: A yanlıştır: yüksek mikrofilarya yükünde ivermektin ensefalopati riskini artırır. C yanlıştır: *Loa loa* mikrofilaryası gündüz kanda aranır. D yanlıştır: vektör at sineği (*Chrysops*). E yanlıştır: DEC loiazın ilacıdır; kontrendike olduğu hastalık onkoserkiyazdır.
-T: Bulaş kaynağı eşleştirme
-S: Aşağıdaki parazit–bulaş kaynağı eşleştirmelerinden hangisi yanlıştır?
-A) *Fasciola hepatica* – su teresi
-B) *Clonorchis sinensis* – çiğ tatlı su balığı
-C) *Paragonimus westermani* – çiğ yengeç
-D) *Trichinella spiralis* – az pişmiş domuz eti
-E) *Dracunculus medinensis* – kara sinek ısırığı
-D: E
-X: E yanlıştır (cevaptır). *Dracunculus*, larvalı kopepod içeren suyun içilmesiyle bulaşır; kara sinek *Onchocerca* vektörüdür.
-X: A, B, C ve D doğrudur: metaserkeryaların bekleme yeri sırasıyla su bitkisi, balık ve yengeçtir; *Trichinella* kas larvalı etle alınır.
-T: Trichinella
-S: Az pişmiş domuz etinden iki hafta sonra ateş, kas ağrısı, göz çevresinde ödem, belirgin eozinofili ve yüksek CK saptanan hastada tanıyı doğrulayan bulgu hangisidir?
-A) Dışkıda kapaklı yumurta
-B) Kas biyopsisinde larva ve özgül antikor pozitifliği
-C) Gece kanında mikrofilarya
-D) Balgamda kapaklı yumurta
-E) Deri parçasında mikrofilarya
-D: B
-X: B doğrudur. *Trichinella* larvaları çizgili kasa yerleşir ve kapsül yapar; antikor haftalar sonra pozitifleşir.
-X: A yanlıştır: dışkıda kapaklı yumurta *Fasciola*, *Diphyllobothrium* gibi türlerde görülür. C yanlıştır: gece kanı lenfatik filaryaz içindir. D yanlıştır: balgam *Paragonimus*'tur. E yanlıştır: deri parçası onkoserkiyazdır.
 @/YENISORU
 @SORULAR
