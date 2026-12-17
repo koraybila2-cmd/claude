@@ -1,83 +1,55 @@
-# 5 | Doku protozoonu ilaçları | s05
-@KANCA Layşmanya makrofajın içinde, *T. cruzi* kalp ve bağırsak kasında, *T. brucei* kanda ve sonra beyin-omurilik sıvısında, toksoplazma hemen her hücrede yaşar. Bu üç parazit grubunun ilaçlarını iki soru ayırır: ilaç parazitin bulunduğu yere (makrofajın içi, kan-beyin bariyerinin ötesi) ulaşabiliyor mu ve parazitin insanda bulunmayan hangi yoluna saldırıyor? || Modül 8 · Antiprotozoal sunumu
+# 5 | Bağırsak protozoon ilaçları ve Pneumocystis | s05
+@KANCA Amip, giardia ve trikomonas oksijensiz ya da oksijeni çok az ortamda yaşar. Bu özellik parazitin zayıf noktasıdır ve nitroimidazollerin seçici olmasının nedenidir: ilaç yalnızca oksijensiz ortamda zehre dönüşür, oksijenli insan hücresinde zararsız kalır. || Modül 8 · Antiprotozoal sunumu
 @KAVRAMLAR
-Kinetoplastid | *Leishmania* ve *Trypanosoma*'nın ortak adı. Glikolizin ilk basamaklarını glikozom denen özel bir organelde yaparlar; bu yol insanda böyle değildir ve birçok ilacın hedefidir.
-Amastigot / tripomastigot | Amastigot: hücre içinde yaşayan kamçısız form (*Leishmania*, *T. cruzi*). Tripomastigot: kanda dolaşan kamçılı form.
-Ön ilaç | Parazitin ya da konak hücrenin içinde etkin hâle dönüşen ilaç. Antimon ve nitro grubu taşıyan ilaçlar (benznidazol, nifurtimoks) ön ilaçtır.
-Kan-beyin bariyeri | Kanı beyin-omurilik sıvısından ayıran damar duvarı; çoğu ilaç geçemez. Uyku hastalığında ilaç seçimini hastalığın beyne geçip geçmediği (evre) belirler.
-Folat yolu | Parazitin DNA yapmak için kendi sentezlediği, insanda ise besinden alınan folat zinciri. Toksoplazma ilaçlarının hedefidir.
-İdame (ikincil profilaksi) | Hastalık iyileştikten sonra nüksü önlemek için sürdürülen düşük doz tedavi.
+Anaerop / mikroaerofilik | Oksijensiz ya da çok az oksijenli ortamda yaşayan. Amip, giardia ve trikomonas enerjiyi mitokondri solunumuyla değil, oksijene bağımlı olmayan yollarla üretir.
+Ferredoksin | Elektron taşıyan küçük bir protein. Anaerop parazitte piruvat yıkımından aldığı elektronu ilaca verir ve ilacı etkinleştirir.
+Trofozit ve kist | Trofozit: beslenen, çoğalan, hareketli form. Kist: dış ortama dayanıklı, bulaştıran form. Nitroimidazoller kiste etkisizdir.
+Doku amebisidi, lümen amebisidi | Sırasıyla bağırsak duvarına ve karaciğere geçmiş amipleri öldüren ilaç; bağırsak boşluğundaki (lümen) amip ve kistleri öldüren ilaç.
+*Pneumocystis* | Bağışıklığı baskılı kişide akciğerde pnömoni yapan, uzun süre protozoon sanılmış mantar. Zarında ergosterol yerine kolesterol bulunduğundan amfoterisin B ve azollere yanıt vermez.
 @/KAVRAMLAR
 
-## 5.1 Layşmanya ilaçları: antimon, amfoterisin B, paromomisin, miltefosin
-**Beş değerli antimon (sodyum stiboglukonat ve meglumin antimonat).** Seksen yıla yakın süredir temel ilaçlardır; ==sodyum stiboglukonat (SSG) ve meglumin antimonat hem kutanöz hem visseral layşmanyazda öncelikle tercih edilen antiprotozoal ilaçlardır==. Antimon bir ön ilaçtır: beş değerli antimon amastigotun ve makrofajın içinde üç değerli antimona indirgenince etkinleşir. Mekanizma iki basamaklıdır: ==glikolizde fosfofruktokinaz enzimini inhibe eder, ATP yapımı çöker== ve ayrıca protein sentezi bozulur; parazit hem enerjisiz hem proteinsiz kalır. İlaç ağızdan verilmez: bağırsaktan yeterince emilmez ve mide-bağırsak mukozasını tahriş eder; kas içine ve damar içine, kutanöz hastalıkta lezyon içine uygulanır. Yan etkiler dozla artar: QT uzaması ve aritmi, pankreatit, karaciğer ve böbrek toksisitesi, kas-eklem ağrısı; tedavi boyunca EKG, amilaz ve lipaz izlenir. Hindistan'ın Bihar bölgesinde antimona yaygın direnç vardır.
+## 5.1 Nitroimidazoller: metronidazol ve akrabaları
+**Nitroimidazoller** yapısında nitro grubu taşıyan bir ilaç ailesidir: metronidazol, tinidazol, ornidazol, seknidazol. Mekanizma dört adımdır:
+1. İlaç, etkin olmayan bir ön ilaç olarak ağızdan emilir ve parazit hücresine pasif difüzyonla girer.
+2. Anaerop ve mikroaerofilik parazitte (*Giardia*, *Trichomonas*, *Entamoeba*) düşük redoks potansiyelli enzim sistemleri (piruvat:ferredoksin oksidoredüktaz ve ferredoksin) nitro grubuna elektron verir; ilaç indirgenir.
+3. İndirgenmiş ilaç kararsız serbest radikaller (reaktif oksijen türleri) üretir; bunlar ==DNA ipliklerini keser== ve parazit ölür. Elektron taşıma zinciri ve enerji metabolizması da bozulur (ornidazolde bu etki ayrıca vurgulanır).
+4. İnsan hücresi oksijenli ortamda yaşar ve bu enzim sistemlerine sahip değildir; ilacı indirgeyemez. Aerop bakteriler de etkilenmez. Seçicilik buradan gelir.
 
-**Amfoterisin B.** Ergosterole bağlanıp zarda delikler açar. *Leishmania* zarının ana sterolü mantarlarda olduğu gibi ergosteroldür; insan hücre zarında kolesterol bulunur, bu fark ilacı parazite karşı seçici yapar. Lipozomal formu makrofajlarca yakalanıp parazitin bulunduğu yerde (karaciğer, dalak, kemik iliği) yoğunlaşır ve konvansiyonel formun böbrek toksisitesini büyük ölçüde azaltır. Bu yüzden Akdeniz havzasında (Türkiye dahil), Avrupa'da ve HIV ile enfekte hastalarda visseral layşmanyazın güncel ilk seçeneği **lipozomal amfoterisin B**dir; sunumda ve sınavda ise antimon bileşikleri (==meglumin antimonat==) visseral hastalığın ilk sıra ilacı olarak geçer (Notlar).
+Etki alanı üç gruptur: protozoonlar (*E. histolytica*: ==doku ve lümen trofozitleri==, *Giardia*, *Trichomonas*), anaerop bakteriler (*Bacteroides*, *C. difficile*, diş ve karın içi anaerop enfeksiyonlar, bakteriyel vajinoz) ve *H. pylori* kombinasyonları. ==Nitroimidazoller yalnızca antiprotozoal değil, güçlü antibakteriyeldir== (seknidazol yalnızca antiprotozoal kullanılır). Kistlere etkisizdirler. Tinidazol ve ornidazol metronidazolden daha lipofiliktir, daha yavaş yıkılır ve daha uzun süren plazma düzeyi sağlar; seknidazolün yarı ömrü en uzundur (yaklaşık 17 saat).
 
-|= Layşmanya ilaçları: mekanizma, yol ve dikkat
-|% 20 33 14 33
-| İlaç | Nasıl öldürür? | Yol | Dikkat
-| **SSG, meglumin antimonat** | ==Fosfofruktokinazı inhibe eder, ATP düşer==; protein sentezi bozulur | IM, IV, lezyon içi; oral değil | QT uzaması, pankreatit, nefrotoksisite
-| **Lipozomal amfoterisin B** | Ergosterole bağlanır, zarda delik açar | IV | Visseral hastalıkta bölgesel ilk seçenek; böbrek toksisitesi düşük
-| **Paromomisin** | ==Aminoglikozittir==; parazit ribozomuna bağlanıp protein sentezini bozar | IM (visseral), merhem (kutanöz) | Böbrek ve işitme hasarı
-| **Miltefosin** | Fosfolipid yapımını ve hücre içi sinyali, mitokondri solunumunu bozar | **Oral** (ilk oral ilaç) | Teratojenik: gebelikte kullanılmaz; bulantı, ishal
-| **Pentamidin** | Kinetoplast DNA'sına bağlanır, mitokondriyi bozar | IM, IV | Hipoglisemi (pankreas β hücre hasarı), hipotansiyon
-| **Flukonazol, ketokonazol** | Ergosterol sentezini (14α-demetilaz) bozar | Oral | Zayıf; yalnızca bazı kutanöz formlarda
-| **Emetin** | 80S ribozomda protein sentezini durdurur (antiamebik) | Parenteral | ==Layşmanyazda kullanılmaz==; kalp toksisitesi
+**Yan etkiler.** Sık görülenler metalik tat, bulantı ve baş ağrısıdır; kalp ve damar yan etkisi sık değildir (sık kardiyovasküler yan etki yaptığı söylenirse yanlıştır). Seyrek olarak lökopeni, uzun kullanımda periferik nörit, nadiren ensefalopati ve koyu idrar görülür. **Alkol:** nitroimidazol aldehit dehidrojenazı baskılar, asetaldehit birikir ve disülfiram benzeri tablo (bulantı, kusma, kızarma, çarpıntı) gelişir; tedavi sırasında ve sonrasında 24-72 saat alkol alınmaz (tinidazolde süre daha uzundur). **Gebelik:** geleneksel öğreti ilk trimesterde kaçınmaktır; güncel kılavuzlar trikomoniyaz ve bakteriyel vajinozda gerektiğinde metronidazolün kullanılabileceğini belirtir.
 
-**Paromomisin** aminoglikozit olduğu için bağırsaktan emilmez; visseral hastalıkta kas içine (21 gün) verilir, ağızdan verildiğinde bağırsak lümenindeki amipleri öldürür (6.2). **Miltefosin** ağızdan verilir; ilacın vücuttan çıkışı çok yavaş olduğundan doğurgan çağdaki kadınlarda tedavi sırasında ve bitiminden sonra birkaç ay güvenilir doğum kontrolü gerekir. ==Emetin ve dehidroemetin== ağır kalp toksisitesi olan, dokuya yerleşen amebiyazda eskiden kullanılmış antiamebik ilaçlardır; ==layşmanyazda yeri yoktur== (ve bugün amebiyazda da kullanılmaz, 6.2).
+@MIT
+Metronidazol amebiyazda yalnızca lümende etkilidir. | Hem dokudaki hem lümendeki trofozitlere etkilidir; kiste etkisizdir, lümendeki kistleri temizlemek için lümen amebisidi eklenir (5.2).
+Metronidazol trikomoniyazda ve giardiyazda kontrendikedir. | Bu iki hastalıkta ilk tercih edilen ilaçlardandır; asıl kısıtlama alkolle birlikte kullanımdır (disülfiram benzeri tablo). İlk trimesterde kaçınma geleneksel bir öğretidir; güncel kılavuzlar gerektiğinde kullanılabileceğini bildirir.
+Nitroimidazoller kalsiyum girişini artırarak öldürür. | Mekanizma kalsiyum değil, indirgenme sonucu serbest radikal oluşumu ve DNA hasarıdır.
+Metronidazol yalnızca antiprotozoal kullanılır. | Anaerop bakterilere (*Bacteroides*, *C. difficile*) ve diş apselerine karşı da güçlü bir antibakteriyeldir.
+@/MIT
 
-**Kutanöz layşmanyazda lokal mi, sistemik mi?** Lezyon kendiliğinden iyileşebildiği için amaç ağır tabloyu ve skarı önlemektir. Küçük, az sayıda, yüz ve eklem dışındaki komplikasyonsuz lezyonda lokal tedavi yeter: lezyon içine antimon, sıvı azotla dondurma, ısıtma (kutanöz türler ısıya duyarlıdır) ve paromomisin merhemi. Yüz, kulak ve eklem üstü lezyonlarda, çok sayıda ya da büyük lezyonlarda, lenfatik yayılımda, bağışıklık baskısında ve mukozal tutulum riski olan *L. braziliensis*'te sistemik ilaç (antimon, miltefosin ya da amfoterisin B) verilir. HIV'li visseral hastada lipozomal amfoterisin B, antiretroviral tedavi ve CD4 yükselene kadar ikincil profilaksi uygulanır; gebede miltefosin yerine lipozomal amfoterisin B seçilir.
+## 5.2 Amebiyaz, giardiyaz, trikomoniyaz ve diğerleri: ilaç seçimi
+**Amebiyazda tedavinin iki katmanı vardır:** dokudaki amibi öldürmek ve lümende kalan amip ve kistleri temizlemek. Metronidazol, tinidazol ve ornidazol hem dokudaki hem lümendeki trofozitleri öldürür ama kistlere etkisizdir ve ince bağırsakta büyük kısmı emildiği için kolon lümenine ulaşan miktar sınırlıdır. Bu yüzden invaziv amebiyazda önce nitroimidazol, ardından **lümen amebisidi** (paromomisin ya da diloksanid furoat) verilir; kistler temizlenir ve yeniden bulaşın kaynağı kapanır. Kist atan taşıyıcıda yalnız lümen amebisidi yeter.
 
-## 5.2 Chagas ilaçları: benznidazol ve nifurtimoks
-==Benznidazol ve nifurtimoks== **nitroheterosiklik** ilaçlardır ve ön ilaç olarak çalışır. Mekanizma dört adımdır:
-1. İlaç parazite girer.
-2. Parazitin kendi tip I nitroredüktaz enzimi ilacın nitro grubunu indirger; bu enzim insan hücresinde bulunmadığı için ilaç parazite karşı seçicidir.
-3. ==İndirgenmenin ürünü serbest radikaller ve reaktif ara ürünlerdir== (nifurtimoksta süperoksit radikalleri).
-4. Radikaller parazitin DNA'sını, proteinlerini ve lipitlerini hasarlar.
+|= Bağırsak ve ürogenital protozoonlarda ilaç seçimi
+|% 22 36 42
+| Hastalık | İlaç | Nasıl çalışır, dikkat
+| **İnvaziv amebiyaz** (kolit, karaciğer apsesi) | Metronidazol, tinidazol ya da ornidazol; ardından paromomisin ya da diloksanid furoat | Birincisi doku ve lümen trofozitini, ikincisi lümendeki amip ve kisti öldürür; paromomisin emilmez, gebede kullanılabilir
+| **Metronidazole yanıt vermeyen amebik karaciğer apsesi** | Klorokin eklenir | Karaciğerde yoğunlaşır; ==kolonik amebiyazda etkisizdir==
+| **Ağır amebik hepatit ve apse (yedek)** | Dihidroemetin, emetin | Ribozomda protein sentezini durdurur; kardiyotoksiktir; ==intestinal amebiyazda kullanılmaz==
+| **Lümen amebisidinin alternatifleri** | Halojenli 8-hidroksikinolinler (kliokinol, iyodokinol); tetrasiklin ya da eritromisin | Hidroksikinolinler yüksek dozda nörotoksik olduğundan sistemik kullanılmaz; iyodokinol tiroid işlevini ve böbreği bozabilir. Tetrasiklin ve eritromisin alternatif antibiyotiklerdir
+| **Giardiyaz** | ==Metronidazol (ilk tercih)==, tinidazol (tek doz), ornidazol | Dirençte kinakrin (DNA'ya girer, nükleik asit sentezini bozar); gebede paromomisin
+| **Trikomoniyaz** | Metronidazol ya da tinidazol | Cinsel partner belirtisiz olsa da eşzamanlı tedavi edilir; yeniden bulaşın en sık nedeni budur; alkol alınmaz
 
-**Etki evreye bağlıdır.** ==Benznidazol akut, konjenital ve çocukluk çağı enfeksiyonunda etkilidir==; kronik evrede parazit azdır ve yavaş çoğalır, dokudaki fibroz hasar yerleşmiştir ve hiçbir ilaç onu geri döndüremez. Belirgin kronik kardiyomiyopatide benznidazolün klinik ilerlemeyi anlamlı azaltmadığı büyük bir çalışmada (BENEFIT) gösterilmiştir. Bu yüzden tedavi akut ve konjenital hastalıkta, reaktivasyonda, 18 yaş altında ve belirsiz evredeki erişkinde önerilir; ileri kardiyomiyopatide kalp yetmezliği tedavisi belirleyicidir. Benznidazol daha az yan etkili olduğu için **birinci basamaktır**: deri döküntüsü (en sık), periferik nöropati, sindirim yakınmaları ve kemik iliği baskılanması. ==Nifurtimoks== iştahsızlık, kilo kaybı, bulantı, uykusuzluk, irritabilite ve polinörit yapar. Tedavi yaklaşık 60 gün sürer; ikisi de gebelikte kullanılmaz. Nifurtimoks Chagas ilacıdır; mukokutanöz layşmanyazın standart tedavisi antimon, amfoterisin B ya da miltefosindir (5.1). Sunumda nifurtimoks slaydındaki "mukokutanöz *Leishmania*'da da kullanılır" satırı bu bilgiyle örtüşmez (Notlar).
+Dihidroemetin ve emetin kardiyotoksiktir, bugün yedektir ve ==intestinal (bağırsak) amebiyazda kullanılmazlar==; klorokin yalnızca karaciğerde yoğunlaştığı için ==kolonik amebiyaza etkisizdir==. Giardiyazda ilk tercihin metronidazol olması, nitroimidazollerin giardiyazda kontrendike olduğu şeklindeki yanlış ifadeyi (5.1) çürütür.
 
-## 5.3 Uyku hastalığı ilaçları: tür ve evre seçer
-Önce evre sorulur, çünkü ilacın beyin-omurilik sıvısına, yani kan-beyin bariyerinin ötesine geçmesi gerekir. **Suramin** ve **pentamidin** bariyeri geçemez; bu yüzden yalnız parazit kan ve lenfteyken (evre 1) etkilidir. Evre 2 için bariyeri geçen ilaçlar gerekir: melarsoprol, eflornitin, nifurtimoks ve fexinidazol.
+## 5.3 Pneumocystis tedavisi
+*Pneumocystis jirovecii* (eski kaynaklarda *P. carinii*; o ad sıçan etkenine ayrıldı) alveolde çoğalan bir mantardır. HIV'de CD4 sayısı 200'ün altına indiğinde, ayrıca steroid, transplantasyon ve hematolojik kanser tedavisinde pnömoni yapar. Zarında ergosterol yerine kolesterol bulunduğu için amfoterisin B ve azoller işe yaramaz; tedavi folat yolunu hedefler.
 
-|= Afrika uyku hastalığı ilaçları: evre, tür ve mekanizma
-|% 17 11 15 57
-| İlaç | Evre | Tür | Mekanizma ve dikkat
-| **Pentamidin** | 1 | *gambiense* | DNA, RNA ve protein sentezini bozar; SSS'ye geçmez; hipoglisemi, hipotansiyon
-| **Suramin** | 1 | *rhodesiense* | Glikolitik enerji metabolizmasını bozar; SSS'ye geçmez; nefrotoksik, aşırı duyarlılık
-| **Melarsoprol** | 2 | Her ikisi | Sülfhidril gruplarına bağlanır, ==piruvat kinazı inhibe eder==, ATP çöker; arsenikli: reaktif ensefalopati
-| **Eflornitin** | 2 | *gambiense* | ==Ornitin dekarboksilazı geri dönüşümsüz inhibe eder==, poliamin sentezi durur; kemik iliği baskısı; *rhodesiense*'de etkisiz
-| **NECT** (nifurtimoks + eflornitin) | 2 | *gambiense* | Radikal hasarı + ODC inhibisyonu; sadeleştirilmiş eflornitin rejimi
-| **Fexinidazol** | 1 ve 2 (ağır olmayan) | *gambiense*, 2024'ten beri *rhodesiense* | Ağızdan, 10 gün, nitroimidazol
+**TMP-SMX ilk seçenektir** (21 gün). Sülfametoksazol dihidropteroat sentazı, trimetoprim dihidrofolat redüktazı kapatır; aynı yolun ardışık iki basamağı kesildiğinden etki sinerjiktir. Orta ve ağır olguda (PaO<sub>2</sub> 70 mmHg altında) **kortikosteroid eklenir**: ilaçla ölen organizmaların parçaları akciğerde iltihabı artırır ve oksijenlenmeyi geçici olarak kötüleştirir; steroid bu tepkiyi baskılar.
 
-**Eflornitin neden parazite seçici?** ODC, **poliamin** (putresin, spermidin) yapımının hız kısıtlayıcı enzimidir; poliaminler hücre bölünmesi için zorunludur ve ODC'yi kapatılan parazit çoğalamaz. İlaç insanın ODC'sini de baskılar, ama insanda enzim dakikalar içinde yenilenir; *T. b. gambiense*'de ise yavaş yenilenir ve parazit açıkta kalır. *T. b. rhodesiense*'de eflornitin etkisizdir. **Melarsoprol** uzun yıllar evre 2'nin tek ilacıdır; tedavi edilenlerin birkaç yüzdesinde ölümcül olabilen reaktif ensefalopati yaptığı için *gambiense*'de eflornitine yerini bırakmıştır.
-
-@BIL Eflornitin: "diriliş ilacı" | Eflornitin kanser ilacı olarak geliştirilip başarısız oldu, 1980'lerde uyku hastalığında etkili bulundu, kâr getirmediği için üretimi durduruldu ve uluslararası bir girişimle yeniden üretildi. Aynı enzim inhibisyonu kıl folikülünde poliamin yapımını durdurduğu için aynı etken yüzdeki istenmeyen kılları azaltan kremde de kullanılır.
-
-==Spiramisin== bir makrolid antibiyotiktir ve gebede toksoplazmozda kullanılır (5.4); ==tinidazol== giardiyaz, amebiyaz ve trikomoniyazın ilacıdır. İkisi de uyku hastalığı rejimlerinde yer almaz. Fexinidazol de bir nitroimidazoldür, ama uyku hastalığı için ayrıca geliştirilip denenmiştir; tinidazolle karıştırılmaz.
-
-## 5.4 Toksoplazma ilaçları: folat yolunun iki basamağı
-Folat DNA yapı taşlarının (timidilat ve pürinler) yapımı için gereklidir. İnsan folatı besinden hazır alır; *Toxoplasma* onu kendisi sentezler ve bu yol ilaçların hedefidir. Zincirin iki basamağı iki ilaçla sırayla kesilir:
-1. Parazit PABA'dan **dihidropteroat sentaz (DHPS)** ile dihidropteroat yapar; ==sulfadiazin== PABA'ya benzediği için bu enzimi yarışmalı olarak inhibe eder.
-2. Dihidrofolat **dihidrofolat redüktaz (DHFR)** ile tetrahidrofolata indirgenir; ==primetamin== DHFR'yi inhibe eder.
-
-İki ilaç aynı yolun ardışık iki noktasını kestiği için etkileri toplam değil sinerjiktir (aynı mantık TMP-SMX'te de geçerlidir). ==AIDS'te toksoplazma ensefaliti ve toksoplazmozun diğer ciddi biçimlerinde ilk seçenek primetamin + sulfadiazindir.== Primetamin insanın DHFR'sini de bir ölçüde baskıladığı için kemik iliğini baskılar (megaloblastik anemi, lökopeni, trombositopeni); bunu önlemek için **folinik asit** (lökovorin) eklenir. Folik asit değil folinik asit verilir, çünkü folik asidin önce DHFR ile indirgenmesi gerekir ve bu enzim primetaminle zaten bloke edilmiştir; folinik asit zaten indirgenmiş biçimdir ve DHFR basamağını atlar. İnsan hücresi folinik asidi taşıyıcıyla alıp kullanır, toksoplazma kullanamaz; kemik iliği korunur, parazit baskısı azalmaz. Sulfadiazin böbrekte kristal yapabilir (bol sıvı gerekir) ve döküntü yapabilir.
-
-|= Toksoplazmoz tedavisi: duruma göre
-|% 30 70
-| Durum | Tedavi
-| Bağışıklığı normal, hafif belirtili | Tedavi gerekmez; ağır ya da uzayan olguda primetamin + sulfadiazin + folinik asit
-| ==AIDS'te toksoplazma ensefaliti== | ==Primetamin + sulfadiazin== + folinik asit, en az 6 hafta; sonra CD4 düzelene kadar idame. Sulfa alerjisinde primetamin + klindamisin; alternatif TMP-SMX, atovakuon
-| Gebelikte primer enfeksiyon (fetüs enfekte değil ya da bilinmiyor) | **Spiramisin**: plasentada yoğunlaşır, anneden bebeğe geçişi azaltır; fetüsü tedavi etmez
-| Gebelikte fetüs enfekte (amniyon PCR pozitif), konjenital | Primetamin + sulfadiazin + folinik asit; konjenitalde yaklaşık bir yıl
-| Oküler | Primetamin + sulfadiazin ya da TMP-SMX ya da klindamisin; görmeyi tehdit eden lezyonda kortikosteroid eklenir
-
-==Primetamin gebeliğin birinci trimesterinde kontrendikedir==: folat sentezini baskılayarak fetüste anomali riski doğurur; bu nedenle gebede spiramisin tercih edilir. CD4 sayısı 100/µL'nin altındaki ve toksoplazma IgG'si pozitif HIV'li hastada TMP-SMX profilaksisi başlanır; aynı ilaç *Pneumocystis* pnömonisini de önler (6.3).
+==Alternatifler: pentamidin (izetiyonat), atovakuon==, trimetoprim-dapson ve primakin-klindamisin. Pentamidin damardan verilir; pankreatit, hipoglisemi ve böbrek toksisitesi yapabilir. ==Atovakuon== (3.4) hafif ve orta olgularda kullanılır, yağlı yemekle emilir. Dapson ve primakin G6PD eksikliğinde hemoliz yapar (3.5). ==Albendazol Pneumocystis tedavisinde tercih edilmez==: bir antihelmintiktir (solucan ilacı) ve mantara etkisi yoktur. Korunma: CD4 sayısı 200'ün altındaki HIV'li hastada TMP-SMX profilaksisi.
 
 @OZET
-- Antimon (SSG, meglumin) ön ilaçtır; fosfofruktokinazı inhibe edip ATP'yi düşürür, ağızdan verilmez. Paromomisin aminoglikozittir; emetin layşmanyazda kullanılmaz; miltefosin oral ve teratojeniktir.
-- Benznidazol (1. basamak) ve nifurtimoks nitro ön ilaçtır, serbest radikalle parazit DNA'sını hasarlar; akut evrede etkilidir, kronik fibrozu geri çevirmez.
-- Uyku hastalığı: evre 1 pentamidin (gambiense) ve suramin (rhodesiense), evre 2 melarsoprol (piruvat kinaz), eflornitin (ODC), NECT; spiramisin ve tinidazol kullanılmaz.
-- Toksoplazma: primetamin (DHFR) + sulfadiazin (DHPS) + folinik asit; gebede spiramisin; primetamin ilk trimesterde yok.
+- Nitroimidazoller (metronidazol, tinidazol, ornidazol, seknidazol) ön ilaçtır; anaerop parazitte indirgenip serbest radikalle DNA'yı keser. Doku ve lümen trofozitini öldürür, kiste etkisizdir; aynı zamanda anaerop bakteriye etkili antibakteriyeldir; kardiyovasküler yan etkisi sık değildir; alkolle disülfiram benzeri tablo yapar.
+- İnvaziv amebiyazda nitroimidazol + lümen amebisidi (paromomisin, diloksanid); klorokin kolonik amebiyazda etkisiz, dihidroemetin intestinal amebiyazda kullanılmaz; giardiyazda ilk tercih metronidazol; trikomoniyazda partner de tedavi edilir.
+- Pneumocystis (mantar): TMP-SMX 21 gün (+ steroid PaO2 <70); alternatif pentamidin izetiyonat, atovakuon; albendazol tercih edilmez.
 @/OZET

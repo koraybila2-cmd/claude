@@ -4,60 +4,51 @@ A: İkisi de COX enzimini baskılayıp hipotalamusta PGE<sub>2</sub> yapımını
 Q: Hipertermide antipiretik neden işe yaramaz, tedavi nedir?
 A: Hipertermide set-noktası normaldir; ısı, vücut onu atamadığı için artar. Antipiretik set-noktasına etki ettiğinden etkisizdir; tedavi fiziksel soğutmadır (1.2).
 ## 2
-Q: Kronik Q ateşinde doksisiklin neden hidroksiklorokinle birleştirilir?
-A: *Coxiella* fagolizozomun asidik ortamında yaşar ve doksisiklin asitte bakterisit gücünü yitirir. Hidroksiklorokin zayıf bir bazdır; keseciğin pH'ını yükseltir ve doksisikline gücünü geri verir (2.1).
-Q: Spiroket tedavisinin ilk saatlerinde ateş, titreme ve tansiyon düşmesi gelişen hastada neden antibiyotik alerjisi düşünülmez?
-A: Bu Jarisch-Herxheimer tepkisidir: ölen spiroketlerin lipoproteinleri makrofajlardan TNF-α, IL-6 ve IL-8 salgılatır. Mekanizma sitokin salgısıdır, IgE aracılı alerji değildir (2.1).
 Q: Bruselloz neden tek ilaçla değil, en az iki ilaçla ve en az 6 hafta tedavi edilir?
-A: *Brucella* makrofajın içinde saklanır; tek ilaç hücre içindeki bakteriyi yeterince temizleyemez ve relaps olur. Doksisiklin + rifampisin ya da streptomisin kombinasyonu relapsı azaltır (2.2).
+A: *Brucella* makrofajın içinde saklanır; tek ilaç hücre içindeki bakteriyi yeterince temizleyemez ve relaps olur, ayrıca direnç seçilir. Doksisiklin + rifampisin ya da streptomisin kombinasyonu relapsı azaltır (2.1).
+Q: Penisilin bruselloz tedavisinde neden kullanılmaz; hücre içi bakteriye hangi ilaçlar ulaşır?
+A: Beta-laktamlar suda çözünen büyük moleküllerdir, hücreye zor girer; *Brucella* ayrıca penisiline dirençlidir. Doksisiklin ve rifampisin yağda çözünür, zarı geçip hücre içinde birikir; streptomisin hücreye zayıf girer ama hücre dışındaki bakteriyi hızla öldürür (2.1).
+Q: KKKA'da kullanılan ribavirinin başlıca iki kısıtlaması nedir?
+A: Hemolitik anemi yapar ve teratojen olduğundan gebelikte kontrendikedir; ayrıca yararı hastalığın ilk günlerinde başlanmasına bağlıdır ve kanıtı sınırlıdır (2.2).
 ## 3
-Q: Ribavirinin başlıca iki kısıtlaması nedir?
-A: Hemolitik anemi yapar ve gebelikte kontrendikedir (teratojenik). KKKA, HFRS ve Lassa ateşinde erken dönemde kullanılır (3.1).
-## 4
 Q: Klorokin sıtma parazitini nasıl öldürür; hipnozoite neden etkisizdir?
-A: Zayıf baz olduğu için parazitin asidik besin kofulunda tuzaklanır ve hem polimerazı inhibe eder; hemozoin oluşamaz, zehirli FPIX birikir. Hipnozoit hemoglobin yemediğinden ortada hedef basamak yoktur (4.1).
+A: Zayıf baz olduğu için parazitin asidik besin kofulunda tuzaklanır ve hem polimerazı inhibe eder; hemozoin oluşamaz, zehirli FPIX birikir. Hipnozoit hemoglobin yemediğinden ortada hedef basamak yoktur (3.1).
 Q: Artemisininler neden tek başına değil ACT olarak verilir ve neden profilakside kullanılmaz?
-A: Yarı ömürleri bir iki saattir; tek başına verilince bazı parazitler canlı kalır (rekrudesans) ve direnç seçilir, bu yüzden uzun etkili bir ortakla (örneğin lumefantrin) verilir. Aynı kısa yarı ömür sürekli koruyucu düzeyi de sağlayamaz (4.2, 4.7).
+A: Yarı ömürleri bir iki saattir; tek başına verilince bazı parazitler canlı kalır (rekrudesans) ve direnç seçilir, bu yüzden uzun etkili bir ortakla (örneğin lumefantrin) verilir. Aynı kısa yarı ömür sürekli koruyucu düzeyi de sağlayamaz (3.2, 3.7).
 Q: Kinin neden hipoglisemi yapar?
-A: Pankreas β hücresindeki ATP'ye duyarlı potasyum kanallarını kapatır; hücre depolarize olur, kalsiyum girer ve insülin salgılanır. Ağır falciparumda parazit glukoz tüketir ve karaciğer glukoz üretemez, bu yüzden şeker hızla düşer (4.3).
+A: Pankreas β hücresindeki ATP'ye duyarlı potasyum kanallarını kapatır; hücre depolarize olur, kalsiyum girer ve insülin salgılanır. Ağır falciparumda parazit glukoz tüketir ve karaciğer glukoz üretemez, bu yüzden şeker hızla düşer (3.3).
 Q: Primakin vivaxta ne işe yarar ve verilmeden önce neye bakılır?
-A: Karaciğerdeki hipnozoiti temizleyerek relapsı önler (radikal kür). G6PD eksikliğinde oksidan metabolitler eritrositi patlatır (hemoliz); bu yüzden önce G6PD ölçülür ve gebede verilmez (4.5).
-Q: Klorokine dirençli bölgeye giden kişiye klorokin + proguanil neden verilmez; hangi ilaçlar seçilir?
-A: Direnç klorokinin etkisini siler, geriye tek başına zayıf bir ilaç olan proguanil kalır. Meflokin, atovakuon-proguanil ya da doksisiklin seçilir; vivax riskinde meflokin + primakin verilir (4.7).
-Q: Ağır falciparumda ilk seçenek neden Coartem değildir?
-A: Coartem oral bir ACT'dir; yutamayan ya da bilinci kapalı hastaya verilemez ve emilimi yağlı yemeğe bağlıdır. İlk saatlerde parazit yükünü en hızlı düşüren IV artesunat gerekir; yoksa kinin ya da kinidin verilir (4.6).
-## 5
-Q: Pentavalan antimon ve lipozomal amfoterisin B layşmanyayı nasıl öldürür?
-A: Antimon fosfofruktokinazı inhibe eder, ATP düşer; amfoterisin B parazit zarındaki ergosterole bağlanır ve zarda delik açar (5.1).
-Q: Benznidazol Chagas'ın hangi evrelerinde etkilidir, kronik evrede neden sınırlıdır?
-A: Akut, konjenital ve çocukluk çağı enfeksiyonunda etkilidir. Kronik evrede parazit azdır, dokudaki fibroz hasar yerleşmiştir ve hiçbir ilaç onu geri döndüremez (BENEFIT çalışması) (5.2).
-Q: Uyku hastalığının ikinci evresinde suramin ve pentamidin neden işe yaramaz?
-A: İkisi de kan-beyin bariyerini geçemez; yalnız parazit kan ve lenfteyken etkilidir. İkinci evre için bariyeri geçen melarsoprol, eflornitin, nifurtimoks ve fexinidazol gerekir (5.3).
-## 6
-Q: Nitroimidazoller neden anaerop parazite ve bakteriye etkilidir, insan hücresine değil?
-A: İlaç ön ilaçtır; yalnızca anaerop organizmanın düşük redoks potansiyelli enzimleri (piruvat:ferredoksin oksidoredüktaz) nitro grubunu indirger. İndirgenme serbest radikal üretir ve DNA'yı keser. İnsan hücresi bu enzim sistemlerine sahip olmadığından ilacı indirgeyemez (6.1).
-Q: Metronidazole yanıt vermeyen amebik karaciğer apsesine ne eklenir ve neden kolonik amebiyazda işe yaramaz?
-A: Klorokin eklenir; yalnızca karaciğerde yoğunlaştığı için bağırsaktaki amebiyaza etkisizdir (6.2).
-Q: *Pneumocystis* tedavisinde neden amfoterisin B ve azoller değil TMP-SMX kullanılır?
-A: Organizmanın zarında ergosterol yerine kolesterol vardır, bu yüzden bu ilaçlar etkisizdir. TMP-SMX folat yolunun ardışık iki enzimini (DHPS ve DHFR) kapatır; 21 gün verilir ve PaO<sub>2</sub> 70 mmHg altındaysa kortikosteroid eklenir (6.3).
-## 7
-Q: Albendazol doku kistlerinde neden etkilidir, mebendazol değildir?
-A: Albendazol emilir ve karaciğerde etkin metaboliti albendazol sülfoksite dönüşür; bu metabolit dokulara ve kistlere geçer. Mebendazol neredeyse emilmez, yalnızca bağırsak lümenindeki solucanlara etkir (7.1).
-Q: Prazikuantel solucanı nasıl öldürür ve hangi trematoda etkisizdir?
-A: Kas ve tegüman hücresinde kalsiyum geçirgen kanalı açar; kalsiyum dolar, spastik felç ve tegüman hasarı gelişir. *Fasciola hepatica*'da etkisizdir; orada triklabendazol kullanılır (7.1).
-Q: Onkoserkiyazda DEC neden verilmez ve ivermektin neden yinelenir?
-A: Çok sayıda mikrofilaryanın aniden ölmesi Mazzotti reaksiyonuna (ateş, kaşıntı, tansiyon düşmesi) ve gözde ağırlaşmaya yol açar. İvermektin mikrofilaryayı öldürür ama erişkin kurdu öldürmez; erişkin üretmeyi sürdürdüğü için doz 6-12 ayda bir yinelenir (7.1).
-## 8
-Q: Uyuz tedavisi neden 1-2 hafta sonra tekrarlanır ve ev halkı neden aynı gün tedavi edilir?
-A: İlaç yumurtayı tam öldürmez; sonradan çıkan akarlar için tekrar gerekir. Kuluçka haftalar sürdüğü için belirtisiz temaslı da akar taşır; aynı gün tedavi edilmezse yeniden bulaştırır (8.1).
-Q: Magot tedavisi nedir ve neden sağlam dokuya zarar vermez?
-A: İyileşmeyen yaralarda steril *Lucilia sericata* larvalarının kullanılmasıdır. Bu larva fakültatif miyaz grubundadır ve yalnızca nekrotik dokuyu yer; proteolitik enzimleriyle ölü dokuyu sıvılaştırır, amonyak ve antimikrobiyal peptitlerle bakteriyi baskılar. Zorunlu miyaz larvaları ise canlı dokuyu da yıkar (8.1).
-Q: Vektörle mücadelede yapılmaması gereken yöntem hangisidir ve neden?
-A: Tüm sulak alanların kurutulmasıdır: ekosistemi yıkar, larva yiyen doğal düşmanları da yok eder ve uygulanamaz. Hedef, vektörün ürediği küçük ve kontrol edilebilir su noktalarıdır; tel ya da cibinlik, biyolojik mücadele, insektisit ve kemoprofilaksi uygun yöntemlerdir (8.2).
-## 9
+A: Karaciğerdeki hipnozoiti temizleyerek relapsı önler (radikal kür). G6PD eksikliğinde oksidan metabolitler eritrositi patlatır (hemoliz); bu yüzden önce G6PD ölçülür ve gebede verilmez (3.5).
 Q: Gebelikte primakin ve doksisiklin neden verilmez?
-A: Primakin plasentayı geçer; fetüsün G6PD durumu bilinemez ve eksikse hemoliz olur. Doksisiklin diş ve kemikte birikir (9.1).
-Q: Doğuma yakın dönemde sülfonamid içeren ilaç neden sakıncalıdır?
-A: Sülfonamid bilirubini albümininden ayırır; yenidoğanda bilirubin beyne geçer ve kernikterus riski doğar (9.1).
+A: Primakin plasentayı geçer; fetüsün G6PD durumu bilinemez ve eksikse hemoliz olur. Doksisiklin diş ve kemikte birikir (3.5, 3.7).
 Q: G6PD eksikliğinde hangi ilaçlar hemoliz yapar ve mekanizma nedir?
-A: Primakin, tafenokin ve dapson. Oksidan metabolitleri eritrositin NADPH ve glutatyon sistemini aşar; hemoglobin çöker ve eritrosit patlar (9.1).
+A: Primakin, tafenokin ve dapson. Oksidan metabolitleri eritrositin NADPH ve glutatyon sistemini aşar; hemoglobin çöker ve eritrosit patlar (3.5, 5.3).
+Q: Klorokine dirençli bölgeye giden kişiye klorokin + proguanil neden verilmez; hangi ilaçlar seçilir?
+A: Direnç klorokinin etkisini siler, geriye tek başına zayıf bir ilaç olan proguanil kalır. Meflokin, atovakuon-proguanil ya da doksisiklin seçilir; vivax riskinde meflokin + primakin verilir (3.7).
+Q: Ağır falciparumda ilk seçenek neden Coartem değildir?
+A: Coartem oral bir ACT'dir; yutamayan ya da bilinci kapalı hastaya verilemez ve emilimi yağlı yemeğe bağlıdır. İlk saatlerde parazit yükünü en hızlı düşüren IV artesunat gerekir; yoksa kinin ya da kinidin verilir (3.6).
+Q: Doğuma yakın dönemde sülfonamid içeren ilaç (örneğin sulfadoksin) neden sakıncalıdır?
+A: Sülfonamid bilirubini albümininden ayırır; yenidoğanda serbest bilirubin beyne geçer ve kernikterus riski doğar (3.4).
+## 4
+Q: Pentavalan antimon ve lipozomal amfoterisin B layşmanyayı nasıl öldürür?
+A: Antimon fosfofruktokinazı inhibe eder, ATP düşer; amfoterisin B parazit zarındaki ergosterole bağlanır ve zarda delik açar (4.1).
+Q: Benznidazol Chagas'ın hangi evrelerinde etkilidir, kronik evrede neden sınırlıdır?
+A: Akut, konjenital ve çocukluk çağı enfeksiyonunda etkilidir. Kronik evrede parazit azdır, dokudaki fibroz hasar yerleşmiştir ve hiçbir ilaç onu geri döndüremez (BENEFIT çalışması) (4.2).
+Q: Uyku hastalığının ikinci evresinde suramin ve pentamidin neden işe yaramaz?
+A: İkisi de kan-beyin bariyerini geçemez; yalnız parazit kan ve lenfteyken etkilidir. İkinci evre için bariyeri geçen melarsoprol, eflornitin, nifurtimoks ve fexinidazol gerekir (4.3).
+Q: Toksoplazma ensefalitinde primetamin ile neden folik asit değil folinik asit verilir?
+A: Primetamin insanın DHFR'sini de baskılayarak kemik iliğini baskılar. Folik asidin önce DHFR ile indirgenmesi gerekir ve bu enzim bloke olduğundan işe yaramaz; folinik asit zaten indirgenmiş biçimdir, insan hücresi onu kullanır, toksoplazma kullanamaz (4.4).
+## 5
+Q: Nitroimidazoller neden anaerop parazite ve bakteriye etkilidir, insan hücresine değil?
+A: İlaç ön ilaçtır; yalnızca anaerop organizmanın düşük redoks potansiyelli enzimleri (piruvat:ferredoksin oksidoredüktaz) nitro grubunu indirger. İndirgenme serbest radikal üretir ve DNA'yı keser. İnsan hücresi bu enzim sistemlerine sahip olmadığından ilacı indirgeyemez (5.1).
+Q: Metronidazole yanıt vermeyen amebik karaciğer apsesine ne eklenir ve neden kolonik amebiyazda işe yaramaz?
+A: Klorokin eklenir; yalnızca karaciğerde yoğunlaştığı için bağırsaktaki amebiyaza etkisizdir (5.2).
+Q: *Pneumocystis* tedavisinde neden amfoterisin B ve azoller değil TMP-SMX kullanılır?
+A: Organizmanın zarında ergosterol yerine kolesterol vardır, bu yüzden bu ilaçlar etkisizdir. TMP-SMX folat yolunun ardışık iki enzimini (DHPS ve DHFR) kapatır; 21 gün verilir ve PaO<sub>2</sub> 70 mmHg altındaysa kortikosteroid eklenir (5.3).
+## 6
+Q: Vektörle mücadelede yapılmaması gereken yöntem hangisidir ve neden?
+A: Tüm sulak alanların kurutulmasıdır: ekosistemi yıkar, larva yiyen doğal düşmanları da yok eder ve uygulanamaz. Hedef, vektörün ürediği küçük ve kontrol edilebilir su noktalarıdır; sineklik ya da cibinlik, biyolojik mücadele, insektisit ve kemoprofilaksi uygun yöntemlerdir (6.1).
+Q: DDT ve piretroidler farklı kimyasal gruplar olduğu hâlde neden çapraz direnç verir?
+A: İkisi de aynı sodyum kanalına bağlanır; kanaldaki tek bir mutasyon (*kdr*) ikisine birden direnç verir (6.1).
+Q: Magot tedavisi nedir ve neden sağlam dokuya zarar vermez?
+A: İyileşmeyen yaralarda steril *Lucilia sericata* larvalarının kullanılmasıdır. Bu larva fakültatif miyaz grubundadır ve yalnızca nekrotik dokuyu yer; proteolitik enzimleriyle ölü dokuyu sıvılaştırır, amonyak ve antimikrobiyal peptitlerle bakteriyi baskılar. Zorunlu miyaz larvaları ise canlı dokuyu da yıkar (6.2).

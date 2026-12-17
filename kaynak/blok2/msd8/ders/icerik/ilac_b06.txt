@@ -1,60 +1,69 @@
-# 6 | Bağırsak protozoon ilaçları | s06
-@KANCA Amip, giardia ve trikomonas oksijensiz ya da oksijeni çok az ortamda yaşar. Bu özellik parazitin zayıf noktasıdır ve nitroimidazollerin seçici olmasının nedenidir: ilaç yalnızca oksijensiz ortamda zehre dönüşür, oksijenli insan hücresinde zararsız kalır. || Modül 8 · Antiprotozoal sunumu
+# 6 | Vektörle mücadele ilaçları ve magot | s06
+@KANCA Sivrisineği, keneyi ve sinek larvasını öldüren ilaçların çoğu aynı yere vurur: sinir sistemindeki sodyum kanalına ya da asetilkolinesteraza. Hedef bilinince hangi iki ilacın birbirine çapraz direnç vereceği de öngörülür. Vektörle mücadele ise yalnız ilaçla yapılmaz; çevreyi düzenleme, fiziksel engel, biyolojik yöntem ve kimyasal yöntem birlikte kullanılır ve her birinin bir sınırı vardır. || Modül 8 · Epidemiyoloji ve Vektörler sunumları (magot sunumlarda yer almaz)
 @KAVRAMLAR
-Anaerop / mikroaerofilik | Oksijensiz ya da çok az oksijenli ortamda yaşayan. Amip, giardia ve trikomonas enerjiyi mitokondri solunumuyla değil, oksijene bağımlı olmayan yollarla üretir.
-Ferredoksin | Elektron taşıyan küçük bir protein. Anaerop parazitte piruvat yıkımından aldığı elektronu ilaca verir ve ilacı etkinleştirir.
-Trofozit ve kist | Trofozit: beslenen, çoğalan, hareketli form. Kist: dış ortama dayanıklı, bulaştıran form. Nitroimidazoller kiste etkisizdir.
-Doku amebisidi, lümen amebisidi | Sırasıyla bağırsak duvarına ve karaciğere geçmiş amipleri öldüren ilaç; bağırsak boşluğundaki (lümen) amip ve kistleri öldüren ilaç.
-Disülfiram benzeri etki | Alkolle birlikte alınınca asetaldehitin birikmesiyle gelen bulantı, kusma, kızarma ve çarpıntı.
-*Pneumocystis* | Bağışıklığı baskılı kişide akciğerde pnömoni yapan, uzun süre protozoon sanılmış mantar. Zarında ergosterol yerine kolesterol bulunduğundan amfoterisin B ve azollere yanıt vermez.
+İnsektisit, larvasit | Böceği öldüren kimyasal; larvasit yalnız larvaya etkir.
+Repellent | Böceği öldürmez; insanı kokuyla bulmasını bozarak uzak tutar.
+Çapraz direnç | Bir ilaca dirençli popülasyonun aynı hedefe etki eden başka ilaca da dirençli olması.
+Sinerjist | Kendisi öldürmeyen, başka ilacın etkisini artıran madde (örneğin PBO).
 @/KAVRAMLAR
 
-## 6.1 Nitroimidazoller: metronidazol ve akrabaları
-**Nitroimidazoller** yapısında nitro grubu taşıyan bir ilaç ailesidir: metronidazol, tinidazol, ornidazol, seknidazol. Mekanizma dört adımdır:
-1. İlaç, etkin olmayan bir ön ilaç olarak ağızdan emilir ve parazit hücresine pasif difüzyonla girer.
-2. Anaerop ve mikroaerofilik parazitte (*Giardia*, *Trichomonas*, *Entamoeba*) düşük redoks potansiyelli enzim sistemleri (piruvat:ferredoksin oksidoredüktaz ve ferredoksin) nitro grubuna elektron verir; ilaç indirgenir.
-3. İndirgenmiş ilaç kararsız serbest radikaller (reaktif oksijen türleri) üretir; bunlar ==DNA ipliklerini keser== ve parazit ölür. Elektron taşıma zinciri ve enerji metabolizması da bozulur (ornidazolde bu etki ayrıca vurgulanır).
-4. İnsan hücresi oksijenli ortamda yaşar ve bu enzim sistemlerine sahip değildir; ilacı indirgeyemez. Aerop bakteriler de etkilenmez. Seçicilik buradan gelir.
+## 6.1 Vektörle mücadele yöntemleri, insektisitler, direnç ve repellentler
+Vektörle mücadele, hastalığı taşıyan canlıyı azaltmayı ya da onunla insan arasındaki bağlantıyı kesmeyi amaçlar. Beş yöntem birlikte kullanılır; her birinin mantığı aşağıdaki tabloda verilmiştir.
 
-Etki alanı üç gruptur: protozoonlar (*E. histolytica*: ==doku ve lümen trofozitleri==, *Giardia*, *Trichomonas*), anaerop bakteriler (*Bacteroides*, *C. difficile*, diş ve karın içi anaerop enfeksiyonlar, bakteriyel vajinoz) ve *H. pylori* kombinasyonları. ==Nitroimidazoller yalnızca antiprotozoal değil, güçlü antibakteriyeldir== (seknidazol yalnızca antiprotozoal kullanılır). Kistlere etkisizdirler. Tinidazol ve ornidazol metronidazolden daha lipofiliktir, daha yavaş yıkılır ve daha uzun süren plazma düzeyi sağlar; seknidazolün yarı ömrü en uzundur (yaklaşık 17 saat).
+|= Vektörle mücadele yöntemleri
+|% 18 47 35
+| Yöntem | Örnekler | Mantığı
+| **Çevresel** (kaynağı ortadan kaldırma) | Durgun suyun birikmesini engelleme; kapların ağzını kapalı tutma; kullanılmış araç lastiklerini uzaklaştırma; sulak alanların rehabilitasyonu; sıtma hastasını hızla tedavi etme | Vektör üreyeceği yeri bulamaz; hasta tedavi edilince vektörün enfekte olacağı kaynak da kapanır
+| **Fiziksel** (engel) | Pencereye sineklik, cibinlik; evlerin ve ahırların duvarlarını sıvama ve badanalama | Vektörle insan arasına engel koyar; duvar çatlakları kene ve böceğin saklandığı yerlerdir
+| **Biyolojik** | Larva yiyen balık (Japon balığı); *Bti* | Doğal düşmanla ya da larvaya özgü bir toksinle larvayı azaltır; çevreyi kirletmez
+| **Kimyasal** | İç ortam ilaçlaması, insektisitli cibinlik, larvasit | Hızlı öldürür; tek başına kullanılırsa direnç seçilir
+| **Kişisel korunma** | Repellent; açık renk giysi; pantolon paçasını çorabın içine alma; dönüşte vücutta kene arama. Kene çıplak elle çıkarılmaz, ezilmez, patlatılmaz; üzerine sigara basılmaz, kolonya ya da gaz yağı dökülmez | Ezilen kenenin içeriği ele ya da yaraya bulaşır (KKKA'nın bulaşma yollarından biri); tedirgin edilen kene tükürük ve bağırsak içeriğini deriye geri verebilir
+| **Konağın korunması** | Riskli bölgeye gidene kemoprofilaksi (3.7) | Vektörü değil insanı korur
 
-**Yan etkiler.** Sık görülenler metalik tat, bulantı ve baş ağrısıdır; kalp ve damar yan etkisi sık değildir. Seyrek olarak lökopeni, uzun kullanımda periferik nörit, nadiren ensefalopati ve koyu idrar görülür. **Alkol:** nitroimidazol aldehit dehidrojenazı baskılar, asetaldehit birikir ve disülfiram benzeri tablo (bulantı, kusma, kızarma, çarpıntı) gelişir; tedavi sırasında ve sonrasında 24-72 saat alkol alınmaz (tinidazolde süre daha uzundur). **Gebelik:** geleneksel öğreti ilk trimesterde kaçınmaktır; güncel kılavuzlar trikomoniyaz ve bakteriyel vajinozda gerektiğinde metronidazolün kullanılabileceğini belirtir.
+**Hangi yöntem yapılmaz?** ==Yapılmaması gereken yöntem, tüm sulak alanların kurutulmasıdır.== Hedef, vektörün ürediği küçük, durgun ve kontrol edilebilir su noktalarıdır (kap, lastik, birikinti, kanal); bütün sulak alanları kurutmak balık, kuş, su döngüsü ve tarımı taşıyan ekosistemi yıkar, larva yiyen doğal düşmanları da ortadan kaldırır ve pratikte uygulanamaz. Sulak alanın rehabilitasyonu (su akışını ve doğal dengeyi düzeltmek) ise kaynağı azaltan uygun bir yöntemdir. Sineklik ve cibinlik, larva yiyen balık, insektisit ve kemoprofilaksi de uygun yöntemlerdir; insektisit yalnızca tek başına kullanılırsa direnç seçer.
+
+**İnsektisitler.** Vektöre uygulanan ilaçlar çoğunlukla sinir sistemini vurur. Hedef bilinirse hangi iki ilacın çapraz direnç vereceği de öngörülür.
+
+|= Başlıca insektisit sınıfları
+|% 16 22 38 24
+| Sınıf | Örnek | Etki | Not
+| Organoklor | DDT | Sodyum kanalının kapanmasını geciktirir; sinir tekrar tekrar ateşlenir, böcek felç olur | Kalıcıdır, yağda çözünür, besin zincirinde birikir
+| Organofosfat | Malatiyon, temefos, pirimifos-metil | Asetilkolinesterazı geri dönüşsüz baskılar; asetilkolin birikir | Temefos larvasittir
+| Karbamat | Propoksur, bendiyokarb | Asetilkolinesterazı geri dönüşümlü baskılar | İç ortam ilaçlamasında
+| Piretroid | Permetrin, deltametrin, alfa-sipermetrin | Sodyum kanalını açık tutar; yere düşürme ve ölüm | Cibinlik ve giysi emdirmede ana sınıf; memelide düşük toksisite
+| Böcek büyüme düzenleyici | Piriproksifen, metopren (juvenil hormon taklidi); diflubenzuron (kitin sentezini engeller) | Kabuk değiştirmeyi bozar, erişkin çıkmaz | Yalnız larva ve pupaya etkili
+| Yeni sınıflar | Kloroperfenapir (pirol); klotianidin (neonikotinoid) | Kloroperfenapir mitokondride oksidatif fosforilasyonu ayırır; klotianidin nikotinik asetilkolin reseptörünü sürekli uyarır | Piretroide dirençli sivrisineğe karşı
+| Biyolojik larvasit | *Bti* | Kristal toksini larva bağırsağında delik açar | Larvanın yutması gerekir
+
+DDT ile piretroid farklı kimyasal gruplardır, ama ikisi de aynı sodyum kanalına bağlanır; kanaldaki tek bir mutasyon ikisine birden direnç verir (çapraz direnç). DDT bit ve sıtma mücadelesinde dönüm noktası olmuştur, ama doğada bozunmadığı ve besin zincirinde biriktiği için Stockholm Sözleşmesi kullanımını sınırlar; sıtma vektörüne karşı iç ortam ilaçlaması için istisna tanınır.
+
+**Direnç dört yoldan gelişir.** İlaçtan sağ kalan az sayıda birey ürer ve direnç genleri yayılır:
+1. **Hedef bölge direnci.** Sodyum kanalındaki *kdr* mutasyonları DDT ve piretroid direnci verir; asetilkolinesterazdaki *ace-1* mutasyonu organofosfat ve karbamata direnç verir.
+2. **Metabolik direnç.** Böcek insektisiti parçalayan enzimleri (sitokrom P450, esteraz, glutatyon S-transferaz) artırır; ilaç hedefine ulaşmadan yıkılır. En yaygın yoldur.
+3. **Davranışsal direnç.** Böcek ilaçlı duvara konmaz ya da cibinliğe girmeden önce, evin dışında ısırır.
+4. **Kütiküler direnç.** Kalınlaşan kütikül ilacın girişini yavaşlatır.
+
+**PBO** (piperonil bütoksit) P450 enzimlerini baskılayan bir sinerjisttir; metabolik direnci olan sivrisineklerde piretroidin etkisini geri getirir. Direnci geciktirmek için ilaç sınıfları dönüşümlü ya da birlikte kullanılır.
+
+**Repellentler** öldürmez; sivrisineğin ve kenenin ter, CO<sub>2</sub> ve cilt kokusunu algılayan alıcılarını bozarak insana yönelmesini ya da konmasını engeller. En iyi kanıtlananlar DEET (yetişkinde %20-50; 2 aylıktan itibaren), ikaridin (pikaridin), IR3535 ve limon okaliptus yağının etkin maddesi PMD'dir (3 yaşından küçüklerde kullanılmaz). Etki birkaç saat sürer; ter ve suyla azalır, yenilenmesi gerekir. **Permetrin** cilde değil giysiye emdirilir; giysi sivrisinek ve keneyi hem uzaklaştırır hem öldürür.
+
+## 6.2 Magot tedavisi
+**Magot tedavisi.** ==İnsan ve hayvan yaralarının temizlenmesinde kullanılan steril sinek larvalarına magot denir==; laboratuvarda steril üretilen yeşil şişe sineği *Lucilia sericata* larvaları kullanılır. Miyaz, sinek larvasının canlı insan ya da hayvan dokusunda yaşamasıdır. Magot fakültatif miyaz grubundadır: yalnızca ölü (nekrotik) dokuyu yer, sağlam dokuya dokunmaz; oysa *Cochliomyia* gibi zorunlu miyaz larvaları canlı dokuyu da yıkar. Dört işlev görür:
+1. **Debridman.** Salgıladığı proteolitik enzimler nekrotik dokuyu sıvılaştırır; larva bunu emer ve yara bıçaksız, seçici biçimde temizlenir.
+2. **Antimikrobiyal etki.** Salgıdaki amonyak yarayı alkalileştirir; larva ayrıca lusifensin gibi antimikrobiyal peptitler üretir (MRSA dahil birçok bakteriye etkilidir) ve bakterileri yutar.
+3. **Granülasyon.** Larvanın hareketi ve salgıları yeni granülasyon dokusunu uyarır.
+4. **Biyofilm yıkımı.** Larva enzimleri bakteri tabakasını dağıtır.
+
+Endikasyon, cerrahi debridmanın zor ya da riskli olduğu ve antibiyotiğe dirençli enfeksiyonun bulunduğu iyileşmeyen yaralardır (venöz ve arteriyel ülser, diyabetik ayak, basınç yarası); kuru yara ve büyük damara ya da vücut boşluğuna açılan yara uygun değildir, çünkü larva nemli ortam ister.
 
 @MIT
-Metronidazol amebiyazda yalnızca lümende etkilidir. | Hem dokudaki hem lümendeki trofozitlere etkilidir; kiste etkisizdir, lümendeki kistleri temizlemek için lümen amebisidi eklenir (6.2).
-Metronidazol trikomoniyazda ve giardiyazda kontrendikedir. | Bu iki hastalıkta ilk tercih edilen ilaçlardandır; asıl kısıtlama alkolle birlikte kullanımdır (disülfiram benzeri tablo). İlk trimesterde kaçınma geleneksel bir öğretidir; güncel kılavuzlar gerektiğinde kullanılabileceğini bildirir.
-Metronidazol sık kardiyovasküler yan etki yapar. | Sık yan etkileri metalik tat, bulantı ve baş ağrısıdır.
-Nitroimidazoller kalsiyum girişini artırarak öldürür. | Mekanizma kalsiyum değil, indirgenme sonucu serbest radikal oluşumu ve DNA hasarıdır.
-Metronidazol yalnızca antiprotozoal kullanılır. | Aynı zamanda anaerop bakterilere (*Bacteroides*, *C. difficile*) ve diş apselerine karşı güçlü bir antibakteriyeldir.
+Permetrin cilde sürülerek sivrisinek ve kene kovucu olarak kullanılır. | Permetrin giysiye emdirilir (hem uzaklaştırır hem öldürür); cilde DEET, ikaridin ya da IR3535 sürülür.
+Repellent böceği öldürür. | Öldürmez; koku algılayıcılarını bozarak insana yönelmesini ve konmasını engeller; etkisi birkaç saatte azalır.
 @/MIT
 
-## 6.2 Amebiyaz, giardiyaz, trikomoniyaz ve diğerleri: ilaç seçimi
-**Amebiyazda tedavinin iki katmanı vardır:** dokudaki amibi öldürmek ve lümende kalan amip ve kistleri temizlemek. Metronidazol, tinidazol ve ornidazol hem dokudaki hem lümendeki trofozitleri öldürür ama kistlere etkisizdir ve ince bağırsakta büyük kısmı emildiği için kolon lümenine ulaşan miktar sınırlıdır. Bu yüzden invaziv amebiyazda önce nitroimidazol, ardından **lümen amebisidi** (paromomisin ya da diloksanid furoat) verilir; kistler temizlenir ve yeniden bulaşın kaynağı kapanır. Kist atan taşıyıcıda yalnız lümen amebisidi yeter.
-
-|= Bağırsak ve ürogenital protozoonlarda ilaç seçimi
-|% 22 36 42
-| Hastalık | İlaç | Nasıl çalışır, dikkat
-| **İnvaziv amebiyaz** (kolit, karaciğer apsesi) | Metronidazol, tinidazol ya da ornidazol; ardından paromomisin ya da diloksanid furoat | Birincisi doku ve lümen trofozitini, ikincisi lümendeki amip ve kisti öldürür; paromomisin emilmez, gebede kullanılabilir
-| **Metronidazole yanıt vermeyen amebik karaciğer apsesi** | Klorokin eklenir | Karaciğerde yoğunlaşır; ==kolonik amebiyazda etkisizdir==
-| **Ağır amebik hepatit ve apse (yedek)** | Dihidroemetin, emetin | Ribozomda protein sentezini durdurur; kardiyotoksiktir; ==intestinal amebiyazda kullanılmaz==
-| **Giardiyaz** | ==Metronidazol (ilk tercih)==, tinidazol (tek doz), ornidazol | Dirençte kinakrin (DNA'ya girer, nükleik asit sentezini bozar); gebede paromomisin
-| **Trikomoniyaz** | Metronidazol ya da tinidazol | Cinsel partner belirtisiz olsa da eşzamanlı tedavi edilir; yeniden bulaşın en sık nedeni budur; alkol alınmaz
-| **Kriptosporidyoz** | Nitazoksanid, sıvı ve elektrolit | AIDS'te asıl tedavi antiretroviral tedaviyle bağışıklığı düzeltmektir
-| **Cyclospora, Cystoisospora** | TMP-SMX | Folat yolunu kapatır
-| **Balantidium** | Tetrasiklin ya da metronidazol | Kolonda ülser ve dizanteri yapan siliyeli protozoon
-| **Naegleria (birincil amebik meningoensefalit)** | Amfoterisin B + miltefosin ve diğer ilaçlar | Çok ağır, hızlı seyirli; erken tedavi gerekir
-
-Dihidroemetin ve emetin, doku amebisidi olarak bir zamanlar kullanılmış kardiyotoksik ilaçlardır; bugün yeri yedektir ve ==intestinal (bağırsak) amebiyazda kullanılmazlar==. Klorokin yalnızca karaciğerde yoğunlaştığı için ==kolonik amebiyaza etkisizdir== ve metronidazole yanıt vermeyen karaciğer apsesine eklenir. Giardiyazda ilk tercih metronidazoldür ve bu, nitroimidazollerin giardiyazda kontrendike olduğu şeklindeki yanlış ifadeyi (6.1) çürütür.
-
-## 6.3 Pneumocystis tedavisi
-*Pneumocystis jirovecii* (eski kaynaklarda *P. carinii*; o ad sıçan etkenine ayrıldı) alveolde çoğalan bir mantardır. HIV'de CD4 sayısı 200'ün altına indiğinde, ayrıca steroid, transplantasyon ve hematolojik kanser tedavisinde pnömoni yapar. Zarında ergosterol yerine kolesterol bulunduğu için amfoterisin B ve azoller işe yaramaz; tedavi folat yolunu hedefler.
-
-**TMP-SMX ilk seçenektir** (21 gün). Sülfametoksazol dihidropteroat sentazı, trimetoprim dihidrofolat redüktazı kapatır; aynı yolun ardışık iki basamağı kesildiğinden etki sinerjiktir. Orta ve ağır olguda (PaO<sub>2</sub> 70 mmHg altında) **kortikosteroid eklenir**: ilaçla ölen organizmaların parçaları akciğerde iltihabı artırır ve oksijenlenmeyi geçici olarak kötüleştirir; steroid bu tepkiyi baskılar.
-
-==Alternatifler: pentamidin (izetiyonat), atovakuon==, trimetoprim-dapson ve primakin-klindamisin. Pentamidin damardan verilir; pankreatit, hipoglisemi ve böbrek toksisitesi yapabilir. ==Atovakuon== (4.4) hafif ve orta olgularda kullanılır, yağlı yemekle emilir. Dapson ve primakin G6PD eksikliğinde hemoliz yapar (4.5). ==Albendazol Pneumocystis tedavisinde tercih edilmez==: bir antihelmintiktir (7.1) ve mantara etkisi yoktur. Korunma: CD4 sayısı 200'ün altındaki HIV'li hastada TMP-SMX profilaksisi.
-
 @OZET
-- Nitroimidazoller (metronidazol, tinidazol, ornidazol, seknidazol) ön ilaçtır; anaerop parazitte indirgenip serbest radikalle DNA'yı keser. Doku ve lümen trofozitini öldürür, kiste etkisizdir; aynı zamanda anaerop bakteriye etkili antibakteriyeldir; kardiyovasküler yan etkisi sık değildir; alkolle disülfiram benzeri tablo yapar.
-- İnvaziv amebiyazda nitroimidazol + lümen amebisidi (paromomisin, diloksanid); klorokin kolonik amebiyazda etkisiz, dihidroemetin intestinal amebiyazda kullanılmaz; giardiyazda ilk tercih metronidazol; trikomoniyazda partner de tedavi edilir.
-- Pneumocystis (mantar): TMP-SMX 21 gün (+ steroid PaO2 <70); alternatif pentamidin izetiyonat, atovakuon; albendazol tercih edilmez.
+- Vektörle mücadele çevresel, fiziksel, biyolojik, kimyasal ve kişisel yöntemlerden oluşur; ==tüm sulak alanların kurutulması yapılmaz== (8 sınavda soruldu); sulak alan rehabilitasyonu, sineklik ve cibinlik, larva yiyen balık, insektisit ve kemoprofilaksi uygundur.
+- İnsektisit sınıfları: organoklor (DDT), organofosfat, karbamat, piretroid, böcek büyüme düzenleyici, *Bti*. Direnç: hedef bölge (*kdr*), metabolik, davranışsal, kütiküler; PBO metabolik direnci aşar; DDT ve piretroid çapraz direnç verir.
+- Repellent öldürmez (DEET, ikaridin, IR3535, PMD); permetrin giysiye emdirilir.
+- Magot (steril *Lucilia sericata* larvası) yalnız ölü dokuyu yer; debridman, antimikrobiyal etki, granülasyon ve biyofilm yıkımı sağlar.
 @/OZET

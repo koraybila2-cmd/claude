@@ -1,108 +1,77 @@
-# 4 | Antimalaryaller ve babesiyoz | s04
-@KANCA Sıtma paraziti ömrünü üç yerde geçirir: karaciğerde, kanda ve sivrisinekte. Her antimalaryal bu yerlerin yalnızca birinde ya da ikisinde işe yarar. Bu yüzden bölümde her ilaca iki soru sorulur: parazitin hangi evresini vurur, hangi işlevini bozar? || Modül 8 · Antiprotozoal sunumu
+# 4 | Layşmanya, tripanozom ve toksoplazma ilaçları | s04
+@KANCA Layşmanya makrofajın içinde, *T. cruzi* kalp ve bağırsak kasında, *T. brucei* kanda ve sonra beyin-omurilik sıvısında, toksoplazma hemen her hücrede yaşar. Bu üç parazit grubunun ilaçlarını iki soru ayırır: ilaç parazitin bulunduğu yere (makrofajın içi, kan-beyin bariyerinin ötesi) ulaşabiliyor mu ve parazitin insanda bulunmayan hangi yoluna saldırıyor? || Modül 8 · Antiprotozoal sunumu
 @KAVRAMLAR
-Eritrosit içi (kan) evresi | Parazitin kırmızı kürede çoğalıp ateşi yaptığı evre. İlaçların çoğu yalnızca bu evreyi vurur.
-Hipnozoit | Yalnızca *P. vivax* ve *P. ovale*'nin karaciğerde uyuyan formu. Aylar sonra uyanıp nüks (relaps) yapar.
-Gametosit | Parazitin eşeyli formu. Hastalık yapmaz ama sivrisineğe geçerek bulaşı sürdürür.
-Hem (FPIX) ve hemozoin | Parazit hemoglobini yiyince zehirli hem (ferriprotoporfirin IX, hemin) açığa çıkar; parazit onu zararsız hemozoin kristaline çevirir. Birçok ilacın hedefi bu basamaktır.
-Kan şizontosidi, doku şizontosidi, gametositosit | Sırasıyla kandaki parazite, karaciğerdeki forma (hipnozoit dahil) ve gametosite etkili ilaç.
-ACT | Artemisinin temelli kombinasyon: hızlı ama kısa etkili bir artemisinin, uzun etkili bir ortak ilaçla birlikte verilir.
-Ön ilaç | Vücutta (çoğunlukla karaciğerde) etkin hâle dönüşen ilaç. Proguanil bir ön ilaçtır.
-G6PD eksikliği | Eritrositi oksidan strese karşı koruyan enzimin eksikliği. Oksidan bir ilaç alınca eritrositler patlar (hemoliz).
+Kinetoplastid | *Leishmania* ve *Trypanosoma*'nın ortak adı. Glikolizin ilk basamaklarını glikozom denen özel bir organelde yaparlar; bu yol insanda böyle değildir ve birçok ilacın hedefidir.
+Amastigot / tripomastigot | Amastigot: hücre içinde yaşayan kamçısız form (*Leishmania*, *T. cruzi*). Tripomastigot: kanda dolaşan kamçılı form.
+Kan-beyin bariyeri | Kanı beyin-omurilik sıvısından ayıran damar duvarı; çoğu ilaç geçemez. Uyku hastalığında ilaç seçimini hastalığın beyne geçip geçmediği (evre) belirler.
+Folat yolu | Parazitin DNA yapmak için kendi sentezlediği, insanda ise besinden alınan folat zinciri. Toksoplazma ilaçlarının hedefidir.
 @/KAVRAMLAR
-Parazitin yolculuğu ilaçların işini ayırır (şema). Sivrisineğin tükürüğündeki sporozoit önce karaciğere gider, orada çoğalır ve merozoit olarak kana geçer; bu evre belirti vermez. Kanda eritrosite girip halka, trofozoit ve şizont evrelerinden geçer; eritrosit patlayınca ateş gelir ve yeni merozoitler yeni eritrositlere girer. Bir kısım parazit gametosite dönüşür ve sivrisineğe geçer. *P. vivax* ve *P. ovale*'de karaciğerdeki sporozoitlerin bir kısmı hipnozoit olarak uyur.
-Dört evre dört işe karşılık gelir: kandaki parazit ateşi yapar (**kan şizontosidi** tedavi eder), karaciğerdeki hipnozoit nüksü yapar (**doku şizontosidi** radikal kür sağlar), gametosit bulaşı sürdürür (**gametositosit** bulaşı keser), karaciğere yeni giren parazit hasta olmadan öldürülürse korunma sağlanır (profilaksi). İlaçların çoğu yalnızca kan şizontosididir. Mekanizma açısından altı grup vardır ve bölüm bu sırayla gider: hemin zehirsizleştirmesini bozanlar (klorokin ailesi 4.1, arilaminoalkoller 4.3), serbest radikal üretenler (artemisininler 4.2), folat yolunu bozanlar, mitokondriyi bozan atovakuon ve apikoplastı bozan antibiyotikler (4.4), karaciğer formlarını vuran 8-aminokinolinler (4.5).
-@SEKIL sitma_ilac_hedef | İlaçlar döngünün farklı evrelerini vurur: kan şizontosidleri ateşi keser, primakin karaciğerde uyuyan hipnozoiti ve gametositi öldürür, antifolatlar ve atovakuon karaciğer evresine de etki eder.
 
-## 4.1 Klorokin ailesi: hemin zehirsizleştirmesini bozanlar
-Klorokin, hidroksiklorokin ve amodiakin 4-aminokinolin ilaçlarıdır. Etkileri, parazitin kendi atığını zararsız hâle getirme çabasına dayanır; mekanizma beş adımdır:
-1. Parazit eritrositin içinde hemoglobini besin kofulu denen asidik bir kesecikte sindirir. Hemoglobinin hem kısmı serbest kalır ve zehirli ferriprotoporfirin IX'e (FPIX, hemin) dönüşür; FPIX zarları ve DNA'yı yıpratır.
-2. Parazit FPIX'i hem polimeraz enzimiyle birbirine bağlayıp zararsız hemozoin kristallerine çevirir.
-3. Klorokin zayıf bir bazdır: nötr ortamda yüksüz kalan molekülleri zarlardan geçer; asidik kofula girince protonlanır, yüklü molekül geri çıkamaz ve kofulda yüzlerce kat yoğunlaşır (iyon tuzağı).
-4. Orada ==hem polimerazı inhibe eder ve FPIX ile kompleks yapar==; hemozoin oluşamaz, ==toksik FPIX birikir==.
-5. Parazit kendi zehirli atığında ölür.
+## 4.1 Layşmanya ilaçları: antimon, amfoterisin B, paromomisin, miltefosin
+**Beş değerli antimon (sodyum stiboglukonat ve meglumin antimonat).** Seksen yıla yakın süredir temel ilaçlardır; ==sodyum stiboglukonat (SSG) ve meglumin antimonat hem kutanöz hem visseral layşmanyazda öncelikle tercih edilen antiprotozoal ilaçlardır==. Antimon bir **ön ilaçtır** (parazitin ya da konak hücrenin içinde etkin hâle dönüşen ilaç): beş değerli antimon amastigotun ve makrofajın içinde üç değerli antimona indirgenince etkinleşir. Mekanizma iki basamaklıdır: ==glikolizde fosfofruktokinaz enzimini inhibe eder, ATP yapımı çöker== ve ayrıca protein sentezi bozulur; parazit hem enerjisiz hem proteinsiz kalır. İlaç ağızdan verilmez: bağırsaktan yeterince emilmez ve mide-bağırsak mukozasını tahriş eder; kas içine ve damar içine, kutanöz hastalıkta lezyon içine uygulanır. Yan etkiler dozla artar: QT uzaması ve aritmi, pankreatit, karaciğer ve böbrek toksisitesi, kas-eklem ağrısı; tedavi boyunca EKG, amilaz ve lipaz izlenir. Hindistan'ın Bihar bölgesinde antimona yaygın direnç vardır.
 
-Bu mekanizmadan üç sonuç çıkar. **Birincisi**, ilaç yalnızca hemoglobin yiyen evreyi, yani eritrosit içi paraziti vurur. ==Karaciğerdeki hipnozoit hemoglobin yemediği için ortada hedef basamak yoktur; klorokin, hidroksiklorokin ve amodiakin hipnozoiti öldürmez== (o iş primakinindir, 4.5). **İkincisi**, direnç iyon tuzağından kaçışla ilgilidir: *P. falciparum*'un PfCRT taşıyıcısındaki mutasyonlar ilacı kofuldan dışarı pompalar; ilaç yoğunlaşamaz ve falciparumda klorokin çoğu bölgede etkisizdir. **Üçüncüsü**, ==klorokin gebelikte güvenlidir==: plasentayı geçse de fetüse zarar kanıtı yoktur, sıtma ise gebede anne ve fetüs için çok ağırdır; tedavi ve profilaksi ihtiyacı yan etki endişesinden ağır basar. "Klorokin gebelikte kontrendikedir" ifadesi bu yüzden yanlıştır.
+**Amfoterisin B.** Ergosterole bağlanıp zarda delikler açar. *Leishmania* zarının ana sterolü mantarlarda olduğu gibi ergosteroldür; insan hücre zarında kolesterol bulunur, bu fark ilacı parazite karşı seçici yapar. Lipozomal formu makrofajlarca yakalanıp parazitin bulunduğu yerde (karaciğer, dalak, kemik iliği) yoğunlaşır ve konvansiyonel formun böbrek toksisitesini büyük ölçüde azaltır. Bu yüzden Akdeniz havzasında (Türkiye dahil), Avrupa'da ve HIV ile enfekte hastalarda visseral layşmanyazın güncel ilk seçeneği **lipozomal amfoterisin B**dir; sunumda ve sınavda ise antimon bileşikleri (==meglumin antimonat==) visseral hastalığın ilk sıra ilacı olarak geçer (Notlar).
 
-**Hidroksiklorokin** klorokinle aynı mekanizmaya (==hemin birikimi==) ve sıtmada aynı yere sahiptir; ancak ==yalnızca sıtma ilacı değildir, romatoid artrit ve lupus tedavisinde de kullanılır==. Nedeni aynı iyon tuzağıdır: antijen sunan hücrelerin lizozomunda pH'ı yükseltir, antijen işlenmesini ve Toll-benzeri reseptör sinyalini azaltır, otoimmün yanıtı zayıflatır. Uzun kullanımda retina hasarı (retinopati) ve QT uzaması görülür; bulantı sık, psoriazis ve porfiri alevlenmesi bilinen risklerdir. **Amodiakin** klorokine benzer bir ilaçtır ve artesunatla ACT oluşturur; agranülositoz ve karaciğer hasarı riski profilakside kullanımını engeller.
+|= Layşmanya ilaçları: mekanizma, yol ve dikkat
+|% 20 33 14 33
+| İlaç | Nasıl öldürür? | Yol | Dikkat
+| **SSG, meglumin antimonat** | ==Fosfofruktokinazı inhibe eder, ATP düşer==; protein sentezi bozulur | IM, IV, lezyon içi; oral değil | QT uzaması, pankreatit, nefrotoksisite
+| **Lipozomal amfoterisin B** | Ergosterole bağlanır, zarda delik açar | IV | Visseral hastalıkta bölgesel ilk seçenek; böbrek toksisitesi düşük
+| **Paromomisin** | ==Aminoglikozittir==; parazit ribozomuna bağlanıp protein sentezini bozar | IM (visseral), merhem (kutanöz) | Böbrek ve işitme hasarı
+| **Miltefosin** | Fosfolipid yapımını ve hücre içi sinyali, mitokondri solunumunu bozar | **Oral** (ilk oral ilaç) | Teratojenik: gebelikte kullanılmaz; bulantı, ishal
+| **Pentamidin** | Kinetoplast DNA'sına bağlanır, mitokondriyi bozar | IM, IV | Hipoglisemi (pankreas β hücre hasarı), hipotansiyon
+| **Emetin** | 80S ribozomda protein sentezini durdurur (antiamebik) | Parenteral | ==Layşmanyazda kullanılmaz==; kalp toksisitesi
 
-## 4.2 Artemisininler: demirle serbest radikal üretenler
-Artemisinin, Çin pelini bitkisinden (*Artemisia annua*) elde edilen ve yapısında iki oksijen atomlu bir köprü (endoperoksit) taşıyan bir ilaçtır. **Artesunat**, **artemeter** ve **dihidroartemisinin (DHA)** bu gruptandır; artesunat ve artemeter vücutta DHA'ya dönüşür. Mekanizma üç adımdır:
-1. Parazit hemoglobini sindirirken demir (hem demiri) açığa çıkar.
-2. Demir, ilacın endoperoksit köprüsünü keser; sonuçta serbest radikaller (reaktif oksijen türleri, ROS) oluşur.
-3. ==Radikaller parazitin proteinlerine ve zarlarına saldırıp onları denatüre eder== ve parazit ölür.
+**Paromomisin** aminoglikozit olduğu için bağırsaktan emilmez; visseral hastalıkta kas içine (21 gün) verilir, ağızdan verildiğinde bağırsak lümenindeki amipleri öldürür (5.2). **Miltefosin** ağızdan verilir; ilacın vücuttan çıkışı çok yavaş olduğundan doğurgan çağdaki kadınlarda tedavi sırasında ve bitiminden sonra birkaç ay güvenilir doğum kontrolü gerekir. ==Emetin ve dehidroemetin== ağır kalp toksisitesi olan, dokuya yerleşen amebiyazda eskiden kullanılmış antiamebik ilaçlardır; ==layşmanyazda yeri yoktur== (ve bugün amebiyazda da kullanılmaz, 5.2).
 
-Etkinin demire bağlı olması iki özelliği açıklar. İlaç hemoglobin yiyen kan evresinde çok hızlı etki eder; genç halka formlarını da öldürdüğü için parazit damar duvarına yapışıp gizlenmeden yakalanır (ağır sıtmada üstünlüğü budur) ve genç gametositleri azaltır. ==Karaciğer evresinde parazit hemoglobin yemediği için demir kaynağı yoktur ve artemisininler hepatik safhaya etkisizdir==; "karaciğer evresine etkilidir" ifadesi bu yüzden yanlıştır.
 
-Artemisininlerin yarı ömrü bir iki saattir. Kısa etki, tek başına kullanımda bazı parazitlerin canlı kalmasına (rekrudesans) ve direnç seçilmesine yol açar; bu yüzden ilaç uzun etkili bir ortakla **ACT** olarak verilir: artemeter + lumefantrin (**Coartem**), artesunat + amodiakin, artesunat + meflokin, dihidroartemisinin + piperakin. Formülasyonlar farklıdır: ==artesunat oral, damar içi, kas içi ve rektal; artemeter oral, kas içi ve rektal; dihidroartemisinin yalnızca oral== kullanılır. ==Sulfadoksin artemisinin grubundan değildir==; DHPS enzimini bloke eden bir antifolattır (4.4). Direnç: Güneydoğu Asya'da ve son yıllarda Afrika'da parazitin K13 genindeki mutasyonlar halka evresinin yavaş temizlenmesine yol açar. Yan etkiler hafiftir (bulantı, baş dönmesi); ağır sıtmada artesunat sonrası haftalar içinde geç hemoliz görülebilir.
+## 4.2 Chagas ilaçları: benznidazol ve nifurtimoks
+==Benznidazol ve nifurtimoks== **nitroheterosiklik** ilaçlardır ve ön ilaç olarak çalışır. Mekanizma dört adımdır:
+1. İlaç parazite girer.
+2. Parazitin kendi tip I nitroredüktaz enzimi ilacın nitro grubunu indirger; bu enzim insan hücresinde bulunmadığı için ilaç parazite karşı seçicidir.
+3. ==İndirgenmenin ürünü serbest radikaller ve reaktif ara ürünlerdir== (nifurtimoksta süperoksit radikalleri).
+4. Radikaller parazitin DNA'sını, proteinlerini ve lipitlerini hasarlar.
 
-## 4.3 Arilaminoalkoller: kinin, meflokin, halofantrin, lumefantrin
-Kinin (kınakına ağacının kabuğundan), kinidin (kininin D-izomeri), meflokin, halofantrin ve lumefantrin de klorokinle aynı basamağı, hemin zehirsizleştirmesini bozar: hemozoin oluşamaz, FPIX birikir. Klorokinden farkları, falciparumun klorokini pompalayan mutasyonlarına daha az duyarlı olmalarıdır; bu yüzden klorokine dirençli parazite karşı da etkilidirler. Hepsi kan şizontosididir; hipnozoite etkisizdir.
+**Etki evreye bağlıdır.** ==Benznidazol akut, konjenital ve çocukluk çağı enfeksiyonunda etkilidir==; kronik evrede parazit azdır ve yavaş çoğalır, dokudaki fibroz hasar yerleşmiştir ve hiçbir ilaç onu geri döndüremez. Belirgin kronik kardiyomiyopatide benznidazolün klinik ilerlemeyi anlamlı azaltmadığı büyük bir çalışmada (BENEFIT) gösterilmiştir. Bu yüzden tedavi akut ve konjenital hastalıkta, reaktivasyonda, 18 yaş altında ve belirsiz evredeki erişkinde önerilir; ileri kardiyomiyopatide kalp yetmezliği tedavisi belirleyicidir. Benznidazol daha az yan etkili olduğu için **birinci basamaktır**: deri döküntüsü (en sık), periferik nöropati, sindirim yakınmaları ve kemik iliği baskılanması. ==Nifurtimoks== iştahsızlık, kilo kaybı, bulantı, uykusuzluk, irritabilite ve polinörit yapar. Tedavi yaklaşık 60 gün sürer; ikisi de gebelikte kullanılmaz. Nifurtimoks Chagas ilacıdır; mukokutanöz layşmanyazın standart tedavisi antimon, amfoterisin B ya da miltefosindir (4.1). Sunumda nifurtimoks slaydındaki "mukokutanöz *Leishmania*'da da kullanılır" satırı bu bilgiyle örtüşmez (Notlar).
 
-**Kinin** ağır sıtmada IV artesunat yoksa damardan verilir. Yan etkisi iki imza taşır:
-- ==**Hipoglisemi.**== Kinin pankreas β hücresindeki ATP'ye duyarlı potasyum kanallarını kapatır; hücre depolarize olur, kalsiyum girer ve insülin salgılanır (sülfonilüreler gibi). Ağır falciparumda parazit glukoz tüketir, karaciğer glukoz üretemez ve gebelikte eğilim zaten yüksektir; üstüne kinin insülin salgılatınca şeker hızla düşer.
-- **Çinkonizm:** kulak çınlaması, baş ağrısı, bulantı, görme bulanıklığı; hızlı damar içi verilince QT uzaması ve hipotansiyon.
+## 4.3 Uyku hastalığı ilaçları: tür ve evre seçer
+Önce evre sorulur, çünkü ilacın beyin-omurilik sıvısına, yani kan-beyin bariyerinin ötesine geçmesi gerekir. **Suramin** ve **pentamidin** bariyeri geçemez; bu yüzden yalnız parazit kan ve lenfteyken (evre 1) etkilidir. Evre 2 için bariyeri geçen ilaçlar gerekir: melarsoprol, eflornitin, nifurtimoks ve fexinidazol.
 
-Kinin 7 gün verilir; doksisiklin ya da klindamisin eklenince 3 güne iner ve toksisitesi azalır. **Meflokin** ==tüm sıtma türlerinin kan evresine etkili arilaminoalkoldür==; yalnız oral kullanılır ve yarı ömrü yaklaşık 20 gündür (haftalık profilaksiyi olanaklı kılar). Yan etkisi nöropsikiyatriktir (kabus, anksiyete, psikoz, baş dönmesi) ve iletim bozukluğu yapabilir; epilepsi, psikiyatrik hastalık ve kalp iletim bozukluğunda verilmez. **Halofantrin** ölümcül QT uzaması yapabildiği için bugün neredeyse kullanılmaz. **Lumefantrin** Coartem'in uzun etkili ortağıdır; yağda çözünür, yağlı yemekle emilimi artar (aç hastada kan düzeyi yetersiz kalır).
+|= Afrika uyku hastalığı ilaçları: evre, tür ve mekanizma
+|% 17 11 15 57
+| İlaç | Evre | Tür | Mekanizma ve dikkat
+| **Pentamidin** | 1 | *gambiense* | DNA, RNA ve protein sentezini bozar; SSS'ye geçmez; hipoglisemi, hipotansiyon
+| **Suramin** | 1 | *rhodesiense* | Glikolitik enerji metabolizmasını bozar; SSS'ye geçmez; nefrotoksik, aşırı duyarlılık
+| **Melarsoprol** | 2 | Her ikisi | Sülfhidril gruplarına bağlanır, ==piruvat kinazı inhibe eder==, ATP çöker; arsenikli: reaktif ensefalopati
+| **Eflornitin** | 2 | *gambiense* | ==Ornitin dekarboksilazı geri dönüşümsüz inhibe eder==, poliamin sentezi durur; kemik iliği baskısı; *rhodesiense*'de etkisiz
+| **NECT** (nifurtimoks + eflornitin) | 2 | *gambiense* | Radikal hasarı + ODC inhibisyonu; sadeleştirilmiş eflornitin rejimi
+| **Fexinidazol** | 1 ve 2 (ağır olmayan) | *gambiense*, 2024'ten beri *rhodesiense* | Ağızdan, 10 gün, nitroimidazol
 
-## 4.4 Folat yolunu, mitokondriyi ve apikoplastı bozanlar
-**Antifolatlar.** Parazit DNA yapmak için timidilat, timidilat için folat gerektirir ve folatı kendisi sentezler (insan besinden alır; bu fark ilacı seçici yapar). Sentez iki basamaklıdır: PABA'dan dihidropteroat sentaz (DHPS) ile dihidropteroat, ardından dihidrofolat redüktaz (DHFR) ile tetrahidrofolat. ==Sulfadoksin ve dapson DHPS'yi tıkar; proguanil ve primetamin DHFR'yi tıkar, proguanil ayrıca timidilat sentezini bozar.== İki enzim aynı zincirin ardışık halkalarıdır, bu yüzden birlikte sinerji yaparlar: **Fansidar = sulfadoksin + primetamin**. Direnç yaygın olduğundan antifolatlar tek başına tedavi için kullanılmaz; gebelerde ve çocuklarda koruyucu uygulamada yer alır (4.7). Proguanil bir ön ilaçtır: karaciğerde CYP2C19 ile etkin sikloguanile dönüşür; ayrıca sivrisinekte sporogoniyi bozar.
+**Eflornitin neden parazite seçici?** ODC, **poliamin** (putresin, spermidin) yapımının hız kısıtlayıcı enzimidir; poliaminler hücre bölünmesi için zorunludur ve ODC'yi kapatılan parazit çoğalamaz. İlaç insanın ODC'sini de baskılar, ama insanda enzim dakikalar içinde yenilenir; *T. b. gambiense*'de ise yavaş yenilenir ve parazit açıkta kalır. *T. b. rhodesiense*'de eflornitin etkisizdir. **Melarsoprol** uzun yıllar evre 2'nin tek ilacıdır; tedavi edilenlerin birkaç yüzdesinde ölümcül olabilen reaktif ensefalopati yaptığı için *gambiense*'de eflornitine yerini bırakmıştır.
 
-**Atovakuon** ubikinona (koenzim Q) benzer. Parazitin mitokondriyal elektron taşıma zincirinde sitokrom bc<sub>1</sub> kompleksini tıkar; elektron akışı durunca mitokondri zar potansiyeli çöker ve ubikinona bağımlı enzim (DHODH) çalışamaz, pirimidin yapılamaz, DNA yapımı biter. Hem karaciğer hem eritrosit formuna etkilidir. **Proguanil ile birlikte (Malarone)** hem tedavide hem profilakside kullanılır; proguanil mitokondri zar potansiyelini çökerterek atovakuonun etkisini güçlendirir. Yalnız oral, yağlı yemekle emilir; bulantı, ishal ve karaciğer enzimlerinde artış yapar. Atovakuon toksoplazmoz, Pneumocystis (6.3) ve babesiyozda (4.8) da kullanılır.
 
-**Antibiyotikler (doksisiklin, klindamisin).** Parazitin apikoplastı bakteriyel kökenli bir organeldir ve kendi protein sentez makinesi vardır; bu antibiyotikler onu durdurur. ==Hemin birikimi yapmazlar==: klindamisinin FPIX birikimine yol açtığı söylenirse yanlıştır, etkisi protein sentezi üzerindendir. Etki yavaştır (parazit bir sonraki döngüde ölür) ve doku evrelerine etkisizdir; bu yüzden tek başına tedavi için kullanılmaz, kinine eklenir. Doksisiklin ayrıca meflokine bile direncin yaygın olduğu Güneydoğu Asya bölgelerinde profilaksi ilacıdır; gebede ve 8 yaş altında verilmez, bu hastalarda klindamisin kullanılır.
+==Spiramisin== bir makrolid antibiyotiktir ve gebede toksoplazmozda kullanılır (4.4); ==tinidazol== giardiyaz, amebiyaz ve trikomoniyazın ilacıdır. İkisi de uyku hastalığı rejimlerinde yer almaz. Fexinidazol de bir nitroimidazoldür, ama uyku hastalığı için ayrıca geliştirilip denenmiştir; tinidazolle karıştırılmaz.
 
-## 4.5 Primakin ve tafenokin: karaciğerdeki formu ve gametositi vuranlar
-Primakin ve tafenokin 8-aminokinolinlerdir. Mekanizma tam bilinmiyor: vücutta oksidan metabolitlere dönüşür (CYP2D6 ile), serbest radikal üretir ve parazitin mitokondri işlevini bozar. Önemli olan etki alanıdır: ==karaciğerdeki hipnozoiti öldüren== (*P. vivax* ve *P. ovale*'de **radikal kür**) ve ==kandaki olgun gametositi tüm türlerde öldüren== tek ilaç grubudur. Eritrosit içi parazite zayıf etkir; bu yüzden önce kanı temizleyen bir ilaç (klorokin, ACT), ardından primakin verilir.
+## 4.4 Toksoplazma ilaçları: folat yolunun iki basamağı
+Folat DNA yapı taşlarının (timidilat ve pürinler) yapımı için gereklidir. İnsan folatı besinden hazır alır; *Toxoplasma* onu kendisi sentezler ve bu yol ilaçların hedefidir. Zincirin iki basamağı iki ilaçla sırayla kesilir:
+1. Parazit PABA'dan **dihidropteroat sentaz (DHPS)** ile dihidropteroat yapar; ==sulfadiazin== PABA'ya benzediği için bu enzimi yarışmalı olarak inhibe eder.
+2. Dihidrofolat **dihidrofolat redüktaz (DHFR)** ile tetrahidrofolata indirgenir; ==primetamin== DHFR'yi inhibe eder.
 
-İki klinik karşılığı vardır. **Nüks:** klorokinle her seferinde ateşi düşen ama aylar sonra yeniden ateşlenen hastada karaciğerde hipnozoit kalmıştır; ==klorokine eklenecek ilaç primakindir== (genellikle 14 gün; tafenokin aynı amaç için tek dozdur) ve vivax ile ovale eradikasyonunda ilk seçenek ==primakindir==. **Bulaşı kesmek:** olgun falciparum gametositi klorokine ve ACT'ye dayanır; ==gametosit için primakin + artemisinin== verilir (primakin düşük, tek dozda).
+İki ilaç aynı yolun ardışık iki noktasını kestiği için etkileri toplam değil sinerjiktir (aynı mantık TMP-SMX'te de geçerlidir). ==AIDS'te toksoplazma ensefaliti ve toksoplazmozun diğer ciddi biçimlerinde ilk seçenek primetamin + sulfadiazindir.== Primetamin insanın DHFR'sini de bir ölçüde baskıladığı için kemik iliğini baskılar (megaloblastik anemi, lökopeni, trombositopeni); bunu önlemek için **folinik asit** (lökovorin) eklenir. Folik asit değil folinik asit verilir, çünkü folik asidin önce DHFR ile indirgenmesi gerekir ve bu enzim primetaminle zaten bloke edilmiştir; folinik asit zaten indirgenmiş biçimdir ve DHFR basamağını atlar. İnsan hücresi folinik asidi taşıyıcıyla alıp kullanır, toksoplazma kullanamaz; kemik iliği korunur, parazit baskısı azalmaz. Sulfadiazin böbrekte kristal yapabilir (bol sıvı gerekir) ve döküntü yapabilir.
 
-**Yan etki: G6PD eksikliğinde hemoliz.** G6PD, eritrositin NADPH ve glutatyon üretmesini sağlar; bu sistem eritrositi oksidanlardan korur. Primakinin oksidan metabolitleri G6PD'si olmayan eritrositte hemoglobini çökertir ve hücre patlar (hemoliz). Bu yüzden ilaçtan önce G6PD düzeyi ölçülür; tafenokin için kantitatif test gerekir. ==Primakin gebelikte kontrendikedir==: ilaç plasentayı geçer, fetüsün G6PD durumu bilinemez ve eksikse hemoliz olur; emzirenlerde de bebeğin G6PD'si bilinmeden verilmez. Bulantı, karın ağrısı (yemekle alınır) ve methemoglobinemi diğer yan etkilerdir.
+|= Toksoplazmoz tedavisi: duruma göre
+|% 30 70
+| Durum | Tedavi
+| Bağışıklığı normal, hafif belirtili | Tedavi gerekmez; ağır ya da uzayan olguda primetamin + sulfadiazin + folinik asit
+| ==AIDS'te toksoplazma ensefaliti== | ==Primetamin + sulfadiazin== + folinik asit, en az 6 hafta; sonra CD4 düzelene kadar idame (nüksü önlemek için düşük doz sürdürme). Sulfa alerjisinde primetamin + klindamisin; alternatif TMP-SMX, atovakuon
+| Gebelikte primer enfeksiyon (fetüs enfekte değil ya da bilinmiyor) | **Spiramisin**: plasentada yoğunlaşır, anneden bebeğe geçişi azaltır; fetüsü tedavi etmez
+| Gebelikte fetüs enfekte (amniyon PCR pozitif), konjenital | Primetamin + sulfadiazin + folinik asit; konjenitalde yaklaşık bir yıl
 
-## 4.6 Tedavi: hangi hastaya hangi ilaç?
-İlaç seçimi dört şeye bağlıdır: tür, ağırlık (komplike mi), klorokin direnci ve hasta özelliği (gebelik, G6PD, çocuk). Her satırın gerekçesi 4.1-4.5'te kurulmuştur.
-
-|= Sıtma tedavisinde ilaç seçimi
-|% 29 71
-| Klinik durum | Tedavi ve gerekçe
-| **Ağır ya da komplike *P. falciparum*** | **IV artesunat** (ilk seçenek); sağlanamazsa ==**kinin**== ya da kinidin (kinin doksisiklin ya da klindamisinle). Artesunat parazit yükünü en hızlı düşüren, genç halkaları sekestrasyondan önce öldüren ilaçtır; hasta yutabilince oral ACT ile tamamlanır
-| **Komplike olmayan *P. falciparum*** (klorokine dirençli) | **Artemeter-lumefantrin (Coartem)** ilk basamak; alternatif atovakuon-proguanil (Malarone). Klorokin direnci yaygın olduğundan falciparumda klorokin ilk seçenek değildir
-| ***P. vivax / P. ovale*** | Önce kanı temizleyen ilaç (klorokin; klorokine dirençli vivaxta ACT), ardından hipnozoit için **primakin**; öncesinde G6PD kontrolü
-| ***P. malariae*** | Klorokin; hipnozoit olmadığından radikal kür gerekmez
-| ***P. knowlesi*** | Hafifse klorokin ya da ACT; ağırsa IV artesunat
-| **Gametosit** (bulaşı kesmek) | Primakin + artemisinin
-| **Gebelik** | Klorokin güvenli; primakin ve doksisiklin yok; ağırda artesunat; hipoglisemi izlenir
-
-**Ağır sıtmada neden Coartem öncelikli değildir?** Coartem oral bir ACT'dir; yutamayan ya da bilinci kapalı hastaya verilemez ve emilimi yağlı yemeğe bağlıdır. İlk saatlerde parazit yükünü en hızlı düşürmek gereken ağır hastada parenteral artesunat (ya da artemeter, kinin, kinidin) gerekir. ==Bu yüzden ağır falciparumda ilk seçenek Coartem değildir==; IV artesunat yoksa oral ilaç, ağızdan alabilen hasta için bir seçenektir.
-
-**Tek başına kullanılabilen ilaç.** ==Ağır falciparumda tek başına kullanılabilen ilaç kinidindir==: kinidin kininin stereoizomeridir ve ikisi de hızlı etkili kan şizontosididir, bu yüzden tek başlarına etkilidirler; kinine ya da kinidine doksisiklin veya klindamisin eklenmesi süreyi ve toksisiteyi azaltmak içindir, etkinlik için şart değildir. Antifolatlar (dapson, primetamin), tetrasiklin ve primakin bu iş için yetmez: antifolatlarda direnç yaygındır, tetrasiklin yavaş etkilidir, primakin kandaki parazite değil karaciğer ve gametosit formuna etkilidir (4.4, 4.5); klorokinin önünde de direnç vardır. ==**Eritromisin falciparum tedavisinde kullanılmaz:**== parazite etkisi klinik kullanım için yetersizdir; kinine eklenen ve apikoplast üzerinden yardım eden ilaçlar doksisiklin (ya da tetrasiklin) ve klindamisindir. Ağır sıtmada destek tedavisi (sık şeker ölçümü ve dekstroz, transfüzyon, nöbet tedavisi, dikkatli sıvı) ilaç kadar önemlidir; serebral sıtmada kortikosteroidin yararı yoktur.
-
-## 4.7 Kemoprofilaksi: hangi bölgede hangi ilaç?
-Profilaksi, parazit kana geçmeden ya da kanda çoğalmadan durdurmaktır. Başlama ve bitirme zamanı mekanizmadan çıkar: karaciğerdeki yeni parazitleri öldüren ilaçlar (atovakuon-proguanil, primakin) bölgeden ayrıldıktan kısa süre sonra kesilebilir; yalnızca kan şizontosidi olanlar (klorokin, meflokin, doksisiklin) dönüşte karaciğerden çıkacak son merozoitleri yakalamak için 4 hafta sürdürülür.
-
-|= Sıtma kemoprofilaksisi
-|% 21 26 27 26
-| İlaç | Nasıl alınır? | Nerede? | Dikkat
-| **Klorokin** | Haftada bir; 1-2 hafta önce başla, dönüşten 4 hafta sonra bitir | Yalnız klorokine duyarlı bölgeler | Gebelikte güvenli
-| **Meflokin** | Haftada bir; 2-3 hafta önce başla, dönüşten 4 hafta sonra bitir | Klorokine dirençli bölgeler | Epilepsi, psikiyatrik hastalık, iletim bozukluğunda kontrendike
-| **Atovakuon-proguanil** | Günde bir; 1-2 gün önce başla, dönüşten 7 gün sonra bitir | Klorokine dirençli bölgeler | Kısa seyahate uygun; gebelikte veri yetersiz
-| **Doksisiklin** | Günde bir; 1-2 gün önce başla, dönüşten 4 hafta sonra bitir | Meflokin direncinin yaygın olduğu bölgeler (Güneydoğu Asya) | Gebede ve 8 yaş altında verilmez; güneşe duyarlılık
-| **Primakin** | Günde bir; G6PD normalse | Özellikle vivax bölgeleri | Gebede ve G6PD eksikliğinde kontrendike
-
-- ==**Artesunat kemoprofilakside kullanılmaz.**== Yarı ömrü saatlerdir; koruyucu düzeyi sürdürmek için sürekli ve sık doz gerekir ve bu direnç riskini artırır. Artemisininler tedavi için değerlidir, korumak için değil.
-- ==**Klorokine dirençli bölgede klorokin + proguanil uygun bir rejim değildir.**== Direnç klorokinin etkisini siler; geriye proguanil kalır ve o tek başına zayıf bir ilaçtır. Bu bölgede bağımsız olarak etkili ilaçlar (==meflokin==, atovakuon-proguanil, doksisiklin) seçilir. Bu satırda çıkmış sorunun anahtarı standart bilgiye göre yorumlanmıştır (Notlar).
-- ==**Meflokin *P. vivax* nüksünü önlemez.**== Meflokin yalnızca kandaki parazite etkilidir, karaciğerdeki hipnozoit korunmuş kalır ve aylar sonra atak yapar. Vivax riski yüksek bölgelerden dönenlere bu yüzden ==**meflokin + primakin**== verilir (primakin hipnozoiti temizler).
-- **Gebelik:** mümkünse sıtmalı bölgeye gidilmez; gerekirse klorokin (duyarlı bölge) ya da klorokine dirençli bölgede meflokin; primakin ve doksisiklin yok. Endemik Afrika'da gebelere gebeliğin 2. ve 3. trimestrinde sulfadoksin-primetamin aralıklı koruyucu tedavi (IPTp), küçük çocuklara mevsimsel sıtma kemoprevansiyonu (SMC) verilir.
-- **Aşılar** (RTS,S/AS01 ve R21/Matrix-M) sporozoitin yüzey proteini CSP'ye karşı antikor oluşturur, yani parazitin karaciğer hücresine girmesini engellemeyi amaçlar; yüksek bulaşlı bölgelerdeki çocuklar içindir ve cibinlik ile kemoprevansiyonun yerine geçmez.
-
-## 4.8 Babesiyoz tedavisi
-Babesia sıtmaya benzer eritrosit parazitidir ama karaciğer evresi yoktur ve sivrisinek yerine *Ixodes* kenesiyle bulaşır; bu yüzden primakine gerek kalmaz. Hafif ve orta hastalıkta **atovakuon + azitromisin** (7-10 gün) verilir: atovakuon mitokondriyi, azitromisin apikoplast protein sentezini durdurur. Ağır hastalıkta **klindamisin (damardan) + kinin** kullanılır; parazitemi yüksekse (yaklaşık %10 üzeri), ağır hemoliz ya da organ yetmezliği varsa **eritrosit değişimi** parazit yükünü hızla azaltır. Bağışıklığı baskılı hastada tedavi daha uzun sürer.
+==Primetamin gebeliğin birinci trimesterinde kontrendikedir==: folat sentezini baskılayarak fetüste anomali riski doğurur; bu nedenle gebede spiramisin tercih edilir. CD4 sayısı 100/µL'nin altındaki ve toksoplazma IgG'si pozitif HIV'li hastada TMP-SMX profilaksisi başlanır; aynı ilaç *Pneumocystis* pnömonisini de önler (5.3).
 
 @OZET
-- Kan şizontosidler ateşi keser; hipnozoiti ve olgun gametositi vuran tek grup 8-aminokinolinlerdir (primakin, tafenokin).
-- Klorokin ailesi ve arilaminoalkoller (kinin, meflokin, lumefantrin) hem zehirsizleştirmesini bozar, FPIX birikir; hipnozoite etkisizdir. Klorokin gebelikte güvenlidir; hidroksiklorokin romatoid artrit ve lupusta da kullanılır.
-- Artemisininler demirle ROS üretir, hızlıdır, karaciğer evresine etkisizdir, ACT olarak verilir ve profilakside kullanılmaz; dihidroartemisinin yalnız oraldir; sulfadoksin artemisinin değildir.
-- Kinin hipoglisemi ve çinkonizm yapar; ağır falciparumda ilk seçenek IV artesunat, yoksa kinin ya da kinidin (tek başına kullanılabilen kinidindir); Coartem ağır sıtmada öncelikli değil, eritromisin kullanılmaz.
-- Primakin: radikal kür, gametosit (primakin + artemisinin); G6PD eksikliğinde hemoliz, gebelikte kontrendike.
-- Klorokine dirençli bölgede profilaksi meflokin (klorokin + proguanil uygun değil), vivax riskinde meflokin + primakin; proguanil DHFR'yi tıkar, klindamisin FPIX biriktirmez.
+- Antimon (SSG, meglumin) ön ilaçtır; fosfofruktokinazı inhibe edip ATP'yi düşürür, ağızdan verilmez. Paromomisin aminoglikozittir; emetin layşmanyazda kullanılmaz; miltefosin oral ve teratojeniktir.
+- Benznidazol (1. basamak) ve nifurtimoks nitro ön ilaçtır, serbest radikalle parazit DNA'sını hasarlar; akut evrede etkilidir, kronik fibrozu geri çevirmez.
+- Uyku hastalığı: evre 1 pentamidin (gambiense) ve suramin (rhodesiense), evre 2 melarsoprol (piruvat kinaz), eflornitin (ODC), NECT; spiramisin ve tinidazol kullanılmaz.
+- Toksoplazma: primetamin (DHFR) + sulfadiazin (DHPS) + folinik asit; gebede spiramisin; primetamin ilk trimesterde yok.
 @/OZET
