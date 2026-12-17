@@ -7,7 +7,7 @@ Yontem
   Deneme: MSD8_DENEME=<yol> python3 -I uret_kisa.py --bolum N ; tam derleme: MSD8_CIKTI=<yol> python3 -I uret_kisa.py (SAYFA n / 200).
 - Vurgu: ==sari== = cikmis sorularda sorulan bilgi; ~~turuncu~~ = henuz sorulmamis ama cikma ihtimali yuksek bilgi.
 - Icerik yamalari: araclar/k200/yama.py (Dosya sinifi: a6a6fbd'deki orijinal bolumu okur, yamayi uygular, icerik/bNN.txt'ye yazar) ve yNN.py (bolum basina betik).
-  Orijinaller icin: git show a6a6fbd:kaynak/blok2/msd8/ders/icerik/bNN.txt (betikler scratchpad'deki yedek440 yolunu kullanir; gerekirse yol uyarlanir).
+  Orijinaller icin: git show a6a6fbd:kaynak/blok2/msd8/ders/icerik/bNN.txt (yama.py bu dosyalari kendisi git'ten alir).
 
 Sayfa butcesi (hedef): on bolum ~5, govde ~132, yeni sorular ~12, cikmis soru kartlari ~39, kapanis ~12.
 Bolum hedefleri (sayfa): 1:9 2:3.5 3:6.5 4:9 5:12 6:10.5 7:7.5 8:8 9:16.5 10:13 11:22 12:8 13:6 14:1
@@ -17,3 +17,9 @@ Ilerleme
 - siradaki: b05, b11, b09, b08, b06, b10, b12, b07, b13, b14; sonra giris/test/Notlar/ezber, tam derleme.
 
 [İlerleme] b05 (18 sf), b11 (28 sf), b09 (21 sf) kırpıldı; uret_kisa.py birlestir_h3 (alt başlık + paragraf birleştirme) eklendi. Sıradaki: b08, b06, b10, b12, b07, b13, b14; sonra giris/test/Notlar/ezber, tam derleme.
+
+SONUC (17 Aralik 2026): tam derleme 199 / 200 sayfa (MSD8_Ders_Kitabi_2026-27.pdf); ayrintili 440 sayfalik surum MSD8_Ders_Kitabi_2026-27_Ayrintili_440s.pdf.
+- Bolum sayfalari (baslangic): 1:5 2:18 3:23 4:31 5:42 6:58 7:71 8:84 9:96 10:115 11:134 12:160 13:172 14:182 ; test+Notlar ~185-192 ; Ezber ozeti 193-199.
+- Cikarilanlar: bolum hedef kutulari, 42 tablo, 22 gorselden 17'si, BIL/KLINIK/DIKKAT kutularinin cogu, yeni sorular 153->66, test 24->17, ezber ozetinde yalniz >=2x kumeler.
+- Sayfa kazandiran yerlesim ayarlari (sirayla): kenar boslugu ve punto, ezber ozeti kutusunun bolunebilir liste yapilmasi (206->205), UZUN_TABLO=5 cm / UZUN_SATIR=4 (205->201), test 24->17 ve giris duzeni (->200), kenar 1.45 cm ve paragraf araligi (->199).
+- Denetimler: kalinti 0, yapi_denetimi 14 bolum UYARI SAYISI 0, capraz_gonderme SORUN 0, yetim_baslik YETIM SAYISI 0 (1 yakin), kontrol.py tutarlilik SORUN YOK; ilac kitabi 30 sayfa, metin ayni.

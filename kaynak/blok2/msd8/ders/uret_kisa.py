@@ -25,22 +25,25 @@ PT = 28.35      # 1 cm
 # ====================================================================== geometri ve stiller
 def geometri():
     for m in (yazi, uret):
-        m.LM = m.RM = 1.55 * cm
+        m.LM = m.RM = 1.45 * cm
         m.TM, m.BM = 1.95 * cm, 1.7 * cm
         m.CW = m.PW - m.LM - m.RM
-    uret.UZUN_TABLO = 8.5 * PT          # bundan yuksek tablolar sayfalar arasinda bolunebilir (ust satir tekrarlanir)
+    uret.UZUN_TABLO = 5.0 * PT          # bundan yuksek tablolar sayfalar arasinda bolunebilir (ust satir tekrarlanir)
+    uret.UZUN_SATIR = 4                 # 5 ve daha cok satirli tablolar da bolunebilir (sayfa sonu bosluklarini azaltir)
     uret.BOLUM_ARA = lambda: [CondPageBreak(7 * PT), Spacer(1, 10)]    # bolumler yeni sayfadan baslamaz; sayfanin son 7 cm'sinde basliyorsa alta gecer
     uret.OZET_KUTUSU = False            # bolum ozetleri kitabin sonundaki ezber ozetinde
     uret.SIFIR_SORU_NOTU = True
     uret.BOLUM_AYAK_H = 50
     uret.GORSEL_OLCEK = 0.86
+    _bar0 = uret.bolum_bar_grafigi
+    uret.bolum_bar_grafigi = lambda adlar: _bar0(adlar, sol=204, kes=True)    # genis etiket sutunu; sigmayan ad kisaltilir
     uret.hedefler = lambda items: Spacer(1, 0.01)      # "Bu bolumun sonunda" kutulari bu surumde yok
     uret.DATE = "Aralık 2026"
     uret.RUNNING = "MSD-8 · Ders kitabı"
 
 def stil_kisa():
     """ParagraphStyle ust stili olusturma aninda kopyalar; bu yuzden alt stiller tek tek ayarlanir."""
-    for ad, sa in (("body", 4.4), ("bodyL", 4.4), ("bullet", 2.0), ("num", 2.0)):
+    for ad, sa in (("body", 4.0), ("bodyL", 4.0), ("bullet", 1.8), ("num", 1.8)):
         st = ST[ad]; st.fontSize, st.leading, st.spaceAfter = 10.3, 13.0, sa
     ST["bullet"].leftIndent = 13; ST["num"].leftIndent = 15
     for ad in ("box", "boxB"):
@@ -306,11 +309,13 @@ def notlar_kisa(ctx):
     return f
 
 def ozet_kutusu_kompakt(items):
-    S("boxBk", parent=ST["box"], fontSize=9.4, leading=11.5, leftIndent=11, bulletIndent=1)
-    rows = [Paragraph(mk("Bölüm özeti", "sans"), ST["boxT"])] + [Paragraph(mk(c, "serif"), ST["boxBk"], bulletText="•") for c in items]
-    t = _box_table_kisa(rows, LAV, INK2, pad=5)
-    t.spaceBefore = 1; t.spaceAfter = 2
-    return t
+    """Bolum ozeti: sayfalara bolunebilen madde listesi (kutu tek hucre oldugundan sayfa sonunda bosluk birakiyordu)."""
+    S("boxBk", parent=ST["box"], fontSize=9.4, leading=11.5, leftIndent=11, bulletIndent=1, spaceAfter=1.4,
+      backColor=LAV, borderPadding=(0, 3, 0, 3))
+    S("boxBt", parent=ST["boxT"], keepWithNext=1, spaceAfter=1.5)
+    out = [Paragraph(mk("Bölüm özeti", "sans"), ST["boxBt"])]
+    out += [Paragraph(mk(c, "serif"), ST["boxBk"], bulletText="•") for c in items]
+    return out
 
 def ezber_kisa(ctx):
     """Ezber ozeti: bolum ozeti + kume basina tek satirlik dogru kalip; konu numarasi satirin basinda (alt baslik yok)."""
@@ -323,7 +328,7 @@ def ezber_kisa(ctx):
         out.append(CondPageBreak(4.2 * PT))
         out.append(TocPara2(f"Bölüm {n} · {ctx.bolum_adlari.get(n, '')}", f"ezber{n}"))
         items = ctx.ozet.get(n)
-        if items: out += [ozet_kutusu_kompakt(items), Spacer(1, 3)]
+        if items: out += ozet_kutusu_kompakt(items) + [Spacer(1, 3)]
         for sid, ks in veri.kumeler_bolum(n):
             ilk = True
             for k in ks:
@@ -392,7 +397,7 @@ def main():
         story += [Paragraph("İçindekiler", ST["h1"]), toc]
         g = uret.parse(oku("giris.txt"), ctx)
         if g and isinstance(g[0], PageBreak): g[0] = CondPageBreak(10 * PT)
-        story += g
+        story += [Spacer(1, 16)] + g
     govde = bool(os.environ.get("MSD8_GOVDE"))       # olcum icin: yalniz anlatim (yeni soru, kart, test, Notlar, ezber yok)
     for n in (range(1, uret.NBOLUM + 1) if tam else secili):
         ad = f"b{n:02d}.txt"

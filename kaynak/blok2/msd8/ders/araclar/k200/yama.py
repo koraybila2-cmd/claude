@@ -1,8 +1,18 @@
 # Bolum yama araci: orijinal (yedek440) dosyayi okur, satir numaralarina gore islem uygular, icerik/ klasorune yazar.
 # Islemler ORIJINAL satir numaralari uzerindendir; betik tekrar calistirilabilir (her seferinde yedekten baslar).
 import re, os
-ORJ = "/tmp/claude-0/s/408795241406/scratchpad/k200/yedek440/icerik/"
 HED = "/home/user/claude/kaynak/blok2/msd8/ders/icerik/"
+# Orijinal (ayrintili, 440 sayfalik) metinler git'te a6a6fbd isleminde durur; yoksa buradan cikarilir.
+ORJ = "/tmp/k200_yedek440_icerik/"
+def _orj_hazirla():
+    import subprocess
+    os.makedirs(ORJ, exist_ok=True)
+    for n in range(1, 15):
+        ad = f"b{n:02d}.txt"
+        if not os.path.exists(ORJ + ad):
+            t = subprocess.run(["git", "-C", HED, "show", f"a6a6fbd:kaynak/blok2/msd8/ders/icerik/{ad}"], capture_output=True, text=True, check=True).stdout
+            open(ORJ + ad, "w", encoding="utf-8").write(t)
+_orj_hazirla()
 
 def _cift(t, a):
     return len(re.findall(re.escape(a), t)) // 2

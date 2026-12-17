@@ -93,9 +93,9 @@ def bolum_ayak(n):
     t.spaceBefore = 2; t.spaceAfter = 9
     return t
 
-def bolum_bar_grafigi(adlar):
-    """Tum bolumlerin soru sayisi: yatay cubuklar."""
-    satir = 14.5; w = CW; sol = 168; h = satir * len(adlar) + 4
+def bolum_bar_grafigi(adlar, sol=168, kes=False):
+    """Tum bolumlerin soru sayisi: yatay cubuklar. kes=True: sol kenardan tasan uzun bolum adlari "…" ile kisaltilir (200 sayfalik surum)."""
+    satir = 14.5; w = CW; h = satir * len(adlar) + 4
     d = Drawing(w, h)
     sayilar = [veri.ayak_bolum(n)[1] for n in range(1, len(adlar) + 1)]
     mx = max(sayilar + [1])
@@ -103,7 +103,10 @@ def bolum_bar_grafigi(adlar):
         y = h - (i + 1) * satir + 2
         c = sayilar[i]
         kisa = adlar[n].split(":")[0].split("?")[0].strip()
-        d.add(String(sol - 8, y + 3.4, f"{n}  {kisa}", fontName="Sans", fontSize=8.2, fillColor=INK, textAnchor="end"))
+        etiket = f"{n}  {kisa}"
+        while kes and pdfmetrics.stringWidth(etiket, "Sans", 8.2) > sol - 10 and " " in kisa:   # uzun bolum adi sol kenardan tasmasin
+            kisa = kisa.rsplit(" ", 1)[0].rstrip(",;"); etiket = f"{n}  {kisa}…"
+        d.add(String(sol - 8, y + 3.4, etiket, fontName="Sans", fontSize=8.2, fillColor=INK, textAnchor="end"))
         bw = (w - sol - 36) * c / mx
         d.add(Rect(sol, y, bw, 10, fillColor=TEAL, strokeColor=None, rx=2, ry=2))
         d.add(String(sol + bw + 5, y + 2.2, str(c), fontName="Sans-Sb", fontSize=8.4, fillColor=INK))
@@ -216,6 +219,7 @@ def sorular_bolumu(n, ctx):
 
 # ====================================================================== isaretleme cozumleyici
 UZUN_TABLO = 0.5 * (PH - TM - BM)   # bundan yuksek tablolar tek parca tutulmaz
+UZUN_SATIR = 9                        # bundan cok satirli tablolar da bolunebilir (200 sayfalik surum daha kucuk esik kullanir)
 
 def bagla_basliklar(flow):
     """Basliklari (keepWithNext) hemen ardindan gelen KeepTogether kutusu/tablosuyla birlestirir.
@@ -379,7 +383,7 @@ def parse(lines, ctx, hedef_bolum=None):
             hdr, body = rows[0], rows[1:]
             tb = table(hdr, body, widths=widths)
             yuk = tb.wrap(CW, 10 ** 6)[1]
-            if len(body) <= 9 and yuk <= UZUN_TABLO:
+            if len(body) <= UZUN_SATIR and yuk <= UZUN_TABLO:
                 flow.append(KeepTogether([tb] + ([caption(kap)] if kap else []))); flow.append(Spacer(1, 4))
             else:
                 tb._uzun = True   # satir sinirlarindan bolunebilir; ust satir her sayfada tekrarlanir
