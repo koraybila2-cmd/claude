@@ -1,13 +1,8 @@
 # 4 | Vektörler, zoonozlar ve salgın dili: bütün bölümlerin ortak zemini | s4
 @KANCA Dünyadaki bütün bulaşıcı hastalıkların yaklaşık altıda biri bir böceğin ya da kenenin sırtında bir konaktan diğerine taşınır; yeni ortaya çıkan insan hastalıklarının ise dörtte üçü hayvan kökenlidir. Bu hastalıklar tıp ilerledikçe azalacağına çoğu yerde artıyor. Bu bölüm tek bir hastalığı anlatmaz; sonraki bölümlerde sıtmadan bruselloza, KKKA'dan layşmanyaza kadar her hastalığın okunurken kullanılacağı ortak dili kurar: bir etken bir canlıdan ötekine nasıl geçer, geçişi hangi koşullar kolaylaştırır, hangi önlem zincirin hangi halkasını koparır, hayvandan insana geçen hastalık neden ayrı bir kontrol mantığı ister, "salgın", "eliminasyon" ya da "bildirim" ne demektir. Her hastalığın bütün ayrıntısı kendi bölümündedir (sıtma Bölüm 10, layşmanyaz-tripanozomiyaz-toksoplazmoz Bölüm 11); burada yalnızca hepsinin ortak ön okuması vardır. || Modül 8 · Vektörler ve epidemiyoloji sunumu
-@HEDEF Vektör, konak (kesin, ara, rezervuar, rastlantısal), taşıyıcı ve bulaş tiplerini birer örnekle tanımlamak ;; Vektör kapasitesinin bileşenlerini (yoğunluk, ısırma, yaşam süresi, ekstrinsik inkübasyon) açıklayıp artış nedenlerini ve mücadele yöntemlerini bu bileşenlerle ilişkilendirmek ;; İnsektisit sınıflarını, etki mekanizmalarını ve direnç mekanizmalarını ayırmak, entegre vektör yönetimini tanımlamak ;; Zoonozu tanımlamak, sınıflandırmak, zoonoz olmayanları ayırmak ve Tek Sağlık yaklaşımının kontroldeki yerini kurmak ;; Endemi, epidemi, pandemi, sporadik, kontrol, eliminasyon ve eradikasyon terimlerini ve bildirim sistemini (A-D grupları ve bugünkü liste) doğru kullanmak
 @KAVRAMLAR
 Vektör | Bir hastalık etkenini bir konaktan diğerine taşıyan canlı. Neredeyse her zaman kan emen bir artropoddur (sivrisinek, kene, tatarcık, pire, bit); sunumun tanımı kemirgen gibi küçük hayvanları da içerir.
-Kesin (son) konak | Etkenin erişkin ya da eşeyli üreme evresini geçirdiği konak (Echinococcus'ta köpek, sıtmada dişi Anopheles).
-Ara konak | Etkenin larva ya da eşeysiz evresini barındıran konak (Echinococcus'ta koyun ve insan, sıtmada insan). Vektör olan böcek, eşeyli evre orada geçmediği hastalıklarda (layşmanya, tripanozom) geleneksel olarak "ara konak" diye anılır.
 Rezervuar | Etkenin doğada sürekli barındığı, tükenmediği canlı ya da ortam. Hastalık insanlarda bitse bile rezervuarda beklemeye devam eder.
-Rastlantısal (çıkmaz sokak) konak | Etkenin doğal döngüsüne ait olmayan, çoğunlukla etkeni bir başkasına geçirmeyen konak (kistik ekinokokkozda insan, Batı Nil virüsünde at ve insan).
-Taşıyıcı | Hasta görünmediği halde etkeni taşıyıp çevreye yayan kişi ya da hayvan (kuluçka, nekahet ya da kronik taşıyıcılık).
 Mekanik / biyolojik bulaş | Mekanik: vektör etkeni yalnızca taşır, etken içinde çoğalmaz (ev sineği). Biyolojik: etken vektörün içinde çoğalır ya da bir evresini tamamlar; vektör zorunludur (sıtmada Anopheles).
 Vektör kompetansı / kapasitesi | Kompetans: bir vektör türünün etkenle enfekte olup onu bulaştırabilme biyolojik yeteneği. Kapasite: bir bölgede o vektör topluluğunun bulaşı sürdürme gücü (yoğunluk, ısırma sıklığı, yaşam süresi gibi ekolojik etkenlerle belirlenir).
 Ekstrinsik / intrinsik inkübasyon | Ekstrinsik: etkenin vektörün içinde bulaştırıcı hale gelene kadar geçirdiği süre. Intrinsik: etkenin insanda hastalık belirtisi çıkana kadar geçen süresi (kuluçka).
@@ -22,9 +17,9 @@ Bir mikrop çoğu zaman tek başına bir insandan diğerine atlayamaz; arada onu
 
 Ama "taşımak" kelimesi iki farklı derinliği gizler ve bu ayrım bütün modülün omurgasıdır.
 
-**Mekanik bulaşta** vektör bir kuryeden ibarettir. Etkeni ağız parçalarında ya da vücut yüzeyinde bir yerden alır, başka bir yere bırakır; ama etken onun içinde ne çoğalır ne de değişir. Bir ev sineğinin ayağına bulaşan bakteriyi yemeğe taşıması ya da at sineğinin (tabanid) bir hayvanın kanıyla bulaşmış ağız parçalarıyla ikinci bir hayvanı ısırması bunun örnekleridir. Burada vektör pratik bir kolaylıktır, zorunlu değildir: aynı etken başka bir yolla da taşınabilir.
+**Mekanik bulaşta** vektör bir kuryeden ibarettir. Etkeni ağız parçalarında ya da vücut yüzeyinde bir yerden alır, başka bir yere bırakır; ama etken onun içinde ne çoğalır ne de değişir. Bir ev sineğinin ayağına bulaşan bakteriyi yemeğe taşıması ya da at sineğinin (tabanid) bir hayvanın kanıyla bulaşmış ağız parçalarıyla ikinci bir hayvanı ısırması bunun örnekleridir.
 
-**Biyolojik bulaşta** ise iş değişir: ==etken vektörün içinde ya çoğalır ya da gelişiminin bir evresini tamamlar.== Böcek yalnızca taşımaz, etkenin yaşam döngüsünün bir parçasıdır. Sıtma paraziti dişi *Anopheles* içinde eşeyli üreme evresini geçirir; bu evre tamamlanmadan parazit bir sonraki insanı enfekte edebilecek olgunluğa gelemez. Sivrisinek olmazsa döngü kapanmaz. Bu yüzden biyolojik bulaşta vektörle mücadele büyük etki yapar: zincirin zorunlu bir halkasını koparırsınız. Ayrımı akılda tutmanın pratik yolu şu sorudur: "Bu böceği ortadan kaldırsam etken yine yayılır mı?" Mekanik bulaşta büyük ölçüde evet (başka yol bulur); biyolojik bulaşta hayır.
+**Biyolojik bulaşta** ise iş değişir: ==etken vektörün içinde ya çoğalır ya da gelişiminin bir evresini tamamlar.== Böcek yalnızca taşımaz, etkenin yaşam döngüsünün bir parçasıdır. Sıtma paraziti dişi *Anopheles* içinde eşeyli üreme evresini geçirir; bu evre tamamlanmadan parazit bir sonraki insanı enfekte edebilecek olgunluğa gelemez. Sivrisinek olmazsa döngü kapanmaz. Bu yüzden biyolojik bulaşta vektörle mücadele büyük etki yapar: zincirin zorunlu bir halkasını koparırsınız.
 
 Vektörler bu iki temel üzerine oturan daha ayrıntılı bir çatıyla sınıflanır; çatı sonraki bölümlerin iskeletidir:
 - **Etkeni yalnızca taşıyanlar (mekanik vektörler).** Etken içlerinde çoğalmaz, gelişmez. İkiye ayrılırlar: *sokarak* bulaştıranlar (ağız parçalarına bulaşan etkeni bir sonraki ısırıkta aktaranlar, ör. tabanidler) ve *temasla* bulaştıranlar (vücut yüzeyinde ya da ayaklarında etkeni gezdiren ev sineği, hamamböceği gibi).
@@ -43,7 +38,7 @@ Bir etkenin yaşam döngüsünde birden çok canlı rol alır ve her rolün adı
 | Rastlantısal (çıkmaz sokak) konak | Etkenin döngüsüne dahil olmayan, enfekte olsa da onu bir sonraki konağa geçirmeyen | İnsan kistik ekinokokkozda; at ve insan Batı Nil virüsünde (viremi sivrisineği enfekte edecek kadar yüksek olmaz)
 | Taşıyıcı | Hasta görünmeden etkeni yayan konak | Belirtisiz tifo taşıyıcısı; kuluçka döneminde bulaştırıcı kişi
 
-Burada iki incelik vardır. Birincisi, aynı "böcek–insan" çifti hastalığa göre farklı adlandırılır: sıtmada eşeyli evre sivrisinekte geçtiği için sivrisinek kesin, insan ara konaktır; layşmanya ve tripanozomlarda ise geleneksel adlandırmada omurgalı konak "kesin konak", vektör böcek "ara konak" sayılır ve sınavlarda tatarcık için "*Leishmania*'nın arakonağı" denir. Yanıtın böceği göstermesi bu geleneğin sonucudur. İkincisi, vektör ile rezervuar farklı işler görür: rezervuar etkenin *nereden geldiğini*, vektör *nasıl geçtiğini* anlatır. Yalnız vektörle uğraşırsanız rezervuar etkeni yeniden besler; yalnız rezervuarı hedeflerseniz başka bir taşıyıcı devreye girebilir.
+İki incelik: sıtmada eşeyli evre sivrisinekte geçtiği için sivrisinek kesin, insan ara konaktır; layşmanya ve tripanozomlarda ise geleneksel adlandırmada omurgalı konak "kesin konak", vektör böcek "ara konak" sayılır (sınavlarda tatarcık için "*Leishmania*'nın ara konağı" denir). Ayrıca rezervuar etkenin *nereden geldiğini*, vektör *nasıl geçtiğini* anlatır: yalnız vektörle uğraşırsanız rezervuar etkeni yeniden besler.
 
 ### Bulaş yolları ve iki döngü
 Bir etken konağa üç genel yoldan ulaşır: **doğrudan temas** (cilt-mukoza teması, cinsel, damlacık, anneden bebeğe), **araçla** (su, gıda, kan ve organ nakli, cansız yüzey, toz-aerosol) ve **vektörle**. Anneden bebeğe geçişe dikey (vertikal), diğerlerine yatay (horizontal) bulaş denir; kenelerde etkenin ana kenenin yumurtasına geçmesi (transovaryal) de dikey bulaştır (Bölüm 5).
@@ -70,56 +65,35 @@ Bir vektörle bulaşan hastalığın bir bölgede sürebilmesi için üç aktör
 | Vektör | Yaşamı ve yaşam süresi; çoğalması ve bulunduğu bölgenin genişlemesi; insanı ısırma davranışındaki değişiklik | Bulaştırıcı hale gelmek zaman ister, uzun yaşayan vektör daha çok ısırır; kalabalık vektör topluluğu daha çok ısırık demektir; vektör insana yönelirse bulaş olasılığı artar
 | Etken (patojen) | Yaşamı; bulaşma kabiliyeti; kaynakta (vektörde) çoğalma kabiliyeti | Konakta uzun süre canlı kalan ve kanda çok sayıda bulunan etken vektöre daha kolay geçer; vektörde hızlı çoğalan etken daha kısa sürede bulaştırıcı olur
 
-Üç aktörün içinde vektörün satırı en çok ayrıntıyı taşır, çünkü bulaşın gücünü tek bir sayıyla ölçmek mümkündür ve o sayı vektörün özelliklerinden kurulur. Bu sayıya **vektör kapasitesi** denir: bir bölgede, bir enfekte kişiden başlayarak vektör topluluğunun günde kaç yeni enfekte ısırık üretebildiğini gösterir. Formül ezberlenmek için verilmiyor; dört çarpanın her birinin neden orada olduğunu anlamak, hem hastalıkların neden arttığını hem de mücadele yöntemlerinin neden öyle seçildiğini açıklar:
+Üç aktörün içinde vektörün satırı en çok ayrıntıyı taşır, çünkü bulaşın gücü tek bir sayıyla ölçülür: **vektör kapasitesi**, bir enfekte kişiden başlayarak vektör topluluğunun günde kaç yeni enfekte ısırık üretebildiğidir. Dört çarpanın her birinin neden orada olduğunu anlamak, hastalıkların neden arttığını ve mücadelenin neden öyle seçildiğini açıklar:
 
 **C = m · a² · p<sup>n</sup> / (−ln p)**
 
 - **m, vektör yoğunluğu** (insan başına düşen dişi vektör sayısı). Aynı kişi için daha çok vektör daha çok ısırık demektir. Yoğunluğu üreme yerlerinin bolluğu (durgun su, atık kaplar) ve sıcaklık belirler.
-- **a, insan ısırma sıklığı** (bir vektörün günde insanı ısırma oranı). Kare alınır, çünkü bir vektörün bulaştırıcı olabilmesi için iki ayrı ısırık yapması gerekir: birincisinde hasta kişiden etkeni alır, ikincisinde sağlam kişiye verir. Sıklığı iki şey belirler: dişinin kan öğünleri arasındaki süre (yumurtayı olgunlaştırıp bırakma döngüsü sıcakta kısalır) ve insanı hayvana tercih etmesi.
-- **p, günlük hayatta kalma olasılığı.** p = 0,9 demek, vektörün her gün %90 olasılıkla ertesi güne ulaşması demektir. Doğada bir sivrisinek en çok iki üç hafta yaşar; yani yaşam süresi etkenin geliştiği süreyle yarışır.
+- **a, insan ısırma sıklığı** (bir vektörün günde insanı ısırma oranı). ~~Kare alınır, çünkü bir vektörün bulaştırıcı olabilmesi için iki ayrı ısırık yapması gerekir: birincisinde hasta kişiden etkeni alır, ikincisinde sağlam kişiye verir.~~
+- **p, günlük hayatta kalma olasılığı.** p = 0,9 demek, vektörün her gün %90 olasılıkla ertesi güne ulaşması demektir.
 - **n, ekstrinsik inkübasyon süresi** (gün). Etken vektörün içine girdikten sonra bulaştırıcı olana kadar geçen süredir. Vektör bu süreyi sağ atlatamazsa etkeni hiç bulaştıramaz; bu olasılık p<sup>n</sup> olarak formüle girer.
 - **1 / (−ln p), bulaştırıcı hale geldikten sonra beklenen yaşam süresi** (gün). Etken olgunlaştıktan sonra vektörün kaç gün daha ısırabileceğini verir.
 
-Sayısal bir örnek, hangi çarpanın en duyarlı olduğunu gösterir. Bir insektisit, günlük hayatta kalmayı p = 0,9'dan p = 0,8'e indirsin ve etkenin ekstrinsik inkübasyonu n = 10 gün olsun. Diğer çarpanları sabit tutarsak:
+Örnek: bir insektisit günlük hayatta kalmayı p = 0,9'dan 0,8'e indirir ve n = 10 gün olursa vektörün inkübasyonu atlatma olasılığı (p<sup>n</sup>) 0,35'ten 0,11'e (yaklaşık 3 kat), bulaştırıcı olduktan sonraki ortalama ömür 9,5 günden 4,5 güne (yaklaşık 2 kat) düşer; ~~birleşik etki (vektör kapasitesi) yaklaşık 7 kat azalır~~. Aynı insektisit yoğunluğu yarıya indirseydi kapasite yalnızca yarıya inerdi; bu yüzden erişkin vektörü öldüren yöntemler (kalıcı duvar ilaçlaması, insektisitli cibinlik) en çok bulaş kıran yöntemlerdir (yaşam süresi formülde hem üstte hem altta yer alır, üstel etki eder).
+ Vektör kapasitesi, bir hastalığın bir bölgede sürüp sürmeyeceğini belirleyen temel üreme sayısıyla (R<sub>0</sub>, bir enfekte kişinin bütün hastalığı boyunca yol açtığı yeni olgu sayısı), diğer etkenler sabitken, doğru orantılıdır: R<sub>0</sub> 1'in üstündeyse hastalık yayılır, altındaysa kendiliğinden söner. Mücadelenin amacı kapasiteyi R<sub>0</sub> değerini 1'in altına itecek kadar düşürmektir.
 
-|= Günlük hayatta kalmanın %90'dan %80'e düşmesinin etkisi (n = 10 gün)
-|% 42 18 18 22
-| Büyüklük | p = 0,9 | p = 0,8 | Değişim
-| Vektörün 10 günlük inkübasyonu atlatma olasılığı (p<sup>n</sup>) | 0,35 | 0,11 | Yaklaşık 3 kat azalır
-| Bulaştırıcı olduktan sonra ortalama kalan ömür | 9,5 gün | 4,5 gün | Yaklaşık 2 kat azalır
-| Birleşik etki (vektör kapasitesi) | 1 | 0,14 | Yaklaşık 7 kat azalır
-
-Aynı insektisit vektör yoğunluğunu yarıya indirseydi kapasite yalnızca yarıya inerdi. Bu fark, bir hastalıkla mücadelede neden erişkin vektörü öldüren yöntemlerin (duvara kalıcı ilaçlama, insektisitli cibinlik) en çok bulaş kıran yöntemler olduğunu açıklar: yaşam süresi formülde hem üstte hem altta yer alır ve üstel biçimde etki eder. Vektör kapasitesi, bir hastalığın bir bölgede sürüp sürmeyeceğini belirleyen temel üreme sayısıyla (R<sub>0</sub>, bir enfekte kişinin bütün hastalığı boyunca yol açtığı yeni olgu sayısı), diğer etkenler sabitken, doğru orantılıdır: R<sub>0</sub> 1'in üstündeyse hastalık yayılır, altındaysa kendiliğinden söner. Mücadelenin amacı kapasiteyi R<sub>0</sub> değerini 1'in altına itecek kadar düşürmektir.
-
-**Sıcaklık neden her şeyi değiştirir?** Böcekler dış ısıya göre ısınan canlılardır; etkenin vektörün içindeki gelişimi de sıcaklığa bağlıdır. Sıtma paraziti dişi sivrisinekte ancak belli bir eşiğin üstünde olgunlaşır (sporogoni): *P. vivax* için yaklaşık 15 °C, *P. falciparum* için yaklaşık 18-20 °C altında bu gelişim tamamlanmaz. Eşiğin üstünde sıcaklık arttıkça n kısalır (*P. falciparum* için 25-27 °C'de yaklaşık 10-12 gün, 20 °C'de bunun iki katından uzun). n kısaldıkça p<sup>n</sup> hızla büyür; çünkü vektörün daha kısa bir süreyi sağ atlatması yeter. Aynı ısınma ayrıca yumurtanın larvaya, larvanın erişkine dönüşme hızını (yani m'yi) ve kan öğünleri arasındaki süreyi (yani a'yı) da etkiler. Etki doğrusal değildir: sıtma için bulaşın en yüksek olduğu sıcaklık yaklaşık 25 °C, dang, chikungunya ve Zika için yaklaşık 29 °C civarındadır; 34-35 °C'nin üstünde vektör ölümü artar ve bulaş yeniden düşer. İklim değişikliğinin sonucu bu yüzden "her yerde artış" değil, serin olduğu için bulaşın mümkün olmadığı yerlerde (yüksek rakım, yüksek enlem) bulaşın mümkün hale gelmesidir.
+**Sıcaklık neden her şeyi değiştirir?** Böcekler dış ısıya göre ısınır ve etkenin vektör içindeki gelişimi de sıcaklığa bağlıdır: sıtma paraziti dişi sivrisinekte ancak belli bir eşiğin üstünde olgunlaşır (sporogoni; *P. vivax* için yaklaşık 15 °C, *P. falciparum* için yaklaşık 18-20 °C altında tamamlanmaz). Eşiğin üstünde sıcaklık arttıkça n kısalır (*P. falciparum* için 25-27 °C'de yaklaşık 10-12 gün) ve p<sup>n</sup> hızla büyür; aynı ısınma m'yi (yumurta-larva-erişkin hızı) ve a'yı (kan öğünleri arası süre) de etkiler. Etki doğrusal değildir: bulaş sıtmada yaklaşık 25 °C'de, dang, chikungunya ve Zika'da yaklaşık 29 °C'de en yüksektir; 34-35 °C'nin üstünde vektör ölümü artar ve bulaş yeniden düşer. İklim değişikliğinin sonucu bu yüzden "her yerde artış" değil, serin olduğu için bulaşın mümkün olmadığı yerlerde (yüksek rakım ve enlem) bulaşın mümkün hale gelmesidir.
 
 ### Küresel yük
-Sunumdaki rakamlara göre vektörle bulaşan hastalıklar (VBH) ==dünyadaki bütün bulaşıcı hastalıkların yaklaşık %17'sini== oluşturur ve her yıl 700 binden fazla kişinin ölümüne yol açar. Dang tek başına yaklaşık 3,9 milyar kişiyi (129 ülke) risk altında bırakır; yılda yaklaşık 96 milyon belirtili olgu ve yaklaşık 10 bin ölüm bildirilir. Dünya Sağlık Örgütü'nün 2024 yılı için bildirdiği sıtma yükü yaklaşık 282 milyon olgu ve 610 bin ölümdür; ==sıtma ölümlerinin büyük kısmı Afrika'da beş yaş altı çocuklardadır==. Neden çocuklar? Sıtma bölgelerinde yetişkinler tekrarlayan enfeksiyonlarla kısmi bağışıklık kazanmıştır, beş yaş altı çocuk ise ilk enfeksiyonlarını geçirir (ayrıntı Bölüm 10). ==Chagas hastalığı, layşmanya ve şistozomiyaz da dünyada yüz milyonlarca kişiyi etkiler== (şistozomiyaz tek başına 200 milyonu aşkın kişide görülür; Chagas yaklaşık 6-7 milyon, layşmanyaz yaklaşık 12 milyon kişide). Son yılların dikkat çeken bir örneği ==Zika hastalığıdır==: 2015-16'da Brezilya'da büyük salgın yapmış, *Aedes* sivrisinekleriyle bulaşan, gebelikte bebeğe geçtiğinde mikrosefaliye yol açan bir virüstür (Bölüm 9).
+VBH ==dünyadaki bütün bulaşıcı hastalıkların yaklaşık %17'sini== oluşturur ve yılda 700 binden fazla ölüme yol açar. Dang yaklaşık 3,9 milyar kişiyi (129 ülke) risk altında bırakır (yılda yaklaşık 96 milyon belirtili olgu, 10 bin ölüm). WHO'ya göre 2024'te sıtma yaklaşık 282 milyon olgu ve 610 bin ölüm yaptı; ==sıtma ölümlerinin büyük kısmı Afrika'da beş yaş altı çocuklardadır== (yetişkinler tekrarlayan enfeksiyonlarla kısmi bağışıklık kazanmıştır, küçük çocuk ilk enfeksiyonlarını geçirir; Bölüm 10). ==Chagas hastalığı, layşmanya ve şistozomiyaz da dünyada yüz milyonlarca kişiyi etkiler== (şistozomiyaz 200 milyonu aşkın, Chagas 6-7 milyon, layşmanyaz yaklaşık 12 milyon kişide). ==Zika hastalığı== 2015-16'da Brezilya'da büyük salgın yapmış, *Aedes* ile bulaşan, gebelikte bebeğe geçince mikrosefaliye yol açan virüstür (Bölüm 9).
 
 ### Hastalıklar neden artıyor?
 Beklenti, modern tıp ve sağlık altyapısı geliştikçe bu yükün azalması yönündedir; oysa birçok VBH artmaktadır. Sunum nedenleri sayar ve hepsinin ortak noktası, yukarıdaki çarpanlardan en az birini yukarı çekmeleridir:
-- ==**Küresel ısınma ve iklim değişikliği.**== Yukarıda gördüğümüz gibi sıcaklık hem vektörün yaşayabileceği alanı (yüksek enlem ve rakım) hem üreme hızını hem de n'yi değiştirir. Yağış rejimi de iki yönlü etkilidir: sel sonrası birikinti larva yuvası olur, kuraklıkta insanlar su depolar ve depolama kapları *Aedes* için üreme yeri olur.
-- **Azalan kaynaklar.** Su, sağlık bütçesi ve barınma yetersizliği vektörle teması artırır: su kıtlığı evde su depolamaya, bütçe kısıtı vektör kontrol programlarının ve sürveyansın kesintiye uğramasına, yetersiz konut ise telsiz ve cibinliksiz barınma demektir.
-- ==**Ağaçların yok edilmesi (ormansızlaşma).**== Orman açıldığında yabani hayvan habitatı bozulur; rezervuar hayvanlar ve vektörler insan yerleşimine yaklaşır, orman kenarında insan-vektör-rezervuar teması sıklaşır. Ayrıca vektör türlerinin bileşimi değişir: orman gölgesini seven türler azalır, güneşli açık su birikintilerini seven türler öne geçer (örneğin Amazon'da *Anopheles darlingi*).
+- ==**Küresel ısınma ve iklim değişikliği.**== Yukarıda gördüğümüz gibi sıcaklık hem vektörün yaşayabileceği alanı (yüksek enlem ve rakım) hem üreme hızını hem de n'yi değiştirir.
+- **Azalan kaynaklar.** Su, sağlık bütçesi ve barınma yetersizliği vektörle teması artırır (evde su depolama, kesintiye uğrayan vektör kontrol programları ve sürveyans, cibinliksiz barınma).
+- ==**Ağaçların yok edilmesi (ormansızlaşma).**== Orman açıldığında yabani hayvan habitatı bozulur; rezervuar hayvanlar ve vektörler insan yerleşimine yaklaşır, orman kenarında insan-vektör-rezervuar teması sıklaşır.
 - ==**Sağlıksız ve plansız kentleşme.**== Durgun su birikintileri (açık su kapları, atık lastikler), yetersiz atık ve kanalizasyon yönetimi ve kalabalık yaşam, vektöre tam da ihtiyaç duyduğu üreme alanını ve bol konağı birlikte sunar. *Aedes aegypti* bu yüzden bir "kent sivrisineği"dir: evin içindeki kaplarda ürer, insan kanıyla beslenir.
 - ==**İlaçlara ve insektisitlere karşı direnç.**== İki ayrı direnç vardır. Etken ilaca direnç kazanırsa (klorokine dirençli *P. falciparum* gibi) tedavi başarısız olur ve hasta kaynak olarak kalır. Vektör insektisite direnç kazanırsa p yükselir ve m düşmez; vektör kontrolü başarısız olur. İkisi de zinciri açık tutar (insektisit direnci 4.3'te ayrıntılıdır).
-- ==**Patojenlerin genetik değişimleri.**== Etken mutasyonla bulaşma yeteneğini ya da virülansını artırabilir. Klasik örnek chikungunya virüsünde tek bir amino asit değişikliğidir (E1-A226V): virüs bu değişiklikle *Aedes albopictus* içinde çok daha iyi çoğalır; böylece daha önce yalnız *Ae. aegypti*'nin bulunduğu bölgelerin dışına, *Ae. albopictus*'un yaşadığı serin yerlere taşınabilir (Hint Okyanusu 2005-06 ve İtalya 2007 salgınları).
+- ==**Patojenlerin genetik değişimleri.**== Etken mutasyonla bulaşma yeteneğini ya da virülansını artırabilir. Klasik örnek chikungunya virüsünde tek bir amino asit değişikliğidir (E1-A226V): virüs bu değişiklikle *Aedes albopictus* içinde çok daha iyi çoğalır; böylece daha önce yalnız *Ae. aegypti*'nin bulunduğu bölgelerin dışına, *Ae. albopictus*'un yaşadığı serin yerlere taşınabilir.
 - ==**Kontrolsüz insan ve hayvan hareketleri, uluslararası seyahat ve ticaret, düzensiz göç.**== Etken, bir bölgeden diğerine "importe" (dışarıdan gelen) olgularla taşınır. Göçmen ve mülteci kitleleri hem kalabalık ve korunaksız koşullara girer hem de yeni bölgelere etken getirir. Vektörün kendisi de taşınır: *Ae. albopictus* yumurtaları kullanılmış lastik sevkiyatlarıyla dünyaya yayılmıştır.
 
-Bu nedenlerin hangi çarpanı büyüttüğünü yan yana görmek, hepsinin aynı denklemin parçaları olduğunu gösterir:
-
-|= Artış nedenleri ve vektör kapasitesinin çarpanları
-|% 28 72
-| Neden | Hangi halkayı güçlendirir
-| Isınma | n kısalır (p<sup>n</sup> artar), üreme hızlanır (m), öğün aralığı kısalır (a), vektörün alanı genişler
-| Kentleşme | Üreme yeri ve konak yoğunluğu artar (m, a); duyarlı kişi teması artar
-| Ormansızlaşma | İnsan ile vektör ve rezervuar arasındaki temas sıklaşır; vektör türleri değişir
-| İnsektisit direnci | Vektör ölmez (p yüksek kalır), vektör sayısı düşmez (m)
-| İlaç direnci | Hasta tedavi olmaz, vektöre etken vermeyi sürdürür (kaynak sürer)
-| Patojen genetiği | Etken yeni vektöre uyum sağlar ya da daha bulaştırıcı olur
-| Seyahat, ticaret, göç | Etken ve duyarlı kişi yeni bölgelerde karşılaşır
-
-Sunum, hangi insan etkinliğinin hangi hastalıkları öne çıkardığını üç büyük arazi kullanımıyla somutlaştırır. Tablo ezberlenecek bir liste değil, "insan araziye nasıl dokunursa hangi vektör kazanır" mantığının örnekleridir: şehirleşme durgun su ve kalabalık yaratır (sivrisinek kazanır), ormanın açılması insanı daha önce girmediği orman kenarı vektörleriyle karşılaştırır, sulama ve hayvancılık yeni üreme suları ve konak hayvanlar sağlar.
+Sunum hangi insan etkinliğinin hangi hastalıkları öne çıkardığını üç arazi kullanımıyla gösterir (şehirleşme durgun su ve kalabalık yaratır; ormanın açılması insanı orman kenarı vektörleriyle karşılaştırır; sulama ve hayvancılık yeni üreme suları ve konak hayvanlar sağlar):
 
 |= Arazi kullanımı ve öne çıkan vektörle bulaşan hastalıklar (sunumdan)
 |% 26 74
@@ -128,12 +102,12 @@ Sunum, hangi insan etkinliğinin hangi hastalıkları öne çıkardığını ü�
 | Ormansızlaştırma | Loa loa (loaiazis), onkoserkiyaz, St. Louis ensefaliti, Batı Nil ateşi, Kyasanur orman hastalığı, La Crosse ensefaliti, Lyme hastalığı
 | Ziraat (sulama, hayvancılık) | Sıtma, Japon ensefaliti, Oropouche ateşi, Doğu/Batı/Venezuela at ensefalitleri
 
-Bu nedenler listesine sıklıkla artışa **katkıda bulunmayan** bir ifade karıştırılır: ==**orman alanlarının *artması***==. Mekanizmaya bakınca neden katkıda bulunmadığı görülür: VBH artışına yol açan şey ormansızlaşmadır, yani ormanın *azalması*. Ağaçlar yok edilince yabani hayvanların yaşam alanı bozulur, insan ile vektör ve rezervuar daha sık karşılaşır ve ekolojik denge bazı vektörlerin lehine bozulur. Orman alanlarının *artması* bu zincirin tersini yapar: habitatı onarır ve temasları azaltır. Bu yüzden artışa katkıda bulunmayan ifade ==orman alanlarının artışıdır==; ilaç direnci, sağlıksız kentleşme, küresel ısınma ve patojen genetiğindeki değişim ise gerçek nedenlerdir. (2022-23 S18 kaydında bu seçenek baskı hatasıyla "sulak alanların artışı" diye basılmıştır; öteki yılların kayıtlarında "orman alanlarının artışı" yazar ve kastedilen de budur, bkz. Notlar.)
+VBH artışına katkıda bulunmayan ifade ==**orman alanlarının *artması***==dır: artışa yol açan şey ormansızlaşmadır (orman *azalınca* insan ile vektör ve rezervuar daha sık karşılaşır, denge bazı vektörler lehine bozulur); orman alanlarının artması habitatı onarır ve teması azaltır. İlaç direnci, sağlıksız kentleşme, küresel ısınma ve patojen genetiğindeki değişim ise gerçek nedenlerdir. (2022-23 S18 kaydında bu seçenek baskı hatasıyla "sulak alanların artışı" diye basılmıştır, bkz. Notlar.)
 
-@DIKKAT Tularemi nerede riskli? | Tularemi (*Francisella tularensis*) VBH sorularında çeldirici olarak geçer. Tularemi ==**Kuzey Yarımküre'nin ılıman kuşağının**== hastalığıdır: Kuzey Amerika, Avrupa ve ==Türkiye dahil==. Kemiriciler ve tavşanlar rezervuar, kene ve sinekler vektördür; bu canlılar ılıman kuşakta yoğundur. ==Afrika ve Güneydoğu Asya tularemi için riskli bölgeler **değildir**== (tropik kuşaktır, tularemi coğrafyası değildir). "Tularemi riski Afrika ve Güneydoğu Asya'dadır" ifadesi bu yüzden yanlıştır. Hastalığın tamamı Bölüm 7.5'tedir.
+@DIKKAT Tularemi nerede riskli? | Tularemi (*Francisella tularensis*) VBH sorularında çeldiricidir: ==**Kuzey Yarımküre'nin ılıman kuşağının**== hastalığıdır (Kuzey Amerika, Avrupa, ==Türkiye dahil==); rezervuar kemirici ve tavşan, vektör kene ve sineklerdir. ==Afrika ve Güneydoğu Asya tularemi için riskli bölgeler **değildir**==. Hastalığın tamamı 7.5'tedir.
 
 ## 4.3 Vektörle mücadele: ne yapılır, ne yapılmaz?
-Vektörle mücadelenin mantığı 4.2'deki denklemden çıkar: kapasiteyi oluşturan çarpanlardan birini ya da birkaçını aşağı çekmek. Yöntemler, zincirin hangi halkasını kestiklerine göre gruplanır; hiçbiri tek başına yeterli değildir, bu yüzden mücadele **çok yönlü ama hedeflidir**: vektörü birkaç koldan baskılarız, ekosistemi topyekûn yıkmayız.
+Mücadelenin mantığı 4.2'deki denklemden çıkar: kapasiteyi oluşturan çarpanlardan birini ya da birkaçını aşağı çekmek. Hiçbir yöntem tek başına yeterli değildir; mücadele **çok yönlü ama hedeflidir** (vektörü birkaç koldan baskılarız, ekosistemi topyekûn yıkmayız). Yöntemler zincirin hangi halkasını kestiklerine göre gruplanır:
 
 |= Mücadele yöntemleri ve zincirde kestikleri halka
 |% 16 22 34 28
@@ -148,21 +122,21 @@ Vektörle mücadelenin mantığı 4.2'deki denklemden çıkar: kapasiteyi oluşt
 ### Fiziksel engel ve kaynak azaltma
 **Fiziksel engel** insanla vektör arasına bir bariyer koyar: pencerelere tel, yatağın üstüne cibinlik, uzun kollu giysi. Zincirin "insanı ısırma" halkasını keser ve çevreye zarar vermez.
 
-**Kaynak azaltma**, vektörün ürediği küçük ve kontrol edilebilir su noktalarını ortadan kaldırmaktır; bütün sulak alanları topyekûn kurutmakla karıştırılmamalıdır (aşağıya bakın). *Aedes aegypti* bir kap üreticisidir: atık lastik, saksı altlığı, kova, açık su deposu, tıkalı oluk gibi küçük yapay birikintilerde ürer. Yumurtadan erişkine dönüşüm sıcak ortamda 7-10 gün sürer (yumurta, dört larva evresi, pupa). Bu yüzden kapları haftada bir boşaltıp fırçayla ovmak, bir sonraki nesli erişkin olmadan keser. "Ovmak" şarttır, çünkü *Aedes* yumurtaları kabın yan duvarına yapışır ve kuruluğa aylarca dayanır; sadece su boşaltmak yumurtayı yok etmez.
+**Kaynak azaltma**, vektörün ürediği küçük ve kontrol edilebilir su noktalarını ortadan kaldırmaktır (bütün sulak alanları kurutmakla karıştırılmaz; aşağıya bakın). *Aedes aegypti* kap üreticisidir: atık lastik, saksı altlığı, kova, açık su deposu, tıkalı oluk gibi küçük yapay birikintilerde ürer; yumurtadan erişkine dönüşüm sıcakta 7-10 gün sürdüğü için ~~kapları haftada bir boşaltıp fırçayla ovmak~~ bir sonraki nesli erişkin olmadan keser. "Ovmak" şarttır, çünkü yumurtalar kabın yan duvarına yapışır ve kuruluğa aylarca dayanır.
 
 ### Biyolojik mücadele
 Hepsinin ortak ilkesi, üreme suyundaki larvayı ya da erişkinin üremesini doğal bir düşmanla ya da hastalıkla baskılamaktır.
-- **Larva yiyen balıklar.** Sorularda örnek olarak "sulak ortama Japon balığı bırakılması" geçer; dünyada en çok kullanılan tür *Gambusia affinis*'tir ("sivrisinek balığı"). Balık larvayı yer, yani m'yi düşürür. Sınırı, yerli olmayan bir balık türünün su ekosistemine istilacı olarak yerleşebilmesidir; bu yüzden hedefli ve değerlendirilerek kullanılır.
-- **Mikrobiyal ajanlar.** *Nosema algerae* sivrisinek larvasını ve erişkini enfekte eden bir mikrosporidyumdur (hayatta kalmayı ve doğurganlığı düşürür), *Lagenidium giganteum* larva kütikülünü delip içine yerleşen bir su mantarıdır (oomiset). *Bacillus thuringiensis israelensis* (*Bti*) ise bir bakteridir: larvanın yuttuğu kristal protein toksinleri, larva bağırsağının alkali ortamında çözünüp proteazlarla etkinleşir, bağırsak epitelindeki reseptörlere bağlanıp hücrelerde delikler açar ve larva saatler içinde ölür. Omurgalıların asidik mide ortamında ve çoğu başka böceğin bağırsağında bu etkinleşme ve reseptör bağlanması gerçekleşmediği için zarar görmezler. Kristaller suda çabuk çöküp bozunduğundan etkisi kısa sürer ve yalnızca yüzeyden süzerek beslenen larvalarda işe yarar.
-- **Wolbachia.** Böceklerde doğal olarak bulunan, anneden yavruya geçen hücre içi bir bakteridir. *Aedes aegypti*'ye yerleştirilen *Wolbachia* iki ayrı etki yapar. Birincisi virüs engellemesidir: bakteri, dang, Zika ve chikungunya virüslerinin sivrisinek içinde çoğalmasını azaltır, bu yüzden sivrisinek virüsü bulaştıramaz. İkincisi sitoplazmik uyumsuzluktur: *Wolbachia* taşıyan erkek, taşımayan dişiyle çiftleşirse yumurtalar gelişemez. Bu özellik iki biçimde kullanılır: yalnız erkek salınarak yabani dişilerin yumurtaları boşa gider (popülasyon baskılanır) ya da hem erkek hem dişi salınarak enfekte dişiler üreme üstünlüğü kazanır ve bakteri popülasyonda yayılır (popülasyon dönüşür). Endonezya Yogyakarta'da yapılan randomize çalışmada bu yöntem belirtili dang olgularını yaklaşık %77 azaltmıştır.
-- **Mantarlar.** *Metarhizium* ve *Beauveria* sporları cibinlik ya da duvar yüzeyine uygulanır; sivrisinek değdiğinde enfekte olur ve günler içinde ölür. Geç etkili olması bir kusur değil avantajdır: sıtmada parazitin sivrisinekte olgunlaşması yaklaşık 10-12 gün sürdüğü için, geç ölen vektör bulaşmaya fırsat bulamadan elenir ve insektisit dirençli türlerde de çalışır.
+- **Larva yiyen balıklar.** Sorularda "sulak ortama Japon balığı bırakılması" geçer; dünyada en çok kullanılan tür *Gambusia affinis*'tir. Sınırı, yerli olmayan balığın ekosisteme istilacı olarak yerleşebilmesidir.
+- **Mikrobiyal ajanlar.** *Nosema algerae* sivrisinek larvasını ve erişkini enfekte eden mikrosporidyumdur (hayatta kalmayı ve doğurganlığı düşürür); *Lagenidium giganteum* larva kütikülünü delen bir su mantarıdır (oomiset). *Bacillus thuringiensis israelensis* (*Bti*) bakterisinin kristal protein toksinleri, larva bağırsağının alkali ortamında çözünüp etkinleşir ve bağırsak epitelinde delikler açarak larvayı saatler içinde öldürür; omurgalıların asidik midesinde bu etkinleşme olmadığı için zarar görmezler. Etkisi kısadır (kristaller çöker) ve yalnızca yüzeyden süzerek beslenen larvalarda işe yarar.
+- **Wolbachia.** Böceklerde doğal bulunan, anneden yavruya geçen hücre içi bakteridir. *Aedes aegypti*'ye yerleştirildiğinde iki etki yapar: virüs engellemesi (dang, Zika ve chikungunya virüsünün sivrisinekte çoğalmasını azaltır) ve sitoplazmik uyumsuzluk (*Wolbachia*'lı erkek, taşımayan dişiyle çiftleşirse yumurtalar gelişemez). Yalnız erkek salınırsa popülasyon baskılanır; erkek ve dişi salınırsa enfekte dişiler üreme üstünlüğü kazanıp bakteriyi popülasyonda yayar. Yogyakarta'daki randomize çalışmada belirtili dang olguları yaklaşık %77 azalmıştır.
+- **Mantarlar.** *Metarhizium* ve *Beauveria* sporları cibinlik ya da duvara uygulanır; değen sivrisinek günler içinde ölür. Geç etkili olması avantajdır: sıtma paraziti sivrisinekte yaklaşık 10-12 günde olgunlaştığı için geç ölen vektör bulaştırmaya fırsat bulamadan elenir; insektisit dirençli türlerde de çalışır.
 
 ### Genetik kontrol
-Hedef erişkini öldürmek değil, bir sonraki nesli engellemektir. **Kısır erkek tekniği** (sterile insect technique) ışınlama ile kısırlaştırılmış erkeklerin çok sayıda salınmasıdır; *Anopheles* ve *Aedes* dişileri genellikle tek kez çiftleştiği için kısır bir erkekle çiftleşen dişi bir daha yavru bırakamaz. Yöntem ilk kez hayvanlarda zorunlu miyaz yapan *Cochliomyia hominivorax* sineğine karşı geliştirilmiş ve bu sineği Kuzey ve Orta Amerika'nın büyük bölümünden silmiştir (Bölüm 5.6). **Gene drive** ise CRISPR gibi araçlarla bir geni kalıtımda %50'nin çok üstünde aktarılacak biçimde kodlamaktır: gen, yavruların neredeyse tamamında bulunur ve popülasyonda hızla yayılır. Örneğin dişi doğurganlığını bozan bir gen taşıyan *Anopheles* soyları laboratuvarda bir kafes popülasyonu çökertmiştir; yöntem henüz doğaya salınım aşamasında değildir ve ekolojik güvenliği tartışılmaktadır.
+Hedef erişkini öldürmek değil, sonraki nesli engellemektir. **Kısır erkek tekniği**, ışınlanarak kısırlaştırılmış erkeklerin çok sayıda salınmasıdır; dişi genellikle tek kez çiftleştiği için kısır erkekle çiftleşen dişi yavru bırakamaz (yöntem zorunlu miyaz yapan *Cochliomyia hominivorax*'a karşı geliştirildi ve onu Kuzey-Orta Amerika'nın büyük bölümünden sildi; 5.6). **Gene drive**, CRISPR gibi araçlarla bir geni kalıtımda %50'nin çok üstünde aktarmaktır; gen popülasyonda hızla yayılır (dişi doğurganlığını bozan gen taşıyan *Anopheles* soyları laboratuvarda kafes popülasyonunu çökertmiştir; doğaya salınmamıştır, güvenliği tartışılmaktadır).
 
 ### Kimyasal mücadele
 İnsektisit uygulaması, zincirin en hızlı etki eden ama direnç ve çevre sorunu en çok yaratan halkasıdır. Sahada dört yoldan kullanılır:
-- **Uzun etkili insektisitli cibinlik** (ITN/LLIN): yatağın üstüne asılan, piretroidle emdirilmiş ağ. Hem fiziksel engel olur hem de ağa konan sivrisineği öldürür; sıtma bölgelerinde çocuk ölümlerini yaklaşık beşte bir oranında azaltır (sunumdaki rakam %20'dir). Bu yöntem *Anopheles*'e karşı çok etkilidir, çünkü sıtma sivrisineği geceleri ısırır ve ısırdığı kişi uyurken yatağın içindedir.
+- **Uzun etkili insektisitli cibinlik** (ITN/LLIN): piretroidle emdirilmiş ağ; hem fiziksel engeldir hem de konan sivrisineği öldürür; sıtma bölgelerinde çocuk ölümlerini yaklaşık beşte bir (sunumda %20) azaltır. *Anopheles* geceleri ısırdığı ve kişi uyurken yatakta olduğu için çok etkilidir.
 - **İç ortam kalıcı ilaçlaması** (IRS): duvar ve tavana püskürtülen uzun etkili insektisit (etki süresi 3-6 ay). Kan emdikten sonra dinlenmek için duvara konan (endofil) sivrisinek ilaçlı yüzeye temas edip ölür; yani sıtma sivrisineğinin kendi davranışı onu tuzağa düşürür.
 - **Larva kontrolü:** üreme suyuna larvasit uygulaması. Temefos (organofosfat), DSÖ'nün içme suyunda kullanımını onayladığı bir larvasittir; piriproksifen ve metopren juvenil hormonu taklit ederek pupanın erişkine dönüşmesini engeller (büyüme düzenleyici); *Bti* yukarıda anlatıldı.
 - **Aerosol (ULV) ilaçlama:** salgın sırasında erişkin *Aedes*'i hızla düşürmek için havaya püskürtülen ince damlacıklardır; etkisi birkaç saatte kaybolur ve tek başına yeterli değildir.
@@ -182,15 +156,15 @@ Hangi yöntemin işe yaradığı vektörün davranışına bağlıdır; bu bağ�
 Cibinliğin neden *Aedes* için "yetersiz" olduğu bu tablodan okunur: dang sivrisineği gündüz ısırdığı için insan o saatlerde yatakta değildir.
 
 ### İnsektisit sınıfları ve etki mekanizmaları
-Bir vektörün insektisite nasıl öldüğünü bilmek, direncin neden geliştiğini ve çapraz direncin neden olduğunu da açıklar. Çoğu insektisit böceğin sinir sistemini hedefler:
+Çoğu insektisit böceğin sinir sistemini hedefler; hedefi bilmek direncin ve çapraz direncin nedenini açıklar:
 
 |= Başlıca insektisit sınıfları
 |% 17 24 37 22
 | Sınıf | Örnek | Etki mekanizması | Not
-| Organoklorlar | DDT | Sinir hücresinin voltaj kapılı sodyum kanalının kapanmasını geciktirir; sinir tekrarlayan ateşlenir, böcek felç olur. (Siklodienler olan dieldrin GABA reseptörlü klor kanalını bloke eder.) | Kalıcı, yağda çözünür, besin zincirinde birikir
+| Organoklorlar | DDT | ~~Sinir hücresinin voltaj kapılı sodyum kanalının kapanmasını geciktirir~~; sinir tekrarlayan ateşlenir, böcek felç olur. (Siklodienler olan dieldrin GABA reseptörlü klor kanalını bloke eder.) | Kalıcı, yağda çözünür, besin zincirinde birikir
 | Organofosfatlar | Malatiyon, temefos, pirimifos-metil | Asetilkolinesterazı (AChE) fosforilleyerek geri dönüşsüz inhibe eder; asetilkolin sinapsta birikir, sürekli uyarı ve felç | Larvasit (temefos) ve erişkine karşı kullanılır
 | Karbamatlar | Propoksur, bendiyokarb | AChE'yi geri dönüşümlü karbamilleyerek inhibe eder | İç ortam ilaçlamasında
-| Piretroidler | Permetrin, deltametrin, alfa-sipermetrin | Sodyum kanalını açık tutar; "yere düşürme" (knockdown) ve ölüm | Cibinlik ve giysi emdirmede kullanılan ana sınıf; memelilerde düşük toksisite
+| Piretroidler | Permetrin, deltametrin, alfa-sipermetrin | ~~Sodyum kanalını açık tutar~~; "yere düşürme" (knockdown) ve ölüm | Cibinlik ve giysi emdirmede kullanılan ana sınıf; memelilerde düşük toksisite
 | Böcek büyüme düzenleyiciler | Piriproksifen, metopren (juvenil hormon taklidi); diflubenzuron (kitin sentez inhibitörü) | Gelişim ve kabuk değiştirmeyi bozar, erişkin çıkmaz | Yalnız larva ve pupaya etkili
 | Yeni sınıflar | Kloroperfenapir (pirol); klotianidin (neonikotinoid) | Kloroperfenapir mitokondride oksidatif fosforilasyonu ayırır; klotianidin nikotinik asetilkolin reseptörünü sürekli uyarır | Piretroid dirençli vektörlere karşı yeni cibinlik ve ilaçlamalarda
 | Biyolojik larvasit | *Bti* | Kristal toksin larva bağırsağında delik açar | Larva yutmak zorundadır
@@ -206,34 +180,27 @@ Vektör popülasyonunda bir insektisitten sağ kalan az sayıda birey vardır; i
 
 **PBO** (piperonil bütoksit) bir sinerjisttir: P450 enzimlerini inhibe eder, böylece metabolik direnci olan sivrisineklerde piretroidin etkisini geri kazandırır; PBO'lu cibinlikler bu bölgelerde yalnız piretroidli cibinlikten üstündür. Direnci geciktirmek için ilaç sınıfları değiştirilir (rotasyon), aynı anda birkaç sınıf kullanılır ve yöntemler birbirine eklenir.
 
-@BIL DDT: hem kurtarıcı hem çevre sorunu | DDT, İkinci Dünya Savaşı'ndan itibaren bit ve sivrisinekle mücadelede devrim yaptı: 1943'te Napoli'de bit ilaçlamasıyla tifüs salgını durduruldu, 1950'ler-60'larda duvara bir kez ilaçlanarak (etkisi aylarca sürdüğü için) bütün dünyada sıtma eradikasyon programlarının temelini oluşturdu, Avrupa'dan sıtmayı sildi. Aynı özellik sorun da yarattı: DDT yağda çözünen, doğada yıllarca bozunmayan bir maddedir, besin zincirinde birikir; yırtıcı kuşlarda görülen üreme başarısızlığı ve ölümler 1962'de Rachel Carson'un *Sessiz Bahar* kitabıyla kamuoyuna taşındı, sonraki çalışmalar yumurta kabuğu incelmesini gösterdi. Tarımdaki yaygın kullanımı, vektörlerde direnç seçti. Bugün Stockholm Sözleşmesi DDT kullanımını sınırlar, ancak ==sıtma vektörüne karşı iç ortam ilaçlaması için istisna tanır==; DSÖ de bu kullanımı uygun bölgelerde destekler.
+@BIL DDT: hem kurtarıcı hem çevre sorunu | DDT bit ve sivrisinekle mücadelede devrim yaptı (1943'te Napoli'de tifüs salgınını durdurdu; 1950-60'larda duvara bir kez ilaçlanarak sıtma eradikasyon programlarının temeli oldu ve Avrupa'dan sıtmayı sildi). Ama yağda çözünür, yıllarca bozunmaz ve besin zincirinde birikir (Rachel Carson, *Sessiz Bahar*, 1962); tarımdaki yaygın kullanımı vektörde direnç seçti. Stockholm Sözleşmesi kullanımını sınırlar, ancak ==sıtma vektörüne karşı iç ortam ilaçlaması için istisna tanır== (DSÖ uygun bölgelerde destekler).
 
 ### Repellentler, kişisel korunma ve entegre yönetim
-**Repellentler** vektörü öldürmez, sivrisinek ve kenenin koku algılayıcılarını (ter, CO<sub>2</sub> ve cilt kokusunu ayırt eden alıcılar) bozarak insana yönelmesini ya da konmasını engeller. En iyi kanıtlananlar DEET (yetişkinde %20-50; iki aylıktan itibaren kullanılabilir), pikaridin (ikaridin), IR3535 ve limon okaliptus yağının etkin maddesi PMD'dir (üç yaşından küçüklerde kullanılmaz). Etki süresi birkaç saattir; ter ve suyla azalır, yenilenmesi gerekir. **Permetrin** cilde değil, giysiye emdirilir: giysi sivrisinek ve keneyi hem uzaklaştırır hem öldürür (cilde sürülmez).
+**Repellentler** vektörü öldürmez, koku algılayıcılarını bozarak insana yönelmesini ya da konmasını engeller. En iyi kanıtlananlar DEET (yetişkinde %20-50; iki aylıktan itibaren), pikaridin, IR3535 ve PMD'dir (limon okaliptus yağının etkin maddesi; üç yaşından küçüklerde kullanılmaz); etkisi birkaç saattir, ter ve suyla azalır. **Permetrin** cilde değil, giysiye emdirilir: giysi sivrisinek ve keneyi hem uzaklaştırır hem öldürür.
 
-**Entegre vektör yönetimi** (IVM), DSÖ'nün vektörle mücadeleyi tek bir yönteme dayandırmak yerine yerel vektör biyolojisine ve hastalık epidemiyolojisine göre birkaç yöntemin akılcı biçimde birleştirilmesi stratejisidir. Beş temel unsuru vardır: savunuculuk, toplumsal katılım ve mevzuat; sağlık sektörü içinde ve diğer sektörlerle (tarım, çevre, su) işbirliği; hastalık kontrolüne bütüncül yaklaşım; kanıta dayalı karar verme; kapasite geliştirme.
+**Entegre vektör yönetimi** (IVM), DSÖ'nün tek yönteme dayanmak yerine yerel vektör biyolojisi ve hastalık epidemiyolojisine göre birkaç yöntemi akılcı biçimde birleştirme stratejisidir (savunuculuk, toplumsal katılım ve mevzuat; sektörler arası işbirliği; bütüncül yaklaşım; kanıta dayalı karar; kapasite geliştirme).
 
-**Kemoprofilaksi** bir vektör yöntemi değil, konağı koruma yöntemidir ve listede bulunması bu yüzden kafa karıştırır. Vektörün sayısını ya da ısırmasını değiştirmez; riskli bölgeye giden kişi ilaç alır, vektör ısırsa bile etken kanda ya da karaciğerde ilaçla karşılaşır ve hastalık yapamaz. Örnek, sıtma riskli bölgeye seyahatte klorokindir (klorokine duyarlı bölgede; diğer bölgelerde atovakon-proguanil, doksisiklin ya da meflokin; Bölüm 10.9).
+**Kemoprofilaksi** vektör yöntemi değil, konağı koruma yöntemidir: vektörün sayısını ya da ısırmasını değiştirmez; riskli bölgeye giden kişi ilaç alır, vektör ısırsa bile etken ilaçla karşılaşır ve hastalık yapamaz (klorokine duyarlı bölgede klorokin; diğerlerinde atovakon-proguanil, doksisiklin ya da meflokin; 10.9).
 
 ### Yapılmaması gerekenler
-Vektörle mücadelede yapılmaması gereken şey ==**tüm sulak alanların kurutulmasıdır**==. İlk bakışta "su yoksa sivrisinek de yoktur" sezgisi doğruymuş gibi gelir. Fark, "hedefli" ile "topyekûn" arasındadır. Vektörün ürediği küçük, durgun, kontrol edilebilir su noktalarını kaldırmak meşru ve etkili bir yöntemdir (kaynak azaltma). Ama **bütün** sulak alanları kurutmak başka bir şeydir: sulak alanlar balık, kuş, su döngüsü ve tarımı taşıyan koca bir ekosistemdir; hepsini kurutmak ekolojik olarak yıkıcıdır, pratikte uygulanamaz ve vektörün doğal düşmanlarını (larva yiyen balıklar, böcekçil kuşlar) da yok eder. Buna karşılık şunlar uygun yöntemlerdir: ==pencerelere tel ya da cibinlik (fiziksel engel), sulak ortama larva yiyen balık bırakmak (biyolojik), insektisitle mücadele (kimyasal) ve riskli bölgeye seyahatte klorokin gibi kemoprofilaksi==. (2019-20 S16 kaydında soru kökü baskıda "yapılmalıdır" diye basılmıştır; anahtar yine tüm sulak alanların kurutulmasını işaretlemiştir, yani soru "yapılmamalıdır" anlamında okunmalıdır, bkz. Notlar.)
+Vektörle mücadelede yapılmaması gereken şey ==**tüm sulak alanların kurutulmasıdır**==. Fark "hedefli" ile "topyekûn" arasındadır: vektörün ürediği küçük, durgun, kontrol edilebilir su noktalarını kaldırmak meşrudur (kaynak azaltma); ama bütün sulak alanlar balık, kuş, su döngüsü ve tarımı taşıyan ekosistemlerdir, hepsini kurutmak ekolojik olarak yıkıcı ve uygulanamazdır, vektörün doğal düşmanlarını da yok eder. Uygun yöntemler: ==pencerelere tel ya da cibinlik (fiziksel engel), sulak ortama larva yiyen balık bırakmak (biyolojik), insektisitle mücadele (kimyasal) ve riskli bölgeye seyahatte klorokin gibi kemoprofilaksi==. (2019-20 S16 kaydında soru kökü baskıda "yapılmalıdır" diye basılmıştır; anahtar yine tüm sulak alanların kurutulmasını işaretlemiştir, bkz. Notlar.)
 
-Bunun yanı sıra şunlar da yanlış uygulamalardır: tek yönteme dayanıp başka halkaları açık bırakmak (yalnız ilaçlamak direnç seçer), tarımda ve evde gelişigüzel insektisit kullanmak (direnç seçer, doğal düşmanları öldürür) ve yerli olmayan bir balık ya da organizmayı değerlendirmeden bırakmak (ekosisteme zarar verir).
-
-@MIT
-Su yoksa sivrisinek de yoktur; bütün sulak alanları kurutmak en kesin çözümdür. | Hedef, vektörün ürediği küçük ve kontrol edilebilir su noktalarıdır (kaynak azaltma). Bütün sulak alanları kurutmak ekosistemi yıkar, larva yiyen doğal düşmanları da yok eder ve uygulanamaz.
-Yatak cibinliği her sivrisinek hastalığında aynı işe yarar. | Cibinlik geceleri ısıran ve gece insanın yanında dinlenen *Anopheles*'e karşı çok etkilidir. Gündüz ısıran *Aedes*'e (dang, Zika, chikungunya) karşı sınırlıdır; orada kaynak azaltma ve repellent öne çıkar.
-Kemoprofilaksi de bir vektör mücadelesi yöntemidir. | Kemoprofilaksi vektörü değil kişiyi korur: vektör ısırsa da etken hastalık yapamaz, vektör sayısı değişmez.
-DDT yasaktır, hiç kullanılmaz. | Stockholm Sözleşmesi tarımsal ve yaygın kullanımı kısıtlar ama sıtma vektörüne karşı iç ortam kalıcı ilaçlaması için istisna tanır.
-@/MIT
+Ayrıca yanlıştır: tek yönteme dayanmak (yalnız ilaçlamak direnç seçer), gelişigüzel insektisit kullanmak (direnç seçer, doğal düşmanları öldürür) ve yerli olmayan bir balığı değerlendirmeden bırakmak.
 
 ## 4.4 Zoonozlar: hayvandan insana geçen hastalıklar ve kontrolü
-**Zoonoz**, sunumun tanımıyla ==doğal olarak omurgalı hayvanlardan insanlara (ve insanlardan hayvanlara) geçen enfeksiyondur==. "Doğal olarak" sözü, laboratuvar kazasını ya da kasıtlı bulaşı değil, etkenin doğal döngüsündeki geçişi kapsar. Bilinen insan patojenlerinin yaklaşık %60'ı, yeni ortaya çıkan insan hastalıklarının ise yaklaşık %75'i hayvan kökenlidir (kuduz, bruselloz, Ebola, kuş gribi, SARS-CoV-2). Bunun nedeni, hayvanla ne kadar çok ve yakın temas edersek (evcilleştirme, yoğun hayvancılık, yaban hayatı ticareti, ormanın açılması) etkenin tür engelini aşma fırsatının o kadar artmasıdır; insan genellikle etkenin doğal döngüsünün dışında, rastlantısal bir konak olarak enfekte olur ve çoğu zoonozda hastalığı bir başkasına geçirmez ("çıkmaz sokak").
+**Zoonoz**, sunumun tanımıyla ==doğal olarak omurgalı hayvanlardan insanlara (ve insanlardan hayvanlara) geçen enfeksiyondur==. Bilinen insan patojenlerinin yaklaşık %60'ı, yeni ortaya çıkan insan hastalıklarının yaklaşık %75'i hayvan kökenlidir (kuduz, bruselloz, Ebola, kuş gribi, SARS-CoV-2): hayvanla temas (evcilleştirme, yoğun hayvancılık, yaban hayatı ticareti, ormanın açılması) arttıkça etkenin tür engelini aşma fırsatı artar. İnsan genellikle etkenin doğal döngüsü dışında rastlantısal konak olarak enfekte olur ve çoğu zoonozda hastalığı bir başkasına geçirmez ("çıkmaz sokak").
 
 Geçişin yönüne göre üç terim ayrılır: **antropozoonoz** hayvandan insana geçişi anlatır (kuduz, bruselloz); **zooantroponoz** (ters zoonoz) insandan hayvana geçişi (insan tüberküloz basilinin sığıra ve file, SARS-CoV-2'nin vizona ve geyiğe geçmesi); **amfiksenoz** her iki yönde dolaşan etkenleri (*Staphylococcus aureus* ve streptokoklar). Sunum tanımına "insanlardan hayvanlara" geçişi de dahil eder.
 
 ### Zoonoz mu, vektörle bulaşan hastalık mı: iki ayrı soru
-İki kavram sık karıştırılır, çünkü ikisi de "bir hayvanın aracılık ettiği hastalık" gibi görünür; oysa farklı sorulara cevap verirler. **Zoonoz** sorusu "etkenin doğal rezervuarı bir hayvan mı?" der. **Vektörle bulaşan hastalık** sorusu "bulaşta bir artropod gerekli mi?" der. Bu iki soru bağımsızdır ve dört kombinasyon vardır:
+Zoonoz sorusu "etkenin doğal rezervuarı bir hayvan mı?", vektörle bulaşan hastalık sorusu "bulaşta bir artropod gerekli mi?" der; iki soru bağımsızdır ve dört kombinasyon vardır:
 
 |= Hayvan rezervuarı ve vektör: dört kombinasyon
 |% 22 39 39
@@ -241,7 +208,7 @@ Geçişin yönüne göre üç terim ayrılır: **antropozoonoz** hayvandan insan
 | Bulaşta vektör VAR | **Vektörle bulaşan zoonoz** (metazoonoz): Lyme, KKKA, veba, Batı Nil, tularemi, *L. infantum* layşmanyazı | **Antroponotik vektörle bulaşan hastalık:** sıtma, kentsel dang, filaryaz (*W. bancrofti*), Hindistan tipi *L. donovani* layşmanyazı
 | Bulaşta vektör YOK | **Vektörsüz zoonoz:** kuduz, bruselloz, şarbon, leptospiroz, Q ateşi (doğada kene döngüsü olsa da insana asıl solunumla geçer), hantavirüs, kistik ekinokokkoz | **İnsandan insana ya da çevreden:** tifo, tüberküloz, kızamık; Lejyoner hastalığı (kaynak su sistemleri, ne insan ne hayvan rezervuarı)
 
-Ayrımın pratik karşılığı kontrol yöntemidir. Antroponotik bir hastalıkta insanı tedavi etmek kaynağı kurutmaktır (sıtmada hastayı tedavi etmek vektöre etken vermeyi keser). Zoonozda insanı tedavi etmek kaynağı kurutmaz: rezervuar hayvan etkeni salmaya ve yeni insanları enfekte etmeye devam eder; bu yüzden kontrol hayvana yönelir.
+Pratik karşılığı kontrol yöntemidir: antroponotik hastalıkta insanı tedavi etmek kaynağı kurutur (sıtmada hasta tedavisi vektöre etken vermeyi keser); zoonozda insanı tedavi etmek kaynağı kurutmaz, rezervuar hayvan etken salmaya devam eder, kontrol hayvana yönelir.
 
 ### Zoonozların sınıflandırılması
 Zoonozlar etkenin yaşam döngüsünün neye ihtiyaç duyduğuna göre dört gruba ayrılır:
@@ -256,13 +223,13 @@ Zoonozlar etkenin yaşam döngüsünün neye ihtiyaç duyduğuna göre dört gru
 
 ### Zoonoz olmayanlar
 Bir etkenin zoonoz sayılmamasının üç yolu vardır: etkenin hayvan rezervuarı olmaması, kaynağın cansız çevre olması ya da etkenin yalnızca insanda dolaşması.
-- ==**Lejyoner hastalığı (*Legionella*).**== Etken doğal su ve yapay su sistemlerinde (soğutma kuleleri, sıcak su tesisatı, duş başlıkları), serbest yaşayan amiplerin içinde çoğalır. İnsan aerosolü solur ve enfekte olur; hayvan rezervuarı yoktur, insandan insana da geçmez. Zoonoz değildir.
-- ==**Toprak (geofilik) dermatofitleri, ör. *Nannizzia gypseum*.**== Dermatofitler (deri-saç-tırnak mantarları) yaşam alanlarına göre üçe ayrılır: **insana özgü (antropofilik)** türler insandan insana geçer (*Trichophyton rubrum*); **hayvansever (zoofilik)** türler hayvandan insana geçer, yani zoonozdur (*Microsporum canis*: kedi-köpek, *Trichophyton erinacei*: kirpi); **toprak (geofilik)** türler toprakta saç, tüy, boynuz gibi keratin artıklarını ayrıştırarak yaşar ve insana topraktan geçer. Hayvan kaynak değildir, bu yüzden geofilik *N. gypseum* zoonotik patojen sayılmaz.
+- ==**Lejyoner hastalığı (*Legionella*).**== Etken doğal ve yapay su sistemlerinde (soğutma kuleleri, sıcak su tesisatı, duş başlıkları), serbest yaşayan amiplerin içinde çoğalır; insan aerosolü solur; hayvan rezervuarı yoktur, insandan insana geçmez.
+- ==**Toprak (geofilik) dermatofitleri, ör. *Nannizzia gypseum*.**== Dermatofitler yaşam alanına göre üçe ayrılır: insana özgü (antropofilik; *Trichophyton rubrum*), hayvansever (zoofilik; *Microsporum canis*, *T. erinacei*: hayvandan insana geçer, zoonozdur) ve toprakta keratin artıklarını ayrıştıran geofilik türler (insana topraktan geçer). Hayvan kaynak olmadığı için *N. gypseum* zoonotik patojen sayılmaz.
 - **Yalnız insanda dolaşan etkenler.** Tifo (*Salmonella* Typhi), insan tüberküloz basili (*M. tuberculosis*), kızamık, çiçek ve çocuk felci insana özgüdür. Aynı cinsin hayvan kaynaklı türü ise zoonozdur: *M. bovis* sığırdan çiğ sütle geçer.
 
 Açık zoonoz örnekleri şunlardır (2024-25 S48'in dört seçeneği): ==*Mycobacterium marinum*== (balık ve akvaryum suyundan deri çiziklerine geçen "akvaryum granülomu"), ==*Mycobacterium bovis*== (sığır kaynaklı, çiğ süt), ==*Trichophyton erinacei*== (kirpi) ve ==*Echinococcus granulosus*== (köpek kesin konak). Dördü de hayvandan insana geçer.
 
-@DIKKAT Sınav anahtarının zoonoz saymadığı iki etken | **Orientia tsutsugamushi** (scrub tifüsü; Bölüm 7.1): trombikülid akarda yaşar (akar hem vektör hem rezervuardır, larva evresi kemiricilerde beslenir); insan rastlantısal konaktır. Çoğu kaynak scrub tifüsünü akarlarla bulaşan bir zoonoz sayar; 2024-25 S48'in anahtarı ise dört açık zoonozun yanında *Orientia*'yı "zoonotik patojen değil" diye işaretlemiştir. Çözüm yolu açıktır (dört seçenek kesin zoonoz olduğundan kalan cevap *Orientia*'dır), ama gerekçe anahtarın kaydıdır, standart sınıflama değildir (Notlar). ;; **Dicrocoelium dendriticum** (küçük karaciğer kelebeği, Bölüm 12.3): koyun ve sığır safra yollarında yaşayan bir trematoddur; ara konakları kara salyangozu ve karıncadır (otlayan hayvan karıncayı yutar). İnsanda ancak karıncanın kazara yutulmasıyla seyrek gerçek enfeksiyon olur; çiğ karaciğer yiyenlerin dışkısında yumurta görülmesi çoğunlukla gerçek enfeksiyon değil yalancı geçiştir. 2021-22 S44'ün anahtarı bu nedenle onu "zoonoz değil" diye işaretlemiştir; standart kaynaklarda seyrek zoonotik olarak anılır (Notlar).
+@DIKKAT Sınav anahtarının zoonoz saymadığı iki etken | **Orientia tsutsugamushi** (scrub tifüsü; 7.1): akarda yaşar (akar hem vektör hem rezervuardır), insan rastlantısal konaktır; çoğu kaynak zoonoz sayar, 2024-25 S48'in anahtarı ise dört açık zoonozun yanında *Orientia*'yı "zoonotik patojen değil" diye işaretler (gerekçe anahtarın kaydıdır, standart sınıflama değil; Notlar). ;; **Dicrocoelium dendriticum** (küçük karaciğer kelebeği, 12.3): ara konakları kara salyangozu ve karıncadır; insanda ancak karıncanın kazara yutulmasıyla seyrek enfeksiyon olur, çiğ karaciğer yiyenlerde dışkıda yumurta çoğunlukla yalancı geçiştir. 2021-22 S44'ün anahtarı onu "zoonoz değil" diye işaretler; standart kaynaklarda seyrek zoonotik anılır (Notlar).
 
 ### Kontrol: Tek Sağlık
 Zoonoz kaynağı hayvanda ya da çevrede olduğu için insanda yapılan müdahale tek başına yetmez. **Tek Sağlık (One Health)** yaklaşımı insan, hayvan ve çevre sağlığını birbirine bağlı sayar ve bu üç alanın sektörlerini (halk sağlığı, veterinerlik, çevre ve tarım) birlikte çalıştırır. Beş bileşeni vardır:
@@ -272,19 +239,10 @@ Zoonoz kaynağı hayvanda ya da çevrede olduğu için insanda yapılan müdahal
 4. **İnsanda erken tanı, tedavi ve bildirim;** riskli mesleklerin (veteriner, çoban, mezbaha işçisi) korunması.
 5. **Ortak sürveyans ve sektörler arası işbirliği:** hayvan ve insan verisinin birlikte izlenmesi, bir sektörde görülen artışın öbürüne hemen bildirilmesi (ör. kuş ölümleri Batı Nil uyarısı olabilir).
 
-|= Zoonozlarda kaynakta kontrol örnekleri
-|% 18 44 38
-| Zoonoz | Hayvanda ve gıdada müdahale | İnsanda tamamlayıcı önlem
-| Kuduz | Köpeklerin kitlesel aşılanması (bulaşı durdurmak için yaklaşık %70 kapsama), sahipsiz köpek yönetimi | Isırık sonrası yara bakımı, aşı ve gerekirse immünglobulin
-| Bruselloz | Küçükbaş ve sığır aşılaması (Bölüm 6), test ve hasta hayvanın kesimi, süt ve süt ürünlerinin pastörizasyonu | Çiğ süt ve peynir uyarısı, veteriner, çoban ve mezbaha işçilerinde mesleki korunma
-| Kistik ekinokokkoz | Köpeklere düzenli solucan tedavisi (prazikuantel), ev kesimlerinin ve sakatat atıklarının denetimi | El ve sebze hijyeni, köpek temasında dikkat
-| Şarbon | Hayvan aşılaması, ölü hayvanın açılmadan gömülmesi ya da yakılması | Mesleki korunma, erken antibiyotik
-| Leptospiroz | Kemirgen kontrolü, hayvan aşısı | Kirli su ve toprakla teması azaltma, koruyucu giysi
-
 Zoonotik enfeksiyonların kontrolünde en etkili yaklaşım ==**hayvan aşılaması ve gıda güvenliği denetimleridir**==, çünkü kaynağı (hayvanı ve gıdayı) denetler. Tek başına uygulanan öteki önlemler yetersizdir: yalnız insanların aşılanması rezervuarı etkilemez (üstelik çoğu zoonoz için insan aşısı yoktur); yalnız antibiyotik profilaksisi kaynağı kurutmaz ve direnç seçer; tanıyı geciktirmek hasta için zarar verir; yalnız laboratuvar taraması tanır ama önlemez.
 
 ## 4.5 Salgın dili, bildirim ve sürveyans
-Sonraki bölümlerde sıtmanın "endemik", şark çıbanının "epidemik" olduğu, bir hastalığın "eliminasyonu" ya da "bildirimi" söylenecek. Bu sözcükler gündelik dilde gevşek kullanılır, oysa her birinin belirli bir anlamı vardır. İlk grup, bir hastalığın bir toplumda ne kadar görüldüğünü anlatır:
+Bu sözcükler gündelik dilde gevşek kullanılır; her birinin belirli bir anlamı vardır. İlk grup hastalığın toplumda ne kadar görüldüğünü anlatır:
 
 |= Hastalığın görülme düzeyini anlatan terimler
 |% 18 46 36
@@ -301,13 +259,13 @@ Sonraki bölümlerde sıtmanın "endemik", şark çıbanının "epidemik" olduğ
 |% 18 50 32
 | Terim | Tanım | Örnek
 | Kontrol | Olgu sayısı ve ölüm kabul edilebilir bir düzeye indirilir; müdahale süresiz sürer | Birçok ülkede sıtma ve dang
-| Eliminasyon | Belirli bir coğrafi alanda (ülke, bölge) yerli bulaşın sıfırlanması; ithal olgular gelmeye devam eder, yeniden girişi önlemek için müdahale sürer | Türkiye'de sıtma (2012'den beri yerli olgu yok; yurt dışından gelen olgular var)
-| Eradikasyon | Etkenin dünyada kalıcı olarak ortadan kalkması; müdahale artık gerekmez | Çiçek (1980), sığır vebası (2011)
+| Eliminasyon | ~~Belirli bir coğrafi alanda (ülke, bölge) yerli bulaşın sıfırlanması~~; ithal olgular gelmeye devam eder, yeniden girişi önlemek için müdahale sürer | Türkiye'de sıtma (2012'den beri yerli olgu yok; yurt dışından gelen olgular var)
+| Eradikasyon | ~~Etkenin dünyada kalıcı olarak ortadan kalkması~~; müdahale artık gerekmez | Çiçek (1980), sığır vebası (2011)
 
 Fark şudur: eliminasyonda etken hâlâ dünyada dolaştığı için bir ülkenin başarısı kırılgandır (sınırdan giren bir olgu yeni bulaş başlatabilir); eradikasyonda etken kalmadığı için başarı kalıcıdır.
 
 ### Bildirim, ihbar ve sürveyans
-**Sürveyans**, bir hastalığın sistemli ve sürekli izlenmesidir; amacı salgını erken görmek ve önlemi zamanında başlatmaktır. Sürveyansın ham maddesi **bildirimdir**: hekimin, sağlık kuruluşunun ve laboratuvarın yasal listedeki bir hastalığı ya da şüphesini sağlık otoritesine iletmesi. **İhbar** daha eski bir kavramdır ve 1930 tarihli Umumi Hıfzıssıhha Kanunu'na dayanır: hekimin bulunmadığı yerlerde aile reisi, okul ve otel gibi kuruluşların yöneticileri ve muhtar bulaşıcı hastalığı yetkili makama bildirmekle yükümlüdür. Olgu bilinmeden temas takibi, aşılama ya da vektör kontrolü başlatılamaz; bu yüzden bildirim zincirin ilk halkasıdır.
+**Sürveyans**, bir hastalığın sistemli ve sürekli izlenmesidir; amacı salgını erken görüp önlemi zamanında başlatmaktır. Ham maddesi **bildirimdir** (hekimin, sağlık kuruluşunun ve laboratuvarın yasal listedeki hastalığı ya da şüphesini sağlık otoritesine iletmesi); olgu bilinmeden temas takibi, aşılama ya da vektör kontrolü başlatılamaz. **İhbar** daha eski bir kavramdır (1930 Umumi Hıfzıssıhha Kanunu): hekimin bulunmadığı yerlerde aile reisi, okul ve otel yöneticileri ve muhtar bulaşıcı hastalığı yetkili makama bildirmekle yükümlüdür.
 
 Sürveyans, bilgiyi nasıl topladığına göre ayrılır:
 
@@ -318,13 +276,12 @@ Sürveyans, bilgiyi nasıl topladığına göre ayrılır:
 | Aktif | Sağlık otoritesi olguları kendisi arar (hastane, laboratuvar, ev ziyareti) | Salgın sırasında; eliminasyon aşamasındaki hastalıklarda (sıtma)
 | Sentinel (nöbetçi) | Seçilmiş merkezlerden ayrıntılı ve düzenli veri | Eğilimi gösterir, her olguyu saymaz (influenza)
 | Sendromik | Tanıdan önce belirti kümesini (ishal, ateşli döküntü) izler | Erken uyarı
-| Laboratuvar tabanlı | Laboratuvarda doğrulanan etkenleri izler | Etkenin türü ve dağılımı (*Salmonella*, *Shigella*)
 | Vektör ve hayvan sürveyansı | İnsan olgusu çıkmadan vektör ve hayvan popülasyonunu izler | *Aedes* indeksleri; ölü kuşlarda Batı Nil virüsü
 
-*Aedes* sürveyansında üç indeks kullanılır. **Ev indeksi**, bakılan evlerin yüzde kaçında larva bulunduğunu gösterir: larva bulunan ev sayısı ÷ bakılan ev sayısı × 100. **Kap indeksi**, su içeren kapların yüzde kaçında larva bulunduğunu gösterir. **Breteau indeksi**, her 100 evde larva bulunan kap sayısıdır; hem ev hem kap sayısını yansıttığı için en çok bilgi veren indekstir. Örnek: 200 ev incelenmiş, 40 evde larva saptanmış ve larva bulunan toplam 60 kap sayılmışsa ev indeksi 40/200 × 100 = %20, Breteau indeksi 60/200 × 100 = 30'dur.
+*Aedes* sürveyansında üç indeks kullanılır: **ev indeksi** (larva bulunan ev ÷ bakılan ev × 100), **kap indeksi** (larvalı kap ÷ su içeren kap × 100) ve ~~**Breteau indeksi** (her 100 evde larva bulunan kap sayısı)~~; hem ev hem kap sayısını yansıttığı için en çok bilgi veren indekstir. Örnek: 200 ev incelenmiş, 40 evde larva, toplam 60 larvalı kap varsa ev indeksi %20, Breteau indeksi 30'dur.
 
 ### Türkiye'de bildirimi zorunlu hastalıklar
-Sunumda gösterilen bildirim listesi, hastalıkları A, B, C ve D gruplarına ayıran eski (2015 sürümü) sistemdir. Grupların mantığı kabaca şöyleydi: A grubu tüm sağlık kuruluşlarından bildirilen hastalıklar; B grubu ülkede görülmeyen ya da uluslararası önemi olan, kuşkuda hemen bildirilen hastalıklar; C grubu belirli merkezlerden (sentinel) bildirilenler; D grubu laboratuvar sonuçlarına dayalı bildirilenler. Modülün hastalıkları kalın yazılmıştır:
+Sunumdaki bildirim listesi, hastalıkları A, B, C, D gruplarına ayıran eski (2015) sistemdir: A tüm sağlık kuruluşlarından bildirilenler; B ülkede görülmeyen ya da uluslararası önemi olanlar (kuşkuda hemen); C belirli merkezlerden (sentinel); D laboratuvar sonuçlarına dayalı. Modülün hastalıkları kalın yazılmıştır:
 
 |= Sunumdaki eski bildirim grupları (A-D)
 |% 8 92
@@ -334,16 +291,14 @@ Sunumda gösterilen bildirim listesi, hastalıkları A, B, C ve D gruplarına ay
 | C | AIDS, H5N1, **Batı Nil**, **chikungunya**, **ekinokokkoz**, **epidemik tifüs**, **hanta**, Hib, influenza, **kala-azar**, **kene kaynaklı ensefalit**, **KKKA**, konjenital rubella, **Lyme**, lejyoner, lepra, **leptospirozis**, invazif pnömokok, SSPE, **şistozomiyaz**, **toksoplazmoz**, trahom, **tularemi**, vCJD, **veba**, viral kanamalı ateşler, **Q ateşi**
 | D | *Campylobacter*, *C. trachomatis*, *E. histolytica*, EHEC, *Giardia*, *Salmonella*, *Shigella*, trişinoz, *Listeria*, *Yersinia*, norovirüs, rotavirüs
 
-Listede modülün çoğu zoonoz ve vektör hastalığı C grubundadır (tularemi, kala-azar, veba, KKKA, Q ateşi); sıtma, şark çıbanı, bruselloz, şarbon, kuduz ve sarı humma A grubundadır. Bu sistem 4 Mayıs 2019'da değişmiştir: A-D grupları kaldırılmış, hastalıklar alfabetik tek bir listede toplanmış ve 2020'de COVID-19'un eklenmesiyle liste 81 maddeye ulaşmıştır. Sunumdaki liste bu yüzden tarihsel bir çerçevedir; güncel resmî listenin tam metni bu çalışmada doğrulanamadığı için kitap yalnızca sunumdaki gruplamayı verir (Notlar).
+Modülün çoğu zoonoz ve vektör hastalığı C grubundadır (tularemi, kala-azar, veba, KKKA, Q ateşi); sıtma, şark çıbanı, bruselloz, şarbon, kuduz ve sarı humma A grubundadır. Sistem 4 Mayıs 2019'da değişmiş, A-D grupları kalkmış ve tek alfabetik liste gelmiştir (2020'de COVID-19 eklenince 81 madde); sunumdaki liste tarihsel çerçevedir (Notlar).
 
 @OZET
-- Vektör etkeni taşıyan (çoğunlukla kan emen artropod) canlıdır. Mekanik bulaş: etken içinde çoğalmaz, vektör zorunlu değil. Biyolojik bulaş: etken içinde çoğalır ya da evre tamamlar (çoğaltıcı: pirede Yersinia; geliştirici: sivrisinekte W. bancrofti; ikisi birden: anofelde Plasmodium), vektör zorunlu. Rezervuar etkenin doğadaki deposudur; antroponozda insan, zoonozda hayvan. Yutulan vektör: böcek yenerek bulaşır (Hymenolepis diminuta, Tribolium).
-- Vektör kapasitesi C = m·a²·p<sup>n</sup>/(−ln p): yoğunluk, (karesi alınan) insan ısırma sıklığı, günlük hayatta kalma, ekstrinsik inkübasyon süresi. En duyarlı çarpan hayatta kalmadır (p 0,9 → 0,8 olunca kapasite yaklaşık 7 kat düşer); bu yüzden erişkin öldüren yöntemler (duvar ilaçlaması, insektisitli cibinlik) en çok bulaş kıran yöntemlerdir.
-- VBH tüm bulaşıcı hastalıkların yaklaşık %17'sidir. Artış nedenleri: iklim değişikliği (vektörün alanı ve n değişir), sağlıksız kentleşme, ormansızlaşma, ilaç ve insektisit direnci, patojen genetiği, seyahat/ticaret/göç, azalan kaynaklar. Orman alanlarının ARTMASI katkıda bulunmaz. Tularemi Kuzey Yarımküre ılıman kuşağındadır (Türkiye dahil), Afrika ve Güneydoğu Asya değil.
-- Mücadele hedeflidir: tel/cibinlik (fiziksel engel), kaynak azaltma (Aedes için haftalık kap boşaltma ve ovma), biyolojik (larva yiyen balık, Bti, Nosema, Lagenidium, Wolbachia), genetik (kısır erkek, gene drive), kimyasal (iç ortam ilaçlaması, insektisitli cibinlik, larvasit), kemoprofilaksi (kişiyi korur). YAPILMAZ: tüm sulak alanların kurutulması (8 sınavda sorulmuştur).
-- İnsektisitler: DDT ve piretroid sodyum kanalına bağlanır (çapraz direnç, kdr); organofosfat ve karbamat asetilkolinesterazı inhibe eder; piriproksifen juvenil hormonu taklit eder; Bti larva bağırsağında delik açar. Direnç mekanizmaları: hedef bölge, metabolik, davranışsal, kütiküler; PBO P450'yi inhibe eder. DDT'ye Stockholm Sözleşmesi iç ortam ilaçlaması için istisna tanır.
-- Zoonoz: omurgalı hayvandan insana (ve tersine) doğal geçiş; hayvan rezervuarı vardır. Zoonoz ile vektörle bulaşan hastalık bağımsız kavramlardır (sıtma vektörlü ama zoonoz değil; kuduz zoonoz ama vektörsüz). Sınıflama: direkt, siklo-, meta-, sapro-zoonoz. Zoonoz değil: Lejyoner hastalığı, geofilik Nannizzia gypseum, tifo. Kontrolde en etkili: hayvan aşılaması ve gıda güvenliği (Tek Sağlık).
-- Eliminasyon ülke/bölgede yerli bulaşın sıfırlanmasıdır, eradikasyon dünyada etkenin kalkması. Ev indeksi larvalı ev %, Breteau indeksi 100 evde larvalı kap sayısı. Eski bildirim: C grubunda tularemi, kala-azar, veba, KKKA, Q ateşi; A grubunda sıtma, şark çıbanı, bruselloz, kolera, şarbon. 2019'dan beri tek alfabetik liste.
+- Vektör etkeni taşıyan (çoğunlukla kan emen) artropoddur. Mekanik bulaş: etken içinde çoğalmaz, vektör zorunlu değil; biyolojik bulaş: etken içinde çoğalır (pirede *Yersinia*) ya da evre tamamlar (sivrisinekte *W. bancrofti*; ikisi birden: anofelde *Plasmodium*), vektör zorunlu. Rezervuar etkenin doğadaki deposudur (antroponozda insan, zoonozda hayvan).
+- Vektör kapasitesi C = m·a²·p<sup>n</sup>/(−ln p): yoğunluk, (karesi alınan) insan ısırma sıklığı, günlük hayatta kalma, ekstrinsik inkübasyon süresi. En duyarlı çarpan hayatta kalmadır (p 0,9 → 0,8: kapasite yaklaşık 7 kat düşer); bu yüzden erişkin öldüren yöntemler (duvar ilaçlaması, insektisitli cibinlik) en çok bulaş kırar.
+- VBH tüm bulaşıcı hastalıkların yaklaşık %17'sidir. Artış nedenleri: iklim değişikliği, sağlıksız kentleşme, ormansızlaşma, ilaç ve insektisit direnci, patojen genetiği, seyahat/ticaret/göç, azalan kaynaklar; orman alanlarının ARTMASI katkıda bulunmaz. Tularemi Kuzey Yarımküre ılıman kuşağındadır (Türkiye dahil), Afrika ve Güneydoğu Asya'da değil.
+- Mücadele hedeflidir: fiziksel engel (tel, cibinlik), kaynak azaltma (Aedes için haftalık kap boşaltma ve ovma), biyolojik (larva yiyen balık, Bti, Nosema, Lagenidium, Wolbachia), genetik (kısır erkek, gene drive), kimyasal (iç ortam ilaçlaması, insektisitli cibinlik, larvasit); kemoprofilaksi kişiyi korur. YAPILMAZ: tüm sulak alanların kurutulması (8 sınavda). DDT ve piretroid sodyum kanalına bağlanır (çapraz direnç, kdr); organofosfat ve karbamat AChE'yi inhibe eder; piriproksifen juvenil hormonu taklit eder; Bti larva bağırsağında delik açar; PBO P450'yi inhibe eder; Stockholm Sözleşmesi DDT'ye iç ortam ilaçlaması için istisna tanır.
+- Zoonoz: omurgalı hayvandan insana (ve tersine) doğal geçiş; hayvan rezervuarı vardır; vektörle bulaşmadan bağımsızdır (sıtma vektörlü ama zoonoz değil; kuduz zoonoz ama vektörsüz). Sınıflama: direkt, siklo-, meta-, sapro-zoonoz. Zoonoz değil: Lejyoner hastalığı, geofilik *Nannizzia gypseum*, tifo. Kontrolde en etkili: hayvan aşılaması ve gıda güvenliği (Tek Sağlık). Eliminasyon ülke/bölgede yerli bulaşın sıfırlanması, eradikasyon dünyada etkenin kalkması; ev indeksi larvalı ev %, Breteau indeksi 100 evde larvalı kap sayısı; eski bildirimde C grubu: tularemi, kala-azar, veba, KKKA, Q ateşi; A grubu: sıtma, şark çıbanı, bruselloz, kolera, şarbon (2019'dan beri tek liste).
 @/OZET
 @YENISORULAR
 @YENISORU
@@ -357,26 +312,6 @@ E) Artar
 D: D
 X: D doğrudur. p<sup>n</sup> yaklaşık 0,35'ten 0,11'e düşer (yaklaşık 3 kat), bulaştırıcı olduktan sonra beklenen ömür 1/(−ln p) ile 9,5 günden 4,5 güne iner (yaklaşık 2 kat); ikisi çarpılınca kapasite yaklaşık 7 kat azalır.
 X: A yanlıştır: yoğunluk sabit olsa da hayatta kalma kapasiteye üstel girer. B yanlıştır: yarıya düşme vektör yoğunluğunun yarıya inmesinin sonucudur; hayatta kalmadaki azalma çok daha güçlü etkilidir. C yanlıştır: iki kat yalnızca kalan ömür çarpanını hesaba katar, vektörün inkübasyonu atlatma olasılığını unutur. E yanlıştır: yaşam süresi kısalan vektör daha az ısırık yapar.
-T: Mekanik vektör
-S: Mekanik vektörle ilgili aşağıdakilerden hangisi doğrudur?
-A) Etken vektörün içinde çoğalır ve vektör yaşam döngüsünün zorunlu bir parçasıdır
-B) Etken ağız parçalarında ya da vücut yüzeyinde taşınır, vektörün içinde çoğalmaz ve vektör zorunlu değildir
-C) Anopheles sıtmanın mekanik vektörüdür
-D) Mekanik vektörü ortadan kaldırmak etkenin yayılmasını kesin olarak durdurur
-E) Yalnızca kan emen sinekler mekanik vektör olabilir
-D: B
-X: B doğrudur. Mekanik bulaşta vektör bir kuryedir; aynı etken başka yoldan da (el, su, başka bir böcek) taşınabilir.
-X: A yanlıştır: bu, biyolojik bulaşın tanımıdır. C yanlıştır: sıtmada eşeyli evre Anopheles içinde geçer, bulaş biyolojiktir. D yanlıştır: etken başka bir yol bulabilir. E yanlıştır: kan emmeyen ev sineği ve hamam böceği de ayaklarıyla ve vücut yüzeyiyle etken taşır.
-T: Antroponotik döngü
-S: Aşağıdakilerden hangisi hayvan rezervuarı gerektirmeden insan-vektör-insan zinciriyle dolaşan (antroponotik) vektörle bulaşan bir hastalıktır?
-A) Lyme hastalığı
-B) KKKA
-C) Veba
-D) Sıtma (*P. falciparum*)
-E) Batı Nil ateşi
-D: D
-X: D doğrudur. *P. falciparum* sıtması insandan Anopheles'e, Anopheles'ten insana geçer; hayvan döngüye girmez.
-X: A yanlıştır: Lyme'da kemirgen ve kuşlar rezervuar, *Ixodes* kenesi vektördür. B yanlıştır: KKKA'da hayvanlar ve Hyalomma kenesi döngüdedir. C yanlıştır: vebanın rezervuarı kemirgendir, vektörü pire. E yanlıştır: Batı Nil'in rezervuarı kuştur, vektörü *Culex*.
 T: Çapraz direnç
 S: Bir bölgede Anopheles popülasyonunda DDT'ye direnç saptanmıştır. Aynı popülasyonda en olası çapraz direnç aşağıdaki insektisitlerden hangisine olur?
 A) Deltametrin (piretroid)
@@ -387,16 +322,6 @@ E) Malatiyon
 D: A
 X: A doğrudur. DDT ve piretroidler aynı hedefe, voltaj kapılı sodyum kanalına bağlanır; kanaldaki *kdr* mutasyonu ikisine birden direnç verir.
 X: B ve E yanlıştır: temefos ve malatiyon organofosfattır, asetilkolinesterazı inhibe eder. C yanlıştır: Bti larva bağırsağında delik açan kristal toksindir. D yanlıştır: piriproksifen juvenil hormonu taklit eder.
-T: Böcek büyüme düzenleyici
-S: Aşağıdakilerden hangisi juvenil hormonun etkisini taklit ederek metamorfozu bozan ve erişkin çıkışını engelleyen bir larvasittir?
-A) Piriproksifen
-B) Temefos
-C) Bti
-D) Deltametrin
-E) *Gambusia*
-D: A
-X: A doğrudur. Piriproksifen (ve metopren) juvenil hormonun etkisini taklit eder ve metamorfozu bozar; erişkin çıkmaz.
-X: B yanlıştır: temefos asetilkolinesterazı inhibe eden organofosfattır. C yanlıştır: Bti bakteridir, larva bağırsağında delik açan kristal toksin üretir. D yanlıştır: deltametrin sodyum kanalına etki eden piretroiddir, erişkine karşı kullanılır. E yanlıştır: *Gambusia* larva yiyen bir balıktır (biyolojik mücadele).
 T: Aedes larva indeksleri
 S: *Aedes* bulaşının izlendiği bir bölgede 200 ev kontrol edilmiş, 40 evde larva bulunan toplam 60 kap saptanmıştır. Bu verilere göre ev indeksi ve Breteau indeksi sırasıyla aşağıdakilerden hangisidir?
 A) %20 ve 30
@@ -417,45 +342,5 @@ E) KKKA
 D: B
 X: B doğrudur. Kesin konak köpek, ara konak koyun (ve rastlantısal olarak insan) olduğu için birden çok omurgalı gerekir; omurgasız vektör yoktur.
 X: A yanlıştır: kuduz tek omurgalı türden diğerine doğrudan geçen direkt zoonozdur. C yanlıştır: veba pire (omurgasız vektör) gerektiren metazoonozdur. D yanlıştır: lejyoner hastalığı zoonoz değildir, su kaynaklıdır. E yanlıştır: KKKA kene (omurgasız) gerektiren metazoonozdur.
-T: Zoonoz olmayan
-S: Aşağıdaki hastalıkların hangisinde etken yalnızca insandan insana, hayvan rezervuarı olmaksızın geçer; yani zoonoz değildir?
-A) Bruselloz
-B) Şarbon
-C) Q ateşi
-D) Tifo (*Salmonella* Typhi)
-E) Kuduz
-D: D
-X: D doğrudur. *S.* Typhi'nin tek doğal konağı insandır; kaynak hasta ve taşıyıcı insandır.
-X: A, B, C ve E yanlıştır: bruselloz (koyun, keçi, sığır), şarbon (otçullar), Q ateşi (koyun, keçi, sığır) ve kuduz (köpek, yarasa, yabani karnivor) hayvan rezervuarı olan zoonozlardır.
-T: Tek Sağlık
-S: Bir kırsal bölgede kuduz ve bruselloz olguları artmaktadır. Tek Sağlık yaklaşımına en uygun müdahale aşağıdakilerden hangisidir?
-A) Yalnızca riskli kişilere antibiyotik profilaksisi vermek
-B) Hastaları izole etmek ve olgu bildirimini bırakmak
-C) Köpeklerin kuduza karşı, küçükbaşların bruselloza karşı aşılanması ve sütün pastörizasyonuna ek olarak veteriner ve sağlık hizmetlerinin ortak izleme ve bildirim yapması
-D) Yalnızca insanlara kuduz aşısı yapmak
-E) Hayvanlarla temas eden kişilerin meslekten uzaklaştırılması
-D: C
-X: C doğrudur. Hayvan aşılaması rezervuarı, pastörizasyon gıda yolunu, ortak izleme erken uyarıyı sağlar; kaynak kontrol edildiği için olgular kalıcı olarak azalır.
-X: A yanlıştır: antibiyotik profilaksisi kaynağı kurutmaz. B yanlıştır: bildirim zincirin ilk halkasıdır, bırakılmaz. D yanlıştır: insan aşısı rezervuarı etkilemez. E yanlıştır: mesleki risk önlemle azaltılır, kişi uzaklaştırılmaz.
-T: Eliminasyon ve eradikasyon
-S: Bir ülkede ilgili hastalığın yerli bulaşı sıfırlanmış, ancak etken dünyada hâlâ dolaşmaktadır ve ülkeye importe olgular girmektedir. Bu durum için doğru tanım aşağıdakilerden hangisidir?
-A) Eradikasyon
-B) Eliminasyon
-C) Kontrol
-D) Sporadik görülme
-E) Hiperendemi
-D: B
-X: B doğrudur. Eliminasyon, belirli bir coğrafyada yerli bulaşın sıfırlanmasıdır; yeniden girişin önlenmesi için müdahale sürer.
-X: A yanlıştır: eradikasyon hastalığın dünyada sıfırlanmasıdır. C yanlıştır: kontrol insidansı azaltır ama sıfırlamaz. D yanlıştır: sporadik, dağınık olguları anlatır. E yanlıştır: hiperendemi yüksek düzeyli süregiden görülmedir.
-T: Eski bildirim grupları
-S: Sunumdaki eski bildirim listesine (A-D grupları) göre aşağıdaki hastalıklardan hangisi **Grup C**'de yer alır?
-A) Sıtma
-B) Şark çıbanı
-C) Bruselloz
-D) Tularemi
-E) Kolera
-D: D
-X: D doğrudur. Sunumdaki listede tularemi, kala-azar, veba, KKKA ve Q ateşi C grubundadır.
-X: A, B, C ve E yanlıştır: sıtma, şark çıbanı, bruselloz ve kolera sunumdaki listede A grubundadır.
 @/YENISORU
 @SORULAR

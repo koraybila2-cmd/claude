@@ -124,12 +124,13 @@ def badge(c, size=6.6):
     col, lab = BADGES[c]
     return f'<font name="Sans-Sb" size="{size}" color="white" backColor="{col}"> {lab} </font>'
 
-HL_RENK = "#FBE7A1"      # "sinavda sorulan bilgi" vurgusu
-_STAR = re.compile(r"\*\*\*|\*\*|\*|==")
-_ACIK = {"b": "<b>", "i": "<i>", "hl": f'<font backColor="{HL_RENK}">'}
-_KAPA = {"b": "</b>", "i": "</i>", "hl": "</font>"}
+HL_RENK = "#FBE7A1"      # "sinavda sorulan bilgi" vurgusu (==...==, sari)
+HL2_RENK = "#F7C29B"     # "cikma ihtimali yuksek, henuz cikmamis bilgi" vurgusu (~~...~~, turuncu; yalniz 200 sayfalik surum kullanir)
+_STAR = re.compile(r"\*\*\*|\*\*|\*|==|~~")
+_ACIK = {"b": "<b>", "i": "<i>", "hl": f'<font backColor="{HL_RENK}">', "hl2": f'<font backColor="{HL2_RENK}">'}
+_KAPA = {"b": "</b>", "i": "</i>", "hl": "</font>", "hl2": "</font>"}
 def md_satir(t):
-    """**kalin**, *italik*, ***ikisi***, ==vurgu== -> <b>/<i>/<font backColor>; yanlis ic ice gecmeyi duzeltir."""
+    """**kalin**, *italik*, ***ikisi***, ==sari vurgu==, ~~turuncu vurgu~~ -> <b>/<i>/<font backColor>; yanlis ic ice gecmeyi duzeltir."""
     out = []; acik = []
     def kapat(tag):
         ust = []
@@ -157,6 +158,8 @@ def md_satir(t):
             kapat("b") if "b" in acik else ac("b")
         elif k == "==":
             kapat("hl") if "hl" in acik else ac("hl")
+        elif k == "~~":
+            kapat("hl2") if "hl2" in acik else ac("hl2")
         else:
             kapat("i") if "i" in acik else ac("i")
     out.append(t[pos:])

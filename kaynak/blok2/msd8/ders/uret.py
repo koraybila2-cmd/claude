@@ -21,6 +21,10 @@ BOLUM_ARA = lambda: [PageBreak()]   # bolum basinda ne konur (ilac kitabi bunu C
 BOLUM_AYAK_H = 92                # bolum basi yil grafiginin yuksekligi (ilac kitabi kucultur)
 OZET_KUTUSU = True               # bolum sonundaki @OZET kutusu gosterilsin mi (ezber ozetine her durumda girer)
 SIFIR_SORU_NOTU = False          # cikmis sorusu olmayan bolumde bos grafik yerine kisa not (yalniz ilac kitabi True yapar)
+GORSEL_OLCEK = 1.0               # @GORSEL genislik carpani (200 sayfalik surum kucultur; varsayilan davranis degismez)
+YENI_GIRIS = ("Çıkmış sorular konunun yalnızca bir kısmını yoklamış olabilir; bir sonraki sınavda aynı konunun henüz sorulmamış bir noktası gelebilir. "
+              "Aşağıdaki sorular, bu bölümde anlatılan ama çıkmış sorularda **hiç sorulmamış** noktalardan yazıldı. "
+              "Önce şıklara bakmadan cevabı düşünün; altta her şıkkın neden doğru ya da yanlış olduğu açıklanır.")
 OUT = os.path.join(HERE, "..", "..", "..", "..", "ciktilar", "blok2", "MSD8_Ders_Kitabi_2026-27.pdf")
 ICERIK = os.path.join(HERE, "icerik")
 GORSEL = os.path.join(HERE, "gorsel")
@@ -331,7 +335,7 @@ def parse(lines, ctx, hedef_bolum=None):
                 # @GORSEL dosya | genislik orani (0-1) | altyazi   -> sunumdan kirpilmis gorsel
                 p = [x.strip() for x in rest.split("|")]
                 yol = os.path.join(GORSEL, p[0])
-                oran = float(p[1]) if len(p) > 1 and p[1] else 0.62
+                oran = (float(p[1]) if len(p) > 1 and p[1] else 0.62) * GORSEL_OLCEK
                 if os.path.exists(yol):
                     iw, ih = ImageReader(yol).getSize()
                     w = CW * oran; h = w * ih / iw
@@ -345,9 +349,7 @@ def parse(lines, ctx, hedef_bolum=None):
             elif ad == "YENISORULAR":
                 # @YENISORULAR  -> bölüm sonu: çıkmış sorularda olmayan noktalardan yeni sorular (başlık + giriş)
                 flow.append(TocPara2(f"Yeni sorulara hazırlık · Bölüm {chap}", f"yeni{chap}"))
-                flow.append(P("Çıkmış sorular konunun yalnızca bir kısmını yoklamış olabilir; bir sonraki sınavda aynı konunun henüz sorulmamış bir noktası gelebilir. "
-                              "Aşağıdaki sorular, bu bölümde anlatılan ama çıkmış sorularda **hiç sorulmamış** noktalardan yazıldı. "
-                              "Önce şıklara bakmadan cevabı düşünün; altta her şıkkın neden doğru ya da yanlış olduğu açıklanır."))
+                flow.append(P(YENI_GIRIS))
                 flow.append(Spacer(1, 3))
             elif ad == "YENISORU":
                 # @YENISORU etiket / S: kök / A)..E) / D: harf / X: açıklama ... @/YENISORU

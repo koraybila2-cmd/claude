@@ -1,0 +1,17 @@
+200 SAYFALIK SURUM (Aralik 2026) - plan ve ilerleme kaydi
+==========================================================
+Istek: "normal ders kitabini da tekrar duzenle ama sayfa sinirini kisitla, cikma ihtimali olan yerleri vurgula. 200 sayfa limit"
+
+Yontem
+- Uretim: uret_kisa.py (uret/yazi/veri/son'u iceri alir; ayri surec; ayrintili 440 sayfalik surum a6a6fbd'dedir).
+  Deneme: MSD8_DENEME=<yol> python3 -I uret_kisa.py --bolum N ; tam derleme: MSD8_CIKTI=<yol> python3 -I uret_kisa.py (SAYFA n / 200).
+- Vurgu: ==sari== = cikmis sorularda sorulan bilgi; ~~turuncu~~ = henuz sorulmamis ama cikma ihtimali yuksek bilgi.
+- Icerik yamalari: araclar/k200/yama.py (Dosya sinifi: a6a6fbd'deki orijinal bolumu okur, yamayi uygular, icerik/bNN.txt'ye yazar) ve yNN.py (bolum basina betik).
+  Orijinaller icin: git show a6a6fbd:kaynak/blok2/msd8/ders/icerik/bNN.txt (betikler scratchpad'deki yedek440 yolunu kullanir; gerekirse yol uyarlanir).
+
+Sayfa butcesi (hedef): on bolum ~5, govde ~132, yeni sorular ~12, cikmis soru kartlari ~39, kapanis ~12.
+Bolum hedefleri (sayfa): 1:9 2:3.5 3:6.5 4:9 5:12 6:10.5 7:7.5 8:8 9:16.5 10:13 11:22 12:8 13:6 14:1
+
+Ilerleme
+- b01 tamam (9 sf), b02 tamam (4.7), b03 tamam (6.5), b04 tamam (10.7; hedefin ustunde, gerekirse ikinci tur)
+- siradaki: b05, b11, b09, b08, b06, b10, b12, b07, b13, b14; sonra giris/test/Notlar/ezber, tam derleme.
