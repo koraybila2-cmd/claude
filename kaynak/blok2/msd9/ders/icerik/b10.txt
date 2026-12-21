@@ -1,0 +1,286 @@
+# 10 | Sempatolitik ilaçlar | s10
+@KANCA Feokromositomalı bir hastaya önce β bloker verirseniz tansiyonu düşmez, fırlar. Aynı hastaya önce α bloker verirseniz tansiyon düşer. Bu bölümün tamamı bu mantığın üzerine kurulur: bir reseptörü bloke ettiğinizde yalnız onun etkisi kalkmaz, o ana kadar onun dengelediği öteki reseptörün etkisi de ortaya çıkar. || Sempatomimetik ve sempatolitik ilaçların farmakolojisi sunumu
+@KAVRAMLAR
+Sempatolitik | Sempatik sistemin etkisini azaltan ilaç; reseptörü bloke ederek ya da sinir ucundan noradrenalin salınımını azaltarak etki eder.
+Kompetitif (yarışmalı) antagonist | Reseptöre agonistle aynı yere, geri dönüşlü bağlanan blokerin tipi; agonist dozu artırılırsa etkisi aşılabilir.
+Non-kompetitif, geri dönüşsüz antagonist | Reseptöre kovalent bağlanan bloker; agonist dozu artırılarak aşılamaz, etki yeni reseptör yapılana kadar sürer.
+Parsiyel agonist | Reseptörü zayıf uyaran ilaç: ortamda güçlü agonist yokken agonist, varken antagonist gibi davranır.
+İntrinsik sempatomimetik etki (İSE) | Bir β blokerin parsiyel agonist özelliği; kalbi tümüyle yavaşlatmaz.
+Membran stabilize edici etki (MSE) | Sodyum kanalını bloke etme, yani lokal anestezik benzeri etki.
+Lipofilik / hidrofilik ilaç | Yağda / suda daha iyi çözünen ilaç; lipofilik olan kan-beyin bariyerini kolay geçer, hidrofilik olan geçmez.
+Ön ilaç (prodrug) | Vücutta değişime uğradıktan sonra etkin hâle gelen ilaç.
+Rebound (geri tepme) etkisi | İlaç aniden kesildiğinde belirtinin tedavi öncesinden de ağır biçimde geri dönmesi.
+Ortostatik (postüral) hipotansiyon | Ayağa kalkınca tansiyonun düşmesi; baş dönmesi ve bayılmaya yol açar.
+Feokromositoma | Adrenal medulladan gelişen, kana aşırı katekolamin salan tümör.
+Aköz hümör | Gözün ön bölümünü dolduran sıvı; siliyer cisim yapar, trabeküler ağdan boşalır, birikirse göz içi basıncı yükselir.
+@/KAVRAMLAR
+
+## 10.1 Santral etkili sempatolitikler ve glokomda α2 agonistleri
+### Sempatolitik ilaç nedir?
+Sempatolitik ilaçlar adrenerjik nöronları, adrenerjik reseptörleri ya da her ikisini bloke ederek sempatik etkinliği azaltır. Sempatik sinir uçlarıyla efektör yapılar arasında endojen maddelerle ya da ilaçlarla sağlanan iletiyi engeller ya da şiddetini azaltırlar. İki ana yol vardır:
+- **Adrenerjik reseptör blokerleri** reseptöre bağlanıp katekolaminlerin onu etkinleştirmesini engeller; reseptör sonrası olaylar başlamaz. α ya da β reseptörlere (hatta alt tiplerine) seçici olmaları etkilerini belirler.
+- **Adrenerjik nöron blokerleri** sinaptik aralıktaki nörotransmitter düzeyini azaltır; **tam sempatolitik** etki oluştururlar (10.5).
+
+|= Sempatolitik ilaçların sınıflaması
+|% 22 26 52
+| Ana grup | Alt grup | İlaçlar
+| **α blokerler** | Seçici olmayan α | Fenoksibenzamin, fentolamin, tolazolin, ergot alkaloidleri
+| **α blokerler** | α<sub>1</sub> seçici | Prazosin, terazosin, doksazosin, alfuzosin, silodosin, ==tamsulosin==
+| **α blokerler** | α<sub>2</sub> seçici | Yohimbin, rovolsin, korinantin, piperoksan
+| **β blokerler** | Seçici olmayan β | Propranolol, nadolol, sotalol, pindolol, timolol
+| **β blokerler** | β<sub>1</sub> seçici | Metoprolol, ==atenolol==, bisoprolol, esmolol, nebivolol, betaksolol, asebutolol
+| **α ve β blokerler** | Her iki reseptör | ==Karvedilol, labetalol==
+| **Nöron blokerleri** | Sinir ucuna etkili | Rezerpin, guanetidin, kokain (==metitirozin==)
+
+### Santral etkili α2 agonistleri: uyararak baskılamak
+İlk bakışta çelişkili görünür: bir **agonist** nasıl sempatolitik olur? Yanıt α<sub>2</sub> reseptörünün kendisindedir. α<sub>2</sub> reseptör Gi proteinine bağlıdır ve uyarıldığı yerde işlevi **baskılar** (9.2). Beyin sapındaki vazomotor merkezde bu reseptör uyarılınca merkezden çevreye giden sempatik uyarı azalır. Yani ilaç bir reseptörü uyarır, sonuç sempatik etkinliğin düşmesidir.
+
+**Klonidin.** Santral α<sub>2</sub> agonistidir.
+1. Beyin sapındaki presinaptik α<sub>2</sub> reseptörleri uyarır; merkezi sinir sisteminden çıkan sempatik uyarı azalır.
+2. Ayrıca vagus çekirdeğini uyararak kalp hızını yavaşlatır.
+3. Sonuç: kan basıncında uzun süreli düşme, damarlarda genişleme, kalp hızında ve kalp debisinde azalma.
+4. Esansiyel hipertansiyon tedavisinde etkilidir.
+5. ==**Opioid ve benzodiyazepin yoksunluğunun (çekilme belirtilerinin) tedavisinde etkilidir.**== Mekanizma şudur: yoksunlukta beyin sapındaki *locus ceruleus* noradrenerjik nöronları aşırı ateşlenir; terleme, taşikardi, hipertansiyon, huzursuzluk ve tremor bundan doğar. Opioidler bu nöronları μ reseptörü üzerinden (yine Gi ile) frenlerdi; klonidin aynı freni α<sub>2</sub> reseptörü üzerinden kurar ve otonom belirtiler geriler. Seçeneklerdeki noradrenalin ve dobutamin sempatik etkinliği artırır, metaproterenol β<sub>2</sub> agonistidir, labetalol yoksunluğun yalnız kalp-damar belirtilerini baskılar.
+
+**Ani kesilmede rebound hipertansiyon.** ==α<sub>2</sub> agonistinin aniden kesilmesi **rebound (geri tepme) hipertansiyona** yol açar.== Nedeni şudur: ilaç kullanılırken sinir ucundaki salınım frenlendiği için noradrenalin depoları doludur ve postsinaptik reseptörler azalmış uyarıya duyarlılaşmıştır (duyarlılık artışı). İlaç birden kesilince fren kalkar, dolu depolardan bol noradrenalin salınır ve duyarlı reseptörlere çarpar: tansiyon tedavi öncesindeki değerin de üzerine fırlar, taşikardi, terleme ve huzursuzluk eşlik eder. Bu yüzden ilaç azaltılarak kesilir. Aynı hastada o sırada tek başına β bloker verilmesi tabloyu ağırlaştırır, çünkü β<sub>2</sub> damar genişlemesi ortadan kalkar ve α<sub>1</sub> daralması karşılıksız kalır.
+
+**Metildopa (α-metildopa).** Santral etkili α<sub>2</sub> agonistidir, ama kendisi etkin değildir:
+1. **Ön ilaçtır;** kan-beyin bariyerini geçer ve orada metabolize olur.
+2. Merkezi sinir sisteminde **DOPA dekarboksilaz** ve **dopamin β-hidroksilaz** ile etkin metaboliti **α-metilnoradrenaline** dönüşür (noradrenalin sentez yolağının aynısı; 9.1).
+3. α-metilnoradrenalin, beyin sapındaki *nucleus tractus solitarius*'ta presinaptik α<sub>2</sub> reseptörleri uyarır.
+4. Vazomotor merkezden çevreye giden sempatik çıkış baskılanır; periferik damar direnci azalır, ==ancak böbrek kan akımı ve glomerüler filtrasyon hızı genellikle korunur.==
+5. ==Teratojenik etkisinin olmaması ve uzun dönem güvenlilik verileri nedeniyle **gebelikte hipertansiyon** yönetiminde tercih edilir:== gestasyonel hipertansiyon ve preeklampsi (7.6).
+
+**Guanabenz ve guanfasin** de santral etkili α<sub>2</sub> agonistleridir ve aynı mantıkla çalışır. ==Buna karşılık **yohimbin bir α<sub>2</sub> agonisti değil, α<sub>2</sub> blokeridir**== (10.2) ve tansiyonu yükseltir. Sınav bir yılda aynı soruyu adrenalinle sormuş ve ==adrenalini "α<sub>2</sub> agonisti olmayan"== seçenek saymıştır; adrenalin farmakolojik olarak α<sub>2</sub> reseptörünü de uyarır, ama santral etkili bir antihipertansif değildir ve bu listeye girmez (Notlar).
+
+**İmidazolin reseptörü ve rilmenidin.** Beyin sapının rostral ventrolateral bölgesinde α<sub>2</sub> reseptörünün yanında bir de **imidazolin I<sub>1</sub> reseptörü** bulunur; uyarılması da sempatik çıkışı azaltır. ==**Rilmenidin** (ve moksonidin) bu reseptöre seçici, imidazolin yapılı santral etkili sempatolitiklerdir.== Klonidinden farkları, α<sub>2</sub> etkinliğinin görece az olmasıdır: ağız kuruluğu ve yatışma (sedasyon) daha az görülür. Klonidin de imidazolin yapısındadır ve I<sub>1</sub> reseptörüne bağlanır, ama sınav sorusu "imidazolin reseptörleri üzerinden etkili" ifadesiyle rilmenidini kastetmiştir. Seçeneklerdeki guanetidin ve rezerpin nöron blokeridir (10.5), metildopa ve klonidin α<sub>2</sub> agonistidir. ==**İndoramin** ise santral etkili bir sempatolitik değildir;== çevresel etkili bir α<sub>1</sub> blokeridir. Rilmenidin, moksonidin ve indoramin sunumlarda geçmez.
+
+### Glokomda α2 agonistleri
+Göz içi basıncı, siliyer cismin yaptığı aköz hümörün yapım ve boşalım dengesine bağlıdır. Siliyer epiteldeki α<sub>2</sub> reseptörler uyarılınca cAMP azalır ve ==**aköz hümör yapımı düşer;**== göz içi basıncı iner. İki ilaç bu amaçla kullanılır ve sınav ikisini **kan-beyin bariyerini geçip geçmemeleriyle** ayırır:
+
+|= Glokomda kullanılan selektif α2 agonistleri
+|% 20 22 58
+| İlaç | Kan-beyin bariyeri | Özellikler
+| ==**Apraklonidin**== | ==**Geçmez**== | Klonidinin polar (amid grubu eklenmiş) türevidir; bu yüzden beyne ulaşmaz ve santral yan etki yapmaz. Lazer işlemleri sonrası basınç artışında ve kısa süreli kullanımda tercih edilir; uzun kullanımda allerjik konjonktivit sıktır
+| ==**Brimonidin**== | ==**Geçer**== | Daha lipofiliktir; aköz yapımını azaltmanın yanında uveoskleral boşalımı da artırır. Santral etkileri vardır: yorgunluk, uyku hâli, ağız kuruluğu; süt çocuklarında apne ve bilinç baskılanması yapabildiği için küçük çocuklarda kullanılmaz
+
+Seçeneklerde çıkan öteki ilaçlar başka gruplardandır: **klonidin** santral etkili antihipertansiftir ve göze damlatılmaz, **midodrin** ortostatik hipotansiyonda kullanılan bir α<sub>1</sub> agonisti ön ilacıdır, **prokaterol** β<sub>2</sub> agonistidir, **ritodrin** tokolitiktir (11.4), **metaraminol** bir vazopresördür. Bu iki ilaç da sunumlarda geçmez.
+
+@BIL Timolol mu, brimonidin mi? | Glokomda göz içi basıncını iki yoldan düşürmek mümkündür: yapımı azaltmak ya da boşalımı artırmak. Yapımı azaltanlar β blokerler (timolol, 10.3), α<sub>2</sub> agonistleri (apraklonidin, brimonidin) ve karbonik anhidraz inhibitörleridir. Boşalımı artıranlar prostaglandin analogları (latanoprost, günümüzde ilk seçenek), pilokarpin ve kısmen brimonidindir. Adrenalin ve ön ilacı dipivefrin (9.3) yapımı azaltan eski seçeneklerdir.
+
+@DIKKAT Santral etkili sempatolitiklerde dikkat edilecekler | Yatışma, ağız kuruluğu, bradikardi ve sodyum-su tutulması bu grubun ortak yan etkileridir; genellikle bir diüretikle birlikte verilirler.;; Klonidin ve β blokerler azaltılarak kesilir; ani kesilme rebound hipertansiyon yapar.;; Metildopa Coombs testini pozitifleştirebilir, hemolitik anemi ve karaciğer enzim yüksekliği yapabilir; buna karşın gebelikte en çok veri bu ilaçtadır.;; Brimonidin küçük çocuklarda apne yapabilir; apraklonidin uzun kullanımda alerjik konjonktivite yol açar.
+
+## 10.2 α blokerler
+### Seçici olmayan α blokerler
+**Fenoksibenzamin.**
+1. ==Hem α<sub>1</sub> hem α<sub>2</sub> reseptörlere **kovalent** bağlanır: blokaj **non-kompetitif ve geri dönüşsüzdür.**== Agonist dozu ne kadar artırılırsa artırılsın blokaj aşılamaz.
+2. Etkisi, hücre yeni reseptör yapana kadar, yaklaşık **24 saat** sürer.
+3. Biyotransformasyonla etkin hâle geçtiği için etkisi birkaç saat sonra başlar.
+4. ==**Feokromositoma tedavisinde kullanılır;**== akut hipertansiyon denetiminde etkilidir.
+5. α<sub>1</sub> blokajı periferik direnci düşürür; α<sub>2</sub> blokajı (presinaptik freni kaldırdığı için) noradrenalin salınımını ve kalp debisini artırır. Periferik direncin düşmesi ayrıca **refleks taşikardi** yapabilir.
+6. Reseptör blokajının yanında ==**noradrenalinin sinir ucuna nöronal geri alımını (uptake 1) da engeller.**== Bu, sinaptik aralıkta kalan noradrenalini artırır; sınavda "nöronal geri alımı inhibe ederek sempatomimetik etkiyi güçlendiren ilaç" sorusunun yanıtı budur. Tiramin bu taşıyıcının **substratıdır,** inhibitörü değildir (9.6); rezerpin ve tetrabenazin kesecik taşıyıcısını (VMAT) engeller.
+7. İstenmeyen etkileri: postüral hipotansiyon, burun tıkanıklığı, bulantı, ejakülasyon bozukluğu.
+
+**Feokromositomada neden önce α bloker?** Tümörün saldığı adrenalin hem α<sub>1</sub> (damar daralması) hem β<sub>2</sub> (damar genişlemesi) etkilidir. Önce β bloker verilirse β<sub>2</sub> genişlemesi ortadan kalkar, α<sub>1</sub> daralması karşılıksız kalır ve tansiyon fırlar. Önce α bloker verilirse damar daralması engellenir; gerekirse taşikardi için sonra β bloker eklenir.
+
+**Adrenalinin ters çevrilmesi.** ==α blokerler **adrenalinin** kan basıncı etkisini tersine çevirir, **noradrenalininkini çevirmez.**== Nedeni basittir: α blokajından sonra adrenalinin geriye kalan β<sub>2</sub> etkisi görünür olur ve damarlar genişler, tansiyon düşer. Noradrenalinin β<sub>2</sub> etkisi çok zayıf olduğu için (9.3) α blokajından sonra yalnızca daraltıcı etkisi engellenmiş olur, tersine dönme olmaz.
+
+**Fentolamin.** Etkisi fenoksibenzamine benzer, ama reseptörü ==**kompetitif (yarışmalı)**== bloke eder ve etkisi kısa sürer. ==Hem α<sub>1</sub> hem α<sub>2</sub> reseptörlerin yarışmalı antagonistidir ve ayrıca **serotonin reseptörlerini de bloke eder.**== Bu özellik sınavda tek başına ayırt edici olarak sorulmuştur: prazosin yalnız α<sub>1</sub>, yohimbin yalnız α<sub>2</sub> blokeridir; esmolol ve propranolol β blokeridir. Fentolamin feokromositomada, damar dışına kaçan noradrenalin infüzyonunun yaptığı doku iskemisinde ve ilaçla oluşan hipertansif krizlerde kullanılır.
+
+**Ergot alkaloidleri.** Çavdar gibi tahıllarda yaşayan ==*Claviceps purpurea* (çavdar mahmuzu)== adlı mantarın ürettiği alkaloidlerdir.
+- α reseptörleri **yarışmalı** olarak bloke ederler, ama etkileri karmaşıktır: dopaminerjik ve serotonerjik reseptörleri de etkilerler.
+- ==Uterus ve damar düz kaslarını güçlü biçimde büzer ve uterus hareketlerini artırırlar.==
+- Kullanım: **doğum sonu uterus kanamalarının denetimi,** migren, Parkinson hastalığı ve hiperprolaktinemi (bromokriptin ve kabergolin dopamin agonisti türevleridir).
+- İstenmeyen etkileri: baş dönmesi, miyozis, parestezi (karıncalanma). Aşırı dozda yaygın damar daralmasıyla uzuvlarda iskemi ("ergotizm") görülür.
+
+### α1 seçici blokerler
+Prazosin, terazosin, doksazosin, alfuzosin, tamsulosin, silodosin. Adlarının "-zosin" ya da "-osin" ile bitmesi tanımayı kolaylaştırır.
+- α<sub>1</sub> blokajı, başta damarlar olmak üzere düz kasların kasılmasını önler: **periferik direnç azalır.**
+- **Antihipertansif** olarak kullanılırlar. İlk dozda tansiyon beklenenden fazla düşebilir: **ilk doz senkobu.** Bu yüzden ilk doz düşük ve yatarken verilir.
+- Konjestif kalp yetmezliğinde ard yükü azaltmak için kullanılabilirler.
+- ==**Benign prostat hiperplazisinde (BPH)**== prostat ve mesane boynundaki düz kas tonusunu azaltarak idrar akımını kolaylaştırırlar; ==**özellikle tamsulosin**== bu amaçla kullanılır. Tamsulosin ve silodosin prostattaki α<sub>1A</sub> alt tipine seçicidir; bu yüzden tansiyon üzerine etkileri görece azdır. Sınavda "α<sub>1</sub> blokajı yoluyla prostatik hiperplaziye bağlı belirtileri azaltan ilaç" tamsulosindir; dopamin ve fenilefrin agonisttir, salbutamol β<sub>2</sub> agonisti, labetalol α ve β blokeridir (10.4) ve BPH'de kullanılmaz.
+- İstenmeyen etkileri: ortostatik hipotansiyon, ilk doz senkobu, refleks taşikardi, cinsel işlev bozukluğu (retrograd ejakülasyon). Tamsulosin kullananlarda katarakt ameliyatı sırasında iris gevşeyip dalgalanabilir (gevşek iris sendromu); bu yüzden ameliyattan önce ilaç sorulur.
+
+### α2 seçici blokerler
+Yohimbin, rovolsin, korinantin, piperoksan. ==Yohimbin, **yohimbe ağacından** elde edilen bir alkaloittir.==
+1. Presinaptik α<sub>2</sub> reseptörü bloke eder. Bu reseptör salınımın frenidir; freni bloke etmek **noradrenalin salınımını artırır** ("inhibitörün inhibisyonu").
+2. α<sub>2</sub> reseptörler ağırlıklı olarak presinaptik nöronlarda ve merkezi sinir sisteminde bulunduğundan blokajda **santral etkiler ön plandadır:** uyarılabilirlik artar, kan basıncı yükselir, tremor görülebilir.
+3. Erektil işlev bozukluğunda ve vücut yağ oranını azaltmak amacıyla gıda takviyesi olarak satılır; farmakolojik tedavide nadiren kullanılır.
+
+## 10.3 β blokerler: ortak özellikler ve yan etkiler
+### Ortak özellikler
+β blokerler yapı olarak izoproterenole (β seçici katekolamin, 9.3) benzer ve β adrenerjik reseptörleri ==**yarışmalı antagonist**== etkiyle bloke ederler. Adları **"-olol"** ile biter.
+- Kullanım alanları: anjina pektoris, aritmiler, miyokart enfarktüsü, hipertansiyon, glokom, migren ve hipertiroidi.
+- ==Kan basıncını **α reseptörleri etkilemeden** düşürürler; bu yüzden **postüral hipotansiyon yapmazlar.**==
+- Alt tip seçicilikleri farklıdır ve farmakolojik etki buna göre değişir: β<sub>1</sub> kalp; β<sub>2</sub> bronşlar, damarlar, uterus; β<sub>3</sub> yağ dokusu.
+- ==**İntrinsik sempatomimetik etki (İSE)**== taşıyanlar **parsiyel agonisttir:** endojen maddeye benzer ama düşük düzeyde etki oluştururlar; reseptöre bağlanarak endojen maddenin etkisini azaltır, yani antagonist gibi davranırlar.
+- ==**Membran stabilize edici etki (MSE)**== taşıyanlar sodyum kanalını bloke eder (lokal anestezik etki) ve bu yolla da antiaritmik etki gösterir.
+
+|= β blokerlerin ek etkileri
+|% 34 66
+| Ek etki | İlaçlar
+| **NO salınımını artırma** | ==Nebivolol, seliprolol, karteolol, nipradilol==
+| **Kalsiyum kanalı blokajı** | ==**Karvedilol**==, betaksolol, bevantolol
+| **Antioksidan ve antiproliferatif** | ==Karvedilol==
+| **β<sub>2</sub> agonistik etki** | ==Seliprolol==, karteolol, bopindolol
+| **İSE (parsiyel agonist)** | Asebutolol, ==**pindolol** (İSE'si en güçlü olan)==
+| **α<sub>1</sub> blokajı** | ==Labetalol, karvedilol== (10.4)
+
+İSE'si olanlarda miyokardı baskılayıcı, iletiyi yavaşlatıcı ve bronş daraltıcı etkiler daha azdır; orta derecede bradikardisi olan hipertansiflerde ve diyabetiklerde kullanılabilirler.
+
+### Seçici olmayan β blokerler: propranolol
+**Kalp-damar etkileri.** Negatif kronotrop ve inotrop etkili, güçlü bir antihipertansiftir. Presinaptik noradrenalin salınımını engeller; SA ve AV ileti yavaşlar, kasılma gücü azalır. Böbrekten renin salınımını azaltır. β<sub>2</sub> blokajıyla damar genişlemesini önler. Debiyi ve sistolik basıncı düşürerek kalbin iş yükünü ve enerji tüketimini azaltır; sempatik etkinliğin arttığı durumlarda etkileri daha belirgindir.
+**Kullanım.** Anjina tedavisinde kullanılır: iskemik koroner bölgelerin perfüzyonunu artırır, enfarktüste ve koroner kalp yetmezliğinde etkilidir. Otomatisiteyi azaltıp ritim düzensizliklerini engeller. Tiroid hastalığında, migren profilaksisinde ve endişe (performans kaygısı) durumunda yararlıdır.
+**İstenmeyen etkiler.** Böbrek kan akımının azalması sodyum tutulmasına yol açabilir; yanında diüretik gerekebilir. β<sub>2</sub> blokajıyla bronkokonstriksiyon yapabilir, astımda kullanılmamalıdır. AV bloğa ve konjestif kalp yetmezliğine yol açabilir. İlk geçiş etkisine uğrar ve güçlü lokal anestezik (MSE) etkisi vardır. **Aniden bırakılmamalı, azaltarak kesilmelidir:** uzun kullanımda β reseptörler çoğaldığı için ani kesilme anjina ve aritmiyi tetikler.
+**Öteki seçici olmayanlar.** ==**Nadolol**un etki süresi çok uzundur.== ==**Timolol,** aköz hümör yapımını azalttığı için açık açılı glokomda topikal kullanılır== (10.1 kutusu). Sotalol ayrıca potasyum kanalını bloke eden bir antiaritmiktir.
+
+### β1 seçici (kardiyoselektif) blokerler
+Metoprolol, atenolol, bisoprolol, esmolol, nebivolol, betaksolol, asebutolol. β<sub>1</sub> reseptörlerini, β<sub>2</sub>'yi etkiledikleri dozun ==**50-100'de biri**== dozda etkileyerek seçici blokaj yaparlar; **yüksek dozda seçicilik azalır.** β<sub>2</sub> blokajı yapmadıkları için:
+- bronkokonstriksiyona yol açmazlar,
+- glukoz metabolizmasını bozmazlar,
+- el ve ayaklarda periferik direnç artışına bağlı üşüme yapmazlar.
+
+Bu nedenle ==astım ve diyabet gibi hastalığı olanlarda seçici olmayan β blokerlere tercih edilirler.== ==**Esmolol**un yarılanma ömrü çok kısadır;== kısa süreli etki istenen cerrahi ve tanı işlemlerinde damar içinden uygulanır.
+
+**Lipofiliklik ve beyin.** β blokerler yağda çözünürlüklerine göre de ayrılır. **Propranolol ve metoprolol lipofiliktir:** kan-beyin bariyerini geçer, canlı rüyalar, uyku bozukluğu, yorgunluk, bilinç bulanıklığı ve ruh hâlinde bozulma yapabilir. ==**Atenolol** hidrofiliktir ve beyne geçişi çok azdır;== bu yüzden ==psikiyatrik yakınması olan (örneğin şizofreni tanılı) bir hipertansiyon hastasında öncelikle düşünülecek β bloker atenololdür.== Atenolol ayrıca β<sub>1</sub> seçicidir ve böbrekten atılır. Bu ayrım sunumlarda yer almaz.
+
+### β blokajın istenmeyen etkileri
+|= β blokajın hangi etkisi hangi reseptörden?
+|% 26 74
+| Reseptör | Sonuç
+| **β<sub>1</sub> blokajı** | ==Bradikardi, AV blok, kalp debisinin düşmesi, kalp yetmezliğinin ortaya çıkması== ya da ağırlaşması; renin azalması
+| **β<sub>2</sub> blokajı** | ==Bronkokonstriksiyon; glikojen yıkımının ve glukagon yanıtının bozulması (diyabetin kötüleşmesi, hipoglisemiden çıkışın gecikmesi, hipoglisemideki taşikardinin maskelenmesi);== el ve ayaklarda üşüme, Raynaud belirtilerinin artması
+| **Santral (lipofilik olanlar)** | Canlı rüyalar, uykusuzluk, yorgunluk, ruh hâlinde bozulma
+| **Kesilme** | Ani bırakmada reseptör sayısının artmış olmasına bağlı anjina, aritmi ve tansiyon yükselmesi
+
+==**Aritminin artması β<sub>1</sub> blokajın yan etkisi değildir;**== tersine β<sub>1</sub> blokajı otomatisiteyi ve iletiyi yavaşlatarak **antiaritmik** etki yapar. Bu yüzden "β<sub>1</sub> blokajın advers etkisi değildir" sorusunun yanıtı aritmi artışıdır; bradikardi, AV blok, debinin düşmesi ve kalp yetmezliği gerçek yan etkilerdir.
+
+**Hipoglisemi ve β blokaj.** Diyabetik bir hastada kan şekeri düştüğünde vücut iki yolla tepki verir: adrenalin karaciğerde glikojen yıkımını başlatır (β<sub>2</sub>) ve kalbi hızlandırarak hastayı uyarır. ==β<sub>2</sub> blokajı bu iki korumayı birden bozar: şekerin yükselmesi gecikir, hastanın hissettiği çarpıntı silikleşir== ve hipoglisemi fark edilmeden derinleşir. Terleme muskarinik olduğu için sürer; hastaya "çarpıntı olmasa da terleme uyarı işaretidir" denir. Klinikte saf bir β<sub>2</sub> bloker kullanılmaz; bu özellik β<sub>2</sub>'yi de bloke eden **seçici olmayan** β blokerlerin özelliğidir (Notlar).
+
+## 10.4 α ve β blokerler: labetalol ve karvedilol
+Bu iki ilaç β blokajının yanı sıra ==**α<sub>1</sub> blokajı**== da yaparak periferik direnci düşürür. Böylece β blokerlerin tek başına yaptığı "damar direnci artışı" sorunu ortadan kalkar.
+- ==Periferik direncin artmasının istenmediği **gebeler, yaşlılar ve siyahi** hipertansiyon hastalarında yararlıdırlar;== siyahilerde β bloker tedavisine yanıt genellikle yetersizdir.
+- **Labetalol:** ==Seçici olmayan β blokajı yanında tedavi dozunda α<sub>1</sub> blokajı da yapar.== ==Ani hipotansif etki gereken **hipertansif acillerde** ve feokromositomada yararlıdır; gebelerde hidralazine seçenek olarak kullanılabilir.== Kontrollü bir kan basıncı düşüşü sağlanır, ==**uteroplasental perfüzyon korunur ve refleks taşikardi önlenir**== (refleksin son durağı olan β<sub>1</sub> reseptörü zaten blokedir). Serum glukoz ve lipit düzeylerini etkilemez. Bu özellikler onu gebeliğin 32. haftasında hipertansif acil tablosundaki hastada en uygun seçenek yapar (7.6): prazosin ve fenoksibenzamin yalnız α blokeridir ve refleks taşikardi yapar, propranolol uteroplasental akımı azaltabilir ve tek başına yeterli hızda denetim sağlamaz, yohimbin ise α<sub>2</sub> blokeridir ve tansiyonu **yükseltir.**
+- **Karvedilol:** ==Seçici olmayan β blokajı, α<sub>1</sub> blokajı ve ayrıca **kalsiyum kanalı blokajı** yapar;== antioksidan ve antiproliferatif etkisiyle kalp-damar riski olan lipit peroksidasyonunu ve damar duvarı kalınlaşmasını azaltır. Kalp yetmezliğinde yaşam süresini uzatan β blokerlerdendir.
+
+==**Kardiyoselektif olmayan (seçici olmayan) β bloker**== sorularında yanıt, seçeneklere göre **labetalol** ya da **karvedilol** olur; çünkü öteki seçenekler ya β<sub>1</sub> seçicidir (bisoprolol, metoprolol, atenolol, esmolol, nebivolol, ==seliprolol==) ya da β blokeri bile değildir (prazosin α<sub>1</sub>, fenoksibenzamin seçici olmayan α blokeri). Seliprolol β<sub>1</sub> seçicidir ve ayrıca β<sub>2</sub> agonistik etki taşır; bu yüzden "seçici olmayan" grubuna girmez.
+
+@KLINIK Hangi hastaya hangi sempatolitik? | Gebelikte kronik hipertansiyon: metildopa (ya da labetalol, nifedipin); gebelikte hipertansif acil: labetalol.;; Feokromositoma: önce α bloker (fenoksibenzamin, ameliyat öncesi; akut krizde fentolamin), gerekirse sonra β bloker; sentezi durdurmak gerekirse metitirozin.;; Astımlı hipertansif: β<sub>1</sub> seçici bloker ya da başka bir grup; seçici olmayan β blokerden kaçının.;; Diyabetik hipertansif: β<sub>1</sub> seçici ya da İSE'li bloker; hipoglisemi uyarı belirtilerini anlatın.;; Prostat büyümesi olan hipertansif: tamsulosin yakınmayı azaltır, ama tek başına antihipertansif olarak yeterli değildir.;; Psikiyatrik yakınması olan hipertansif: hidrofilik bir β bloker (atenolol).
+
+## 10.5 Adrenerjik nöron blokerleri
+Bu ilaçlar adrenerjik sinir ucundan noradrenalin salınımını azaltarak ya da önleyerek ==**tam sempatolitik**== etki oluşturur. Postsinaptik reseptörleri etkilemedikleri için:
+- ==**doğrudan etkili sempatomimetiklerin etkisini engelleyemezler**== (reseptör boştadır ve uyarılabilir),
+- **dolaylı etkili olanların** etkisini azaltır ya da tümüyle önlerler (salınacak noradrenalin kalmamıştır; 9.6).
+
+**Rezerpin.** Bitkisel bir alkaloittir (*Rauwolfia serpentina*).
+1. ==Veziküler amin pompasını (VMAT) **geri dönüşsüz** bloke eder;== noradrenalin, dopamin ve serotoninin sitoplazmadan depo keseciklerine taşınmasını engeller.
+2. Sinir ucu sitoplazmasında kalan noradrenalin **MAO** tarafından parçalanır; depolar boşalır.
+3. Salınan noradrenalin azalır, sempatik etkinlik zayıflar: kan basıncı ve kalp atım hızı düşer.
+4. Etki yavaş başlar ve uzun sürer; ilaç bırakıldıktan günler sonra bile etkisi vardır (yeni kesecik ve taşıyıcı yapımı gerekir).
+5. Öteki tedavilerin başarılı olmadığı hipertansiyon hastalarında kullanılır.
+6. Merkezi sinir sisteminde de amin depolarını boşalttığı için **depresyon** (serotonin ve noradrenalin azalması) ve **ekstrapiramidal belirtiler, parkinsonizm** (dopamin azalması) yapabilir.
+
+**Guanetidin.** Depolardaki noradrenalinin salıverilmesini engelleyerek kan basıncını ve atım hızını düşürür. Mide-bağırsak sisteminde parasempatik tonus göreli olarak artar (ishal). ==Bazik yapısı nedeniyle merkezi sinir sistemine geçemez;== bu yüzden rezerpinin santral yan etkileri görülmez. Hipertansiyon tedavisinde artık nadiren kullanılır. İstenmeyen etkileri ortostatik hipotansiyon ve erkeklerde cinsel işlev bozukluğudur. Sinir ucuna **NET ile** girdiği için kokain ve trisiklik antidepresanlar etkisini ortadan kaldırır.
+
+**Metitirozin (α-metiltirozin).** ==Tirozin hidroksilazı engeller== ve katekolamin sentezini **hız kısıtlayıcı basamakta** durdurur (9.1); sinir ucunda ve adrenal medullada yapılan katekolamin miktarı azalır. Ameliyat edilemeyen ya da ameliyat öncesi hazırlık yapılan feokromositomalı hastalarda kullanılır. ==Sınavda "adrenerjik nöron blokeri" olarak metitirozin sorulmuştur:== reseptöre değil, nöronun içindeki üretime etki eder. Seçeneklerdeki fenoksibenzamin ve terazosin α **reseptör** blokeridir, adrenalin agonisttir, amfetamin dolaylı etkili sempatomimetiktir. Metitirozin sunumlarda geçmez (Notlar).
+
+**Kokain neden bu listede?** Sunumun sınıflamasında kokain de nöron blokerleri arasında sayılır. Bu sınıflama **etkinin yönüne göre değil, etki yerine göre** yapılmıştır: kokain postsinaptik reseptöre değil, sinir ucundaki taşıyıcıya (NET) etki eder. Ancak sonucu sempatolitik değildir; geri alımı engellediği için sinapsta noradrenalin birikir ve etkisi **sempatomimetiktir** (9.6). Bu ayrımı akılda tutmak gerekir (Notlar).
+
+### Sempatolitiklerin ortak istenmeyen etkileri
+- Kan basıncında düşme ve ortostatik hipotansiyon
+- Kan hacminde artma ve sodyum tutulması (bu yüzden sıklıkla diüretikle birlikte verilirler)
+- Mide-bağırsak hareketlerinde artış ve ishal
+- Ekstrapiramidal etkiler (dopaminerjik nöron iletiminin aksaması)
+- Ejakülasyonun bozulması
+- Yatışma (sedasyon)
+- Burun tıkanması (mukoza damarlarındaki α<sub>1</sub> daralmasının kalkması)
+
+@MIT
+"α<sub>2</sub> agonisti sempatik sistemi uyarır." | α<sub>2</sub> reseptör baskılayıcıdır; beyin sapında uyarılması sempatik çıkışı azaltır. Klonidin ve metildopa bu yüzden antihipertansiftir.
+"β bloker her hastada tansiyonu güvenle düşürür." | Feokromositomada tek başına β bloker tansiyonu fırlatır; önce α blokajı gerekir.
+"Kardiyoselektif β bloker astımlıda tümüyle güvenlidir." | Seçicilik dozla kaybolur; yüksek dozda β<sub>2</sub> de bloke olur ve bronkospazm gelişebilir.
+"β blokeri bırakmak zararsızdır." | Uzun kullanımda reseptör sayısı arttığı için ani kesilme anjina, aritmi ve tansiyon yükselmesine yol açar; azaltarak kesilir.
+"Glokom damlalarının hepsi aynı işi yapar." | Timolol, apraklonidin, brimonidin ve karbonik anhidraz inhibitörleri aköz yapımını azaltır; prostaglandin analogları ve pilokarpin boşalımı artırır.
+@/MIT
+
+### Ayırt etme tabloları
+|= Karıştırılan ilaç çiftleri
+|% 30 70
+| Çift | Fark
+| **Klonidin / yohimbin** | Klonidin α<sub>2</sub> **agonisti** (tansiyonu düşürür); yohimbin α<sub>2</sub> **blokeri** (tansiyonu yükseltir)
+| **Apraklonidin / brimonidin** | İkisi de glokomda aköz yapımını azaltan α<sub>2</sub> agonistidir; apraklonidin kan-beyin bariyerini **geçmez,** brimonidin **geçer**
+| **Rilmenidin / klonidin** | Rilmenidin imidazolin I<sub>1</sub> reseptörüne seçicidir, yatışma ve ağız kuruluğu daha azdır; klonidin ağırlıklı α<sub>2</sub> agonistidir
+| **Fenoksibenzamin / fentolamin** | İkisi de seçici olmayan α blokeridir; fenoksibenzamin **geri dönüşsüz ve kovalent** (~24 saat), fentolamin **yarışmalı ve kısa** etkilidir, ayrıca serotonin antagonistidir
+| **Prazosin / tamsulosin** | İkisi de α<sub>1</sub> blokeridir; tamsulosin prostattaki α<sub>1A</sub> alt tipine seçicidir ve BPH'de tercih edilir
+| **Labetalol / karvedilol** | İkisi de α<sub>1</sub> + seçici olmayan β blokeridir; labetalol hipertansif acilde ve gebelikte, karvedilol kalp yetmezliğinde öne çıkar; kalsiyum kanalı blokajı karvedilolde vardır
+| **Rezerpin / guanetidin** | Rezerpin VMAT'ı bloke eder, merkezi sinir sistemine geçer (depresyon, parkinsonizm); guanetidin salınımı engeller, bazik olduğu için beyne geçmez
+| **Metitirozin / rezerpin** | Metitirozin katekolamin **sentezini** (tirozin hidroksilaz), rezerpin **depolanmasını** (VMAT) engeller
+
+@YENISORULAR
+@YENISORU
+T: Feokromositomada ilaç sırası
+S: Feokromositoma tanısı alan bir hastada ameliyat öncesi hazırlıkta ilk olarak aşağıdakilerden hangisi başlanmalıdır?
+A) Propranolol
+B) Fenoksibenzamin
+C) Klonidin
+D) Atenolol
+E) Rilmenidin
+D: B
+X: B doğrudur. Tümörün saldığı adrenalin hem α1 hem β2 etkilidir. Önce α blokajı yapılırsa damar daralması engellenir ve tansiyon düşer; fenoksibenzamin geri dönüşsüz blokajıyla bu amaçla kullanılır.
+X: A ve D yanlıştır: tek başına β bloker β2 damar genişlemesini ortadan kaldırır, α1 daralması karşılıksız kalır ve hipertansif kriz gelişir. C ve E santral etkili sempatolitiklerdir; tümörden kana salınan katekolaminin çevresel etkisini engellemezler.
+T: Rezerpin ve doğrudan etkili ilaç
+S: Rezerpin kullanan bir hastada aşağıdaki ilaçlardan hangisinin etkisi beklenen düzeyde korunur?
+A) Tiramin
+B) Amfetamin
+C) Efedrin
+D) Fenilefrin
+E) Metilfenidat
+D: D
+X: D doğrudur. Rezerpin keseciklerdeki noradrenalin depolarını boşaltır, ama postsinaptik reseptörleri etkilemez. Fenilefrin doğrudan etkili bir α1 agonistidir ve reseptörü kendisi uyarır; etkisi korunur, hatta reseptör duyarlılığı arttığı için artabilir.
+X: A, B, C ve E dolaylı ya da karma etkilidir; etkileri salınacak noradrenaline bağlıdır. Depolar boş olduğu için yanıt azalır.
+T: Glokomda α2 agonisti seçimi
+S: Glokom tedavisinde aköz hümör yapımını azaltan, ancak kan-beyin bariyerini geçtiği için yorgunluk ve uyku hâli yapabilen selektif α2 agonisti aşağıdakilerden hangisidir?
+A) Apraklonidin
+B) Brimonidin
+C) Timolol
+D) Midodrin
+E) Pilokarpin
+D: B
+X: B doğrudur. Brimonidin apraklonidine göre daha lipofiliktir, kan-beyin bariyerini geçer ve santral yan etkiler yapar; süt çocuklarında apne riski nedeniyle kullanılmaz.
+X: A kan-beyin bariyerini geçmez. C bir β blokerdir, α2 agonisti değildir. D ortostatik hipotansiyonda kullanılan α1 agonisti ön ilacıdır. E muskarinik agonisttir ve boşalımı artırarak etki eder.
+T: β bloker ve hipoglisemi
+S: İnsülin kullanan bir diyabet hastasında, hipoglisemi sırasındaki uyarıcı belirtileri silikleştirdiği ve kan şekerinin yükselmesini geciktirdiği için en çok kaçınılması gereken ilaç aşağıdakilerden hangisidir?
+A) Bisoprolol
+B) Propranolol
+C) Doksazosin
+D) Pindolol
+E) Nebivolol
+D: B
+X: B doğrudur. Propranolol seçici olmayan bir β blokerdir: β2 blokajı karaciğerde glikojen yıkımını ve glukagon yanıtını bozar, β1 blokajı hipoglisemideki çarpıntıyı maskeler. İki etki birlikte hipoglisemiyi hem derinleştirir hem gizler.
+X: A ve E β1 seçicidir, D ise intrinsik sempatomimetik etkisi nedeniyle metabolik etkisi en az olanlardandır; üçü de propranololden güvenlidir. C bir α1 blokeridir ve glukoz metabolizmasını bu yolla bozmaz.
+T: Santral etkili sempatolitiğin kesilmesi
+S: Altı aydır klonidin kullanan bir hasta ilacını üç gün önce kendiliğinden bırakmış; 210/120 mmHg tansiyon, taşikardi, terleme ve huzursuzlukla başvuruyor. Bu tablonun mekanizması aşağıdakilerden hangisidir?
+A) α2 reseptörlerin geri dönüşsüz blokajı
+B) Frenin kalkmasıyla dolu depolardan aşırı noradrenalin salınması
+C) Tirozin hidroksilazın uyarılması
+D) Renin salınımının baskılanması
+E) Böbrek kan akımının artması
+D: B
+X: B doğrudur. Klonidin kullanılırken presinaptik fren sürekli uyarıldığı için salınım azalır, depolar dolu kalır ve reseptörler duyarlılaşır. İlaç birden kesilince fren kalkar; bol noradrenalin duyarlı reseptörlere çarpar ve tansiyon tedavi öncesinin de üzerine çıkar. Bu yüzden ilaç azaltılarak kesilir.
+X: A yanlıştır: klonidin agonisttir, blokaj yapmaz. C ve E tabloyu açıklamaz. D renin azalması tansiyonu düşürürdü, yükseltmezdi.
+@/YENISORU
+
+@OZET
+- Sempatolitikler reseptörü (α, β blokerler) ya da nöronu (nöron blokerleri) hedefler; nöron blokerleri tam sempatolitik etki yapar ve doğrudan etkili sempatomimetikleri engelleyemez.
+- Santral α2 agonistleri (klonidin, metildopa, guanabenz, guanfasin) beyin sapında sempatik çıkışı azaltır. Klonidin opioid ve benzodiyazepin yoksunluğunda kullanılır; ani kesilmesi rebound hipertansiyon yapar. Metildopa ön ilaçtır, α-metilnoradrenaline dönüşür, böbrek kan akımını korur ve gebelikte tercih edilir.
+- Rilmenidin imidazolin I1 reseptörü üzerinden etkilidir; yohimbin α2 agonisti değil blokeridir; indoramin santral etkili değildir.
+- Glokomda apraklonidin kan-beyin bariyerini geçmez, brimonidin geçer; ikisi de aköz yapımını azaltır.
+- Fenoksibenzamin geri dönüşsüz, kovalent, seçici olmayan α blokeridir (feokromositoma) ve nöronal geri alımı da engeller; fentolamin yarışmalıdır ve serotonin antagonistidir. α blokaj adrenalinin etkisini tersine çevirir, noradrenalininkini çevirmez.
+- α1 blokerleri (prazosin, tamsulosin) periferik direnci düşürür ve BPH'de idrar akımını kolaylaştırır; ilk doz senkobu görülebilir. Ergot alkaloidleri Claviceps purpurea'dan gelir, uterusu ve damarları büzer.
+- β blokerler kan basıncını α reseptörleri etkilemeden düşürür, postüral hipotansiyon yapmaz. İSE: asebutolol, pindolol (en güçlü). Ek etkiler: NO (nebivolol, seliprolol), kalsiyum kanalı (karvedilol, betaksolol), β2 agonistik (seliprolol). Nadolol uzun etkili, timolol glokomda topikal, esmolol çok kısa etkilidir.
+- β1 blokajın yan etkileri bradikardi, AV blok, debi düşmesi ve kalp yetmezliğidir; aritmi artışı değildir. β2 blokajı diyabeti kötüleştirir ve hipoglisemideki taşikardiyi maskeler. Atenolol hidrofiliktir, beyne geçmez.
+- Labetalol ve karvedilol seçici olmayan β + α1 blokeridir. Labetalol hipertansif acilde ve gebelikte (kontrollü düşüş, uteroplasental perfüzyonun korunması, refleks taşikardinin önlenmesi), karvedilol kalsiyum kanalı blokajı ve antioksidan etkisiyle kalp yetmezliğinde öne çıkar.
+- Rezerpin VMAT'ı geri dönüşsüz bloke eder (depresyon, parkinsonizm); guanetidin salınımı engeller ve beyne geçmez; metitirozin tirozin hidroksilazı engelleyerek sentezi durdurur ve sınavda adrenerjik nöron blokeri sayılmıştır.
+@/OZET
+
+@SORULAR
