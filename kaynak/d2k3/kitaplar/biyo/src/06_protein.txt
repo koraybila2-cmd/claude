@@ -1,0 +1,121 @@
+# Bölüm 6 · "Proteinlerin Sindirimi" sunumu (Dr. Mustafa Yılmaz, 2025) | Proteinlerin Sindirimi ve Aminoasitlerin Emilimi
+> Bu yıl klasöre henüz yüklenmediği için bu bölüm geçen yılın sunumundan yazıldı. En çok sorulan iki fikir: proteazlar **zimojen** olarak yapılır ve hücre dışında etkinleşir; peptit bağının kırılmasının özü **elektron hareketidir**, su yalnız son adımda girer.
+
+## 6.1. Proteinin sindirime hazırlanması
+Doğal protein sindirime **dirençlidir**: katlanmış yapıda peptit bağları içeride kalır. Pişirmenin **ısısı** ve midenin **asidi** proteini **denatüre** eder. Denatürasyonda sekonder, tersiyer ve kuaterner yapı (hidrojen bağları) bozulur; **primer yapı ve peptit bağları sağlam kalır**, yalnız proteazların önüne açılır. Hayvansal globüler proteinler tam sindirilir; keratin gibi lifli proteinler kısmen; bazı bitkisel proteinler ise sindirilemeyen **selüloz kabuk** içinde korunur [[Proteinler · s. 2]].
+| Faz | Uyaran | Olan |
+| Nörojenik (sefalik) | Görme, koku, tat; vagus | Pepsinojen, HCl ve gastrin salgısı |
+| Gastrik | Asit | Pepsinojen → pepsin; kimus oluşumu |
+| İntestinal | Kimusun duodenuma girmesi | CCK ve sekretin; pankreas enzimleri |
+!F b11_08 w60 Mide, pankreas ve bağırsağın protein sindirimindeki payı :: Mide bezleri (HCl, pepsinojen, gastrin), pankreasın ekzokrin hücreleri (zimojen granüller) ve bağırsak villusları. :: Proteinler · s. 8
+
+## 6.2. Hormonlar ve HCl
+**Gastrin** antral G hücrelerinden (%90) ve duodenumdan (%10) salınır; yemekten 1 saat sonra iki katına çıkar. Uyaranları: antrumun gerilmesi, kısmen sindirilmiş protein (özellikle **glisin, triptofan, fenilalanin**), **alkol, kafein, kalsiyum ve vagus**. Asit, pepsinojen ve intrinsik faktör salgısını, mukoza kan akımını, motiliteyi ve mukoza büyümesini artırır [[Proteinler · s. 6-7]].
+**HCl'nin üç işi:** pepsini etkinleştirecek pH'ı sağlar, proteini denatüre eder, mikropları öldürür.
+**CCK** (uyaran: ≥9 karbonlu yağ asitleri, polipeptit ve aminoasitler): safra kesesini kasar, pankreas enzimlerini salgılatır, sekretinin bikarbonat etkisini güçlendirir, gastrin etkisini sonlandırır; ayrıca uyku, ısı düzeni ve ağrıyla ilişkilidir. **Sekretin** (uyaran: asit): bikarbonattan zengin pankreas sıvısı.
+
+## 6.3. Proteazların sınıflandırılması
+| Enzim | Tür | Kestiği yer | Yapıldığı yer |
+| **Pepsin** | Endopeptidaz (**aspartat** proteaz) | **Aromatik** ve dallı zincirli aa, metiyonin | Mide esas hücresi |
+| **Tripsin** | Endopeptidaz (**serin** proteaz) | **Lizin, arginin** (bazik) | Pankreas |
+| **Kimotripsin** | Endopeptidaz (serin proteaz) | **Aromatik**, apolar aa | Pankreas |
+| **Elastaz** | Endopeptidaz (serin proteaz) | **Glisin, alanin** (küçük) | Pankreas |
+| Karboksipeptidaz A | Ekzopeptidaz (**çinko**) | Karboksi ucu, hidrofobik | Pankreas |
+| Karboksipeptidaz B | Ekzopeptidaz (çinko) | Karboksi ucu, bazik | Pankreas |
+| **Aminopeptidaz** | Ekzopeptidaz | Amino ucu | **Bağırsak** |
+| Dipeptidaz, tripeptidaz | | Küçük peptitler | **Bağırsak** |
+| **Enteropeptidaz (enterokinaz)** | | Yalnız tripsinojen | **Bağırsak** |
+!H YÜKSEK OLASILIK: **Bağırsakta yapılanlar:** aminopeptidaz, dipeptidaz ve enterokinaz. **Midede:** pepsinojen. **Geri kalan hepsi pankreastan.** Derleme sorusu ("hangisi pankreas sıvısında bulunmaz?") bu cümleden çıktı: cevap **aminopeptidaz**.
+!P b11_21 1.3 Proteazların etki yerleri :: Endopeptidazlar zincirin içinden, aminopeptidaz ve karboksipeptidaz uçlardan keser. :: Proteinler · s. 21
+!P b11_34 0.6 Protein sindiriminin genel şeması :: Proteinden aminoaside: mide, pankreas ve bağırsak. :: Proteinler · s. 34
+
+## 6.4. Zimojenler: bıçağı kınında taşımak
+Zimojen granüllü ER'de yapılır ve üç boyutlu yapısına ulaşır, granülde depolanır, ekzositozla kanala salınır. Etkinleşme için bir parçasının **kopması** gerekir (kovalent değişiklik); bu **geri dönüşümsüzdür**. Bu yüzden durdurma işi ayrı **inhibitör proteinlere** düşer.
+| Zimojen | Etkinleştiren | Ayrıntı |
+| Pepsinojen | **HCl** ve pepsin (**otokataliz**) | 16-17. aminoasitler arası kopar. Asit COO⁻'yi COOH yapar, tuz köprüleri yıkılır, katalitik bölge açılır. Pepsin pH ≥6,5'te etkisizdir |
+| **Tripsinojen** | **Enteropeptidaz**, sonra tripsin (otokataliz) | N ucundan Val-(Asp)₄-Lys kopar (6-7. aa arası) |
+| Kimotripsinojen | **Tripsin** (15-16. aa) → π-kimotripsin; kendi kendini 14-15, 146-147, 148-149'dan keser → daha etkin ve kararlı **α-kimotripsin** | |
+| Proelastaz, prokarboksipeptidaz | **Tripsin** | |
+Zincirin anahtarı **enteropeptidaz → tripsin → diğerleri**dir. Bağırsakta ilk etkinleşen proteazın öncülü bu yüzden **tripsinojen**dir (2025-2026). Bağırsak öncesinde, midede ise ilk etkinleşen pepsinojendir; soru "**bağırsaklarında**" diyorsa cevap değişir.
+!F b11_15 w80 İnce bağırsakta zimojenlerin etkinleşmesi :: Enteropeptidazın başlattığı zincir: tripsin, kimotripsin, elastaz ve karboksipeptidazların etkinleşmesi ve kestikleri bağlar. :: Proteinler · s. 15
+!P b11_18 1 Tripsinojenin tripsine dönüşümü :: Tripsinojenin N ucundan Val-(Asp)₄-Lys parçasının enteropeptidazla kopması. :: Proteinler · s. 18
+!P b11_19 0.75 Kimotripsinojenin etkinleşmesi :: Kimotripsinojenin tripsin ve otolizle α-kimotripsine dönüşmesi. :: Proteinler · s. 19
+**Pankreas kendini nasıl korur?** (1) Enzimleri inaktif öncü olarak yapar. (2) **Pankreatik tripsin inhibitörü** (Mr 6.000) erken etkinleşen tripsini hemen bağlar. Dokuda ise **α₁-antiproteinaz** (Mr 53.000) başlıca **nötrofil elastazını** inhibe eder.
+
+## 6.5. Peptit bağı nasıl kırılır? Serin proteaz mekanizması
+Tripsin, kimotripsin ve elastazın etkin bölgesinde bir **katalitik üçlü** vardır: **His 57, Asp 102, Ser 195**. Dizide birbirinden uzaktırlar; katlanma onları yan yana getirir.
+1. Aspartat histidini, histidin serini hazırlar: serinin OH'ındaki proton histidine geçer, serin **oksijeni** güçlü bir nükleofil olur.
+2. Serin oksijeni peptit bağının **karbonuna saldırır**. Elektronlar kayar, bağ zayıflar.
+3. Bağ kopar, **birinci ürün** (amino uçlu parça) ayrılır. Zincirin kalanı serine kovalent bağlıdır (**açil-enzim** ara ürünü).
+4. **Su girer**; histidin sudan proton alır, OH açil grubuna saldırır.
+5. **İkinci ürün** ayrılır, enzim eski haline döner.
+!P b11_23 1 Kimotripsinin saldırısı :: Enzim-substrat kompleksi ve serinin peptit bağına saldırısı; birinci ürün ayrılır. :: Proteinler · s. 23
+!P b11_24 1 Suyun girişi :: Açil-enzim ara ürününe su girer. :: Proteinler · s. 24
+!P b11_25 1 İkinci ürünün ayrılması :: İkinci ürün ayrılır, enzim yenilenir. :: Proteinler · s. 25
+!F b11_22 w45 Tripsinin etkin bölgesi :: Tripsinin etkin bölgesinde Asp-102, His-57 ve Ser-195; bağlanma cebinde substratın lizini. :: Proteinler · s. 22
+!H YÜKSEK OLASILIK: Mekanizma üç kez soruldu. Doğru cümleler: serin peptit bağına yaklaşır; serinin **oksijeni** karbona saldırır; **elektron hareketi temeldir**; **su girer**; histidin ve aspartat etkin bölgededir. Yanlış cümleler: "**metil grubu transfer edilir**" (2025-2026), "yıkım bağırsak hücresinin **sitoplazmasında** gerçekleşir" (derleme; tripsin **lümende** çalışır).
+
+## 6.6. Sindirimin öteki yüzü
+Proteazlar yalnız diyet proteinlerini değil, **birbirlerini** ve dökülen bağırsak hücrelerini de sindirir; emilen protein bu yüzden diyetle alınandan fazla olabilir [[Proteinler · s. 26]]. Sindirim dışında da görevleri vardır: kollajenin olgunlaşması, fibrinojenin fibrine dönmesi (pıhtılaşma da bir serin proteaz zinciridir). Bütün proteazlar **hidrolaz** sınıfındandır.
+**Akut pankreatit.** Pankreas salgısının bağırsağa giden yolu tıkanır; tripsinojen pankreasın **içinde** otokatalizle etkinleşir, diğer zimojenleri açar ve bez kendini sindirir. Dayanılmaz ağrı yapar, ölümcül olabilir. **Sebepler: safra taşı, alkolizm, hiperlipidemi** (çok yüksek TAG). Tek bir yağlı akşam yemeği neden sayılmaz.
+!F b11_29 w50 Safra taşına bağlı pankreatit :: Ampulla Vateri'yi tıkayan taşın safra ve pankreas akışını engellemesi. :: Proteinler · s. 29
+
+## 6.7. Aminoasit ve peptit emilimi
+- **Serbest aminoasitler:** başlıca **Na⁺'a bağlı sekonder aktif taşıma** (glukoz gibi), bir bölümü kolaylaştırılmış difüzyonla. Fırçamsı kenarda en az 6 taşıyıcı vardır (nötral, prolin/hidroksiprolin, asidik, bazik, sistin...). Aynı taşıyıcıyı kullananlar **yarışır**.
+- **Dipeptit ve tripeptitler** hücreye girer, içeride aminoaside yıkılır.
+- **Büyük peptitler** az miktarda hücre içinden (transselüler) ya da arasından (paraselüler) bozulmadan geçebilir; antikor oluşturacak büyüklüktedirler ve **besin alerjisinin** temelidir.
+- Bağırsak hücresinde deaminasyon ve transaminasyon olur; aminoasit ve **amonyaktan zengin** kan **portal venle** karaciğere gider.
+!F b11_31 w45 Bağırsakta aminoasit emilimi :: Aminoasidin Na⁺ ile birlikte hücreye girişi, Na⁺/K⁺ pompası ve kolaylaştırılmış taşıyıcıyla portal vene çıkışı. :: Proteinler · s. 31
+= Denatürasyon peptit bağını kırmaz; hidrojen bağlarını bozar.
+= Bağırsakta yapılanlar: aminopeptidaz, dipeptidaz, enterokinaz. Pankreas sıvısında aminopeptidaz yoktur.
+= İlk etkinleşen: midede pepsinojen, bağırsakta tripsinojen (enteropeptidazla).
+= Serin proteaz üçlüsü: serin, histidin, aspartat. Temel olay elektron hareketi; su sonra girer; metil transferi yoktur.
+= Üretildikten sonra dışarıda etkinleşmesi gerekmeyen (sınav cevabı): sükraz.
+= Pankreatit nedenleri: taş, alkol, yüksek trigliserit, tripsinin otokatalizi.
+!Y 2,0,2,3,2|Derleme;2022-2023;2023-2024;2024-2025;2025-2026
+!Q
+? 2025-2026 | Mercimek çorbası ve hamsi buğulama ile akşam yemeğini yiyen bir kişinin barsaklarında ilk aktiflenen proteazı aşağıdakilerden hangisidir?
+* A) Tripsinojen · B) Proelastaz · C) Proenteropeptidaz · D) Prokarboksipeptidaz · E) Pepsinojen
++ A. Enteropeptidaz tripsinojeni tripsine çevirir; tripsin de diğerlerini açar.
+~ B ve D tripsin tarafından, yani **sonra** etkinleşir. C: enteropeptidaz fırçamsı kenarın enzimidir, sunumda zimojen basamağı sayılmaz. E midede etkinleşir; soru bağırsağı soruyor.
+@ 2025-2026 3. Kurul, biyokimya (cevap anahtarı: A)
+? 2025-2026 | Kimotripsin, patlıcan kebabındaki bir peptit bağını ortadan kaldırırken aşağıdaki olaylardan hangisi GERÇEKLEŞMEZ?
+* A) Enzime ait serin aminoasidi peptit bağa yaklaşır · B) Serin aminoasidinin oksijeni, peptit bağının karbonuna saldırır · C) Elektron hareketi gerçekleşir · D) Su girişi olur · E) Metil grubu transfer edilir
++ E. Metil transferi metiltransferazların işidir (ör. SAM ile); hidrolazlarda olmaz.
+~ A, B, C ve D serin proteaz mekanizmasının sırasıyla adımlarıdır.
+@ 2025-2026 3. Kurul, biyokimya (cevap anahtarı: E)
+? Derleme | Tripsinin peptit bağlarını yıkmasıyla ilgili olarak aşağıdakilerden hangisi yanlıştır?
+* A) Elektron hareketi bağların yıkılmasının temelini oluşturur · B) Su girişi olur · C) Bu yıkım barsak hücresinin sitoplazmasında gerçekleşir · D) Serin aminoasidi yıkıma aktif olarak katılır · E) Aspartik asit ve histidin, enzimin aktif bölgesinde bulunan aminoasitlerdendir
++ C. Tripsin bağırsak **lümeninde** etkinleşir ve orada çalışır.
+~ A, B, D ve E doğrudur: katalitik üçlü Ser-His-Asp'tır, elektron kayması bağı koparır, su açil-enzimi çözer.
+@ 3. Kurul çıkmış derlemesi, biyokimya
+? 2023-2024 | Hidrolaz grubu enzimler proteinleri aminoasitlerine ayırabilir. Buradaki temel olay aşağıdakilerden hangisidir?
+* A) Su girişi · B) Su çıkışı · C) Elektron hareketi · D) İyonik bağ oluşumu · E) Hidrojen bağı oluşumu
++~ C. Öğrenci kaydında cevap yok. Derleme sorusu "elektron hareketi bağların yıkılmasının **temelini** oluşturur" cümlesini doğru kabul eder; bağı koparan elektron kaymasıdır.
+~ A gerçekten olur ama son adımdır; sunum "son olarak su girişi ile işlem tamamlanır" der. B sentezde (peptit bağı kurulurken) olur. D ve E bağı koparmaz.
+@ 2023-2024 3. Kurul, biyokimya (öğrenci kaydı, cevapsız)
+? 2024-2025 · 2023-2024 | Aşağıdaki enzimlerden hangisinin üretildikleri hücrenin dışında aktifleşmesi GEREKMEZ?
+* A) Pepsin · B) Tripsin · C) Kimotripsin · D) Aminopeptidaz · E) Sükraz
++ E. Öğrenci kayıtlarında cevap sükraz olarak verilmiştir. Sükraz proteaz değildir, hücreyi sindirme tehlikesi yoktur; fırçamsı kenarda çalışır durumdadır.
+~ A midede asitle, B enteropeptidazla, C tripsinle hücre dışında etkinleşir. D için dikkat: aminopeptidaz da fırçamsı kenar enzimidir ve sunumda zimojeni anlatılmaz; soruyu hazırlayan onu proteazlar grubunda saymış görünür. İki yıl üst üste aynı şıklarla sorulmuştur.
+@ 2023-2024 ve 2024-2025 3. Kurul, biyokimya (2024-2025'te fizyoloji bölümünde de kayıtlı)
+? 2024-2025 | Proteazlarla ilgili olarak aşağıdakilerden hangisi YANLIŞTIR?
+* A) Sentezlendiği hücrede üç boyutlu yapısına ulaşmıştır · B) Proteazların aktivite kazanması için üç boyutlu yapısına ulaşması yeterli değildir · C) Aktiflenmeleri irreversibldir · D) Sadece diyetle alınan proteinleri hidroliz ederler · E) Kendiliğinden aktiflenebilirler
++ D. Birbirlerini ve dökülen bağırsak hücrelerini de sindirirler; kollajen ve fibrinojen üzerinde de proteazlar çalışır.
+~ A ve B: zimojen katlanmıştır ama etkin olması için parça kopmalıdır. C: kopan peptit geri takılamaz. E: tripsinojen ve pepsinojen otokatalizle etkinleşir.
+@ 2024-2025 3. Kurul, biyokimya
+? 2024-2025 | Aşağıdakilerden hangisi pankreatitin sebepleri arasında SAYILMAZ?
+* A) Yağlı bir akşam yemeği · B) Alkol tüketiminin artması · C) Kandaki trigliseridlerin çok artması · D) Tripsinin otokatalitik etkisi · E) Pankreasın ekzokrin bezlerindeki tripsin konsantrasyonunun çok artması
++ A. Yağlı yemek CCK salgılatır, bu fizyolojiktir; tek başına pankreatit yapmaz.
+~ B ve C klasik nedenlerdir. D ve E hastalığın mekanizmasıdır: tripsin bez içinde etkinleşir ve zinciri başlatır.
+@ 2024-2025 3. Kurul, biyokimya
+? Derleme | Aşağıdaki enzimlerden hangisi pankreas ekzokrin sıvısında bulunmaz?
+* A) Aminopeptidaz · B) Kimotripsinojen · C) Amilaz · D) Lipaz · E) Karboksipeptidaz
++ A. Aminopeptidaz ince bağırsağın fırçamsı kenarında yapılır.
+~ B ve E proteaz (zimojen) olarak, C ve D doğrudan etkin biçimde pankreas sıvısında bulunur.
+@ 3. Kurul çıkmış derlemesi, biyokimya
+? YENİ | Bir peptit Ala-Lys-Phe-Gly-Glu dizisine sahiptir. Tripsin bu peptidi hangi bağdan keser?
+* A) Ala-Lys · B) Lys-Phe · C) Phe-Gly · D) Gly-Glu · E) Hiçbirini kesmez
++ B. Tripsin bazik aminoasitlerin (lizin, arginin) **karboksi** tarafındaki bağı keser.
+~ C'yi kimotripsin (fenilalaninden sonra), D'yi elastaz (glisinden sonra) keser. A: lizinin amino tarafıdır, tripsin orayı kesmez.
+@ Yeni soru, Proteinler · s. 16

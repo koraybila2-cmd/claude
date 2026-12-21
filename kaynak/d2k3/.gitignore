@@ -6,3 +6,5 @@ kitaplar/*/svg/_preview.html
 kitaplar/*/_contact.html
 charts/_yil_*.json
 __pycache__/
+kitaplar/biyo/*.html
+kitaplar/biyo/*.pdf

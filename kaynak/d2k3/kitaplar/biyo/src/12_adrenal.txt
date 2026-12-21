@@ -1,0 +1,106 @@
+# Bölüm 12 · "Adrenal Hormonlar" sunumu (Dr. Ayça Tuzcu, geçen yılın 5. kurulu) | Adrenal Korteks ve Medulla Hormonları
+> Bu bölüm geçen yılın 5. kurul sunumundan yazıldı; bu yılın klasöründe adrenal biyokimyası henüz yok. Her yıl gelen soru: **21-hidroksilaz eksikliği**. Yolu bir kez çizin, hangi hormonun artıp hangisinin azaldığını ezberlemeden bulursunuz.
+
+## 12.1. Korteks hormonları
+| Grup | Karbon | Baskın hormon | Tabaka | Ana etki | Uyaran |
+| **Glukokortikoit** | 21 | **Kortizol** | Zona **fasikülata** | **Glukoneogenezi uyarmak** | **ACTH** |
+| **Mineralokortikoit** | 21 | **Aldosteron** | Zona **glomeruloza** | Böbrekte Na⁺ tutulması, K⁺ ve H⁺ atılması | **Anjiyotensin II**, K⁺ |
+| **Androjen** | 19 | DHEA, DHEAS, androstenedion | Zona **retikülaris** | Zayıf androjen etkisi | ACTH |
+| Östrojen | 18 | Çok az | | | |
+
+## 12.2. Kolesterolden hormona
+Hammadde **27 karbonlu kolesterol**dür; başlıca kaynağı dolaşımdaki **LDL ve HDL**'dir. Hız kısıtlayıcı basamak kolesterolün **StAR** proteiniyle **mitokondriye** taşınmasıdır. Orada **kolesterol desmolaz** (CYP11A1, yan zincir kesici enzim) C20-22 bağını koparır ve **21 karbonlu pregnenolon** oluşur. **Pregnenolon bütün steroitlerin ilk ara ürünü ve ortak öncülüdür.**
+Sentez mitokondri ile düz ER arasında gidip gelir: pregnenolon (mitokondri) → progesteron, 17-OH-progesteron, 11-deoksikortizol (**düz ER**) → 11β-hidroksilaz ile kortizol (**mitokondri**).
+!P b15_04 1.4 Steroit sentez yolu :: Steroit sentezinin enzimleri: kolesterol desmolaz, 3β-HSD, 17α-hidroksilaz, 21-hidroksilaz, 11β-hidroksilaz. Dihidrotestosteron dönüşümü çevre dokudadır. :: Adrenal · s. 4
+!P b15_05 1 Sentezin hücre içi yeri :: Kolesterolün mitokondriye StAR ile girişi ve kortizol sentezinin mitokondri ile ER arasındaki yolu. :: Adrenal · s. 5
+!F b15_03 w75 Üç tabakanın ürünleri :: Zona fasikülata (kortizol), glomeruloza (aldosteron) ve retikülarisin (androjen) sentez yolları ve uyaranları. :: Adrenal · s. 3
+**Üç sütun halinde düşünün:**
+| Aldosteron sütunu | Kortizol sütunu | Androjen sütunu |
+| Pregnenolon | 17-OH-pregnenolon | DHEA |
+| Progesteron | 17-OH-progesteron | **Androstenedion** → testosteron |
+| ↓ **21-hidroksilaz** | ↓ **21-hidroksilaz** | (21-hidroksilaz gerekmez) |
+| **DOC** | 11-deoksikortizol | |
+| Kortikosteron → aldosteron | Kortizol | |
+
+## 12.3. Konjenital adrenal hiperplazi (adrenogenital sendrom)
+En sık neden **21-hidroksilaz** eksikliğidir (**%95**); ikincisi 11β-hidroksilaz.
+1. Kortizol ve aldosteron yapılamaz.
+2. Kortizolün geri bildirimi kalkar, **ACTH yükselir**, bez büyür (hiperplazi).
+3. Engelin önündeki maddeler birikir: **17-OH-progesteron ↑**, idrarda **pregnantriol ↑**.
+4. Ara ürünler açık kalan tek yola, **androjene** sapar: androstenedion, DHEA ↑.
+5. **46,XX bebekte ambigus genitalya**, virilizasyon, erken ergenlik; aldosteron eksikse tuz kaybı (**hiponatremi, hiperkalemi**).
+!H YÜKSEK OLASILIK: 21-hidroksilaz eksikliği dört yılın dördünde de soruldu. **Artanlar:** 17-OH-progesteron, progesteron, androstenedion, DHEA, ACTH. **Azalanlar:** kortizol, aldosteron, **DOC**, 11-deoksikortizol. "DOC artışı" şıkkı hep çeldiricidir: DOC engelin **arkasındadır**. (DOC 11β-hidroksilaz eksikliğinde artar ve hipertansiyon yapar.)
+**Cushing sendromu** ters tablodur: kortizol ve glukoz yüksek, yağ dağılımı anormal (aydede yüzü, gövdesel yağlanma).
+
+## 12.4. Medulla: katekolaminler
+Medulla bezin %10'udur; **kromaffin hücreler tirozinden** yapar: **adrenalin %80**, noradrenalin %16, dopamin %4.
+**Tirozin → (tirozin hidroksilaz) DOPA → (DOPA dekarboksilaz) dopamin → (dopamin β-hidroksilaz) noradrenalin → (PNMT) adrenalin**
+| Enzim | Önemi |
+| **Tirozin hidroksilaz** | **Hız kısıtlayıcı** |
+| DOPA dekarboksilaz | **Piridoksal fosfat (B6)** ister; L-DOPA kan-beyin bariyerini aşar |
+| Dopamin β-hidroksilaz | C vitamini ister |
+| **PNMT** | **Kortizol artırır**: stres kortizolü adrenalini dolaylı yükseltir |
+!F b15_08 w75 Katekolamin sentezi :: Tirozinden adrenaline: hız kısıtlayıcı tirozin hidroksilaz, B6'ya bağımlı DOPA dekarboksilaz ve kortizolün uyardığı PNMT. :: Adrenal · s. 8
+
+## 12.5. Katekolaminlerin yıkımı ve feokromositoma
+Karaciğerde üç yol: **O-metilasyon (COMT)**, **oksidatif deaminasyon (MAO)** ve konjugasyon. Adrenalin → **metanefrin**, noradrenalin → normetanefrin; ikisi de **vanilmandelik asit (VMA)**'e gider. Dopaminin son ürünü **homovanilik asit**tir.
+!F b15_10 w75 Katekolamin yıkımı :: COMT ve MAO ile katekolamin yıkımı: metanefrin, normetanefrin, VMA ve homovanilik asit. :: Adrenal · s. 10
+**Neden metabolit ölçülür?** Katekolaminin yarı ömrü 1-2 dakikadır; metabolitleri daha uzun kalır ve idrarda birikir. **Feokromositoma** (kromaffin hücre tümörü) atak halinde **baş ağrısı, çarpıntı, terleme** ve hipertansiyon yapar; tanı **24 saatlik idrarda metanefrin ya da VMA** iledir. Görüntülemeden **önce** biyokimyasal test istenir [[Adrenal · s. 11-12]].
+= Steroitlerin ilk ara ürünü pregnenolon; kolesterol desmolaz, mitokondri; StAR hız kısıtlar.
+= Aldosteron: glomeruloza, anjiyotensin II. Kortizol: fasikülata, ACTH. Androjen: retikülaris, ACTH.
+= 21-hidroksilaz eksikliği: kortizol, aldosteron, DOC ↓; 17-OH-progesteron, androjen, ACTH ↑; XX bebekte ambigus genitalya.
+= Katekolamin: tirozin → DOPA → dopamin → noradrenalin → adrenalin; COMT ve MAO yıkar; metanefrin ve VMA ölçülür.
+!Y 0,3,1,3,3|Derleme;2022-2023;2023-2024;2024-2025;2025-2026
+!Q
+? 2025-2026 | 21-hidroksilaz eksikliği tanısı konulan yenidoğan bir bebekte aşağıdaki bulgulardan hangisinin görülmesi en olasıdır?
+* A) Kortizol ve androjen düzeylerinin birlikte azalması · B) Aldosteron düzeyinin artması · C) ACTH salınımının baskılanması · D) 46,XY bireyde dış genital yapıların yetersiz gelişmesi · E) 46,XX bireyde ambigus genitalya gelişmesi
++ E. Fazla androjen dişi dış genitalyayı erkek yönünde değiştirir.
+~ A: kortizol azalır ama androjen **artar**. B: aldosteron azalır. C: geri bildirim kalktığı için ACTH artar. D: XY bebekte androjen fazladır, yetersizlik olmaz (17α-hidroksilaz eksikliğinde olurdu).
+@ 2025-2026 5. Kurul (endokrin), biyokimya
+? 2024-2025 | Yenidoğan bir bebekte ambigus genitale ve 21-hidroksilaz enzim eksikliği görülmektedir. Buna göre bu bebekte aşağıdakilerden hangisi olmuştur?
+* A) 17-OH-progesteron artışı · B) Hipernatremi · C) Hiperlipidemi · D) Hiperglisemi · E) DOC artışı
++ A. Engelin hemen önündeki maddedir ve tanı testidir.
+~ B: aldosteron yok, sodyum kaybedilir: **hipo**natremi. D: kortizol yok, şeker düşer. E: DOC engelin arkasındadır. C ilgisizdir.
+@ 2024-2025 5. Kurul (endokrin), biyokimya
+? 2022-2023 | 21-hidroksilaz enzim eksikliği olan bir insanda hangi durum oluşur?
+* A) Deoksikortikosteron (DOC) artışı · B) Kortizol artışı · C) Androstenedion artışı · D) Progesteron azalışı · E) Dehidroepiandrosteron (DHEA) azalışı
++ C. Ara ürünler androjen sütununa sapar.
+~ A ve B engelin arkasındadır, azalır. D ve E engelin önündedir, **artar**.
+@ 2022-2023 5. Kurul (endokrin), biyokimya
+? 2023-2024 | 21-hidroksilaz enzim eksikliğinde ne olması beklenmez?
+* A) DOC artışı (kayıtta diğer şıklar yazılmamış)
++ A. DOC, progesterondan 21-hidroksilazla yapılır; enzim yoksa azalır.
+@ 2023-2024 5. Kurul (endokrin), biyokimya
+? 2025-2026 | Adrenal steroid hormon sentezi ile ilgili aşağıdakilerden hangisi doğrudur?
+* A) Kolesterolden oluşan ilk ara ürün pregnenolondur · B) Steroid hormon sentezinde oluşan ilk molekül progesterondur · C) Progesteron steroid sentezinin son ürünüdür · D) Pregnenolon hormon olarak en aktif steroiddir · E) Steroid hormonlar sitozolde sentezlenir
++ A. Kolesterol desmolaz mitokondride pregnenolonu yapar.
+~ B ve C: progesteron ikinci basamağın ürünü ve ara maddedir. D: pregnenolon öncüldür, hormon etkisi önemsizdir. E: mitokondri ve düz ER'de.
+@ 2025-2026 5. Kurul (endokrin), biyokimya
+? 2025-2026 | Adrenal medulla hormonu klinikte çoğunlukla idrarda metabolit (VMA, metanefrin) olarak ölçülür. Bunun temel nedeni aşağıdakilerden hangisidir?
+* A) Katekolamin metabolizmasının hızlı ve kısa yarı ömürlü olması · B) Katekolaminin sadece idrarda bulunması · C) Katekolaminin idrarda aktif olması · D) Katekolaminin böbrekte üretilmesi · E) Katekolaminin kanda uzun süre stabil bulunabilmesi
++ A. Hormon 1-2 dakikada yıkılır; metaboliti 24 saatlik idrarda birikir.
+~ E tersidir. B, C ve D yanlış: katekolamin adrenal medullada yapılır, kanda etki eder.
+@ 2025-2026 5. Kurul (endokrin), biyokimya
+? 2024-2025 | Karaciğerde COMT ve MAO'nun görevi nedir? (Açık uçlu kayıt)
++ Adrenalin ve noradrenalinin yıkımı. COMT metil takar (metanefrin), MAO amin grubunu oksitleyip koparır; ortak son ürün VMA'dır.
+@ 2024-2025 5. Kurul (endokrin), biyokimya
+? 2024-2025 | Hastada kan kortikosteroidi ve glikoz artmış, anormal yağ dokusu artışı var. Hangisi olabilir?
+* A) 21-hidroksilaz eksikliği · B) Cushing sendromu · C) Primer adrenokortikoid yetersizliği · D) Zona glomerulosa hipertrofisi · E) Zona retikularis atrofisi
++ B. Kortizol fazlalığı glukoneogenezi artırır ve yağı gövdede toplar.
+~ A ve C'de kortizol **düşüktür**. D aldosteron fazlalığı (hipertansiyon, hipokalemi), E androjen azlığı yapar.
+@ 2024-2025 5. Kurul (endokrin), biyokimya
+? 2022-2023 | Aldosteron nereden salgılanır?
+* A) Zona fasikülata · B) Adrenal medulla · C) Zona retikülaris · D) Zona glomeruloza · E) Nörohipofiz
++ D. En dış tabaka; anjiyotensin II ve K⁺ uyarır.
+~ A kortizol, C androjen, B katekolamin salgılar. E ADH ve oksitosin bırakır.
+@ 2022-2023 5. Kurul (endokrin), biyokimya
+? 2022-2023 | Aşağıdakilerden hangisi glikokortikoidleri doğru olarak tanımlar?
+* A) Tipik olarak immün yanıtı artırırlar · B) Steroid hormon olan aldosteronu da içerir · C) ACTH ile stimülasyona yanıt olarak üretilir · D) Steroid hormon olan DHEA'yı da içerirler · E) Esas olarak zona glomeruloza tabakasında üretilirler
++ C. ACTH fasikülatayı uyarır.
+~ A: bağışıklığı **baskılar**. B aldosteron mineralokortikoit, D DHEA androjendir. E: zona fasikülatada.
+@ 2022-2023 5. Kurul (endokrin), biyokimya
+? Sunumdaki vaka | 35 yaşında kadın, ataklar halinde şiddetli baş ağrısı, çarpıntı ve aşırı terleme; atakta tansiyon 190/110 mmHg. Tanıyı doğrulamak için en uygun biyokimyasal test hangisidir?
+* A) Serum kortizol · B) Serum aldosteron · C) 24 saatlik idrarda metanefrin ölçümü · D) Serum ACTH · E) İdrarda serbest katekolamin ölçümü
++ C. Feokromositoma üçlüsü; metabolit ölçümü katekolaminin kendisinden daha değerlidir.
+~ E daha az duyarlıdır (kısa yarı ömür). A ve D Cushing'i, B Conn sendromunu araştırır.
+@ Adrenal · s. 14 (s. 13'teki ambigus genitalyalı bebek olgusunun cevabı: 21-hidroksilaz eksikliği)

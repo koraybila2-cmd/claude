@@ -1,0 +1,137 @@
+# Bölüm 7 · "Bilirubin Metabolizması" sunumu (Dr. Mustafa Yılmaz) | Hem Yıkımı ve Bilirubin Metabolizması
+> Bu bölüm geçen yılın sunumundan yazıldı (bu yıl henüz yüklenmedi). En garantili soru: karbonmonoksit **hem**in oksidasyonunda çıkar; üç ayrı yılda soruldu. Diğerleri: karaciğerde bağlanan protein (**Y proteini, ligandin**), konjugasyonun hammaddesi (**glukoz**) ve sendromlar (**Gilbert selim, Crigler-Najjar tip 1 kötü**).
+
+## 7.1. Bilirubin nereden gelir?
+Günde ≈200 milyar eritrosit yıkılır; ≈6 g hemoglobin açığa çıkar. 1 g hemoglobinden 35 mg bilirubin oluşur; günlük üretim **250-350 mg**'dır. Kaynağın ≈%75'i eritrosit, **%25'i** diğer hem proteinleri ve etkisiz eritropoezdir [[Bilirubin · s. 3]]. Yıkım **retiküloendotelyal sistemde** (dalak, karaciğer, kemik iliği) olur: globin aminoasitlerine, demir depoya, porfirin bilirubine gider.
+!F b12_05 w80 Hemoglobin yıkımının genel şeması :: Hemden dışkıya bilirubin yolu: dalakta yapım, kanda albüminle taşınma, karaciğerde konjugasyon, bağırsakta ürobilinojen ve sterkobilin, enterohepatik dolaşım. :: Bilirubin · s. 5
+
+## 7.2. İki tepkime: hem → biliverdin → bilirubin
+| | 1. Hem oksijenaz | 2. Biliverdin redüktaz |
+| Yer | RES **mikrozomları** | **Sitozol** |
+| Tepkime | Hem halkası açılır | Ortadaki metilen köprüsü indirgenir |
+| Ürün | **Biliverdin (yeşil) + CO + Fe³⁺** | **Bilirubin (sarı)** |
+| Harcanan | 3 O₂ + 7 elektron (NADH ve NADPH-sitokrom P450 redüktaz) | **NADPH** |
+| Özellik | Substratla uyarılır; hem hem substrat hem kofaktördür | |
+Tepkime: (Fe³⁺-hem) + 3 O₂ + 7 e⁻ → biliverdin + **CO** + Fe³⁺. Vücutta karbonmonoksitin oluştuğu yer burasıdır; CO hem demirine bağlanmak için oksijenle yarışır.
+**Çürüğün renkleri** bu iki tepkimenin seyridir: önce mor-siyah (hemoglobin), sonra **yeşil** (biliverdin), en son **sarı** (bilirubin).
+!P b12_06 0.8 Hemden biliverdine :: Hem oksijenaz: ferrik hem → biliverdin + CO + Fe³⁺. :: Bilirubin · s. 6
+!P b12_08 0.8 Biliverdinden bilirubine :: Biliverdin redüktaz NADPH ile biliverdini bilirubine indirger. :: Bilirubin · s. 8
+!H YÜKSEK OLASILIK: "CO hangi molekülün yıkımında/oksidasyonunda çıkar?" derlemede, 2023-2024'te ve 2025-2026'da soruldu: **HEM**. Bilirubin sentezi için gereken vitamin 2024-2025'te soruldu: **niasin**, çünkü iki tepkimenin elektronları NADH ve NADPH'den gelir.
+
+## 7.3. Kanda taşınma
+Oluşan bilirubin **indirekt (ankonjuge)** bilirubindir: suda çözünmez, idrara ve safraya geçmez, ama **yağda çözündüğü** için zarlardan dokulara kolay sızar. Kanda **albümine nonkovalent** bağlanır:
+- **Yüksek afiniteli bölge:** 25 mg/dl'ye kadar; bilirubini sıkı tutar.
+- **Düşük afiniteli bölge:** 25 mg/dl'nin üstünde; gevşek bağlar, bilirubin beyne kaçar ve **kernikterus** gelişebilir [[Bilirubin · s. 10]].
+
+## 7.4. Karaciğerde üç adım
+| Adım | Mekanizma | Hız kısıtlar mı? | Bozukluğu |
+| **1. Alım (uptake)** | Sinüzoit yüzünden **kolaylaştırılmış difüzyon** (yüksek kapasiteli, doyurulabilir) | Hayır | **Gilbert** |
+| (hücrede) | **Ligandin = Y proteini = glutatyon S-transferaz**; ilgisi albüminden 5 kat fazla, kana geri kaçışı önler | | Yenidoğanda azdır |
+| **2. Konjugasyon** | Düz ER'de **UDP-glukuronil transferaz**; bilirubine **iki glukuronik asit** takılır | | Yenidoğan sarılığı, **Crigler-Najjar**, Gilbert |
+| **3. Salgı (sekresyon)** | Kanalikül zarında **MOAT** ile **aktif taşıma** | **Evet** | **Dubin-Johnson, Rotor** |
+**Glukuronik asit nedir?** Glukozun 6. karbonu oksitlenmiş biçimidir; UDP-glukozdan yapılır. Bu yüzden konjuge eden molekülün hammaddesi **glukoz**dur. Aynı yolla steroitler ve ilaçlar da suda çözünür hale getirilir. Konjugasyonu artıran ilaçlar (fenobarbital) safraya salgıyı da artırır.
+!P b12_14 1.2 Bilirubin diglukuronit :: Bilirubin diglukuronit: iki propiyonat koluna iki glukuronik asit bağlanır. :: Bilirubin · s. 14
+!P b12_15 0.55 Glukuronik asidin yapımı :: Glukozdan UDP-glukuronik asit. :: Bilirubin · s. 15
+!P b12_24 1 Karaciğer basamakları ve sendromlar :: Yakalama, konjugasyon ve salgılama basamakları ve her birinin sendromları. :: Bilirubin · s. 24
+
+## 7.5. Bağırsakta: ürobilinojen
+Konjuge bilirubin kalın bağırsakta bakterilerin **β-glukuronidaz**ıyla ayrılır ve **ürobilinojen**e (renksiz) indirgenir. Çoğu **sterkobilin**e oksitlenir ve dışkıya kahverengi verir (40-280 mg/gün). Bir bölümü emilip karaciğere döner (**enterohepatik dolaşım**); az bir bölümü böbrekten atılır (0,2-3,3 mg/gün) ve ürobiline dönüşüp idrarı sarartır.
+!H SINAVDA SORULDU: **İdrarda ürobilinojen az da olsa hep vardır**; safra yolunun açık olduğunun kanıtıdır. Hiç yoksa safra yolu **tıkalıdır**. **Bilirubin** ise normal idrarda **bulunmaz**; ancak konjuge bilirubin kanda yükselince çıkar. İndirekt bilirubin ne kadar yükselirse yükselsin idrara geçmez (2023-2024 olgusunda "idrarda bilirubin negatiftir" şıkkı bu yüzden doğruydu).
+
+## 7.6. Bilirubin çeşitleri ve ölçümü
+| | İndirekt (α) | Direkt (β mono, γ di) | δ-bilirubin |
+| Diğer ad | Ankonjuge | Konjuge | Albümine **kovalent** bağlı konjuge |
+| Suda çözünme | Hayır | Evet | |
+| Diazo tepkimesi | **Metanolden sonra** | **Doğrudan** (metanolsüz) | Direkt gibi |
+| İdrara geçiş | Hayır | Evet | Hayır |
+| Önemi | Yağda çözünür, beyne geçebilir | Tıkanma, hepatit | Yarı ömrü uzun; hastalık düzelirken **sarılık sürer** |
+**Ölçüm:** bilirubin diazotize sülfanilik asitle kırmızı-mor renk verir. Metanol varsa **total**, yoksa **direkt** ölçülür; **indirekt = total − direkt**.
+
+## 7.7. Sarılıklar
+Serum bilirubini >1 mg/dl hiperbilirubinemidir; **>2-2,5 mg/dl**'de dokulara yayılır ve sarılık (ikter) görülür. Önce **sklera** sararır.
+|= Ankonjuge (indirekt) hiperbilirubinemi | Konjuge (direkt) hiperbilirubinemi |
+| Hemolitik anemi (karaciğer sağlamsa bilirubin **<4 mg/dl**); yenidoğanın fizyolojik sarılığı; **Gilbert**; toksik karaciğer hasarı; **Crigler-Najjar tip 1 ve 2** | Safra yolu tıkanması; **Dubin-Johnson** (selim, OR, salgı proteini mutasyonu); **Rotor** (selim) |
+
+| Sendrom | Sorun | Gidiş ve tedavi |
+| **Gilbert** | Sunuma göre asıl sorun **alım**; UDP-GT de azalmıştır | **Selim**; açlıkta artar; tedavi gerekmez |
+| **Crigler-Najjar tip 1** (OR) | UDP-glukuronil transferaz **yok** | **Prognoz kötü**; fenobarbital işe yaramaz |
+| **Crigler-Najjar tip 2** (OD) | Enzim **eksik** | **Yüksek doz fenobarbital** ile düzelir |
+| **Dubin-Johnson / Rotor** | Safraya salgı | Selim, direkt bilirubin artar |
+!K KLİNİK BİLGİ: **Gilbert olgusu.** On dört yaşında, yalnız sklerası sarı bir çocuk; idrar rengi, hemogram, karaciğer testleri ve hepatit belirteçleri normal; total 5,3, indirekt 4,9 mg/dl. İki kez kendiliğinden geçmiş. **Açlık testi** (48 saat 400 kkal/gün): total 1,5'ten 3,61'e çıkar. Tanı Gilbert'tir. Sınav aynı tabloyu bir tıp öğrencisine uyarladı: total 2,4, direkt 0,4. "Ömür boyu fenobarbital gerekir" cümlesi **yanlıştır**.
+**Yenidoğanın fizyolojik sarılığı** en sık indirekt hiperbilirubinemi nedenidir. **İlk 24 saatten sonra** başlar, 15 mg/dl'ye çıkabilir; 5-8 mg/dl'de baş ve boyun, ≈20 mg/dl'de el ve ayaklar sararır. Sezaryen, prematürelik ve yetersiz beslenme riski artırır.
+| Basamak | Yenidoğanda ne farklı? |
+| Yük | Eritrosit hacmi fazla, ömrü kısa, enterohepatik dolaşım artmış |
+| Alım | Ligandin az |
+| Konjugasyon | UDP-glukuronil transferaz az |
+| Atılım | Salgı yetersiz |
+**Tedavi:** emzirmeye **devam**, fototerapi, fenobarbital.
+!P b12_29 0.4 Yenidoğan sarılığının yayılımı :: Sarılığın baştan ayağa ilerleyişi (Kramer bölgeleri). :: Bilirubin · s. 29
+!P b12_33 1 Sarılığın üç türü :: Prehepatik, hepatik ve posthepatik sarılık nedenleri. :: Bilirubin · s. 33
+| | Serum | İdrarda bilirubin | İdrarda ürobilinojen |
+| Normal | Direkt 0,1-0,4; indirekt 0,2-0,7 mg/dl | **Yok** | 0-4 mg/24 saat |
+| **Hemolitik anemi** | İndirekt ↑ | **Yok** | **↑** |
+| **Hepatit** | İkisi de ↑ | Var | ↓ (sunuma göre) |
+| **Tıkanma sarılığı** | Direkt ↑ | **Var** | **Yok** |
+= CO, hem oksijenazın hem → biliverdin tepkimesinde çıkar.
+= Bilirubin hücreye kolaylaştırılmış difüzyonla girer, ligandine (Y proteini) bağlanır, iki **glukuronik asitle** birleşir, aktif taşımayla atılır.
+= Glukuronik asidin hammaddesi glukozdur. Bilirubin sentezinin vitamini niasindir (NADPH).
+= Salgı hız kısıtlayıcıdır; alım değildir.
+= İndirekt idrara çıkmaz. Ürobilinojen yokluğu tıkanmadır.
+= Gilbert selim; Crigler-Najjar tip 1 en kötü; tip 2 fenobarbitale yanıt verir.
+!Y 3,0,3,2,2|Derleme;2022-2023;2023-2024;2024-2025;2025-2026
+!Q
+? 2025-2026 | Aşağıdakilerden hangisinin oksidasyonu sırasında karbonmonoksit ortaya çıkar?
+* A) HEM · B) Biliverdin · C) Bilirubin · D) Ürobilinojen · E) Sterkobilinojen
++ A. Hem oksijenaz porfirin halkasını açarken bir karbon CO olarak ayrılır.
+~ B indirgenerek bilirubine döner, CO çıkmaz. C bağırsakta indirgenir. D ve E oksitlenince ürobilin ve sterkobilin verir.
+@ 2025-2026 3. Kurul, biyokimya (cevap anahtarı: A)
+? 2023-2024 | HEM demirine bağlanmak için oksijenle yarışan karbonmonoksitin vücudumuzda ortaya çıktığı reaksiyonun substratı nedir?
+* A) HEM · B) Bilirubin · C) Biliverdin · D) Ürobilinojen · E) Glukoz-6-P
++ A. Tepkimeyi hem oksijenaz yapar; hem burada hem substrat hem kofaktördür.
+~ C bu tepkimenin **ürünü**dür. B sonraki basamağın ürünüdür. D bağırsakta oluşur. E ilgisizdir.
+@ 2023-2024 3. Kurul, biyokimya
+? Derleme | Vücudumuzda karbonmonoksit aşağıdaki moleküllerden hangisinin yıkımı esnasında ortaya çıkar?
+* A) Biliverdin · B) HEM · C) Glikojen · D) Triaçilgliserol · E) Nişasta
++ B. Aynı bilginin üçüncü biçimi.
+~ A hem yıkımının ürünüdür. C, D ve E yıkılırken CO₂ oluşur, CO değil.
+@ 3. Kurul çıkmış derlemesi, biyokimya
+? 2025-2026 | Bilirubini karaciğerde konjuge ederek suda çözünür hale getiren molekülün ham maddesi aşağıdakilerden hangisidir?
+* A) Glisin · B) Glukoz · C) Oleik asit · D) Taurin · E) Glutamat
++ B. Konjuge eden glukuronik asittir; glukozun 6. karbonunun oksitlenmesiyle (UDP-glukoz üzerinden) yapılır.
+~ A ve D **safra asitlerini** konjuge eder; en sık karıştırılan ayrımdır. C yağ asididir. E amonyak ve glutatyon metabolizmasındadır.
+@ 2025-2026 3. Kurul, biyokimya (cevap anahtarı: B)
+? 2023-2024 | Bilirubin karaciğer hücresinin içinde aşağıdakilerden hangisine bağlanır?
+* A) Kalbindin · B) Kalretikulin · C) Protein Y · D) Protein C · E) Mikroalbumin
++ C. Y proteini = ligandin = glutatyon S-transferaz.
+~ A bağırsakta kalsiyum taşır. B ER'de kalsiyum bağlar. D pıhtılaşmayı frenler. E idrardaki az miktardaki albümine verilen addır.
+@ 2023-2024 3. Kurul, biyokimya
+? Derleme | Bilirubin ile ilgili olarak aşağıdakilerden hangisi doğrudur?
+* A) Karaciğerde iki glukoz izomeriyle birleşerek suda çözünür hale gelir · B) Karaciğer hücresine kolaylaştırılmış difüzyonla girer · C) Sadece unkonjuge bilirubin albumine bağlanır · D) Başlıca idrarla atılır · E) Karaciğer hücresinin içinde kalbindin proteinine bağlanır
++ B. Alım yüksek kapasiteli, doyurulabilir kolaylaştırılmış difüzyondur.
+~ A: glukoz izomeri değil iki **glukuronik asit**. C: konjuge bilirubin de kovalent bağlanabilir (δ-bilirubin). D: başlıca **dışkıyla** atılır. E: kalbindin değil **ligandin**.
+@ 3. Kurul çıkmış derlemesi, biyokimya
+? 2024-2025 | Bilirubini suda çözünür formuna dönüştüren organ aşağıdakilerden hangisidir?
+* A) Eritrositler · B) Kemik iliği · C) Dalak · D) Böbrek · E) Karaciğer
++ E. UDP-glukuronil transferaz hepatositin düz ER'sindedir.
+~ B ve C'de bilirubin **üretilir** (indirekt). A yıkılan hücredir (ve organ değildir). D konjuge bilirubini süzer, konjugasyon yapmaz.
+@ 2024-2025 3. Kurul, biyokimya
+? 2024-2025 | Bilirubin sentezinde aşağıdakilerden hangisi gereklidir?
+* A) Tiamin · B) Riboflavin · C) Niasin · D) Pantotenik asit · E) Piridoksal-P
++ C. Hem oksijenaz ve biliverdin redüktaz elektronlarını NADH ve NADPH'den alır; ikisi de niasinden yapılır.
+~ A oksidatif dekarboksilasyonun, D KoA'nın, E transaminasyon ve **hem sentezinin** (ALA sentaz) kofaktörüdür; hem **yıkımıyla** karıştırmayın. B: sitokrom P450 redüktaz flavin içerir ama soruda aranan doğrudan elektron vericisi NADPH'dir.
+@ 2024-2025 3. Kurul, biyokimya
+? 2023-2024 | Bir tıp öğrencisi gözlerindeki ara ara olan sararmadan dolayı başvuruyor; başka şikâyeti yok. Karaciğer fonksiyon testleri normal, hepatit A, B ve C negatif. Total bilirubin 2,4 mg/dl, direkt bilirubin 0,4 mg/dl. Bu öğrencinin hastalığı için aşağıdakilerden hangisi SÖYLENEMEZ?
+* A) Yüksek ihtimalle selimdir · B) Genetik bir yönü olabilir · C) Karaciğerin bilirubin alımında bir sorun olabilir · D) Ömür boyu fenobarbital tedavisine ihtiyaç duyar · E) İdrar tahlilinde bilirubin negatiftir
++ D. Tablo **Gilbert sendromu**dur; tedavi gerektirmez.
+~ A, B ve C Gilbert'in özellikleridir. E doğrudur: artan indirekt bilirubindir (2,0 mg/dl), idrara çıkmaz.
+@ 2023-2024 3. Kurul, biyokimya
+? Derleme | İndirek bilirubin artışına neden olan aşağıdaki hastalıklardan hangisinin prognozu en kötüdür?
+* A) Fizyolojik sarılık · B) Anne sütü sarılığı · C) Crigler-Najjar sendromu tip 1 · D) Gilbert sendromu · E) Crigler-Najjar sendromu tip 2
++ C. Konjuge eden enzim hiç yoktur; bilirubin çok yükselir, kernikterus gelişir.
+~ A ve B geçicidir. D selimdir. E'de enzim azdır ve fenobarbitalle indüklenir.
+@ 3. Kurul çıkmış derlemesi, biyokimya
+? YENİ | Sarılığı olan bir hastanın idrarında bilirubin pozitif, ürobilinojen hiç yok, dışkısı kil rengindedir. En olası tanı aşağıdakilerden hangisidir?
+* A) Hemolitik anemi · B) Gilbert sendromu · C) Safra yolu tıkanması · D) Fizyolojik sarılık · E) Crigler-Najjar tip 2
++ C. Bilirubin bağırsağa ulaşamaz: ürobilinojen ve sterkobilin oluşmaz; konjuge bilirubin kana geri kaçar ve idrara çıkar.
+~ A'da ürobilinojen artar, idrarda bilirubin yoktur. B, D ve E'de indirekt bilirubin artar; idrara geçmez.
+@ Yeni soru, Bilirubin · s. 18, 32

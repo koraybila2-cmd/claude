@@ -1,0 +1,86 @@
+# Bölüm 10 · "Hipotalamus ve Hipofiz Hormonları, Melatonin" sunumu (Dr. Ayça Tuzcu, 2026) | Hipotalamus, Hipofiz ve Epifiz Hormonları
+> Üç konu soru verir: büyüme hormonunun **anti-insülin** etkisi, ön ve arka lob hormonlarının ayrılması ve **melatonin** sentezi (öncül triptofan, dopamin değil).
+
+## 10.1. Hipotalamus ve hipofiz hormonları
+Hipotalamusun **supraoptik ve paraventriküler** çekirdekleri **ADH ve oksitosin** yapar; bunlar aksonla **arka hipofize** iner, orada depolanıp salınır. Diğer hipotalamus hormonları portal damarla **ön hipofizi** yönetir.
+| Hipotalamus | Hipofiz | Hedef |
+| TRH ↑ | TSH | Tiroid |
+| CRH ↑ | ACTH | Adrenal korteks |
+| GnRH ↑ | FSH, LH | Over, testis |
+| GHRH ↑, **somatostatin ↓** | GH | Karaciğer (IGF-1), kemik, yağ |
+| **Dopamin (PIH) ↓**, PRH ↑ | Prolaktin | Meme |
+| MSHRH ↑, MIH ↓ | MSH | Melanosit |
+"-tropin" ekli hormonlar (tropik hormonlar) başka bir bezi uyarır.
+!F b04_03 w75 Hipotalamus-hipofiz-hedef organ eksenleri :: Ön hipofiz hormonlarını düzenleyen hipotalamus hormonları, hedef bezler ve geri bildirimler. :: Hipofiz · s. 3
+!F b04_05 w65 Arka ve ön hipofiz :: Arka hipofiz sinir uzantısıdır (ADH, oksitosin); ön hipofiz portal damarla yönetilen bezdir. :: Hipofiz · s. 5
+!H SINAVDA SORULDU: "Adenohipofizden **sentezlenmeyen**" → **ADH** (2022-2023). ADH arka hipofizden salınır ama **hipotalamusta** yapılır.
+
+## 10.2. Büyüme hormonu (GH) ve IGF-1
+191 aminoasitlik peptittir; JAK-STAT yolunu kullanır. **Metabolik etkileri doğrudan**, büyüme etkisi **IGF-1 üzerinden dolaylıdır**. IGF-1 (somatomedin C) başlıca **karaciğerde**, ayrıca kemik ve kasta yapılır; yapısı ve büyüme üzerindeki etkisi insüline benzer. GH'nin anabolik ve mitojenik etkilerinin aracısıdır.
+| Metabolizma | GH'nin etkisi | Sonuç |
+| **Protein: anabolik** | Aminoasit girişi, protein, DNA ve RNA sentezi ↑ | Doku yapımı |
+| **Lipit: lipolitik** | Hormona duyarlı lipaz, lipoliz, serbest yağ asidi, ketogenez ↑ | Yağ yıkımı |
+| **Karbonhidrat: anti-insülin** | Glukoz girişi ve kullanımı, insülin duyarlılığı ↓ | **Kan şekeri ↑** |
+!P b04_06 1.2 GH ve IGF-1 :: GH yağda doğrudan lipoliz yapar; karaciğerde IGF-1 yapımını uyarır, IGF-1 kemik ve kası büyütür. :: Hipofiz · s. 6
+!P b04_08 1 GH'nin metabolik etkileri :: GH: anabolik + lipolitik + anti-insülin. :: Hipofiz · s. 8
+!H YÜKSEK OLASILIK: GH neden "anti-insülin" sayılır? **Kan glukozunu artırdığı için** (2023-2024). Vaka biçimi (2025-2026): kas yapmak için dışarıdan GH alan gençte açlık şekeri yükselir, yağ azalır; mekanizma **insüline karşı koyma + lipoliz**. IGF-1 lipoliz yapmaz ve hiperglisemi yapmaz; onu suçlayan şık çeldiricidir.
+!K KLİNİK BİLGİ: GH tedavide deri altına, endokrinolog denetiminde verilir. Vücut geliştirme ya da "gençleşme" için kullanımı kanıtsız ve risklidir (diyabet, akromegali bulguları) [[Hipofiz · s. 9]].
+
+## 10.3. POMC ailesi: tek gen, çok hormon
+**Proopiomelanokortin** tek bir öncül proteindir; kesilince **ACTH, α-, β-, γ-MSH, β-lipotropin, γ-lipotropin, β-endorfin ve CLIP** çıkar. ACTH'nin ilk bölümü α-MSH'dir.
+!F b04_10 w55 POMC'nin parçalanması :: POMC'nin γ-MSH, ACTH ve β-lipotropine; ACTH'nin α-MSH ve CLIP'e; β-lipotropinin γ-lipotropin ve β-endorfine kesilmesi. :: Hipofiz · s. 10
+**Klinik:** primer adrenal yetmezlikte (Addison) kortizol azalır → geri bildirim kalkar → POMC ve ACTH artar → MSH de artar → **hiperpigmentasyon**. İkincil (hipofizer) yetmezlikte ACTH düşük olduğu için renk koyulaşmaz.
+
+## 10.4. Melatonin: karanlığın hormonu
+**Triptofan → 5-hidroksitriptofan → serotonin (5-hidroksitriptamin) → N-asetilserotonin → melatonin.** Enzimler: triptofan hidroksilaz, aromatik aminoasit dekarboksilaz (B6), N-asetiltransferaz (asetil-KoA) ve hidroksiindol-O-metiltransferaz (metil vericisi **SAM**).
+**Karanlıkta artar, ışıkta azalır.** Yol: retina → hipotalamus (suprakiazmatik çekirdek) → **epifiz**. Akşam başlar, **gece (01-05 arası) zirve yapar**, sabah düşer.
+!P b04_12 1 Melatonin sentezi :: Triptofandan melatonine sentez basamakları ve enzimler. :: Hipofiz · s. 12
+!P b04_13 1 Melatoninin günlük ritmi :: Melatoninin gece zirve yapan günlük ritmi. :: Hipofiz · s. 13
+**Etkileri:** uykuyu başlatma ve sürdürme (asıl görev), sirkadiyen ritim, antioksidan etki, bağışıklık düzeni. **Klinik:** gece ekran ışığı melatonini düşürür; jet lag ve vardiya ritmi bozar; kör bireylerde yüksek olabilir.
+!H YÜKSEK OLASILIK: "Melatonin sentezinde yer **almayan**" iki kez soruldu: **dopamin** (o tirozin yolundandır). "Melatonin için **yanlış**" (2024-2025): **hipofizden salgılanır**; doğrusu epifizdir.
+= ADH ve oksitosin hipotalamusta yapılır, arka hipofizden salınır.
+= GH: protein anabolik, lipolitik, anti-insülin; büyüme etkisi IGF-1 ile. Somatostatin GH'yi durdurur.
+= POMC → ACTH + MSH + β-endorfin; Addison'da koyu deri.
+= Melatonin: triptofan → serotonin → melatonin; epifiz; karanlıkta artar.
+!Y 0,3,3,1,1|Derleme;2022-2023;2023-2024;2024-2025;2025-2026
+!Q
+? 2025-2026 | 28 yaşında erkek, kas kütlesini artırmak için dışarıdan büyüme hormonu alıyor. Son haftalarda açlık kan şekeri yükseliyor ve yağ dokusunda azalma dikkat çekiyor. Bu değişikliklerin temel mekanizması aşağıdakilerden hangisidir?
+* A) IGF-1 lipolizi artırarak hiperglisemiye neden olur · B) GH'ın insülin benzeri etki göstererek hücrenin glukoz alımını artırması · C) GH'ın yağ dokusunda lipogenezi artırması · D) GH'ın insülin etkisine karşı koyarak hücrenin glukoz alımını azaltması ve lipolizi artırması · E) GH'ın glukozu depolayarak hipoglisemiye neden olması
++ D. GH doğrudan etkiyle glukoz girişini azaltır, hormona duyarlı lipazı artırır.
+~ A: IGF-1 insülin **benzeridir**, şekeri düşürme yönünde çalışır. B, C ve E insülinin etkileridir, GH'nin tersidir.
+@ 2025-2026 5. Kurul (endokrin), biyokimya
+? 2023-2024 | Büyüme hormonunun (GH) "anti insülin" hormon grubundan sayılmasının nedeni nedir?
+* A) Mitojenik olması · B) Etkisini IGF-1 aracılığıyla göstermesi · C) Protein üretimini artırması · D) Kan glukozunu artırması · E) Anabolizan olması
++ D. İnsülin glukozu düşürür, GH yükseltir.
+~ A, C ve E insülinle **ortak** özelliklerdir. B büyüme etkisini açıklar.
+@ 2023-2024 5. Kurul (endokrin), biyokimya
+? 2023-2024 | Hangisi büyüme hormonunun metabolik etkilerinden biridir?
+* A) Plazma glukoz konsantrasyonunda artma · B) Plazma glukoz konsantrasyonunda azalma · C) Plazma yağ asidi düzeyinde azalma · D) Plazma üre düzeyinde artma · E) Kas dokusunda protein sentezinde azalma
++ A. Anti-insülin etkisi.
+~ B tersidir. C: lipoliz yağ asidini **artırır**. D ve E: GH anabolik olduğundan protein sentezi artar, üre **azalır**.
+@ 2023-2024 5. Kurul (endokrin; anatomi ve fizyoloji bölümlerinde kayıtlı)
+? 2022-2023 | Sirkadiyen ritmin düzenlenmesinde görev alan ve gece salgılanan hormon hangi organdan sentezlenir?
+* A) Epifiz · B) Böbreküstü bezi · C) Langerhans adacığı · D) Tiroid · E) Paratiroid
++ A. Hormon melatonindir.
+~ B kortizol salgılar; onun da ritmi vardır ama **sabah** zirve yapar. C, D ve E'nin gece salgılanan ritim hormonu yoktur.
+@ 2022-2023 5. Kurul (endokrin), biyokimya
+? 2022-2023 | Hangi hormon adenohipofizden SENTEZLENMEZ?
+* A) Folikül stimülan hormon · B) Luteinizan hormon · C) Adrenokortikotropin hormon · D) Antidiüretik hormon · E) Tiroit stimulan hormon
++ D. ADH hipotalamusta yapılır, nörohipofizden salınır.
+~ A, B, C ve E ön hipofizin tropik hormonlarıdır.
+@ 2022-2023 5. Kurul (endokrin), biyokimya
+? 2022-2023 · 2023-2024 | Aşağıdaki moleküllerden hangisi melatonin sentezinde YER ALMAZ?
+* A) Triptofan · B) Dopamin · C) 5-hidroksitriptofan · D) Serotonin · E) 5-hidroksitriptamin
++ B. Dopamin tirozinden gelen katekolamin yolunun üyesidir.
+~ A, C ve D sırasıyla öncül ve ara ürünlerdir; E serotoninin diğer adıdır. (2023-2024'te E şıkkı "hidroksilaz ve dekarboksilaz"dı; bu enzimler yolda **vardır**.)
+@ 2022-2023 ve 2023-2024 5. Kurul (endokrin), biyokimya
+? 2024-2025 | Aşağıdakilerden hangisi melatonin için yanlıştır?
+* A) Karanlıkta sentezi uyarılır, ışıkta baskılanır · B) Salgılanması gece 01.00-05.00 arasında pik yapar · C) Pineal bezden salgılanır · D) Serotoninden üretilir · E) Hipofizden salgılanır
++ E. Epifiz (pineal) ile hipofizi karıştırmayın.
+~ A, B, C ve D doğrudur.
+@ 2024-2025 5. Kurul (endokrin), biyokimya
+? YENİ | Kronik halsizlik, düşük tansiyon ve deri kıvrımlarında koyulaşma olan bir hastada kortizol düşük. Deri renginin koyulaşmasını en iyi açıklayan aşağıdakilerden hangisidir?
+* A) Melatonin artışı · B) POMC yapımının artmasıyla ACTH ve MSH'nin yükselmesi · C) Tirozinaz eksikliği · D) GH artışı · E) Prolaktin artışı
++ B. Kortizolün geri bildirimi kalkınca hipofizde POMC artar; aynı öncülden ACTH ve MSH çıkar.
+~ A insanda deri rengini koyulaştırmaz. C rengi **açar** (albinizm). D ve E pigmentle ilgili değildir.
+@ Yeni soru, Hipofiz · s. 10-11

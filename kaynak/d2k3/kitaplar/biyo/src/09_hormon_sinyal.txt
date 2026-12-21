@@ -1,0 +1,185 @@
+# Bölüm 9 · "Hormonların Sınıflandırılması" ve "Sinyal İletimi" sunumları (Dr. Ayça Tuzcu, 2026) | Hormonların Genel Özellikleri ve Sinyal İletimi
+> Bu yıl endokrin konuları 3. kurula alındı; geçen yıllarda 5. kurulda sorulmuştu. Bu yüzden bu ve sonraki altı bölümün çıkmış soruları **5. kurul sınavlarının yalnız endokrin sorularından** seçildi; boşaltım ve üreme soruları alınmadı. Bu bölümden her yıl 4-6 soru gelmiş: "hangi hormon hangi yolu kullanır" tablosunu öğrenmek tek başına çoğunu çözer.
+
+## 9.1. Hormon nedir, ne işe yarar?
+Hormonların beş görevi: **homeostaz**, büyüme ve gelişme, üreme, enerjinin üretimi, depolanması ve kullanımı, **strese uyum** [[Hormonlar · s. 3]].
+| Yer | Hormonlar |
+| Hipotalamus | ADH, oksitosin (supraoptik ve paraventriküler çekirdek); CRH, TRH, GnRH, GHRH, somatostatin, PRH, PIH |
+| Hipofiz ön lob | FSH, LH, PRL, ACTH, TSH, GH, MSH |
+| Hipofiz arka lob | ADH ve oksitosin (yapılmaz, **depolanır**) |
+| Epifiz | Melatonin |
+| Tiroid | T₃, T₄, kalsitonin |
+| Paratiroid | PTH |
+| Pankreas | İnsülin, glukagon |
+| Adrenal korteks | Kortizol, aldosteron, androjenler |
+| Adrenal medulla | Adrenalin, noradrenalin |
+| **Doku hormonları** (özel bezi yok) | Eikozanoitler; GİS hormonları; yağ dokusu hormonları; böbrekten kalsitriol, eritropoetin, renin; karaciğerden **IGF-1**; kalpten **ANP, BNP**; nitrik oksit; sitokinler |
+!P b18_02 0.8 Endokrin bezler :: Hormon yapan başlıca bezler ve dokular. :: Hormonlar · s. 2
+!P b02_01 1.1 Hormonun kanla taşınması :: Endokrin hücreden kana, kandan reseptörü taşıyan hedef hücreye. :: Sinyal İletimi · s. 1
+!H YÜKSEK OLASILIK: "Özelleşmiş bir bezden **salgılanmayan** hormon hangisidir?" iki yıl soruldu. 2024-2025'te cevap **D vitamini**; 2023-2024'te IGF-1, prostaglandin, ANP ve D vitamini doku hormonu olarak verildi ve listeye uymayan **melatonin**di (epifiz bir bezdir). Hormon salgılamayan organ ise **dalak**tır (2022-2023); böbrek, bağırsak, yağ dokusu ve bağışıklık hücreleri salgılar.
+
+## 9.2. Yapılarına göre hormonlar
+| Sınıf | Örnek | Hammadde |
+| **Steroit** | Aldosteron, kortizol, androjen, östrojen, progesteron, D vitamini | **Kolesterol** |
+| **Yağ asidi türevi** | Eikozanoitler (prostaglandin, tromboksan, lökotrien) | **Hücre zarının** araşidonik asidi / ω3 |
+| **Peptit, protein** | TRH (3 aa), ACTH (39), PTH (84), GH (191), insülin | Aminoasit |
+| **Glikoprotein** | TSH, FSH, LH | Aminoasit + **şeker** |
+| **Aminoasit türevi** | Katekolamin ve tiroid hormonu (**tirozin**), melatonin (**triptofan**) | Aminoasit; tiroidde ayrıca **iyot** |
+Bu tablodan iki soru çözülür: Bir hormonun temel yapısında **keton cisimleri yer almaz**; kolesterol, aminoasit, glikoz (glikoprotein) ve eser element (iyot) alır. "Hücre zarından sentezlenen **sağlıklı** hormonlarla ilgili beslenme" ise **sık balık tüketmek**tir: zara yerleşen ω3, daha az iltihap yapan eikozanoit verir.
+
+## 9.3. Dört grubun karşılaştırılması
+!F b18_12 w100 Hormon gruplarının karşılaştırılması :: Steroit, peptit, katekolamin ve tiroid hormonlarının karşılaştırılması. :: Hormonlar · s. 12
+**Steroit:** kolesterolden yapılır, **depolanmaz**, yağda çözünür. Kanda taşıyıcıyla dolaşır: **CBG** (kortizol), **SHBG** (testosteron, östrojen), **albümin** (özgül değil). Büyük bölümü bağlıdır, **etkin olan serbest bölümdür**; bağlanma **geri dönüşümlüdür** ve bağlı kısım yedek depodur. Hücre içi reseptörle gen ifadesini değiştirir: etkisi **yavaş, uzun**. **Hidroksilasyon ve konjugasyonla** (karaciğer) yıkılır.
+**Peptit:** granüllü ER'de yapılır, kesecikte depolanır, **ekzositozla** salınır, kanda **serbest** dolaşır (taşıyıcıya bağlanmaz), zar reseptörü ve ikinci haberci kullanır: **hızlı, kısa**. GH ve IGF-1 bağlayıcı proteinli istisnalardır.
+**Katekolamin:** aminoasitten yapılır ama peptit gibi davranır (suda çözünür, zar reseptörü). Yarı ömrü 1-2 dakika.
+**Tiroid hormonu:** aminoasitten yapılır ama **steroit gibi** davranır: TBG, transtiretin ve albüminle taşınır, hücreye taşıyıcıyla (MCT8) girer, **nükleer** reseptöre bağlanır. Hücre **dışında** (kolloidde) depolanan tek hormondur. T₄'ün yarı ömrü ≈7 gün, T₃'ünki ≈1 gündür.
+!F b18_10 w70 Peptit hormonun yapımı :: Peptit hormonun preprohormon olarak ribozomda yapılması, Golgi'de paketlenmesi ve ekzositozu. :: Hormonlar · s. 10
+
+## 9.4. Reseptör
+Sinyal iletimi üç adımdır: tanınma (reseptör) → hücre içi biyokimyasal olaylar (intrensek aktivite) → ilgili proteinin miktarının ya da etkinliğinin değişmesi, yani **metabolik olayların etkilenmesi**. Yanıtın boyutunu reseptörün **sayısı, afinitesi ve intrensek aktivitesi** belirler. Reseptör glikoproteindir, ilişki özgüldür (anahtar-kilit; her ikisi de biçim değiştirir).
+| Yer | Kim? |
+| **Hücre yüzeyi (grup II)** | Hormonların çoğu: peptitler, katekolaminler |
+| **Sitozol (grup I)** | **Glukokortikoitler (kortizol)** |
+| **Çekirdek (grup I)** | **Tiroid hormonu, D vitamini, retinoik asit, testosteron** |
+**HSP90.** Sitozoldeki steroit reseptörü boşken ısı şoku proteini HSP90'a bağlı ve etkisizdir. Hormon bağlanınca HSP ayrılır, kompleks çekirdeğe geçer, DNA'nın hormon yanıt bölgesine oturur ve **mRNA yapımını artırır** [[Sinyal İletimi · s. 7-8]]. Klinikte: HSP/reseptör sorunu steroide direnç yapar; HSP90 kanser proteinlerini (HER2, AKT, EGFR) ayakta tuttuğu için inhibitörleri hedef tedavi olarak araştırılır; HSP yetersizliği Alzheimer ve Parkinson'daki protein birikimiyle ilişkilidir.
+!P b02_07 1 Glukokortikoit reseptörü ve HSP :: Kortizol sitozolik reseptöre bağlanır, HSP ayrılır, kompleks çekirdekte transkripsiyonu başlatır. :: Sinyal İletimi · s. 7
+!P b02_06 1.3 Yüzey ve hücre içi reseptörler :: Hidrofilik sinyal yüzey reseptörünü, küçük hidrofobik sinyal sitozol ya da çekirdek reseptörünü kullanır. :: Sinyal İletimi · s. 6
+!H YÜKSEK OLASILIK: "Steroit hormon-reseptör kompleksi çekirdeğe girince ne olur?" 2024-2025 ve 2025-2026'da soruldu: **mRNA yapımı artar**. Diğer şıklar (cAMP, fosfokinaz, IP₃) hep yüzey reseptörlerinin işidir. Glukokortikoit ilacın etkisinin **hemen başlamaması** da aynı nedendendir: reseptörü **hücre içindedir** (2022-2023).
+
+## 9.5. G proteini ve cAMP yolu
+Yüzey reseptörlerinin çoğu **yedi kez zardan geçen**, G proteinine kenetli reseptördür. G proteini α, β, γ alt birimlerinden oluşur. Durgunken üçü birliktedir ve α **GDP** taşır. Hormon bağlanınca GDP'nin yerine **GTP** gelir, α ayrılır ve efektör enzimi çalıştırır: Gs, Gi, Gq, G₁₂.
+**cAMP:** adenilat siklaz (Mg²⁺ ile) ATP'den cAMP yapar → **protein kinaz A** → hedef protein fosforlanır. Sinyali **fosfodiesteraz** cAMP'yi 5'-AMP'ye yıkarak bitirir; **kafein** bu enzimi inhibe eder. Adrenalin örneği: glikojen yapımı durur, yıkımı başlar; tek adrenalin molekülü milyonlarca glukoz açığa çıkarır (**kaskat çoğaltması**).
+!P b02_04 1 Adrenalin ve cAMP :: Adrenalinin G proteini, adenilat siklaz, cAMP ve protein kinaz A üzerinden etkisi. :: Sinyal İletimi · s. 4
+!P b02_03 1.1 Adrenalin hücreye nasıl söz geçirir? :: Sunumun benzetmesi: zil (reseptör), kapıcı (G proteini), fabrika (adenilat siklaz), haberci (cAMP), ustabaşı (protein kinaz A). :: Sinyal İletimi · s. 3
+!F b02_12 w65 G proteini döngüsü :: G proteininin GDP'li durgun hali, GTP bağlayarak etkinleşmesi ve alt birimlerin ayrılması; Gs, Gi, Gq ve G₁₂ ailesi. :: Sinyal İletimi · s. 12
+!K KLİNİK BİLGİ: **Kolera ve boğmaca** toksinleri doğrudan G proteinine etki eder ve adenilat siklazı sürekli açık tutar. Kolerada bağırsak hücresinde cAMP hep yüksektir; Cl⁻ ve su lümene akar. Hasta mikroptan değil **susuzluktan** ölür.
+
+## 9.6. cGMP, IP₃/DAG ve kalsiyum
+**cGMP:** guanilat siklaz GTP'den yapar; **ANP ve NO** kullanır → protein kinaz G → düz kas gevşemesi (vazodilatasyon). NO veren ilaçlar anjinada kullanılır. cGMP'yi **fosfodiesteraz tip V** yıkar; **sildenafil bu enzimi inhibe eder**, cGMP birikir.
+**Fosfatidilinozitol yolu:** hormon → **Gq** → **fosfolipaz C** → zardaki PIP₂ ikiye bölünür:
+1. **DAG** zarda kalır, **protein kinaz C**'yi etkinleştirir.
+2. **IP₃** sitozole geçer, endoplazmik retikulumdaki kalsiyum kanalını açar; **Ca²⁺** sitozole çıkar.
+Ca²⁺ normalde sitozolde düşük tutulur (uzun süre yüksek kalması zehirlidir). Artınca kasılma, ekzositoz, pıhtılaşma ve enzim etkinliği değişir. **Kalmodulin** Ca²⁺ bağlayan düzenleyici proteindir (yapıca troponin C'ye benzer) ve kalmodulin bağımlı kinazları çalıştırır. **Kalsiyum kanal blokerleri** Ca²⁺-kalmodulin oluşumunu engeller, miyozin fosforlanmaz, damar gevşer, tansiyon düşer. **Lityum** fosfatidilinozitol döngüsünü yavaşlatır; bipolar bozuklukta kullanılmasının dayanağıdır.
+!P b02_17 1.2 Fosfolipaz C yolu :: Gq → fosfolipaz C → DAG ve IP₃ → Ca²⁺ salınımı. :: Sinyal İletimi · s. 17
+!P b02_19 1 Kalmodulin :: Ca²⁺'un kalmoduline bağlanması ve hedef proteinlerin etkinleşmesi. :: Sinyal İletimi · s. 19
+
+## 9.7. Tirozin kinaz yolları
+| | Reseptörün kendisi kinaz | Reseptör kinaz değil, yanında **JAK** var |
+| Hormonlar | **İnsülin, IGF-1**, FGF, EGF, PDGF | **GH, prolaktin, eritropoetin**, sitokinler |
+| Yol | Otofosforilasyon → **MAPK** (ve PI3K) | JAK → **STAT** → çekirdek |
+| Etki | Büyüme, metabolizma, çoğalma: **uzun süreli** değişiklik | Aynı |
+!F b02_21 w70 Tirozin kinaz ve JAK-STAT :: Reseptör tirozin kinaz (MAPK yolu) ve sitokin reseptörü (JAK-STAT yolu). :: Sinyal İletimi · s. 21
+
+## 9.8. Tek tabloda: hangi hormon hangi yolu kullanır?
+| Yol | 2. haberci | Kinaz | Hormonlar |
+| **Gs** → adenilat siklaz ↑ | cAMP ↑ | PKA | Glukagon, adrenalin (β), **TSH, ACTH, FSH, LH**, hCG, CRH, MSH, PTH, kalsitonin, **ADH (V2)** |
+| **Gi** → adenilat siklaz ↓ | cAMP ↓ | - | Somatostatin, α₂-adrenerjik |
+| **Gq** → fosfolipaz C | IP₃, DAG, Ca²⁺ | PKC, CaM kinaz | Anjiyotensin II, ADH (V1), GnRH, **TRH**, oksitosin, gastrin, CCK, α₁-adrenerjik |
+| **Guanilat siklaz** | **cGMP** | PKG | **ANP, NO** |
+| Reseptör tirozin kinaz | (otofosforilasyon) | MAPK | **İnsülin, IGF-1**, EGF, FGF, PDGF |
+| Sitokin reseptörü + JAK | - | JAK-STAT | **GH, prolaktin, eritropoetin** |
+| Hücre içi reseptör | Hormonun kendisi | Gen transkripsiyonu | Steroitler, tiroid hormonu, D vitamini |
+!F b02_10 w80 Hormonlar ve sinyal yolları :: Grup I (hücre içi) ve grup II (yüzey) hormonları; anjiyotensin II, ADH ve PDGF birden fazla yol kullanır. :: Sinyal İletimi · s. 10
+!H YÜKSEK OLASILIK: 2024-2025'te aynı kurulda üç ayrı soru: "cAMP'yi etkinleştirmeyen" ve "cAMP kullanmayan" → **NO** (cGMP kullanır); "sinyal iletiminde görevli olmayan" → **iyot**; "fosfodiesterazla doğrudan ilgisi olmayan" → **kalsiyum**. Fosfodiesterazın ilgilileri cAMP, cGMP (substrat), kafein ve sildenafildir (inhibitör).
+= Steroit ve tiroid: taşıyıcıyla dolaşır, hücre içi reseptör, yavaş ve uzun etki. Peptit ve katekolamin: serbest dolaşır, zar reseptörü, hızlı etki.
+= Steroit-reseptör çekirdekte mRNA yapımını artırır; yıkımı hidroksilasyon ve konjugasyonladır.
+= Taşıyıcıya bağlanma geri dönüşümlüdür; etkin olan serbest hormondur.
+= NO ve ANP cGMP; insülin reseptör tirozin kinaz; GH, prolaktin, eritropoetin JAK-STAT.
+= Doku hormonları: D vitamini, IGF-1, ANP, prostaglandin, eritropoetin. Dalak hormon salgılamaz.
+!Y 0,6,3,6,4|Derleme;2022-2023;2023-2024;2024-2025;2025-2026
+!Q
+? 2025-2026 | Peptid/protein yapılı hormonlar ile ilgili aşağıdakilerden hangisi DOĞRU DEĞİLDİR?
+* A) Granüllü endoplazmik retikulumda sentezlenirler · B) Hücre içinde veziküllerde depolanırlar · C) Ekzositoz ile salınırlar · D) Kanda taşıyıcı proteinlere bağlı olarak taşınırlar · E) Hedef hücrede membran reseptörleri üzerinden etki gösterirler
++ D. Suda çözündükleri için kanda serbest dolaşırlar; taşıyıcı steroit ve tiroid hormonlarının gereksinimidir.
+~ A, B, C ve E peptit hormonun yaşam öyküsüdür: GER → granül → ekzositoz → zar reseptörü.
+@ 2025-2026 5. Kurul (endokrin), biyokimya
+? 2025-2026 | Bir hastaya insülin hormonu veriliyor. İnsülinin hücre üzerindeki etkisini gösterebilmesi için vücutta aşağıdaki reseptör tiplerinden hangisinin sağlam olması gerekir?
+* A) Reseptör tirozin kinaz · B) G protein kenetli reseptör · C) Nükleer reseptör · D) Adenilat siklaz bağlı reseptör · E) Fosfolipaz C bağlı reseptör
++ A. İnsülin reseptörünün β alt birimi kendini fosforlayan bir tirozin kinazdır.
+~ B ve D glukagonun, E anjiyotensin II'nin, C steroit ve tiroid hormonlarının reseptör tipidir.
+@ 2025-2026 5. Kurul (endokrin), biyokimya
+? 2025-2026 · 2024-2025 | Steroid hormonlarda, hormon-reseptör protein kompleksinin çekirdek içerisine girmesi sonucu aşağıdakilerden hangisi gerçekleşir?
+* A) mRNA yapımını artırır · B) ATP'den cAMP sentezini sağlar · C) cAMP, proteinleri fosforile eden fosfokinazları aktive eder · D) İnozitol trifosfat (IP3) aktif hale gelir · E) Hidroksilasyon ve konjugasyon meydana gelir
++ A. Kompleks DNA'daki hormon yanıt bölgesine bağlanır ve transkripsiyonu değiştirir.
+~ B ve C Gs yoludur, D Gq yoludur; ikisi de zar reseptörü gerektirir. E steroitlerin karaciğerdeki **yıkım** yoludur.
+@ 2024-2025 ve 2025-2026 5. Kurul (endokrin)
+? 2022-2023 · 2024-2025 · 2025-2026 | Hidroksilasyon ve konjugasyon ile yıkılan hormon grubu aşağıdakilerden hangisidir?
+* A) Metabolik hormonlar · B) Peptit hormonlar · C) Steroid hormonlar · D) Kinetik etkili hormonlar · E) Morfogenetik etkili hormonlar
++ C. Yağda çözünen steroit, karaciğerde hidroksillenip glukuronit ya da sülfatla birleşerek suda çözünür hale gelir ve idrarla atılır.
+~ B proteazlarla aminoaside yıkılır. A, D ve E hormonların **etkisine** göre yapılmış adlandırmalardır, yıkım yolunu göstermez.
+@ Üç yılın 5. kurul sınavı (en çok tekrar eden soru)
+? 2023-2024 | Hormonlar hücre içinde bir dizi reaksiyona sebep olurlar. Sinyal iletimi ile ilgili hangi bilgi doğrudur?
+* A) İnsülin, tirozin kinaz aktivasyonu yapan tek hormondur · B) Nitrik oksit hormonu cGMP ikinci habercisini oluşturur · C) JAK-STAT sistemi, ikinci haberci kalsiyumun etki mekanizmasında yer alır · D) Grup 1 hormonlar ikinci habercileri kullanır · E) İkinci haberci olarak sadece cAMP kullanan hormonlar G proteinini aktifler
++ B. NO guanilat siklazı etkinleştirir, GTP'den cGMP oluşur.
+~ A: IGF-1, EGF, FGF, PDGF de tirozin kinaz kullanır. C: JAK-STAT GH, prolaktin ve eritropoetinin yoludur. D: grup I hücre içi reseptör kullanır. E: Gq da G proteinidir ve IP₃/DAG üretir.
+@ 2023-2024 5. Kurul (endokrin), biyokimya
+? 2022-2023 | Hormonların hedef hücrede sinyal iletimi ile ilgili hangisi doğrudur?
+* A) G proteini ikincil habercilerden birisidir · B) Metabolik olayları etkilemez · C) İnsülin grup 2 hormonlar arasında yer alır · D) Hepsi ikincil haberci kullanırlar · E) Lipid yapıdaki hormonlar yüzey reseptörlerini kullanır
++ C. Grup 2, yüzey reseptörü kullanan hormonlardır.
+~ A: G proteini aracıdır, ikinci haberci cAMP, cGMP, IP₃, DAG ve Ca²⁺'dur. B: sonuç tam da metabolik değişikliktir. D: grup 1 kullanmaz. E: lipit yapılılar hücre içi reseptör kullanır.
+@ 2022-2023 5. Kurul (endokrin), biyokimya
+? 2022-2023 | Pnömoni nedeniyle glikokortikoid başlanan 60 yaşındaki hastaya doktor, ilacın özel reseptörlere bağlanması nedeniyle etkisinin hemen başlamayacağını söylüyor. Glikokortikoidlerin etki ettiği reseptörler hangisinde doğru verilmiştir?
+* A) Janus kinaz reseptörleri · B) Tirozin kinaz reseptörleri · C) Hücre yüzey reseptörleri · D) Hücre içi reseptörler · E) G-protein reseptörleri
++ D. Sitozolik reseptör → çekirdek → transkripsiyon → protein sentezi saatler alır.
+~ A GH ve prolaktinin, B insülinin, E adrenalinin reseptörüdür; hepsi C'dedir (yüzey) ve dakikalar içinde etki eder.
+@ 2022-2023 5. Kurul (endokrin), biyokimya
+? 2022-2023 | Aşağıdakilerden hangisi bir hormonun temel yapısında YER ALMAZ?
+* A) Keton cisimleri · B) Kolesterol · C) Glikoz · D) Aminoasit · E) Eser element
++ A. Ketonlar yakıttır, hormon öncülü değildir.
+~ B steroitlerin, D peptit ve aminoasit türevi hormonların, C glikoproteinlerin (TSH, FSH, LH) yapısındadır. E: tiroid hormonunda iyot.
+@ 2022-2023 5. Kurul (endokrin), biyokimya
+? 2022-2023 | Aşağıdaki beslenme çeşitlerinden hangisi hücre zarından sentezlenen sağlıklı hormonlarla ilgilidir?
+* A) Kolesterolden zengin beslenmek · B) Ayçiçek yağını bol tüketmek · C) Aralıklı oruç şeklinde beslenmek · D) Meyve sebzeden zengin beslenmek · E) Sık balık tüketmek
++ E. Hücre zarından yapılan hormonlar eikozanoitlerdir; ω3 (EPA) kaynaklı olanlar daha az iltihap ve pıhtı yapar.
+~ B ω6 verir: araşidonik asit kaynaklı, daha güçlü iltihap yapan eikozanoitler. A steroitlerle ilgilidir. C ve D eikozanoit bileşimini belirlemez.
+@ 2022-2023 5. Kurul (endokrin), biyokimya
+? 2022-2023 | Aşağıdaki yapılardan hangisi hormon SALGILAMAZ?
+* A) Böbrek · B) İmmün sistem hücreleri · C) Yağ dokusu · D) Bağırsak · E) Dalak
++ E. Dalak bağışıklık ve kan filtrasyonu organıdır.
+~ A: kalsitriol, eritropoetin, renin. B: sitokinler. C: leptin, adiponektin. D: GLP-1, CCK, sekretin.
+@ 2022-2023 5. Kurul (endokrin), biyokimya
+? 2024-2025 | Daha spesifik olarak bir bezden salgılanmayan hormon aşağıdakilerden hangisidir?
+* A) FSH · B) ACTH · C) D vitamini · D) İnsülin · E) Kortizol
++ C. Deride başlar, karaciğer ve böbrekte tamamlanır; tek bir bezi yoktur.
+~ A ve B ön hipofizden, D pankreas adacığından, E adrenal korteksten salgılanır.
+@ 2024-2025 5. Kurul (endokrin), biyokimya
+? 2023-2024 | Özelleşmiş bir bezden salgılanmayan, bir hücre grubu ya da dokudan salgılanan hormonlar açısından aşağıdakilerden hangisi yanlıştır?
+* A) IGF-1 · B) Melatonin · C) Prostaglandinler · D) ANP · E) D vitamini
++ B. Melatonin epifiz (pineal) bezden salgılanır.
+~ A karaciğer ve dokulardan, C hemen bütün hücrelerden, D kalp atriyumundan, E deri-karaciğer-böbrekten gelir.
+@ 2023-2024 5. Kurul (endokrin), biyokimya
+? 2023-2024 | Steroid hormonlar ve diğer taşıyıcı proteine bağlı hormonlar için hangisi yanlıştır?
+* A) Birbirlerine irreversibl (geri dönüşümsüz) bağlanır · B) Testlerde serbest kısım ölçülür · C) Bağlı kısım depo hormondur · D) Aktif kısım serbest taraftır · E) Çoğu albumine bağlanır
++~ A. Bağlanma geri dönüşümlüdür; serbest kısım azaldıkça bağlı kısım çözülür.
+~ C ve D doğrudur. B: serbest T₄ ya da serbest kortizol ölçülebilir. E tartışmalıdır: albümin özgül olmayan ama bol taşıyıcıdır, kortizolün çoğu CBG'ye bağlıdır. Açık yanlış A'dır.
+@ 2023-2024 5. Kurul (endokrin), biyokimya (öğrenci kaydı, cevapsız)
+? 2024-2025 | Hangisi sinyal iletiminde doğrudan görevli değildir?
+* A) Tirozin kinaz · B) Ca · C) İyot · D) cGMP · E) cAMP
++ C. İyot tiroid hormonunun yapıtaşıdır, haberci değildir.
+~ B, D ve E ikinci habercidir. A reseptör enzimidir (kayıtta "tiroksin kinaz" yazılmış).
+@ 2024-2025 5. Kurul (endokrin)
+? 2024-2025 | Sinyal iletimi sürecinde yer alan fosfodiesteraz enziminin aşağıdaki hangi molekülle direkt ilgisi yoktur?
+* A) Kafein · B) Sildenafil · C) cGMP · D) cAMP · E) Kalsiyum
++ E. Fosfodiesteraz siklik nükleotitleri yıkar; kalsiyum onun substratı ya da inhibitörü değildir.
+~ C ve D substratıdır. A genel fosfodiesteraz inhibitörü, B tip V inhibitörüdür.
+@ 2024-2025 5. Kurul (endokrin), biyokimya
+? 2024-2025 | Hangisi cAMP kullanmaz?
+* A) ACTH · B) NO · C) FSH · D) TSH · E) ADH
++ B. NO guanilat siklaz-cGMP yolunu kullanır.
+~ A, C ve D Gs-cAMP yoludur. E böbrekte V2 reseptörüyle cAMP kullanır (damarda V1: IP₃).
+@ 2024-2025 5. Kurul (endokrin); "hangisi cAMP aktivasyonu yapmaz?" biçiminde de kayıtlı
+? Sunumdaki vaka | 55 yaşında erkek hasta erektil disfonksiyon nedeniyle sildenafil kullanıyor. Bu ilacın etkisi aşağıdakilerden hangisidir?
+* A) cAMP üretimini artırır · B) cGMP yıkımını inhibe eder · C) IP3 üretimini artırır · D) Ca²⁺ girişini azaltır · E) Tirozin kinazı inhibe eder
++ B. Fosfodiesteraz tip V'i inhibe eder; NO'nun oluşturduğu cGMP birikir, düz kas gevşer.
+~ A β-agonistlerin, C Gq hormonlarının, D kalsiyum kanal blokerlerinin, E kanser ilaçlarının etkisidir.
+@ Sinyal İletimi · s. 24
+? Sunumdaki vaka | Obez bir hastada insülin direnci saptanıyor; insülin sinyalinin yeterince iletilemediği düşünülüyor. Hangi mekanizmanın bozulması bu durumu açıklar?
+* A) G protein aktivasyonu · B) Adenilat siklaz aktivasyonu · C) Reseptör tirozin kinaz aktivasyonu ve otofosforilasyon · D) IP3 üretimi · E) cGMP artışı
++ C. İnsülin sinyali reseptörün kendini fosforlamasıyla başlar; bu zayıflarsa GLUT4 zara gelmez.
+~ A, B, D ve E insülinin kullanmadığı yollardır.
+@ Sinyal İletimi · s. 25
+? Sunumdaki vaka | 30 yaşında bir hastaya damar tonusunu artıran bir ilaç veriliyor; etki hücre içinde Ca²⁺ artışıyla gerçekleşiyor. Bu etki hangi yolakla oluşur?
+* A) Gs → cAMP ↑ · B) Gi → cAMP ↓ · C) Gq → IP3/DAG → Ca²⁺ ↑ · D) Tirozin kinaz → MAPK · E) Nükleer reseptör aktivasyonu
++ C. α₁-agonist ve anjiyotensin II tipik örneklerdir.
+~ A düz kası **gevşetir**. B cAMP'yi azaltır ama Ca²⁺ artışını doğrudan açıklamaz. D ve E yavaş, uzun süreli yollardır.
+@ Sinyal İletimi · s. 26

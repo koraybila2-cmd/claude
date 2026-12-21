@@ -1,0 +1,137 @@
+# Bölüm 3 · "Karbonhidrat Metabolizması Bozuklukları" sunumu (Dr. Mustafa Yılmaz) | Karbonhidrat Metabolizması Bozuklukları ve Diyabet
+> Bu bölümün mantığı tektir: bir enzim eksikse **öncesi birikir, sonrası eksik kalır**. Laktoz intoleransı, fruktoz ve galaktoz hastalıkları, Von Gierke ve diyabet bu cümleyle çözülür. Diyabetten gelen iki soru da aynı kalıptaydı: "diyabetlide hangi yol **daha az** çalışır?"
+
+## 3.1. Laktoz intoleransı
+Laktoz glukoz ve galaktozun **β-1,4** bağıyla birleşmesidir. Bu bağı **laktaz (β-galaktozidaz)** koparır. Eksikliği dünyadaki en sık sindirim bozukluklarındandır: genel olarak %20-80, Asya ve Afrika kökenlilerde %50-80 [[KH bozuklukları · s. 4]].
+**Belirtiler nasıl oluşur?**
+1. Sindirilmeyen laktoz lümende ozmotik basıncı artırır; su ve elektrolit toplanır, bağırsak genişler, hareket artar ve **ishal** olur.
+2. Kalın bağırsağa ulaşan laktozu bakteriler fermente eder; **hidrojen gazı** oluşur: gaz, şişkinlik, ishalin artması.
+Laktaz **yenidoğanda en yüksektir**. Bazı kişilerde ömür boyu yüksek kalır, bazılarında biraz azalır, bazılarında %5-10'a iner. Belirtiler genellikle 200-800 ml'den fazla sütle ortaya çıkar; bakterileri laktaz içerdiği için **yoğurt ve ayran** tüketilebilir.
+!F b06_02 w60 Laktoz intoleransı :: Normal laktoz sindirimi ile laktoz intoleransının karşılaştırılması: su çekilmesi, bakteri fermentasyonu, gaz ve hareket artışı. :: KH bozuklukları · s. 2
+**Karbonhidrat malabsorpsiyonunda laboratuvar** [[KH bozuklukları · s. 6]]:
+- Dışkı pH'sı **<5,5** (bakteriler organik asit üretir).
+- Dışkıda indirgen madde (Fehling, Benedict); kağıt kromatografisi.
+- **Nefes testi**: H₂ aranır.
+- **Oral laktoz tolerans testi**: aç hastaya 50 g laktoz verilir; kan glukozu **20 mg/dl'den az** artıyorsa laktaz eksiktir.
+
+## 3.2. Fruktoz ve galaktoz hastalıkları
+| | Herediter fruktoz intoleransı | Klasik galaktozemi |
+| Eksik enzim | **Aldolaz B** | **Galaktoz-1-fosfat üridil transferaz** |
+| Kalıtım, sıklık | Otozomal resesif, 1/20.000 | 1/50.000 (galaktoz hastalıklarının en sığı) |
+| Biriken | **Fruktoz-1-fosfat** | **Galaktoz-1-fosfat ve galaktitol** |
+| Ne zaman belirir? | Meyve ya da sakkaroz alınca, 30-60 dakika içinde | Süt almaya başlayan yenidoğanda |
+| Bulgular | Glukagona yanıt vermeyen reaktif **hipoglisemi** | **Uzamış sarılık**, siroz, ileri yaşta mental gerilik, Fanconi sendromu, **katarakt** |
+| Tedavi | Fruktoz ve sakkarozdan kaçınma | Laktoz ve galaktozsuz beslenme |
+**Neden glukagona yanıt yok?** Fruktoz-1-fosfat hem glikojenoliz hem glukoneojenez enzimlerini inhibe eder; ayrıca fosfatı hapsederek ATP yapımını bozar. Glukagon kapıyı çalar ama içeride çalışacak enzim yoktur [[KH bozuklukları · s. 8]].
+!K KLİNİK BİLGİ: **Sunumdaki olgu.** Dört yaşında bir kız çocuk **bal bazlı** öksürük şurubundan 30 dakika sonra letarjik oluyor, kan şekeri 41 mg/dl. Meyve tadınca tükürdüğü öğreniliyor (doğal kaçınma). 24 saatlik açlıkta kan şekeri 65'in üstünde kalıyor; hiperinsülinizm dışlanıyor. Tanı: aldolaz B varyantına bağlı kalıtsal fruktoz intoleransı. Açıklanamayan hipoglisemide beslenme öyküsü sorgulanmalıdır.
+**Galaktozemide katarakt.** Lensteki aldoz redüktaz galaktozu **galaktitol**e çevirir; galaktitol lensten çıkamaz, su çeker ve lens bulanıklaşır. Diyabetteki sorbitol mekanizmasının aynısıdır.
+!P b06_11 1 Galaktoz metabolizması :: Galaktozun metabolizması: galaktokinaz, galaktoz-1-P üridil transferaz ve epimerazla UDP-glukoza dönüşüm. :: KH bozuklukları · s. 11
+!P b06_07 1 Fruktoz metabolizması bozuklukları :: Fruktoz metabolizması ve iki enzim bloğu: esansiyel fruktozüri (fruktokinaz) ve herediter fruktoz intoleransı (aldolaz B). :: KH bozuklukları · s. 7
+
+## 3.3. Glikojen depo hastalıkları
+Sunumda ayrıntılı anlatılan tek tip **Tip Ia, Von Gierke**'dir: **glukoz-6-fosfataz** eksiktir ve en sık görülen glikojen depo hastalığıdır (1/75.000). Karaciğer, böbrek ve ince bağırsakta glikojen ve glukoz-6-fosfat birikir.
+Glukoz-6-fosfataz, glikojenolizin ve glukoneojenezin **ortak son basamağı**dır. Bu tek bilgiden bütün bulgular çıkar [[KH bozuklukları · s. 16]]:
+| Bulgu | Neden |
+| **Ağır açlık hipoglisemisi** | İki yol da serbest glukoz veremez |
+| **Laktik asidoz** | Kaslardan gelen laktat glukoza çevrilemez |
+| **Hiperürisemi** | Glukoz-6-P hekzoz monofosfat yoluna sapar, riboz-5-P ve pürin yapımı artar |
+| Karaciğer yağlanması, hiperlipidemi | Lipitler mobilize olur |
+| Keton artışı | Yağ asidi oksidasyonu artar |
+Tedavide **az ve sık beslenme** hastayı bir süre korur. Kasta glukoz-6-fosfataz zaten bulunmaz, bu yüzden kas etkilenmez.
+!P b06_14 0.8 Karaciğer ve kasta glikojen :: Karaciğer glikojeni kan glukozu için, kas glikojeni kasın kendi enerjisi için kullanılır: glukoz-6-fosfataz yalnız karaciğerdedir. :: KH bozuklukları · s. 14
+!P b06_15 1.2 Von Gierke hastalığı :: Von Gierke hastalığında glukoz-6-fosfatın saptığı yollar. :: KH bozuklukları · s. 15
+| Tip | Ad | Eksik enzim | İpucu |
+| 0 | - | Glikojen sentaz | Hipoglisemi, hiperketonemi, erken ölüm |
+| **Ia** | **Von Gierke** | **Glukoz-6-fosfataz** | Hipoglisemi, laktik asidoz, ketoz, hiperlipidemi |
+| Ib | - | Endoplazmik retikulum glukoz-6-P taşıyıcısı | Ia gibi + nötropeni, enfeksiyon |
+| **II** | **Pompe** | **Lizozomal α-glukozidaz (asit maltaz)** | Kas hipotonisi, 2 yaşa kadar kalp yetmezliği |
+| III | Cori (Forbes), limit dekstrinoz | Dal kıran enzim | Dallı polisakkarit birikimi; IIIb'de kas tutulmaz |
+| IV | Andersen | Dallandırıcı enzim | Hepatosplenomegali, 5 yaştan önce ölüm |
+| **V** | **McArdle** | **Kas fosforilazı** | Egzersiz intoleransı, egzersizden sonra laktat **artmaz** |
+| VI | Hers | Karaciğer fosforilazı | Hafif hipoglisemi, iyi gidiş |
+| VII | Tarui | Kas ve eritrosit PFK-1 | McArdle gibi + hemolitik anemi |
+
+## 3.4. Diyabet: neden önemli, kaç tipi var?
+Diyabet koroner kalp hastalığını öne çeker; uzun dönemde **retinopati, nefropati ve periferik nöropati** yapar.
+| | Tip 1 | Tip 2 |
+| Eski adları | İnsüline bağımlı, juvenil başlangıçlı | İnsüline bağımlı olmayan, erişkin başlangıçlı |
+| Başlangıç | %80'i 30 yaşından önce | Erişkin; obez çocuklarda da artıyor |
+| Mekanizma | β hücrelerinin yıkımı: otoimmün (**1A**) ya da idiyopatik (**1B**) | **İnsülin direnci**, yetersiz salgı ya da ikisi birden |
+| İnsülin | Yok | Düşük, normal ya da **yüksek** |
+| C-peptid | Çok düşük | Normal ya da yüksek |
+| Vücut yapısı | Zayıf | Obez |
+| Sıklık | Az | En sık tip |
+Tip 1'de belirti, adacık hücrelerinin **%80-90'ı** kaybedilince çıkar. **Gestasyonel diyabet** gebelikte başlayan ya da ilk kez gebelikte tanınan diyabettir; gebelerin ≈%10'unda görülür ve doğumdan sonra çoğunlukla düzelir. Dördüncü grup sekonder diyabettir.
+!F b06_23 w50 İnsülin direnci :: İnsülin direnci: insülin reseptöre bağlanır ama GLUT4'e sinyal iletilemez, glukozun kas ve yağ hücresine girişi azalır. :: KH bozuklukları · s. 23
+
+## 3.5. İnsülin yokken dokular ne yapar?
+!F b06_20 w75 Diyabette dokular arası metabolizma :: Kontrolsüz diyabette karaciğer, yağ ve kas arasındaki metabolik trafik: hiperglisemi, yağ asidi seli, VLDL ve keton artışı, kas proteini yıkımı. :: KH bozuklukları · s. 20
+İnsülin yoksa vücut **tok olduğu halde aç gibi** davranır:
+- **Kas ve yağ** glukozu alamaz (GLUT4 zara gelmez): hiperglisemi.
+- **Yağ dokusunda** hormona duyarlı lipaz frensiz kalır: lipoliz artar, **plazma serbest yağ asitleri yükselir**.
+- **Karaciğer** gelen yağ asitlerini üç yolda kullanır: β-oksidasyon ve TCA, **keton** yapımı, yeniden esterleyip **VLDL** olarak salma. Bu üçü **artar**.
+- **Glukoneojenez** artar: substratı kas proteininden gelen aminoasitlerdir (plazma aminoasitleri yükselir).
+- **Glikoliz, glikojen sentezi, pentoz fosfat yolu ve glukozdan yağ asidi yapımı** insüline bağlıdır; **azalır**.
+!H YÜKSEK OLASILIK: "Diyabetlide karaciğerde hangi yol daha az aktiftir?" 2025-2026'da **pentoz fosfat yolu** (anahtar A). 2023-2024'te aynı soru "glikoliz, glukoneojenez, lipoliz, ketojenez, karaciğerde yağ yapımı" şıklarıyla geldi. Karaciğer diyabette yağ asitlerini VLDL'ye çevirdiği için "yağ yapımı" azalmış sayılmaz; aranan cevap **glikoliz**dir. Kural: glukozu **harcayan** yollar yavaşlar, glukozu **üreten** ve yağı yakan yollar hızlanır.
+
+## 3.6. Tanı ve izlem
+| Kesin tanı ölçütü (biri yeterli) | Eşik |
+| Rastgele plazma glukozu | ≥200 mg/dl |
+| Açlık plazma glukozu (AKŞ) | **≥126 mg/dl** |
+| OGTT 2. saat glukozu | **≥200 mg/dl** |
+| HbA1c | **>%6,5** |
+- **Tarama (ADA):** ≥45 yaş belirtisiz kişilerde AKŞ; BMI ≥25 kg/m² olanlar mutlaka. Sonuç <110 mg/dl ise 3 yılda bir yinelenir.
+- **Bozulmuş glukoz toleransı** OGTT ile tanınır; mikrovasküler komplikasyon nadirdir, ölüm genellikle **kardiyovasküler** nedenledir.
+- **HbA1c:** hedef **<%7**; >%8 ise tedavi yeniden değerlendirilir. Slaytta "en azından iki yılda bir" yazar; kılavuzların önerisi **yılda en az iki kez**dir. OGTT'ye üstünlüğü açlık gerektirmemesi ve örneğin dayanıklı olmasıdır. Kısa dönemli denetim için fruktozamin kullanılır.
+- **Hormon ölçümleri** tanı için gerekmez; açlık hipoglisemisi, hormon salgılayan tümör ve hatalı insülin dozunda kullanılır.
+**C-peptid.** 31 aminoasittir, biyolojik etkisi yoktur, yarı ömrü ≈35 dakikadır ve böbrekten atılır. Granülde insülinle **1:1** bulunur. **Endojen insülin salgısını** gösterir; ölçülen insülinin iç mi dış mı kaynaklı olduğunu ayırır. Yarı ömrü daha uzun olduğu için kanda insülinden 5-10 kat derişiktir [[KH bozuklukları · s. 33]].
+**Mikroalbuminüri: 30-300 mg/24 saat.** 300 mg'ın üstü klinik albüminüri demektir (slaytta "normal albuminüri" diye geçer). Mikroalbuminürili tip 1 hastaların %80'inde 10-15 yılda klinik proteinüri gelişir; kardiyovasküler risk de artar. Bu yüzden diyabetli erişkinde **idrar albümini** düzenli aranır.
+**Lipit hedefi:** diyabetlide LDL **<100 mg/dl**. LDL ≥130, HDL ≤35 (erkek) ya da ≤45 (kadın), TG ≥400 mg/dl yüksek koroner risk demektir; her yıl bakılır.
+
+## 3.7. Hipoglisemi
+AKŞ <45 mg/dl ya da **Whipple triadı**: (1) glukoz <70 mg/dl, (2) belirtiler (çarpıntı, titreme, terleme, halsizlik), (3) glukoz normale gelince belirtilerin geçmesi. Hipoglisemi hiperglisemiden daha **semptomatiktir**; beyin başlıca glukoz kullandığı için düşüş dakikalar içinde hissedilir ve sempatik yanıt belirtileri verir, hiperglisemi ise aylarca sessiz kalabilir.
+!F b06_25 w70 Hipoglisemi ve hiperglisemi belirtileri :: Hipoglisemi ve hiperglisemide belirtiler. :: KH bozuklukları · s. 25
+!K KLİNİK BİLGİ: **"Attar Bey".** Metformin ve glipizid (sülfonilüre) kullanan 58 yaşında tip 2 diyabetli bir hasta bir ayda dört hipoglisemi atağı geçirir; sonra **kaktüs meyvesi** yediğini söyler. Bazı bitkisel ürünler glukoz düşürücüdür, bazılarının içine gizlice glibenklamid ya da metformin katılmıştır. İlaç öyküsünde bitkisel ürünler de sorulmalıdır.
+= Laktoz: β-1,4 galaktozid bağı; laktaz eksikliğinde ozmotik ishal, H₂ nefes testi, glukoz artışı <20 mg/dl.
+= Aldolaz B eksik: fruktoz-1-P birikir, glukagona yanıtsız hipoglisemi. GALT eksik: galaktoz-1-P ve galaktitol, katarakt, uzamış sarılık.
+= Von Gierke: glukoz-6-fosfataz; hipoglisemi, laktat, ürik asit ve lipit yükselir.
+= Diyabette azalanlar: glikoliz, glikojen sentezi, pentoz fosfat yolu. Artanlar: lipoliz, keton, VLDL, glukoneojenez, plazma yağ asidi ve aminoasitleri.
+= Tanı: AKŞ ≥126, 2. saat OGTT ≥200, rastgele ≥200, HbA1c >%6,5.
+= Diyabetlinin böbreği için izlenecek test: idrar albümini (mikroalbuminüri 30-300 mg/24 saat).
+!Y 1,2,1,0,1|Derleme;2022-2023;2023-2024;2024-2025;2025-2026
+!Q
+? 2025-2026 | Diyabetik bir kişinin karaciğerinde aşağıdaki kimyasal yollardan hangisi daha az aktiftir?
+* A) Pentoz-P yolu · B) Glikoneojenez · C) TCA siklusu · D) VLDL sentezi · E) Keton sentezi
++ A. Pentoz fosfat yolu glukoz-6-fosfatla beslenir ve insülinle uyarılır; yağ asidi sentezi durunca NADPH gereksinimi de azalır.
+~ B, D ve E artar: yağ dokusundan gelen yağ asitleri keton ve VLDL'ye, kas aminoasitleri glukoza çevrilir. C: yağ asitlerinden gelen asetil-KoA karaciğerin enerjisini TCA üzerinden sağlar; soruyu hazırlayan bu yolu azalmış saymamıştır.
+@ 2025-2026 3. Kurul, biyokimya (cevap anahtarı: A)
+? 2023-2024 | Kontrolsüz diyabetli bir hastanın metabolizmasına bakıldığında aşağıdaki yollardan hangisinin daha az aktif olduğu düşünülebilir?
+* A) Karaciğerde yağ yapımı · B) Glikoneojenez · C) Lipoliz · D) Ketojenez · E) Glikoliz
++~ E. Öğrenci kaydında cevap yok. Glukoz kas ve yağa giremez, karaciğerde glikokinaz ve PFK-1 insülinsiz kalır; glikoliz yavaşlar.
+~ A çeldiricidir: **glukozdan** yağ asidi yapımı gerçekten azalır, ama karaciğer yağ dokusundan gelen yağ asitlerinden bol trigliserit yapar; sunum kontrolsüz diyabeti karaciğer yağlanmasının birinci nedeni olarak sayar. B, C ve D insülin yokluğunda artar.
+@ 2023-2024 3. Kurul, biyokimya (öğrenci kaydı, cevapsız)
+? Derleme | Laktoz intoleransına sebep olan enzim eksikliğinde hangi bağların yıkımında sorun vardır?
+* A) Beta 1,4 galaktozid · B) Alfa 1,6 glikozid · C) Alfa 1,4 glikozid · D) Beta 1,4 glikozid · E) Alfa 1,2 glikozid
++ A. Laktaz bir β-**galaktozidaz**dır: galaktozun 1. karbonu ile glukozun 4. karbonu arasındaki β-1,4 bağını koparır.
+~ B izomaltazın, C amilaz ve maltazın, E sakkarazın bağıdır. D selülozdaki bağdır (glukoz-glukoz); insanda enzimi yoktur ama yakınması intolerans değildir.
+@ 3. Kurul çıkmış derlemesi, biyokimya
+? 2022-2023 | Aşağıdakilerden hangisi diyabet hastasının metabolik durumu ile uyumlu DEĞİLDİR?
+* A) Hiperglisemi · B) Plazma serbest yağ asitleri azalışı · C) Hiperosmolar idrar · D) Ketonüri · E) Plazma aminoasitlerinin artışı
++ B. İnsülin eksikliğinde hormona duyarlı lipaz frensiz çalışır; serbest yağ asitleri **artar**.
+~ A: glukoz kas ve yağa giremez. C: idrara geçen glukoz idrarı hiperozmolar yapar. D: ketonlar idrarla atılır. E: kas proteini yıkılır, aminoasitler kana geçer.
+@ 2022-2023 5. Kurul (endokrin), biyokimya
+? 2022-2023 | Uzun süredir diyabet tanısıyla yaşayan hastanın böbrek sağlığı açısından aşağıdaki tetkiklerden hangisini aksatmadan yaptırması gerekmektedir?
+* A) İdrar albümini · B) İdrar pH · C) Kan proteini · D) Kan ürik asit · E) İdrar glukozu
++ A. Mikroalbuminüri (30-300 mg/24 saat) diyabetik nefropatinin en erken bulgusudur ve kötü gidişi önceden gösterir.
+~ B, C ve D nefropatiye özgü değildir. E: idrar glukozu kan şekerinin böbrek eşiğini aştığını gösterir, böbrek hasarını değil.
+@ 2022-2023 5. Kurul (endokrin), biyokimya
+? YENİ | Üç aylık bir bebekte açlıkta ağır hipoglisemi, laktik asidoz, hiperürisemi ve hepatomegali saptanıyor. Glukagon enjeksiyonu kan glukozunu yükseltmiyor. Eksik enzim aşağıdakilerden hangisidir?
+* A) Kas fosforilazı · B) Asit maltaz · C) Glukoz-6-fosfataz · D) Aldolaz B · E) Galaktoz-1-fosfat üridil transferaz
++ C. Glikojenoliz ve glukoneojenezin ortak son basamağı durur (Von Gierke); laktat ve ürik asit artışı bu tanıya özgüdür.
+~ A (McArdle) kasta egzersiz intoleransı yapar. B (Pompe) kalp ve kas tutar, hipoglisemi yapmaz. D: hipoglisemi açlıkta değil **fruktoz alımından sonra** olur. E: süt sonrası sarılık ve katarakt beklenir.
+@ Yeni soru, KH bozuklukları · s. 14-16
+? YENİ | Bilinci bulanık getirilen bir hastada glukoz 32 mg/dl, insülin yüksek, C-peptid çok düşük bulunuyor. En olası neden aşağıdakilerden hangisidir?
+* A) İnsülinoma · B) Dışarıdan insülin uygulanması · C) Sülfonilüre kullanımı · D) Tip 2 diyabet · E) Glukagon fazlalığı
++ B. İlaç insülini C-peptid içermez; insülin yüksek, C-peptid baskılıysa insülin dışarıdan gelmiştir.
+~ A ve C'de insülin β hücresinden salındığı için C-peptid de **yükselir**. D'de C-peptid normal ya da yüksektir ve hiperglisemi beklenir. E hiperglisemi yapar.
+@ Yeni soru, KH bozuklukları · s. 33; Pankreas Hormonları · s. 5

@@ -1,0 +1,64 @@
+!RAW
+  <style>
+    .fig-img { display: block; margin: 0 auto; max-width: 100%; height: auto; border-radius: 2px; }
+    .w35 { width: 35%; } .w40 { width: 40%; } .w45 { width: 45%; } .w50 { width: 50%; } .w55 { width: 55%; }
+    .w60 { width: 60%; } .w65 { width: 65%; } .w70 { width: 70%; } .w75 { width: 75%; } .w80 { width: 80%; }
+    .w85 { width: 85%; } .w90 { width: 90%; } .w100 { width: 100%; }
+    .fig-pair { display: flex; gap: 14px; justify-content: center; align-items: flex-end; }
+    .fig-pair .fig-img { margin: 0; }
+    .slide-ref { font-style: normal; font-size: 0.78rem; letter-spacing: 0.04em; color: var(--color-accent-700); }
+    .abbr-table td:first-child { white-space: nowrap; font-weight: 700; }
+    .tag-cyan { background: color-mix(in oklch, var(--color-accent) 13%, white); color: var(--color-accent-900); }
+    .card-title { break-inside: avoid; break-after: avoid; } .card-kicker { break-after: avoid; }
+    .tag-new { background: color-mix(in oklch, var(--color-neutral-700) 10%, white); color: var(--color-neutral-700); }
+  </style>
+  <section class="chapter-first">
+  <p class="book-kicker">ADÜ Tıp Fakültesi · Dönem 2 · 3. Kurul (2026-2027) · Tıbbi Biyokimya</p>
+  <h1 class="book-title">Sindirim, Endokrin ve Metabolizma Biyokimyası: Ayrıntılı Ders Kitabı ve Çıkmış Sorular</h1>
+  <p class="book-byline">Soru verisi: 3. kurul derlemesi; 2023-2024, 2024-2025 ve 2025-2026 3. kurul sınavları; 2022-2023'ten 2025-2026'ya 5. kurul sınavlarının yalnız endokrin soruları; D2K3 biyokimya uygulama soruları. Anlatım kaynakları: ADÜ Tıbbi Biyokimya sunumları.</p>
+!END
+### Hangi bölüm hangi yılın sunumundan?
+Bu yıl endokrin konuları 5. kuruldan 3. kurula alındı. Klasörde henüz bütün sunumlar yok; eksikler geçen yılın sunumlarıyla tamamlandı. Yeni sunum yüklenirse yalnız o bölümü karşılaştırmanız yeterlidir.
+| Bölüm | Kaynak sunum | Yıl |
+| 1. Beslenme | Beslenme Biyokimyası | Bu yıl |
+| 2. Karbonhidrat | Karbonhidratların Vücuda Alınmaları ve Kullanılmaları | Bu yıl |
+| 3. KH bozuklukları | Karbonhidrat Metabolizması Bozuklukları | Bu yıl |
+| 4. Lipit | Lipitlerin Sindirimi ve Kullanımı | Bu yıl |
+| 5. Lipit bozuklukları | Lipit Metabolizması Bozuklukları | Bu yıl |
+| **6. Protein** | Proteinlerin Sindirimi | **Geçen yıl, 3. kurul** |
+| **7. Bilirubin** | Bilirubin Metabolizması | **Geçen yıl, 3. kurul** |
+| **8. Vitamin, mineral** | Vitaminler, Mineraller ve Hastalıklar | **Geçen yıl, 3. kurul** |
+| 9. Hormon genel, sinyal | Hormonların Sınıflandırılması; Sinyal İletimi | Bu yıl |
+| 10. Hipofiz, melatonin | Hipotalamus ve Hipofiz Hormonları | Bu yıl |
+| 11. Tiroid | Tiroid Hormonları | Bu yıl |
+| **12. Adrenal** | Adrenal Hormonlar | **Geçen yıl, 5. kurul** |
+| 13. Pankreas | Pankreas Hormonları | Bu yıl |
+| **14. Kalsiyum, D vitamini** | Kalsiyum ve Fosfor Metabolizması | **Geçen yıl, 5. kurul** |
+| 15. GİS, yağ dokusu, obezite | Obezite Biyokimyası; Doku Hormonları | Bu yıl; doku hormonları geçen yıl |
+| 16. Uygulama | Dönem 2 Uygulama Notları (2025) | Geçen yıl |
+### Bu kitap nasıl okunmalı?
+Her bölüm aynı düzendedir: anlatım, tablolar ve slayt görselleri, "Akılda kalması gerekenler" kutusu, yıllara göre soru sayısı ve çözümlü sorular. <span class="tag tag-cyan">YÜKSEK OLASILIK</span> etiketli paragraflar birden fazla kez sorulan bilgiyi, <span class="tag tag-accent-2">SIK KARIŞTIRILAN NOKTA</span> etiketliler çeldiriciyi gösterir. Kaynak, paragrafın sonunda sunum adı ve sayfasıyla yazılır.
+**Cevapların güvenilirliği.** 2025-2026 3. kurul sınavının biyokimya cevapları öğrenci anahtarından alındı; anahtarı hazırlayanlar biyokimya cevaplarını kesin, diğer dersleri tahmini olarak nitelendirmiştir. Diğer yılların sorularında anahtar yoktur; cevaplar sunumlara dayanarak verildi. İki şıkkın savunulabildiği sorularda "Önerilen cevap" yazar ve nedeni açıklanır. Eski kurul sorularının dönem 1 metabolizma soruları (glikoliz, TCA, elektron taşıma zinciri) kapsam dışı olduğu için alınmadı.
+!C biyo_bolum_soru :: Bölümlere göre çıkmış soru sayısı (bir soru her sınavda bir kez sayıldı; uygulama ve yeni sorular dışında).
+### İçindekiler
+!RAW
+    <ol class="toc">
+      <li><strong>1. Beslenme Biyokimyası</strong><span class="toc-sub">Tahıl ve lif · glisemik indeks · gluten · yağ asitleri · beslenme rehberleri</span></li>
+      <li><strong>2. Karbonhidratların Sindirimi, Emilimi ve Kullanımı</strong><span class="toc-sub">Amilaz ve disakkaridazlar · GLUT ve SGLT · insülin salgısı · Km · fruktoz ve sorbitol</span></li>
+      <li><strong>3. Karbonhidrat Metabolizması Bozuklukları ve Diyabet</strong><span class="toc-sub">Laktoz, fruktoz, galaktoz · Von Gierke · diyabet tipleri, tanı ve izlem · hipoglisemi</span></li>
+      <li><strong>4. Lipitlerin Sindirimi, Taşınması ve Kullanımı</strong><span class="toc-sub">Miçel · şilomikron, VLDL, LDL, HDL · lipazlar · yağ dokusu</span></li>
+      <li><strong>5. Lipit Metabolizması Bozuklukları</strong><span class="toc-sub">Ateroskleroz · hiperlipoproteinemiler · lizozomal depo hastalıkları · alkol ve karaciğer · lipit ölçümü</span></li>
+      <li><strong>6. Proteinlerin Sindirimi ve Aminoasitlerin Emilimi</strong><span class="toc-sub">Zimojenler · serin proteaz mekanizması · pankreatit · emilim</span></li>
+      <li><strong>7. Hem Yıkımı ve Bilirubin Metabolizması</strong><span class="toc-sub">Hem oksijenaz · konjugasyon · ürobilinojen · sarılıklar</span></li>
+      <li><strong>8. Vitaminler, Mineraller ve Hastalıklar</strong><span class="toc-sub">Tiamin, niasin, B6, biyotin, B12, folat, C, D · gebelik · emilim</span></li>
+      <li><strong>9. Hormonların Genel Özellikleri ve Sinyal İletimi</strong><span class="toc-sub">Sınıflama · reseptörler · cAMP, cGMP, IP₃/DAG · tirozin kinaz</span></li>
+      <li><strong>10. Hipotalamus, Hipofiz ve Epifiz Hormonları</strong><span class="toc-sub">GH ve IGF-1 · POMC · melatonin</span></li>
+      <li><strong>11. Tiroid Hormonları</strong><span class="toc-sub">Sentez · deiyodinazlar · hasta ötiroid sendromu</span></li>
+      <li><strong>12. Adrenal Korteks ve Medulla Hormonları</strong><span class="toc-sub">Steroit sentezi · 21-hidroksilaz eksikliği · katekolaminler</span></li>
+      <li><strong>13. Pankreas Hormonları</strong><span class="toc-sub">İnsülin, C-peptid, glukagon · tokluk ve açlık</span></li>
+      <li><strong>14. Kalsiyum, Fosfor ve D Vitamini</strong><span class="toc-sub">PTH, kalsitriol, kalsitonin · sekonder hiperparatiroidi</span></li>
+      <li><strong>15. GİS ve Yağ Dokusu Hormonları, Obezite</strong><span class="toc-sub">İnkretinler · adipokinler · metabolik sendrom</span></li>
+      <li><strong>16. Biyokimya Uygulamaları</strong><span class="toc-sub">Hay, Fehling, iyot, Gmelin, diazo · 12 uygulama sorusu</span></li>
+      <li><strong>Son Tekrar</strong><span class="toc-sub">Sorulmuş her bilgi tek satırda</span></li>
+    </ol>
+!END

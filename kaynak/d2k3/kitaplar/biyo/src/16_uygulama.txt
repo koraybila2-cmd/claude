@@ -1,0 +1,102 @@
+# Bölüm 16 · Dönem 2 Biyokimya Uygulama Notları (2025), Sindirim ve Metabolizma Kurulu | Biyokimya Uygulamaları ve Uygulama Sınavı Soruları
+> Uygulama puanının yarısı laboratuvarda, yarısı her uygulamadan sonraki **online testten** (5-10 soru, 30 dakika) gelir. Ortalaması yarının altında kalan öğrencinin kurul sınavındaki **biyokimya soruları değerlendirilmez**, bu yüzden bu bölüm küçük görünse de önemlidir. Üç uygulama vardır: lipit ve proteinlerin sindirimi, sindirim enzimleri, bilirubin ölçümü.
+
+## 16.1. Uygulama 1: Lipit ve proteinlerin sindirimi
+| Deney | Ne yapılır? | Ne görülür? | Ne kanıtlar? |
+| **Hay deneyi** | Su yüzeyine **kükürt tozu** serpilir, 1-2 damla **safra** damlatılır | Yüzen toz **dibe çöker** | Safra tuzları suyun **yüzey gerilimini azaltır** |
+| Çözünürlük 1 | Serum + glukoz | Çözünür | Suda çözünen madde plazmada serbest taşınır |
+| Çözünürlük 2 | Serum + yağ, sonra safra | Yağ ayrışır; safra ile dağılır | Emülsifikasyon |
+| Çözünürlük 3 | Kloroform + yağ | Çözünür | Yağda çözünen **steroit** molekül zardan geçer |
+| Çözünürlük 4 | **Yağ + glukoz** | **Çözünmez** | Zar suda çözünen glukozu geçirmez; **taşıyıcı (GLUT)** gerekir |
+| **Protein denatürasyonu** | Seyreltik serum + 1 damla HCl | **Bulanıklık** | Mide asidi proteini denatüre eder; yalnız **primer yapı** kalır |
+**Safra asitleri:** 24 karbonlu steroitlerdir. **Primer:** kolik asit (3,7,12-trihidroksi) ve kenodezoksikolik asit (3,7-dihidroksi). **Sekonder** (bakteri ürünü): dezoksikolik ve **litokolik** asit. Safrada **glisin ya da taurinle** konjuge, sodyum tuzu olarak bulunur. Safranın %97'si sudur; ayrıca bilirubin, kolesterol, müsin, protein ve lesitin içerir.
+**Yüzey gerilimi:** yüzeydeki su molekülleri içeriye doğru çekilir ve ince, esnek bir zar gibi davranır; kükürt bu zarın üstünde durur. Safra zarı bozar.
+
+## 16.2. Uygulama 2: Sindirim enzimleri
+**Fehling deneyi** indirgen şekerleri gösterir: kırmızı-kiremit çökelti **pozitif**, mavi kalırsa **negatif**.
+| Madde | Fehling | Neden? |
+| Nişasta | Negatif | Serbest indirgen uç yok denecek kadar az |
+| **Sakkaroz** | **Negatif** | İki anomerik karbon da bağdadır |
+| Glukoz, fruktoz, maltoz, **laktoz** | Pozitif | Serbest indirgen uç var |
+| Sakkaroz ya da nişasta + **HCl + ısı** (sonra NaOH ile nötrleştirme) | Pozitif | Asit glikozit bağını hidroliz eder |
+| Nişasta + **amilaz**, 37°C | Pozitif | Maltoz oluşur |
+| Sakkaroz + amilaz | Negatif | Amilaz sakkaroza etki etmez |
+**İyot deneyi:** iyot nişasta sarmalının boşluklarına girer ve **mavi** renk verir. **Amilaz** nişastayı parçalar, iyot serbest kalır, **renk kaybolur**. Amilazsız ısıtma da rengi giderir, ama **soğuyunca mavi geri gelir**; amilazda geri gelmez.
+!K SIK KARIŞTIRILAN NOKTA: Fehling reaktifi güçlü alkalidir; HCl'li tüp **NaOH ile nötrleştirilmeden** Fehling yapılırsa sonuç güvenilmez. Amilaz ise zaman ve sıcaklık ister: **37°C'de birkaç dakika** beklenmeden yapılan Fehling negatif çıkar.
+
+## 16.3. Uygulama 3: Bilirubin
+**Gmelin yöntemi.** Derişik HNO₃ üzerine serum ya da idrar tabakalandırılır. Bilirubin **oksitlenip yeşil biliverdin** olur; temas yerinde sarı, kırmızı, mor, **yeşil** halkalar görülür. Nitel bir deneydir. Bilirubinin kolay oksitlenmesi onun **antioksidan** olduğunu gösterir.
+**Evelyn-Malloy (diazo) yöntemi.** Bilirubin + **diazo ayıracı** (sülfanilik asit + NaNO₂ + HCl) → **kırmızı-mor azobilirubin**; 570 nm'de okunur, **kantitatiftir** ve hastanelerde kullanılan ilkedir.
+| | Total | Direkt |
+| Çözücü | **Metanol** | 0,05 N HCl |
+| Bekleme | **8 dakika** | **1 dakika** |
+| Ölçülen | Konjuge + ankonjuge | Yalnız konjuge |
+İndirekt = total − direkt. Metanol ankonjuge bilirubini çözerek ayıraca ulaştırır.
+
+## 16.4. Örnek alma ve hemoliz (föyün genel bölümü)
+Föyün baş bölümü 1. kurulun kan alma ve pıhtılaşma uygulamalarıdır; bu kurul için bilinmesi yararlı olanlar:
+- Kan almak için en iyi zaman **07:00-09:00**, aç karnına; tokluk en çok **glukoz ve trigliseriti** değiştirir.
+- **Lipemi:** TAG >300 mg/dl olunca serum bulanır; şilomikronların temizlenmesi ≈14 saat alır.
+- **Hemoliz** yalnız santrifüjden sonra anlaşılır. En çok **potasyum ve LDH** yükselir; ardından AST, ALT ve magnezyum. Sodyum, kalsiyum ve protein seyrelme nedeniyle düşük çıkabilir.
+!Q Uygulama Sınavı Soruları ve Çözümleri
+Aşağıdaki on iki soru "D2K3 Biyokimya Uygulama Soruları" dosyasındandır. Kaynakta cevap anahtarı yoktur ve bazı sorular bilerek tartışmalı yazılmıştır; çözümler föye ve sunumlara dayanır.
+? Uygulama | Gmelin yönteminde kullandığınız bilirubin hangisi?
+* Total · Direkt · İndirekt · Bunu anlamak için türler izole edilmeli, sonra deney yapılmalı · Notlara göre indirekt · ChatGPT'ye göre direkt
++~ Total. Nitrik asit hem konjuge hem ankonjuge bilirubini oksitler; deneyde türler ayrılmaz. İdrarla yapılırsa örnekte yalnız **direkt** bilirubin bulunabileceği için sonuç direkt bilirubini gösterir.
+~ Soru, kullanılan örneği (serum mu, idrar mı) düşünmenizi ister; föy ikisini de yazar. "ChatGPT'ye göre" şıkkı kaynağa değil otoriteye dayandığı için bilimsel cevap olamaz.
+@ D2K3 Biyokimya uygulama soruları, 1
+? Uygulama | Diazo reaktifi ile bilirubin ölçümü ile ilgili olarak aşağıdakilerden hangisi yanlıştır?
+* A) Ölçülen konjuge bilirubindir · B) İndirekt bilirubin de ölçülür · C) Günümüz hastane laboratuvarlarında kullanılıyor · D) Kantitatif sonuç verilebilir · E) Kırmızı renk oluşur
++~ A. Yalnız konjuge bilirubinin ölçüldüğü doğru değildir: metanol eklenince total ölçülür.
+~ B doğrudur: indirekt, total ile direkt arasındaki farktan hesaplanır. C, D ve E doğrudur.
+@ Uygulama soruları, 2
+? Uygulama | Safranın içinde bulunanları işaretleyin.
+* Kolik asit · Glikokolik asit · Bilirubin · Kolesterol · Lesitin
++ Hepsi. Safra asitleri (serbest ve glisin/taurin konjugesi), bilirubin, kolesterol ve lesitin (fosfolipit) safranın bileşenleridir.
+~ Kolesterolü çözünür tutan safra tuzu ve lesitindir; denge bozulursa kolesterol taşı oluşur.
+@ Uygulama soruları, 3
+? Uygulama | Nişasta çözeltisi üzerine amilaz damlattınız, hemen Fehling yaptınız ve mavi renk gözlediniz. Ne düşünmelisiniz?
+* A) Amilaz nişastayı hidroliz etmiyor · B) Amilaz karbonhidratları parçalayabiliyor · C) Deney hatası olabilir, oda ısısında 2 dk bekletilmeli · D) Deney hatası olabilir, vücut ısısında 10 dk bekletilmeli · E) Kaynatılmalıydı
++ D. Enzim uygun sıcaklık (37°C) ve zaman ister; hemen yapılan deneyde maltoz oluşmamıştır.
+~ A tek hatalı deneyden çıkarılamaz. B sonuçla çelişir. C sıcaklık ve süre yetersizdir. E kaynatma enzimi denatüre eder.
+@ Uygulama soruları, 4
+? Uygulama | Gmelin yönteminde bilirubin asitle biliverdine oksitleniyor. Bu deneyden çıkan sonuç nedir?
+* A) Biliverdinin yeşil rengi ortaya çıkıyor · B) Oksitlenmeler yeşil renk oluşturuyor · C) Bilirubin bir antioksidan · D) Bilirubin metabolizması çok renklidir · E) Oksidasyon için asit gerekir
++~ C. A bir **gözlem**dir; "çıkan sonuç" ise yorumdur: kolay oksitlenen madde başka molekülleri oksidasyondan korur.
+~ B genelleme yanlıştır. D espridir. E yanlış: gereken asitlik değil, nitrik asidin yükseltgen olmasıdır.
+@ Uygulama soruları, 5
+? Uygulama | Suyun üzerinde yüzen kükürt tozlarının üzerine safra damlatıldığında tozlar dibe çöker. Bu deneyi neden yaptınız?
+* A) Fetal akciğer olgunlaşmasını anlamak için · B) Yağların sindirimini görmek için · C) Yüzey geriliminin nasıl azaltıldığını görmek için · D) Su üzerinde fonksiyonel bir zar oluştuğunu görmek için · E) Safranın suyun fiziksel özelliklerini nasıl değiştirdiğini görmek için
++~ C. Hay deneyinin prensibi "safra asitlerinin yüzey gerilimini azaltıcı etkisi"dir.
+~ E aynı gerçeğin daha genel söylenişidir. A sürfaktan için benzer ilkedir ama deneyin amacı değildir. B: deneyde yağ yoktur. D zarın **bozulduğu** gösterilir.
+@ Uygulama soruları, 6
+? Uygulama | Yağın içine eklenen bir miktar glukozun çözünmeden kalması, aşağıdaki biyokimyasal olaylardan hangisini en iyi şekilde açıklar?
+* A) Glukagonun adenilat siklazı aktive etmesi · B) Yağların amfipatik yapıda olması · C) Glukozun hücre içine girmesi · D) Membranların hidrofilik kısımlar içermesi · E) Glikoliz
++~ C. Glukoz zarın lipit tabakasında çözünemez; hücreye ancak taşıyıcıyla (GLUT) girebilir. Deney bunu gösterir.
+~ A: glukagon da suda çözünür ve hücreye giremediği için ikinci haberci kullanır; bu yorum da savunulabilir, ama deneydeki madde glukozdur. B: TAG apolardır. D ve E ilgisizdir.
+@ Uygulama soruları, 7
+? Uygulama | Aşağıdaki sindirim olaylarından hangisi enzimlerin daha iyi etki etmesi için değildir?
+* A) Proteinlerin suda çözünmez hale gelmesi · B) Yağların suda çözünür hale gelmesi · C) Karbonhidratların küçük parçalarına bölünerek daha suda çözünür hale gelmesi · D) Şilomikron oluşumu · E) Kolesterolün suda çözünür hale getirilmesi
++ D. Şilomikron sindirimden **sonra**, hücre içinde **taşıma** için oluşur.
+~ A denatürasyondur: çökme yan etkidir, asıl kazanç peptit bağlarının açılmasıdır. B ve E emülsifikasyondur. C amilazın işidir ve disakkaridazlara substrat hazırlar.
+@ Uygulama soruları, 8
+? Uygulama | GLUT'ların varlığını basitçe göstermek isteseniz aşağıdakilerden hangisini kullanırsınız?
+* A) MR · B) Ultrason · C) Anjiyografi · D) Yağ ve şeker · E) Un ve şeker
++ D. Şeker yağda çözünmez; öyleyse yağdan yapılı zarı geçmesi için bir taşıyıcı olmalıdır.
+~ A, B ve C moleküler taşıyıcıyı göstermez. E'de hidrofobik ortam yoktur.
+@ Uygulama soruları, 9
+? Uygulama | Denatürasyonun peptit bağlarını parçalamadığını göstermek için hangi deneyi yaparsınız?
+* A) Elektroforez · B) HPLC · C) Biüret · D) Ksantoprotein · E) UV absorpsiyon
++ C. Biüret, **peptit bağıyla** mor renk verir; denatürasyondan sonra hâlâ pozitifse bağlar sağlamdır.
+~ D aromatik aminoasitleri, E başlıca triptofan ve tirozini gösterir; serbest aminoasitte de pozitiftir. A ve B parça büyüklüğünü ayırabilir ama basit yanıtı biüret verir.
+@ Uygulama soruları, 10
+? Uygulama | Mide asidinin karbonhidratların sindirimi üzerine olan etkisini incelemek için ne yaparsınız?
+* A) Makarna yerim · B) Farklı oranlarda HCl + nişasta karışımları hazırlar, nötralizasyondan sonra Fehling yaparım · C) Glukozun üzerine sülfürik asit dökerim · D) Çay şekerinin üzerine hidroklorik asit dökerim · E) Laktozla Fehling yaparım
++ B. Değişken (asit oranı), substrat (nişasta), nötrleştirme ve ölçüm (Fehling) hepsi vardır.
+~ A ölçülemez. C glukozu kömürleştirir. D ölçüm içermez. E: laktoz zaten pozitiftir ve asit yoktur.
+@ Uygulama soruları, 11
+? Uygulama | Amilazın alfa-1,4 bağlarını yıkarak karbonhidratları küçük kısımlara ayırıp ayırmadığını öğrenmek için hangi malzemelere ihtiyaç duyarsınız?
+* A) Tükürük amilazı, nişasta ve iyot · B) Pankreas amilazı, çay şekeri ve brom · C) Pankreas amilazı, haşlanmış patates ve tuz · D) Sadece bir dilim kek · E) Bir dilim kek ve çay
++ A. Mavi rengin kaybolması nişastanın parçalandığını gösterir.
+~ B: sakkarozda α-1,4 glukoz-glukoz bağı yoktur, amilaz etki etmez. C ayıraçsızdır (iyotlu tuzdaki iyodür renk vermez). D ve E deney değildir.
+@ Uygulama soruları, 12

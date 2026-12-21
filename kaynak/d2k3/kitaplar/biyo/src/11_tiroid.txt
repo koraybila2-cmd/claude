@@ -1,0 +1,106 @@
+# Bölüm 11 · "Tiroid Hormonları Biyokimyası" sunumu (Dr. Ayça Tuzcu, 2026) | Tiroid Hormonları
+> Endokrin biyokimyanın en çok soru veren konularından biri. Üç nokta: sentezin her basamağını ve iyot tutulmasını uyaran **TSH**, T₄'ü T₃'e çeviren **5'-deiyodinaz** ve ağır hastalıkta görülen **hasta ötiroid sendromu**.
+
+## 11.1. Bez ve hormonlar
+Tiroidde iki hücre grubu vardır: **foliküler hücreler** T₄ (%93) ve T₃ (%7) yapar; **parafoliküler C hücreleri** kalsitonin yapar. Sentez için iki şey gerekir: **tiroglobulin** (kolloiddeki tirozin zengini protein) ve **iyot** (esansiyel; iyotlu tuz, deniz ürünü, süt). Tiroid, büyük miktarda hormon **depolayabilen** tek endokrin bezdir.
+!F b07_01 w65 Tiroid bezi ve folikül :: Tiroidin yeri, folikül kesiti ve foliküler ile parafoliküler hücreler. :: Tiroid · s. 1
+
+## 11.2. Sentez: yedi basamak
+| Basamak | Ne olur? | Enzim ya da taşıyıcı |
+| 1. **Tutulma** | İyodür kandan hücreye **aktif** olarak girer (Na⁺/K⁺ ATPaz'a bağlı; enerji harcanır) | Na⁺/I⁻ kotransportu |
+| 2. **Oksidasyon** | İyodür (I⁻) H₂O₂ ile iyoda yükseltgenir | **TPO** |
+| 3. **Organifikasyon** (iyotlama) | İyot tiroglobulindeki tirozine bağlanır: **MIT, DIT** | **TPO** |
+| 4. **Eşleşme** (coupling) | **DIT + DIT = T₄**; **MIT + DIT = T₃** | **TPO** |
+| 5. Depolanma | Tiroglobuline bağlı olarak **kolloidde** | - |
+| 6. **Proteoliz** | Kolloid **endositozla** alınır, lizozom tiroglobulini yıkar, T₃ ve T₄ serbestleşir | Lizozom proteazları |
+| 7. İyot geri kazanımı | Kullanılmayan MIT ve DIT'ten iyot ayrılır | **Deiyodinaz** |
+**Bütün basamakları TSH uyarır.** TPO hem ilaçların (propiltiyourasil, metimazol) hem **antikorların** (anti-TPO) hedefidir.
+!F b07_03 w80 Tiroid hormonu sentezi :: Foliküler hücrede tiroid hormonu sentezi: iyodür tutulması, TPO ile oksidasyon, iyotlama ve eşleşme, kolloidin alınması ve hidroliz. :: Tiroid · s. 3
+!H YÜKSEK OLASILIK: "İyodür tutulma hızını belirleyen **en önemli** faktör" → **TSH**. Soru 2024-2025'te iki kez, 2025-2026'da bir kez daha geldi. TPO oksidasyon ve sonraki adımların enzimidir; tutulmayı belirlemez.
+!K SIK KARIŞTIRILAN NOKTA: MIT ve DIT folikül hücresinin **sitoplazmasında** değil, **kolloiddeki tiroglobulin üzerinde** oluşur. Deiyodinazın işi iyot **çıkarmaktır**; tiroglobuline iyot **eklenmesi** TPO'nun işidir (2022-2023 sorusu).
+
+## 11.3. T₄, T₃ ve ters T₃
+**T₄ bir prohormondur.** Plazmadaki T₃'ün çoğu tiroid **dışında** (karaciğer, böbrek) **5'-deiyodinaz**la T₄'ten yapılır. T₃ dört kat güçlüdür, ama kanda daha az ve daha kısa süre bulunur.
+| | T₄ | T₃ | rT₃ |
+| Tiroidden salgı | **%93** | %7 | Çok az |
+| Oluşumu | Bezde | Dokuda, **5'**-deiyodinaz (tip 1) | Dokuda, **5**-deiyodinaz (tip 3) |
+| Güç | 1 | ≈4 | Çok zayıf |
+| Ne zaman artar? | | | **Ağır hastalık, fetüs** |
+!P b07_04 1 T4'ün T3'e dönüşümü :: T₄'ün karaciğer ve böbrekte T₃'e çevrilmesi. :: Tiroid · s. 4
+!P b07_05 1.2 T3 ve ters T3 :: T₄'ten tip 1 deiyodinazla T₃, tip 3 deiyodinazla ters T₃; fetüste plasentanın D3 enzimi. :: Tiroid · s. 5
+
+## 11.4. Hasta ötiroid sendromu (tiroid dışı hastalık)
+Bez **sağlamdır**. Ağır hastalıkta (sepsis, kanser, yoğun bakım) artan **sitokinler** deiyodinaz dengesini bozar: 5'-deiyodinaz azalır, T₃ düşer; T₄ ters yola sapar, **rT₃ artar**. Amaç enerjiyi korumaktır. **Tiroid hormonu verilmez**, altta yatan hastalık tedavi edilir [[Tiroid · s. 6]].
+| | T₃ | T₄ | TSH | rT₃ | Sorun nerede? |
+| **İyot eksikliği, primer hipotiroidi** | ↓ | ↓ | **↑** | ↓ | **Bezde** yapım |
+| **Hasta ötiroid** | **↓** | Normal | **Normal** | **↑** | **Dokuda** dönüşüm |
+| Hipertiroidi (Graves) | ↑ | ↑ | **↓** | ↑ | Bez aşırı çalışır |
+!F b07_06 w60 Hasta ötiroid sendromu :: Ağır hastalık ve inflamasyonda T₃'ün azalması, rT₃'ün artması; tiroid bezi sağlamdır. :: Tiroid · s. 6
+!H YÜKSEK OLASILIK: 2024-2025: hasta ötiroid sendromunun sonucu → **reverse T₃ artışı**. 2025-2026: T₃ düşük, T₄ ve TSH normal; temel neden → **5'-deiyodinaz etkinliğinin azalması**. İki soru aynı olayın iki yüzüdür.
+
+## 11.5. Etkiler ve klinik ipuçları
+Tiroid hormonu fetal gelişimi (özellikle beyin) destekler; kalp kasılmasını, bağırsak hareketini, bazal metabolizmayı ve lipolizi artırır; **katekolamin etkisini artırır** (β reseptörlerini çoğaltır); karaciğerde LDL reseptörünü artırarak **LDL'yi düşürür**. Hipotiroidide bu yüzden kolesterol yükselir (sekonder tip II, Bölüm 5).
+- **Hipotiroidi:** kabızlık, kilo alma, konsantrasyon güçlüğü, sürekli uyku. İlk test: **TSH**.
+- **Anti-tiroglobulin ve anti-TPO:** otoimmün tiroid hastalıklarının (**Hashimoto, Graves**) belirteçleridir. İyot eksikliği guatrında, nodülde ya da hipofiz hastalığında aranmaz.
+= TSH bütün basamakları uyarır; iyodür tutulmasının ana belirleyicisidir. Tutulma aktiftir.
+= TPO: oksidasyon, iyotlama, eşleşme. Deiyodinaz: iyot çıkarma.
+= DIT + DIT = T₄; MIT + DIT = T₃. T₄ prohormon, T₃ etkin biçim.
+= Hasta ötiroid: T₃ ↓, T₄ ve TSH normal, rT₃ ↑; hormon verilmez.
+= Tiroid hormonu katekolamin etkisini artırır, LDL'yi düşürür.
+!Y 0,2,1,4,4|Derleme;2022-2023;2023-2024;2024-2025;2025-2026
+!Q
+? 2025-2026 | Ağır sistemik hastalığı olan bir hastada T3 düzeyi azalmış, T4 ve TSH düzeyleri normal. Bu durumun temel biyokimyasal sebebi aşağıdakilerden hangisidir?
+* A) Tiroglobulin sentezinin azalması · B) 5'-deiyodinaz aktivitesinin azalması · C) TSH reseptör aktivitesinin artması · D) İyot alımının artması · E) Tiroid peroksidaz aktivitesinin artması
++ B. T₃'ün çoğu dokuda bu enzimle yapılır; sitokinler enzimi baskılar.
+~ A olsaydı T₄ de düşer, TSH yükselirdi. C ve E hormonları artırırdı. D tabloyu açıklamaz.
+@ 2025-2026 5. Kurul (endokrin), biyokimya
+? 2025-2026 | Tiroid hormonlarının sentezi ve metabolizması ile ilgili aşağıdaki ifadelerden hangisi doğrudur?
+* A) Tiroid hormonu sentezi için karaciğer iyot üretir · B) T3'ün büyük kısmı tiroid bezinde sentezlenir · C) Tiroid bezi dolaşıma doğrudan en aktif form olan T3'ü yüksek miktarda salgılar · D) T4 bir prohormon olup periferik dokularda T3'e dönüştürülür · E) Tiroglobulin yağ asidi yapısında bir moleküldür
++ D. Bezin salgısının %93'ü T₄'tür; etkin T₃ dokuda oluşur.
+~ A: iyot vücutta yapılamaz. B ve C: tersi doğrudur. E: tiroglobulin glikoproteindir.
+@ 2025-2026 5. Kurul (endokrin), biyokimya
+? 2024-2025 · 2025-2026 | İyodür tutulmasının hızı çeşitli faktörlerin düzeyine göre değişebilir. Bunlardan en önemlisi aşağıdakilerden hangisinin düzeyidir?
+* A) Prolaktin · B) TSH · C) GH · D) Tiroid peroksidaz · E) FSH
++ B. TSH Na⁺/I⁻ kotransportunu ve sentezin bütün basamaklarını uyarır.
+~ D tutulmayı değil oksidasyon, iyotlama ve eşleşmeyi yapar. A, C ve E'nin tiroide bu etkisi yoktur.
+@ 2024-2025 (iki kayıt) ve 2025-2026 5. Kurul (endokrin)
+? 2024-2025 | Kronik ve ağır hastalıklarda (özellikle kanser) hasta ötiroid sendromu oluşur. Sitokinlerin artışıyla meydana gelen bu durumun sonucu nedir?
+* A) Reverse T3 artışı · B) Rezidü T3 artışı · C) Reverse T4 azalır · D) Rezidü T4 azalır · E) TSH azalır
++ A. T₄, T₃ yerine etkisiz rT₃'e çevrilir; metabolizma yavaşlar.
+~ B, C ve D'deki "rezidü T3/T4" ve "reverse T4" adlı hormonlar yoktur. E: TSH tipik olarak normaldir (çok ağır olguda düşebilir, ama beklenen sonuç rT₃ artışıdır).
+@ 2024-2025 5. Kurul (endokrin), biyokimya
+? 2024-2025 · 2025-2026 | Tiroid hormonunun etkilerinden yanlış olan hangisidir?
+* A) Fetal gelişimi düzenler · B) Kardiyak kontraktiliteyi artırır · C) Katekolamin etkinliğini azaltır · D) Bağırsak hareketliliğini artırır · E) LDL kolesterolü düşürür
++ C. β-adrenerjik reseptörleri artırarak katekolamin etkisini **güçlendirir**; hipertiroidide çarpıntı ve titreme bundandır.
+~ A, B, D ve E doğru etkilerdir.
+@ 2024-2025 ve 2025-2026 5. Kurul (endokrin)
+? 2024-2025 | Tiroid hormonu ile ilgili hangisi yanlıştır?
+* A) Biyolojik aktif formu T3'tür · B) Oksidasyon aşamasında iyodür TPO enzimi ile iyoda dönüştürülür · C) Okside olan iyot, tiroglobulin üzerindeki tirozin kalıntılarına bağlanır · D) Eşleşmede (coupling) MIT ve DIT birbiriyle birleşerek T4 oluşturur · E) İyodür kandan tiroid hücrelerine aktif taşınma ile alınır
++ D. MIT + DIT = **T₃**. T₄ iki DIT'in birleşmesidir.
+~ A, B, C ve E doğrudur. (Öğrenci kaydında D şıkkının sonu eksiktir; yanlış olabilecek tek ifade budur.)
+@ 2024-2025 5. Kurul (endokrin), biyokimya
+? 2022-2023 | Aşağıdakilerden hangisi deiyodinaz enzimlerinin katalizlediği reaksiyonlardan biri DEĞİLDİR?
+* A) T4'ten T3 dönüşümü · B) Tiroglobulin üzerine iyot eklenmesi (MIT, DIT oluşumu) · C) Tiroid dışı dokularda T3 oluşumu · D) T4'ten rT3 (reverse T3) dönüşümü · E) MIT ve DIT'lerden iyot ayrılması
++ B. İyot ekleyen enzim tiroid peroksidazdır.
+~ A, C ve D dokudaki, E bezdeki deiyodinazın işidir; hepsinde iyot **çıkarılır**.
+@ 2022-2023 5. Kurul (endokrin), biyokimya
+? 2022-2023 | Anti-tiroglobulin ve anti-tiroid peroksidaz hangi hastalıkta ölçülmesi gereken belirteçlerdir?
+* A) Graves · B) İyot eksikliğine bağlı guatr · C) Tiroidin hipofizer hastalıkları · D) Tiroid kanseri · E) Tiroid nodülleri
++ A. Şıklardaki tek otoimmün hastalık Graves'tir (Hashimoto şıkta yok).
+~ B beslenme, C hipofiz sorunudur. D'de tiroglobulinin **kendisi** izlenir. E'de önce TSH ve ultrasonografi istenir.
+@ 2022-2023 5. Kurul (endokrin), biyokimya
+? 2023-2024 | Kabızlık, kilo alma, konsantrasyon güçlüğü, sürekli uyku hali ile başvuran hastada ön tanınız ve isteyeceğiniz ilk tahlil nedir?
+* A) Hipotiroidi - TSH · B) Hipertiroidi - T3 · C) Graves - iyot düzeyi · D) Hashimoto - anti-TPO, anti-Tg · E) Nodül - tiroid ultrasonu
++ A. TSH en duyarlı ilk testtir; primer hipotiroidide hormonlar düşmeden yükselir.
+~ B ve C kilo kaybı ve ishal yapar. D hipotiroidinin **nedeni** olabilir ama ilk test antikor değildir. E belirti vermez.
+@ 2023-2024 5. Kurul (endokrin), biyokimya
+? Sunumdaki vaka | 35 yaşında, kırsalda yaşayan, iyotlu tuz kullanmayan kadında guatr var; T3 ve T4 düşük, TSH yüksek. En olası neden nedir?
+* A) Deiyodinaz aktivitesi artışı · B) İyot eksikliği · C) TSH baskılanması · D) rT3 artışı
++ B. Hormon yapılamaz, geri bildirim kalkar, TSH artar ve bezi büyütür.
+~ A T₄'ü T₃'e çevirirdi. C: TSH zaten yüksektir. D hasta ötiroid bulgusudur.
+@ Tiroid · s. 7
+? Sunumdaki vaka | 65 yaşında, sepsisle yoğun bakımda yatan erkekte T3 düşük, T4 ve TSH normal. En olası durum nedir?
+* A) Hipotiroidi · B) Hipertiroidi · C) Tiroid dışı hastalık (hasta ötiroid) sendromu · D) Subklinik hipotiroidi
++ C. Sorun bezde değil dokudaki dönüşümdedir; TSH normaldir.
+~ A'da TSH yüksek, T₄ düşük olur. B'de hormonlar yüksektir. D'de T₃ ve T₄ normal, TSH yüksektir.
+@ Tiroid · s. 8

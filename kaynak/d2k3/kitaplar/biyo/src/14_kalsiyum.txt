@@ -1,0 +1,74 @@
+# Bölüm 14 · "Kalsiyum ve D Vitamini" sunumu (Dr. Ayça Tuzcu, geçen yılın 5. kurulu) | Kalsiyum, Fosfor ve D Vitamini
+> Geçen yılın sunumundan yazıldı. D vitamininin **üç organlık yolunu** (deri → karaciğer → böbrek) ve hangi biçimin nerede ölçüldüğünü bilmek bu bölümün bütün sorularını çözer. En çok tekrarlanan yanlış cümle: "aktif formu 24,25(OH)₂D₃'tür".
+
+## 14.1. Kalsiyum neden sıkı denetlenir?
+Kalsiyumun **%99'u kemikte** depodur. Kalan **%1** hayati işler yapar: kas (ve kalp) kasılması, sinir iletimi, hormon salınımı, pıhtılaşma. Bu %1'in dar sınırlarda kalması için gerektiğinde kemik feda edilir.
+| Hormon | Kaynak | Kan Ca²⁺ | Kan fosfat | Nasıl? |
+| **PTH** | Paratiroid | **↑** | **↓** | Kemik yıkımı ↑; böbrekte Ca²⁺ geri emilimi ↑, fosfat atılımı ↑; **1α-hidroksilaz ↑** |
+| **Kalsitriol** (1,25(OH)₂D₃) | Böbrek | **↑** | **↑** | Bağırsaktan Ca²⁺ ve fosfat emilimi ↑ |
+| **Kalsitonin** | Tiroid C hücresi | **↓** | ↓ | Kemik yıkımını azaltır |
+!F b16_03 w55 PTH'nin hedefleri :: PTH'nin kemik ve böbrek üzerindeki doğrudan, bağırsak üzerindeki D vitamini aracılı etkisi. :: Ca-P · s. 3
+!H SINAVDA SORULDU: Kalsiyum ve fosfatın bağırsak emilimini, böbrek atılımını ve kemik alışverişini **birlikte** düzenleyen hormon **PTH**'dir; dört yılın üçünde soruldu. PTH bağırsağa doğrudan değil **kalsitriol üzerinden** etki eder.
+
+## 14.2. D vitamininin yolu
+| Yer | Tepkime | Ürün |
+| **Deri** | **7-dehidrokolesterol** + UV | **Kolekalsiferol (D₃)** |
+| **Karaciğer** | **25-hidroksilaz** | **25-OH D₃ (kalsidiol)**: kanda **en çok** bulunan ve **ölçülen** biçim, depo |
+| **Böbrek** | **1α-hidroksilaz** (PTH uyarır) | **1,25(OH)₂D₃ (kalsitriol)**: **aktif** |
+| Böbrek (gereksinim yoksa) | **24-hidroksilaz** | 24,25(OH)₂D₃: **etkisiz** |
+Hidroksilazlar sitokrom P450 enzimleridir, O₂ ve **NADPH** kullanır, iç mitokondri zarındadır [[Ca-P · s. 7]].
+!P b16_04 1.2 D vitamini sentezi :: 7-dehidrokolesterolden kalsitriole; 25(OH)D dolaşımdaki temel biçim, 1,25(OH)₂D etkin son ürün. :: Ca-P · s. 4
+!P b16_06 1.2 Böbrekte son basamak :: Kalsidiolün 1α-hidroksilazla kalsitriole çevrilmesi. :: Ca-P · s. 6
+**Bağırsakta ne yapar?** Kalsitriol çekirdekteki reseptörüne bağlanır, **kalbindin** (hücre içi Ca²⁺ taşıyıcısı) ve kalsiyum kanallarının yapımını artırır. Kalbindin azsa Ca²⁺ emilemez.
+!F b16_08 w80 PTH, D vitamini ve kalsiyum emilimi :: Hipokalsemi → PTH → 1α-hidroksilaz → kalsitriol → enterositte kalbindin ve Ca²⁺ taşıyıcıları. :: Ca-P · s. 8
+**Neden vitamin değil hormon?** Deride yapılabilir (endojen), kanda taşınır, uzak hedefte reseptörü vardır. İnsülin direnci, bağışıklık, kanser, kalp damar ve ruh sağlığıyla ilişkileri araştırılmaktadır.
+
+## 14.3. Eksiklikte ne olur? Sekonder hiperparatiroidi
+D vitamini az → bağırsaktan Ca²⁺ emilimi ↓ → kan Ca²⁺ ↓ → **PTH ↑** → kemikten Ca²⁺ çekilir. PTH burada **hastalık değil telafidir**; kalsiyum kemik pahasına kurtarılır. Sonuç çocukta raşitizm, erişkinde osteomalazi ve osteoporozdur.
+!F b16_09 w65 Sekonder hiperparatiroidi :: D vitamini eksikliğinden sekonder hiperparatiroidiye giden zincir. :: Ca-P · s. 9
+| Durum | 25-OH D | 1,25(OH)₂D | PTH | Bozulan yer |
+| **Güneş görmeme** | **↓** | ↓ | ↑ | **Deri** |
+| Karaciğer hastalığı | ↓ | ↓ | ↑ | 25-hidroksilaz |
+| **Kronik böbrek yetmezliği** | **Normal** | **↓** | ↑ | **1α-hidroksilaz** |
+**Güneşlenme önerisi (sunum):** Mart-Ekim, her gün en az 10-15 dakika, 11:00-15:00 arası, kol ve bacaklar açık, koruyucu kremsiz. **Cam UV'yi süzer**; hava kirliliği azaltır.
+= PTH: Ca ↑, fosfat ↓. Kalsitriol: ikisi ↑. Kalsitonin: Ca ↓.
+= Derideki öncül 7-dehidrokolesterol; ölçülen 25-OH D; aktif 1,25(OH)₂D; etkisiz 24,25(OH)₂D.
+= Kalbindin bağırsak emiliminin proteinidir.
+= Böbrek yetmezliğinde 25-OH D normal, kalsitriol düşük.
+!Y 0,3,1,1,2|Derleme;2022-2023;2023-2024;2024-2025;2025-2026
+!Q
+? 2025-2026 | 55 yaşında kadın uzun süredir güneşten faydalanmadığını söylüyor. 25-OH D3 düşük, 1,25-(OH)2 D3 düşük. Bu hastada D vitamini metabolizmasının ilk bozulduğu basamak aşağıdakilerden hangisidir?
+* A) Deride kolekalsiferol sentezi · B) Karaciğerde 25-hidroksilasyon · C) Böbrekte 1 alfa-hidroksilasyon · D) Bağırsakta kalsiyum emilimi · E) Kemikte mineralizasyon
++ A. Güneş yoksa 7-dehidrokolesterol kolekalsiferole dönmez; sonraki bütün basamaklar substratsız kalır.
+~ B karaciğer hastalığında, C böbrek yetmezliğinde (25-OH D **normal** olurdu) bozulur. D ve E sonuçtur.
+@ 2025-2026 5. Kurul (endokrin), biyokimya
+? 2022-2023 · 2025-2026 | D vitamini ile ilgili ifadelerden yanlış olan hangisidir?
+* A) Aktif formu 24,25(OH)₂D3'tür · B) Sentezi için güneş ışığına ihtiyaç vardır · C) Bağırsakta kalsiyum emilimini kalbindin üzerinden yapar · D) Aktif formunun kısa adı kalsitrioldür · E) Dihidro(dehidro)kolekalsiferolden sentezlenir
++ A. Aktif biçim **1,25**(OH)₂D₃'tür; 24,25 etkisizdir.
+~ B, C ve D doğrudur. E'nin yazımı özensizdir: doğru öncül 7-dehidro**kolesterol**dür; sınav bu şıkkı doğru kabul etmiştir.
+@ 2022-2023 5. Kurul biyokimya, 2025-2026 5. Kurul fizyoloji
+? 2022-2023 | Aşağıdakilerden hangisi derideki D vitamini öncülü moleküldür?
+* A) 7-dehidrokolekalsiferol · B) 25-hidroksi vitamin D · C) 7-dehidrokolesterol · D) 24,25 dihidroksi vitamin D · E) 1,25-dihidroksi vitamin D
++ C. UV ile halkası açılır ve kolekalsiferol olur.
+~ A adı benzetilmiş çeldiricidir. B karaciğer ürünü, D etkisiz, E aktif böbrek ürünüdür.
+@ 2022-2023 5. Kurul (endokrin), biyokimya
+? 2022-2023 | Kalsiyum ve fosfatın bağırsaklardan geri emilimini, böbreklerden atılımlarını ve ESS ile kemikler arasındaki değişimleri düzenleyerek bu iyonların hücre dışı sıvıdaki düzeylerini kontrol eden hormon hangisidir?
+* A) Kalsitonin · B) PTH · C) ACTH · D) Kalsiferol · E) TRH
++ B. Üç organı (kemik, böbrek, dolaylı olarak bağırsak) birden yöneten ana düzenleyicidir.
+~ A yalnız kemik yıkımını azaltır, insanda etkisi zayıftır. D başlıca bağırsakta etkilidir. C ve E kalsiyumla ilgili değildir.
+@ 2022-2023 5. Kurul (endokrin), biyokimya
+? 2024-2025 | Postmenopozal osteoporozlu, kemik yıkımı artan kadında ne yapılmalı (verilmeli)?
+* A) TSH · B) T4 · C) PTH · D) Progesteron · E) D vitamini
++ E. Kalsiyum emilimini artırır, ikincil PTH yükselmesini ve kemik yıkımını azaltır.
+~ B kemik yıkımını **artırır**. C sürekli yüksekse kemiği eritir (aralıklı düşük doz tedavi istisnadır). A ve D kemik yıkımını durdurmaz.
+@ 2024-2025 5. Kurul (endokrin), biyokimya
+? 2023-2024 | D vitamini sentezinde hangisi yer almaz? (Şıkların bir bölümü bozuk kaydedilmiş)
+* A) 25-hidroksi... · B) 24,25-dihidroksi... · C) 24-hidroksi... · D) 7-dehidrokolesterol · E) DOC artışı
++~ E. DOC (deoksikortikosteron) bir adrenal steroittir, D vitamini yolunda yeri yoktur.
+~ D derideki öncüldür; diğerleri yolun hidroksillenmiş ürünlerine karşılık gelir.
+@ 2023-2024 5. Kurul (endokrin), biyokimya (öğrenci kaydı)
+? Sunumdaki vaka | 60 yaşında, kronik böbrek yetmezlikli erkekte Ca ↓, PTH ↑, 25-OH D normal, 1,25-(OH)₂D ↓. Hipokalseminin temel mekanizması ve bağırsak kalsiyum emilimindeki azalmanın biyokimyasal nedeni nedir?
+* A) Karaciğerde 25-hidroksilasyon bozukluğu; PTH'nin bağırsakta doğrudan etkisinin olmaması · B) Böbrekte 1α-hidroksilaz azalması; enterositte kalbindin sentezinin azalması · C) Osteoklast yetersizliği; kalsitonin artışı · D) Deride sentez eksikliği; safra tuzu azlığı
++ B. Kalsidiol normal olduğuna göre deri ve karaciğer sağlamdır; sorun böbrektedir. Kalsitriol olmayınca kalbindin yapılamaz.
+~ A: 25-OH D düşük olurdu. C: PTH yüksekken osteoklastlar etkindir. D: 25-OH D düşük olurdu.
+@ Ca-P · s. 14-15 (iki soru birleştirildi)

@@ -1,0 +1,158 @@
+# Bölüm 2 · "Karbonhidratların Vücuda Alınmaları ve Kullanılmaları" sunumu (2026) | Karbonhidratların Sindirimi, Emilimi ve Kullanımı
+> Sınavın en sevdiği karbonhidrat fikri **Km**'dir: yemekten sonra glukozun dokulara adil dağıtımını enzimlerin (ve taşıyıcıların) farklı Km değerleri sağlar. Bu soru derlemede, 2023-2024'te ve 2024-2025'te geldi. İkinci sırada insülin salgısı vardır: GLUT2'den giren glukoz, ATP artışı, K⁺ kanalının kapanması ve **kalsiyum girişi**.
+
+## 2.1. Diyetteki karbonhidratlar
+Karbonhidratlar günlük diyetin ≈%55'idir; günde ≈300 g alınır: **nişasta ≈160 g, sakkaroz ≈120 g, laktoz ≈30 g**, serbest glukoz ve fruktoz ≈10 g [[Karbonhidratlar · s. 2]].
+| Polisakkarit | Bağlar | Özellik |
+| **Amiloz** (nişastanın %20'si) | Yalnız α-1,4 | Dallanmamış D-glukoz zinciri |
+| **Amilopektin** (nişastanın %80'i) | α-1,4 + dal noktasında **α-1,6** | 25-30 glukozda bir dal |
+| **Glikojen** | α-1,4 + α-1,6 | Hayvan hücresinin deposu; **10-12 glukozda bir dal** (daha sık dallı) |
+| **Selüloz** | **β-1,4** | İnsanda bu bağı parçalayan enzim **yok**; prebiyotik, bütirat oluşur, glisemik indeks 0 |
+İnülin ve kitin de selüloz gibi sindirilemeyen polisakkaritlerdir. Nişastanın glisemik indeksi yapısına göre 0 ile 1 arasında değişir: işlenmiş nişasta 1'e, dirençli nişasta 0'a yaklaşır.
+
+## 2.2. Ağızdan ince bağırsağa sindirim
+1. **Ağız:** tükürükteki **α-amilaz (pityalin)** nişasta ve glikojenin α(1→4) bağlarını rastgele parçalar. Laktoz ve sakkaroz gibi disakkaritler ağzı ve mideyi değişmeden geçer.
+2. **Mide:** pH 4'ün altında pityalin çalışmaz; midede karbonhidratın **enzimatik sindirimi yoktur**.
+3. **İnce bağırsak (pH 7,5-8,0):** pankreas özsuyu (günde ≈1,5 litre) bikarbonat ve **pankreas α-amilazı** getirir. Amilaz yalnız α(1→4) bağlarını keser; α(1→6) dal noktalarını kesemez.
+4. **Amilazın ürünleri:** **maltoz, maltotrioz, izomaltoz ve 3-8 glukozluk sınır (limit) dekstrinler**. Sınır dekstrinlerdeki α(1→6) bağlarını 1,6-glikozidaz parçalar.
+5. **Fırçamsı kenar:** disakkaridazlar son adımı yapar ve monosakkaritler emilir.
+!P b03_05 0.75 Nişastanın ağızdan kana yolculuğu :: Nişastanın ağızda dekstrine, bağırsakta glukoza parçalanması ve kana geçişi. :: Karbonhidratlar · s. 5
+!P b03_08 1.25 Amilazın amilopektini parçalaması :: Amilopektinin amilazla parçalanması: α-1,4 bağları kesilir; maltoz, maltotrioz ve α-1,6 bağı taşıyan izomaltoz kalır. :: Karbonhidratlar · s. 8
+| Disakkaridaz | Bağ | Ürün | Besinle artar mı? |
+| Maltaz (α-glikozidaz) | α-1,4 | 2 glukoz | Evet, **indüklenir** |
+| İzomaltaz | α-1,6 | 2 glukoz | Evet |
+| Sakkaraz (sükraz) | α-1,2 | Glukoz + fruktoz | Evet |
+| **Laktaz (β-galaktozidaz)** | **β-1,4** | Glukoz + galaktoz | **Hayır, indüklenmez** |
+!H YÜKSEK OLASILIK: "Hangi enzimde aktivite substratla artmaz?" sorusunun cevabı **laktaz**dır (2023-2024). "Amilazın ürünü hangisi değildir?" sorusunun cevabı **fruktoz**dur (2023-2024): amilaz yalnız glukoz zincirlerini parçalar, fruktoz sakkaroz sindiriminden gelir. Laktazın indüklenmemesi laktoz intoleransında "süt içe içe alışmanın" neden enzimi artırmadığını da açıklar.
+
+## 2.3. Emilim: SGLT1, GLUT5, GLUT2
+Glukoz ve galaktoz **SGLT1** ile, sodyumla birlikte **sekonder aktif taşımayla** girer. Na⁺ kendi derişim farkı yönünde akarken glukozu da sürükler; Na⁺'u dışarı atan **Na⁺/K⁺ ATPaz** farkı sürdürür ve enerjiyi harcar. **Ouabain** bu pompayı durdurursa glukoz emilimi de durur. Bu taşıma **insülinden bağımsızdır**. Fruktoz **GLUT5** ile kolaylaştırılmış difüzyonla girer. Üç monosakkarit de hücreden kana **GLUT2** ile çıkar [[Karbonhidratlar · s. 10-12]].
+Sunuma göre emilen monosakkaritlerin **2/3'ü vena porta** ile karaciğere, 1/3'ü bağırsak lenfatikleri ve duktus torasikus yoluyla genel dolaşıma gider [[Karbonhidratlar · s. 13]].
+!P b03_10 1 Enterositte monosakkarit taşıyıcıları :: Enterositte taşıyıcılar: lümende SGLT1 (glukoz, galaktoz, Na⁺) ve GLUT5 (fruktoz); bazolateral yüzde GLUT2 ve Na⁺/K⁺ pompası. :: Karbonhidratlar · s. 10
+!P b03_11 1 Böbrekte SGLT2 :: Böbrekte günde süzülen 180 g glukoz proksimal tübülde SGLT2 (%90) ve SGLT1 (%10) ile geri emilir. :: Karbonhidratlar · s. 11
+
+## 2.4. Glukozun hücreye girişi: taşıyıcılar
+Hücreye iki giriş yolu vardır. **Kotransport** (SGLT; bağırsak epiteli, böbrek tübülleri ve koroid pleksus) derişim farkına karşı da çalışır ve dolaylı olarak ATP harcar. **Kolaylaştırılmış difüzyon** (GLUT ailesi) ana yoldur; derişim farkı yönündedir ve enerji harcamaz.
+| Taşıyıcı | Yer | Özelliği |
+| **GLUT1** | Eritrosit, beyin, böbrek, kolon | Bazal glukoz alımı |
+| **GLUT2** | **Karaciğer, pankreas β hücresi, ince bağırsak** | **Yüksek Km**: glukozu hızla alır ve salar; "glukoz algılayıcısı" |
+| **GLUT3** | Beyin, böbrek, plasenta | Düşük Km, yüksek afinite: açlıkta bile glukoz alır |
+| **GLUT4** | **Yağ, kalp ve iskelet kası** | **İnsüline bağımlı** tek taşıyıcı |
+| GLUT5 | İnce bağırsak | Sunumda "glukoz ve fruktoz alımı"; asıl yükü **fruktoz** |
+| SGLT1 | İnce bağırsak, böbrek | Na⁺ ile kotransport |
+İnsülin reseptörüne bağlanınca hücre içi sinyal GLUT4 taşıyan kesecikleri zara gönderir. İnsülin yoksa GLUT4 hücre içinde kalır ve kas ile yağ glukoz alamaz; beyin, eritrosit, karaciğer ve pankreas almaya devam eder.
+!F b03_17 w65 İnsülin ve GLUT4 :: Kas ve yağ dokusunda insülin reseptörünün etkinleşmesi, GLUT4'ün zara taşınması ve glukozun hücreye girişi. :: Karbonhidratlar · s. 17
+!K SIK KARIŞTIRILAN NOKTA: Karaciğere glukoz girişi insülin gerektirmez (GLUT2), ama "insülinin karaciğere glukoz girişi üzerine **hiçbir etkisi yoktur**" cümlesi derlemede **yanlış** şıktı. İnsülin glikokinazı indükler; glukoz hücrede hızla glukoz-6-fosfata çevrilir, hücre içi serbest glukoz düşük kalır ve giriş sürer. Etki doğrudan değil dolaylıdır.
+
+## 2.5. İnsülin salgısı: glukozdan kalsiyuma
+1. Glukoz **GLUT2** ile β hücresine girer.
+2. **Glikokinaz** glukozu fosforiller, glikoliz hızlanır, **ATP artar**.
+3. **ATP'ye duyarlı K⁺ kanalları kapanır**.
+4. Zar depolarize olur, depolarizasyon süresi uzar.
+5. **Voltaja duyarlı Ca²⁺ kanalları açılır, hücreye kalsiyum girer**.
+6. Kalsiyum, insülin granüllerinin **ekzositozunu** başlatır.
+!F b03_18 w65 Beta hücresinde insülin salgılanması :: β hücresinde insülin salgısının basamakları: GLUT2, glikokinaz, mitokondride ATP, K⁺ kanalının kapanması, Ca²⁺ girişi ve ekzositoz. Sülfonilüre K⁺ kanalını doğrudan kapatır. :: Karbonhidratlar · s. 18
+!H SINAVDA SORULDU: 2025-2026'da "insülin salgılanmasındaki **kilit olay**" soruldu; anahtar cevap **β hücresinde kalsiyum artışı**. Glukoz girişi ve enerji artışı zincirin başındadır ama ekzositozu doğrudan başlatan kalsiyumdur. 2023-2024'te ise insülin salgısına neden olan taşıyıcı soruldu: **GLUT2**.
+
+## 2.6. Kan glukozunu değiştiren olaylar
+|= Düşürenler | Yükseltenler |
+| Glikoliz; pentoz fosfat yolu; glukuronik asit yolu; liponeojenez; **glikojenez**; protein (aminoasit) sentezi; kan glukozu **160-180 mg/dl**'yi (böbrek eşiği) aşarsa glukozüri | Diyetle karbonhidrat alınması; **glikojenoliz**; **glukoneojenez** (gliserol, laktat ve aminoasitlerden glukoz yapımı) |
+
+## 2.7. Hekzokinaz ve glikokinaz: Km neden önemli?
+Glikolizin ilk adımı glukozun fosforlanmasıdır. Tepkime tek yönlüdür; glukoz-6-fosfat zardan geçemediği için glukoz hücrede hapsolur.
+| | Hekzokinaz | Glikokinaz |
+| Yer | Bütün hücreler | **Karaciğer ve pankreas** |
+| Substrat | Bütün hekzozlar | Glukoza özgü |
+| **Km** | **Düşük** (≈0,05 mmol/L), afinite yüksek | **Yüksek** (≈10 mmol/L), afinite düşük |
+| Vmax | Düşük | Yüksek |
+| Glukoz-6-P ile inhibisyon | **Var** | **Yok** |
+| İnsülinle indüklenme | Yok | **Var** |
+| Ne zaman çalışır? | Her zaman (açlıkta da doymuş) | Yemekten sonra |
+!F b03_25 w45 Hekzokinaz ve glikokinazın hız eğrileri :: Glukoz derişimine karşı enzim hızı: hekzokinaz açlık glukozunda bile doymuştur; glikokinazın hızı yemek sonrası derişimlerde artar. :: Karbonhidratlar · s. 25
+**Km'yi iki ucuyla okuyun.** Açlıkta kan glukozu 4-5 mmol/L'dir. Bu derişim beyin ve eritrositin düşük Km'li sistemlerini doyurur; karaciğerin glikokinazı ise yarım hızda bile çalışmaz. Yani az glukoz varken karaciğer pay istemez, glukoz beyne kalır. Yemekten sonra portal vende glukoz 10 mmol/L'nin üstüne çıkar; glikokinaz hızlanır ve fazlalığı karaciğer depolar. **"Adil dağıtım" budur: enzimlerin Km değerlerinin farklı olması.**
+!H YÜKSEK OLASILIK: Soru üç kez geldi (derleme, 2023-2024, 2024-2025). Şık bazen "Km değeri", bazen "Km değerinin **farklı** olması" biçimindedir. "Km değerinin aynı olması" çeldiricidir.
+
+## 2.8. Yemekten sonra karaciğer
+Baskın hormon **insülin**dir. Karaciğere bol glukoz girer, glikokinazla fosforlanır. Sonrasını adım adım izleyin [[Karbonhidratlar · s. 27-31]]:
+- Glikoliz etkindir, pirüvat artar; pirüvat dehidrojenazla geri dönüşümsüz olarak **asetil-KoA** olur.
+- Mitokondride ATP, NADH ve **sitrat** artar. Sitrat sitozole taşar ve **PFK-1'i allosterik olarak inhibe eder**.
+- Glukoz-6-fosfat birikir ve iki yola sapar: **glikojen sentezi** (düzenleyici enzim glikojen sentaz) ve **pentoz fosfat yolu** (düzenleyici enzim **glukoz-6-fosfat dehidrojenaz**; amacı **NADPH** ve **riboz-5-fosfat** üretmek).
+- Sitozoldeki sitrat asetil-KoA ve oksaloasetata ayrılır. Asetil-KoA **yağ asidi ve kolesterolün** öncülüdür: asetil-KoA → (asetil-KoA karboksilaz) malonil-KoA → (yağ asidi sentaz) yağ asidi.
+- Yağ asitleri gliserolle birleşip triaçilgliserol olur ve **VLDL** içinde dolaşıma verilir.
+!P b03_26 1 Glukoz-6-fosfatın yol ayrımı :: Glukoz-6-fosfat kavşağı: glikojen, glikoliz (PFK-1), hekzoz monofosfat yolu ve glukoz-6-fosfatazla serbest glukoz. :: Karbonhidratlar · s. 26
+!P b03_31 1 Glukozdan yağ asidi :: Glukozdan yağ asidi ve trigliserit oluşumu. :: Karbonhidratlar · s. 31
+!F b03_27 w70 Yemekten sonra karaciğer :: Yemekten sonra karaciğer hücresinde glikoliz, glikojen sentezi, hekzoz monofosfat yolu ve sitratın sitozole çıkışı. :: Karbonhidratlar · s. 27
+
+## 2.9. Fruktoz: insülin beklemeyen şeker
+Fruktozun ana kaynağı sakkarozdur. İnsülin için zayıf bir uyarandır ve hücreye girişi insülinden bağımsızdır (GLUT5).
+|= Hekzokinaz yolu | Fruktokinaz yolu (ana yol) |
+| Fruktoz-6-fosfat üzerinden glikolize girer; asıl kasta | **Fruktoz-1-fosfat** üzerinden **PFK-1 basamağını atlar**; karaciğer, böbrek, ince bağırsak; kasta yok |
+**Neden karaciğer yağlanması yapar?** PFK-1 glikolizin hız kontrol noktasıdır; sitrat ve ATP artınca glikolizi frenler. Fruktoz bu freni atlar, denetimsizce pirüvat ve asetil-KoA'ya akar ve yağ asidi, kolesterol ve laktik asit artar [[Karbonhidratlar · s. 34-35]].
+**Çok fazla (özellikle damar içi) fruktozda** olay karaciğerde yaşanır: bol fruktoz-1-fosfat oluşur ve **inorganik fosfat tükenir**. Fosfat olmadan ATP yapılamaz; ATP düşünce pürin yıkımı artar ve **ürik asit yükselir**. Laktik asit de glukoneojenezde kullanılamadığı için birikir. Ardından açlık gelirse sorun büyür: glikojenoliz ve glukoneojenez glukagonla açılmak ister, ama enzimlerin fosforlanması için fosfat yoktur; sonuç **hipoglisemi**dir. Bağırsakta emilmeyen fruktoz ozmotik ishal yapar.
+!F b03_34 w70 Fruktozun karaciğer metabolizması :: Fruktozun fruktokinaz ve aldolaz B ile glikolize PFK-1'in altından girişi; fazlası gliserol-3-fosfat, asetil-KoA ve VLDL'ye gider. :: Karbonhidratlar · s. 34
+
+## 2.10. Poliol yolu ve sorbitol
+Hiperglisemide glukozun bir bölümü **aldoz redüktaz** ile (NADPH harcayarak) **sorbitole**, sorbitol dehidrojenazla (NADH oluşarak) fruktoza çevrilir. Lens, sinir hücresi ve böbrekte sorbitol dehidrojenaz azdır, sorbitol birikir ve **su tutar**; karaciğer, testis, seminal vezikül ve spermde ise ikinci enzim boldur ve fruktoz oluşur. Aldoz redüktazın NADPH'yi tüketmesi glutatyonu azaltır; oksidatif stres artar. Diyabetteki retinopati, nöropati ve nefropatinin nedenlerinden biri olduğu düşünülür, ama patogenez tam aydınlatılmamıştır [[Karbonhidratlar · s. 37-38]].
+!F b03_37 w60 Poliol yolu :: Poliol yolu: glukoz → sorbitol (aldoz redüktaz, NADPH) → fruktoz (sorbitol dehidrojenaz, NAD⁺). :: Karbonhidratlar · s. 37
+
+## 2.11. Yağ varken neden glikojen depolanır?
+1. Yağ asitleri **anaerobik olarak metabolize edilemez**; 100 m yarışçısı glikojen kullanmak zorundadır.
+2. Hayvanlar **yağ asitlerini glukoza dönüştüremez**; yağ tek başına kan glukozunu düzenleyemez.
+= Amilaz yalnız α-1,4 bağını keser; ürünleri maltoz, maltotrioz, izomaltoz ve sınır dekstrinlerdir. Fruktoz amilaz ürünü değildir.
+= Laktaz besinle indüklenmeyen tek disakkaridazdır.
+= Yemek sonrası glukozun adil dağıtımı: enzimlerin farklı Km değerleri. Glikokinaz yüksek Km'lidir ve insülinle indüklenir.
+= İnsülin salgısında kilit olay β hücresinde kalsiyum artışı; glukozu içeri alan GLUT2.
+= GLUT4 insüline bağımlıdır (kas, kalp, yağ). Eritrosit GLUT1 kullanır; yemekten sonra ek glukoz almaz.
+= Fruktoz PFK-1'i atlar: yağlanma, laktat ve ürik asit artışı.
+!Y 2,0,4,1,2|Derleme;2022-2023;2023-2024;2024-2025;2025-2026
+!Q
+? 2024-2025 · 2023-2024 | Yemek sonrası dönemde glukozun dokular arasında adil bir şekilde dağıtılmasından sorumlu olan birçok faktör vardır. Bu faktörlerden biri de enzimlerdir. Enzimlerin hangi özelliği burada temel rol oynar?
+* A) Km değeri · B) Protein yapıda olması · C) Amfoterik yapısı · D) pK değeri · E) pI noktası
++ A. Beyin ve eritrositin düşük Km'li sistemleri az glukozda da çalışır; karaciğerin yüksek Km'li glikokinazı ancak glukoz bolken devreye girer.
+~ B yanlış: bütün enzimler (ribozimler dışında) proteindir, dağıtımı açıklamaz. C, D ve E yanlış: amfoterik yapı, pK ve pI enzimin yük durumunu ve pH'a uyumunu belirler, substrat ilgisini değil.
+@ 2023-2024 ve 2024-2025 3. Kurul, biyokimya
+? Derleme | Yemek sonrası veya açlık döneminde kanda bulunan glukozun dokulara adil dağıtımında enzimlerin hangi özelliği daha ön plana çıkmaktadır?
+* A) Enzimlerin pK değerlerinin birbirine yakın olması · B) Enzimlerin Km değerinin aynı olması · C) Enzimlerin Km değerinin farklı olması · D) Enzimlerin yarışmalı inhibisyonu · E) Enzimlerin yarışmasız inhibisyonu
++ C. Farklı Km değerleri farklı glukoz derişimlerinde farklı dokulara öncelik verir.
+~ B yanlış: Km'ler aynı olsaydı bütün dokular glukozu aynı anda paylaşırdı, beyin açlıkta korunamazdı. A yanlış: pK iyonlaşmayla ilgilidir. D ve E yanlış: dağıtımı inhibisyon türü değil afinite farkı sağlar.
+@ 3. Kurul çıkmış derlemesi, biyokimya
+? 2025-2026 | Bol karbonhidratlı bir öğle yemeğinin hemen sonrasında aşağıdaki dokulardan hangisine daha az glukoz girişi olur?
+* A) Karaciğer · B) Eritrosit · C) Pankreas · D) Yağ · E) Kas
++ B. Eritrosit düşük Km'li GLUT1 kullanır; açlıkta da doymuştur. Yemekten sonra glukoz artsa da alımı artmaz.
+~ A ve C yanlış: karaciğer ve β hücresindeki GLUT2 yüksek Km'lidir, glukoz arttıkça alım artar. D ve E yanlış: insülin GLUT4'ü zara taşır, yağ ve kasa glukoz girişi belirgin artar.
+@ 2025-2026 3. Kurul, biyokimya (cevap anahtarı: B)
+? 2025-2026 | İnsülin salgılanmasındaki kilit olay aşağıdakilerden hangisidir?
+* A) Beta hücresinde enerji artışı · B) Sekretin hormonu artışı · C) Beta hücresinde kalsiyum artışı · D) Beta hücresine glukoz girişi · E) GLUT 4 aktivite artışı
++ C. Granüllerin zara kaynaşmasını (ekzositoz) başlatan hücre içi Ca²⁺ artışıdır.
+~ D ve A zincirin önceki adımlarıdır: glukoz girer, ATP artar, K⁺ kanalı kapanır; salgı ancak Ca²⁺ girince olur. B yanlış: sekretin pankreastan bikarbonat salgılatır. E yanlış: GLUT4 β hücresinde değil kas ve yağdadır; insülin salgısının sonucudur.
+@ 2025-2026 3. Kurul, biyokimya (cevap anahtarı: C)
+? 2023-2024 | İnsülin sekresyonuna neden olan glukoz taşıyıcı protein aşağıdakilerden hangisidir?
+* A) GLUT1 · B) GLUT2 · C) GLUT3 · D) GLUT4 · E) GLUT5
++ B. β hücresi glukozu yüksek Km'li GLUT2 ile alır; kan glukozu yükseldiğinde alım artar ve salgı başlar.
+~ A ve C yanlış: beyin ve eritrositin bazal taşıyıcılarıdır. D yanlış: insülinin **sonucu** olarak kas ve yağda çalışır. E yanlış: fruktoz taşıyıcısıdır.
+@ 2023-2024 3. Kurul, biyokimya
+? 2023-2024 | Aşağıdakilerden hangisi amilazın ürünlerinden biri DEĞİLDİR?
+* A) Maltoz · B) Fruktoz · C) Maltotrioz · D) İzomaltoz · E) Sınır dekstrinleri
++ B. Nişasta yalnız glukozdan oluşur; amilaz fruktoz üretemez. Fruktoz sakkarazın sakkarozu parçalamasıyla oluşur.
+~ A, C, D ve E: α-1,4 bağları kesilince maltoz ve maltotrioz, dal noktalarında izomaltoz ve sınır dekstrinler kalır.
+@ 2023-2024 3. Kurul, biyokimya
+? 2023-2024 | Enzim aktiviteleri çoğunlukla substrat miktarı ile orantılı olarak artar. Aşağıdaki enzimlerden hangisinde bu durum geçerli DEĞİLDİR?
+* A) Sükraz · B) Maltaz · C) Laktaz · D) İzomaltaz · E) Amilaz
++ C. Laktaz besinle indüklenmez; çok süt içmek enzimi artırmaz.
+~ A, B ve D: fırçamsı kenarın bu disakkaridazları besinle indüklenir. E: amilaz da nişasta alımına uyum gösterir.
+@ 2023-2024 3. Kurul, biyokimya
+? Derleme | Yemek sonrasında portal venden gelen glukozun karaciğere girişi ile ilgili olarak aşağıdakilerden hangisi yanlıştır?
+* A) GLUT2 aracılığı ile karaciğere girer · B) İnsülinin karaciğer hücresine glukoz girişi üzerine hiçbir etkisi yoktur · C) Geçiş konsantrasyon gradyenti yönündedir · D) Karaciğer hücresine protein kanalı aracılığı ile girer · E) Karaciğer hücresine giren glukozun ilk reaksiyonunu glikokinaz katalizler
++ B. GLUT2 insüline bağımlı değildir, ama insülin glikokinazı indükleyerek hücre içi serbest glukozu düşük tutar ve girişi **dolaylı olarak** artırır. "Hiçbir etkisi yoktur" bu yüzden yanlıştır.
+~ A, C, D ve E doğrudur: GLUT2 bir zar taşıyıcı proteinidir, kolaylaştırılmış difüzyonla derişim farkı yönünde çalışır, ilk adım glikokinazdır.
+@ 3. Kurul çıkmış derlemesi, biyokimya
+? YENİ | Damar içi yüksek doz fruktoz verilen bir hastada karaciğerde ATP'nin düşmesinin ve ürik asidin yükselmesinin ortak nedeni aşağıdakilerden hangisidir?
+* A) Laktazın inhibisyonu · B) İnorganik fosfatın fruktoz-1-fosfatta hapsolması · C) GLUT4'ün zara taşınması · D) Glikokinazın indüklenmesi · E) Glukoz-6-fosfatazın aşırı çalışması
++ B. Fruktokinaz fruktozu hızla fruktoz-1-fosfata çevirir; aldolaz B yetişemez ve fosfat bağlı kalır. Fosfat yokluğunda ATP yapılamaz, AMP birikir ve ürik aside yıkılır.
+~ A yanlış: laktaz fruktozla ilgili değildir. C ve D insülinin etkileridir, fruktoz insülini az uyarır. E yanlış: bu enzim glukoz ve fosfat açığa çıkarır, tersine yarar.
+@ Yeni soru, Karbonhidratlar · s. 35
+? YENİ | Ouabain verilen bir deney hayvanında bağırsaktan hangi monosakkaritin emilimi en az etkilenir?
+* A) Glukoz · B) Galaktoz · C) Fruktoz · D) Üçü de eşit etkilenir · E) Hiçbiri emilmez
++ C. Fruktoz GLUT5 ile kolaylaştırılmış difüzyonla girer; Na⁺ farkına gereksinim duymaz.
+~ A ve B: ikisi de SGLT1 ile sodyuma bağlı girer; ouabain Na⁺/K⁺ ATPaz'ı durdurunca Na⁺ farkı kaybolur ve emilim durur.
+@ Yeni soru, Karbonhidratlar · s. 12
