@@ -1,0 +1,138 @@
+# Bölüm 6 · "Bölüm 80: Paratiroit Hormonu, Kalsitonin, Kalsiyum ve Fosfat Metabolizması, D Vitamini, Kemik" sunumu (geçen yıl) | Kalsiyum ve Fosfat Metabolizması
+> Bu yılın klasöründe Bölüm 80 henüz yok; bölüm geçen yılın 5. kurul sunumundan yazıldı (aynı öğretim üyesi, aynı Guyton sırası). Son iki yılda **altı soru** bu konudan geldi; endokrin fizyolojinin en çok soru veren konusudur. Anahtar: PTH kalsiyumu **yükseltir**, fosfatı **düşürür**; kalsitonin kemiği korur; pirofosfat dokuların taşlaşmasını önler.
+
+## 6.1. Kalsiyum ve fosfat nerede?
+| | Kalsiyum | Fosfat |
+| Kemik | **≈%99** | **%85** |
+| Hücre içi | ≈%1 | %14-15 |
+| Hücre dışı sıvı | **%0,1** | <%1 |
+| Plazma derişimi | **9,4 mg/dl** (2,4 mmol/L), çok dar sınırda | ≈4 mg/dl, daha oynak; HPO₄²⁻ ve H₂PO₄⁻ |
+**Plazma kalsiyumunun üç biçimi:** **%50 iyonize** (etkin, zardan geçer), **%41 proteine bağlı** (geçmez), %9 sitrat ve fosfata bağlı (geçer ama iyonize değil). Kalp, sinir ve kemik üzerinde etkili olan **iyonize** kalsiyumdur.
+!P e80_05 0.9 Plazmada kalsiyumun dağılımı :: Plazma kalsiyumunun iyonize, proteine bağlı ve anyonlara bağlı bölümleri. :: Kalsiyum · s. 5
+!P e80_11 1.1 Günlük kalsiyum dengesi :: Günde 1000 mg kalsiyum alan kişide emilim, dışkı, böbrek ve kemik arasındaki alışveriş. :: Kalsiyum · s. 11
+!K SIK KARIŞTIRILAN NOKTA: **pH ve kalsiyum.** H⁺, albüminde kalsiyumla aynı yere bağlanır. **Asidozda** kalsiyum proteinden ayrılır, **bağlı kalsiyum azalır, iyonize artar**. **Alkalozda** (hızlı soluma) iyonize azalır ve toplam kalsiyum normalken tetani olabilir. 2022-2023'teki "asidozda daha az Ca²⁺ plazma proteinine bağlanır" cümlesi bu yüzden doğrudur.
+
+## 6.2. Hipokalsemi ve hiperkalsemi
+| | **Hipokalsemi** | **Hiperkalsemi** |
+| Sinir sistemi | **Uyarılabilirlik ARTAR**: Na⁺ kanalları kolay açılır | **Baskılanır**, refleksler yavaşlar |
+| Kas | **Tetani**, karpopedal spazm, larinks spazmı, konvülsiyon | Güçsüzlük |
+| Kalp | QT uzar | **QT kısalır** |
+| Sindirim | | **Kabızlık**, iştahsızlık, peptik ülser |
+| Eşikler | 6 mg/dl: tetani; **4 mg/dl: ölüm** | 12 mg/dl: baskılanma; **17 mg/dl**: kalsiyum fosfat dokulara çöker |
+!F e80_09 w35 Karpopedal spazm :: Hipokalsemik tetanide karpopedal spazm. :: Kalsiyum · s. 9
+!H SINAVDA SORULDU: 2022-2023'te öncüllü soru bu tersliği ölçtü: "hiperkalsemide uyarılabilirlik artar" ve "hipokalsemide azalır" **yanlış**; "asidozda daha az Ca²⁺ proteine bağlanır" ve "1000 mg'ın ≈900 mg'ı dışkıyla atılır" **doğru**.
+
+## 6.3. Emilim ve atılım
+**Kalsiyum:** günde 1000 mg alınır, **≈%35'i emilir**; bağırsak sıvısı ve dökülen hücrelerle 250 mg geri verilir. Net sonuç: **≈900 mg dışkıyla, ≈100 mg idrarla** atılır.
+**Böbrekte:** proteine bağlı %41 süzülmez, %59 süzülür; **%99'u geri emilir**. Bunun %90'ı proksimal tübül, Henle ve distal tübülün başında sabittir; son **%10** distal tübülün sonu ve toplayıcı kanalda ayarlanır ve bu bölümü **PTH** yönetir.
+**Fosfat:** çoğu emilir ve **idrarla** atılır. **Taşma mekanizması:** plazma fosfatı **1 mmol/L**'nin altındaysa idrarda fosfat yoktur; üstünde kayıp derişimle orantılı artar. **PTH fosfat atılımını artırır.**
+
+## 6.4. Kemik: yapı ve çökme
+Kemik **%30 organik matriks + %70 tuz**dur. Matriksin %90-95'i **kollajen** (gerilmeye direnç), kalanı kondroitin sülfat ve hiyalüronik asittir. Tuzun başlıcası **hidroksiapatit**tir (sıkışmaya direnç).
+**Kalsiyum ve fosfat hücre dışı sıvıda doygunluğun üstünde olduğu halde neden her yerde çökmez?** Çünkü **pirofosfat** çökmeyi engeller. Osteoblast kemikte pirofosfatı parçalayan **alkalen fosfataz** salgılar; çökme yalnız orada olur.
+**Kalsifikasyon:** osteoblast kollajen ve ana maddeyi salgılar → **osteoit** → günler içinde tuz çöker → haftalarda hidroksiapatit kristali.
+**Değişebilir kalsiyum:** kemiğin %0,5-1'i kadar, çözünür tuzlardır; kan kalsiyumunu **yarım-bir saatte** dengeler. **Birinci savunma hattı** budur; ikincisi hormonlardır.
+!H SINAVDA SORULDU: "Kalsiyum ve fosfatın hücre dışı sıvıda çökerek hidroksiapatit oluşturmasını önleyen" → **pirofosfat** (2025-2026).
+
+## 6.5. Yıkım ve yeniden şekillenme
+**Osteoblast** yapar, **osteoklast** yıkar; erişkinde hızlar eşittir, kütle sabit kalır. Osteoklast **monosit** kökenli, ≈50 çekirdekli dev hücredir; tırtıklı zarından **proteolitik enzimler** (matriks için) ve **sitrik, laktik asit** (tuz için) salgılar.
+**PTH osteoklastı doğrudan uyarmaz.** Osteoblastın PTH reseptörü vardır:
+- Osteoblast **RANKL** ve M-CSF üretir → preosteoklasttaki **RANK**'a bağlanır → olgun osteoklast.
+- PTH **osteoprotegerin**i (OPG; RANKL'yi yakalayan koruyucu tuzak) **azaltır**.
+- Östrojen OPG'yi artırır; menopozda bu koruma kalkar.
+!P e80_22 1 Osteoblast ve osteoklast :: Aynı kemikte yapım ve yıkım alanları. :: Kalsiyum · s. 22
+!P e80_23 1.1 RANK-RANKL-OPG :: PTH'nin osteoblast üzerinden RANKL'yi artırıp OPG'yi azaltarak osteoklast olgunlaştırması. :: Kalsiyum · s. 23
+**Kemik yüke uyar:** fiziksel stres osteoblastı uyarır (sporcunun kemiği kalın, yatan hastanınki ince). Kırıkta periost ve kemik içi osteoblastlar çoğalır, uçlar arasında **kallus** oluşur.
+
+## 6.6. D vitamini
+Deri (kolekalsiferol) → **karaciğer (25-OH)** → **böbrek (1,25-(OH)₂, PTH ile)**. Karaciğer basamağı **geri bildirimle** sıkı denetlenir: D vitamini alımı çok değişse de 25-OH düzeyi az değişir. Kalsiyum yüksekse PTH düşer ve böbrek etkisiz **24,25-(OH)₂** yapar.
+**Etkileri:**
+1. Bağırsakta **kalbindin**, kalsiyumla uyarılan **ATPaz** ve **alkalen fosfataz** yapımı ↑ → **kalsiyum emilimi ↑**.
+2. Bağırsakta **fosfat emilimi ↑**.
+3. Böbrekten kalsiyum ve fosfat atılımı ↓ (zayıf).
+4. Kemik: az miktarda **kalsifikasyonu** destekler, aşırısı PTH ile birlikte **yıkımı** artırır.
+!P e80_27 1.1 D vitamininin etkinleşmesi :: D₃'ün karaciğer ve böbrekte etkinleşmesi, bağırsak etkisi ve PTH ile geri bildirimi. :: Kalsiyum · s. 27
+!P e80_30 1 Plazma kalsiyumu ve kalsitriol :: Plazma kalsiyumu 9-10 mg/dl'nin altına inince kalsitriol yapımının birden artması. :: Kalsiyum · s. 30
+
+## 6.7. Paratiroit hormonu (PTH)
+Tiroidin arkasındaki dört bezin **esas (şef) hücreleri** yapar; oksifil hücrenin işlevi bilinmez. 84 aminoasitlik peptit; **cAMP** kullanır. Salgıyı hücredeki **kalsiyum algılayan reseptör** denetler: kalsiyum **azalınca artar**. Hipokalsemi uzarsa bez büyür (raşitizm, gebelik, emzirme).
+| Organ | PTH'nin etkisi | Kan Ca²⁺ | Kan fosfat |
+| **Kemik**, dakikalar | Osteositik zar sisteminden Ca²⁺ pompalanması | ↑ | ↑ |
+| **Kemik**, günler-haftalar | Osteoklast etkinliği ve sayısı ↑ | ↑ | ↑ |
+| **Böbrek** | **Ca²⁺ geri emilimi ↑, fosfat atılımı ↑** | ↑ | **↓↓** |
+| **Bağırsak** | **Dolaylı**: 1α-hidroksilaz → kalsitriol → emilim ↑ | ↑ | ↑ |
+| **Net** | | **↑** | **↓** |
+Fosfatın net azalması böbrekteki atılımın kemikten gelişi aşmasındandır.
+!P e80_36 1 PTH infüzyonunun etkisi :: PTH infüzyonunda kalsiyum yükselir, fosfat düşer. :: Kalsiyum · s. 36
+!P e80_42 1 PTH'nin üç hedefi :: Kalsiyum düşünce PTH'nin kemik, böbrek ve bağırsak etkilerinin özeti. :: Kalsiyum · s. 42
+!H YÜKSEK OLASILIK: "Kalsiyum ve fosfatın bağırsaktan emilimini, böbrekten atılımını ve kemikle değişimini düzenleyen hormon" → **PTH** (2022-2023, 2024-2025, 2025-2026). "Kemik yıkımını azaltarak kalsiyum ve fosfatın kemiğe girişini artıran" → **kalsitonin** (2024-2025, 2025-2026).
+
+## 6.8. Kalsitonin
+Tiroidin **parafoliküler (C) hücrelerinden**, kalsiyum **artınca** salgılanır; etkisi PTH'nin **tersidir**. Hızlı etki: osteoklastın yıkımını azaltır. Yavaş etki: yeni osteoklast oluşumunu azaltır. **Erişkinde kan kalsiyumuna etkisi zayıftır**, çünkü kemik döngüsü yavaştır ve PTH hemen dengeler; çocukta ve Paget hastalığında etkisi belirgindir.
+!F e80_41 w45 PTH ve kalsitonin :: Plazma kalsiyumunun PTH ve kalsitonin düzeylerine etkisi. :: Kalsiyum · s. 41
+
+## 6.9. Hastalıklar
+| Hastalık | Ca²⁺ | Fosfat | PTH | ALP | İpucu |
+| **Hipoparatiroidi** (ameliyatta bezin çıkması) | **↓** | ↑ | ↓ | N | **Tetani**, larinks spazmı; tedavi D vitamini + kalsiyum |
+| **Primer hiperparatiroidi** (adenom) | **↑** | **↓** | **↑** | ↑ | **Böbrek taşı**, osteitis fibroza sistika, kabızlık, ülser, güçsüzlük |
+| **Sekonder hiperparatiroidi** (D vit. eksikliği, KBY) | **↓ ya da N** | D vit. eksikliğinde ↓, KBY'de ↑ | **↑** | ↑ | Bez sağlam; **telafi** |
+| **Raşitizm** (çocuk) / osteomalazi (erişkin) | Hafif ↓ | **↓↓** | ↑ | ↑ | Matriks var, **tuz çökmez** |
+| **Osteoporoz** | **N** | **N** | N | N | **Matriks azalmış** |
+**Raşitizm** baharda belirir: yazın depolanan D vitamini kışın biter. Erken dönemde **tetani görülmez**, çünkü PTH kemikten kalsiyum çekerek kanı korur; kemik tükenince görülür. Erişkinde neden çoğu kez **steatore**dir (yağda çözünen vitamin emilemez).
+**Osteoporoz nedenleri:** hareketsizlik, kötü beslenme, **C vitamini eksikliği** (osteoit yapılamaz), **östrojen yokluğu**, ileri yaş (GH azalır), **Cushing** (protein yıkımı).
+**Paratiroit zehirlenmesi:** kalsiyum çok yükselince CaHPO₄ akciğer alveolü, böbrek tübülü, tiroid, mide mukozası ve arter duvarına çöker (**metastatik kalsifikasyon**).
+!H SINAVDA SORULDU: "D vitamini eksikliğinde PTH neden yükselir?" → **fizyolojik, sekonder hiperparatiroidi** (2022-2023). Bezin kendi başına salgılaması primer hiperparatiroididir.
+= İyonize kalsiyum etkindir (%50). Asidoz iyonize kalsiyumu artırır.
+= Hipokalsemi uyarır (tetani); hiperkalsemi baskılar (kabızlık, kısa QT).
+= Kalsiyumun ≈%90'ı dışkıyla atılır; böbrekteki son ayar PTH'nindir.
+= Pirofosfat çökmeyi önler; alkalen fosfataz onu parçalar.
+= PTH osteoblast üzerinden RANKL ↑, OPG ↓. Net: Ca ↑, P ↓.
+= Kalsitonin C hücresinden, kalsiyum artınca; osteoklastı baskılar.
+= Raşitizmde tuz, osteoporozda matriks eksiktir.
+!Y 2,0,2,4|2022-2023;2023-2024;2024-2025;2025-2026
+!Q
+? 2025-2026 | Kalsiyum ve fosfatın ekstrasellüler sıvıda (ESS) çökerek hidroksiapatit kristali oluşumunu önleyen aşağıdakilerden hangisidir?
+* A) İnsülin · B) Progesteron · C) PTH · D) FSH · E) Pirofosfat
++ E. Hücre dışı sıvıda bulunan inorganik inhibitördür; kemikte alkalen fosfataz onu yıkınca çökme başlar.
+~ C kemikten kalsiyum çözer ama çökmeyi engelleyen madde değildir; tersine kalsiyumu çok yükseltirse çökme olur. A, B ve D ilgisizdir.
+@ 2025-2026 5. Kurul, fizyoloji
+? 2025-2026 · 2024-2025 · 2022-2023 | Kalsiyum ve fosfatın böbreklerden/bağırsaklardan geri emilimini, atılımlarını ve ESS ile kemikler arasındaki değişimleri düzenleyerek bu iyonların hücre dışı sıvıdaki düzeylerini kontrol eden hormon aşağıdakilerden hangisidir?
+* A) Kalsitonin · B) Kalsiferol · C) ACTH · D) TRH · E) Parathormon (PTH)
++ E. Kemik ve böbreği doğrudan, bağırsağı kalsitriol üzerinden yönetir.
+~ A yalnız kemik yıkımını azaltır, zayıftır. B etkinleşmek için PTH'ye gereksinim duyar. C ve D ilgisizdir.
+@ 2022-2023, 2024-2025 ve 2025-2026 5. Kurul
+? 2025-2026 · 2024-2025 | Kemik rezorpsiyonunu azaltarak fosfat ve kalsiyumun kemiğe girişini (emilimini) artıran aşağıdakilerden hangisidir?
+* A) PTH · B) Kalsitonin · C) Glukagon · D) D vitamini · E) TRH
++ B. Osteoklastı baskılar; yapım sürerken yıkım azalınca denge kemik lehine kayar.
+~ A rezorpsiyonu **artırır**. D bağırsak emilimini artırır, fazlası kemik yıkımını hızlandırır. C ve E ilgisizdir.
+@ 2024-2025 ve 2025-2026 5. Kurul, fizyoloji
+? 2025-2026 · 2022-2023 | D vitamini ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?
+* A) Aktif formu 24,25(OH)₂D₃'tür · B) Sentezi için güneş ışığına ihtiyaç vardır · C) Bağırsakta kalsiyum emilimini kalbindin üzerinden yapar · D) Aktif formunun kısa adı kalsitrioldür · E) Dihidro kolekalsiferolden sentezlenir
++ A. Etkin biçim **1,25-(OH)₂D₃**'tür; 24,25 PTH baskılıyken oluşan etkisiz üründür.
+~ B, C ve D doğrudur. E'nin yazımı bozuktur (7-dehidrokolesterol), ama sınavda doğru sayılmıştır.
+@ 2022-2023 ve 2025-2026 5. Kurul
+? 2022-2023 | D vitamini eksikliğinde PTH (parathormon) yükselmesi neden olur?
+* A) Kan kalsiyumunun fazlalığını engellemek amacıyla · B) Paratiroidin otonom salınması (primer hiperparatiroidi) · C) Fizyolojik hiperparatiroidi (sekonder hiperparatiroidi) · D) Takviye D vitamini kullanılması durumunda · E) Paratiroid bezlerinde aktif hormon salgılayan adenomlar
++ C. Emilim azalır, kalsiyum düşme eğilimine girer, sağlam bez telafi için PTH salgılar.
+~ A: sorun fazlalık değil **azlık**tır. B ve E primer hastalıktır. D: takviye PTH'yi düşürür.
+@ 2022-2023 5. Kurul, fizyoloji
+? 2022-2023 | 1. Hiperkalsemide kas hücrelerinin uyarılabilirliği önemli derecede artar. 2. Hipokalsemi nöromusküler uyarılabilirliği azaltır ve kalp aritmilerine yol açar. 3. Asidozda daha az Ca⁺⁺ plazma proteinlerine bağlanır. 4. Günde alınan 1000 mg Ca⁺⁺'un yaklaşık 900 mg'ı feçesle atılır. Hangileri doğrudur?
+* A) 3,4 · B) 1,2,3,4 · C) 1,2,4 · D) 1,2 · E) 2,3,4
++ A. H⁺ albüminde kalsiyumun yerini alır (3). Net emilim ≈100 mg olduğu için 900 mg dışkıyla gider (4).
+~ 1 ve 2 birbirinin yerine yazılmıştır: hiperkalsemi **baskılar**, hipokalsemi **uyarır**.
+@ 2022-2023 5. Kurul, fizyoloji
+? YENİ | Tiroidektomiden bir gün sonra parmaklarında uyuşma ve elinde kasılma gelişen hastada beklenen bulgular hangisidir?
+* A) Ca ↑, P ↓, PTH ↑ · B) Ca ↓, P ↑, PTH ↓ · C) Ca ↓, P ↓, PTH ↑ · D) Ca N, P N, PTH N · E) Ca ↑, P ↑, PTH ↓
++ B. Paratiroit bezleri çıkarılmış ya da zarar görmüştür: hipoparatiroidi.
+~ A primer hiperparatiroidi, C D vitamini eksikliği, D osteoporoz, E D vitamini zehirlenmesidir.
+@ Yeni soru, Kalsiyum · s. 46
+? YENİ | PTH'nin osteoklast sayısını artırması için ilk bağlandığı hücre ve artırdığı molekül hangisidir?
+* A) Osteoklast - RANK · B) Osteoblast - RANKL · C) Osteosit - osteoprotegerin · D) Makrofaj - IL-1 · E) Kondrosit - IGF-1
++ B. PTH reseptörü osteoblasttadır; RANKL preosteoklasttaki RANK'a bağlanır.
+~ A: osteoklastta PTH reseptörü yoktur. C: osteoprotegerin PTH ile **azalır**. D ve E bu yolun parçası değildir.
+@ Yeni soru, Kalsiyum · s. 23
+? YENİ | Panik atakta hızlı soluyan bir hastada ellerde kasılma oluyor; toplam kalsiyum normal. Açıklama hangisidir?
+* A) Alkaloz iyonize kalsiyumu azaltır · B) Asidoz iyonize kalsiyumu azaltır · C) PTH birden kesilmiştir · D) Kalsitonin artmıştır · E) Fosfat çökmüştür
++ A. CO₂ atılır, H⁺ azalır; albüminde boşalan yerlere kalsiyum bağlanır, iyonize bölüm düşer.
+~ B tersidir. C, D ve E dakikalar içinde olmaz.
+@ Yeni soru, Kalsiyum · s. 4, 7

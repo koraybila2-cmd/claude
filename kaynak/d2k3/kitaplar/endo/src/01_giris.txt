@@ -1,0 +1,122 @@
+# Bölüm 1 · "Bölüm 75: Hormonlar ve Etki Mekanizmaları" sunumu (Prof. Dr. Recep Özmerdivenli, 2026) | Hormonlar ve Etki Mekanizmaları
+> Endokrin fizyolojinin dili bu bölümde kurulur: kim salgılar, nasıl taşınır, reseptörü nerededir, hangi ikinci haberciyi kullanır. Sınav hep aynı ayrımları ister: **peptit mi steroit mi**, **zar mı çekirdek mi**, **cAMP mı değil mi**. Bir hormonun yapısını bilirseniz geri kalanını çıkarabilirsiniz.
+
+## 1.1. Kimyasal haberciler
+Hücreler birbirleriyle altı yolla konuşur [[Hormonlar · s. 2]]:
+| Haberci | Yol | Hız | Örnek |
+| **Nörotransmitter** | Akson ucu → sinaps aralığı → komşu hücre | Milisaniye | Asetilkolin |
+| **Endokrin hormon** | Bez → **kan** → uzak hedef | Dakika-gün (**en yavaş**) | Tiroksin, insülin |
+| **Nöroendokrin hormon** | **Nöron** → kan → hedef | Dakika | ADH, oksitosin, GnRH |
+| **Parakrin** | Hücre → hücre dışı sıvı → **farklı tipte komşu** hücre | Saniye | Somatostatin (adacıkta), histamin |
+| **Otokrin** | Hücre → hücre dışı sıvı → **kendi** reseptörü | Saniye | Büyüme faktörleri |
+| **Sitokin** | Hücre dışı sıvı; otokrin, parakrin ya da endokrin olabilir | Değişken | İnterlökinler, **leptin** |
+Endokrin ileti en yavaş yoldur, çünkü haberci kana salınır, bütün vücudu dolaşır ve hedefte seyrelmiş olarak bulunur. Sinaptik ve temasa bağımlı ileti en hızlılarıdır.
+Bazı hormonlar **hemen bütün hücreleri** etkiler (büyüme hormonu, tiroksin); bazıları yalnız **belirli hedefi** (ACTH → adrenal korteks; over hormonları → uterus, meme). Farkı belirleyen hormon değil, **reseptörün kimde bulunduğudur**.
+!F e75_04 w50 Endokrin bezler :: Vücuttaki başlıca endokrin bezler ve dokular (Guyton Şekil 75-1). :: Hormonlar · s. 4
+
+## 1.2. Kimyasal yapı: her şeyi belirleyen özellik
+| | **Protein ve peptit** | **Steroit** | **Tirozin türevi (amin)** |
+| Kim? | Ön ve arka hipofiz, **pankreas, paratiroid** | **Adrenal korteks, over, testis, plasenta**; D vitamini | **Tiroid** ve **adrenal medulla** |
+| Yapım | Granüllü ER: **preprohormon → prohormon → hormon** | Kolesterolden, uyarı gelince | Tirozinden |
+| Depo | Salgı keseciğinde | **Yok denecek kadar az**; kolesterol esteri depolanır | Tiroid: tiroglobuline bağlı, **kolloidde**; medulla: kesecikte |
+| Salınma | **Ekzositoz** (Ca²⁺ ya da cAMP artışı) | **Difüzyon** | Tiroid: tiroglobulin yıkılarak; medulla: ekzositoz |
+| Kanda | Serbest çözünür | **Proteine bağlı** | Tiroid: **proteine bağlı**; adrenalin: serbest |
+| Reseptör | **Hücre zarı** | **Sitoplazma** | Tiroid: **çekirdek**; adrenalin: **zar** |
+| Etki | Hızlı, kısa | Yavaş, uzun | Tiroid: çok yavaş, haftalar; adrenalin: saniyeler |
+**Peptit hormonun yapımı.** Ribozomda preprohormon yapılır; ER'de sinyal parçası kesilir (prohormon); Golgi'de keseciğe konur ve orada etkin hormon ile etkisiz parçalara ayrılır (insülin + C-peptid gibi). Uyarı gelince zar depolarize olur, **sitozolde Ca²⁺ artar** ve kesecik zara kaynaşır [[Hormonlar · s. 8]].
+!P e75_09 0.8 Peptit hormon sentezi :: Peptit hormonun yapımı, paketlenmesi, depolanması ve Ca²⁺ ya da cAMP artışıyla salgılanması. :: Hormonlar · s. 9
+!P e75_25 1.1 Lipofilik hormonun etkisi :: Lipofilik hormon hücreye difüzyonla girer, sitoplazma ya da çekirdekteki reseptörüne bağlanır, DNA'daki hormon yanıt elemanıyla transkripsiyonu değiştirir. :: Hormonlar · s. 25
+
+## 1.3. Salgının denetimi: geri bildirim ve döngüler
+**Negatif geri bildirim** kuraldır: hormon ya da onun yarattığı ürün, daha fazla salgılanmayı baskılar. Amaç salgının ve hedefteki etkinin aşırıya kaçmasını önlemektir. Örnek: tiroksin → TRH ve TSH ↓.
+**Pozitif geri bildirim** istisnadır: **ovulasyondan önce östrojenin LH'yi artırması** (LH dalgası).
+**Döngüsel değişim:** salgı mevsime, yaşa, **gün içi saate** (kortizol sabah yüksek) ve **uykuya** (büyüme hormonu derin uykuda) göre değişir. Klinikte bir hormonun "normal" sayılması için ölçüm saati bilinmelidir.
+!H SINAVDA SORULDU: "Negatif feedback nedir?" → **Hormonların salınımının kontrolünü sağlayan mekanizma** (2022-2023). Reseptör duyarlılığını azaltan mekanizma ise başka bir şeydir: **down-regülasyon**.
+
+## 1.4. Taşınma ve temizlenme
+**Suda çözünenler** (peptit, katekolamin) plazmada serbesttir, dokuya kolay geçer, hızla yıkılır. **Steroit ve tiroid hormonları** plazma proteinine bağlıdır (serbest kısım tiroksinde %1'den az). Bağlı hormon **etkisizdir**, depo görevi yapar ve hormonun böbrekten süzülüp kaybolmasını önler.
+Kandaki düzeyi iki hız belirler: **salgılanma hızı** ve **uzaklaştırılma hızı**.
+**Metabolik klirens hızı = hormonun plazmadan kaybolma hızı / plazma derişimi.** Uzaklaştırma yolları: dokuda metabolik yıkım, dokuya bağlanma, karaciğerden **safrayla**, böbrekten **idrarla** [[Hormonlar · s. 14]].
+!K KLİNİK BİLGİ: Karaciğer hastalığında steroit hormonların yıkımı (hidroksilasyon ve konjugasyon) bozulur, etkileri uzar. Peptit hormonlar ise dakikalar içinde proteazlarla yıkılır; bu yüzden ilaç insülini sürekli ya da tekrarlanan dozlarla verilir.
+
+## 1.5. Reseptörler ve duyarlılığın ayarı
+| Reseptörün yeri | Hormonlar |
+| **Hücre zarı** | Protein, peptit ve **katekolaminler** |
+| **Sitoplazma** | **Steroit hormonlar** |
+| **Çekirdek** | **Tiroid hormonları** (ayrıca retinoit ve D vitamini) |
+Reseptör sayısı sabit değildir:
+- **Down-regülasyon:** hormon uzun süre yüksekse etkin reseptör azalır (içeri alınır, parçalanır, etkisizleşir); doku **duyarsızlaşır**. Tip 2 diyabetteki insülin direncinin bir parçasıdır.
+- **Up-regülasyon:** bazı hormonlar kendi ya da başka reseptörlerin yapımını artırır; doku giderek **duyarlılaşır**. Örnek: tiroid hormonunun β-adrenerjik reseptörleri artırması.
+!K SIK KARIŞTIRILAN NOKTA: "Reseptörü **hücre çekirdeğinde** olan hormon hangisidir?" (2024-2025) sorusunda şıklarda hem **progesteron** hem **triiyodotironin** vardı. Sunuma göre steroitlerin reseptörü sitoplazmada, tiroid hormonunun reseptörü çekirdektedir: cevap **T₃**.
+
+## 1.6. Hücre içi sinyal yolları
+**1. İyon kanalına bağlı reseptörler.** Asetilkolin ve noradrenalin gibi nörotransmitterler kanalı doğrudan açar ya da kapatır (Na⁺, K⁺, Ca²⁺). Hormonların çoğu kanalı **dolaylı** etkiler.
+**2. G proteinine bağlı reseptörler.** Yedi kez zar geçen reseptör; hormon bağlanınca α alt birimi GDP yerine **GTP** alır, β-γ'dan ayrılır ve adenil siklaz ya da fosfolipaz C'nin etkinliğini değiştirir. Gs uyarır, Gi baskılar.
+**3. Enzime bağlı reseptörler.** Reseptörün kendisi enzimdir (insülin: tirozin kinaz) ya da yanındaki enzimi çalıştırır (**leptin: JAK2 → STAT**). ANP reseptörü guanilat siklazdır ve **cGMP** oluşturur.
+**4. Hücre içi reseptörler.** Hormon-reseptör kompleksi DNA'nın **hormon yanıt elemanına** bağlanır; mRNA ve protein yapımı değişir. Dört adım: bağlanma → çekirdeğe geçiş → transkripsiyon → yeni protein. Bu yüzden etki **45 dakika ile günler** arasında başlar.
+!P e75_19 1.3 G proteini :: G proteininin GDP-GTP değişimiyle etkinleşmesi ve hedef enzime bağlanması. :: Hormonlar · s. 19
+!P e75_21 1 Leptin reseptörü :: Leptin reseptörü: JAK2 ve STAT3 üzerinden gen etkinleşmesi. :: Hormonlar · s. 21
+
+## 1.7. İkinci haberciler
+!P e75_27 1 cAMP yolu :: cAMP yolu: adenil siklaz → cAMP → protein kinaz A → protein fosforlanması. :: Hormonlar · s. 27
+!P e75_28 1 Fosfolipaz C yolu :: Fosfolipaz C yolu: PIP₂ → DAG (protein kinaz C) ve IP₃ (ER'den Ca²⁺). :: Hormonlar · s. 28
+| Yol | Hormonlar (sunumun tabloları) |
+| **Adenil siklaz-cAMP** | **ACTH, TSH, FSH, LH, hCG, CRH**, glukagon, PTH, kalsitonin, sekretin, somatostatin (↓), β-adrenerjik katekolamin, **ADH (V₂, böbrek epiteli)**, anjiyotensin II (epitel) |
+| **Fosfolipaz C (IP₃, DAG, Ca²⁺)** | **GnRH, TRH**, oksitosin, **ADH (V₁, damar)**, anjiyotensin II (damar), α-adrenerjik katekolamin, GHRH* |
+| **Tirozin kinaz** | **İnsülin, IGF-1**, FGF, hepatosit ve vasküler endotelyal büyüme faktörü, **GH, prolaktin, leptin** (JAK-STAT) |
+| **cGMP** | **ANP, NO** |
+*GHRH sunumun iki yerinde farklı geçer: tablo 75-3 fosfolipaz C grubunda sayar, hipofiz bölümü ise GH hücresinde cAMP'yi artırdığını yazar. GHRH'nin ana yolu cAMP'dir.
+**Kalsiyum-kalmodulin.** Sitozol Ca²⁺'u normalde 10⁻⁸-10⁻⁷ mol/L'dir ve kalmodulini çalıştırmaya yetmez; **10⁻⁶-10⁻⁵**'e çıkınca kalmodulin etkinleşir. Kalmodulin miyozin kinazı çalıştırır ve **düz kas kasılır**. Aynı Ca²⁺ düzeyi iskelet kasında troponin C'yi etkinleştirir [[Hormonlar · s. 30-31]].
+!H YÜKSEK OLASILIK: "cAMP kullanmayan / cAMP'yi etkinleştirmeyen" → **NO** (2024-2025, iki kayıt). "Sinyal iletiminde görevi olmayan" → **iyot**. "Steroit hormon-reseptör kompleksi çekirdeğe girince" → **mRNA yapımı** (2024-2025, 2025-2026). "Hidroksilasyon ve konjugasyonla yıkılan" → **steroitler** (üç yıl).
+= Yapı → reseptör → hız: peptit zar, hızlı; steroit sitoplazma, yavaş; tiroid çekirdek, en uzun.
+= Tirozinden: tiroid hormonu ve katekolamin. Kolesterolden: steroitler.
+= Negatif geri bildirim kural, pozitif geri bildirim istisna (östrojen → LH dalgası).
+= cAMP: ACTH, TSH, FSH, LH, glukagon, PTH. Fosfolipaz C: TRH, GnRH, oksitosin. Tirozin kinaz: insülin, IGF-1, GH, prolaktin, leptin. cGMP: ANP, NO.
+= Endokrin ileti en yavaş iletidir.
+!Y 2,0,4,2|2022-2023;2023-2024;2024-2025;2025-2026
+!Q
+? 2025-2026 · 2024-2025 | Steroid hormonlarda, hormon-reseptör protein kompleksinin çekirdek içerisine girmesi sonucu aşağıdakilerden hangisi gerçekleşir?
+* A) mRNA yapımını artırır · B) ATP'den cAMP sentezini sağlar · C) cAMP, proteinleri fosforile eden fosfokinazları aktive eder · D) İnozitol trifosfat (IP3) aktif hale gelir · E) Hidroksilasyon ve konjugasyon meydana gelir
++ A. Kompleks hormon yanıt elemanına bağlanır, transkripsiyonu başlatır.
+~ B ve C adenil siklaz yolunun, D fosfolipaz C yolunun basamağıdır; zar reseptörü ister. E steroidin karaciğerdeki yıkımıdır.
+@ 2024-2025 ve 2025-2026 5. Kurul (endokrin)
+? 2025-2026 · 2024-2025 · 2022-2023 | Hidroksilasyon ve konjugasyon ile yıkılan hormon grubu aşağıdakilerden hangisidir?
+* A) Metabolik hormonlar · B) Peptit hormonlar · C) Steroid hormonlar · D) Kinetik etkili hormonlar · E) Morfogenetik etkili hormonlar
++ C. Karaciğer steroidi hidroksiller, glukuronit ya da sülfatla birleştirir; suda çözünür ürün idrar ve safrayla atılır.
+~ B proteazlarla yıkılır. A, D ve E etkiye göre adlardır.
+@ Üç yılın 5. kurul sınavı
+? 2024-2025 | Hangisinin reseptörü hücre çekirdeğindedir?
+* A) İnsülin · B) FSH · C) Parathormon · D) Progesteron · E) Triiyodotironin
++ E. Tiroid hormonu reseptörü DNA üzerinde, retinoit X reseptörüyle birlikte hazır bekler.
+~ A, B ve C peptittir, reseptörleri zardadır. D steroittir; sunum steroit reseptörlerini **sitoplazmada** gösterir (gerçekte progesteron reseptörünün büyük bölümü çekirdekte bulunur, bu yüzden çeldiricidir).
+@ 2024-2025 5. Kurul, fizyoloji
+? 2024-2025 | Hangisi cAMP kullanmaz?
+* A) ACTH · B) NO · C) FSH · D) TSH · E) ADH
++ B. NO çözünür guanilat siklazı etkinleştirir ve cGMP oluşturur.
+~ A, C ve D adenil siklazı uyarır. E böbrek epitelinde V₂ reseptörüyle cAMP'yi artırır.
+@ 2024-2025 5. Kurul, fizyoloji (iki kayıt)
+? 2024-2025 | Hangisi sinyal iletiminde görevli değildir?
+* A) Tirozin kinaz · B) Ca · C) İyot · D) cGMP · E) cAMP
++ C. İyot tiroid hormonunun hammaddesidir.
+~ B, D ve E ikinci habercidir; A reseptör enzimidir.
+@ 2024-2025 5. Kurul, biyokimya ve fizyoloji
+? 2022-2023 | Hangi sinyal ileti mekanizması diğerlerine göre daha yavaş fonksiyon gösterir?
+* A) Otokrin ileti · B) Endokrin ileti · C) Temas bağımlı ileti · D) Parakrin ileti · E) Sinaptik ileti
++ B. Haberci kana karışıp uzak hedefe taşınır.
+~ A ve D'de yol mikrometredir. C'de moleküller doğrudan değer. E milisaniyelerle ölçülür.
+@ 2022-2023 5. Kurul, fizyoloji
+? 2022-2023 | Negatif feedback nedir?
+* A) Hormonların salınımının kontrolünü sağlayan mekanizma · B) Gonadotropinlere özgü bir çalışma mekanizması · C) Tiroid hormonunun metabolik etki göstermesine yarayan mekanizma · D) Hedef hücrede reseptör duyarlılığını azaltan mekanizma · E) Hormonların depolanmasında rol oynayan mekanizma
++ A. Ürün artınca salgı baskılanır; bütün eksenlerde geçerlidir.
+~ B ve C tek bir hormona indirger. D down-regülasyonun tanımıdır. E ilgisizdir.
+@ 2022-2023 5. Kurul, fizyoloji
+? YENİ | Uzun süre yüksek dozda bir hormon verilen hastada, hormon düzeyi yüksek kaldığı halde etkinin azaldığı görülüyor. En olası açıklama hangisidir?
+* A) Pozitif geri bildirim · B) Up-regülasyon · C) Down-regülasyon · D) Metabolik klirensin durması · E) Prohormonun birikmesi
++ C. Sürekli uyarılan hücre reseptörlerini içeri alır, yıkar ya da etkisizleştirir.
+~ A salgıyı artırır, etkiyi azaltmaz. B duyarlılığı artırır. D hormonu yükseltir ve etkiyi uzatırdı. E ilaç olarak verilen hormonla ilgili değildir.
+@ Yeni soru, Hormonlar · s. 16
+? YENİ | Aşağıdaki hormon-ikinci haberci eşleştirmelerinden hangisi yanlıştır?
+* A) TSH - cAMP · B) TRH - IP₃/DAG · C) İnsülin - tirozin kinaz · D) ANP - cAMP · E) ADH (damar) - Ca²⁺
++ D. ANP reseptörü guanilat siklazdır; haberci **cGMP**'dir.
+~ A, B, C ve E doğrudur. TSH ile TRH'nin farklı yollar kullandığına dikkat.
+@ Yeni soru, Hormonlar · s. 20-29

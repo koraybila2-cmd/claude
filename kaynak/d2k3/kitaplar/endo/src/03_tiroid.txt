@@ -1,0 +1,127 @@
+# Bölüm 3 · "Bölüm 77: Tiroidin Metabolik Hormonları" sunumu (2026) | Tiroidin Metabolik Hormonları
+> Tiroid vücudun gaz pedalıdır. Hormon hiç yoksa bazal metabolizma hızı **%40-50 düşer**, çok fazlaysa **%60-100 artar**. Bölümü iki soruyla okuyun: hormon **nasıl yapılır** (her basamağın adı ve taşıyıcısı) ve fazlasında ya da azında **hangi organda ne olur**.
+
+## 3.1. Hormonlar ve bez
+Bez salgısının **%93'ü T₄, %7'si T₃**'tür; T₄'ün tamamına yakını dokularda **T₃'e çevrilir**. T₃ dört kat güçlü, kanda daha azdır ve daha kısa kalır. Bez ayrıca **C hücrelerinden kalsitonin** salgılar. İçinde **kolloid** (tiroglobulin) dolu folliküller vardır; kan akımı çok fazladır.
+!F e77_04 w45 Tiroid bezi ve folikülleri :: Tiroid bezinin yeri ve mikroskobik yapısı: kolloid dolu folliküller, kübik epitel, C hücresi ve kapillerler. :: Tiroid · s. 4
+
+## 3.2. Sentez: iyodürün yolculuğu
+Haftada **≈1 mg iyot** gerekir; alınan iyodun ≈1/5'ini bez kullanır, kalanı böbrekten atılır.
+| Basamak | Olay | Kim yapar? |
+| 1. **İyodür tutulması** | Bazolateral zardan **2 Na⁺ + 1 I⁻** birlikte girer; enerjiyi **Na⁺/K⁺ ATPaz** sağlar | **NIS** (sodyum-iyodür taşıyıcısı) |
+| 2. Folliküle çıkış | Apikal zardan I⁻, **Cl⁻ karşılığında** kolloide geçer | **Pendrin** |
+| 3. Tiroglobulin yapımı | ER ve Golgi yapar, folliküle salar; ≈70 tirozin taşır | Folikül hücresi |
+| 4. **Oksidasyon** | I⁻ → I₂ (H₂O₂ ile) | **Peroksidaz** (apikal zar) |
+| 5. **Organifikasyon** | İyot tirozine bağlanır: **MIT, DIT** | Peroksidaz |
+| 6. **Eşleşme** | **MIT + DIT = T₃; DIT + DIT = T₄** | Peroksidaz |
+| 7. **Depolama** | Her tiroglobulinde ≈30 T₄, az T₃; **2-3 aylık** gereksinimi karşılar | Kolloid |
+| 8. **Salınma** | Kolloid **pinositozla** alınır, lizozom proteazları tiroglobulini yıkar, T₃ ve T₄ kana geçer | |
+| 9. İyot geri kazanımı | MIT ve DIT kana **verilmez**; iyotları ayrılıp yeniden kullanılır | **Deiyodinaz** |
+!F e77_09 w65 Tiroid hücresinin mekanizmaları :: İyodürün NIS ile girişi, pendrinle çıkışı, peroksidazla oksidasyon ve eşleşme, pinositoz ve T₃-T₄ salgısı. :: Tiroid · s. 9
+!F e77_11 w50 T3 ve T4'ün kimyası :: Tirozinden MIT ve DIT'e, onlardan T₃, ters T₃ ve T₄'e. :: Tiroid · s. 11
+!H YÜKSEK OLASILIK: **İyodür tutulma hızını en çok TSH belirler**; soru 2024-2025'te iki kez, 2025-2026'da bir kez geldi. 2023-2024'te "yanlış olan" şık: "**MIT ve DIT folikül hücresinde sentezlenir**". Doğrusu: follikül lümenindeki **kolloidde**, tiroglobulin üzerinde oluşurlar.
+!K SIK KARIŞTIRILAN NOKTA: **2-3 aylık depo** nedeniyle iyot ya da sentez durduğunda belirti aylar sonra çıkar; antitiroid ilaç da haftalar sonra etki gösterir.
+
+## 3.3. Taşınma ve etkinin süresi
+Kanda büyük bölümü **tiroksin bağlayıcı globulin**e bağlıdır. Dokuda hücre içi proteinlere yeniden bağlanır ve günler-haftalar içinde yavaş kullanılır. Etki **yavaş başlar, uzun sürer**: tiroksinin en yüksek etkisi **10-12 günde**, T₃'ünki **2-3 günde** görülür.
+**Hücrede:** T₄ ve T₃ ATP'ye bağlı taşıyıcıyla girer; T₄'ün çoğu T₃'e çevrilir. **Çekirdekteki** reseptör, retinoit X reseptörüyle birlikte DNA'nın tiroid yanıt biriminde hazır bekler; bağlanan moleküllerin %90'ından fazlası T₃'tür. Yüzlerce genin transkripsiyonu değişir.
+!P e77_14 0.9 Tek doz tiroksinin etkisi :: Tek doz tiroksinden sonra bazal metabolizma hızı: etki günler sonra zirve yapar, haftalarca sürer. :: Tiroid · s. 14
+!P e77_16 1.2 Hedef hücrede tiroid hormonu :: T₃'ün çekirdek reseptörüne bağlanması, transkripsiyon ve organ etkileri. :: Tiroid · s. 16
+
+## 3.4. Etkiler
+**Genel:** hemen bütün dokularda metabolik etkinlik artar. Mitokondri **sayısı ve büyüklüğü** artar, ATP yapımı hızlanır; **Na⁺/K⁺ ATPaz** etkinliği artar ve **ısı** üretilir. (Beyin, retina, dalak, testis ve akciğer oksijen tüketimi belirgin artmayan dokulardır.)
+**Büyüme:** çocukta kemik büyümesi; fetüste ve doğumdan sonraki ilk yıllarda **beyin gelişimi**.
+| Sistem | Tiroid hormonu artınca |
+| **Karbonhidrat** | Glikoz alımı, glikoliz, glikoneojenez, bağırsak emilimi, insülin salgısı: **hepsi ↑** |
+| **Yağ** | Mobilizasyon ↑, plazma serbest yağ asidi ↑, oksidasyon ↑ |
+| **Plazma lipitleri** | **Kolesterol, fosfolipit, trigliserit ↓** (safrayla kolesterol atılımı ve LDL reseptörü ↑) |
+| Vitamin | Gereksinim ↑ (enzim ve koenzimler hızlanır) |
+| **Bazal metabolizma** | ↑; **kilo ↓** (iştah artsa da) |
+| **Kalp-damar** | Kan akımı, **kalp debisi, hız ve kasılma gücü ↑**; **sistolik basınç ↑, diyastolik ↓**, ortalama basınç değişmez (nabız basıncı genişler) |
+| Solunum | Hız ve derinlik ↑ |
+| **Sindirim** | Motilite ve salgı ↑; fazlasında **ishal**, azında **kabızlık** |
+| **Sinir** | Uyarılabilirlik ↑: kaygı, **ince tremor**, uykusuzluk |
+| Kas | Az artışta canlı; çok fazlasında protein yıkımıyla **güçsüz** |
+| Endokrin | Diğer bezlerin salgısı ↑ |
+| Cinsel işlev | Erkekte azlığı libido kaybı, fazlası iktidarsızlık; kadında adet düzensizliği |
+!F e77_24 w50 Tiroid hormonu ve bazal metabolizma :: Günlük tiroid hormonu salgısı ile bazal metabolizma hızı arasındaki ilişki. :: Tiroid · s. 24
+!H YÜKSEK OLASILIK: "Tiroid hormonunun etkilerinden **yanlış** olan" üç kez geldi. Tuzak cümleler: "**LDL'yi artırır**" ve "**katekolamin etkinliğini azaltır**". Doğrusu: LDL'yi **düşürür**, katekolaminin etkisini **güçlendirir**.
+
+## 3.5. Salgının düzenlenmesi
+**TSH'nin beş etkisi:** (1) tiroglobulin **proteolizi** ↑ (**en erken** etki, 30 dakikada hormon salınır), (2) iyodür pompası ↑, (3) tirozinin iyotlanması ↑, (4) hücre **boyutu** ve salgı etkinliği ↑, (5) hücre **sayısı** ↑. İkinci habercisi **cAMP**'dir.
+**TRH** medyan eminense salınır, ön hipofizde **fosfolipaz C** (DAG, Ca²⁺) yoluyla TSH salgılatır.
+| Etken | TSH |
+| **Soğuk** | ↑ (hipotalamus ısı merkezi → TRH) |
+| Heyecan, endişe (sempatik etkinlik) | ↓ (ısı ve metabolizma zaten artmıştır) |
+| **T₃, T₄ yüksekliği** | ↓ (**negatif geri bildirim**, asıl yeri ön hipofiz) |
+| Portal sistemin tıkanması | ↓↓ |
+!F e77_33 w50 Tiroid salgısının düzenlenmesi :: TRH, TSH ve tiroksin arasındaki negatif geri bildirim halkası. :: Tiroid · s. 33
+**Antitiroid maddeler:**
+| Madde | Etki yeri |
+| **Tiyosiyanat** (perklorat, nitrat) | İyodür **tutulmasını** engeller |
+| **Propiltiyourasil** (metimazol) | Peroksidazı engeller: **sentez** azalır (PTU, T₄ → T₃ dönüşümünü de) |
+| **Yüksek doz inorganik iyodür** | Salgıyı ve bezin **boyutunu, kanlanmasını** azaltır (ameliyat öncesi) |
+Tiyosiyanat ve PTU hormonu düşürürken TSH'yi yükseltir; bez **büyür** (guatr). Lahana ve şalgam da **guatrojen** içerir.
+
+## 3.6. Hipertiroidizm (Graves hastalığı)
+En sık nedeni otoimmündür: **TSI** (tiroid uyarıcı immünoglobulin) TSH reseptörüne bağlanır ve TSH'den çok daha uzun (≈12 saat) uyarır. Bez 2-3 kat büyür. T₃ ve T₄ yüksek, **TSH baskılı**dır.
+**Belirtiler:** aşırı uyarılabilirlik, **ısıya dayanıksızlık**, terleme, iştah artmasına karşın **kilo kaybı**, ishal, kas zayıflığı, sinirlilik, yorgunluk ve uyuyamama, ellerde tremor.
+**Ekzoftalmi:** göz arkasındaki dokuların ödemi ve ekstraoküler kaslardaki dejenerasyon gözü öne iter; kapak kapanmaz, kornea kurur ve ülserleşir. Nedeni hormon değil **otoimmünitedir**.
+**Tanı ve tedavi:** serbest T₄ ↑, TSH ↓, TSI ↑, BMH ↑; antitiroid ilaç, **radyoaktif iyot** ya da cerrahi.
+
+## 3.7. Hipotiroidizm
+| Neden | Mekanizma | Guatr |
+| **Hashimoto** | Otoimmün **yıkım** (tiroidit, sonra fibroz) | Başta olabilir |
+| **Endemik kolloid guatr** | İyot yok → hormon ↓ → TSH ↑ → tiroglobulin birikir | **Var, büyük** |
+| **İdiyopatik nontoksik guatr** | İyot yeterli; tutulma, peroksidaz, eşleşme ya da deiyodinaz bozuk | Var |
+| Guatrojen besinler | Lahana, şalgam | Var |
+**Belirtiler:** aşırı uyku, kas güçsüzlüğü, **kalp hızı ve debisi ↓**, kilo artışı, **kabızlık**, zihinsel yavaşlık, saç büyümesinde yavaşlama, kolesterol artışı ve **ateroskleroz**.
+**Miksödem:** hormon hemen hiç yoktur. Hiyalüronik asit ve kondroitin sülfat proteinle birikip **doku jeli** oluşturur, su tutar: bastırınca iz bırakmayan ödem.
+**Kretinizm:** fetüs, bebek ya da çocuktaki ağır hipotiroidi: büyüme ve **zekâ geriliği**. Tedavi doğumdan sonraki **ilk haftalarda** başlamazsa boy düzelir, **zekâ düzelmez**, çünkü nöronların dallanması ve miyelinlenmesi bu kritik dönemde olur. Yenidoğan taramasının nedeni budur.
+| | Graves | Primer hipotiroidi | Hipofizer hipotiroidi |
+| T₃, T₄ | ↑ | ↓ | ↓ |
+| **TSH** | **↓** | **↑** | **↓** |
+| Bez | Büyük | Büyük olabilir | Küçük |
+= İyodür NIS ile girer (2 Na⁺), pendrinle kolloide çıkar; oksidasyon, iyotlama ve eşleşme peroksidazındır.
+= MIT ve DIT kolloidde, tiroglobulin üzerinde oluşur ve kana verilmez.
+= Bez 2-3 aylık hormon depolar.
+= TSH: cAMP; en erken etkisi tiroglobulin proteolizi. TRH: fosfolipaz C. Soğuk TRH'yi artırır.
+= Tiroid hormonu: BMH, debi, motilite, lipoliz ↑; kolesterol, LDL ↓; sistolik ↑, diyastolik ↓.
+= Graves: TSI ↑, TSH ↓. Hashimoto: yıkıcı otoimmünite. Kretinizm: ilk haftalarda tedavi.
+!Y 0,1,3,2|2022-2023;2023-2024;2024-2025;2025-2026
+!Q
+? 2025-2026 · 2024-2025 | İyodür tutulmasının hızı çeşitli faktörlerin düzeyine göre değişebilir. Bunlardan en önemlisi aşağıdakilerden hangisinin düzeyidir?
+* A) Prolaktin · B) TSH · C) GH · D) Tiroid peroksidaz · E) FSH
++ B. TSH, cAMP üzerinden NIS'in sayısını ve etkinliğini artırır.
+~ D sonraki basamakların enzimidir. A, C ve E tiroidi düzenlemez.
+@ 2024-2025 ve 2025-2026 5. Kurul
+? 2025-2026 · 2024-2025 | Tiroid hormonunun etkileri ile ilgili aşağıdakilerden hangisi yanlıştır?
+* A) Fetal gelişimi düzenler / destekler · B) Kardiyak kontraktiliteyi artırır · C) Katekolamin etkinliğini azaltır · D) Bağırsak hareketliliğini artırır · E) LDL kolesterolü düşürür
++ C. β-adrenerjik reseptör sayısı artar, katekolaminin etkisi güçlenir.
+~ A: beyin gelişimi için şarttır. B, D ve E doğrudur.
+@ 2024-2025 ve 2025-2026 5. Kurul
+? 2024-2025 | Hangisi tiroit hormonunun görevlerinden (özelliklerinden) değildir?
+* A) Lipolizi arttırır · B) Metabolizmayı artırır · C) LDL'yi arttırır · D) (hatırlanmıyor) · E) Bol miktarda iyot içerir
++ C. Safrayla kolesterol atılımını ve LDL reseptörünü artırarak LDL'yi **düşürür**; hipotiroidide kolesterol yükselir.
+~ A ve B temel etkilerdir. E: T₄ molekülünde dört iyot vardır.
+@ 2024-2025 5. Kurul, fizyoloji (kayıtta cevap C)
+? 2023-2024 | Tiroid hormonlarının sentezi ile ilgili yanlış olan hangisidir?
+* A) İyodinasyon işlemi sonucu MIT ve DIT'ler oluşur · B) İyodun oksidasyonunu tiroid peroksidaz (TPO) gerçekleştirir · C) İlk basamak olan iyodun tiroid hücresine alınması enerji harcanarak gerçekleşir · D) Tiroid hormonunun yapısına girmeyen MIT ve DIT folikül hücresinde sentezlenir · E) Proteoliz, hidroliz ve serbestleşme basamaklarından sonra tiroid hormonları kana verilir
++ D. MIT ve DIT kolloidde, tiroglobulin üzerinde oluşur; folikül hücresinde yalnızca **iyotları ayrılır**.
+~ A, B, C ve E sentezin doğru basamaklarıdır.
+@ 2023-2024 5. Kurul, fizyoloji
+? YENİ | Propiltiyourasil başlanan bir Graves hastasında belirtilerin haftalarca sürmesinin nedeni aşağıdakilerden hangisidir?
+* A) İlacın emilmemesi · B) Kolloidde depolanmış hormonun salınmaya devam etmesi · C) TSH'nin artması · D) T₃'ün yarı ömrünün aylar sürmesi · E) TSI'nin ilacı yıkması
++ B. İlaç yeni sentezi durdurur, ama tiroglobuline bağlı 2-3 aylık depo boşalmalıdır; T₄'ün yarı ömrü de bir haftadır.
+~ C: TSH baskılıdır. D: T₃'ün yarı ömrü ≈1 gündür. A ve E doğru değildir.
+@ Yeni soru, Tiroid · s. 10, 32
+? YENİ | Çarpıntı, kilo kaybı, ishal ve ekzoftalmisi olan bir hastada beklenen laboratuvar bulgusu hangisidir?
+* A) T₄ ↑, TSH ↑ · B) T₄ ↑, TSH ↓, TSI ↑ · C) T₄ ↓, TSH ↑ · D) T₄ ↓, TSH ↓ · E) T₄ normal, TSH ↑
++ B. Antikor TSH reseptörünü uyarır; yüksek hormon TSH'yi baskılar.
+~ A TSH salgılayan hipofiz tümöründe, C primer hipotiroidide, D hipofizer hipotiroidide, E subklinik hipotiroidide görülür.
+@ Yeni soru, Tiroid · s. 34-35
+? YENİ | Doğumsal hipotiroidi tanısı 8 aylıkken konan bir bebekte tedavi başlanıyor. Hangi bulgunun düzelmesi en az beklenir?
+* A) Kabızlık · B) Boy kısalığı · C) Zekâ geriliği · D) Kalp hızı yavaşlığı · E) Vücut ısısı düşüklüğü
++ C. Nöron dallanması ve miyelinlenmenin kritik dönemi ilk haftalardır.
+~ A, B, D ve E hormon yerine konunca düzelir.
+@ Yeni soru, Tiroid · s. 41-42

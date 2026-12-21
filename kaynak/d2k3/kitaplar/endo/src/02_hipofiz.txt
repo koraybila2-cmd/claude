@@ -1,0 +1,130 @@
+# Bölüm 2 · "Bölüm 76: Hipofiz Hormonları ve Hipotalamus Tarafından Kontrolleri" sunumu (2026) | Hipofiz Hormonları ve Hipotalamus Denetimi
+> Hipofizi ikiye ayırarak öğrenin: **ön hipofiz bir bezdir**, hipotalamusla **kan** üzerinden konuşur; **arka hipofiz sinirdir**, hipotalamusla **akson** üzerinden konuşur. Bu ayrım bölümün yarısıdır. Öteki yarısı büyüme hormonudur: protein yapar, yağı yakar, şekeri korur.
+
+## 2.1. Bez ve gelişimi
+Hipofiz **sella turcica**'da, ≈1 g ağırlığında, sapla hipotalamusa bağlı bir bezdir. **Ön hipofiz (adenohipofiz) Rathke kesesinden** (ağız ektodermi), **arka hipofiz (nörohipofiz) nöral dokudan** gelişir. Ön hipofizden **altı**, arka hipofizden **iki** önemli hormon salgılanır [[Hipofiz · s. 2]].
+!P e76_03 0.9 Hipofiz bezi :: Hipofizin ön ve arka lobu, pars intermedia, hipofiz sapı ve optik kiyazma. :: Hipofiz · s. 3
+!P e76_05 1.1 Ön hipofiz hormonlarının işlevleri :: Ön hipofiz hormonları ve hedefleri; büyüme hormonu dışındakiler başka bir bezi uyarır. :: Hipofiz · s. 5
+| Hücre | Oran | Hormon | Başlıca görevi |
+| **Somatotrop** | **%30-40** | **Büyüme hormonu (GH)**, 191 aa | Bütün dokularda büyüme; IGF-1; lipoliz; anti-insülin |
+| **Kortikotrop** | ≈%20 | **ACTH**, 39 aa | Adrenal korteks: glikokortikoit ve androjen |
+| Tirotrop | %3-5 | **TSH**, glikoprotein (α, β) | Tiroid hormonu yapımı |
+| Gonadotrop | %3-5 | **FSH, LH**, glikoprotein | Over ve testis |
+| Laktotrop | %3-5 | **Prolaktin**, 198 aa | Süt yapımı |
+TSH, FSH ve LH'nin **α alt birimi aynıdır**; özgüllüğü β verir.
+!F e76_07 w45 Ön hipofizin hücreleri :: Ön hipofizin hücre yapısı: asidofil ve bazofil hücreler ile sinüzoitler. :: Hipofiz · s. 7
+
+## 2.2. Hipotalamus-hipofiz portal sistemi
+Hipotalamus vücudun her yerinden (ağrı, duygu, ozmolarite, sıcaklık, besin) bilgi toplayan merkezdir ve bu bilgiyi hipofizi yönetmekte kullanır. Özel nöronlar **serbestleştirici ve baskılayıcı hormonları** yapar; bunları **medyan eminens**e bırakır. Kan burada birincil kılcal ağdan geçer, **portal damarlarla** sapın içinden iner ve ön hipofizin sinüslerine dağılır. Böylece hipotalamus hormonları **seyrelmeden** hedefe ulaşır.
+!F e76_12 w50 Portal sistem :: Hipotalamus-hipofiz portal sistemi: medyan eminensteki birincil kapiller ağ, portal damarlar ve ön hipofiz sinüsleri. :: Hipofiz · s. 12
+| Hipotalamus hormonu | Yapı | Ön hipofize etkisi |
+| **TRH** | 3 aa | TSH ↑ (prolaktini de artırır) |
+| **GnRH** | 10 aa | FSH ve LH ↑ |
+| **CRH** | 41 aa | ACTH ↑ |
+| **GHRH** | 44 aa | GH ↑ |
+| **Somatostatin (GHIH)** | 14 aa | **GH ↓** (TSH'yi de azaltır) |
+| **Prolaktin baskılayıcı (PIH)** | **Dopamin** | **Prolaktin ↓** |
+!K SIK KARIŞTIRILAN NOKTA: Prolaktin, hipotalamusun **sürekli baskıladığı** tek ön hipofiz hormonudur. Hipofiz sapı kesilirse bütün ön hipofiz hormonları azalır, **prolaktin artar**. Dopamin karşıtı ilaçlar da (bazı antipsikotikler, metoklopramit) prolaktini yükseltir.
+
+## 2.3. Büyüme hormonu: üç metabolizma, üç kelime
+GH dışındaki ön hipofiz hormonları bir **hedef bez** üzerinden çalışır. GH doğrudan bütün dokuları etkiler: hücre **boyutunu** ve **sayısını** (mitoz) artırır, kemik ve kas öncül hücrelerini farklılaştırır.
+| Metabolizma | Etki | Nasıl? |
+| **Protein** | **Depolanma ↑** | Aminoasit girişi ↑, ribozomda yapım ↑, transkripsiyon ↑, yıkım **↓** |
+| **Yağ** | **Kullanım ↑** | Yağ dokusundan yağ asidi salınımı ↑, asetil-KoA'ya çevrim ↑; fazlası **ketojenik** ve karaciğerde yağlanma |
+| **Karbonhidrat** | **Kullanım ↓** | Kas ve yağda glikoz alımı ↓, karaciğerde glikoz yapımı ↑, insülin salgısı ↑ → **diyabetojenik** |
+Sonuç: GH **vücut proteinini artırır, yağı harcar, karbonhidratı korur**. Etkili olabilmesi için **yeterli insülin ve karbonhidrat** gerekir; büyüme hem inşaat emrine hem malzemeye bağlıdır.
+!H YÜKSEK OLASILIK: "GH'nin metabolik etkisi" → **plazma glikozunda artma** (2023-2024). "GH sentez ve salgısını **inhibe eden**" → **somatostatin** (2022-2023). Hipoglisemi, egzersiz, uyku ve stres GH'yi **artırır**.
+!F e76_17 w50 Büyüme hormonunun ağırlığa etkisi :: Her gün GH verilen sıçan, kontrolden çok daha fazla büyür. :: Hipofiz · s. 17
+
+## 2.4. Kemik ve somatomedinler (IGF)
+En görünür etki iskelettedir: GH kondrosit ve osteojenik hücrelerde protein depolar, bölünmeyi hızlandırır, kondrositi osteojenik hücreye dönüştürür. Çocukta **epifiz kıkırdağı** uzar; epifizler kapandıktan sonra uzama olmaz ama **osteoblast uyarısı** sürer ve kemik **kalınlaşır**.
+GH'nin büyüme etkilerinin çoğu, karaciğerin yaptığı **somatomedinler** (insülin benzeri büyüme faktörleri) üzerindendir; en önemlisi **somatomedin C = IGF-1**.
+| | GH | IGF-1 |
+| Yarı ömür | **≈20 dakika** | **≈20 saat** |
+| Proteine bağlanma | Zayıf | Güçlü |
+| Ölçüm | Dalgalı, tek değer yanıltıcı | **Sabit, tanıda yeğlenir** |
+Afrika **pigmelerinde** GH normal ya da yüksektir ama IGF-1 yapılamaz; boy kısalığı bundandır.
+
+## 2.5. GH salgısının düzenlenmesi
+Salgı **atımlıdır**, ergenlikte en yüksektir, ileri yaşta ergenliktekinin %25'ine iner. En büyük doğal salgı **derin uykunun ilk iki saatindedir**.
+!P e76_28 1 GH'nin gün içi değişimi :: GH'nin gün boyu değişimi: ağır egzersiz ve derin uyku zirveleri. :: Hipofiz · s. 28
+!P e76_30 1 Kwashiorkorda GH :: Protein eksikliğinde (kwashiorkor) GH çok yüksektir; karbonhidrat değil protein tedavisi düşürür. :: Hipofiz · s. 30
+|= Uyaranlar | Baskılayanlar |
+| **Hipoglisemi**, düşük yağ asidi, artmış aminoasit (arjinin), **açlık ve protein eksikliği**, travma, stres, heyecan, **egzersiz**, testosteron ve östrojen, **derin uyku**, GHRH, **ghrelin** | **Hiperglisemi**, yüksek yağ asidi, **yaşlanma, şişmanlık**, **somatostatin**, dışarıdan verilen GH, **somatomedinler (IGF-1)** |
+**Akut** durumda en güçlü uyaran **hipoglisemi**dir; **kronik** durumda **protein eksikliği**dir. GHRH, açlık merkeziyle de ilgili olan **ventromedyal çekirdek**ten gelir. Denetimin büyük bölümünü somatostatin değil **GHRH** yürütür; GHRH reseptörü **cAMP**'yi artırır: kısa sürede Ca²⁺ girişi ve ekzositoz, uzun sürede yeni GH sentezi.
+
+## 2.6. GH bozuklukları
+| Bozukluk | Neden | Bulgular |
+| **Panhipopitüitarizm** | Doğumsal, tümör (kraniyofarenjiyom), tromboz (doğum sonrası şok: Sheehan) | **Bütün** ön hipofiz hormonları azalır: hipotiroidi, glikokortikoit azlığı, cinsel işlev kaybı |
+| **Cücelik** | Çocuklukta ön hipofiz yetmezliği | Oranlı kısa boy, **zekâ normal**, ergenliğe girememe; rekombinant GH ile tedavi |
+| **Devlik (jigantizm)** | Epifizler kapanmadan **önce** GH fazlalığı | Aşırı uzun boy, hiperglisemi |
+| **Akromegali** | Epifizler kapandıktan **sonra** | **El, ayak, çene, burun, alın** büyür; dil ve iç organlar büyür; **hiperglisemi** |
+GH fazlalığı kaslarda protein depolar ve yağı azaltır; bu yüzden "yaşlanmayı önleyici" diye kullanılır, ama diyabet, ödem ve eklem sorunları yapar.
+!K SIK KARIŞTIRILAN NOKTA: **Hipofizer cüce ile kretin.** İkisi de kısadır. Hipofizer cücede vücut **oranlı** ve zekâ **normaldir**; kretinizmde (doğumsal hipotiroidi) boy orantısız kısa ve **zekâ geridir**.
+
+## 2.7. Arka hipofiz: ADH ve oksitosin
+Arka lobun hücreleri **pitüisitler**dir: glia benzeri destek hücreleri, **hormon salgılamazlar**. ADH ve oksitosin hipotalamus nöronlarının gövdesinde yapılır, **nörofizin** adlı taşıyıcı proteinle aksondan iner ve arka hipofizdeki uçlarda depolanır.
+| | ADH (vazopresin) | Oksitosin |
+| Ağırlıklı yapım yeri | **Supraoptik çekirdek** | **Paraventriküler çekirdek** |
+| Ana etki | Böbrekte su tutma | Uterus kasılması, **süt boşalması** |
+| Reseptör | **V₂** (böbrek, cAMP), **V₁** (damar, Ca²⁺) | Gq, Ca²⁺ |
+!F e76_38 w45 Arka hipofizin denetimi :: Supraoptik ve paraventriküler çekirdeklerden arka hipofize inen hipotalamus-hipofiz traktusu. :: Hipofiz · s. 38
+**ADH böbrekte:** V₂ → adenil siklaz → cAMP → **akuaporin-2** kanalları toplayıcı kanal zarına yerleşir → su geri emilir → idrar yoğunlaşır. ADH yoksa kanal zardan çekilir, bol sulu idrar çıkar (**diabetes insipidus**).
+**İki düzenleyici:**
+- **Ozmotik (duyarlı, günlük):** hücre dışı ozmolarite artınca **ozmoreseptörler büzüşür** ve ADH salınır. Yerleri hipotalamus ya da 3. ventrikülün önündeki organum vaskulozum'dur.
+- **Hacim (güçlü, acil):** **kan hacmi azalınca** atriyumdaki gerim reseptörleri susar, ADH artar. Atriyum aşırı doluysa ADH azalır. Yüksek ADH arteriyolleri **daraltır** ve tansiyonu yükseltir; "vazopresin" adı buradan gelir.
+**Oksitosin** gebe uterusu kasar (pozitif geri bildirim) ve emme refleksiyle **sütü boşaltır**; sütü **yapan** prolaktindir.
+!H YÜKSEK OLASILIK: "Supraoptik çekirdekte yapılıp arka hipofize taşınan / sentezlenen" → **ADH** (2023-2024, iki ayrı soru). "Etkin kan hacmi azalınca **artmayan**" → **TSH** (2022-2023). Hacim kaybı bir strestir: CRH → POMC → **ACTH, β-lipotropin, β-endorfin** birlikte artar; ADH de artar.
+= Ön hipofiz: Rathke kesesi, portal kan. Arka hipofiz: nöral doku, akson.
+= GH dışındaki ön hipofiz hormonları bez uyarır. En çok hücre somatotroptur.
+= GH: protein ↑, yağ kullanımı ↑, glikoz kullanımı ↓ (diyabetojenik). IGF-1 yarı ömrü 20 saat.
+= GH ↑: hipoglisemi, açlık, egzersiz, stres, derin uyku, ghrelin. GH ↓: somatostatin, hiperglisemi, yaş, şişmanlık.
+= Prolaktin dopaminle baskılanır; sap kesilirse artar.
+= ADH supraoptik, oksitosin paraventriküler; taşıyıcı nörofizin; pitüisit hormon salgılamaz.
+!Y 2,3,0,0|2022-2023;2023-2024;2024-2025;2025-2026
+!Q
+? 2023-2024 | Hangisi büyüme hormonunun metabolik etkilerinden biridir?
+* A) Plazma glukoz konsantrasyonunda artma · B) Plazma glukoz konsantrasyonunda azalma · C) Plazma yağ asidi düzeyinde azalma · D) Plazma üre düzeyinde artma · E) Kas dokusunda protein sentezinde azalma
++ A. GH glikoz alımını azaltır, karaciğerde glikoz yapımını artırır.
+~ B insülinin etkisidir. C: yağ asitleri **artar**. D ve E: protein yapımı arttığı için aminoasit yıkımı ve üre **azalır**.
+@ 2023-2024 5. Kurul, fizyoloji
+? 2023-2024 | Hangisi hipotalamusun supraoptik çekirdek hücre gövdesinden arka hipofizdeki sinir sonlanmalarına taşınır?
+* A) FSH · B) Growth hormon · C) ADH · D) Kalsiferol · E) Prolaktin
++ C. Nörofizinle akson boyunca taşınır.
+~ A, B ve E ön hipofizde yapılır. D deri, karaciğer ve böbrekte oluşur.
+@ 2023-2024 5. Kurul, fizyoloji
+? 2023-2024 | Aşağıdakilerden hangisi hipotalamusun supraoptik nukleusundan sentez edilir?
+* A) LH · B) Melatonin · C) ACTH · D) TSH · E) Antidiüretik hormon
++ E. Oksitosin ise ağırlıklı olarak paraventriküler çekirdekte yapılır.
+~ A, C ve D ön hipofiz, B epifiz hormonudur.
+@ 2023-2024 5. Kurul, fizyoloji
+? 2022-2023 | Hangisi büyüme hormonunun sentezlenmesini ve sekresyonunu inhibe eder?
+* A) Hipoglisemi · B) Somatostatin · C) Egzersiz · D) Uyku · E) Stres
++ B. Hipotalamustan salınan GH baskılayıcı hormondur; Gi ile cAMP'yi azaltır.
+~ A akut dönemin en güçlü uyaranıdır. C, D ve E de uyarır.
+@ 2022-2023 5. Kurul, fizyoloji
+? 2022-2023 | Etkin kan volümünün azalması ile hangisinin salınımında artış olmaz?
+* A) Betalipotropik hormon · B) Adrenokortikotropik hormon · C) Beta endorfin · D) Vazopressin · E) Tiroid stimulan hormon
++ E. TSH'yi hacim değil soğuk ve tiroid hormonu düzeyi belirler; stres onu **azaltır**.
+~ A, B ve C aynı öncülden (POMC) stresle birlikte salınır. D hacim azalınca atriyum reseptörleri yoluyla artar.
+@ 2022-2023 5. Kurul, fizyoloji
+? YENİ | Trafik kazasında hipofiz sapı kesilen bir hastada hangi hormonun kan düzeyi artar?
+* A) GH · B) TSH · C) ACTH · D) Prolaktin · E) LH
++ D. Dopaminin baskısı kalkar.
+~ A, B, C ve E hipotalamusun **uyarıcı** hormonlarına bağlıdır; hepsi düşer. Arka hipofizden ADH salgısı da bozulabilir.
+@ Yeni soru, Hipofiz · s. 14-15
+? YENİ | 45 yaşında bir erkek yüzüğünün dar geldiğini, ayakkabı numarasının büyüdüğünü ve çenesinin çıktığını söylüyor; açlık glikozu 140 mg/dl. En uygun tarama testi ve tanı hangisidir?
+* A) Rastgele GH, jigantizm · B) IGF-1, akromegali · C) TSH, miksödem · D) Kortizol, Cushing · E) Prolaktin, prolaktinoma
++ B. Epifizler kapandıktan sonra GH fazlalığı kemikleri kalınlaştırır; IGF-1 gün boyu sabittir.
+~ A: rastgele GH atımlı olduğu için güvenilmez, jigantizm çocukta olur. C yüzde ödem yapar ama kemik büyümez. D gövdesel yağlanma ve mor çizgi yapar. E süt gelmesi ve cinsel işlev kaybı yapar.
+@ Yeni soru, Hipofiz · s. 25, 34
+? YENİ | Ağır kwashiorkorlu bir çocukta GH düzeyini normale en iyi hangisi döndürür?
+* A) Yalnız karbonhidrat · B) Protein · C) İnsülin · D) Somatostatin · E) Sıvı tedavisi
++ B. Kronik durumda GH'yi belirleyen hücresel protein eksikliğidir.
+~ A grafikte düşüş sağlamaz. C ve D nedeni düzeltmez. E ilgisizdir.
+@ Yeni soru, Hipofiz · s. 30
+? YENİ | Çok sulu ve bol idrar çıkaran bir hastada ADH eksikliği düşünülüyor. ADH'nin böbrekteki etkisinin doğru sırası hangisidir?
+* A) V₁ → IP₃ → Na⁺ kanalı · B) V₂ → cAMP → akuaporin-2'nin zara yerleşmesi · C) V₂ → cGMP → Na⁺/K⁺ ATPaz · D) Sitoplazmik reseptör → mRNA → ENaC · E) Tirozin kinaz → GLUT4
++ B. Akuaporin yerleşince toplayıcı kanal suya geçirgen olur.
+~ A damardaki V₁ etkisidir (kasılma). C ANP'yi andırır. D aldosteronun, E insülinin yoludur.
+@ Yeni soru, Hipofiz · s. 39

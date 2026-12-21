@@ -1,0 +1,43 @@
+!RAW
+  <style>
+    .fig-img { display: block; margin: 0 auto; max-width: 100%; height: auto; border-radius: 2px; }
+    .w35 { width: 35%; } .w40 { width: 40%; } .w45 { width: 45%; } .w50 { width: 50%; } .w55 { width: 55%; }
+    .w60 { width: 60%; } .w65 { width: 65%; } .w70 { width: 70%; } .w75 { width: 75%; } .w80 { width: 80%; }
+    .w85 { width: 85%; } .w90 { width: 90%; } .w100 { width: 100%; }
+    .fig-pair { display: flex; gap: 14px; justify-content: center; align-items: flex-end; }
+    .fig-pair .fig-img { margin: 0; }
+    .slide-ref { font-style: normal; font-size: 0.78rem; letter-spacing: 0.04em; color: var(--color-accent-700); }
+    .abbr-table td:first-child { white-space: nowrap; font-weight: 700; }
+    .tag-cyan { background: color-mix(in oklch, var(--color-accent) 13%, white); color: var(--color-accent-900); }
+    .card-title { break-inside: avoid; break-after: avoid; } .card-kicker { break-after: avoid; }
+    .tag-new { background: color-mix(in oklch, var(--color-neutral-700) 10%, white); color: var(--color-neutral-700); }
+  </style>
+  <section class="chapter-first">
+  <p class="book-kicker">ADÜ Tıp Fakültesi · Dönem 2 · 3. Kurul (2026-2027) · Fizyoloji 2</p>
+  <h1 class="book-title">Endokrin Fizyoloji: Ayrıntılı Ders Kitabı ve Çıkmış Sorular</h1>
+  <p class="book-byline">Soru verisi: 2022-2023, 2023-2024, 2024-2025 ve 2025-2026 5. kurul sınavlarının endokrin fizyoloji soruları. Anlatım kaynakları: Prof. Dr. Recep Özmerdivenli'nin Bölüm 75-80 sunumları (Guyton ve Hall Tıbbi Fizyoloji sırası).</p>
+!END
+### Bu kitap neden ayrı?
+Geçen yıl 5. kurulda anlatılan endokrin fizyoloji bu yıl 3. kurula alındı. Sindirim fizyolojisi, besin alımı ve vücut sıcaklığı bir önceki kitaptadır ("Kurul 3 Fizyoloji: Sindirim"); bu kitap onun devamıdır. Bu yıl klasöre yüklenen "Sindirim Fizyolojisi 2026" ve "Sindirim Salgıları-1 2026" sunumları geçen yılınkilerle karşılaştırıldı; içerik aynıdır, sindirim kitabını değiştirmeye gerek yoktur.
+| Bölüm | Sunum | Yıl |
+| 1. Hormonlar ve etki mekanizmaları | Bölüm 75 (34 slayt) | Bu yıl |
+| 2. Hipofiz ve hipotalamus | Bölüm 76 (43 slayt) | Bu yıl |
+| 3. Tiroid | Bölüm 77 (43 slayt) | Bu yıl |
+| 4. Adrenal korteks | Bölüm 78 (65 slayt) | Bu yıl |
+| 5. İnsülin, glukagon, diyabet | Bölüm 79 (67 slayt) | Bu yıl |
+| **6. Kalsiyum, PTH, D vitamini** | Bölüm 80 (56 slayt) | **Geçen yıl, 5. kurul** |
+### Soruların seçimi
+Geçen yılların 5. kurul sınavları boşaltım, endokrin ve üremeyi birlikte sorar. Buraya **yalnız endokrin** soruları alındı; böbrek, asit-baz, gebelik ve cinsiyet hormonu soruları alınmadı. Bu sınavların resmî anahtarı yoktur: cevaplar sunuma ve Guyton'a dayanır, tartışmalı olanlarda "Önerilen cevap" yazar. Az soru gelen konular <span class="tag tag-new">YENİ SORU</span> etiketli olgu sorularıyla tamamlandı. Aynı konuların biyokimyası "Kurul 3 Biyokimya" kitabının 9-15. bölümlerindedir.
+!C endo_bolum_soru :: Bölümlere göre çıkmış endokrin fizyoloji sorusu (bir soru her sınavda bir kez sayıldı).
+### İçindekiler
+!RAW
+    <ol class="toc">
+      <li><strong>1. Hormonlar ve Etki Mekanizmaları</strong><span class="toc-sub">Haberciler · kimyasal yapı · geri bildirim · reseptörler · ikinci haberciler</span></li>
+      <li><strong>2. Hipofiz Hormonları ve Hipotalamus Denetimi</strong><span class="toc-sub">Portal sistem · büyüme hormonu ve IGF-1 · akromegali · ADH ve oksitosin</span></li>
+      <li><strong>3. Tiroidin Metabolik Hormonları</strong><span class="toc-sub">Sentez · etkiler · TSH ve TRH · Graves, Hashimoto, kretinizm</span></li>
+      <li><strong>4. Adrenokortikal Hormonlar</strong><span class="toc-sub">Aldosteron · kortizol · ACTH · Addison, Cushing, Conn</span></li>
+      <li><strong>5. İnsülin, Glukagon ve Diyabetes Mellitus</strong><span class="toc-sub">Metabolik etkiler · salgı · diyabet tipleri · koma ayrımı</span></li>
+      <li><strong>6. Kalsiyum ve Fosfat Metabolizması</strong><span class="toc-sub">Kemik · D vitamini · PTH · kalsitonin · raşitizm ve osteoporoz</span></li>
+      <li><strong>Son Tekrar</strong><span class="toc-sub">Sorulmuş bilgiler ve karşılaştırma tabloları</span></li>
+    </ol>
+!END

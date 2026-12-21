@@ -8,3 +8,5 @@ charts/_yil_*.json
 __pycache__/
 kitaplar/biyo/*.html
 kitaplar/biyo/*.pdf
+kitaplar/endo/*.html
+kitaplar/endo/*.pdf
