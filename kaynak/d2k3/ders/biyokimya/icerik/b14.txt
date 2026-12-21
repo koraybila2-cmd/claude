@@ -1,0 +1,94 @@
+# 14 | Kalsiyum, fosfat ve D vitamini | s14
+@KANCA Böbrekleri çalışmayan 60 yaşındaki hastanın D vitamini tahlili normal çıkıyor. Yine de kalsiyumu düşük, kemikleri zayıf. Laboratuvar yanılmamıştır; ölçtüğü şey, işe yarayan şey değildir. || Kalsiyum ve D Vitamini sunumundaki olgu; yanıtı 14.3'te
+@KAVRAMLAR
+PTH | Paratiroid hormonu; kan kalsiyumunu yükselten başlıca hormon.
+Kalsidiol | 25-OH D₃; karaciğerin yaptığı depo ve taşıma biçimi, kanda ölçülen.
+Kalsitriol | 1,25-(OH)₂ D₃; böbreğin yaptığı etkin biçim.
+1α-hidroksilaz | Böbrekte kalsidiolü kalsitriole çeviren enzim.
+Kalbindin | Bağırsak hücresinde kalsiyumu bir yüzden ötekine taşıyan protein.
+Osteoklast | Kemiği yıkan hücre.
+Sekonder hiperparatiroidi | Bezin kendisi sağlamken, düşük kalsiyuma yanıt olarak PTH'nin artması.
+@/KAVRAMLAR
+
+## 14.1 Kalsiyumu kim yönetir?
+Bedendeki kalsiyumun %99'u kemiktedir. Kalan yüzde bir sinir iletimini, kas ve kalp kasılmasını, salgıyı ve pıhtılaşmayı yürütür; düzeyi birkaç birim oynasa tetani ya da ritim bozukluğu olur. Bu yüzden beden, kan kalsiyumunu korumak için kemiği feda eder.
+
+|= Üç hormon
+|% 24 16 16 44
+| Hormon | Kalsiyum | Fosfat | Nasıl?
+| **PTH** | Artar | **Azalır** | Kemik yıkımı; böbrekte kalsiyum tutar, fosfat atar; kalsitriol yaptırır
+| **Kalsitriol** | Artar | Artar | Bağırsaktan ikisinin de emilimi
+| Kalsitonin | Azalır | Azalır | Osteoklastı baskılar (etkisi küçük)
+
+==Kalsiyum ve fosfatın bağırsaktan emilimini, böbrekten atılımını ve kemikle alışverişini birlikte düzenleyen hormon **PTH'dir.**== Bağırsağa doğrudan değil, kalsitriol yaptırarak etki eder.
+
+**PTH neden fosfatı attırır?** Kemik eriyince kalsiyumla birlikte fosfat da çıkar. İkisi birlikte yükselse kanda kalsiyum fosfat çöker ve kazanılan kalsiyum yeniden yitirilirdi.
+
+@GORSEL b16_03.jpg | 0.5 | PTH'nin kemik ve böbrekteki doğrudan, bağırsaktaki D vitamini aracılı etkisi. (Kalsiyum ve D Vitamini sunumu, s. 3)
+
+## 14.2 D vitamininin üç organlık yolu
+1. **Deri.** ==Öncül molekül **7-dehidrokolesteroldür.**== Güneşin UVB ışını onu **kolekalsiferole (D₃)** çevirir. Bu basamakta enzim yoktur; ışık yeterlidir.
+2. **Karaciğer.** 25-hidroksilaz **25-OH D₃'ü** (kalsidiol) yapar. Kanda en bol bulunan ve **tahlilde ölçülen** biçim budur.
+3. **Böbrek.** **1α-hidroksilaz**, PTH'nin uyarısıyla **1,25-(OH)₂ D₃'ü** (kalsitriol) yapar. **Etkin biçim budur.**
+
+Kalsiyum yeterliyse böbrek 24-hidroksilazı kullanır ve 24,25-(OH)₂ D₃ yapar; bu **etkisizdir.** ==D vitamininin aktif formunun 24,25-(OH)₂ D₃ olduğu söylenirse yanlıştır.== Hidroksilazlar NADPH ve oksijen kullanan sitokrom P450 enzimleridir.
+
+@GORSEL b16_04.jpg | 0.66 | 7-dehidrokolesterolden kalsitriole D vitamini yapımı. (Kalsiyum ve D Vitamini sunumu, s. 4)
+
+==Bu yolda yer alanlar 7-dehidrokolesterol, güneş ışığı, karaciğer ve böbrektir; **DOC** bir adrenal steroit ara ürünüdür ve D vitamini yapımıyla ilgisi yoktur.==
+
+### Bağırsakta etkisi
+Kalsitriol steroit gibi davranır: çekirdekteki reseptörüne bağlanır ve genleri açar (9.4). Ürünlerin en önemlisi **kalbindindir.** Kalsiyum hücrenin bir yüzünden girer, kalbindine bağlanıp karşı yüze taşınır. Kalbindin azsa yenen kalsiyum emilemez.
+
+@GORSEL b16_08.jpg | 0.7 | Düşük kalsiyum, PTH, 1α-hidroksilaz, kalsitriol ve bağırsak hücresinde kalbindin. (Kalsiyum ve D Vitamini sunumu, s. 8)
+
+**Vitamin mi, hormon mu?** Kendimiz yapabildiğimiz, kanla taşınıp uzaktaki bir reseptöre etki eden bir maddedir; tanım gereği hormondur. Vitamin adı, güneş görmeyenlerin besinle almak zorunda kaldığı dönemden kalmıştır.
+
+## 14.3 Yol nerede kesildi?
+Üç organlı yolun hangi basamağının bozulduğunu iki ölçüm gösterir.
+|= Eksikliğin yeri
+|% 32 18 18 14 18
+| Durum | 25-OH D | 1,25-(OH)₂ D | PTH | Bozulan yer
+| ==**Güneş görmeme**== | **Düşük** | Düşük | Yüksek | ==**Deri**==
+| Ağır karaciğer hastalığı | Düşük | Düşük | Yüksek | Karaciğer
+| **Böbrek yetmezliği** | **Normal** | **Düşük** | Yüksek | Böbrek
+
+Uzun süredir güneşe çıkmayan 55 yaşındaki kadında iki biçim de düşüktür, çünkü ==yolun ilk basamağı, **deride kolekalsiferol yapımı** aksamıştır.==
+
+@KLINIK Kancadaki hasta | Böbrek yetmezliği; kalsiyum düşük, PTH yüksek, 25-OH D normal, 1,25-(OH)₂ D düşük. ;; Deri ve karaciğer işini yapmıştır; **1α-hidroksilaz** çalışan böbrek dokusu kalmamıştır. Etkin vitamin olmayınca **kalbindin** yapılamaz ve kalsiyum emilemez. ;; Bu hastaya sıradan D vitamini değil, **kalsitriolün** kendisi verilir.
+
+## 14.4 Eksikliğin sonucu: kemik bedeli
+1. D vitamini azalır, bağırsaktan kalsiyum emilimi düşer.
+2. Kan kalsiyumu düşme eğilimine girer, **PTH artar.**
+3. PTH kemikten kalsiyum çeker; kan değeri normale yaklaşır, kemik zayıflar.
+
+Bu tabloya **sekonder hiperparatiroidi** denir. PTH burada hastalığın nedeni değil, çare arayışıdır. Çocukta **raşitizm**, erişkinde **osteomalazi** gelişir (kemik var, mineral az); uzun sürerse osteoporoza katkıda bulunur.
+
+@GORSEL b16_09.jpg | 0.56 | D vitamini eksikliğinden sekonder hiperparatiroidiye giden zincir. (Kalsiyum ve D Vitamini sunumu, s. 9)
+
+**Menopozdan sonra** östrojen azalınca osteoklastlar serbest kalır ve kemik yıkımı artar (osteoporoz). ==Bu kadına verilecek olan **D vitaminidir**==: kalsiyum emilimini artırır, PTH'yi düşürür ve kemikten çekilmeyi azaltır.
+
+Sunumun güneşlenme önerisi: mart-ekim arasında günde 10-15 dakika, kollar ve bacaklar açık. Pencere camı UVB'yi geçirmez.
+
+@YENISORULAR
+@YENISORU
+T: Sunumdaki vaka: böbrek yetmezliği
+S: 60 yaşında, kronik böbrek yetmezlikli erkekte Ca ↓, PTH ↑, 25-OH D normal, 1,25-(OH)₂D ↓. Hipokalseminin temel mekanizması ve bağırsak kalsiyum emilimindeki azalmanın biyokimyasal nedeni nedir?
+A) Karaciğerde 25-hidroksilasyon bozukluğu; PTH'nin bağırsakta doğrudan etkisinin olmaması
+B) Böbrekte 1α-hidroksilaz azalması; enterositte kalbindin sentezinin azalması
+C) Osteoklast yetersizliği; kalsitonin artışı
+D) Deride sentez eksikliği; safra tuzu azlığı
+D: B
+X: B doğru cevaptır. Kalsidiol normal olduğuna göre deri ve karaciğer sağlamdır; sorun böbrektedir. Kalsitriol olmayınca kalbindin yapılamaz.
+X: A: 25-OH D düşük olurdu. C: PTH yüksekken osteoklastlar etkindir. D: 25-OH D düşük olurdu.
+@/YENISORU
+
+@OZET
+- **PTH:** kalsiyumu artırır, fosfatı azaltır; bağırsak, böbrek ve kemiğin ortak düzenleyicisidir. **Kalsitriol** ikisini de artırır.
+- **D vitamini yolu:** 7-dehidrokolesterol (deri) → 25-OH D (karaciğer, **ölçülen**) → 1,25-(OH)₂ D (böbrek, **etkin**). **24,25 etkisizdir.**
+- **Güneş görmeyen:** ikisi de düşük, ilk bozukluk **deride.** **Böbrek yetmezliği:** 25-OH D normal, kalsitriol düşük.
+- **Kalbindin** bağırsakta kalsiyumu taşır; kalsitriolle artar.
+- Eksiklik → PTH artar → kemik erir. Postmenopozal osteoporozda **D vitamini** verilir.
+@/OZET
+
+@SORULAR

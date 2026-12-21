@@ -1,0 +1,189 @@
+# 5 | Lipit metabolizması bozuklukları | s5
+@KANCA Santrifüjden çıkan kan tüpünün üstünde berrak sarı serum yerine süt gibi beyaz bir sıvı duruyor. Hasta 28 yaşında, gebeliğinde şekeri yükselmiş bir kadın; trigliseriti 2780 mg/dl. Yalnız tüpe bakarak hangi lipoproteinin arttığını söyleyebilir misiniz? || Lipit Metabolizması Bozuklukları sunumundaki "Hintli Velide" olgusu; yanıtı 5.4'te
+@KAVRAMLAR
+Ateroskleroz | Atardamar duvarının iç tabakasında kolesterol, hücre ve bağ dokusu birikmesi.
+İntima | Atardamarın, endotelin hemen altındaki en iç tabakası.
+Köpük hücre | Kolesterolle dolduğu için köpüklü görünen makrofaj.
+Çöpçü reseptör | Makrofajın okside LDL gibi bozulmuş molekülleri aldığı, sınırı olmayan reseptör.
+Aterojenik | Damar duvarında kolesterol birikmesine yol açan.
+Non-HDL kolesterol | Total kolesterolden HDL çıkarılınca kalan; bütün zararlı parçacıkların toplamı.
+Ksantom | Deride ya da tendonda kolesterol birikintisi.
+Steatoz | Karaciğer hücresinde yağ birikmesi.
+@/KAVRAMLAR
+
+## 5.1 Aterosklerotik plak nasıl oluşur?
+Plak, damarın içine yapışan yağ değil, **duvarın içinde** gelişen bir iltihaptır. Basamakların sırası önemlidir; her biri bir öncekini gerektirir.
+1. Kanda LDL çoktur ve endotel sigara, hipertansiyon ya da diyabetle zedelenip geçirgenleşmiştir. ==**LDL endotelin altına, intimaya geçer. İlk kritik olay budur.**==
+2. Orada tutulan LDL oksijen radikalleriyle **oksitlenir.** A, C ve E vitaminleri oksidasyonu azaltır.
+3. Bağışıklık sistemi okside LDL'yi yabancı sayar; monositler duvara girip makrofaja dönüşür ve onu **çöpçü reseptörleriyle** yutar.
+4. Makrofaj kolesterolle dolar ve **köpük hücreye** dönüşür. Köpük hücreler, düz kas hücreleri ve bağ dokusu plağı büyütür.
+5. Plağın örtüsü yırtılırsa kan altındaki dokuya değer: **trombositler** yapışır, **fibrin** pıhtısı oluşur, damar birden tıkanır.
+
+@GORSEL b10_03.jpg | 0.62 | LDL'nin oksitlenmesi ve makrofajın köpük hücreye dönüşmesi; vitaminler oksidasyonu azaltır. (Lipit Bozuklukları sunumu, s. 3)
+
+**Makrofaj neden durmaz?** Olağan LDL reseptörü, hücre doyunca azalır (4.7). Çöpçü reseptörde bu geri bildirim yoktur; okside LDL geldikçe makrofaj almayı sürdürür. Karaciğer hücresinin değil makrofajın köpüğe dönüşmesinin nedeni budur.
+
+## 5.2 Risk göstergeleri ve risk etkenleri
+|= Kan yağlarında sınırlar
+|% 34 22 22 22
+| Ölçüm (mg/dl) | Düşük risk | Sınırda | Yüksek
+| Total kolesterol | 200'ün altı | 200-240 | 240'ın üstü
+| LDL kolesterol | 130'un altı | 130-160 | 160'ın üstü
+
+**HDL ters yönde çalışır:** kolesterolü damardan uzaklaştırdığı için yüksek olması koruyucudur. ==Koroner hastalığın oluşmasında **HDL yüksekliğinin payı yoktur.**== Trigliserit yüksekliği ise kendi başına bir risk etkenidir.
+
+### Hangi test daha iyi yol gösterir?
+Total kolesterol iyi (HDL) ile kötüyü toplar; yüksek HDL'si olan sağlıklı bir kişiyi riskli gösterebilir. LDL yalnız bir parçacığı ölçer; trigliseriti yüksek diyabetlide zararın bir bölümü VLDL ve kalıntılardadır. **Non-HDL kolesterol = total kolesterol − HDL** ise apo B taşıyan **bütün** zararlı parçacıkları (LDL, IDL, VLDL, kalıntılar, lipoprotein (a)) tek sayıda toplar; açlık gerektirmez ve trigliserit yüksekken de geçerlidir. ==Aterosklerotik riski değerlendirmede bu nedenle **non-HDL** daha iyi yol göstericidir.==
+
+### Değiştirilebilen ve değiştirilemeyen etkenler
+Yaş, erkek cinsiyet, aile öyküsü ve LDL reseptör mutasyonu değiştirilemez. Hipertansiyon, diyabet, abdominal obezite, hareketsizlik ve stres emekle değişir. ==En doğrudan değiştirilebilen etken **sigaradır**==: ilaç ya da ölçüm gerektirmez, bırakıldığı gün etkisi azalmaya başlar. Menopozdan önce kadınlar östrojen sayesinde görece korunur.
+
+## 5.3 Kolesterol nasıl düşürülür?
+Kan kolesterolünü en çok kalıtım belirler; beslenme ikinci sıradadır. Beslenmede belirleyici olan, yenen kolesterolden çok **yağ asidinin türüdür**, çünkü zar yapısını ve LDL reseptörünün sayısını etkiler.
+
+|= Yağ türü ve LDL
+|% 30 32 38
+| Yağ | Baskın yağ asidi | Etki
+| Zeytinyağı | ==**Oleik asit**== (tekli doymamış) | ==LDL reseptör etkinliğini **artırır**==
+| Ayçiçeği, mısır yağı | ω6 çoklu doymamış | LDL reseptör etkinliğini artırır
+| Balık yağı | ω3 (EPA, DHA) | Trigliseriti düşürür, iltihabı azaltır
+| Tereyağı, iç yağı, palmiye yağı | Doymuş (palmitik, stearik, miristik) | Reseptörü azaltır; LDL yükselir
+
+Düzenli **egzersiz** kasta lipoprotein lipazı ve insülin duyarlılığını artırır: trigliserit ve LDL düşer, HDL yükselir. Lif safra asidini bağlar. Sukroz ve fruktoz kolayca yağa döndüğü için sınırlanır. Az miktarda alkol HDL'yi yükseltebilir, ama sunumun hükmü açıktır: zararı yararından fazladır.
+
+|= Kolesterol ilaçları
+|% 34 66
+| İlaç | Etki yeri
+| Statinler | HMG-KoA redüktazı baskılar, LDL reseptörünü artırır (4.7)
+| Ezetimib | Bağırsaktan kolesterol emilimini engeller
+| Fibratlar, nikotinik asit | Karaciğerin VLDL salgısını azaltır; trigliserit düşer
+| Reçineler | Safra asidini bağlar, geri emilimini önler (4.2)
+
+## 5.4 Hiperlipoproteinemiler
+Fredrickson sınıflaması karmaşık görünür, ama her tip bir tek soruya yanıttır: **hangi lipoprotein birikti, çünkü nerede takıldı?**
+
+|= Fredrickson tipleri
+|% 9 33 25 33
+| Tip | Takılan yer | Artan parçacık ve lipit | Klinik
+| **I** | Lipoprotein lipaz ya da **apo C-II** eksik | Şilomikron; trigliserit | Çocukta karın ağrısı, pankreatit
+| **IIa** | **LDL reseptörü** bozuk | LDL; yalnız kolesterol | Tendon ksantomu, erken koroner hastalık
+| **IIb** | VLDL yapımı artmış | LDL ve VLDL; ikisi de | Ateroskleroz; sık
+| **III** | Kalıntı temizlenmez (**apo E** bozuk) | IDL; ikisi de | Geniş β bandı, ksantom
+| **IV** | VLDL yapımı artmış, yıkımı az | **VLDL**; trigliserit | ==**Obezite, diabetes mellitus**, hiperürisemi, koroner hastalık, akut pankreatit==
+| **V** | Karma | VLDL ve şilomikron; trigliserit | Pankreatit
+
+==**Diabetes insipidus tip IV ile ilişkili değildir**==: adındaki "diabetes" yalnız "çok idrar" demektir ve sorun şeker ya da yağda değil, ADH'dedir.
+
+### Tüpe bakarak tanı
+Plazma bir gece +4 °C'de bekletilir. Şilomikron çok hafif olduğu için **üste çıkar ve krema tabakası** yapar. VLDL yüzmez, sıvının içinde asılı kalır ve onu **bulandırır.** LDL ışığı dağıtmayacak kadar küçüktür; plazma **berrak** kalır.
+- Üstte krema, altı berrak: tip I.
+- Krema yok, bütünü bulanık: tip IV.
+- Krema ve altta bulanıklık: tip V.
+- Berrak plazma, yüksek kolesterol: tip IIa.
+
+@GORSEL b10_34.jpg | 0.68 | Bir gece +4 °C'de bekletilen plazmanın tiplere göre görünümü: krema şilomikron, bulanıklık VLDL demektir. (Lipit Bozuklukları sunumu, s. 34)
+
+@KLINIK Kancadaki hasta | Trigliserit 2780, total kolesterol 465, VLDL 556 mg/dl; **şilomikron sıfır**, ürik asit yüksek. ;; Annesi, babası ve çocuğunda da trigliserit yüksek. ;; Süt gibi ama kremasız serum VLDL demektir: **tip IV.** Diyabet, hiperürisemi ve pankreatit riskinin bir arada bulunması bu tipin tipik eşleşmesidir.
+
+**Abetalipoproteinemi** ters uçtur: apo B yapılamaz, dolayısıyla şilomikron, VLDL ve LDL yoktur. Yağ bağırsak ve karaciğer hücresinde birikir; emilim bozukluğu, büyüme geriliği ve E vitamini eksikliğine bağlı sinir hasarı gelişir.
+
+**Başka hastalığa bağlı (sekonder) yükselmeler:** obezite ve alkol → tip IV; diyabet ve nefrotik sendrom → II ve IV; hipotiroidi → tip II (tiroid hormonu LDL reseptörünü artırır, eksikliğinde LDL yükselir).
+
+## 5.5 Lizozomal depo hastalıkları
+Hücre zarındaki sfingolipitler lizozomda sırayla parçalanır. Zincirdeki bir enzim eksikse o basamağın maddesi lizozomda birikir. Fabry X'e bağlı, ötekiler otozomal resesiftir.
+|= Sfingolipidozlar
+|% 34 34 32
+| Hastalık | Eksik enzim | Biriken
+| Niemann-Pick | Sfingomiyelinaz | Sfingomiyelin
+| **Tay-Sachs** | Hekzozaminidaz A | Gangliozit
+| **Gaucher** | β-Glukozidaz | Glukoserebrozit
+| **Fabry** (X'e bağlı) | α-Galaktozidaz | Globozit
+| Metakromatik lökodistrofi | Arilsülfataz A | Sülfatit
+| Krabbe | β-Galaktozidaz | Galaktoserebrozit
+| Farber | Seramidaz | Seramit
+
+## 5.6 Karaciğer yağlanması ve alkol
+Karaciğerdeki yağ bir havuz gibi düşünülebilir: **giren** yağ asidi artarsa ya da **çıkan** VLDL azalırsa havuz dolar. Kontrolsüz diyabet, açlık ve yağlı beslenme girişi artırır. Kolin eksikliği (fosfolipit yapılamaz, kabuk kurulamaz) ve karbon tetraklorür gibi zehirler çıkışı azaltır. Alkol ikisini birden yapar.
+
+### Etanolün yolu
+1. Sitozolde **alkol dehidrojenaz** etanolü **asetaldehite** çevirir.
+2. Mitokondride **aldehit dehidrojenaz** asetaldehiti **asetata** çevirir.
+3. İki basamakta da NAD⁺ harcanır, **NADH** oluşur. Asetat öteki dokularda asetil-KoA olup yakılır.
+
+==Yani alkolden **enerji üretilir** (gramı 7 kcal)==; "alkolden enerji üretilmez" demek yanlıştır. Sorun, bu enerjinin yanında vitamin, protein ya da mineral getirmemesi ve geride bıraktığı NADH fazlasıdır. Yalnız alkolle beslenen kişi kalori alır, ama yapı taşı alamaz.
+
+@GORSEL b10_25.jpg | 0.68 | Etanolden oluşan NADH pirüvatı laktata, oksaloasetatı malata çevirir; glukoneojenez hammaddesiz kalır. Disülfiram aldehit dehidrojenazı baskılar. (Lipit Bozuklukları sunumu, s. 25)
+
+### NADH birikince
+==Alkolün karaciğeri yağlandırmasının temel nedeni **NADH birikimidir.**== Hücre "enerjim fazla" sinyali almış gibi davranır:
+- Yağ asidi oksidasyonu ve TCA döngüsü yavaşlar (ikisi de NAD⁺ ister); yakılamayan yağ asidi trigliserite çevrilir: **yağlanma.**
+- Pirüvat **laktata**, oksaloasetat malata kayar. Glukoneojenezin hammaddesi tükenir; aç karnına içen kişide **hipoglisemi** olur.
+- Artan laktat böbrekte ürik asitle yarışır, atılımı azalır: **hiperürisemi ve gut atağı.**
+
+**Disülfiram** aldehit dehidrojenazı baskılar; alkol alınınca asetaldehit birikir, yüz kızarması, taşikardi ve kusma olur. Bazı Asya toplumlarında enzim kalıtsal olarak zayıftır, aynı tablo ilaçsız görülür.
+
+**MEOS** sitokrom P450'ye bağlı ikinci yoldur. Km'si yüksektir; çok içende devreye girer ve sürekli içende miktarı artar. İki sonucu vardır: alkol **alınırken** barbitürat gibi ilaçlar aynı enzim için yarışır ve zehirli düzeye çıkabilir; **ayıkken** ise artmış enzim ilacı hızla yıkar, doz yetmez.
+
+@GORSEL b10_26.jpg | 0.42 | Normal, yağlı ve sirotik karaciğer kesitleri. (Lipit Bozuklukları sunumu, s. 26)
+
+Karaciğer yağlanmasının kesin ilacı yoktur; kilo vermek (haftada en çok 1 kg, çünkü hızlı zayıflama karaciğere yağ asidi yağdırır), hareket, alkol ve fruktozlu içeceklerden kaçınmak esastır.
+
+## 5.7 Lipit ölçümü
+- **Açlık 12-14 saattir.** Şilomikron 6-9 saatte temizlenir; tok alınan kanda trigliserit %30-150 yüksek çıkar.
+- **Duruş:** örnek oturarak alınır. Yatınca plazma seyrelir ve değerler düşer.
+- **Bekleme:** miyokart enfarktüsü ve ağır ameliyattan sonra 2-3 ay, ağır hastalık ve kilo değişiminden sonra 2-4 hafta beklenir.
+- **Friedewald formülü: LDL = total kolesterol − HDL − trigliserit/5.** Son terim VLDL kolesterolünün tahminidir. Trigliserit **400 mg/dl'nin üstündeyse** tahmin bozulur, LDL doğrudan ölçülür.
+
+Örnek: total 220, HDL 50, trigliserit 150 mg/dl ise LDL = 220 − 50 − 30 = 140; non-HDL = 170 mg/dl.
+
+|= Beklenen değerler (mg/dl)
+|% 34 33 33
+| Ölçüm | Erişkin | Çocuk
+| Total kolesterol | 120-200 | 170'in altı
+| Trigliserit | 35-150 | 30-100
+| HDL | 60'ın üstü iyi | 60'ın üstü iyi
+| LDL | 130'un altı | 110'un altı
+
+## 5.8 Şişmanlık
+Dünya Sağlık Örgütü şişmanlığı "sağlığı bozacak ölçüde yağ birikmesi" olarak tanımlar. Beden kitle indeksi (kg/m²) 18,5-24,9 normal, 25-29,9 fazla kilolu, 30 ve üstü obezdir; 35 ve 40 ikinci ve üçüncü derecenin sınırıdır.
+
+Yağın miktarı kadar **yeri** önemlidir. Karın içi yağı bol **android (elma)** tipte yağ asitleri portal venle doğrudan karaciğere gider ve insülin direnci yapar. Kalçada toplanan **jinoid (armut)** tipin riski daha azdır.
+
+@GORSEL b10_37.jpg | 0.34 | Android (elma) ve jinoid (armut) tip yağlanma. (Lipit Bozuklukları sunumu, s. 37)
+
+Tedavi sırası beslenme, egzersiz, davranış değişikliği, ilaç ve cerrahidir. Tek tip besin, şok diyet, idrar söktürücü ve sauna yanlış yöntemlerdir; son ikisi yalnız su kaybettirir. Yağ dokusunun hormonları 15.2'dedir.
+
+@YENISORULAR
+@YENISORU
+T: İki çıkarma işlemi
+S: Total kolesterolü 240 mg/dl, HDL'si 40 mg/dl, trigliseridi 200 mg/dl olan bir hastada Friedewald formülüne göre LDL ve non-HDL kolesterol değerleri sırasıyla kaçtır?
+A) 160 ve 200
+B) 180 ve 200
+C) 160 ve 240
+D) 200 ve 160
+E) 140 ve 180
+D: A
+X: A doğru cevaptır. LDL = 240 − 40 − 200/5 = 160 mg/dl; non-HDL = 240 − 40 = 200 mg/dl.
+X: B'de VLDL kolesterolü (TG/5 = 40) yanlış hesaplanmıştır. C'de non-HDL total kolesterolle karıştırılmıştır. D sıra terstir. E'de HDL iki kez çıkarılmıştır.
+T: Kremalı plazma
+S: Aç alınan ve bir gece buzdolabında bekletilen plazmanın üstünde krema tabakası oluşuyor, altı berrak kalıyor. Sekiz yaşındaki bu çocukta karın ağrısı ve hepatosplenomegali var. En olası bozukluk aşağıdakilerden hangisidir?
+A) LDL reseptör mutasyonu
+B) Lipoprotein lipaz ya da apo C-II eksikliği
+C) Apo E kusuru
+D) Apo B yokluğu
+E) VLDL aşırı yapımı
+D: B
+X: B doğru cevaptır. Yalnız şilomikron birikmiştir (tip I); krema üste çıkar, VLDL olmadığı için altı berraktır.
+X: A tip IIa: serum berrak. C tip III: bulanık, geniş β bandı. D abetalipoproteinemi: lipitler çok düşük. E tip IV: krema olmadan homojen bulanıklık.
+@/YENISORU
+
+@OZET
+- **Ateroskleroz sırası:** LDL endotel altına geçer (ilk kritik olay) → oksidasyon → köpük hücre → plak → trombosit ve fibrin.
+- **Non-HDL** = total − HDL; en iyi risk göstergesi. **HDL yüksekliği koruyucudur.** Kolay değiştirilebilen etken **sigaradır.**
+- **Oleik asit** LDL reseptör etkinliğini artırır, doymuş yağ azaltır.
+- **Tip I** şilomikron ve krema; **IIa** LDL, berrak; **III** IDL; **IV** VLDL, obezite ve diabetes mellitus (insipidus değil).
+- **Alkol → NADH artar** → yağlanma, laktat, hipoglisemi, ürik asit. Alkolden enerji **üretilir.**
+- **LDL = total − HDL − trigliserit/5** (trigliserit 400'ün altındaysa).
+@/OZET
+
+@SORULAR

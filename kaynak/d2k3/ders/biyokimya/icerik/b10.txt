@@ -1,0 +1,105 @@
+# 10 | Hipotalamus, hipofiz ve epifiz hormonları | s10
+@KANCA Vücut geliştiren 28 yaşında bir genç, kas yapmak için dışarıdan büyüme hormonu iğnesi yapıyor. Yağı eriyor, kasları büyüyor; ama son haftalarda açlık kan şekeri yükselmeye başlıyor. Aynı hormon nasıl oluyor da bir yandan onarırken bir yandan diyabete götürüyor? || Hipotalamus ve Hipofiz Hormonları sunumu, s. 6-9
+@KAVRAMLAR
+Ön hipofiz (adenohipofiz) | Hipotalamustan portal damarla yönetilen, kendi hormonlarını yapan bez.
+Arka hipofiz (nörohipofiz) | Hipotalamus nöronlarının uçları; hormon yapmaz, depolayıp salar.
+Tropik hormon | Hedefi başka bir endokrin bez olan hormon.
+IGF-1 (somatomedin C) | Büyüme hormonunun karaciğere yaptırdığı, büyüme etkisini taşıyan hormon.
+POMC | Birden çok hormona kesilen tek bir öncül protein.
+Epifiz | Beynin ortasındaki, melatonin salgılayan küçük bez.
+Sirkadiyen ritim | Yaklaşık 24 saatlik biyolojik döngü.
+@/KAVRAMLAR
+
+## 10.1 Hipotalamus ve hipofiz hormonları
+Hipotalamus hipofizi iki ayrı yoldan yönetir. **Arka hipofize sinirle** bağlıdır: supraoptik ve paraventriküler çekirdeklerde yapılan **ADH ve oksitosin** aksonların içinden aşağı iner, orada depolanıp salınır. **Ön hipofize kanla** bağlıdır: küçük damar ağına salınan uyarıcı ve baskılayıcı hormonlar, ön hipofizin kendi hormonlarını yapmasını denetler.
+
+|= Eksenler
+|% 34 26 40
+| Hipotalamus | Ön hipofiz | Hedef
+| TRH | TSH | Tiroid
+| CRH | ACTH | Adrenal korteks
+| GnRH | FSH, LH | Over, testis
+| GHRH (artırır), somatostatin (azaltır) | GH | Karaciğer, kemik, yağ dokusu
+| **Dopamin (azaltır)** | Prolaktin | Meme
+
+@GORSEL b04_05.jpg | 0.6 | Arka hipofiz sinir uzantısıdır (ADH, oksitosin); ön hipofiz portal damarla yönetilen bezdir. (Hipofiz sunumu, s. 5)
+
+==**ADH adenohipofizde yapılmaz**==: yapıldığı yer hipotalamus, salındığı yer arka hipofizdir. Eksenlerin geri bildirimi ve bozuklukları Endokrin Fizyolojisi kitabında ayrıntılıdır.
+
+## 10.2 Büyüme hormonu ve IGF-1
+Büyüme hormonu 191 aminoasitlik bir proteindir ve JAK-STAT yolunu kullanır (9.7). İki tür etkisi vardır: **metabolik etkileri doğrudan**, **büyüme etkisi IGF-1 üzerinden** yapar. IGF-1 başlıca karaciğerde yapılır, yapısı insüline benzer, kemik ve kasta hücre çoğaltır.
+
+@GORSEL b04_06.jpg | 0.66 | GH yağda doğrudan lipoliz yapar; karaciğerde IGF-1 yaptırır, IGF-1 kemik ve kası büyütür. (Hipofiz sunumu, s. 6)
+
+|= Büyüme hormonunun metabolik etkileri
+|% 22 46 32
+| Yakıt | Ne yapar? | Sonuç
+| Protein | Aminoasit girişini ve protein yapımını artırır | Doku büyür
+| Yağ | Hormona duyarlı lipazı çalıştırır | Lipoliz, serbest yağ asidi artar
+| Karbonhidrat | Kas ve yağın glukoz alımını azaltır, karaciğerin glukoz yapımını artırır | ==**Kan glukozu artar**==
+
+Üç etki tek bir amaca hizmet eder: büyüyen beden proteinini yakmasın diye yakıt olarak **yağ** sunulur, glukoz esirgenir. ==Büyüme hormonunun **anti-insülin** hormon sayılmasının nedeni **kan glukozunu artırmasıdır.**==
+
+==Kancadaki gençte de olan budur: büyüme hormonu **insülinin etkisine karşı koyar, hücrenin glukoz alımını azaltır ve lipolizi artırır.**== Kan şekerini IGF-1'in yükselttiği düşünülmemelidir; IGF-1 insüline benzer ve şekeri düşürme yönünde etki eder.
+
+Tedavide büyüme hormonu yalnız eksikliği kanıtlanmış hastaya, deri altına ve denetim altında verilir. Kas yapmak ya da yaşlanmayı geciktirmek için kullanımı kanıtsızdır; diyabet ve akromegali bulgularına yol açar.
+
+## 10.3 POMC: tek gen, çok hormon
+Ön hipofizin bir hücresi **POMC** adlı uzun bir protein yapar ve onu parçalara keser: **ACTH, MSH'ler, β-lipotropin ve β-endorfin.** ACTH'nin ilk on üç aminoasidi α-MSH'nin dizisidir.
+
+@GORSEL b04_10.jpg | 0.5 | POMC'nin γ-MSH, ACTH ve β-lipotropine, bunların da daha küçük hormonlara kesilmesi. (Hipofiz sunumu, s. 10)
+
+**Bir öncülden çok ürün çıkmasının klinik sonucu:** Adrenal bez yetersizse (Addison hastalığı) kortizol azalır, geri bildirim kalkar ve ön hipofiz daha çok POMC yapar. Yalnız ACTH değil, melanin yaptıran MSH etkisi de artar: **deri koyulaşır.** Sorun hipofizdeyse POMC de azdır; hasta kortizolsüzdür ama rengi koyulaşmaz. Deri rengi böylece hastalığın yerini gösterir.
+
+## 10.4 Melatonin: karanlığın hormonu
+Melatonin **epifizden** salınır; ==hipofizden salgılandığı söylenirse yanlıştır. **Sirkadiyen ritmi düzenleyen ve gece salgılanan hormonun kaynağı epifizdir.**==
+
+### Yapımı
+**Triptofan → 5-hidroksitriptofan → serotonin → N-asetilserotonin → melatonin.**
+1. Triptofan hidroksillenir, ardından B6'ya bağlı bir enzimle karboksil grubunu yitirir: **serotonin.**
+2. Serotonine asetil-KoA'dan asetil grubu takılır. Gece etkinleşen basamak budur.
+3. **SAM** (S-adenozilmetiyonin) metil grubu verir: **melatonin.**
+
+@GORSEL b04_12.jpg | 0.58 | Triptofandan melatonine yapım basamakları ve enzimler. (Hipofiz sunumu, s. 12)
+
+==**Dopamin bu yolda yer almaz.**== Dopamin **tirozinden** yapılır (12.4). Serotonin ile dopamin birlikte anıldığı için karıştırılır; farkı, çıktıkları aminoasittir.
+
+### Işık onu nasıl yönetir?
+Göze ışık girince retina hipotalamusun suprakiazmatik çekirdeğine haber verir, çekirdek epifizi susturur. Karanlıkta susturma kalkar: melatonin akşam artar, gece 01-05 arasında doruğa çıkar, sabah düşer. Gece ekrana bakmak bu yüzden uykuyu geciktirir; vardiyalı çalışma ve uzun uçuşlar ritmi bozar.
+
+@GORSEL b04_13.jpg | 0.55 | Melatoninin gece doruk yapan günlük ritmi. (Hipofiz sunumu, s. 13)
+
+Asıl görevi uykuyu başlatmak ve günlük ritmi ayarlamaktır; ayrıca antioksidandır ve bağışıklığı düzenler.
+
+@YENISORULAR
+@YENISORU
+T: Koyulaşan deri
+S: Kronik halsizlik, düşük tansiyon ve deri kıvrımlarında koyulaşma olan bir hastada kortizol düşük. Deri renginin koyulaşmasını en iyi açıklayan aşağıdakilerden hangisidir?
+A) Melatonin artışı
+B) POMC yapımının artmasıyla ACTH ve MSH'nin yükselmesi
+C) Tirozinaz eksikliği
+D) GH artışı
+E) Prolaktin artışı
+D: B
+X: B doğru cevaptır. Kortizolün geri bildirimi kalkınca hipofizde POMC artar; aynı öncülden ACTH ve MSH çıkar.
+X: A insanda deri rengini koyulaştırmaz. C rengi **açar** (albinizm). D ve E pigmentle ilgili değildir.
+T: Gece vardiyası
+S: Gece boyunca parlak ışık altında çalışan bir hemşirede melatoninin düşük bulunmasını en iyi açıklayan hangisidir?
+A) Işığın tirozin hidroksilazı durdurması
+B) Retinadan gelen uyarının suprakiazmatik çekirdek yoluyla epifizi baskılaması
+C) Ön hipofizin melatonini yıkması
+D) Triptofanın besinle alınmaması
+E) Dopaminin melatonine çevrilememesi
+D: B
+X: B doğrudur. Işık haberi retinadan hipotalamusa, oradan epifize gider ve melatonin yapımını susturur.
+X: A ve E yanlıştır: tirozin ve dopamin katekolamin yolundadır. C yanlıştır: ön hipofizin melatoninle ilgisi yoktur. D yanlıştır: bir gecelik değişikliği beslenme açıklamaz.
+@/YENISORU
+
+@OZET
+- **ADH ve oksitosin** hipotalamusta yapılır, arka hipofizden salınır; adenohipofizde **yapılmaz.**
+- **GH:** proteini yaptırır, yağı yıktırır, **kan glukozunu artırır (anti-insülin).** Büyüme etkisi **IGF-1** ile.
+- **POMC** → ACTH, MSH, β-endorfin. Addison'da deri koyulaşır.
+- **Melatonin:** epifiz; triptofan → serotonin → melatonin; karanlıkta artar. **Dopamin yolda yoktur.**
+@/OZET
+
+@SORULAR

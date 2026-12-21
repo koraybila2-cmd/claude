@@ -1,0 +1,111 @@
+# 16 | Biyokimya uygulamaları | s16
+@KANCA Bir bardak suyun üstüne kükürt tozu serpin: toz suya batması gerekirken yüzer. Bir damla safra damlatın: bir anda dibe çöker. Suya eklenen şey tozu ağırlaştırmamıştır; suyun görünmez derisini yırtmıştır. || Dönem 2 Biyokimya Uygulama Notları (2025), Hay deneyi
+@KAVRAMLAR
+Yüzey gerilimi | Yüzeydeki su moleküllerinin içeri çekilerek esnek bir zar gibi davranması.
+İndirgen şeker | Serbest bir ucu bulunduğu için başka maddeye elektron verebilen şeker.
+Ayıraç (reaktif) | Aranan maddeyle görünür değişiklik veren çözelti.
+Nitel, nicel | "Var mı?" sorusunu, "ne kadar?" sorusunu yanıtlayan ölçüm.
+Azobilirubin | Bilirubinin diazo ayıracıyla verdiği kırmızı-mor ürün.
+Hemoliz | Eritrositlerin parçalanıp içeriğinin seruma karışması.
+@/KAVRAMLAR
+
+## 16.1 Lipitler: yüzey gerilimi ve çözünürlük
+### Hay deneyi
+Su yüzeyine kükürt tozu serpilir; toz yüzeydeki "zarın" üstünde durur. Bir-iki damla safra eklenir. Safra tuzlarının yağı seven yüzleri havaya, suyu seven yüzleri suya döner; yüzeydeki su moleküllerinin arasına girer ve birbirlerini çekmelerini bozar. Zar kaybolur, toz **çöker.** ==Deneyin amacı **yüzey geriliminin safrayla azaldığını** göstermektir.== Bağırsakta aynı etki büyük yağ damlasını küçük damlacıklara böler (4.2). Akciğerde sürfaktan da aynı ilkeyle çalışır.
+
+==**Safranın bileşimi:** safra asitleri (**kolik asit** ve kenodezoksikolik asit; glisin ya da taurinle birleşmiş biçimleri, örneğin **glikokolik asit**), **bilirubin, kolesterol** ve **lesitin** (fosfolipit).== Yüzde doksan yedisi sudur. Kolesterolü çözünür tutan, safra tuzu ve lesitindir; oranları bozulursa kolesterol taşı oluşur. Bağırsak bakterileri birincil safra asitlerinden ikincilleri (dezoksikolik, litokolik) yapar.
+
+### Çözünürlük deneyleri
+|= Karışımlar ve anlamları
+|% 26 26 48
+| Karışım | Sonuç | Ne anlatır?
+| Serum ve glukoz | Çözünür | Glukoz kanda taşıyıcısız gider
+| Serum ve yağ | Ayrışır; safrayla dağılır | Yağ kanda lipoprotein, bağırsakta safra ister
+| Kloroform ve yağ | Çözünür | Yağda çözünen molekül (steroit) zardan geçebilir
+| **Yağ ve glukoz** | **Çözünmez** | ==Glukoz zarın yağ tabakasından geçemez; **taşıyıcı (GLUT)** gerekir==
+
+==Son deney GLUT'ların gerekliliğini gösteren en basit düzenektir: **yağ ve şeker** yeterlidir.== Yağın içinde dibe çöken şeker, zarın önünde bekleyen glukozdur.
+
+## 16.2 Proteinler: denatürasyon ve biüret
+Seyreltilmiş seruma asit damlatılınca tüp **bulanır.** Asit proteinin katlanmasını açar, içeride saklı yağ sever bölümler dışarı çıkar ve moleküller birbirine yapışır. Bulanıklık denatürasyonun görüntüsüdür; kazanç ise peptit bağlarının proteaza açılmasıdır (6.1).
+
+**Bağların kırılmadığı nasıl kanıtlanır?** ==**Biüret** ayıracı **peptit bağıyla** mor renk verir. Denatüre protein de mor renk veriyorsa bağları sağlamdır.== Ksantoprotein deneyi ve ultraviyole emilimi aromatik aminoasitleri gösterir; bunlar serbest aminoasitlerde de olumlu çıktığı için soruyu yanıtlayamaz.
+
+@AKILDA Hazırlık mı, taşıma mı? | Denatürasyon, emülsifikasyon ve amilazın nişastayı parçalaması enzimlerin işini kolaylaştıran **hazırlıklardır.** ==**Şilomikron oluşumu** ise sindirim bittikten sonra, **taşıma** içindir; enzim etkisini artırmaz.==
+
+## 16.3 Karbonhidratlar: Fehling ve iyot
+### Fehling deneyi
+Fehling ayıracındaki mavi Cu²⁺, indirgen bir şekerden elektron alınca **kiremit kırmızısı** Cu₂O'ya döner. Elektronu şekerin serbest (anomerik) ucu verir; uç bağda tutuluysa renk mavi kalır.
+|= Fehling sonuçları
+|% 34 18 48
+| Madde | Sonuç | Neden?
+| Glukoz, fruktoz, maltoz, laktoz | Olumlu | Serbest indirgen uç var
+| **Sakkaroz** | Olumsuz | İki ucu da bağda
+| Nişasta | Olumsuz | Binlerce glukozda bir serbest uç
+| Nişasta ve amilaz, 37 °C, 10 dakika | Olumlu | Maltoz oluşmuştur
+| Nişasta ve HCl, ısı, sonra NaOH | Olumlu | Asit bağları koparmıştır
+| Sakkaroz ve amilaz | Olumsuz | Amilaz bu bağı kesemez
+
+==Amilaz ekleyip **hemen** Fehling yapınca tüp mavi kalırsa amilazın işlemediği sonucuna varılmaz; enzim **beden ısısında 10 dakika** ister.== Kaynatmak da çözüm değildir, enzimi denatüre eder.
+
+==**Mide asidinin etkisini** incelemek için farklı oranlarda HCl ve nişasta karıştırılır, **nötrleştirildikten sonra** Fehling yapılır.== Nötrleştirme zorunludur, çünkü Fehling yalnız bazik ortamda çalışır.
+
+### İyot deneyi
+İyot nişasta sarmalının içine girince **mavi** renk verir. Amilaz sarmalı parçalayınca iyot açıkta kalır ve renk kaybolur. ==Amilazın α-1,4 bağlarını kestiğini göstermek için **tükürük amilazı, nişasta ve iyot** yeterlidir.== Isıtmak da rengi giderir, ama soğuyunca sarmal yeniden kurulur ve mavi döner; amilazla parçalanan nişastada dönmez.
+
+## 16.4 Bilirubin: Gmelin ve diazo
+### Gmelin deneyi
+Derişik nitrik asidin üzerine serum ya da idrar yavaşça tabakalandırılır. Asit bilirubini basamak basamak **yükseltger**; temas yerinde yeşil, mavi, mor, kırmızı halkalar oluşur. Yeşil olan **biliverdindir.**
+- Nitrik asit konjuge ve ankonjuge bilirubini ayırmaz; ==serumla yapılan deneyde ölçülen **total bilirubindir.**== İdrarda yalnız konjuge bilirubin bulunabildiği için idrarla yapılan deney onu gösterir.
+- Renk değişikliği **gözlemdir**. ==Deneyin **sonucu** ise bilirubinin kolayca yükseltgendiği, yani bir **antioksidan** olduğudur== (7.2).
+
+### Diazo (Evelyn-Malloy) yöntemi
+Bilirubin diazo ayıracıyla kırmızı-mor **azobilirubin** verir; rengin koyuluğu ölçüldüğü için yöntem **niceldir** ve hastane laboratuvarlarında kullanılır.
+|= İki tüp
+|% 30 35 35
+| Özellik | Total | Direkt
+| Çözücü | **Metanol** | Seyreltik HCl
+| Bekleme | 8 dakika | 1 dakika
+| Ölçülen | Konjuge ve ankonjuge | Yalnız konjuge
+
+İndirekt bilirubin farktan bulunur. ==Bu nedenle "diazo ile ölçülen konjuge bilirubindir" demek yanlıştır==; metanollü tüp ikisini de ölçer.
+
+## 16.5 Örnek alma
+Kan en iyi 07:00-09:00 arasında, aç karnına alınır; tokluk en çok glukoz ve trigliseriti değiştirir. Trigliserit 300 mg/dl'yi geçince serum bulanır (lipemi) ve renk ölçen yöntemler yanılır.
+
+**Hemoliz** ancak santrifüjden sonra, serumun pembeleşmesiyle anlaşılır. Eritrositin içinde bol olanlar yalancı yüksek çıkar: başta **potasyum ve LDH**, ardından AST ve magnezyum. Böyle bir örnekteki yüksek potasyum hastaya ait değildir; kan yeniden alınır.
+
+@YENISORULAR
+@YENISORU
+T: Soğuyunca dönen mavi
+S: İki tüpte nişasta ve iyot mavi renk veriyor. Birinci tüp ısıtılıyor, ikincisine tükürük eklenip 37 °C'de bekletiliyor; ikisinde de renk kayboluyor. Tüpler soğutulunca ne beklenir?
+A) İkisinde de mavi geri gelir
+B) Yalnız birinci tüpte mavi geri gelir
+C) Yalnız ikinci tüpte mavi geri gelir
+D) İkisinde de kiremit kırmızısı çökelti oluşur
+E) İkisi de renksiz kalır
+D: B
+X: B doğrudur. Isı nişasta sarmalını geçici olarak açar, soğuyunca sarmal yeniden kurulur ve iyodu tutar. Amilaz ise zinciri parçalamıştır.
+X: A yanlıştır: parçalanan zincir yeniden sarmal yapamaz. C yanlıştır: ilişkiyi ters kurar. D yanlıştır: bu renk Fehling deneyine aittir. E yanlıştır: birinci tüpte nişasta sağlamdır.
+T: Pembe serum
+S: Sağlıklı bir kişinin serumunda potasyum 6,8 mmol/L (yüksek) ve LDH yüksek bulunuyor; serum pembemsi görünüyor. İlk yapılacak hangisidir?
+A) Potasyum düşürücü tedaviye başlamak
+B) Kanı yeniden almak
+C) Böbrek yetmezliği tanısı koymak
+D) Karaciğer biyopsisi istemek
+E) Hastaya potasyumsuz diyet vermek
+D: B
+X: B doğrudur. Pembe serum hemolizi gösterir; eritrositin içindeki potasyum ve LDH seruma karışmıştır.
+X: A ve E yanlıştır: hastanın potasyumu yüksek olmayabilir, tedavi zarar verir. C ve D yanlıştır: hatalı örnekten tanı çıkarılamaz.
+@/YENISORU
+
+@OZET
+- **Hay:** safra yüzey gerilimini azaltır, kükürt çöker. Safrada safra asidi, bilirubin, kolesterol, lesitin bulunur.
+- **Yağ ve glukoz çözünmez** → zar için **GLUT** gerekir.
+- **Biüret** peptit bağını gösterir; denatürasyondan sonra da olumludur.
+- **Fehling:** indirgen şeker. Sakkaroz ve nişasta olumsuz. Amilaz 37 °C'de 10 dakika ister; asitli tüp nötrleştirilir. **İyot:** nişasta mavi, amilazla renk kaybolur.
+- **Gmelin:** nitel; bilirubin antioksidandır. **Diazo:** nicel; metanolle total, metanolsüz direkt.
+- **Hemolizde** potasyum ve LDH yalancı yüksek çıkar.
+@/OZET
+
+@SORULAR

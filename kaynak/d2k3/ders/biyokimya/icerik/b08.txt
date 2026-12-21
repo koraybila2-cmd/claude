@@ -1,0 +1,167 @@
+# 8 | Vitaminler, mineraller ve hastalıklar | s8
+@KANCA Üç günlük bir bebek durmadan nöbet geçiriyor; fenobarbital işe yaramıyor. Doktor damardan 100 mg vitamin veriyor ve nöbet, iğne bitmeden duruyor. Tanı hangi testle konmuştur? Hiçbiriyle: tedavinin kendisi tanıdır. || Vitaminler, Mineraller ve Hastalıklar sunumu, olgu 3
+@KAVRAMLAR
+Koenzim | Enzimin çalışması için gereken, çoğu bir vitaminden yapılan küçük organik molekül.
+Kofaktör | Enzime yardımcı mineral ya da koenzim.
+Dehidrojenaz | Substrattan hidrojen (elektron) alan enzim.
+Karboksilaz | Substrata karbondioksit ekleyen enzim; koenzimi biyotindir.
+Transaminaz | Bir aminoasidin amino grubunu başka bir iskelete aktaran enzim (ALT, AST).
+Megaloblastik anemi | Eritrosit öncüllerinin bölünemeyip büyük kaldığı kansızlık; MCV yüksektir.
+MCV | Ortalama eritrosit hacmi; normali 80-100 fl.
+Nöral tüp defekti | Gebeliğin ilk haftalarında omuriliğin kapanmaması.
+@/KAVRAMLAR
+
+## 8.1 Eksiklik nasıl gelişir ve nasıl tanınır?
+Eksikliğin basamakları hep aynıdır: alım azalır ya da kayıp artar → **depo boşalır** → vitamine bağlı enzimler yavaşlar → belirti çıkar. Belirtinin ne kadar çabuk çıkacağını deponun büyüklüğü belirler: tiamin haftalar, folat aylar, B12 yıllar dayanır.
+
+Yoksul ülkelerde neden açlık, gelişmiş ülkelerde **alkolizm**, hazır gıda, mide-bağırsak ameliyatları ve kronik hastalıklardır.
+
+@AKILDA Tedaviden tanıya | Vitamin düzeyini ölçmek zaman alır ve sonucu her zaman yol göstermez; vitamin vermek ise ucuz ve zararsızdır. Bu nedenle kuşku varsa **sonuç beklenmeden vitamin verilir ve yanıt izlenir.** Bölümdeki olguların çoğu bu ilkeyle çözülür.
+
+## 8.2 Suda çözünen vitaminler
+Bir vitaminin eksikliğinde ne olacağını koenzimi olduğu tepkime söyler. Tabloyu soldan sağa bir neden-sonuç zinciri olarak okuyun.
+|= Suda çözünen vitaminler
+|% 18 32 24 26
+| Vitamin | Koenzim görevi | Eksiklik | İpucu
+| **B1 tiamin** | Pirüvat ve α-ketoglutarat dehidrojenaz, transketolaz | Beriberi, Wernicke | Bilinç bulanıklığı, ataksi, nistagmus
+| B2 riboflavin | FAD, FMN | Ağız kenarında çatlak, mor dil | Vegan, süt içmeyen
+| **B3 niasin** | NAD⁺, NADP⁺ | **Pellagra** | Dermatit, diyare, demans
+| **B6 piridoksin** | Transaminaz, dekarboksilaz, ALA sentaz | Nöbet, anemi, dermatit | İlaca yanıtsız yenidoğan nöbeti
+| **B7 biyotin** | Karboksilazlar | Saç dökülmesi, ağız çevresinde döküntü | Biyotinidaz eksikliği, çiğ yumurta
+| **B9 folik asit** | Tek karbon aktarımı, DNA yapımı | Megaloblastik anemi, nöral tüp defekti | **Yeşil sebze** yemeyen gebe
+| **B12** | Metiyonin sentaz, metilmalonil-KoA mutaz | Megaloblastik anemi ve **sinir bulgusu** | Vegan, yaşlı, mide ameliyatı
+| **C** | Hidroksilasyonlar, demir indirgeme | Skorbüt | Diş eti kanaması, peteşi
+
+Bunlar suda çözündüğü için fazlası idrarla atılır ve zehirlenme enderdir. B12 ayrıktır: karaciğerde yıllarca yetecek depo vardır.
+
+## 8.3 Tiamin: 24 saatte düzelme
+Tiamin, glikolizden gelen pirüvatı asetil-KoA'ya çeviren enzimin koenzimidir. O olmadan glukoz enerjiye çevrilemez; bütün enerjisini glukozdan alan **beyin** ve durmadan çalışan **kalp** ilk etkilenen organlardır. Depo dört-altı haftalıktır ve ne kadar çok karbonhidrat yenirse o kadar çabuk tükenir.
+
+**Beriberi.** ==1800'lerin sonunda **kabuğu soyulmuş pirinçle** beslenenlerde çıkan ve pek çok kişiyi öldüren hastalık beriberidir; araştırılması **tiaminin** keşfine götürmüştür.== Hem yakıt bol (nişasta) hem yakıtı yakan vitamin yoktur (kabuk atılmıştır); 1. bölümün kancasındaki öykü budur.
+
+**Wernicke ensefalopatisi** üç bulguyla tanınır: göz bulguları (**nistagmus**, dışa bakış felci), **bilinç bulanıklığı** ve **ataksi.** En sık alkoliklerde görülür, ama uzun kusma, mide-bağırsak ameliyatı, kemoterapi ve damardan beslenme de yapar. Sunumdaki hasta hiç alkol kullanmayan, iki bağırsak ameliyatı geçirmiş 63 yaşında bir erkektir.
+
+==Tiamin eksikliği **tedavi edilmezse öldürür, tedavi edilirse 24 saatte dramatik olarak düzelir.**== Kuşkulu hastaya glukoz **tiaminden önce** verilmez: gelen glukoz kalan son tiamini de tüketir ve tablo ağırlaşır.
+
+## 8.4 Niasin, piridoksin ve biyotin
+### Niasin ve pellagra
+Niasin NAD⁺ ve NADP⁺'nin yapı taşıdır; yüzlerce indirgenme-yükseltgenme tepkimesine katılır. Eksikliğinde en hızlı yenilenen ve en çok enerji harcayan dokular bozulur: deri, bağırsak, beyin. Üç bulgusu bu dokulardır: **dermatit** (güneş gören yerlerde), **diyare**, **demans.** Beden az miktarda niasini triptofandan yapabilir; bunun için de B6 gerekir.
+
+@KLINIK "Psöriasis" sanılan pellagra | Alkolik bir kamyon sürücüsünün el sırtında, boynunda ve başında koyu lezyonlar vardır; psöriasis tedavisi işe yaramamıştır. Depresyon ve sinir bulguları eklenmiştir. ;; Damardan niasinle ateşi düşer, lezyonlar geriler. ;; ==Alkolizm öyküsü, psöriasis benzeri lezyon, diyare ve sinir bulgusu olan hastada tanı için yapılacak iş **niasin vermek ve klinik durumu izlemektir.**==
+
+### Piridoksin ve yenidoğan nöbeti
+Kancadaki bebeğin nöbetinin nedeni şudur: beynin başlıca frenleyici sinir ileticisi **GABA**, glutamattan **glutamat dekarboksilazla** yapılır ve enzimin koenzimi B6'dır. B6 kullanılamazsa GABA yapılamaz, beyin frensiz kalır. Piridoksine bağımlı epilepside lizin yıkımındaki bir enzim (antikuitin) eksiktir; biriken ara ürün etkin B6'yı bağlayıp tüketir.
+
+@GORSEL b13_11.jpg | 0.55 | Antikuitin kusurunda biriken ara ürünün etkin B6'yı (piridoksal-5-fosfat) tüketmesi. (Vitaminler sunumu, s. 11)
+
+Yaklaşım: 100 mg piridoksin damardan verilir, nöbetin durması tanıyı koyar; ömür boyu vitaminle sürdürülür. ==**Kan piridoksin düzeyini ölçüp tedaviyi ona göre planlamak beklenmez.**== Kan düzeyi normal bile olabilir, çünkü sorun alımda değil tüketimdedir; beklenen her dakika beyne zarar verir.
+
+### Biyotin
+Biyotin karbondioksit ekleyen enzimlerin (pirüvat, asetil-KoA ve propiyonil-KoA karboksilaz) koenzimidir. **Biyotinidaz**, kullanılmış enzimden biyotini ayırıp yeniden kazandırır; eksikse biyotin idrarla yitirilir. Türkiye'de 11.000 doğumda bir görülür ve bu nedenle **topuk kanı taramasındadır.** Nöbet, ağız ve göz çevresinde döküntü ve saç dökülmesi yapar; tanınmazsa işitme ve görme kaybı kalır. Günlük 5-10 mg biyotinle önlenir. Çiğ yumurta akındaki **avidin** de biyotini bağlayıp emilimini engeller; pişince denatüre olur ve zararı kalkar.
+
+## 8.5 B12 ve folik asit: aynı anemi, farklı sinir
+İki vitamin tek bir tepkimede buluşur. **Metiyonin sentaz**, folatın taşıdığı metil grubunu B12 aracılığıyla homosisteine verir ve metiyonin yapar.
+
+@GORSEL b13_17.jpg | 0.68 | B12'nin iki tepkimesi: homosisteinden metiyonin ve metilmalonil-KoA'dan süksinil-KoA. (Vitaminler sunumu, s. 17)
+
+**Neden ikisi de megaloblastik anemi yapar?** Folat, DNA'nın timin bazı için karbon taşır. B12 yoksa folat metilli biçimden kurtulamaz (**folat tuzağı**) ve DNA yapımına dönemez. Yani B12 eksikliği, hücrede folat varken bile folat eksikliği yaratır. DNA yapılamayınca kemik iliğindeki hücre büyür ama bölünemez: eritrosit iri olur, **MCV yükselir.**
+
+**Neden yalnız B12 eksikliği siniri bozar?** B12'nin folatla ilgisi olmayan ikinci bir işi vardır: metilmalonil-KoA'yı süksinil-KoA'ya çevirmek. Bu ve metiyonin yapımı aksarsa miyelin bozulur; uyuşma, denge kaybı ve psikoz gelişir.
+
+**Tehlikeli yanlış:** B12'si eksik hastaya yalnız folik asit verilirse DNA yapımı yeniden başlar ve kansızlık düzelir, ama miyelin hasarı sessizce ilerler. Bu yüzden megaloblastik anemide B12 düşüklüğü dışlanmadan folik asit tek başına verilmez.
+
+@KLINIK İki hasta | **Gebe:** 24. haftada, Hb 11,8 g/dl, ==**MCV 105 fl**, yeşil sebze yemiyor: **folik asit** eksikliği.== Eti de sevmiyor, ama B12 deposu yıllarca yeter; folat deposu gebelikte haftalar içinde biter. ;; **76 yaşında, et yemeyen kadın:** Hb 7,9, MCV 118, lökosit ve trombosit düşük, LDH çok yüksek. Lösemiyi andırır; B12 düzeyi 83'ün altındadır ve vitaminle iki haftada düzelir.
+
+B12 mideden salgılanan **intrinsik faktöre** bağlanıp ileumdan emilir. Mide mukozasının otoimmün yıkımında (**pernisiyöz anemi**) alım yeterli olsa da emilemez.
+
+## 8.6 C vitamini
+C vitamini elektron verir; bütün işleri bundan çıkar. Hücre dışı sıvıda radikalleri söndürür. Bağırsakta demiri emilebilen Fe²⁺ biçimine indirger. Prolin ve lizini hidroksilleyen enzimlerin demirini etkin tutar; bu enzimler **kollajen** zincirlerini birbirine bağlar. Noradrenalin ve safra asidi yapımındaki hidroksilasyonlarda da görevlidir.
+
+**Skorbütte** sağlam kollajen örülemez, kılcal damar duvarı dağılır: diş eti kanaması (en sık ve ilk bulgu), peteşi, ekimoz, geç iyileşen yara, kemik ağrısı. Sunumdaki hasta bacağında peteşi ve demir eksikliği bulunan, sebze yemeyen 70 yaşında bir sigara ve alkol kullanıcısıdır.
+
+## 8.7 Yağda çözünen vitaminler
+Emilimleri safra ve şilomikron ister; karaciğer ve yağ dokusunda birikirler. Bu nedenle hem yağ emilimi bozulunca birlikte eksilirler hem de aşırı alınınca (özellikle A ve D) zehirler.
+|= A, D, E ve K
+|% 14 40 46
+| Vitamin | Kaynak | Eksiklik
+| A | Karaciğer, süt, yumurta; havuçta β-karoten | Gece körlüğü, göz ve deri kuruluğu
+| D | **Güneş**, yağlı balık, zenginleştirilmiş besin | Raşitizm, osteomalazi (14.4)
+| E | Bitkisel yağ, tam tahıl, kuruyemiş | Hemolitik anemi, sinir bulguları
+| K | Koyu yeşil yapraklı sebze, bağırsak bakterisi | **Kanama** (faktör II, VII, IX, X)
+
+@KLINIK Bacakları eğrilen bebek | On iki aylık, ilk altı ay yalnız anne sütü almış, D vitamini verilmemiş; O bacak ve bilek şişliği var. ;; Kalsiyum 8,0 (düşük), alkalen fosfataz 632 ve **PTH 491 (çok yüksek)**, 25-OH D vitamini 4'ün altında. ;; Kalsiyum emilemeyince PTH artmış, kalsiyumu kemikten çekmiştir: D vitamini eksikliğine bağlı raşitizm ve ikincil hiperparatiroidi.
+
+## 8.8 Mineraller
+Sodyum, potasyum, klorür, kalsiyum, fosfor ve magnezyum gram düzeyinde alınır (majör). Eser elementler miligram düzeyindedir ve çoğu bir enzimin parçasıdır.
+|= Başlıca mineraller
+|% 16 38 46
+| Mineral | Kaynak | Eksiklik
+| Kalsiyum | Süt ürünleri, yeşil yapraklılar | Raşitizm, kemik kaybı, tetani
+| Magnezyum | Tahıl, baklagil, kuruyemiş | Sinir ve kalp ritim bozukluğu
+| Demir | **Kırmızı et**, tavuk, baklagil (süt demir kaynağı **değildir**) | Demir eksikliği anemisi (MCV düşük)
+| Çinko | Et, yumurta, tam tahıl | Büyüme geriliği, tat kaybı, geç iyileşen yara
+| İyot | İyotlu tuz, deniz ürünü | Guatr, kretinizm, düşük
+| Selenyum | Et, yumurta, esmer pirinç | Deiyodinaz ve glutatyon peroksidaz zayıflar
+| Flor | Florlu su, çay | Diş çürüğü
+
+@GORSEL b13_30.jpg | 0.6 | Demir, flor, çinko ve iyot kaynakları; besinlerdeki çinko ve demir. (Vitaminler sunumu, s. 30)
+
+## 8.9 Besin seçimi ve takviye
+- Vitaminlerin çoğu sebze ve meyvenin kabuğunda ve hemen altındadır; meyve suyu yerine meyvenin kendisi seçilir.
+- Tahıldaki **fitat** çinko ve demiri bağlar. Maya fitatı parçaladığı için mayalı ekmekten emilim daha iyidir.
+- Yumurta en kaliteli protein kaynağıdır, ama çiğ yenmez (avidin, salmonella).
+- Dünya Sağlık Örgütü tuzu günde 5 gramla sınırlar.
+
+|= Gebelikte takviye
+|% 24 44 32
+| Ne? | Ne zaman? | Günlük doz
+| **Folik asit** | Gebelikten **önce** başlanır, ilk üç ay sürer | 400 mikrogram
+| D vitamini | 12. haftadan emzirmenin 6. ayına | 1200 IU
+| Demir | 16. haftadan doğumdan üç ay sonraya | 40-60 mg
+
+**Folik asit neden gebelikten önce?** Nöral tüp döllenmeden sonraki dördüncü haftada kapanır; pek çok kadın o tarihte gebe olduğunu bilmez.
+
+**Vegan** beslenmede en büyük sorun **B12** ve B2'dir; D vitamini, ω3, demir, çinko ve kalsiyum da azalabilir. Gebeler, çocuklar, yaşlılar, alkol kullananlar ve emilim sorunu olanlar dışında dengeli beslenen kişiye takviye gerekmez. Diyetle vitamin zehirlenmesi olmaz; aşırı doz takviyeyle olur.
+
+## 8.10 Emilim
+Yağda çözünenler miçel ve şilomikronla lenfe, suda çözünenler taşıyıcılarla portal kana geçer. Taşıyıcılar doygunluğa ulaşır; bir kerede alınan yüksek dozun çoğu emilmeden atılır.
+
+@GORSEL b13_40.jpg | 0.55 | Besinlerin sindirim ürünleri: suda çözünenler portal vene, yağda çözünenler lenfe. (Vitaminler sunumu, s. 40)
+
+Bazılarının özel yardımcısı vardır: B12 için intrinsik faktör, kalsiyum için D vitamini, bağlı biyotin için biyotinidaz.
+
+@YENISORULAR
+@YENISORU
+T: Düzelen kan, bozulan sinir
+S: Megaloblastik anemisi olan bir hastaya yalnız folik asit veriliyor. Kan sayımı düzeliyor ama uyuşma ve denge bozukluğu ilerliyor. Bunun nedeni aşağıdakilerden hangisidir?
+A) Folik asidin sinirlere zehirli olması
+B) Asıl eksikliğin B12 olması
+C) Tiamin eksikliği
+D) Demir eksikliği
+E) Biyotinidaz eksikliği
+D: B
+X: B doğru cevaptır. Folat DNA sentezini kurtarır, anemi düzelir; ama metilmalonil-KoA mutaz ve miyelin için B12 gerekir.
+X: A yanlıştır: folat zehirli değildir, eksikliği **maskeler**. C ve E megaloblastik anemi yapmaz. D mikrositer anemi yapar.
+T: Saçı dökülen çocuk
+S: Saç dökülmesi, ağız ve göz çevresinde kızarıklığı olan, bebekken nöbet geçirmiş bir çocukta eksik koenzim hangi enzim grubunu etkiler?
+A) Transaminazlar
+B) Karboksilazlar
+C) Dekarboksilazlar
+D) Hidroksilazlar
+E) Transketolaz
+D: B
+X: B doğru cevaptır. Tablo biyotinidaz eksikliğidir; biyotin pirüvat, asetil-KoA ve propiyonil-KoA karboksilazın koenzimidir.
+X: A ve C B6'ya, D C vitaminine, E tiamine bağımlıdır.
+@/YENISORU
+
+@OZET
+- **Tiamin:** pirüvat dehidrojenaz. Kabuksuz pirinç → **beriberi**; Wernicke. **24 saatte** düzelir; glukozdan önce verilir.
+- **Niasin:** NAD⁺. Pellagra = dermatit, diyare, demans. Alkolik ve psöriasis benzeri lezyon → **niasin ver, izle.**
+- **B6:** GABA yapımı. İlaca yanıtsız yenidoğan nöbeti → damardan 100 mg; **düzey beklenmez.**
+- **Biyotin:** karboksilazlar. Biyotinidaz eksikliği topuk kanında aranır.
+- **Folik asit ve B12:** MCV yüksek anemi. Sinir bulgusu yalnız **B12'de.** Yeşil sebze yemeyen gebe → **folik asit.**
+- **C:** kollajen; diş eti kanaması. **K:** pıhtılaşma. **D:** raşitizm. **A:** gece körlüğü.
+- Gebelikte folik asit 400 mikrogram, **gebelikten önce** başlanır.
+@/OZET
+
+@SORULAR

@@ -1,0 +1,143 @@
+# 7 | Hem yıkımı ve bilirubin metabolizması | s7
+@KANCA Kolunuzu kapıya çarpın: morluk ertesi gün siyaha döner, birkaç gün sonra kenarları yeşillenir, en son sararıp kaybolur. Deri altında her saniye dalağınızda sessizce yürüyen bir tepkime dizisini renkli olarak izlemiş olursunuz. || Bilirubin Metabolizması sunumu
+@KAVRAMLAR
+Hem | Ortasında demir taşıyan, dört halkalı (porfirin) molekül; hemoglobinin oksijen bağlayan bölümü.
+Retiküloendotelyal sistem | Dalak, karaciğer ve kemik iliğinin yaşlı eritrositleri yutan makrofajları.
+Ankonjuge (indirekt) bilirubin | Karaciğerde henüz işlenmemiş, yağda çözünen, albümine bağlı bilirubin.
+Konjuge (direkt) bilirubin | Glukuronik asitle birleşmiş, suda çözünen bilirubin.
+Konjugasyon | Bir maddeye suda çözünen bir molekül ekleyerek atılabilir hâle getirme.
+Ligandin (Y proteini) | Karaciğer hücresinin içinde bilirubini tutan protein.
+Ürobilinojen | Bağırsak bakterilerinin bilirubinden yaptığı renksiz ürün.
+Sarılık (ikter) | Bilirubinin dokularda birikip sklera ve deriyi sarartması.
+Kernikterus | Ankonjuge bilirubinin beyin çekirdeklerine çökmesi.
+@/KAVRAMLAR
+
+## 7.1 Bilirubin nereden gelir?
+Günde yaklaşık 200 milyar eritrosit ömrünü doldurur ve makrofajlarca yutulur; altı gram kadar hemoglobin açığa çıkar. Globin aminoasitlerine ayrılıp yeniden kullanılır, demir depoya gider. Geriye kalan porfirin halkasını ise insan hücresi ne yakabilir ne yeniden kullanabilir; atmak zorundadır. **Bilirubin bu atığın adıdır.** Günlük üretim 250-350 mg'dır; dörtte üçü eritrositten, dörtte biri miyoglobin ve sitokrom gibi öteki hem proteinlerinden ve kemik iliğinde olgunlaşamadan ölen öncüllerden gelir.
+
+@GORSEL b12_05.jpg | 0.72 | Hemden dışkıya bilirubinin yolu: dalakta yapım, albüminle taşınma, karaciğerde konjugasyon, bağırsakta ürobilinojen. (Bilirubin sunumu, s. 5)
+
+## 7.2 İki tepkime: hem, biliverdin, bilirubin
+**1. Hem oksijenaz** (hücrenin mikrozomlarında) oksijen ve NADPH kullanarak hem halkasını tek noktadan açar. Halkayı tutan karbon köprüsü ==**karbonmonoksit (CO)**== olarak kopar, demir serbest kalır ve yeşil **biliverdin** oluşur.
+
+**2. Biliverdin redüktaz** (sitozolde) NADPH ile biliverdini indirger; sarı **bilirubin** oluşur.
+
+@GORSEL b12_06.jpg | 0.3 | Hem oksijenaz: hemden biliverdin, karbonmonoksit ve demir. (Bilirubin sunumu, s. 6)
+
+@GORSEL b12_08.jpg | 0.3 | Biliverdin redüktaz: NADPH ile bilirubin oluşumu. (Bilirubin sunumu, s. 8)
+
+Kancadaki çürük bu iki basamağı gösterir: mor-siyah hemoglobin, yeşil biliverdin, sarı bilirubin.
+
+@AKILDA Bu tepkimelerden iki sonuç | ==Bedende **karbonmonoksit, hemin oksidasyonunda** oluşur==; hemoglobindeki demire oksijenle yarışarak bağlanan gazın bir bölümünü kendimiz yaparız. ==Bilirubin yapımı için gereken vitamin **niasindir**==, çünkü iki enzime de elektron veren NADPH (ve NADH) niasinden yapılır.
+
+**Biliverdin zaten suda çözünüyorken neden bilirubine çevrilir?** Bilirubin güçlü bir **antioksidandır**: radikallerle karşılaşınca kendisi biliverdine oksitlenir ve redüktazla yenilenir. Ayrıca yağda çözündüğü için plasentadan geçip annenin karaciğerinde atılabilir.
+
+## 7.3 Kanda taşınma
+Makrofajdan çıkan bilirubin **indirekt (ankonjuge)** bilirubindir. Suda çözünmez, bu yüzden kanda **albümine** bağlı gider ve **böbrekten süzülemez.** Yağda çözündüğü için serbest kalan parçası zarlardan kolay sızar.
+
+Albüminde iki tür bağlanma yeri vardır. Sıkı bağlayan yer yaklaşık 25 mg/dl'ye kadar yeterlidir. Bu düzey aşılırsa bilirubin gevşek yere geçer, kolay ayrılır ve kan-beyin engeli olgunlaşmamış yenidoğanda beyne girer: **kernikterus.** Sülfonamit gibi ilaçlar bilirubini albüminden ayırdığı için yenidoğana verilmez.
+
+## 7.4 Karaciğerde üç adım
+### 1. Alım
+Bilirubin sinüzoit yüzünden hücreye ==**kolaylaştırılmış difüzyonla**== girer. İçeride ==**ligandine (Y proteini, glutatyon S-transferaz)**== bağlanır. Ligandinin ilgisi albüminden beş kat fazladır; bu bağ hem yağda çözünen bilirubinin zarlara dağılmasını hem kana geri kaçmasını önler.
+
+### 2. Konjugasyon
+Düz endoplazmik retikulumda **UDP-glukuronil transferaz**, bilirubine iki **glukuronik asit** takar. Yağda çözünen molekül **suda çözünür** hâle gelir. ==Bilirubini suda çözünür kılan organ **karaciğerdir**; taktığı glukuronik asidin **hammaddesi glukozdur**== (glukozun altıncı karbonu oksitlenmiş biçimidir). Steroitler ve pek çok ilaç da aynı yolla atılır.
+
+@GORSEL b12_14.jpg | 0.68 | Bilirubin diglukuronit: iki yan kola iki glukuronik asit bağlanmıştır. (Bilirubin sunumu, s. 14)
+
+### 3. Salgı
+Konjuge bilirubin safra kanalikülüne, derişim farkına karşı ve **aktif taşımayla** (MOAT/MRP2) atılır. Karaciğerdeki yolun **hızını belirleyen basamak budur**; alım değildir. Karaciğer hastalığında ilk aksayan salgı olduğu için hepatitte kanda konjuge bilirubin de yükselir.
+
+@GORSEL b12_24.jpg | 0.58 | Alım, konjugasyon ve salgı basamakları ile her birinin sendromları. (Bilirubin sunumu, s. 24)
+
+## 7.5 Bağırsakta: ürobilinojen
+1. Konjuge bilirubin safrayla bağırsağa dökülür; suda çözündüğü için geri emilmez.
+2. Kolon bakterileri glukuronik asidi koparır ve bilirubini renksiz **ürobilinojene** indirger.
+3. Çoğu **sterkobiline** oksitlenir ve dışkıya kahverengini verir.
+4. Bir bölümü emilir, portal kanla karaciğere döner ve yeniden safraya atılır. Küçük bir parçası böbrekten geçip idrarda ürobiline döner.
+
+Bu yoldan iki idrar kuralı çıkar:
+- **Ürobilinojen normal idrarda az miktarda bulunur.** Hiç yoksa bağırsağa bilirubin ulaşmıyor demektir: safra yolu **tıkalıdır**, dışkı da renksizdir.
+- **Bilirubin normal idrarda bulunmaz.** Yalnız konjuge bilirubin süzülebilir. ==İndirekt bilirubin ne kadar yükselirse yükselsin **idrarda bilirubin negatiftir.**==
+
+## 7.6 Bilirubin çeşitleri ve ölçümü
+|= Üç biçim
+|% 25 25 25 25
+| Özellik | İndirekt | Direkt | Delta
+| Öteki adı | Ankonjuge | Konjuge | Albümine kovalent bağlı
+| Suda çözünme | Hayır | Evet | Albüminle
+| Diazo tepkimesi | Metanolden sonra | Doğrudan | Doğrudan
+| İdrara geçiş | Hayır | Evet | Hayır
+
+**Ölçüm.** Bilirubin diazo reaktifiyle kırmızı-mor bir ürün verir. Suda çözünen konjuge bilirubin reaktife hemen ulaşır ("direkt"). Ankonjuge olan ancak metanol onu albüminden çözünce tepkir. Metanolsüz tüp direkt, metanollü tüp **total** bilirubini verir; **indirekt = total − direkt.**
+
+**Delta bilirubin** albümine kalıcı bağlandığı için onun kadar uzun yaşar. Tıkanıklığı açılan hastada sarılığın haftalarca sürmesinin nedeni budur; kötüye gidiş belirtisi değildir.
+
+## 7.7 Sarılıklar
+Kan bilirubini 1 mg/dl'yi geçince hiperbilirubinemi, 2-2,5 mg/dl'yi geçince gözle görülen sarılık olur; ilk sararan yer **skleradır.** Hastaya sorulacak ilk soru, fazla olanın hangisi olduğudur.
+
+|= Sarılığın üç yeri
+|% 25 25 25 25
+| Bulgu | Hemoliz (karaciğer öncesi) | Hepatit (karaciğer) | Tıkanma (karaciğer sonrası)
+| Kanda artan | İndirekt | İkisi de | Direkt
+| İdrarda bilirubin | Yok | Var | **Var**
+| İdrarda ürobilinojen | **Artar** | Değişken (sunuma göre azalır) | **Yok**
+| Dışkı | Koyu | Açılabilir | Kil rengi
+
+Tablo ezber istemez. Hemolizde karaciğer sağlamdır ama iş yükü artmıştır: konjuge ederek daha çok bilirubini bağırsağa döker, ürobilinojen artar; bilirubin genellikle 4 mg/dl'yi geçmez. Tıkanmada konjuge bilirubin kana geri taşar ve idrara çıkar, bağırsağa ise hiç ulaşmaz.
+
+### Kalıtsal sendromlar: üç adımdan hangisi bozuk?
+|= Sendromlar
+|% 26 34 40
+| Sendrom | Bozuk adım | Gidiş ve tedavi
+| **Gilbert** | Alım ve konjugasyonda hafif azalma | ==**Selim; tedavi gerekmez.**== Açlık ve hastalıkta artar
+| **Crigler-Najjar tip 1** | UDP-glukuronil transferaz **hiç yok** | ==**En kötü gidiş**==; fenobarbital işe yaramaz
+| Crigler-Najjar tip 2 | Enzim **az** | Fenobarbitalle düzelir
+| Dubin-Johnson, Rotor | Safraya salgı | Selim; **direkt** bilirubin artar
+
+Fenobarbital enzimin **yapımını artırır**. Tip 2'de artacak bir enzim vardır, tip 1'de yoktur; ilacın birinde işe yarayıp ötekinde yaramamasının nedeni budur. İlk üç sendromda indirekt, son ikide direkt bilirubin yükselir.
+
+@KLINIK Gözü ara sıra sararan öğrenci | Yakınması yok; karaciğer testleri ve hepatit belirteçleri normal; total bilirubin 2,4, direkt 0,4 mg/dl. ;; Hemoliz bulgusu yoksa tanı **Gilbert sendromudur.** Sunumdaki 14 yaşındaki çocukta 48 saat günde 400 kcal ile beslenince total bilirubin 1,5'ten 3,6 mg/dl'ye çıkmıştır (açlık testi). ;; ==**Ömür boyu fenobarbital gerekmez**==; kişiye açlık, enfeksiyon ve yorgunlukta sarılığın yineleyebileceği ama zarar vermeyeceği anlatılır.
+
+### Yenidoğanın fizyolojik sarılığı
+En sık indirekt bilirubin yüksekliği nedenidir. **İlk 24 saatten sonra** başlar; ilk gün başlayan sarılık hastalık belirtisidir. Yolun her basamağı bir ölçüde hazırlıksızdır: eritrosit çok ve ömrü kısa, ligandin az, UDP-glukuronil transferaz az, bağırsakta bakteri az olduğu için konjuge bilirubin ayrılıp geri emilir.
+
+@GORSEL b12_29.jpg | 0.2 | Yenidoğan sarılığının baştan ayağa ilerleyişi (Kramer bölgeleri). (Bilirubin sunumu, s. 29)
+
+Sarılık baştan ayağa ilerler: 5-8 mg/dl'de yüz ve boyun, 20 mg/dl dolayında el ve ayaklar sararır. Tedavide **emzirmeye devam edilir** (beslenme bağırsağı çalıştırır, geri emilimi azaltır). **Fototerapi** ışığı bilirubini suda çözünen biçimlere çevirir; bilirubin konjuge edilmeden atılabilir.
+
+@YENISORULAR
+@YENISORU
+T: Kil rengi dışkı
+S: Sarılığı olan bir hastanın idrarında bilirubin pozitif, ürobilinojen hiç yok, dışkısı kil rengindedir. En olası tanı aşağıdakilerden hangisidir?
+A) Hemolitik anemi
+B) Gilbert sendromu
+C) Safra yolu tıkanması
+D) Fizyolojik sarılık
+E) Crigler-Najjar tip 2
+D: C
+X: C doğru cevaptır. Bilirubin bağırsağa ulaşamaz: ürobilinojen ve sterkobilin oluşmaz; konjuge bilirubin kana geri kaçar ve idrara çıkar.
+X: A'da ürobilinojen artar, idrarda bilirubin yoktur. B, D ve E'de indirekt bilirubin artar; idrara geçmez.
+T: Metanolsüz tüp
+S: Yenidoğanda total bilirubin 14, metanolsüz tüpte ölçülen bilirubin 0,5 mg/dl bulunuyor. Aşağıdakilerden hangisi doğrudur?
+A) Artan bilirubin suda çözünür
+B) İdrarda bol bilirubin beklenir
+C) İndirekt bilirubin 13,5 mg/dl'dir ve kan-beyin engelini geçebilir
+D) Safra yolu tıkanmıştır
+E) Bilirubinin çoğu glukuronik asitle birleşmiştir
+D: C
+X: C doğrudur. Metanolsüz tüp direkt bilirubini ölçer; indirekt = 14 − 0,5 = 13,5 mg/dl'dir. Yağda çözünen bu biçim yüksek düzeyde beyne geçebilir.
+X: A, B ve E konjuge bilirubinin özellikleridir; burada konjuge olan yalnız 0,5 mg/dl'dir. D yanlıştır: tıkanmada direkt bilirubin artar.
+@/YENISORU
+
+@OZET
+- **Hem oksijenaz:** hem → biliverdin (yeşil) + **CO** + demir. **Biliverdin redüktaz:** → bilirubin (sarı). Elektronlar NADPH'den, yani **niasinden.**
+- **Karaciğer:** kolaylaştırılmış difüzyonla alım → **ligandin (Y proteini)** → iki **glukuronik asit (hammaddesi glukoz)** → aktif salgı (hız belirleyen).
+- **İndirekt** suda çözünmez, idrara çıkmaz, beyne geçebilir; **direkt** idrara çıkar.
+- **Ürobilinojen** hiç yoksa tıkanma; artmışsa hemoliz.
+- **Gilbert** selim, tedavisiz. **Crigler-Najjar tip 1** en kötü; tip 2 fenobarbitale yanıt verir. Dubin-Johnson ve Rotor direkt bilirubini yükseltir.
+- **Diazo:** metanolsüz direkt, metanollü total.
+@/OZET
+
+@SORULAR

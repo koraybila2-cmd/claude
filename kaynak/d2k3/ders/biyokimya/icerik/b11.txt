@@ -1,0 +1,103 @@
+# 11 | Tiroid hormonlarının biyokimyası | s11
+@KANCA Sepsisle yoğun bakımda yatan 65 yaşındaki hastanın T₃'ü çok düşük çıkıyor. Asistan tiroid hormonu başlamak istiyor, kıdemlisi durduruyor: "Bezde hiçbir sorun yok." T₃ düşükken bez nasıl sağlam olabilir? || Tiroid Hormonları Biyokimyası sunumu, s. 6; yanıtı 11.4'te
+@KAVRAMLAR
+Folikül | İçi kolloidle dolu, tek sıra hücreyle çevrili kesecik; tiroidin iş birimi.
+Tiroglobulin | Folikül hücresinin kolloide verdiği, tirozinden zengin büyük protein; hormon onun üzerinde yapılır.
+TPO | Tiroid peroksidaz; iyodu yükseltgeyen, tirozine bağlayan ve parçaları birleştiren enzim.
+MIT ve DIT | Bir ya da iki iyot taşıyan tirozin.
+T₄ ve T₃ | Dört ve üç iyotlu hormon. T₄ öncül, T₃ etkin biçimdir.
+Ters T₃ (rT₃) | İyodu yanlış halkadan çıkarılmış, etkisiz T₃.
+Deiyodinaz | Hormondan iyot çıkaran enzim.
+@/KAVRAMLAR
+
+## 11.1 Bez ve hammaddeleri
+Tiroidin folikül hücreleri T₄ ve T₃'ü, aralarındaki C hücreleri kalsitonini yapar. Hormon için iki hammadde gerekir: tirozin kaynağı olan **tiroglobulin** ve besinle gelen **iyot** (iyotlu tuz, deniz ürünü, süt). Tiroid, ürününü hücre dışında, kolloidde haftalarca yetecek kadar depolayan tek endokrin bezdir. İyot her gün düzenli gelmediği için bu depo yararlıdır.
+
+@GORSEL b07_01.jpg | 0.55 | Tiroid bezi, folikül kesiti ve hücreleri. (Tiroid sunumu, s. 1)
+
+## 11.2 Hormonun yapımı
+1. **Tutulma.** İyodür kandan hücreye sodyumla birlikte, Na⁺/K⁺ ATPaz'ın harcadığı enerjiyle **aktif** olarak alınır. Hücre içi derişimi kandakinin 30 katına çıkar. ==Tutulma hızını belirleyen en önemli etken **TSH düzeyidir.**==
+2. **Yükseltgenme.** İyodür kolloid yüzünde **TPO** ve H₂O₂ ile etkin iyoda çevrilir.
+3. **İyotlanma.** TPO iyodu **tiroglobulindeki** tirozinlere bağlar: **MIT** (bir iyot) ve **DIT** (iki iyot). Yer, hücrenin sitoplazması değil kolloiddir.
+4. **Eşleşme.** TPO iki iyotlu tirozini birleştirir: ==**DIT + DIT = T₄**, **MIT + DIT = T₃.** "MIT ve DIT birleşince T₄ olur" yanlıştır==; iyot sayılarını toplamak yeterlidir.
+5. **Depo.** Hormon tiroglobuline bağlı olarak kolloidde bekler.
+6. **Serbestleşme.** Hücre kolloidi endositozla geri alır, lizozom tiroglobulini parçalar; T₄ ve T₃ kana geçer.
+7. **Geri kazanım.** Kullanılmayan MIT ve DIT'in iyodunu **deiyodinaz** ayırır; iyot yeniden kullanılır.
+
+@GORSEL b07_03.jpg | 0.72 | Folikül hücresinde iyodür tutulması, TPO ile yükseltgenme, iyotlanma ve eşleşme, kolloidin geri alınması ve hidrolizi. (Tiroid sunumu, s. 3)
+
+**TSH bütün basamakları** hızlandırır. **TPO** üç basamağın enzimidir (2, 3 ve 4); metimazol ve propiltiyourasil bu enzimi baskılayarak hipertiroidiyi tedavi eder. Tutulma TPO'nun değil taşıyıcının işidir.
+
+## 11.3 T₄, T₃ ve ters T₃
+==**T₄ bir prohormondur; çevre dokularda T₃'e dönüştürülür.**== Bez %93 oranında T₄ salar. T₃, reseptöre daha sıkı bağlandığı için dört kat güçlüdür; kandaki T₃'ün çoğu karaciğer ve böbrekte T₄'ten yapılır.
+
+**Bir iyot, iki yol.** T₄'ün iki halkasında ikişer iyot vardır:
+- **5'-deiyodinaz** dış halkadan iyot çıkarır: **etkin T₃.**
+- **5-deiyodinaz** iç halkadan çıkarır: **etkisiz ters T₃.**
+
+@GORSEL b07_05.jpg | 0.66 | T₄'ten tip 1 deiyodinazla T₃, tip 3 deiyodinazla ters T₃. (Tiroid sunumu, s. 5)
+
+Dokular bu yol ayrımıyla, bezden gelen hormon değişmeden kendi etkin hormonlarını ayarlar. Deiyodinazların hepsi iyot **çıkarır**; ==**tiroglobuline iyot eklenmesi (MIT ve DIT oluşumu) deiyodinazın işi değildir**==, TPO'nundur. Selenyum içerdikleri için selenyum eksikliğinde etkinlikleri düşer.
+
+## 11.4 Hasta ötiroid sendromu
+Kancadaki hastanın bezi sağlamdır. Ağır hastalıkta (sepsis, kanser, büyük travma) artan **sitokinler** deiyodinaz dengesini değiştirir:
+1. ==**5'-deiyodinaz etkinliği azalır**, T₄'ten T₃ yapımı düşer.==
+2. T₄ öteki yola sapar, ==**ters T₃ artar.**==
+3. T₄ ve TSH çoğu zaman **normaldir**; bez ve hipofiz sorunsuz çalışmaktadır.
+
+Bu, bedenin ağır hastalıkta enerji harcamasını kısmasıdır. Tiroid hormonu vermek kısılan harcamayı zorla artırır, yarar sağlamaz; **altta yatan hastalık** tedavi edilir.
+
+@GORSEL b07_06.jpg | 0.55 | Ağır hastalıkta T₃'ün azalması ve ters T₃'ün artması; tiroid bezi sağlamdır. (Tiroid sunumu, s. 6)
+
+|= Kan değerlerinden tanıya
+|% 32 12 12 14 30
+| Durum | T₃ | T₄ | TSH | Sorunun yeri
+| İyot eksikliği, primer hipotiroidi | Düşük | Düşük | **Yüksek** | Bezde yapım
+| Hasta ötiroid | **Düşük** | Normal | **Normal** | Dokuda dönüşüm
+| Graves hastalığı | Yüksek | Yüksek | **Düşük** | Bez aşırı uyarılmış
+
+Ayırt ettiren satır TSH'dir: bez az üretiyorsa hipofiz bağırır (TSH yükselir), bez sağlamsa sessizdir.
+
+## 11.5 Etkileri ve klinik ipuçları
+Tiroid hormonu çekirdek reseptörüyle pek çok geni açar (9.4). Beyin gelişimi, kalp hızı, bağırsak hareketi, ısı üretimi ve yağ yıkımı artar. İki etkisi ayrıca bilinmelidir:
+- ==**Katekolaminlerin etkisini artırır, azaltmaz.**== Kalpte β reseptörü sayısını çoğaltır; hipertiroidide çarpıntı ve titreme bundandır ve β blokerle yatışır.
+- Karaciğerde LDL reseptörünü artırıp **LDL'yi düşürür**; hipotiroidide kolesterol yükselir (5.4).
+
+**Hipotiroidi** bu etkilerin eksikliğidir: ==kabızlık, kilo alma, konsantrasyon güçlüğü, sürekli uyku. İlk istenecek test **TSH'dir**==, çünkü hipofiz en küçük hormon azalmasını bile TSH'yi kat kat artırarak gösterir.
+
+**Antikorlar.** ==**Anti-tiroglobulin ve anti-TPO** bezin otoimmün hastalıklarında, yani **Graves** ve Hashimoto'da ölçülür.== İyot eksikliği guatrında ya da hipofiz hastalığında bağışıklık sorunu yoktur, antikor aranmaz.
+
+**İyot eksikliği guatrı:** hormon azalır, TSH yükselir ve bezi sürekli uyararak büyütür. Bezin büyümesi çok çalıştığını değil, çalışamadığını gösterir.
+
+@YENISORULAR
+@YENISORU
+T: Sunumdaki vaka: iyotsuz tuz
+S: 35 yaşında, kırsalda yaşayan, iyotlu tuz kullanmayan kadında guatr var; T3 ve T4 düşük, TSH yüksek. En olası neden nedir?
+A) Deiyodinaz aktivitesi artışı
+B) İyot eksikliği
+C) TSH baskılanması
+D) rT3 artışı
+D: B
+X: B doğru cevaptır. Hormon yapılamaz, geri bildirim kalkar, TSH artar ve bezi büyütür.
+X: A T₄'ü T₃'e çevirirdi. C: TSH zaten yüksektir. D hasta ötiroid bulgusudur.
+T: Sunumdaki vaka: yoğun bakımda düşük T₃
+S: 65 yaşında, sepsisle yoğun bakımda yatan erkekte T3 düşük, T4 ve TSH normal. En olası durum nedir?
+A) Hipotiroidi
+B) Hipertiroidi
+C) Tiroid dışı hastalık (hasta ötiroid) sendromu
+D) Subklinik hipotiroidi
+D: C
+X: C doğru cevaptır. Sorun bezde değil dokudaki dönüşümdedir; TSH normaldir.
+X: A'da TSH yüksek, T₄ düşük olur. B'de hormonlar yüksektir. D'de T₃ ve T₄ normal, TSH yüksektir.
+@/YENISORU
+
+@OZET
+- **TSH** bütün basamakları uyarır; **iyodür tutulmasının** ana belirleyicisidir. Tutulma aktiftir.
+- **TPO:** yükseltgenme, iyotlanma, eşleşme. **Deiyodinaz:** iyot çıkarma. MIT ve DIT **kolloidde** oluşur.
+- **DIT + DIT = T₄; MIT + DIT = T₃.** T₄ prohormon, T₃ etkin biçim.
+- **Hasta ötiroid:** 5'-deiyodinaz azalır, T₃ düşer, **ters T₃ artar**, T₄ ve TSH normal; hormon verilmez.
+- Tiroid hormonu **katekolamin etkisini artırır**, LDL'yi düşürür.
+- Hipotiroidi kuşkusunda ilk test **TSH**; anti-TPO ve anti-tiroglobulin otoimmün hastalıkta.
+@/OZET
+
+@SORULAR

@@ -1,0 +1,203 @@
+# 9 | Hormonların genel özellikleri ve sinyal iletimi | s9
+@KANCA Birinin kapınızı çalmasıyla fabrikanızın üretimi değişebilir mi? Zil çalar, kapıcı duyar, müdüre haber verir, müdür ustabaşını arar, ustabaşı makineleri çalıştırır. Zili çalan hiç içeri girmemiştir. Adrenalin karaciğer hücresine sözünü tam olarak böyle geçirir. || Sinyal İletimi sunumunun benzetmesi, s. 3
+@KAVRAMLAR
+Hormon | Bir hücrenin salgılayıp kanla ya da doku sıvısıyla başka hücrelere gönderdiği haberci molekül.
+Hedef hücre | O hormonun reseptörünü taşıyan hücre; reseptörü olmayan hücre hormonu duymaz.
+Reseptör | Hormonu özgül olarak tanıyan ve haberi hücre içine aktaran protein.
+İkinci haberci | Reseptör uyarılınca hücre içinde çoğalan küçük molekül (cAMP, cGMP, IP₃, DAG, Ca²⁺).
+Protein kinaz | Proteinlere fosfat takan enzim; hedefini açar ya da kapatır.
+G proteini | GTP bağlayınca çalışan, reseptör ile enzim arasındaki aracı protein.
+Otofosforilasyon | Reseptörün kendi kendine fosfat takması.
+Transkripsiyon | DNA'daki genin mRNA'ya kopyalanması.
+Doku hormonu | Özelleşmiş bir bezden değil, başka işleri olan bir dokunun hücrelerinden salınan hormon.
+@/KAVRAMLAR
+
+## 9.1 Hormonlar nereden gelir?
+Hormonlar beş işi düzenler: iç dengenin korunması, büyüme ve gelişme, üreme, enerjinin yapımı ve depolanması, strese uyum. Çoğu özelleşmiş bir **bezden** salınır: hipotalamus, hipofiz, epifiz, tiroid, paratiroid, pankreas, adrenal, over ve testis.
+
+Bir bölümünü ise asıl işi başka olan dokular yapar; bunlara **doku hormonları** denir:
+- **Böbrek:** kalsitriol (D vitamininin etkin biçimi), eritropoetin, renin.
+- **Karaciğer:** IGF-1. **Kalp:** ANP ve BNP.
+- **Bağırsak ve yağ dokusu:** gastrin, CCK, GLP-1; leptin, adiponektin (15. bölüm).
+- **Hemen her hücre:** prostaglandinler, nitrik oksit, sitokinler.
+
+@DIKKAT Bez mi, doku mu? | ==**D vitamini, IGF-1, ANP ve prostaglandinler** özelleşmiş bir bezden salgılanmaz==;; ==**Melatonin** ise bir bezin, **epifizin** ürünüdür; doku hormonu sayılmaz==;; ==Hormon salgılamayan organ **dalaktır**==; böbrek, bağırsak, yağ dokusu ve bağışıklık hücreleri salgılar
+
+@GORSEL b02_01.jpg | 0.58 | Hormonun endokrin hücreden kana, kandan reseptörü taşıyan hedef hücreye ulaşması. (Sinyal İletimi sunumu, s. 1)
+
+## 9.2 Hormonlar neden yapılır?
+|= Kimyasal yapıya göre hormonlar
+|% 24 42 34
+| Sınıf | Örnek | Hammadde
+| Steroit | Kortizol, aldosteron, cinsiyet hormonları, D vitamini | **Kolesterol**
+| Yağ asidi türevi | Prostaglandin, tromboksan, lökotrien | **Hücre zarının** yağ asitleri
+| Peptit ve protein | İnsülin, glukagon, ACTH, PTH, GH | Aminoasit
+| Glikoprotein | TSH, FSH, LH | Aminoasit ve **şeker**
+| Aminoasit türevi | Katekolaminler, tiroid hormonu (tirozin); melatonin (triptofan) | Tek aminoasit; tiroidde ayrıca **iyot**
+
+Demek ki hormon yapımında kolesterol, yağ asidi, aminoasit, şeker ve iyot gibi eser elementler kullanılır. ==**Keton cisimleri hiçbir hormonun yapısında yer almaz**==; onlar yalnız yakıttır.
+
+**Beslenme hormonu değiştirebilir mi?** Eikozanoitlerin hammaddesi doğrudan hücre zarından kopar, zarın yağ asidini de sofra belirler. ==Hücre zarından "sağlıklı" hormonlar yapılmasını sağlayan beslenme biçimi **sık balık tüketmektir**==: zara yerleşen ω3, daha az iltihap yapan eikozanoitler verir (1.7).
+
+## 9.3 Dört grubun davranışı
+Hormonun davranışını bir tek özelliği belirler: **suda mı, yağda mı çözünür?** Yağda çözünen kanda taşıyıcısız gidemez ama hücre zarından kolayca geçer. Suda çözünen kanda serbest gider ama zarda takılır.
+
+|= Gruplar
+|% 22 19 20 19 20
+| Özellik | Steroit | Peptit | Katekolamin | Tiroid
+| Çözündüğü ortam | Yağ | Su | Su | Yağ
+| Depolanma | Yok | Kesecik | Kesecik | Kolloid (hücre dışı)
+| Kanda | Taşıyıcıyla | **Serbest** | Serbest | Taşıyıcıyla
+| Reseptör | Hücre içi | Zar | Zar | Çekirdek
+| Etki | Yavaş, uzun | Hızlı, kısa | Çok hızlı | Yavaş, uzun
+| Yarı ömür | Saatler | Dakikalar | 1-2 dakika | Günler
+
+### Peptit hormonlar
+Granüllü endoplazmik retikulumda önce uzun bir öncül (preprohormon) olarak yapılır, Golgi'de kısaltılıp kesecikte depolanır, uyarı gelince **ekzositozla** salınır. Zar reseptörüne bağlanıp ikinci haberci kullanır. Suda çözündüğü için ==**taşıyıcı proteine bağlanmadan** dolaşır==; GH ve IGF-1 kuralın istisnasıdır.
+
+@GORSEL b18_10.jpg | 0.62 | Peptit hormonun preprohormon olarak yapılması, Golgi'de paketlenmesi ve ekzositozu. (Hormonlar sunumu, s. 10)
+
+### Steroit hormonlar ve taşıyıcılar
+Steroit yağda çözündüğü için kesecikte tutulamaz; gerektikçe yapılır ve hemen çıkar. Kanda proteine bağlıdır: kortizol CBG'ye, cinsiyet hormonları SHBG'ye, hepsi bir ölçüde albümine.
+
+**Taşıyıcının görevi:** bağlı hormon hücreye giremez, böbrekten atılamaz ve **yedek depo** gibi davranır; **etkin olan serbest bölümdür.** Serbest hormon hücreye girdikçe bağlı olandan yenisi ayrılır. Bunun olabilmesi için ==bağlanmanın **geri dönüşümlü** olması gerekir; "geri dönüşümsüz bağlanır" demek yanlıştır.==
+
+**Yıkım:** Yağda çözünen steroit idrara çıkamaz. Karaciğer ona önce hidroksil grubu, sonra glukuronik asit ya da sülfat takar. ==**Hidroksilasyon ve konjugasyonla yıkılan hormon grubu steroitlerdir.**== Peptitler ise proteazlarla parçalanır.
+
+### İki aminoasit türevi, iki zıt davranış
+Katekolamin de tiroid hormonu da tirozinden yapılır. Katekolamin suda çözünür ve **peptit gibi** davranır; tiroid hormonu iyotla yağda çözünür hâle gelir ve **steroit gibi** davranır. Hormonu sınıflandırırken hammaddeye değil çözünürlüğe bakın.
+
+@GORSEL b18_12.jpg | 0.92 | Steroit, peptit, katekolamin ve tiroid hormonlarının karşılaştırılması. (Hormonlar sunumu, s. 12)
+
+## 9.4 Reseptör: haberi kim alıyor?
+Sinyal iletimi üç adımdır: hormonun **tanınması**, hücre içinde **olaylar dizisi** ve sonunda bir proteinin **miktarının ya da etkinliğinin değişmesi.** Yanıtın büyüklüğünü reseptörün sayısı, hormona ilgisi (afinite) ve bağlandıktan sonra ne kadar güçlü sinyal verdiği (intrensek aktivite) belirler.
+
+|= Reseptörün yeri
+|% 30 70
+| Yer | Hormon
+| Hücre zarı (grup II) | Peptitler, katekolaminler
+| Sitozol (grup I) | Glukokortikoitler
+| Çekirdek (grup I) | Tiroid hormonu, D vitamini, retinoik asit
+
+@GORSEL b02_06.jpg | 0.66 | Suda çözünen sinyal zar reseptörünü, yağda çözünen sinyal hücre içi reseptörü kullanır. (Sinyal İletimi sunumu, s. 6)
+
+### Hücre içi reseptör nasıl çalışır?
+1. Boş glukokortikoit reseptörü sitozolde **HSP90** adlı ısı şoku proteinine bağlı ve sessiz bekler.
+2. Kortizol zardan geçer, reseptöre bağlanır; HSP90 ayrılır.
+3. Hormon-reseptör çifti çekirdeğe girer ve DNA'da kendine özgü bir diziye oturur.
+4. ==İlgili genin **mRNA yapımı artar**==, ardından yeni protein yapılır.
+
+@GORSEL b02_07.jpg | 0.58 | Kortizolün sitozolik reseptöre bağlanması, HSP'nin ayrılması ve çekirdekte transkripsiyon. (Sinyal İletimi sunumu, s. 7)
+
+cAMP, IP₃ ve protein kinazlar bu yolda yer almaz; onlar zar reseptörlerinin araçlarıdır.
+
+**Neden yavaştır?** Yeni protein yapmak saatler alır. ==Glukokortikoit ilacın etkisinin hemen başlamaması, reseptörünün **hücre içinde** olmasındandır.== Aynı nedenle ilaç kesilince etki de hemen bitmez.
+
+## 9.5 G proteini ve cAMP yolu
+Suda çözünen hormon zarı geçemez; kancadaki gibi kapıda kalır ve haberi içeri aktartır.
+
+@GORSEL b02_03.jpg | 0.6 | Adrenalin hücreye nasıl söz geçirir: zil (reseptör), kapıcı (G proteini), fabrika (adenilat siklaz), haberci (cAMP), ustabaşı (protein kinaz A). (Sinyal İletimi sunumu, s. 3)
+
+1. Reseptör zarı **yedi kez** geçen bir proteindir; iç yüzünde **G proteini** durur. Dinlenmede G'nin α parçası **GDP** taşır ve kapalıdır.
+2. Hormon bağlanınca GDP çıkar, yerine **GTP** girer; α parçası ayrılır.
+3. α parçası zardaki **adenilat siklazı** çalıştırır. Enzim ATP'den **cAMP** yapar.
+4. cAMP **protein kinaz A'yı** açar; kinaz hedef proteinlere fosfat takar.
+5. α parçası GTP'sini kendisi GDP'ye çevirip kapanır; **fosfodiesteraz** cAMP'yi yıkar ve haber biter.
+
+@GORSEL b02_12.jpg | 0.6 | G proteininin GDP'li dinlenme hâli, GTP ile etkinleşmesi ve Gs, Gi, Gq, G₁₂ ailesi. (Sinyal İletimi sunumu, s. 12)
+
+**Neden bu kadar çok basamak?** Her basamak çoğaltır. Bir reseptör pek çok G proteinini, bir adenilat siklaz binlerce cAMP'yi, bir kinaz yüzlerce proteini etkiler. Tek adrenalin molekülü milyonlarca glukozun açığa çıkmasını sağlar.
+
+**Farklı G proteinleri:** Gs adenilat siklazı açar, Gi kapatır, Gq fosfolipaz C'yi çalıştırır (9.6).
+
+@DIKKAT Fosfodiesterazın çevresi | Enzim **cAMP ve cGMP'yi** yıkar;; **Kafein** ve **sildenafil** onu baskılar;; ==**Kalsiyum** ile doğrudan ilgisi yoktur==
+
+@KLINIK Kolera: açık kalan kapı | Kolera toksini Gs'nin α parçasının GTP'yi yıkmasını engeller; adenilat siklaz hiç kapanmaz. ;; Bağırsak hücresinde cAMP sürekli yüksektir; klorür ve ardından su lümene akar. ;; Hasta mikrobun kendisinden değil **susuzluktan** ölür. Boğmaca toksini de aynı sonuca Gi'yi bozarak varır.
+
+## 9.6 cGMP, IP₃, DAG ve kalsiyum
+### cGMP
+Guanilat siklaz GTP'den **cGMP** yapar. Bu yolu ==**nitrik oksit (NO) ve ANP** kullanır; NO **cAMP kullanmaz.**== cGMP protein kinaz G'yi açar, düz kas gevşer, damar genişler. Nitrogliserin NO vererek kalp damarlarını bu yolla açar.
+
+cGMP'yi fosfodiesterazın beşinci tipi yıkar. **Sildenafil** bu enzimi baskılar: cGMP yapımı artmaz, **yıkımı** azalır ve penis damarlarındaki gevşeme uzar. Bu nedenle nitratla birlikte alınırsa kan basıncı tehlikeli biçimde düşer.
+
+### Fosfolipaz C yolu
+1. Hormon Gq üzerinden **fosfolipaz C'yi** açar.
+2. Enzim zardaki PIP₂'yi ikiye böler.
+3. **DAG** zarda kalır ve protein kinaz C'yi çalıştırır.
+4. **IP₃** sitozole geçer, endoplazmik retikulumdaki kanalı açar ve **kalsiyum** çıkar.
+
+@GORSEL b02_17.jpg | 0.62 | Gq, fosfolipaz C, DAG ve IP₃; endoplazmik retikulumdan kalsiyum salınması. (Sinyal İletimi sunumu, s. 17)
+
+Kalsiyum **kalmoduline** bağlanır; ikisi birlikte miyozin kinaz gibi enzimleri açar ve düz kas kasılır. Anjiyotensin II'nin damarı daraltması böyledir. **Kalsiyum kanal blokerleri** kalsiyumun girişini engelleyerek damarı gevşetir. Bipolar bozuklukta kullanılan **lityum**, PIP₂'nin yenilenmesini yavaşlatır.
+
+## 9.7 Tirozin kinaz yolları
+Büyüme ve metabolizma hormonlarının bir bölümü G proteini kullanmaz; proteinlerin **tirozinine** fosfat taktırır.
+
+**Reseptörün kendisi kinazdır.** ==**İnsülin**, IGF-1 ve büyüme etkenleri (EGF, PDGF) **reseptör tirozin kinaz** kullanır.== Hormon bağlanınca reseptörün iki yarısı birbirini fosforlar (**otofosforilasyon**). Fosfatlı tirozinlere tutunan proteinler iki kol başlatır: PI3K-Akt (metabolizma, 13.5) ve MAPK (çoğalma). Bu yanıt bozulursa hormon bol olsa da hücre duymaz: **insülin direnci.**
+
+**Kinaz reseptörün yanındadır.** **GH, prolaktin, eritropoetin** ve sitokinlerin reseptörü kinaz değildir; yanına tutunmuş **JAK** kinazını kullanır. JAK, **STAT** proteinlerini fosforlar; STAT çekirdeğe gidip geni açar.
+
+@GORSEL b02_21.jpg | 0.66 | Reseptör tirozin kinaz (MAPK yolu) ve sitokin reseptörü (JAK-STAT yolu). (Sinyal İletimi sunumu, s. 21)
+
+## 9.8 Hangi hormon hangi yolu kullanır?
+|= Yollar ve hormonlar
+|% 24 20 56
+| Yol | Haberci | Hormonlar
+| Gs, adenilat siklaz | cAMP artar | Glukagon, adrenalin (β), TSH, ACTH, FSH, LH, PTH, kalsitonin, ADH (V2)
+| Gi | cAMP azalır | Somatostatin, α₂ reseptörü
+| Gq, fosfolipaz C | IP₃, DAG, Ca²⁺ | Anjiyotensin II, ADH (V1), TRH, GnRH, oksitosin, gastrin, CCK, α₁ reseptörü
+| Guanilat siklaz | **cGMP** | **ANP, NO**
+| Reseptör tirozin kinaz | Fosforlanmış tirozin | **İnsülin, IGF-1**, EGF, PDGF
+| JAK-STAT | Fosforlanmış STAT | **GH, prolaktin, eritropoetin**
+| Hücre içi reseptör | Hormonun kendisi | Steroitler, tiroid hormonu, D vitamini
+
+@GORSEL b02_10.jpg | 0.74 | Grup I (hücre içi) ve grup II (zar) hormonları ile kullandıkları yollar. (Sinyal İletimi sunumu, s. 10)
+
+Tabloyu ezberlemeyi kolaylaştıran iki düzen vardır: ön hipofizin **bezleri uyaran** hormonları (TSH, ACTH, FSH, LH) cAMP kullanır; damarı **daraltan** hormonlar (anjiyotensin II, ADH V1, α₁) kalsiyum, **gevşetenler** (ANP, NO) cGMP kullanır.
+
+==Sinyal iletiminde **iyodun** görevi yoktur==; iyot tiroid hormonunun yapı taşıdır. G proteini, kalsiyum, kinazlar ve siklik nükleotitler ise iletimin parçalarıdır.
+
+@YENISORULAR
+@YENISORU
+T: Sunumdaki vaka: sildenafil
+S: 55 yaşında erkek hasta erektil disfonksiyon nedeniyle sildenafil kullanıyor. Bu ilacın etkisi aşağıdakilerden hangisidir?
+A) cAMP üretimini artırır
+B) cGMP yıkımını inhibe eder
+C) IP3 üretimini artırır
+D) Ca²⁺ girişini azaltır
+E) Tirozin kinazı inhibe eder
+D: B
+X: B doğru cevaptır. Fosfodiesteraz tip V'i inhibe eder; NO'nun oluşturduğu cGMP birikir, düz kas gevşer.
+X: A β-agonistlerin, C Gq hormonlarının, D kalsiyum kanal blokerlerinin, E kanser ilaçlarının etkisidir.
+T: Sunumdaki vaka: insülin direnci
+S: Obez bir hastada insülin direnci saptanıyor; insülin sinyalinin yeterince iletilemediği düşünülüyor. Hangi mekanizmanın bozulması bu durumu açıklar?
+A) G protein aktivasyonu
+B) Adenilat siklaz aktivasyonu
+C) Reseptör tirozin kinaz aktivasyonu ve otofosforilasyon
+D) IP3 üretimi
+E) cGMP artışı
+D: C
+X: C doğru cevaptır. İnsülin sinyali reseptörün kendini fosforlamasıyla başlar; bu zayıflarsa GLUT4 zara gelmez.
+X: A, B, D ve E insülinin kullanmadığı yollardır.
+T: Sunumdaki vaka: damar tonusu
+S: 30 yaşında bir hastaya damar tonusunu artıran bir ilaç veriliyor; etki hücre içinde Ca²⁺ artışıyla gerçekleşiyor. Bu etki hangi yolakla oluşur?
+A) Gs → cAMP ↑
+B) Gi → cAMP ↓
+C) Gq → IP3/DAG → Ca²⁺ ↑
+D) Tirozin kinaz → MAPK
+E) Nükleer reseptör aktivasyonu
+D: C
+X: C doğru cevaptır. α₁-agonist ve anjiyotensin II tipik örneklerdir.
+X: A düz kası **gevşetir**. B cAMP'yi azaltır ama Ca²⁺ artışını doğrudan açıklamaz. D ve E yavaş, uzun süreli yollardır.
+@/YENISORU
+
+@OZET
+- **Yağda çözünenler (steroit, tiroid):** taşıyıcıyla dolaşır, hücre içi reseptör, yavaş ve uzun. **Suda çözünenler (peptit, katekolamin):** serbest dolaşır, zar reseptörü, hızlı.
+- Taşıyıcıya bağlanma **geri dönüşümlüdür**; etkin olan **serbest** hormondur.
+- **Steroit-reseptör** çekirdekte **mRNA yapımını artırır.** Yıkımı **hidroksilasyon ve konjugasyondur.**
+- **cAMP:** Gs, protein kinaz A, fosfodiesterazla biter. **NO ve ANP: cGMP.** **Gq:** IP₃, DAG, Ca²⁺.
+- **İnsülin:** reseptör tirozin kinaz. **GH, prolaktin, eritropoetin:** JAK-STAT.
+- **Doku hormonları:** D vitamini, IGF-1, ANP, prostaglandin. **Melatonin bez** ürünüdür; **dalak** hormon salgılamaz. Keton hormon yapısında yoktur.
+@/OZET
+
+@SORULAR

@@ -1,0 +1,118 @@
+# 13 | Pankreas hormonları: insülin, C-peptid ve glukagon | s13
+@KANCA Yalnız biftek yiyen birinin kanında insülin de glukagon da yükselir. Biri şekeri düşürür, öteki yükseltir. Beden aynı anda hem gaza hem frene mi basmaktadır? || Pankreas Hormonları sunumu; yanıtı 13.6'da
+@KAVRAMLAR
+Langerhans adacığı | Pankreasın içine dağılmış, hormon salgılayan hücre kümeleri.
+β, α ve δ hücreleri | İnsülin, glukagon ve somatostatin salan adacık hücreleri.
+Proinsülin | İnsülin ile C-peptidin henüz ayrılmadığı öncül.
+Disülfit köprüsü | İki sistein arasındaki, proteini bir arada tutan kükürt bağı.
+Hekzamer | Altı insülinin çinko çevresinde kümelenmesi; depo biçimi.
+Sülfonilüre | β hücresinin K⁺ kanalını kapatıp insülin salgılatan ilaç grubu.
+@/KAVRAMLAR
+
+## 13.1 Langerhans adacığı
+Adacıkların %70'i **β hücresidir** ve insülin salar; %20'si **α hücresidir**, glukagon salar. **δ hücresi** somatostatinle ikisini de frenler. Üç hücre yan yana durduğu için birbirini kana karışmadan etkiler: insülin α hücresini baskılar, glukagon β hücresini uyarır.
+
+@GORSEL b05_02.jpg | 0.36 | Langerhans adacığındaki hücreler. (Pankreas sunumu, s. 2)
+
+## 13.2 İnsülinin yapımı
+1. Ribozomda **preproinsülin** yapılır; ucundaki sinyal parçası onu endoplazmik retikuluma sokar ve kesilir.
+2. Kalan **proinsülin** katlanır, üç **disülfit köprüsü** kurulur.
+3. Kesecikte ortadaki parça, **C-peptid**, çıkarılır. Geriye 21 aminoasitlik A ve 30 aminoasitlik B zincirinden oluşan **insülin** kalır.
+
+@GORSEL b05_03.jpg | 0.74 | Preproinsülin, proinsülin ve insülin ile C-peptid. (Pankreas sunumu, s. 3)
+
+C-peptid boşuna yapılmaz: iki zinciri doğru konumda tutar, köprüler doğru sisteinler arasında kurulur. Kesecikte insülin çinko çevresinde altılı kümeler (hekzamer) hâlinde saklanır; etkin olan tek moleküldür. İlaç insülinlerinin hızı bu özelliğe dayanır: kümesi çabuk dağılan hızlı, zor dağılan uzun etkilidir. İnsülin ağızdan alınırsa sindirilir, bu yüzden iğneyle verilir.
+
+## 13.3 C-peptid neyi söyler?
+C-peptid insülinle bire bir salınır, karaciğerde yıkılmaz ve ilaç insülininde bulunmaz; hastanın **kendi** insülin üretiminin ölçüsüdür (3.6).
+|= İnsülin ve C-peptid birlikte okunur
+|% 40 30 30
+| Durum | İnsülin | C-peptid
+| Tip 1 diyabet | Düşük | Çok düşük
+| Tip 2 diyabet | Normal ya da yüksek | Normal ya da yüksek
+| Dışarıdan insülin | **Yüksek** | **Düşük**
+| İnsülinoma, sülfonilüre | Yüksek | Yüksek
+
+## 13.4 İnsülin salgısı
+Glukozun β hücresinde kalsiyum artışına varan yolu 2.5'te anlatıldı. Salgıyı yalnız glukoz belirlemez:
+- **Artıranlar:** glukoz, **aminoasitler**, bağırsaktan gelen GLP-1 ve GIP (15.2), vagus, sülfonilüre.
+- **Azaltanlar:** düşük glukoz, **somatostatin**, adrenalin.
+
+Aminoasitler β hücresinde yakılıp ATP verir, kimileri de zarı doğrudan depolarize eder; etkileri glukozunkine eklenir. ==Bu nedenle insülini **en çok artıran bileşim aminoasit ve glikozdur**== (karışık bir öğün). Somatostatin baskılayıcı olduğu için uyaranlar arasında yer alamaz.
+
+@GORSEL b05_06.jpg | 0.7 | Glukozun insülin salgılatması. (Pankreas sunumu, s. 6)
+
+## 13.5 İnsülin hücrede ne yapar?
+İnsülin reseptörünün dıştaki iki parçası hormonu bağlar, içteki iki parçası tirozin kinazdır (9.7). Otofosforilasyondan sonra iki kol çalışır:
+- **PI3K → Akt:** metabolik kol. GLUT4 kesecikleri zara gider; glikojen, yağ ve protein yapımı başlar.
+- **Ras → MAPK:** büyüme kolu. Hücre çoğalır.
+
+@GORSEL b05_07.jpg | 0.48 | İnsülin reseptörünün otofosforilasyonu, GLUT4 ve iki ana kol. (Pankreas sunumu, s. 7)
+
+**İnsülin direncinde** çoğunlukla metabolik kol zayıflar. β hücresi daha çok insülin salgılayarak şekeri bir süre normal tutar; yorulduğunda tip 2 diyabet belirir.
+
+## 13.6 Glukagon: açlığın hormonu
+Glukagon 29 aminoasitlik tek zincirdir; düşük glukoz, **proteinli yemek**, stres ve egzersizle salınır. cAMP yolunu kullanır. Hedefi **karaciğerdir; kasta reseptörü yoktur.** Bu yüzden kas glikojenini yalnız adrenalin ve kasılma yıkar.
+
+|= Karaciğerde iki zıt emir
+|% 40 30 30
+| Olay | İnsülin | Glukagon
+| Glikojen | Yapılır | **Yıkılır**
+| Glukoneojenez | Durur | **Artar**
+| Keton yapımı | Durur | **Artar**
+| Kan şekeri | Düşer | **Yükselir**
+
+**Yağ dokusunda** glukagon hormona duyarlı lipazı cAMP üzerinden açar. ==İnsüline dokunmadan glukagonu çok artıran bir ilaçta beklenen, **adipositlerde lipolizdir**==; glikojen yapımı ya da glikoliz artmaz.
+
+**Biftek yiyen kişi:** aminoasitler insülin salgılatır, insülin onları kasa sokar. Yemekte karbonhidrat olmadığından insülin tek başına kan şekerini düşürürdü. Birlikte salınan glukagon karaciğerden glukoz çıkararak bunu önler. İki hormon zıt yöne çekmez, işi bölüşür.
+
+**Glukagon iğnesi** ağır hipoglisemide karaciğer glikojenini yıkıp şekeri dakikalar içinde yükseltir. Günlerce aç kalmış ya da alkolik hastada glikojen bitmiştir; iğne işe yaramaz, damardan glukoz gerekir.
+
+## 13.7 Tokluktan açlığa
+|= Dokuların gündüzü ve gecesi
+|% 16 42 42
+| Doku | Tokluk (insülin yüksek) | Açlık (glukagon yüksek)
+| Karaciğer | Glikojen depolar, fazlasını yağa çevirir | Glukoz ve keton verir
+| Kas | Glukoz alır, glikojen ve protein yapar | Yağ asidi yakar
+| Yağ | Trigliserit depolar | Yağ asidi ve gliserol verir
+| Beyin | Glukoz | Glukoz; günler sonra **keton**
+
+**Açlığın takvimi:** ilk gün karaciğer glikojeni kullanılır; bitince glukoneojenez başa geçer; günler içinde yağ yıkımı ve keton artar, beyin de keton kullanmaya başlar. Bu geçiş kas proteinini korur.
+
+**Kan şekerini yükseltenler:** glukagon, adrenalin, kortizol, büyüme hormonu, stres. **Düşürenler:** insülin ve egzersiz.
+
+@DIKKAT Egzersiz | Kasılan kas GLUT4'ü **insülin olmadan** zara getirir ve glukoz tüketir;; Egzersizde adrenalin ve glukagon da artar, ama bunlar şekerin düşmesini dengelemek içindir;; ==**Egzersiz kan şekerini yükselten bir durum sayılmaz**==; stres, kortizon ve glukagon sayılır
+
+@YENISORULAR
+@YENISORU
+T: Sülfonilürenin ilk hedefi
+S: İnsülin salgılatıcı bir ilacın (sülfonilüre) β hücresindeki ilk etkisi aşağıdakilerden hangisidir?
+A) GLUT2'yi açmak
+B) ATP'ye duyarlı K⁺ kanalını kapatmak
+C) Glikokinazı inhibe etmek
+D) Somatostatin salgılatmak
+E) C-peptidi yıkmak
+D: B
+X: B doğru cevaptır. Glukozdan bağımsız olarak K⁺ kanalını kapatır; bu yüzden kan şekeri düşükken de insülin salınır ve **hipoglisemi** riski vardır.
+X: A ve C glukozun normal yolunun parçalarıdır. D salgıyı azaltırdı. E yanlıştır: C-peptid insülinle birlikte artar.
+T: İşe yaramayan iğne
+S: Üç gündür yemek yemeyen bir hastada ağır hipoglisemi var. Glukagon iğnesinin etkisiz kalmasının nedeni nedir?
+A) Glukagon ağızdan alınmalıdır
+B) Karaciğer glikojeni tükenmiştir
+C) Kas glukagonu bağlamıştır
+D) İnsülin glukagonu yıkar
+E) Beyin keton kullanamaz
+D: B
+X: B doğru cevaptır. Glukagon glikojenolizle hızlı etki eder; depo ≈1 günde biter. Hastaya damardan glukoz verilir.
+X: A peptit ağızdan sindirilir. C kasta reseptör yoktur. D ve E doğru değildir; beyin uzun açlıkta keton kullanır.
+@/YENISORU
+
+@OZET
+- **β** insülin, **α** glukagon, **δ** somatostatin (ikisini frenler).
+- İnsülin: A 21, B 30 aminoasit; üç disülfit köprüsü. **C-peptid** kendi insülinimizi gösterir.
+- İnsülini en çok artıran: **aminoasit ve glikoz birlikte.** Azaltan: somatostatin, adrenalin.
+- **Glukagon** karaciğerde glikojen yıkımı, glukoneojenez, keton; yağda **lipoliz.** Kasta reseptörü yoktur.
+- **Egzersiz** kan şekerini düşürür; stres, kortizol, GH ve glukagon yükseltir.
+@/OZET
+
+@SORULAR

@@ -1,0 +1,107 @@
+# 12 | Adrenal korteks ve medulla hormonları | s12
+@KANCA Doğumhanede ebe duraksıyor: bebeğin dış genital organları ne tam kız ne tam erkek. Kromozomları 46,XX, rahmi ve overleri yerinde. Eksik olan ne bir organ ne bir cinsiyet hormonudur; kortizol yapan tek bir enzimdir. || Adrenal Hormonlar sunumu; yanıtı 12.3'te
+@KAVRAMLAR
+Adrenal korteks | Bezin kolesterolden steroit yapan dış bölümü; üç tabakalıdır.
+Adrenal medulla | Bezin tirozinden katekolamin yapan iç bölümü.
+Hidroksilaz | Moleküle hidroksil grubu ekleyen enzim; adındaki sayı karbonun yerini söyler.
+StAR | Kolesterolü mitokondrinin içine taşıyan protein.
+DOC | 11-Deoksikortikosteron; aldosterona giden yolun ara ürünü.
+Ambigus genitalya | Dış genital organların cinsiyetinin belirsiz olması.
+Feokromositoma | Katekolamin salgılayan medulla tümörü.
+Metanefrin, VMA | Katekolaminlerin idrarda ölçülen yıkım ürünleri.
+@/KAVRAMLAR
+
+## 12.1 Korteksin üç tabakası
+|= Korteks hormonları
+|% 24 22 30 24
+| Tabaka | Hormon | Ana etki | Uyaran
+| Zona **glomeruloza** (dış) | ==**Aldosteron**== | Sodyum tutar, potasyum ve H⁺ atar | Anjiyotensin II, potasyum
+| Zona **fasikülata** (orta) | **Kortizol** | Glukoneojenezi artırır | ==**ACTH**==
+| Zona **retikülaris** (iç) | DHEA, androstenedion | Zayıf androjen | ACTH
+
+Üç tabaka aynı hammaddeden farklı ürün çıkarır, çünkü taşıdıkları son enzimler farklıdır. Aldosteronun düzenleyicisinin ACTH değil anjiyotensin II olması önemlidir: hipofizi çalışmayan hastada kortizol biter, aldosteron büyük ölçüde sürer.
+
+==**Glukokortikoitler ACTH uyarısına yanıt olarak üretilir.**== Kan şekerini yükseltir, proteini yıkar, iltihabı baskılarlar.
+
+## 12.2 Kolesterolden hormona
+Hammadde kandaki LDL'den gelen **kolesteroldür.**
+1. **StAR** kolesterolü mitokondrinin iç zarına taşır. Yapımın **hızını bu basamak belirler.**
+2. Mitokondride **kolesterol desmolaz** yan zinciri keser ve 21 karbonlu **pregnenolon** oluşur. ==**Kolesterolden oluşan ilk ara ürün pregnenolondur**==; bütün steroitler ondan türer.
+3. Pregnenolon düz endoplazmik retikuluma geçer; hidroksilazlar onu sırayla değiştirir.
+4. Kortizolün son basamağı (11β-hidroksilaz) yeniden mitokondridedir.
+
+@GORSEL b15_05.jpg | 0.6 | Kolesterolün mitokondriye StAR ile girişi ve kortizol yapımının mitokondri ile endoplazmik retikulum arasındaki yolu. (Adrenal sunumu, s. 5)
+
+### Yolu üç sütunda çizmek
+Pregnenolondan sonra yol üçe ayrılır. İlk iki sütunun ortasında aynı kapı, **21-hidroksilaz** vardır; üçüncüde bu kapı yoktur.
+|= Üç sütun
+|% 34 34 32
+| Aldosteron yolu | Kortizol yolu | Androjen yolu
+| Progesteron | 17-OH-progesteron | DHEA
+| **21-hidroksilaz** | **21-hidroksilaz** | (gerekmez)
+| DOC | 11-Deoksikortizol | Androstenedion
+| Kortikosteron, **aldosteron** | **Kortizol** | Testosteron (çevre dokuda)
+
+@GORSEL b15_03.jpg | 0.68 | Üç tabakanın yapım yolları ve uyaranları. (Adrenal sunumu, s. 3)
+
+## 12.3 21-hidroksilaz eksikliği
+Konjenital adrenal hiperplazinin %95'i bu enzimin eksikliğidir. Bütün tablo yukarıdaki üç sütundan türetilir:
+1. İkinci satırdaki kapı kapalıdır; ==**kortizol, aldosteron, DOC** ve 11-deoksikortizol **yapılamaz.**==
+2. Kortizol olmayınca hipofizin freni kalkar, **ACTH yükselir**; bez sürekli uyarılır ve büyür (hiperplazi).
+3. Kapının önünde ==**17-OH-progesteron birikir.**== Topuk kanı taramasında ölçülen budur.
+4. Biriken madde açık kalan tek yola, androjene taşar: ==**androstenedion artar.**==
+5. ==Anne karnında androjene maruz kalan **46,XX bebekte ambigus genitalya gelişir.**== Rahim ve overler normaldir.
+6. Aldosteron yoksa sodyum yitirilir, potasyum birikir; yaşamın ilk haftalarında tuz kaybı krizi gelişebilir.
+
+@AKILDA Kapının önü ve arkası | Eksik enzimin **önündekiler** birikir (progesteron, 17-OH-progesteron, androjenler), **arkasındakiler** azalır. ==**DOC arkadadır; 21-hidroksilaz eksikliğinde artmaz.**== DOC'nin arttığı hastalık 11β-hidroksilaz eksikliğidir; biriken DOC sodyum tuttuğu için orada tuz kaybı değil hipertansiyon görülür.
+
+Tedavi eksik kortizolü vermektir: hem hastanın gereksinimi karşılanır hem ACTH düşer ve androjen üretimi durur.
+
+**Cushing sendromu** tersidir: kortizol fazladır. ==Kan kortizolü ve glukozu yüksek, yağ dağılımı bozuk== (aydede yüzü, ense ve gövdede yağ, ince kol ve bacak).
+
+## 12.4 Medulla: katekolaminlerin yapımı
+**Tirozin → DOPA → dopamin → noradrenalin → adrenalin.**
+|= Dört basamak
+|% 34 66
+| Enzim | Özelliği
+| **Tirozin hidroksilaz** | Yolun **hızını belirler**; ürün artınca yavaşlar
+| DOPA dekarboksilaz | B6 vitamini ister
+| Dopamin β-hidroksilaz | C vitamini ister
+| **PNMT** | Noradrenaline metil takar; **kortizolle artar**
+
+@GORSEL b15_08.jpg | 0.68 | Tirozinden adrenaline: hız belirleyen tirozin hidroksilaz ve kortizolün uyardığı PNMT. (Adrenal sunumu, s. 8)
+
+**Korteks neden medullanın çevresindedir?** Korteksten gelen kortizolden zengin kan medulladan geçer ve PNMT'yi artırır. Bu nedenle medulla ürününün %80'i adrenalindir; sinir uçlarında kortizol bu derişimde olmadığı için noradrenalin basamağında kalınır.
+
+## 12.5 Yıkım ve feokromositoma
+==Katekolaminleri karaciğer ve dokulardaki iki enzim yıkar: **COMT** metil takar (**metanefrin, normetanefrin**), **MAO** amin grubunu çıkarır.== İkisi birlikte **vanilmandelik asidi (VMA)** verir. Dopaminin son ürünü homovanilik asittir.
+
+@GORSEL b15_10.jpg | 0.68 | Katekolaminlerin COMT ve MAO ile yıkımı: metanefrinler, VMA ve homovanilik asit. (Adrenal sunumu, s. 10)
+
+**Neden hormonun kendisi değil metaboliti ölçülür?** ==Katekolaminler **hızla yıkılır, yarı ömürleri 1-2 dakikadır.**== Atak bittikten sonra alınan kanda hormon normale dönmüş olabilir; metabolitler ise saatlerce idrarda birikir ve günün toplamını gösterir.
+
+@KLINIK Ataklarla gelen baş ağrısı | 35 yaşında kadın; aniden başlayan şiddetli baş ağrısı, çarpıntı ve terleme; atakta tansiyon 190/110 mmHg, aralarda normal. ;; Bu üçlü **feokromositomayı** düşündürür. ;; İlk test görüntüleme değil biyokimyadır: **24 saatlik idrarda metanefrin** (ya da VMA). Tümör, salgısı kanıtlandıktan sonra aranır.
+
+@YENISORULAR
+@YENISORU
+T: Sunumdaki vaka: ataklı hipertansiyon
+S: 35 yaşında kadın, ataklar halinde şiddetli baş ağrısı, çarpıntı ve aşırı terleme; atakta tansiyon 190/110 mmHg. Tanıyı doğrulamak için en uygun biyokimyasal test hangisidir?
+A) Serum kortizol
+B) Serum aldosteron
+C) 24 saatlik idrarda metanefrin ölçümü
+D) Serum ACTH
+E) İdrarda serbest katekolamin ölçümü
+D: C
+X: C doğru cevaptır. Feokromositoma üçlüsü; metabolit ölçümü katekolaminin kendisinden daha değerlidir.
+X: E daha az duyarlıdır (kısa yarı ömür). A ve D Cushing'i, B Conn sendromunu araştırır.
+@/YENISORU
+
+@OZET
+- **Glomeruloza** aldosteron (anjiyotensin II), **fasikülata** kortizol (ACTH), **retikülaris** androjen (ACTH).
+- Hız belirleyen **StAR**; ilk ara ürün **pregnenolon** (mitokondri).
+- **21-hidroksilaz eksikliği:** kortizol, aldosteron ve **DOC azalır**; ACTH, **17-OH-progesteron, androstenedion artar**; 46,XX bebekte ambigus genitalya.
+- **Cushing:** kortizol ve glukoz yüksek, gövdede yağ.
+- **Katekolamin:** tirozin → DOPA → dopamin → noradrenalin → adrenalin. Yıkım **COMT ve MAO**; kısa yarı ömür nedeniyle idrarda **metanefrin ve VMA** ölçülür.
+@/OZET
+
+@SORULAR

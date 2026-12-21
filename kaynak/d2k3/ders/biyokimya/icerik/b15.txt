@@ -1,0 +1,136 @@
+# 15 | Bağırsak ve yağ dokusu hormonları, obezite | s15
+@KANCA Bir gönüllüye bir gün damardan, bir gün ağızdan glukoz veriliyor; doz öyle ayarlanıyor ki kan şekeri iki gün de aynı eğriyi çiziyor. Buna karşın ağızdan verilen günde insülin iki-üç kat yüksek çıkıyor. Pankreas glukozun hangi kapıdan girdiğini nasıl bilir? || Obezite Biyokimyası sunumu, s. 8
+@KAVRAMLAR
+Enteroendokrin hücre | Bağırsak epiteline dağılmış, hormon salan hücre.
+İnkretin | Yemekle bağırsaktan salınıp insülin salgısını güçlendiren hormon (GIP, GLP-1).
+Adipokin (adipositokin) | Yağ dokusunun salgıladığı hormon ve sitokinler.
+Anoreksijenik, oreksijenik | İştahı azaltan, iştahı artıran.
+NPY/AgRP, POMC/CART | Hipotalamusta açlık ve tokluk nöronları.
+Leptin direnci | Leptin yüksek olduğu hâlde hipotalamusun yanıt vermemesi.
+Aterojenik, antiaterojenik | Damar sertliğini artıran, önleyen.
+@/KAVRAMLAR
+
+## 15.1 Bağırsak: en büyük endokrin organ
+Sindirim kanalı otuzdan fazla hormon yapar. Salınan hormonlar iki soruyu yanıtlar: "yemek nerede?" ve "ne kadar geldi?"
+
+|= Başlıca sindirim hormonları
+|% 14 28 20 38
+| Hormon | Kaynak | Uyaran | Etki
+| Gastrin | G hücresi, antrum | Protein | Asit salgısı
+| **Ghrelin** | ==**Mide fundusu**== | **Açlık** | **İştahı artırır** (NPY/AgRP'yi uyarır)
+| CCK | I hücresi, duodenum | Yağ, protein | Safra ve enzim; mide yavaşlar; tokluk
+| **GIP** | K hücresi, duodenum | Glukoz, yağ | İnsülini artırır
+| **GLP-1** | L hücresi, ileum ve kolon | Besin | İnsülini artırır, glukagonu azaltır, tokluk
+| PYY | L hücresi, ileum ve kolon | Besin | Tokluk (NPY/AgRP'yi baskılar)
+
+@GORSEL b09_03.jpg | 0.52 | Sindirim hormonlarının salındıkları yerler ve görevleri. (Obezite sunumu, s. 3)
+
+Listede iştahı **artıran** tek hormon ghrelindir. Yemekten önce yükselir, yemekle düşer. Zayıflayan kişide artması, verilen kilonun geri alınmasının nedenlerinden biridir.
+
+## 15.2 İnkretin etkisi
+Kancanın yanıtı bağırsaktadır. Glukoz lümenden geçerken K ve L hücreleri **GIP ve GLP-1** salar; bu hormonlar β hücresinde cAMP'yi artırıp glukoza verilen yanıtı büyütür. Damardan verilen glukoz bağırsağa uğramadığı için bu destek yoktur. ==Yemek sonrası insülini artıran bağırsak hormonlarına **inkretin** denir.==
+
+@GORSEL b09_08.jpg | 0.56 | Damardan ve ağızdan glukoz: insülin yanıtındaki farkı inkretinler yaratır. (Obezite sunumu, s. 8)
+
+Etkinin **glukoza bağımlı** olması önemlidir. İnkretin β hücresini tek başına salgılatmaz, yalnız glukozun başlattığı salgıyı güçlendirir; şeker düşükken etkisi yoktur. Bu nedenle **GLP-1 benzeri ilaçlar** (semaglutid) sülfonilüreden farklı olarak kolay hipoglisemi yapmaz. Glukagonu azaltır, mide boşalmasını yavaşlatır ve tokluk verirler; tip 2 diyabette ve obezitede kullanılırlar.
+
+GLP-1'in "glukagon benzeri" adı aynı genin ürünü olmasından gelir; etkisi glukagonun **tersidir.**
+
+@GORSEL b09_10.jpg | 0.56 | GLP-1'in pankreas, mide ve beyin üzerindeki etkileri. (Obezite sunumu, s. 10)
+
+## 15.3 Yağ dokusu: depo değil, organ
+Yağ hücresi ne kadar dolu olduğunu ve ne durumda olduğunu bedene bildirir. Salgıladıklarına **adipokin** denir.
+
+|= Adipokinler
+|% 20 52 28
+| Adipokin | Etkisi | Obezitede
+| **Leptin** | İştahı azaltır, enerji harcamasını artırır | **Yüksek**, ama direnç vardır
+| ==**Adiponektin**== | ==**İnsülin duyarlılığını artırır, antiinflamatuvar ve antiaterojeniktir**== | ==**Azalır**==
+| Rezistin | İnsülin direnci, iltihap | Artar
+| TNF-α, IL-6 | İltihap; insülin sinyalini bozar | Sürekli artmış
+| Visfatin, PAI-1, anjiyotensinojen | İltihap, pıhtılaşma, damar basıncı | Artar
+
+==**Ghrelin adipositokin değildir**; mideden salınır.==
+
+### Leptin: çok hormon, az etki
+Leptin yağ kütlesiyle orantılı salınır ve hipotalamusa "depo dolu" der. Obez kişide depo çok dolu, leptin çok yüksektir; ama hipotalamus haberi duymaz olmuştur (**leptin direnci**) ve iştah baskılanmaz. Leptin iğnesi bu yüzden sıradan obezitede işe yaramaz; yalnız leptin geni bozuk ender hastalarda etkilidir.
+
+@GORSEL b09_16.jpg | 0.56 | Olağan leptin yanıtı ve leptin direnci. (Obezite sunumu, s. 16)
+
+### Adiponektin neden azalır?
+Adiponektin kasta yağ asidi yakımını ve glukoz kullanımını artırır, karaciğerde glukoz yapımını azaltır. Yağ dokusu büyüdükçe öteki adipokinler artarken o **azalır**, çünkü şişmiş ve iltihaplı yağ hücresinde TNF-α yapımını baskılar. Zayıflayınca yeniden yükselir.
+
+@GORSEL b09_17.jpg | 0.56 | Adiponektinin kas ve karaciğere etkisi; obezitede azalır. (Obezite sunumu, s. 17)
+
+### Büyüyen yağ hücresinden insülin direncine
+1. Yağ hücresi büyür, kanlanması yetmez; makrofaj çeken sinyaller verir.
+2. Makrofajlar ve yağ hücreleri **TNF-α ve IL-6** salar.
+3. Bu sitokinler insülin reseptörünün sinyalini zayıflatır; adiponektin de azaldığı için duyarlılık daha da düşer.
+4. β hücresi aynı işi görmek için **daha çok insülin** salgılar.
+
+==12 yaşındaki obez çocukta açlık insülininin yüksek olmasının başlıca nedeni budur: **yağ dokusu hormon salgılayarak dengeyi bozar**.== Pankreas hastalıklı değildir; direnci yenmeye çalışmaktadır. Sunumun sözüyle sorun iltihabın varlığı değil, **sürekliliğidir.**
+
+@GORSEL b09_20.jpg | 0.58 | Sağlıklı ve obezitede işlevi bozulan yağ dokusunda adipokin dengesi. (Obezite sunumu, s. 20)
+
+## 15.4 Enerji dengesinin hipotalamik denetimi
+Hipotalamusun arkuat çekirdeğinde iki karşıt nöron grubu vardır: **NPY/AgRP açlık**, **POMC/CART tokluk** yapar.
+|= Sinyaller
+|% 26 26 48
+| Sinyal | Süresi | Etkisi
+| Ghrelin | Öğün | NPY/AgRP'yi uyarır
+| PYY | Öğün | NPY/AgRP'yi baskılar
+| CCK, GLP-1 | Öğün | Vagus ve beyin sapıyla tokluk
+| Leptin, insülin | Uzun süreli | NPY/AgRP'yi baskılar, POMC/CART'ı uyarır
+
+@GORSEL b09_21.jpg | 0.6 | Ghrelin, PYY ve leptinin açlık ve tokluk nöronlarına etkisi. (Obezite sunumu, s. 21)
+
+## 15.5 Metabolik sendrom
+Karın içi yağlanma ve insülin direncinin yol açtığı bozuklukların bir arada bulunmasıdır. Beş ölçütten **en az üçü** gerekir:
+|= Ölçütler
+|% 40 60
+| Ölçüt | Sınır
+| Bel çevresi | Erkekte 94, kadında 80 cm ve üstü (Avrupa)
+| Açlık glukozu | 100 mg/dl ve üstü
+| Trigliserit | 150 mg/dl ve üstü
+| HDL | Erkekte 40, kadında 50 mg/dl'nin altı
+| Kan basıncı | 130/85 mmHg ve üstü
+
+LDL ve total kolesterol ölçütler arasında **yoktur.** Kişi bu bozukluklardan biri için ilaç alıyorsa ölçütü karşılamış sayılır.
+
+@GORSEL b09_22.jpg | 0.58 | Metabolik sendromun beş ölçütü. (Obezite sunumu, s. 22)
+
+==Metabolik sendromlu hastada **adiponektin yükselmez, düşer.**== Beklenenler: leptin yüksek ve dirençli, bel çevresi geniş, ghrelin düşük (beden depo dolu olduğu için açlık sinyalini kısar), trigliserit yüksek.
+
+@YENISORULAR
+@YENISORU
+T: Ağızdan ve damardan glukoz
+S: Aynı kan glukozuna ulaşacak biçimde glukoz bir gün damardan, bir gün ağızdan veriliyor. Ağızdan verildiğinde insülin yanıtının daha yüksek olmasını hangisi açıklar?
+A) Glukozun karaciğerde yıkılması
+B) GIP ve GLP-1 salınımı
+C) Glukagonun artması
+D) Ghrelin artışı
+E) Somatostatin artışı
+D: B
+X: B doğru cevaptır. İnkretin etkisi: besin bağırsağa değince salınırlar.
+X: A insülini artırmaz. C ve D glukoz alımıyla azalır. E insülini baskılar.
+T: Ölçütleri saymak
+S: Bel çevresi 102 cm, açlık glukozu 108 mg/dl, trigliseridi 130 mg/dl, HDL'si 45 mg/dl, tansiyonu 125/80 mmHg olan 50 yaşındaki erkekte metabolik sendrom var mıdır?
+A) Evet, beş ölçütün beşi var
+B) Evet, üçü var
+C) Hayır, yalnız ikisi var
+D) Hayır, yalnız biri var
+E) LDL bilinmeden söylenemez
+D: C
+X: C doğru cevaptır. Bel (≥94) ve glukoz (≥100) tutar; TG <150, HDL ≥40 ve tansiyon <130/85 olduğu için diğer üçü tutmaz.
+X: E yanlıştır: LDL ölçüt değildir.
+@/YENISORU
+
+@OZET
+- **Ghrelin** mide fundusundan salınır, iştahı artırır; **adipositokin değildir.**
+- **İnkretinler: GIP ve GLP-1.** Glukoza bağımlı insülin artışı; GLP-1 ayrıca glukagonu azaltır, tokluk verir.
+- **Adiponektin** insülin duyarlılığını artırır, antiinflamatuvar ve antiaterojeniktir; **obezitede azalır.**
+- **Leptin** obezitede yüksektir, direnç vardır. TNF-α ve IL-6 insülin sinyalini bozar.
+- **Metabolik sendrom:** bel, glukoz, trigliserit, HDL, tansiyon; beşten üçü. Adiponektin yüksekliği **görülmez.**
+@/OZET
+
+@SORULAR
