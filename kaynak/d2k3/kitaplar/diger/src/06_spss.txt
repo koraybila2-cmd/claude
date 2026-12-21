@@ -1,0 +1,52 @@
+# Bölüm 6 · "Biyoistatistik uygulama" öğrenci notu ve sınav bilgisi (geçen yıl) | SPSS Uygulama Sınavı
+> Uygulama sınavı bilgisayar başında, yanıtlar kâğıda yazılarak yapılır. Üç menü yolunu ve **hangi soruda hangisinin** kullanıldığını bilmek yeter.
+Bilgiler geçen yılın öğrencilerinin derlediği notlardandır; bu yıl biçim değişebilir.
+
+## 6.1. Sınavın biçimi
+- Laboratuvarda SPSS ile hesaplanır, sonuç **kâğıda** yazılır.
+- **8 farklı grup** vardı; her grubun sorusu ve veri dosyası ayrıydı.
+- Genellikle **2 soru**; biri iki öncüllü olabilir. Bir **olasılık** sorusu çıkabilir.
+- Grafik çizdirme geçen yıl sorulmadı; yine de hazırlıklı olun.
+
+## 6.2. Hangi soru, hangi menü?
+| Soru | Menü |
+| "Yaşın ortalaması, ortancası, standart sapması, 10. persentili" | **Analyze → Descriptive Statistics → Frequencies → Statistics** |
+| "Hasta **ve** kontrol için **ayrı ayrı** ortalama" | Önce **Data → Split File → Compare groups**, sonra Frequencies |
+| "Hem sigara içen hem kilolu olma olasılığı", "sigara içtiği bilinenlerde..." | **Analyze → Descriptive Statistics → Crosstabs** |
+
+### Tanımlayıcı istatistik, adım adım
+1. **Analyze → Descriptive Statistics → Frequencies.**
+2. Nicel değişkeni (örn. yaş) sağ kutuya taşıyın.
+3. **Statistics**'e girin: Mean, Median, Mode, Std. deviation, Variance, Range, Minimum, Maximum, **S.E. mean**; Quartiles; Percentile(s) kutusuna 10, 90 gibi değerleri yazıp **Add**.
+4. **Continue.**
+5. **"Display frequency tables" kutusunu boşaltın**; nicel değişkende yüzlerce satırlık tablo gerekmez.
+6. **OK.**
+**Yorum:** 32 kişide P₁₀ = 37 ise kişilerin %10'unun yaşı 37 ve altındadır. Çarpıklık (Skewness) 0'dan uzaksa ortanca ve çeyrekleri yazın.
+
+### Split File: gruplara ayırmak
+1. **Data → Split File.**
+2. **Compare groups**'u işaretleyin.
+3. **Grup değişkenini** (hasta/kontrol, cinsiyet) kutuya taşıyın, **OK**.
+4. Artık **bütün** çözümlemeler gruplar için ayrı ayrı çıkar.
+5. İş bitince **Data → Split File → Reset**. Unutursanız sonraki sorular da bölünmüş çıkar.
+
+### Crosstabs: çapraz tablo
+1. **Analyze → Descriptive Statistics → Crosstabs.**
+2. Bir değişkeni **Row(s)**, ötekini **Column(s)** kutusuna koyun.
+3. **Cells → Percentages: Row, Column, Total** işaretleyin, Continue, OK.
+| Olasılık | Tablodaki yüzde |
+| Marjinal: P(kilolu) | Toplam satırındaki **% of Total** |
+| Birleşik: P(sigara **ve** kilolu) | Hücredeki **% of Total** |
+| Koşullu: P(kilolu / sigara) | Koşul satırdaysa hücredeki **% within satır** |
+!K SIK KARIŞTIRILAN NOKTA: **Crosstabs iki KATEGORİK değişkeni** sayar; **Split File** ise **NİCEL** bir değişkenin istatistiklerini gruplara ayırır. "Kadınların yaş ortalaması" → Split File. "Kadın ve sigara içen olma olasılığı" → Crosstabs.
+!K SIK KARIŞTIRILAN NOKTA: **Std. Deviation** (standart sapma) ile **Std. Error of Mean** (standart hata) çıktıda alt alta durur. Sorunun hangisini istediğini iki kez okuyun. Sağlama: standart hata × √n = standart sapma.
+= Ortalama ve persentil: Frequencies → Statistics.
+= Gruplara ayrı: Split File. Bittiğinde Reset.
+= Olasılık: Crosstabs + Cells yüzdeleri.
+!Q
+? YENİ | SPSS'te erkek ve kadınların ayrı ayrı ortanca AKŞ değerleri isteniyor. İlk adım hangisidir?
+* A) Crosstabs · B) Data → Split File → Compare groups · C) Graphs → Boxplot · D) Transform → Compute
++ B. Sonra Frequencies → Statistics → Median.
+? YENİ | Çıktıda Std. Deviation 14, N 49 okunuyor. Std. Error of Mean kaç olmalıdır?
+* A) 0,29 · B) 2 · C) 7 · D) 14
++ B. 14/√49 = 2.

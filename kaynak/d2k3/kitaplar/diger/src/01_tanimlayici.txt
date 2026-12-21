@@ -1,0 +1,88 @@
+# Bölüm 1 · Biyoistatistik, "Merkezi Eğilim ve Yaygınlık Ölçüleri" (geçen yıl) | Tanımlayıcı İstatistikler
+> Bir veri kümesi iki sayıyla anlatılır: **nerede toplanıyor** (merkez) ve **ne kadar yayılıyor** (yaygınlık). Hangi ikiliyi seçeceğinizi dağılımın biçimi belirler: simetrikse **ortalama + standart sapma**, çarpıksa **ortanca + çeyrekler**. Biyoistatistik sorularının yarısı bu cümleden çıkar.
+
+## 1.1. Merkezî eğilim ölçüleri
+| Ölçü | Ne zaman? | Uç değerden etkilenir mi? |
+| **Aritmetik ortalama** | Simetrik (normal) dağılım | **Evet** |
+| **Ortanca (medyan)** | **Çarpık dağılım**, uç değer varsa | **Hayır** |
+| **Tepe değeri (mod)** | En sık değer; en az kullanılan | **Hayır** |
+| Geometrik ortalama | Sürekli artan ya da azalan zaman serisi | |
+| Harmonik ortalama | **Dalgalanan** zaman serisi (mevsimsel) | |
+| Ağırlıklı ortalama | Farklı büyüklükte grupların birleştirilmesi | |
+**Örnek:** Dokuz hastanın açlık kan şekeri 80, 80, 95, 95, 95, 100, 100, 115, **1000** mg/dL. Ortalama **195,6**, ortanca **95**. 1000 çıkarılınca ortalama 95'e iner, ortanca yine 95'tir. Tek bir uç değer ortalamayı iki katına çıkarmıştır; ortanca yerinden oynamamıştır [[Merkezi Eğilim · s. 5-16]].
+**Ortancanın bulunması:** veriler sıralanır. n tekse **(n+1)/2**. değer; n çiftse **n/2 ve (n+2)/2**. değerlerin ortalaması. n = 10 ve 5. değer 95, 6. değer 99 ise ortanca 97'dir.
+**Mod:** her değer aynı sayıda yineleniyorsa mod **yoktur**; en sık iki değer varsa dağılım **iki tepelidir**.
+**Ağırlıklı ortalama:** her grubun ortalaması, birim sayısıyla çarpılır, toplanır, toplam birime bölünür: x̄_{w} = Σ(n_{i}·x̄_{i}) / Σn_{i}.
+
+## 1.2. Çarpıklık: üç ölçünün sırası
+| Dağılım | Kuyruk | Sıra | Veriler nerede yığılır? |
+| **Simetrik** | Yok | Ortalama = ortanca = mod | Ortada |
+| **Sağa (pozitif) çarpık** | **Sağda** | **Mod < ortanca < ortalama** | **Küçük** değerlerde |
+| **Sola (negatif) çarpık** | **Solda** | **Ortalama < ortanca < mod** | **Büyük** değerlerde |
+!F i1_19 w90 Çarpıklık ve merkez ölçüleri :: Sola çarpık, simetrik ve sağa çarpık dağılımda ortalama, ortanca ve tepe değerinin sırası. :: Merkezi Eğilim · s. 19
+!K SIK KARIŞTIRILAN NOKTA: Dağılım adını **kuyruktan** alır, tepeden değil. Uç değerler **ortalamayı** kuyruğa doğru çeker; ortalama kuyruk tarafında kalır. Ortanca her zaman ortadadır.
+
+## 1.3. Çeyrekler ve yüzdelikler
+Sıralı veriyi dörde bölen değerler **çeyreklerdir**: Q₁ (%25), **Q₂ = ortanca** (%50), Q₃ (%75). Yüzdeliklerle ilişkisi: P₂₅ = Q₁, P₅₀ = ortanca, P₇₅ = Q₃. Yeri **X(n·yüzde/100)** ile bulunur; sonuç buçukluysa iki komşu değerin ortalaması alınır.
+**Örnek (30 hasta, günlük kcal):** Q₁ = X(7,5) → 7. ve 8. değerin ortalaması (1850 + 1900)/2 = **1875**. Q₃ = X(22,5) → (2500 + 2600)/2 = **2550**. P₉₀ = X(27) = **2850** [[Merkezi Eğilim · s. 30-31]].
+**Yorum:** "10. persentil 4 mg" demek, birimlerin **%10'unun 4 mg ya da altında** olduğudur. 60 kişide bu 6 kişidir.
+!F i1_24 w55 Persentil eğrileri :: 0-3 yaş erkek çocuklarda boy persentil eğrileri; %50 eğrisi ortancadır. :: Merkezi Eğilim · s. 24
+
+## 1.4. Yaygınlık ölçüleri
+| Ölçü | Formül | Uç değerden etkilenir mi? | Not |
+| **Dağılım aralığı (R)** | En büyük – en küçük | **Evet, en çok** | Yalnız 2 değere bakar, kabadır |
+| **Kartiller arası genişlik (KAG)** | Q₃ – Q₁ | **Hayır** | Ortadaki %50; ortancayla kullanılır |
+| Varyans (s²) | Σ(x–x̄)² / (n–1) | Evet | Birimi karedir |
+| **Standart sapma (s)** | √varyans | Evet | Ortalamayla kullanılır; **çarpık dağılımda kullanılmaz** |
+| **Standart hata** | **s / √n** | Evet | **Ortalamanın** toplum ortalamasını tahmin hatası |
+| **Değişim katsayısı (DK)** | (s / x̄) × 100 | Evet | **Birimleri farklı** dağılımları karşılaştırır |
+!F i1_38 w70 Kartiller arası genişlik :: KAG, ortadaki %50'nin genişliğidir; sağdaki dağılım daha yaygındır. :: Merkezi Eğilim · s. 38
+### Standart sapma, adım adım
+Ağrı skorları 2, 5, 3, 7, 5, 8; ortalama 5. Farklar –3, 0, –2, 2, 0, 3; kareleri 9, 0, 4, 4, 0, 9, toplam **26**. Örneklemde **n – 1**'e bölünür: 26/5 = 5,2; karekökü **2,28**. Aynı ortalamalı ikinci grupta s = 1,10 ise ilk grup daha **yaygındır** [[Merkezi Eğilim · s. 44-47]].
+### Standart sapma ile standart hata
+| | Standart sapma | Standart hata |
+| Neyi anlatır? | **Bireylerin** ortalama çevresindeki dağılımını | **Örneklem ortalamalarının** toplumdaki dağılımını |
+| n büyürse | Belirgin değişmez | **Küçülür** |
+!K SIK KARIŞTIRILAN NOKTA: Standart sapması 10, n'i 100 olan grubun standart hatası 10/√100 = **1**'dir. Uygulama sınavında en çok bu iki satır karıştırılır: SPSS çıktısında "Std. Deviation" ve "Std. Error of Mean" ayrı satırlardır.
+### Normal dağılımın sihirli sayıları
+| Aralık | Gözlemlerin payı |
+| x̄ ± **1** s | %68,26 |
+| x̄ ± **1,96** s | **%95** |
+| x̄ ± **2,58** s | **%99** |
+| x̄ ± **3,28** s | %99,9 |
+!P i1_50 1 Yüzde 95 aralığı :: Normal dağılımda gözlemlerin %95'i ortalama ± 1,96 standart sapma arasındadır. :: Merkezi Eğilim · s. 50
+!P i1_58 1 Değişim katsayısı ve biçim :: DK büyüdükçe eğri basıklaşır. :: Merkezi Eğilim · s. 58
+### Değişim katsayısı
+Kan basıncı 109,7 ± 15,8 mmHg, hemoglobin 15,5 ± 3,4. Standart sapması büyük olan kan basıncıdır; ama DK'ler **%14,4** ve **%21,9**'dur: **hemoglobin daha değişkendir**.
+| DK | Yorum | Normallik |
+| < %10 | Çok düşük değişkenlik | Normale yakın |
+| %10-20 | Orta | Normal |
+| %20-30 | Yüksek | Uzaklaşmış |
+| ≥ %30 | Çok yüksek | Normal değil |
+= Uç değerden etkilenmeyenler: **ortanca, mod, çeyrekler, KAG**.
+= Sağa çarpık: mod < ortanca < ortalama. Sola çarpık: tersi.
+= Standart hata = s/√n; n arttıkça küçülür.
+= %95: 1,96; %99: 2,58; %99,9: 3,28.
+= Birim farklıysa DK ile karşılaştır.
+!Q
+? 2024-2025 | Hangileri uç değerlerden etkilenmez? 1) Standart sapma, 2) Değişim katsayısı, 3) Medyan, 4) Mod, 5) Aritmetik ortalama
++ 3 ve 4. (Şıklar kaynakta yoktur; öğrenci "çeyrekler" seçeneğini de anımsamıştır, o da etkilenmez.)
+~ Standart sapma ve değişim katsayısı ortalamadan hesaplandığı için onunla birlikte bozulur.
+@ 2024-2025 3. Kurul, biyoistatistik
+? 2025-2026 | Kontrol grubunda n = 60, ortanca 12,48, mod 10, en küçük 2, en büyük 60; hasta grubunda n = 90, ortanca 15, mod 6, en küçük 1,5, en büyük 65. Kontrolün 10. persentili 4 mg'dır. Hangileri yanlıştır? I. Kontrol daha yaygındır. II. Hasta grubu sola çarpıktır. III. Hasta grubundan 6 kişinin CRP'si 4 ya da altındadır. IV. Kontrolün modu 6'dır. V. Hasta grubunun değişim aralığı daha fazladır.
+* A) Yalnız I · B) I ve II · C) Yalnız IV · D) I, II, III ve IV · E) Yalnız V
++ D. Yalnız V doğrudur: 65 – 1,5 = **63,5**; kontrolde 60 – 2 = **58**.
+~ I: aralığa göre hasta grubu daha yaygındır. II: mod (6) < ortanca (15) olduğu için **sağa** çarpıktır. III: 4 mg **kontrol** grubunun 10. persentilidir (60 kişinin %10'u = 6 kişi, ama kontrolde). IV: kontrolün modu **10**'dur, 6 hastalarındır.
+@ 2025-2026 3. Kurul, biyoistatistik 4
+? 2023-2024 | 1000 kişilik gruptan 100 kişi alınıyor. X: ortalama 100, s = 10. Y: ortalama 9, s = 3. Hangisi yanlıştır? 1) Y grubuna ait değişkenler yanlış hesaplanmıştır. 2) X'in standart hatası Y'den büyüktür. 3) X daha homojen yayılmıştır. 4) Y, X'e göre daha homojen yayılmıştır.
+* A) 1 ve 3 · B) 1, 2, 3 · C) 3 ve 4 · D) 1, 2, 4 · E) 2 ve 4
++~ 1 ve 4 yanlıştır; bu ikili şıklarda yoktur. Şıklar eksik ya da hatalı aktarılmış olmalıdır, hesabı öğrenin.
+~ Standart hata: X = 10/√100 = **1**, Y = 3/√100 = **0,3** → 2 doğru. DK: X = **%10**, Y = **%33** → X daha homojen; 3 doğru, 4 yanlış.
+@ 2023-2024 3. Kurul, biyoistatistik 3
+? YENİ | Bir ölçümde ortalama 50, standart sapma 12, n = 144'tür. Toplum ortalamasının %95 güven aralığı nedir?
+* A) 26,5 – 73,5 · B) 48,04 – 51,96 · C) 49 – 51 · D) 47,42 – 52,58
++ B. Standart hata 12/√144 = 1; 50 ± 1,96 × 1.
+~ A, standart sapmayla kurulan **bireylerin** aralığıdır. D %99 aralığıdır.
+? YENİ | Hastanede yatış süreleri 2, 3, 3, 4, 5, 6, 40 gündür. Uygun özet hangisidir?
+* A) Ortalama ± standart sapma · B) Ortanca ve çeyrekler · C) Ortalama ± standart hata · D) Yalnız mod
++ B. 40 uç değerdir, dağılım sağa çarpıktır; ortanca 4 gündür.

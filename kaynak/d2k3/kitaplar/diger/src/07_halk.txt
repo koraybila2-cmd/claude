@@ -1,0 +1,58 @@
+# Bölüm 7 · Halk Sağlığı, "İntihal Programları" sunumu, örnek makale ve hakem formu (geçen yıl) | Bilimsel Makale Yazımı ve İntihal
+> Aynı soru iki yıl üst üste geldi: **makalenin amacı nereye yazılır?** Yanıt: **giriş bölümünün sonuna**. Geri kalan sorular da "hangi bilgi hangi bölümde?" biçimindedir; aşağıdaki tablo yeter.
+Bu yıl halk sağlığı klasörü henüz boştur; bölüm geçen yılın üç belgesine dayanır.
+
+## 7.1. Makalenin iskeleti
+| Bölüm | İçinde ne var? | İçinde ne YOK? |
+| **Başlık** | Konuyu kısa, açık yansıtır | |
+| **Özet + anahtar kelimeler** | Amaç, yöntem, bulgu, sonuç; Türkçe ve İngilizce uyumlu | Kaynak |
+| **Giriş** | Kuramsal bilgi, eldeki kanıt, boşluk; **son paragrafta AMAÇ** | Bulgular |
+| **Gereç ve yöntem** | **Araştırmanın yeri ve tarihi, tipi, evren ve örneklem, değişkenler, veri toplama, istatistiksel analiz, ETİK KURUL izni** | **Çıkar çatışması**, bulgu |
+| **Bulgular** | Sayılar, tablolar, p değerleri; **yorumsuz** | Yorum, kaynakla karşılaştırma |
+| **Tartışma** | Bulguların literatürle karşılaştırılması, nedenleri, güçlü yanlar ve kısıtlılıklar | Yeni bulgu |
+| **Sonuç ve öneriler** | Amaca yanıt, uygulanabilir öneri | |
+| **Sonda** | **Çıkar çatışması**, maddi destek, teşekkür, kaynaklar | |
+!H SINAVDA SORULDU: "Gereç-yöntemde **yer almaz**" → **çıkar çatışması** (2025-2026). "Amaç nereye?" → **giriş kısmının son bölümü** (2024-2025, 2025-2026).
+
+## 7.2. Bir makaleyi hakem gözüyle okumak
+Derste değerlendirilen örnek çalışma, bir ilçedeki annelerin bebek beslenmesi uygulamalarını inceleyen kesitsel bir araştırmaydı. Metnin üzerindeki eleştiriler sık yapılan yanlışların listesidir:
+- **Başlık açık değil**; "durumları" sözcüğü neyin ölçüldüğünü söylemiyor.
+- Amaçta "bilgi, tutum, davranış" deniyor ama **bilgi ve tutum ölçülmemiş**.
+- Bulguda bir grubun yüzdesi verilip **karşılaştırma grubu yazılmamış**.
+- "Anlamlı fark vardır" denmiş, **yönü** söylenmemiş.
+- Tartışmada fark, çalışmada **etkisiz çıkmış** bir değişkene bağlanmış.
+- Bağımlı değişken net değil.
+**Hakem formunun ölçütleri** de aynı sırayı izler: başlık-içerik uyumu, özetin tamlığı, amacın açıklığı, yöntemin amaca uygunluğu, bulguların düzeni, **tartışmada bulguların yinelenmemesi**, tablo ve şekillerin yalınlığı, kaynakların güncelliği, **metindeki her kaynağın kaynakçada, kaynakçadaki her kaynağın metinde** bulunması, özgünlük ve dil. Karar dört seçenektir: olduğu gibi yayımlanır, düzeltmeyle yayımlanır (yeniden görülerek ya da görülmeden), yayımlanamaz.
+
+## 7.3. Aşırma (intihal)
+**Aşırma (plagiarism)**: başkasının fikrini, buluşunu, cümlesini kendine aitmiş gibi göstermek.
+- Bir kaynaktan **6-8 sözcükten fazlasını art arda** aynen almak, **atıf yapılsa bile** aşırmadır; tırnak ya da kendi cümlesi gerekir.
+- **Kendinden aşırma (self-plagiarism)**: yazarın eski makalesini yeniden kullanması; önceki derginin telif hakkını da çiğner.
+- Benzerlik oranı için editörlerin kullandığı sınır **%20**, bazılarında **%10**'dur.
+- Sonucu: makale **geri çekilir**, durum editöre bildirilir.
+| Program | Kullanım |
+| **iThenticate** | Makale ve tez; araştırmacılar için |
+| **Turnitin** | Öğrenci ödevleri ve tezler; sınıf ve ödev tanımlanır |
+| Viper, PlagScan, Grammarly | Ücretli ya da ücretsiz öteki tarayıcılar |
+| **EndNote** | İntihal değil, **kaynak yönetimi** programı |
+!K SIK KARIŞTIRILAN NOKTA: Benzerlik raporu **intihal kararı değildir**; kaynakça ve alıntılar süzülüp metin insan gözüyle okunur.
+!K KLİNİK BİLGİ: Öteki yayın etiği ihlalleri: **uydurma** (olmayan veri), **çarpıtma** (veriyi değiştirme), **dilimleme** (bir çalışmayı parçalara bölme), **yinelenen yayın**, **haksız yazarlık**. Türk Tabipleri Birliği kuralları Madde 44: çalışmaya fiilen katılmayanın adı yayında yer alamaz.
+= Amaç: girişin sonu. Etik kurul: yöntem. Çıkar çatışması: makalenin sonu.
+= Bulgularda yorum, tartışmada yeni bulgu olmaz.
+= 6-8 sözcükten fazlası art arda aynen: aşırma. Sınır %20 (bazılarında %10).
+= EndNote kaynak düzenler, intihal taramaz.
+!Q
+? 2025-2026 | Makalelerin materyal/metot bölümünde hangisi yer almaz?
+* A) Etik kurul izni · B) Çıkar çatışması · C) İstatistiksel analiz yöntemleri · D) Evren ve örneklem sayısı · E) Araştırmanın yapıldığı yer
++ B. Makalenin sonunda, kaynaklardan önce bildirilir.
+@ 2025-2026 3. Kurul, halk sağlığı 1
+? 2025-2026 | Makalenin amaç kısmı hangi bölüme yazılır? (2024-2025'te de soruldu)
+* A) Giriş kısmının son bölümüne · B) Tartışma kısmına · C) Materyal/metot bölümüne · D) Tartışma bölümüne · E) Sonuç bölümüne
++ A.
+@ 2025-2026 3. Kurul, halk sağlığı 2; 2024-2025 3. Kurul
+? YENİ | Araştırmacı bir makalenin üç cümlesini aynen alıp sonuna kaynak numarası koyuyor, tırnak kullanmıyor. Bu durum nedir?
+* A) Doğru atıf · B) Aşırma · C) Uydurma · D) Dilimleme
++ B. Atıf yapmak, sözcükleri aynen almayı haklı kılmaz.
+? YENİ | "Bizim çalışmamızdaki oran TNSA verisinden yüksektir; bunun nedeni eğitim programı olabilir" cümlesi hangi bölümdedir?
+* A) Giriş · B) Yöntem · C) Bulgular · D) Tartışma
++ D. Karşılaştırma ve yorum tartışmadadır.

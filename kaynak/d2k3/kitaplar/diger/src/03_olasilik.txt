@@ -1,0 +1,49 @@
+# Bölüm 3 · Biyoistatistik, "Olasılık" (geçen yıl) | Olasılık
+> Bütün sorular bir 2×2 tablodan gelir ve tek hata yapılır: **paydayı yanlış seçmek**. "Bilindiğine göre" ya da P(A/B) biçiminde bir bölü çizgisi gördüğünüzde payda bütün grup değil, **bilinen satır ya da sütundur**.
+
+## 3.1. Temel kavramlar
+P = **elverişli durum / tüm durumlar**; 0 ile 1 arasındadır. Sağlık olayları, aynı koşulda farklı sonuç verebildikleri için **rastgele olaylardır** [[Olasılık · s. 2-10]].
+| Kavram | Anlam | Hesap |
+| Olanaksız olay | Hiç gerçekleşmez | P = 0 |
+| Kesin olay | Her zaman gerçekleşir | P = 1 |
+| **Ayrık olaylar** | Birlikte olamaz | P(A veya B) = P(A) + P(B) |
+| **Birlikte olabilen** | Kesişim var | P(A veya B) = P(A) + P(B) **– P(A,B)** |
+| Eş olasılıklı | Hepsinin şansı eşit | 1/k |
+| **Bağımsız** | Biri ötekini etkilemez | **P(A,B) = P(A) × P(B)** |
+| Bağımlı | Etkiler | P(A,B) ≠ P(A) × P(B) |
+**Örnek (veya):** 200 çocuğun 30'unda alerji, 20'sinde astım, 8'inde ikisi var. Alerji **veya** astım: 0,15 + 0,10 – 0,04 = **0,21**. Kesişim çıkarılmazsa 8 çocuk iki kez sayılır.
+
+## 3.2. Üç olasılık, bir tablo
+| Diyet | Kilo verdi | Vermedi | Toplam |
+| Düşük karbonhidrat (DK) | **60** | 90 | **150** |
+| Düşük yağ (DY) | 27 | 63 | 90 |
+| **Toplam** | **87** | 153 | **240** |
+
+| Tür | Soru dili | Hesap |
+| **Marjinal** | "Rastgele kişinin kilo vermiş olma olasılığı" | 87 / **240** = 0,36 |
+| **Birleşik** | "**Hem** DY yapan **hem** kilo veren" | 27 / **240** = 0,11 |
+| **Koşullu** | "DK yaptığı **bilindiğine göre** kilo verme" P(Verdi / DK) | 60 / **150** = **0,40** |
+| Koşullu, ters | "Kilo vermediği bilindiğine göre DY" P(DY / Vermedi) | 63 / **153** = 0,41 |
+**Koşullu olasılık:** P(A/B) = P(A,B) / P(B). Toplamlar sadeleşir, geriye **koşulun toplamı** payda olarak kalır.
+!K SIK KARIŞTIRILAN NOKTA: P(A/B) ile P(B/A) **aynı değildir**. "Hiperglisemisi olanlarda insülin direnci" ile "insülin direnci olanlarda hiperglisemi" farklı paydalar ister.
+= Payda: marjinal ve birleşikte **genel toplam**, koşulluda **koşulun toplamı**.
+= Veya: topla, kesişimi çıkar. Bağımsız ve: çarp.
+= Bağımsızlık sınaması: P(A,B) = P(A) × P(B) mi?
+!Q
+? 2025-2026 | 260 erişkinde: insülin direnci var – normal 111, hiperglisemi 29 (toplam 140); insülin direnci yok – normal 39, hiperglisemi 81 (toplam 120); sütun toplamları 150 ve 110. P(Var / Hiperglisemi) = ?
+* A) 29/110 · B) 39/150 · C) 81/120 · D) 29/140 · E) 81/110
++ A. Koşul "hiperglisemi": payda hiperglisemi sütununun toplamı **110**, pay bu sütundaki "var" **29**.
+~ D koşulu ters çevirir: P(Hiperglisemi / Var). E, "yok" olasılığıdır.
+@ 2025-2026 3. Kurul, biyoistatistik 7
+? Sunum sorusu | 600 kişide: alkol var – stres var 180, yok 160 (340); alkol yok – stres var 80, yok 180 (260). Stresli olduğu bilinen birinin alkol **kullanmama** olasılığı kaçtır?
+* A) 80/600 · B) 80/340 · C) 80/260 · D) 180/260
++ C. Stresli toplamı 180 + 80 = **260**; 80/260 = 0,31.
+@ Olasılık sunumu, s. 24-25
+? Sunum sorusu | 300 kişide BKİ ve anemi: normal 40/50, kilolu 20/85, obez 10/95 (var/yok). Kilolu olduğu bilinen kişinin anemik **olmama** olasılığı kaçtır?
+* A) 85/300 · B) 85/230 · C) 85/105 · D) 20/105
++ C. 85/105 = 0,81.
+@ Olasılık sunumu, s. 22-23
+? YENİ | Bir toplumda sigara içme olasılığı 0,30, hipertansiyon olasılığı 0,20'dir. Olaylar bağımsızsa ikisinin birlikte görülme olasılığı kaçtır?
+* A) 0,50 · B) 0,44 · C) 0,06 · D) 0,10
++ C. 0,30 × 0,20.
+~ B "veya" sonucudur: 0,30 + 0,20 – 0,06.

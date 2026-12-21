@@ -1,0 +1,68 @@
+# Bölüm 4 · Biyoistatistik, "Örnekleme Yöntemleri" (geçen yıl) | Örnekleme
+> Her örnekleme yöntemi bir **toplum sorununa** yanıttır: küçükse basit rastgele, büyük ve listeliyse sistematik, **türdeş değilse tabakalı**, listesiz ve dağınıksa küme. Sorudaki ipucu kelimeyi bulun, yöntemi yazın.
+
+## 4.1. Temel kavramlar
+| Terim | Anlam |
+| **Toplum (evren)** | İncelenen özelliği gösteren bütün birimler |
+| **Örneklem** | Toplumu **temsil eden** nitelik ve sayıdaki grup |
+| **Toplum çerçevesi** | Birimlerin seçileceği **liste ya da kayıt** (örn. aile hekimliği nüfus listesi) |
+| Parametre / istatistik | Toplumun değeri / örneklemin değeri |
+| **Kesinlik (d)** | İstatistik ile parametre arasında kabul edilen fark |
+**Tam sayım** her birimi inceler; para, zaman ve uzman yetmediği için çoğu kez olanaksızdır [[Örnekleme · s. 2-16]].
+**İyi örneklemin dört koşulu:** yeterli büyüklük, **yansız** seçim, topluma **benzer yapı**, olasılıklı yöntem.
+!F i1_53 w50 Toplum ve örneklem :: Toplumdan örneklem seçilir, örneklemden topluma istatistiksel çıkarım yapılır. :: Merkezi Eğilim · s. 53
+
+## 4.2. Kaç kişi?
+| **ÇOK** örnek gerekir | **AZ** örnek yeter |
+| **Nadir** hastalık | Sık görülen (prevalansı yüksek) hastalık |
+| **Heterojen** dağılım | Homojen dağılım |
+| Yüksek güven (**%99,9**) | %95 güven |
+| **Küçük** hata payı (d) | Yaklaşık sonuç yeterli |
+| Ucuz, kısa araştırma | Pahalı, uzun, emek isteyen araştırma |
+| Yinelenen deneme | Yeni yöntem geliştirme |
+**Standart hatayı küçültmenin iki yolu:** daha uygun yöntem ve **daha büyük örneklem**. Standart hata tümüyle yok olmaz; ancak tam sayımda olmaz.
+**Güven aralığı:** x̄ ± z × standart hata. Ortalaması 50 olan iki çalışmadan standart hatası 5 olan **40,2-59,8**, 9 olan **32,4-67,6** aralığını verir: küçük standart hata, dar aralık.
+
+## 4.3. Olasılıklı yöntemler
+| Yöntem | Ne zaman? | Nasıl? |
+| **Basit rastgele** | Toplum **küçük** (N < 1000), **türdeş**, listeli | Kura, rastgele sayılar tablosu |
+| **Sistematik** | Toplum **büyük**, listeli (dosya, defter) | **k = N/n**; 1-k arası rastgele başlangıç, sonra **her k'inci** |
+| **Tabakalı** | Toplum **türdeş DEĞİL** (yaş, eğitim, sınıf etkiler) | Tabakalara ayır, her tabakadan **büyüklüğüyle orantılı** seç |
+| **Küme** | Çok büyük, **dağınık**, **listesiz** | Kümeleri (mahalle, ASM) rastgele seç, içindeki **herkesi** al |
+!K SIK KARIŞTIRILAN NOKTA: **Tabaka**: içi **homojen**, tabakalar arası **heterojen**; **her tabakadan** birim alınır. **Küme**: içi **heterojen** olmalı ki toplumu temsil etsin; yalnız **seçilen kümelerden** alınır. Küme sayısı çok, küme küçük olursa standart hata düşer.
+### Hesaplar
+**Sistematik:** 200 hastadan 40 seçilecek → k = 200/40 = **5**. 1-5 arasından 3 çıktıysa: 3, 8, 13, ..., 198.
+**Tabakalı:** tabaka payı = **n × (Nᵢ / N)**. 240 öğrencinin 90'ı dengeli besleniyor, 60 kişi seçilecek: 60 × 90/240 ≈ **23**.
+
+## 4.4. Olasılıksız yöntemler
+Seçilme şansları eşit değildir; **sonuç topluma genellenemez**.
+| Yöntem | Özellik | Örnek |
+| **Kota** | Tabakaya benzer ama kişiyi **araştırmacı seçer**; sayı dolunca biter | Mide yanması olan ilk 40 hasta |
+| **Kartopu** | Bir kişi **bir sonrakini** gösterir | Uyuşturucu kullananlar gibi **gizli** gruplar |
+= Türdeş değil → tabakalı. Büyük, listeli → sistematik. Listesiz, dağınık → küme. Gizli grup → kartopu.
+= Tabaka payı = n × Nᵢ/N. Sistematik aralık = N/n.
+= Çok örnek: nadir, heterojen, %99,9, küçük d, ucuz.
+!Q
+? 2025-2026 | Şehirde 18-30 yaş 100.000, 31-50 yaş 150.000, 51 yaş üstü 50.000 kişi var. Örneklem 2400 ise 51 yaş üstünden kaç kişi seçilmelidir?
+* A) 100 · B) 150 · C) 300 · D) 400 · E) 80
++ D. Toplam 300.000; pay 50.000/300.000 = 1/6; 2400/6 = **400**.
+~ Ötekiler: 18-30 yaştan 800, 31-50 yaştan 1200.
+@ 2025-2026 3. Kurul, biyoistatistik 5
+? 2025-2026 | Hangi durumda daha fazla örnek alınması gerekir?
+* A) %99,9 güven aralığı ile tahmin istendiğinde · B) Hastalık homojen dağıldığında · C) Prevalansı yüksek hastalıkta · D) Araştırma pahalı, uzun ve emek gerektirdiğinde · E) Yaklaşık sonuç yeterli olduğunda
++ A. Güven arttıkça birim sayısı artar.
+~ B, C, D ve E'nin hepsi **az** örnek gerektiren durumlardır.
+@ 2025-2026 3. Kurul, biyoistatistik 6
+? 2023-2024 | 25 yaşındaki 150.000 kişinin organ bağışına bakışı inceleniyor, 1000 kişi alınacak. Eğitim düzeyi heterojen olduğuna göre hangi yöntem kullanılmalı?
+* A) Basit rastgele · B) Kota · C) Tabakalı · D) Sistematik · E) Küme
++ C. "Heterojen" sözcüğü tabakalıyı gösterir; tabaka eğitim düzeyidir.
+~ A ve D herkesi aynı özellikte sayar. B olasılıksızdır.
+@ 2023-2024 3. Kurul, biyoistatistik 1
+? 2024-2025 | Örnekleme ile ilgili hangisi yanlıştır?
+* A) En az 100 kişi örneklem olarak alınmalıdır · B) Ekonomiktir, zamandan tasarruf sağlar · C) Yeterli örneklem alınırsa topluma genellenebilir
++ A. Sabit bir alt sınır yoktur; büyüklük prevalansa, güven düzeyine ve hata payına göre hesaplanır. (Öteki şıklar kaynakta yok.)
+@ 2024-2025 3. Kurul, biyoistatistik
+? YENİ | İldeki 80 aile sağlığı merkezinden rastgele 10'u seçiliyor ve kayıtlı herkes inceleniyor. Yöntem hangisidir?
+* A) Tabakalı · B) Küme · C) Sistematik · D) Kota
++ B. Birimler değil merkezler rastgele seçilmiştir.
+~ Her merkezden orantılı sayıda kişi alınsaydı tabakalı olurdu.

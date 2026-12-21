@@ -1,0 +1,89 @@
+# Bölüm 2 · Biyoistatistik, "Tablo ve Grafik Yöntemleri" (geçen yıl) | Tablo ve Grafikler
+> Hangi değişkene hangi grafik? Bu tek tablo, bölümün en çok sorulan kısmıdır. İkinci sırada **kutu grafiğini okumak** gelir: 2025-2026'da hem kutu grafiği hem histogram soruldu.
+
+## 2.1. Tablo kuralları ve türleri
+- Tablonun **başlığı** olur: veri nereden, hangi zaman, hangi değişken.
+- Birim, kısaltma ve simge açıklanır.
+- **n < 50 ise yüzde verilmez**, yalnız frekans yazılır.
+- Çok geniş ve uzun olmaz; gerekirse bölünür [[Tablo ve Grafik · s. 2-3]].
+| Tür | Ne gösterir? |
+| **İki sütunlu basit** | Bir değişkenin frekans dağılımı |
+| **2×2** | İkişer kategorili iki değişken |
+| **r×c** | r satırlı, c sütunlu iki değişken |
+| **r×c×k** | Üç değişken; üçüncüsü **katman** (örn. cinsiyet) |
+| **İlişki tablosu** | İki **sıralı** değişkenin ilişkisi (doz – iyileşme süresi) |
+
+## 2.2. Grafik kuralları
+- Kısa ve anlaşılır **başlık** (altta ya da üstte).
+- **X ekseni değişkeni, Y ekseni frekans ya da yüzdeyi** gösterir.
+- Ölçü birimi ve işaretler açıklanır.
+- Karışık olmaz.
+- **Dayandığı tabloyla birlikte** sunulur.
+- Eksenler **sıfırdan** başlar; olmuyorsa **kesme** işareti konur.
+!H SINAVDA SORULDU: 2025-2026 sorusunda iki kural tersine çevrildi: eksenlerin yeri değiştirildi, "tablosuz sunulmalı" yazıldı. İkisi de yanlıştır.
+
+## 2.3. Hangi veri, hangi grafik?
+| Grafik | Değişken | Anahtar özellik |
+| **Çubuk** | **İsimsel, sıralı** | Çubuklar **ayrıktır**; enin anlamı yok |
+| **Daire** | İsimsel, sıralı | Payı **açıyla** gösterir: yüzde × 3,6° |
+| **Histogram** | **Sürekli** (sınıflanmış) | Çubuklar **bitişiktir** |
+| **Çizgi** | Zaman içindeki değişim | Eğilim |
+| **Güven aralığı (error bar)** | Nicel, **simetrik** | Ortalama ± z × s |
+| **Kutu (box-plot)** | Nicel, **çarpık** | **Ortanca**, Q₁, Q₃, sapan değer |
+| **İlişki (scatter)** | **İki nicel** değişken | İlişkinin yönü ve gücü |
+!P i2_23 1 Çubuk grafik :: Çubuk grafik: isimsel değişken, ayrık çubuklar. :: Tablo ve Grafik · s. 23
+!P i2_29 1 Daire grafiği :: Daire grafiği: %40'lık dilim 144 derecedir. :: Tablo ve Grafik · s. 29
+
+!P i2_36 1 Çizgi grafik :: Çizgi grafik: obezite prevalansının yıllara göre değişimi. :: Tablo ve Grafik · s. 36
+!P i2_44 1 Güven aralığı grafiği :: Güven aralığı grafiği: nokta ortalamayı, çizgi %95 aralığını gösterir. :: Tablo ve Grafik · s. 44
+!K SIK KARIŞTIRILAN NOKTA: **Çubuk ile histogram.** Çubuklar arasında boşluk varsa kategori, yoksa sürekli değişken vardır. Histogramda sayı yerine yüzde yazmak grafiğin **biçimini değiştirmez**.
+
+## 2.4. Histogram okumak
+Önce tepeyi, sonra kuyruğu bulun; dağılımın adını kuyruğun yönü verir.
+!P i2_33 1 Sağa çarpık histogram :: Sağa (pozitif) çarpık: tepe solda, kuyruk sağda. :: Tablo ve Grafik · s. 33
+!P i2_34 1 Sola çarpık histogram :: Sola (negatif) çarpık: tepe sağda, kuyruk solda. :: Tablo ve Grafik · s. 34
+Sola çarpıkta büyük değerlerde yığılma vardır; Q₁ ile Q₂ arası, Q₂ ile Q₃ arasından **uzundur** (kuyruk solda).
+
+## 2.5. Kutu grafiği okumak
+!F i2_47 w70 Kutu grafiğinin öğeleri :: Kutu grafiği: Q1, medyan, Q3, bıyıklar ve sapan değerler. :: Tablo ve Grafik · s. 47
+1. Kutunun **alt kenarı Q₁**, **çizgisi ortanca**, **üst kenarı Q₃**'tür. Kutunun boyu KAG'dir ve verinin **ortadaki %50**'sini tutar.
+2. Bıyıklar **aşırı olmayan** en küçük ve en büyük değerdir (Q₁ – 1,5 KAG, Q₃ + 1,5 KAG sınırı içinde).
+3. Bıyığın dışındaki küçük daire aşırı, yıldız çok aşırı (sapan) değerdir.
+4. Ortanca kutunun **altına** yakınsa dağılım **sağa**, **üstüne** yakınsa **sola** çarpıktır.
+!F i2_51 w65 Eğri ve kutu karşılıkları :: Çarpıklığın eğride ve kutuda görünüşü. :: Tablo ve Grafik · s. 51
+!K SIK KARIŞTIRILAN NOKTA: Kutu grafiği **ortalamayı göstermez**. "Ortalama kutunun ortasındaki çizgidir" yanlıştır, çizgi **ortancadır**.
+
+## 2.6. İlişki grafiği
+!F i2_56 w75 İlişki türleri :: Pozitif doğrusal, negatif doğrusal ilişki ve ilişkisizlik. :: Tablo ve Grafik · s. 56
+Her birey bir noktadır (x, y). Noktalar sol alttan sağ üste gidiyorsa ilişki **pozitif**, tersi **negatif**; dağınık bulut **ilişki yok** demektir.
+= Kategori → çubuk ya da daire. Sürekli → histogram. Zaman → çizgi. İki nicel → ilişki.
+= Simetrik → ortalama ve güven aralığı. Çarpık → ortanca ve kutu.
+= X değişken, Y frekans; tabloyla birlikte; sıfırdan başlar.
+= Kutu çizgisi ortancadır; boyu KAG; dışarıdaki noktalar sapan değer.
+### Sınav sorularının grafikleri
+Aşağıdaki iki grafik 2025-2026 sınavındandır; önce kendiniz yorumlayın, sonra soruya geçin.
+!P s_kutu 1.3 2025-2026 kutu grafiği sorusu :: Soru 1'in grafiği: vejetaryen ve vejetaryen olmayanlarda hemoglobin. :: 2025-2026 3. Kurul, biyoistatistik 1
+!P s_hist 1.1 2025-2026 histogram sorusu :: Soru 2'nin grafiği: yaş değişkeninin histogramı. :: 2025-2026 3. Kurul, biyoistatistik 2
+!Q
+? 2025-2026 | Kutu grafiğine göre hangileri doğrudur? I. Vejetaryenlerde tepe değeri ortalamaya yaklaşık eşittir. II. Vejetaryen olmayanlarda tepe değeri < ortanca < ortalama. III. Vejetaryenlerin 75. persentili, olmayanların 25. persentiline eşittir. IV. Vejetaryenlerde sapan değer vardır. V. Vejetaryen olmayanlarda büyük değerlerde yığılma vardır.
+* A) I-III-IV · B) III-V · C) I-II-V · D) II-III-IV · E) I-III-V
++~ C. I ve II kesin doğrudur, ikisini birlikte taşıyan tek şık C'dir.
+~ I: sol kutuda çizgi ortadadır, dağılım simetriktir. II: sağ kutuda ortanca **alta** yakın, üst bıyık uzundur: **sağa çarpık**. III: çizimde 60 ile ≈56, eşit değildir. IV: sol kutuda sapan değer yoktur. V sözcük anlamıyla **tartışmalıdır**: sağa çarpık dağılımda yığılma küçük değerlerdedir; soruyu hazırlayan büyük olasılıkla dağılımın yukarı uzanmasını kastetmiştir.
+@ 2025-2026 3. Kurul, biyoistatistik 1
+? 2025-2026 | Yaş histogramı ile ilgili hangileri doğrudur? I. Pozitif eğrilik gösterir. II. Ortalama < medyan < mod. III. Q₂–Q₁ farkı Q₃–Q₂ farkından büyüktür. IV. En uygun merkezî ölçü standart sapmadır. V. Büyük değerlerde yığılma vardır.
+* A) I ve III · B) II, III ve V · C) II ve V · D) I, III ve IV · E) III, IV ve V
++ B. Tepe sağda, kuyruk soldadır: **sola (negatif) çarpık**.
+~ I tersidir. III: kuyruk solda olduğu için alt çeyrekler daha geniştir. IV iki kez yanlıştır: standart sapma merkez değil **yaygınlık** ölçüsüdür ve çarpık dağılımda kullanılmaz.
+@ 2025-2026 3. Kurul, biyoistatistik 2
+? 2025-2026 | Grafik hazırlarken hangileri doğrudur? I. Başlık olayı kısa ve anlaşılır tanımlamalıdır. II. Yatay eksende frekans, dikey eksende kategori gösterilmelidir. III. Birim ve kısaltmalar açıklanmalıdır. IV. Grafik tablosuz, tek başına sunulmalıdır. V. Eksenler sıfırdan başlamalı, olmuyorsa kesme ile gösterilmelidir.
+* A) II-IV · B) I-III-V · C) I-III-IV · D) II-III-V · E) I-II-IV
++ B.
+~ II eksenleri ters yazar. IV: grafik dayandığı tabloyla birlikte sunulur.
+@ 2025-2026 3. Kurul, biyoistatistik 3
+? YENİ | Dört diyet grubunda çarpık dağılan trigliserit değerleri karşılaştırılacak. En uygun grafik hangisidir?
+* A) Daire · B) Çubuk · C) Kutu · D) Güven aralığı · E) Çizgi
++ C. Nicel ve çarpık veri, birden çok grup: yan yana kutu grafikleri.
+~ D simetrik dağılım ister.
+? YENİ | Bir daire grafiğinde %15'lik dilimin açısı kaç derecedir?
+* A) 15 · B) 45 · C) 54 · D) 72
++ C. 15/100 × 360 = 54.

@@ -1,0 +1,78 @@
+# Bölüm 5 · Biyoistatistik, "Klinik Araştırma Desenleri" (geçen yıl) | Araştırma Desenleri
+> Bir soruyu iki sözcük çözer: çalışma **neyle başlıyor** ve **izlem var mı**? Hastalıktan başlayıp geriye bakıyorsa **olgu-kontrol** (Odds oranı); etkenden başlayıp ileri izliyorsa **kohort** (rölatif risk); tek anda bakıyorsa **kesitsel** (prevalans). Üç yılın sınavında da kohort soruldu.
+
+## 5.1. Sınıflama
+| Ölçüt | Türler |
+| **Amaç** | **Tanımlayıcı** (durum saptar), **kaynak tarama** (sistematik derleme, meta-analiz), **analitik** (neden-sonuç) |
+| **Zaman** | **Retrospektif** (geriye), **prospektif** (ileriye), **kesitsel** (şimdi) |
+| **Birim sayısı** | Tam sayım, örneklem |
+| **Uygulama** | Klinik (4 faz), deneysel (eşleştirilmiş, bağımsız gruplar), çapraz (crossover) |
+
+## 5.2. Üç temel desen
+| | **Olgu-kontrol** | **Kohort** | **Kesitsel** |
+| Başlangıç | **Hastalar ve sağlamlar** | **Etkene maruz kalanlar ve kalmayanlar**; başta herkes **sağlam** | Bir toplumun o anki hali |
+| Yön | Sonuçtan nedene (**retrospektif**) | Nedenden sonuca (çoğu **prospektif**) | Yön yok |
+| İzlem | Yok | **Var** | **Yok** |
+| Ölçü | **Odds oranı (OR)** | **Rölatif risk (RR)** | **Prevalans** |
+| Üstünlük | Kısa, ucuz, **nadir hastalıkta** uygun, çok etken | Güçlü kanıt, veri kalitesi yüksek, **insidans** verir | Hızlı |
+| Zayıflık | Kayıtlar eksik, anımsama yanlılığı | **Pahalı, uzun**, zor | Neden-sonuç kuramaz |
+!P i5_05 1 Retrospektif düzen :: Retrospektif düzen: hasta ve kontrolden etkene doğru geriye bakılır. :: Araştırma Desenleri · s. 5
+!P i5_20 1.1 Prospektif kohort :: Prospektif kohort: sağlıklı bireyler etkene göre ayrılır ve izlenir. :: Araştırma Desenleri · s. 20
+!K SIK KARIŞTIRILAN NOKTA: **Kohort geriye dönük de olabilir.** Belirleyici olan yön değil, grubun **etkene göre** kurulmasıdır: kayıtlarda maruz kalanlar ile kalmayanlar bulunur, sonraki hastalık durumuna bakılır.
+!F i5_19 w55 Prospektif ve retrospektif kohort :: Kohortun iki biçimi: araştırmacının çalışmaya girdiği an farklıdır. :: Araştırma Desenleri · s. 19
+
+## 5.3. Odds oranı ve rölatif risk
+| | Hasta (H+) | Hasta değil (H–) | Toplam |
+| **Etken var (E+)** | a | b | a + b |
+| **Etken yok (E–)** | c | d | c + d |
+
+| | **OR** | **RR** |
+| Formül | **(a × d) / (b × c)** | **[a/(a+b)] / [c/(c+d)]** |
+| Desen | Olgu-kontrol | Kohort |
+| = 1 | İlişki yok | İlişki yok |
+| > 1 | Etken **risk** | Etken **risk** |
+| < 1 | Etken **koruyucu** | Etken **koruyucu** |
+**OR örneği:** 80 gastritlinin 60'ı, 120 sağlamın 40'ı gece geç yiyor. OR = (60 × 80) / (40 × 20) = **6**. %95 güven aralığı 3,19-11,29: **1'i içermediği** için anlamlıdır [[Araştırma Desenleri · s. 13-14]].
+**RR örneği:** Az hareketli 200 kişinin 60'ında, hareketli 200 kişinin 20'sinde metabolik sendrom gelişti. RR = 0,30 / 0,10 = **3**.
+!K SIK KARIŞTIRILAN NOKTA: Olgu-kontrolde RR **hesaplanamaz**; çünkü hasta ve sağlam sayısını araştırmacı seçmiştir, gerçek insidans bilinmez. Güven aralığı **1'i içeriyorsa** sonuç anlamlı değildir.
+
+## 5.4. Çapraz desen ve deneysel gruplar
+**Çapraz (crossover):** her hasta iki tedaviyi de alır; arada **arınma dönemi (washout)** vardır. Kişi kendi kontrolüdür. Etkisi uzun süren ilaçta uygulanamaz.
+| | **Eşleştirilmiş (paired)** | **Bağımsız** |
+| Karşılaştırma | **Aynı** kişilerin öncesi-sonrası | **Farklı** gruplar |
+| Örnek | İlaç öncesi ve sonrası kan şekeri | Vejetaryen ve olmayanlarda B₁₂ |
+!F i5_32 w65 Çapraz desen :: Çapraz desen: tedavi ve plasebo, arınma döneminden sonra yer değiştirir. :: Araştırma Desenleri · s. 32
+
+## 5.5. İlaç araştırmasının fazları
+| Faz | Kim? | Kaç kişi? | Soru |
+| Preklinik | Hücre, hayvan | | Denemeye değer mi, güvenli mi? |
+| **Faz I** | **Sağlıklı gönüllü** | **20-100** | **Güvenli mi?** Doz, farmakokinetik |
+| **Faz II** | **Az sayıda hasta** | 150-400 | **Etkili mi?** Uygun doz; plasebo |
+| **Faz III** | **Çok sayıda hasta** | 600-3000 | Standart tedaviye üstün mü? → **RUHSAT** |
+| **Faz IV** | Toplum | Çok | **Ruhsat sonrası** nadir yan etkiler |
+= Hastadan geriye → olgu-kontrol, OR. Etkenden ileriye → kohort, RR. Tek an → kesitsel, prevalans.
+= OR = ad/bc. RR = a/(a+b) : c/(c+d).
+= 1'i içeren güven aralığı anlamsızdır.
+= Faz I sağlıklı; faz III sonrası ruhsat; faz IV pazarda.
+!Q
+? 2024-2025 | Nöbet saatleri ile mide rahatsızlığı ilişkisi için acil ve cerrahide nöbet tutan hemşireler **1 yıl boyunca izleniyor**, izlem sonunda her grupta 12 hemşirede mide rahatsızlığı saptanıyor. Desen nedir?
+* A) Tanımlayıcı · B) Vaka-kontrol · C) Kesitsel · D) Kohort · E) Deneysel
++ D. Gruplar **etkene** (nöbet yeri) göre kurulmuş ve ileri doğru izlenmiştir.
+~ B olsaydı mide hastası olan ve olmayanlardan başlanırdı. E: araştırmacı nöbet atamamıştır, yalnız gözlemiştir. Aynı soruyu başka bir öğrenci "nöbet saatleri inceleniyor" diye aktarmıştır; yanıt yine kohorttur.
+@ 2024-2025 3. Kurul, biyoistatistik
+? 2025-2026 | 270 GERD hastası 12 ay izleniyor; gece geç yiyen ve yemeyenlerde reflü semptomu gelişimi tabloda verilmiş. Hangileri doğrudur? I. Geç yiyenlerde risk 2 kat fazladır. II. Vaka-kontroldür. III. Geç yiyenlerde olasılık daha düşüktür. IV. Odds oranı hesaplanmıştır. V. Prospektif kohorttur.
+* A) I-IV · B) II-III · C) I-V · D) II-III-IV · E) I-II-IV
++~ C. "12 ay izlenmiş" → prospektif kohort (V); kohortta **rölatif risk** verilir, "2 kat risk" budur (I).
+~ II ve IV olgu-kontrolün özellikleridir. Tablo kaynağa geçmemiş, kopyada bu soru işaretlenmemiştir; I'in sayısı tablodan doğrulanamaz ama V'yi içeren tek şık C'dir.
+@ 2025-2026 3. Kurul, biyoistatistik 8
+? 2023-2024 | Fabrikada çalışan işçilerin çalışma koşullarının hastalıkları üzerine etkisi inceleniyor. Desen hangisidir?
+* A) Kohort · B) Deneysel · C) Kesitsel · D) Tanımlayıcı · E) Vaka-kontrol
++~ A. Etkenden (çalışma koşulu) hastalığa gidiliyor; meslek hastalıklarının klasik deseni kohorttur.
+~ Kök izlemden söz etmiyor; "belli bir günde" denseydi kesitsel olurdu.
+@ 2023-2024 3. Kurul, biyoistatistik 2
+? YENİ | 100 mide kanserli ile 200 sağlam kişinin tuzlu besin öyküsü sorgulanıyor: kanserlilerin 50'si, sağlamların 40'ı çok tuzlu yiyor. Uygun ölçü ve değeri nedir?
+* A) RR = 2,5 · B) OR = 4 · C) OR = 2,5 · D) RR = 4
++ B. Olgu-kontrol: (50 × 160) / (40 × 50) = 8000/2000 = **4**.
+? YENİ | Yeni bir ilacın 1200 hastada standart tedaviyle karşılaştırıldığı ve ardından ruhsat başvurusu yapılan aşama hangisidir?
+* A) Faz I · B) Faz II · C) Faz III · D) Faz IV
++ C.

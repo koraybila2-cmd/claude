@@ -1,0 +1,47 @@
+!RAW
+  <style>
+    .fig-img { display: block; margin: 0 auto; max-width: 100%; height: auto; border-radius: 2px; }
+    .w35 { width: 35%; } .w40 { width: 40%; } .w45 { width: 45%; } .w50 { width: 50%; } .w55 { width: 55%; }
+    .w60 { width: 60%; } .w65 { width: 65%; } .w70 { width: 70%; } .w75 { width: 75%; } .w80 { width: 80%; }
+    .w85 { width: 85%; } .w90 { width: 90%; } .w100 { width: 100%; }
+    .fig-pair { display: flex; gap: 14px; justify-content: center; align-items: flex-end; }
+    .fig-pair .fig-img { margin: 0; }
+    .slide-ref { font-style: normal; font-size: 0.78rem; letter-spacing: 0.04em; color: var(--color-accent-700); }
+    .abbr-table td:first-child { white-space: nowrap; font-weight: 700; }
+    .tag-cyan { background: color-mix(in oklch, var(--color-accent) 13%, white); color: var(--color-accent-900); }
+    .card-title { break-inside: avoid; break-after: avoid; } .card-kicker { break-after: avoid; } .card { break-inside: avoid; } .card-source { break-before: avoid; } .card-body p { orphans: 3; widows: 3; break-after: avoid; }
+    .tag-new { background: color-mix(in oklch, var(--color-neutral-700) 10%, white); color: var(--color-neutral-700); }
+  </style>
+  <section class="chapter-first">
+  <p class="book-kicker">ADÜ Tıp Fakültesi · Dönem 2 · 3. Kurul (2026-2027)</p>
+  <h1 class="book-title">Biyoistatistik, Halk Sağlığı, Tıp Etiği ve Tütün Paneli</h1>
+  <p class="book-byline">Az soruyla ama her yıl gelen dört ders, çıkmış soruları ve çözümleriyle. Soru verisi: 2023-2024, 2024-2025, 2025-2026 3. kurul sınavları ve 3. kurul derlemesi.</p>
+!END
+### Hangi bölüm hangi sunumdan?
+| Bölüm | Kaynak | Yıl |
+| **1-5. Biyoistatistik** | Beş sunum: merkezî eğilim, tablo-grafik, olasılık, örnekleme, araştırma desenleri | **Geçen yıl** |
+| **6. SPSS uygulama** | Öğrenci notu ve sınav bilgi sayfası | **Geçen yıl** |
+| **7. Halk sağlığı** | İntihal programları sunumu, örnek makale, hakem formu | **Geçen yıl** |
+| 8. Etik (ICoME) | Hekimlik Meslek Etik İlkeleri | Bu yıl |
+| **9. Etik (mevzuat)** | TTB kuralları, 1960 nizamnamesi, Hasta Hakları, 1219 | **Geçen yıl** |
+| 10. Tütün paneli | Tütün Kullanımının Zararları; Tütünle Mücadele | Bu yıl |
+Bu yılın biyoistatistik ve halk sağlığı klasörlerine henüz sunum yüklenmemiştir. Yeni sunum yüklenirse konu sırası değişebilir.
+### Yanıtlar
+Resmî anahtar yoktur. 2025-2026 yanıtları öğrenci kopyasındaki işaretlerle karşılaştırıldı; uyuşmayan yoktur, işaretlenmemiş tek soru (biyoistatistik 8) sunuma göre çözüldü. Aktarımı bozuk ya da tartışmalı sorularda "Önerilen cevap" yazar.
+!C diger_bolum_soru :: Bölümlere göre çıkmış soru sayısı (yeni ve sunum soruları sayılmadı).
+### İçindekiler
+!RAW
+    <ol class="toc">
+      <li><strong>1. Tanımlayıcı İstatistikler</strong><span class="toc-sub">Merkez · çarpıklık · çeyrekler · standart sapma ve hata</span></li>
+      <li><strong>2. Tablo ve Grafikler</strong><span class="toc-sub">Hangi veri hangi grafik · histogram ve kutu okuma</span></li>
+      <li><strong>3. Olasılık</strong><span class="toc-sub">Marjinal, birleşik, koşullu</span></li>
+      <li><strong>4. Örnekleme</strong><span class="toc-sub">Örneklem büyüklüğü · tabakalı, küme, sistematik</span></li>
+      <li><strong>5. Araştırma Desenleri</strong><span class="toc-sub">Olgu-kontrol, kohort, kesitsel · OR ve RR · fazlar</span></li>
+      <li><strong>6. SPSS Uygulama Sınavı</strong><span class="toc-sub">Frequencies · Split File · Crosstabs</span></li>
+      <li><strong>7. Makale Yazımı ve İntihal</strong><span class="toc-sub">Bölümler · hakem gözüyle okuma · aşırma</span></li>
+      <li><strong>8. Uluslararası Tıbbi Etik Kuralları</strong><span class="toc-sub">ICoME 2022 · dört ilke · vicdani ret</span></li>
+      <li><strong>9. Türk Mevzuatı</strong><span class="toc-sub">TTB kuralları · deontoloji · hasta hakları · 1219</span></li>
+      <li><strong>10. Tütün Paneli</strong><span class="toc-sub">Zararlar · bırakma · MPOWER</span></li>
+      <li><strong>Son Tekrar</strong><span class="toc-sub">Formüller, ipucu sözcükler, tek satırlık yanıtlar</span></li>
+    </ol>
+!END

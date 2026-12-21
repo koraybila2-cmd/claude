@@ -1,0 +1,60 @@
+# Son tekrar | Sınavdan Önceki Gece
+> Bu kitabın dersleri az soruyla ama her yıl gelir: biyoistatistik 8, etik 2, halk sağlığı 2, panel 2. On dakikada bu sayfaları geçin.
+
+### Formüller
+|= Ne? | Formül | Örnek |
+| Ortanca (n tek / çift) | (n+1)/2. değer / n/2 ve (n+2)/2 ortalaması | n = 9 → 5. |
+| Yüzdelik yeri | X(n × yüzde / 100) | n = 30, P₉₀ → 27. |
+| KAG | Q₃ – Q₁ | 2550 – 1875 = 675 |
+| Standart sapma | √[Σ(x – x̄)² / (n – 1)] | √(26/5) = 2,28 |
+| **Standart hata** | **s / √n** | 10/√100 = 1 |
+| **%95 güven aralığı** | **x̄ ± 1,96 × SH** | 50 ± 9,8 |
+| **Değişim katsayısı** | **s / x̄ × 100** | 15,8/109,7 = %14,4 |
+| Veya | P(A) + P(B) – P(A,B) | 0,15 + 0,10 – 0,04 |
+| **Koşullu** | **P(A,B) / P(B)** | 29/110 |
+| Bağımsızlık | P(A,B) = P(A) × P(B) | |
+| Sistematik aralık | k = N/n | 200/40 = 5 |
+| **Tabaka payı** | **n × Nᵢ / N** | 2400 × 1/6 = 400 |
+| **Odds oranı** | **(a × d) / (b × c)** | 6 |
+| **Rölatif risk** | **[a/(a+b)] / [c/(c+d)]** | 3 |
+| Daire dilimi | yüzde × 3,6° | %40 → 144° |
+
+### İpucu sözcük → yanıt
+| Soruda geçen | Yanıt |
+| "Heterojen", "eğitim düzeyi farklı" | Tabakalı örnekleme |
+| "Listesi yok", "köyler rastgele seçildi" | Küme |
+| "Her 5 dosyadan biri" | Sistematik |
+| "12 ay **izlendi**" | Kohort, rölatif risk |
+| "Hasta ve sağlamların **geçmişi** sorgulandı" | Olgu-kontrol, Odds oranı |
+| "**Belli bir tarihte**, bir kez" | Kesitsel, prevalans |
+| "Arınma dönemi" | Çapraz desen |
+| "Sağlıklı gönüllü" | Faz I |
+| "Uç değer var" | Ortanca, KAG, kutu grafiği |
+| "Birimleri farklı" | Değişim katsayısı |
+| "**Bilindiğine göre**" | Koşullu; payda koşulun toplamı |
+| Sürekli değişken, bitişik çubuk | Histogram |
+| Kuyruk sağda | Sağa çarpık; mod < ortanca < ortalama |
+
+### Etik ve halk sağlığı
+| Soru | Yanıt |
+| Makalenin amacı | Girişin sonu |
+| Etik kurul izni | Gereç ve yöntem |
+| Çıkar çatışması | Makalenin sonu |
+| ICoME | 1949 Londra; 2022 Berlin, 40 madde |
+| Hekim andı / araştırma / hasta hakları | Cenevre / Helsinki / Lizbon |
+| En eski ilke | Zarar vermeme |
+| TTB kuralları | 7 bölüm, 47 madde |
+| Sır saklama | Ölümden sonra da sürer |
+| Taban ücretin altı | Alınamaz |
+| Tedaviyi bırakma | Keyfî olamaz; başka hekim bulunmalı |
+| Ötenazi | Yasak |
+
+### Tütün
+| Soru | Yanıt |
+| Türkiye'de kullanım | %28,3 |
+| Bağımlılık yapan | Nikotin |
+| Hb'ye bağlanan | Karbonmonoksit |
+| ALO 171 / 184 | Bırakma / ihbar |
+| MPOWER | İzle, koru, öner, uyar, yasakla, vergiyi artır |
+| Akciğer kanseri riskinin yarılanması | 10 yıl |
+| Bağımlılık ölçeği | Fagerström |
