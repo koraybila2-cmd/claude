@@ -424,9 +424,16 @@ def draw_cover(c, doc):
         c.setFillColor(colors.white); c.setFillAlpha(0.035 + 0.025 * (7 - i))
         c.setFont("Serif-It", ts); c.drawString(LM + 0.15 * cm * i, y + 0.9 * cm + i * 1.5 * cm, tr_lower(DOC_TITLE))
     c.setFillAlpha(1); c.setFillColor(colors.white); c.setFont("Serif-Bd", ts); c.drawString(LM, y, DOC_TITLE)
-    c.setFillColor(colors.HexColor("#E7B9A9")); c.setFont("Sans-Md", 13); c.drawString(LM, y - 1.05 * cm, DOC_SUB)
-    c.setFillColor(colors.HexColor("#C9CEE0")); c.setFont("Sans-Lt", 11.5); c.drawString(LM, y - 1.8 * cm, DOC_KIND)
-    c.setStrokeColor(colors.HexColor("#E7B9A9")); c.setLineWidth(1.2); c.line(LM, y - 2.45 * cm, LM + 3 * cm, y - 2.45 * cm)
+    c.setFillColor(colors.HexColor("#E7B9A9")); c.setFont("Sans-Md", 13)
+    satir, sozler = [""], DOC_SUB.split()        # alt baslik sayfaya sigmazsa iki satira bolunur
+    for s in sozler:
+        aday = (satir[-1] + " " + s).strip()
+        if satir[-1] and pdfmetrics.stringWidth(aday, "Sans-Md", 13) > CW: satir.append(s)
+        else: satir[-1] = aday
+    for j, s in enumerate(satir): c.drawString(LM, y - 1.05 * cm - j * 0.55 * cm, s)
+    ek = (len(satir) - 1) * 0.55 * cm
+    c.setFillColor(colors.HexColor("#C9CEE0")); c.setFont("Sans-Lt", 11.5); c.drawString(LM, y - 1.8 * cm - ek, DOC_KIND)
+    c.setStrokeColor(colors.HexColor("#E7B9A9")); c.setLineWidth(1.2); c.line(LM, y - 2.45 * cm - ek, LM + 3 * cm, y - 2.45 * cm - ek)
     c.setFont("Sans", 8.5); c.setFillColor(colors.HexColor("#8C93AB")); c.drawString(LM, 1.9 * cm, DATE)
     c.restoreState()
 

@@ -1,0 +1,443 @@
+# 8 | TORCH enfeksiyonları | s8
+@KANCA 1940'ta Avustralya'da bir kızamıkçık salgını yaşandı. Bir yıl sonra Sidney'de bir göz hekimi, muayenehanesine gelen bebeklerde alışılmadık sayıda doğumsal katarakt gördü; annelerin çoğu gebeliğin ilk aylarında kızamıkçık geçirmişti. Hafif bir çocukluk döküntüsünün anne karnındaki bebeğe kalıcı hasar bırakabileceği ilk kez böyle anlaşıldı. Bugün bu gruptaki enfeksiyonların her birinin bebekte bıraktığı iz o kadar tipiktir ki, çoğu zaman tek bir bulgu etkeni söyler. || TORCH infeksiyonları sunumu
+@KAVRAMLAR
+Vertikal bulaş | Enfeksiyon etkeninin anneden bebeğe geçmesi: gebelikte plasenta yoluyla (transplasental), doğum sırasında doğum kanalında ya da doğumdan sonra emzirmeyle.
+Konjenital enfeksiyon | Fetüsün anne karnında edindiği, doğumda ya da sonrasında bulgu veren enfeksiyon.
+Organogenez | Organların oluştuğu dönem (yaklaşık 3-8. haftalar); bu dönemdeki hasar yapısal anomali (malformasyon) bırakır.
+Serokonversiyon | Önceden negatif olan antikorun pozitifleşmesi; yeni (primer) enfeksiyonun kanıtı.
+IgM | Enfeksiyonda ilk yapılan, büyük (beşli) yapıdaki antikor; plasentayı geçmez.
+IgG | Daha geç yapılan, yıllarca kalan antikor; plasentayı geçer, bu yüzden yenidoğandaki IgG çoğunlukla annenindir.
+Afinite | Antikorun tek bir bağlanma bölgesinin tek bir antijenik bölgeye (epitop) bağlanma gücü.
+Avidite | Antikorun bütün bağlanma bölgeleriyle antijene toplam (çok değerlikli) bağlanma gücü.
+Son (kesin) konak | Parazitin eşeyli çoğalmasının gerçekleştiği konak.
+Ara konak | Parazitin yalnız eşeysiz çoğaldığı konak.
+Koryoretinit | Gözün damar tabakası (koroid) ve retinanın iltihabı; iyileşince görmeyi bozan skar bırakır.
+Nonimmün hidrops | Rh uygunsuzluğu dışında bir nedenle fetüsün en az iki vücut boşluğunda ya da cilt altında sıvı birikmesi.
+İnklüzyon cismi | Virüsle enfekte hücrenin çekirdeğinde ya da sitoplazmasında ışık mikroskobunda görülen, virüs bileşenlerinin biriktiği yapı.
+Latent enfeksiyon | Virüsün ilk enfeksiyondan sonra hücrelerde sessizce, ömür boyu kalması; bağışıklık zayıflayınca yeniden etkinleşir (reaktivasyon).
+@/KAVRAMLAR
+
+## 8.1 TORCH kavramı ve konjenital enfeksiyonun serolojisi
+**Tanım.** TORCH, annedeki bir enfeksiyon etkeninin plasenta aracılığıyla ya da doğum sırasında bebeğe geçmesiyle (**vertikal bulaş**) gebede enfeksiyon, doğacak çocukta da doğumsal anomali ya da hastalık yapan özel bir enfeksiyon grubunun kısaltmasıdır: **T**oxoplasma, **O**thers (öbürleri: sifiliz, varisella zoster, parvovirüs B19), **R**ubella, **C**ytomegalovirus, **H**erpes simplex. "Öbürleri" grubu zamanla genişlemiştir: Zika virüsü, HIV, hepatit B ve C, Batı Nil virüsü, kızamık, enterovirüsler, adenovirüs, hantavirüs, sıtma, B grubu streptokok, *Listeria monocytogenes* ve *Pasteurella multocida* da anneden bebeğe geçebilir.
+
+**Bu etkenlerin ortak özelliği nedir?**
+1. Annede çoğunlukla **hafif ya da belirtisiz** geçerler; bu yüzden gebelikte geçirildikleri çoğu zaman fark edilmez.
+2. Annede **kana karışırlar** (viremi ya da parazitemi) ve plasentayı enfekte ederek fetüse ulaşırlar.
+3. Fetüsün bağışıklık sistemi olgunlaşmamıştır, özellikle hücresel bağışıklığı zayıftır; etken fetüste uzun süre çoğalır.
+4. Hasarın türü, enfeksiyonun **gebeliğin hangi döneminde** olduğuna bağlıdır: organogenez sırasında geçirilen enfeksiyon yapısal anomali bırakır (rubella), sonraki dönemlerde hasar daha çok doku yıkımı ve iltihap biçimindedir (beyinde kalsifikasyon, koryoretinit, karaciğer ve kan tutulumu).
+5. Pek çoğu ortak bir tablo yapar: düşük doğum ağırlığı, hepatosplenomegali, sarılık, peteşi ve purpura, trombositopeni, anemi. Etkeni ayırt etmeyi tipik bulgular sağlar (8.10 sonundaki tablo).
+
+### Serolojinin mantığı
+Konjenital enfeksiyon tanısının büyük kısmı antikorların yorumlanmasına dayanır. Yorumun mantığı antikorların doğasından çıkar:
+- **IgM** enfeksiyonun ilk haftalarında yapılır. Pozitifliği yeni enfeksiyonu düşündürür, ama **aylarca, hatta bir yıldan uzun süre pozitif kalabilir;** testlerin yanlış pozitifliği de sıktır. Bu yüzden gebede tek başına IgM pozitifliği akut enfeksiyonu kanıtlamaz.
+- **IgG** IgM'den sonra yapılır ve çoğu enfeksiyonda ömür boyu kalır; pozitifliği enfeksiyonun bir zaman geçirildiğini gösterir ama ne zaman geçirildiğini söylemez. 2-3 hafta arayla alınan iki serumda **IgG'nin dört kat ya da daha çok artması** ya da negatif IgG'nin pozitifleşmesi (serokonversiyon) yeni enfeksiyonu gösterir. İki serum aynı anda, aynı testle çalışılır.
+- **IgG plasentayı geçer, IgM geçmez.** Yenidoğandaki IgG annenindir ve tanıya yardımcı olmaz; yenidoğanın kanında IgM ya da IgA bulunması ise bunları bebeğin kendisinin yaptığını, yani bebeğin enfekte olduğunu gösterir.
+
+### Avidite: antikorun "yaşı"
+IgG'nin ne zaman yapıldığını öğrenmenin yolu **avidite testidir.**
+
+**Afinite ile avidite farkı.** Bir IgG molekülünün iki, IgM'nin on bağlanma kolu vardır. **Afinite,** tek bir kolun tek bir epitopa ne kadar sıkı tutunduğudur. ==**Avidite** ise antikorun antijene bütün kollarıyla birlikte (**multivalan, çok değerlikli**) bağlanma gücüdür;== iki elle tutunmanın tek elle tutunmaktan ne kadar sağlam olduğunu düşünün. Seçeneklerdeki öteki terimler antikorun yapısal özellikleridir: **izotip** antikorun sınıfı (IgG, IgM, IgA...), **allotip** aynı sınıftaki antikorun kişiden kişiye değişen kalıtsal biçimi, **idiyotip** her antikorun bağlanma bölgesine özgü benzersiz yapıdır.
+
+**Avidite neden zamanla artar?**
+1. Enfeksiyonun ilk haftalarında yapılan IgG'nin antijene uyumu zayıftır; antijene gevşek bağlanır (**düşük avidite**).
+2. Lenf düğümlerinin germinal merkezlerinde B hücreleri antikor genlerinde küçük değişiklikler yapar (somatik hipermutasyon); antijene daha sıkı bağlanan antikoru yapan hücreler seçilerek çoğalır (afinite olgunlaşması).
+3. Haftalar-aylar içinde dolaşımdaki IgG giderek daha sıkı bağlanan antikorlardan oluşur (**yüksek avidite**).
+4. Testte antijen-antikor kompleksine **üre** gibi protein bozucu bir madde eklenir: gevşek bağlı (yeni) antikorlar kopar, sıkı bağlı (eski) antikorlar kalır. Kalan oran avidite indeksidir.
+
+**Yorum:** Yüksek avidite, enfeksiyonun **en az 3-5 ay önce** geçirildiğini gösterir ve akut enfeksiyonu dışlar. Düşük avidite yeni enfeksiyonu düşündürür, ama bazı kişilerde primer enfeksiyondan aylar-yıllar sonra bile düşük ya da sınırda kalabilir; bu yüzden düşük avidite tek başına tanı koydurmaz, ileri inceleme gerektirir. Sonuçlar dikkatle değerlendirilir; tek bir teste dayanılmaz.
+
+## 8.2 Toxoplasma gondii: formlar ve yaşam döngüsü
+*Toxoplasma gondii* **zorunlu hücre içi** bir protozoondur; insan dahil bütün memelileri ve kuşları enfekte edebilen bir **zoonozdur.** Dünyada en yaygın enfeksiyonlardan biridir, ama hastalık yapması görece seyrektir. Kendi DNA ve RNA'sını yapabilmesine ve mitokondri enzimlerinin tam olmasına karşın neden hücre dışında yaşayamadığı bilinmemektedir.
+
+### Üç enfektif form
+|= Toxoplasma gondii'nin formları
+|% 22 26 52
+| Form | Nerede bulunur? | Özelliği
+| **Takizoit** (trofozoit, endozoit; "taşizoit") | Ara konakların (insan dahil) hücreleri; akut enfeksiyon | Hızla çoğalan form; hücreyi parçalayıp komşu hücrelere yayılır; kan ve lenf yoluyla dağılır; plasentayı geçen formdur
+| ==**Bradizoit** (kistozoit)== | ==Doku kistlerinin içinde:== en sık beyin, iskelet kası ve kalp kası | ==Yavaş çoğalan, etkinliği az form;== kalın ve esnek duvarlı kist içinde ömür boyu kalır; bağışıklık baskılanınca yeniden etkinleşir
+| ==**Ookist**== | ==Kedi dışkısı, toprak, su== | Yalnız kedi bağırsağında eşeyli çoğalmayla oluşur; dışarıda olgunlaşınca bulaştırıcıdır
+
+İnsanda yalnızca **takizoit ve bradizoit** görülür. **Merozoit, gamet ve ookist yalnızca kedi bağırsağında** bulunur.
+
+**Takizoit nasıl çoğalır?** Hücre içinde **endodiyojeni** adı verilen özel bir bölünmeyle: bir ana hücrenin içinde iki kız hücre oluşur ve ana hücre ortadan kalkar. Takizoit en iyi 37-39 °C'de ürer; bölünme dokuda her 4-6 saatte bir tekrarlanır ve parazit sayısı 64-128'e ulaşınca konak hücre patlar. Serbest kalan takizoitler yeni hücreleri enfekte eder.
+
+**Bradizoit neden oluşur?** Bağışıklık yanıtı (özellikle hücresel bağışıklık ve interferon gama) takizoitleri baskılamaya başlayınca parazit yavaşlar, özellikle kas ve sinir hücrelerinde etrafına kalın bir duvar örer ve **doku kisti** oluşturur. Kist bağışıklık sisteminden saklanır; çok sayıda, yavaş üreyen bradizoit içerir. Enfeksiyon böylece ömür boyu süren sessiz (latent) bir döneme girer. AIDS, kanser tedavisi ya da organ nakli gibi durumlarda kistten çıkan bradizoitler yeniden takizoite döner (**reaktivasyon**).
+
+### Yaşam döngüsü: kedi son konaktır
+==Parazitin **eşeyli ve eşeysiz** çoğalmasının ikisi de yalnızca **son konak olan kedide**== (ve öteki kedigillerde) olur; insan, koyun, sığır, domuz, fare ve kuşlar **ara konaktır.**
+1. Kedi, enfekte fare ya da kuşun dokusundaki **doku kistlerini** yer.
+2. Kistten çıkan bradizoitler kedinin ince bağırsak epiteline girer. Burada önce ==**şizogoni** (çoklu bölünme) ile eşeysiz çoğalır ve **merozoitler** oluşur.==
+3. Merozoitlerin bir kısmı **gametogoni** ile makro ve mikrogametositlere, bunlar olgunlaşarak makro ve mikrogametlere dönüşür. Mikrogamet makrogameti döller ve **zigot** oluşur.
+4. ==Zigottan olgunlaşmamış **ookistler** oluşur== ve bağırsak boşluğuna geçip **dışkıyla atılır.** Kedi enfeksiyondan sonra yaklaşık 1-3 hafta boyunca milyonlarca ookist çıkarır.
+5. Ookist dışarıda **3-4 günde** (sıcaklığa göre 1-5 gün) **sporlanarak** bulaştırıcı hâle gelir: içinde her birinde 4 sporozoit bulunan iki sporokist oluşur. Sporlanmış ookist sıcak ve nemli toprakta **bir yıldan uzun** canlı kalır.
+6. Ara konak (insan, otçul hayvan, fare) ookisti ağızdan alır; sporozoitler bağırsakta takizoite dönüşür, vücuda yayılır ve sonunda dokularda kist yapar. Döngü, kedinin bu ara konağı yemesiyle kapanır.
+
+@BIL Korkusuz fareler | Toxoplasma ile enfekte fareler kedi idrarının kokusundan kaçmaz, hatta ona yönelir; beyindeki kistler farenin korku davranışını değiştirir. Parazit, kendisini son konağa ulaştıracak "kedi tarafından yenmeyi" böylece kolaylaştırır. Bu, bir parazitin konağının davranışını kendi yaşam döngüsü yararına değiştirdiğinin en iyi incelenmiş örneklerinden biridir.
+
+## 8.3 Toksoplazmoz: bulaş, klinik ve korunma
+### Bulaş yolları
+Bulaşta en önemli kaynak kedidir, ama insanların çoğu kediyle doğrudan temastan değil, **et ve toprak** yoluyla enfekte olur:
+- **İyi pişmemiş ya da çiğ et** (koyun, domuz, sığır; çiğ köfte, az pişmiş hamburger) içindeki **doku kistleri** (bradizoitler). Pastörize edilmemiş süt (özellikle keçi sütü) de bulaştırabilir.
+- **Ookistler:** kedi dışkısıyla kirlenmiş toprakla temas (bahçecilik), bu toprakta yetişen ve iyi yıkanmamış sebze-meyveler, kirlenmiş su, kedi kumu. ==**Hamam böcekleri** (ve sinekler) kedi dışkısındaki ookistleri yiyeceklerin üzerine **mekanik olarak** taşıyarak bulaşmada rol oynar.==
+- **Transplasental:** annenin gebelikte ilk kez enfekte olması hâlinde takizoitler plasentayı geçer. İnsan için en önemli bulaş biçimi budur, çünkü ağır hastalık konjenital enfeksiyonda görülür.
+- **Organ nakli ve kan:** ==Organ naklinde (özellikle kalp nakli) vericinin dokusundaki doku kistleri, yani **bradizoitler** bulaşır;== seronegatif alıcıda bağışıklık baskılayıcı tedavi altında ağır enfeksiyon gelişir. Kan nakliyle takizoit bulaşı çok seyrektir.
+
+Sivrisinekler ve başka kan emici vektörler toksoplazmayı bulaştırmaz.
+
+### Patogenez
+Kuluçka süresi **1-3 haftadır.** Parazitin yerleştiği ilk yer bağırsak epitel hücreleridir; buradan kan ve lenf yoluyla bütün doku ve organlara yayılır. Sağlıklı kişide hücresel bağışıklık yayılımı birkaç haftada durdurur ve parazit kistlere çekilir. **Toksoplazmoz bir kez geçirilir ve ömür boyu bağışıklık bırakır;** bu yüzden gebelikten önce enfekte olmuş kadının bebeği (bağışıklığı baskılanmış değilse) risk altında değildir. Toxoplasma **fırsatçı** bir patojendir: hastalığı asıl ağır olarak bağışıklığı zayıf kişilerde ve fetüste yapar. Sunumda gebelikte salgılanan steroidlerin bağışıklığı baskılayarak duyarlılığı artırdığı belirtilir.
+
+### Klinik tablolar
+1. **Bağışıklığı sağlam kişide akut (kazanılmış) enfeksiyon:** ==Olguların büyük çoğunluğu (%80-90) **belirtisizdir**;== "akkiz toksoplazmozda olguların çoğu semptomatiktir" ifadesi bu yüzden yanlıştır. Belirti varsa en sık bulgu **lenfadenopatidir** (özellikle boyunda, ağrısız); ateş, halsizlik, kas ağrısıyla ==**enfeksiyöz mononükleoza benzeyen** bir tablo== ve döküntü görülebilir. Kendiliğinden geçer.
+2. **Bağışıklığı baskılanmış kişide akut enfeksiyon ya da reaktivasyon:** AIDS, kanser ve organ nakli hastalarında en sık beyin tutulur (**toksoplazma ensefaliti;** MR'de halka biçiminde kontrast tutan çok sayıda lezyon). Bu hastaların ilk değerlendirmesinde IgG bakılır: pozitifse reaktivasyon adayıdır, negatifse korunma önlemleri anlatılır.
+3. **Oküler toksoplazmoz:** Koryoretinit; konjenital enfeksiyonun geç bulgusu ya da sonradan edinilmiş enfeksiyon olabilir. Tanı çoğunlukla göz dibi muayenesiyle konur (eski skarın yanında yeni, beyaz-sarı iltihap odağı).
+4. **Gebelikte primer enfeksiyon** ve 5. **konjenital enfeksiyon.**
+
+### Konjenital toksoplazmoz
+**Geçiş ile hasar ters orantılıdır.** Annede gebelikte primer enfeksiyon olduğunda fetüse geçiş riski ortalama **%40'tır,** ama bu oran gebelik haftasıyla değişir:
+- Plasenta büyüdükçe ve kanlanması arttıkça parazitin plasentayı geçmesi kolaylaşır: geçiş oranı birinci trimesterde %20'ler düzeyindeyken üçüncü trimesterde %70'lere çıkar. **Transplasental geçiş riski en çok üçüncü trimesterdedir.**
+- Ama erken dönemde enfekte olan fetüsün organları gelişme aşamasındadır ve bağışıklığı en zayıf olduğu dönemdedir. Bu yüzden **birinci ve ikinci trimesterde geçiş daha az olur, ama fetüse verdiği zarar daha fazladır.** Erken enfeksiyon düşüğe, ölü doğuma ya da ağır hasta doğan çocuğa yol açabilir; geç enfeksiyonda bebeklerin çoğu doğumda belirtisizdir, ama yıllar sonra koryoretinit gelişebilir.
+
+**Bulgular.** Düşük doğum ağırlığı, hepatosplenomegali, sarılık, anemi, lenfadenopati, konvülsiyonlar, mental gerilik ve **klasik üçlü:** ==**koryoretinit, hidrosefali** (ya da mikrosefali) **ve intrakraniyal kalsifikasyon.**== Kalsifikasyonlar beyin dokusuna **dağınık** yerleşir (CMV'deki ventrikül çevresi dizilimden farklı). Bir çalışmada enfekte bebeklerin %76'sında göz lezyonu, %51'inde nörolojik tutulum, %26'sında hidrosefali ya da mikrosefali bulunmuştur; ==konjenital toksoplazmozun **en sık bulgusu koryoretinittir**== ve hemen bütün enfekte bebeklerde zamanla gelişir.
+
+==**Veziküler deri döküntüsü konjenital toksoplazmozda bulunmaz;**== içi sıvı dolu kabarcıklar deriyi doğrudan enfekte eden virüslerin (HSV, VZV) ve konjenital sifilizin bulgusudur. Toksoplazma ayrıca kalp anomalisi (PDA) yapmaz; bu, organogenez sırasında hasar yapan rubellanın bulgusudur.
+
+### Laboratuvar tanısı
+- **Serolojik testler** tanının temelidir. Referans yöntem ==**Sabin-Feldman boya testidir** (Dye test)==: canlı takizoitlerle yapılır; hastanın serumunda özgül antikor varsa kompleman yardımıyla parazitin zarı bozulur ve parazit metilen mavisiyle boyanmaz. **1/64 ve üzeri pozitif** kabul edilir. Canlı organizma gerektirdiği için yalnız referans laboratuvarlarında yapılır ("altın standart"). Rutinde ELISA, immünofloresan antikor (IFA), modifiye aglütinasyon testi, ayırt edici aglütinasyon testi ve **IgG avidite testi** kullanılır. ==Az pişmiş hamburger yedikten sonra koryoretinit gelişen ve Sabin-Feldman testi pozitif bulunan kişide etken *Toxoplasma gondii*'dir.==
+- **Antikorların seyri:** IgG ilk 1-2 haftada çıkar, 6-8. haftalarda en yüksek düzeye ulaşır, 1-2 yılda azalır ama ömür boyu kalabilir. IgM erken çıkar, negatifliği bağışıklığı normal kişide akut enfeksiyonu dışlar, ama **bir yıl ya da daha uzun pozitif kalabilir;** bu yüzden gebede akut enfeksiyonun kesin tanısında tek başına kullanılmaz. **IgA** fetüs ve yenidoğanın enfeksiyonunun tanısında IgM'den daha duyarlıdır. **IgE** akut enfeksiyonda pozitifleşir ve IgM ile IgA'dan daha kısa süre kalır.
+- **Parazitin gösterilmesi:** Doku kesitlerinde ya da vücut sıvılarında (beyin-omurilik sıvısı, amniyon sıvısı, bronkoalveoler lavaj) **takizoitlerin** görülmesi akut enfeksiyonu gösterir; dokuda kist görülmesi yalnızca geçirilmiş enfeksiyonu gösterir. Fareye aşılama (daha duyarlı) ya da hücre kültürü (daha hızlı, 3-6 gün) ile parazit üretilebilir.
+- **PCR:** Konjenital, oküler, beyin ve yaygın toksoplazmoz tanısında vücut sıvılarında ve dokuda parazit DNA'sının (çoğunlukla **B1 geni**) gösterilmesi tanı koydurur. **Amniyon sıvısında PCR** fetal enfeksiyonun erken tanısında en önemli yöntemdir (bir çalışmada pozitif kestirim değeri %100, negatif kestirim değeri %99,7).
+
+### Korunma
+Sunumdaki önlemler bulaş yollarına göre düzenlenmiştir:
+- **Et:** İyi pişmemiş ve çiğ et yenmez (doku kisti 67 °C'nin üzerinde ve dondurulunca ölür); ==çiğ etle temastan sonra eller çok iyi yıkanır.==
+- **Sebze ve süt:** İyi yıkandığından kuşkulanılan sebze ve meyve, pastörize edilmemiş süt tüketilmez.
+- **Kedi:** Evde kedi varsa **evden çıkarılmaz,** ama ==kediye çiğ et yedirilmez== (kedi kistli etle enfekte olur). ==**Kedi kumu** mümkünse başka biri tarafından değiştirilir;== değilse eldiven giyilir ve sonra eller yıkanır. Kum **her gün** değiştirilir: ookistin bulaştırıcı hâle gelmesi birkaç gün sürdüğü için günlük temizlik bulaştırıcı ookist birikmesini önler.
+- **Toprak:** Bahçe işlerinde eldiven kullanılır.
+
+==**Sivrisineklerle mücadele toksoplazmozdan korunmada önemli değildir;**== parazitin döngüsünde kan emici bir vektör yoktur.
+
+@DIKKAT Toksoplazmada sık karıştırılanlar | Doku kistinin içindeki form bradizoittir (kistozoit); hızla çoğalan form takizoittir.;; Ookist kedide eşeyli çoğalmayla, merozoit kedide şizogoniyle (eşeysiz) oluşur.;; Organ nakliyle bulaşan form bradizoittir (doku kisti).;; Akkiz toksoplazmozda olguların çoğu belirtisizdir.;; Fetüse geçiş en çok üçüncü trimesterde, hasar en çok erken gebelikte olur.;; Veziküler döküntü ve kalp anomalisi konjenital toksoplazmozda yoktur.
+
+## 8.4 Gebelikte toksoplazmoz: tanı ve tedavi
+### Neden önemli ve ne zaman taranır?
+Gebelikte önemli olan, enfeksiyonun **gebe kalmadan önce mi, sonra mı** edinildiğidir: gebelikten önce edinilen enfeksiyon bağışıklık bırakmıştır ve bebeği tehdit etmez. Fransa ve Avusturya'da gebelikte toksoplazma taraması yasal zorunluluktur; ABD'de böyle bir zorunluluk yoktur. Türkiye'de tarama rutin değildir, ama sık istenir.
+
+### Taramanın yorumu
+|= Gebede toksoplazma serolojisinin yorumu
+|% 18 18 64
+| IgM | IgG | Anlamı
+| Negatif | Negatif | Hastalık geçirilmemiş, **bağışıklık yok** (duyarlı): korunma önlemleri anlatılır, gerekirse gebelik boyunca tekrarlanır
+| Negatif | Pozitif | **Geçirilmiş hastalık ve bağışıklık var;** ilk trimesterde bu sonuç gebelik öncesi enfeksiyonu düşündürür
+| Pozitif | Negatif | Çok erken akut enfeksiyon ya da yanlış pozitif IgM: 2-3 hafta sonra tekrarlanır; IgG pozitifleşirse akut enfeksiyon
+| Pozitif | Pozitif | Akut enfeksiyon da olabilir, aylar önce geçirilmiş enfeksiyonun kalıcı IgM'si de: **IgG avidite testi** yapılır
+| Önce negatif, sonra pozitif | IgG serokonversiyonu ya da 3 hafta arayla 4 kat artış | **Akut enfeksiyon**
+
+### IgM ve IgG birlikte pozitifse
+Sınavın vaka sorusu sunumdaki olguyla aynıdır: ==ilk gebeliği olan 25 yaşındaki kadında 16. haftada tesadüfen toksoplazma IgM ve IgG pozitif bulunuyor, tekrarlanan testte yine pozitif; yapılacak olan **IgG avidite testidir.**== Çünkü IgM bir yıldan uzun süre pozitif kalabildiği için bu sonuç, enfeksiyonun aylar önce, gebelikten önce geçirilmiş olmasıyla da uyumludur; ayırımı IgG'nin "yaşını" gösteren avidite yapar.
+- **Yüksek avidite:** Enfeksiyon en az 3-5 ay önce geçirilmiştir. Test ilk trimesterde (yaklaşık 16. haftadan önce) yapıldıysa enfeksiyon gebelikten önceye aittir; fetüs risk altında değildir.
+- **Düşük ya da sınırda avidite:** Yeni enfeksiyon olasıdır. Anneye **spiramisin** başlanır, fetüs ultrasonografiyle izlenir ve fetüse geçiş araştırılır.
+
+Öteki seçenekler bu mantıkla elenir: IgM pozitifken enfeksiyonun "kronik" diye bırakılması yeni enfeksiyonu atlayabilir; akut enfeksiyon kanıtlanmadan ve fetüsün enfekte olduğu gösterilmeden küretaj yapılmaz; **IgM aviditesi** rutin bir test değildir; IgE tanıda yardımcı olabilir ama enfeksiyonun zamanını belirlemez.
+
+### Fetüs enfekte mi?
+==IgM ve IgG pozitifliğiyle birlikte **düşük IgG aviditesi** (ya da IgG serokonversiyonu) saptanan gebede **amniyon sıvısında PCR ile *T. gondii* DNA'sı** araştırılır.== Bu, fetüsün enfekte olup olmadığını gösteren tek güvenilir yöntemdir; ultrasonografi yalnız ağır hasarı (hidrosefali, kalsifikasyon, hepatomegali, asit) gösterir ve normal ultrasonografi enfeksiyonu dışlamaz. Zamanlama önemlidir:
+- Amniyosentez **18. haftadan önce yapılmaz** (fetüsün böbrekleri amniyon sıvısına yeterince katkı yapmadan önce PCR'nin duyarlılığı düşüktür ve işlemin düşük riski daha yüksektir); sunum 17-21. haftaları önerir.
+- Annenin enfeksiyon zamanı tahmin edilebiliyorsa amniyosentez bundan **en az 4 hafta sonra** yapılır; parazitin plasentayı geçip amniyon sıvısına ulaşması zaman alır.
+
+Soruda kadın "iki aylık" gebedir; bu yüzden hemen spiramisin başlanır ve amniyosentez 18. haftadan sonra planlanır. Yalnızca ultrasonografiyle izlemek fetal enfeksiyonu atlatır; IgE ya da IgA bakmak fetüsün durumu hakkında bilgi vermez.
+
+### Tedavi
+|= Gebelikte toksoplazmoz tedavisi
+|% 26 38 36
+| Durum | İlaç | Neden?
+| **Annede akut enfeksiyon, fetüsün durumu bilinmiyor ya da PCR negatif** | **Spiramisin** 3 × 1 g (tok karnına), gebelik boyunca | Plasentada yoğunlaşır, plasentadaki parazitin fetüse geçişini azaltmayı amaçlar; plasentayı iyi geçmediği için enfekte fetüsü tedavi etmez
+| **Fetüste enfeksiyon kanıtlanmış (amniyon PCR pozitif)** | **Pirimetamin** (25 mg/gün) + **sulfadiazin** (4 g/gün, dört eşit dozda) + **folinik asit** (10-25 mg/gün), doğuma kadar | İkisi de plasentayı geçer ve parazitin folat yolunu iki noktadan keser; folinik asit annenin kemik iliğini korur. Pirimetamin ilk trimesterde teratojen olabileceği için yaklaşık 18. haftadan sonra verilir
+| **Doğumdan sonra** | Yenidoğan da tedavi edilir (çoğunlukla bir yıl) | Koryoretinit ve nörolojik sekel riskini azaltır
+
+Sunum tedavinin amacını iki biçimde ifade eder: bir yerde tedavinin anneden bebeğe bulaşı önlemediğini ama bebekteki sakatlıkların şiddetini azalttığını, olgu tartışmasında ise spiramisinin fetüsün enfekte olmasını engellemek için kullanıldığını söyler. İki ifade iki ilacın farklı amaçlarını yansıtır: spiramisin geçişi azaltmayı, pirimetamin-sulfadiazin enfekte fetüsteki hasarı sınırlamayı hedefler. Erken dönemde fetüse bulaştığı kanıtlanırsa aileyle **gebeliğin sonlandırılması** (tıbbi terminasyon: anne ya da fetüse ait tıbbi bir zorunluluk nedeniyle, fetüs yaşayabilir hâle gelmeden gebeliğin sonlandırılması) seçeneği de tartışılır.
+
+**Sunumdaki iki olgu:**
+- 16. haftada IgM ve IgG pozitif, tekrarı yine pozitif → spiramisin + avidite + ultrasonografi izlemi → avidite düşük-orta (%15) → 18. haftadan sonra amniyon PCR **negatif** → anne yeni enfekte olmuş, fetüs enfekte olmamış → spiramisin gebelik boyunca + ultrasonografi izlemi.
+- 13. haftada aynı tablo → avidite düşük-orta (%30) → amniyon PCR **pozitif** → fetüs enfekte → spiramisin yerine pirimetamin + sulfadiazin + folinik asit, ultrasonografi izlemi, doğumdan sonra yenidoğanın tedavisi; ya da aileyle terminasyon görüşülür.
+
+### Yenidoğanda tanı
+Anneden geçen IgG yenidoğanda tanıyı zorlaştırır. IgM ve IgA bütün enfekte bebeklerde saptanabilir düzeyde yapılmayabilir. Kan **periferik kandan** alınır; **göbek kordonu kanı tercih edilmez,** çünkü doğumda anne kanıyla karışabilir ve annenin IgM'si yanlış pozitiflik yapar. Anne ve bebeğin antikor bantlarını karşılaştıran **Western blot** yöntemi, bebeğin kendi yaptığı antikorları annenin geçirdiklerinden ayırmada çok duyarlıdır. IgG'nin 12 aydan uzun süre pozitif kalması konjenital enfeksiyonu doğrular.
+
+## 8.5 Rubella
+### Virüs
+Rubella (kızamıkçık) virüsü sunumda **Togaviridae** ailesinin *Rubivirus* cinsinde yer alır (güncel sınıflamada ayrı bir aile olan *Matonaviridae*'ye taşınmıştır). **Tek iplikli, pozitif polariteli RNA** genomu vardır; küresel yapıdadır ve **lipid zarflıdır.** Üç yapısal proteini vardır: E1 ve E2 zarfta, C proteini nükleokapsitte bulunur. **Tek bir antijenik tipi** vardır; bu yüzden bir kez geçirilen enfeksiyon ya da aşı ömür boyu korur. Replikasyon **sitoplazmada** olur, virüs hücreden **tomurcuklanmayla** çıkar. Çoğu hücre kültüründe sitopatik etki yapmaz; varlığı, kültüre sonradan eklenen başka bir virüsün çoğalmasını engellemesinden anlaşılır (**viral interferans testi**). Yalnız tavşan böbreği, tavşan korneası ve bebek hamster böbreği hücrelerinde sitopatik etki yapar.
+
+### Kazanılmış kızamıkçık
+Kuluçka süresi **14-21 gündür;** nazofarenks salgıları ve damlacıkla bulaşır. Virüs önce boyun lenf düğümlerinde çoğalır, sonra kana geçer: **döküntüden bir hafta önce** virüs kanda ve üst solunum yolunda gösterilebilir, özgül antikorlar döküntüden hemen sonra serumda çıkar. Klinik hafiftir: yüzden başlayıp gövdeye yayılan, yaklaşık üç gün süren makülopapüler **döküntü** ve kulak arkası ile ense **lenfadenopatisi.** Komplikasyon nadirdir; adolesan ve erişkin kadınlarda **artrit** görülebilir. Kişiler döküntüden **3-5 gün önce** başlayarak döküntüden **1 hafta sonrasına** kadar bulaştırıcıdır; enfeksiyonun önemli kısmı belirtisiz geçtiği için gebe farkında olmadan enfekte olabilir.
+
+### Konjenital rubella: neden ilk trimester?
+**Mekanizma adım adım:**
+1. Annede viremi sırasında virüs plasentayı enfekte eder ve fetüse geçer.
+2. Virüs fetüste **organogenez** sırasında bölünen hücreleri enfekte eder; hücre bölünmesini durdurur, kromozom kırılmalarına ve programlı hücre ölümüne yol açar, küçük damarların duvarını hasarlar.
+3. Hücre sayısı az kalan organ küçük ve kusurlu oluşur: göz merceği (katarakt), kalp ve büyük damarlar (PDA, pulmoner arter darlığı), iç kulak (sağırlık), beyin (mikrosefali).
+4. Fetüsün bağışıklık sistemi ikinci trimesterden itibaren antikor yapmaya başlar ve organlar büyük ölçüde oluşmuştur; bu yüzden **dördüncü aydan sonra anomali riski nadirdir.**
+5. Virüs fetüste ve yenidoğanda aylarca çoğalmayı sürdürür: ==konjenital kızamıkçıklı bebekler doğumdan sonra aylarca vücut sıvılarıyla virüs yayar;== bu bebekler bağışıklığı olmayan gebe personelden uzak tutulur.
+
+|= Gebelik haftasına göre konjenital rubella riski (sunumdan)
+|% 34 33 33
+| Annenin enfeksiyon dönemi | Fetüsün enfekte olma oranı | Enfekte fetüste defekt
+| ≤12. hafta | %80 | %100'e yakın
+| 13-14. hafta | %54 | %35
+| İkinci trimester sonu | %25 | %0 (16. haftadan sonra çok nadir)
+
+### Konjenital rubella sendromunun bulguları
+==Sunumun ve sınavın klasik üçlüsü **mikrosefali, patent duktus arteriyozus (PDA) ve kataraktır.**== Gregg'in 1941'deki ilk tanımına dayanan "klasik Gregg üçlüsü" ise **katarakt, doğumsal kalp hastalığı ve sensorinöral sağırlıktır;** sınav seçeneklerinde bu üçlü yer almadığı için ayrım sorun yaratmaz. Bulgular sistemlere göre:
+- **Göz:** ==Katarakt,== glokom, ==mikroftalmi,== pigmenter ("tuz-biber") retinopati.
+- **Kalp:** ==PDA,== periferik pulmoner arter darlığı, septal defektler, ==miyokardit.== ==Konjenital kalp hastalığı, rubellayı konjenital toksoplazmozdan ayıran bulgudur;== toksoplazma kalp anomalisi yapmaz.
+- **Kulak:** ==**Sensorinöral sağırlık** en sık görülen tek defekttir;== tek bulgu olarak da ortaya çıkabilir.
+- **Merkezi sinir sistemi:** ==Meningoensefalit,== mikrosefali, mental gerilik, gelişme geriliği.
+- **Kan ve deri:** Trombositopeni, anemi, purpura. ==**Blueberry muffin (yaban mersini çöreği) görünümü:**== deride mor-mavi, hafif kabarık lekeler; bunlar kanama değil, fetüsün deri içinde süren kan yapımıdır (dermal ekstramedüller hematopoez). Sunumda ve sınavda konjenital rubellanın bulgusu olarak öğretilir; konjenital CMV'de de görülebilir.
+- **Öteki:** Fetal gelişme geriliği, hepatit, hepatosplenomegali, sarılık, kronik interstisyel pnömoni, kemiklerde radyolüsen değişiklikler, kromozom bozuklukları.
+- **Geç bulgular (genişletilmiş rubella sendromu):** 20-30'lu yaşlarda ilerleyici panensefalit, tip 1 diyabet, tiroit hastalığı.
+
+==**Periventriküler serebral kalsifikasyon konjenital rubellada görülmez;**== bu CMV'nin bulgusudur (toksoplazmada kalsifikasyon dağınıktır).
+
+### Tanı
+Tanı **serolojiktir:** ELISA ve immünofloresanla IgM ve IgG; nötralizasyon ve hemaglütinasyon inhibisyon testleri de kullanılır. Konjenital kızamıkçıkta virüs izolasyonu (boğaz, idrar) gerekebilir.
+
+**Gebe kızamıkçıklı biriyle temas ettiyse:** önce **rubella IgG** bakılır. IgG pozitifse hastalık daha önce geçirilmiştir (ya da aşı yapılmıştır) ve gebe korunmaktadır. IgG negatifse **3 hafta arayla iki kez** IgM (ve IgG) bakılır: IgM negatif kalırsa enfeksiyon bulaşmamıştır, IgM pozitifleşirse aktif enfeksiyon vardır ve gebelik haftasına göre risk aileyle konuşulur.
+
+### Epidemiyoloji ve korunma
+Kızamıkçık sporadiktir; salgınlar ilkbaharda sıktır. Türkiye'de erişkinlerin **%85-95'inde** bağışıklık vardır. Korunma **aşıyla** sağlanır: doğurganlık çağındaki duyarlı kadınlar aşılanır. Aşı **canlı atenüe** olduğu için **gebelikte kontrendikedir;** aşıdan sonra bir süre gebe kalınmaması önerilir. Sunuma göre gebe kalmadan önceki 3 ay içinde aşı yapılmış olması risk oluşturmaz; yanlışlıkla gebelikte aşılanan kadınların bebeklerinde de konjenital rubella sendromu bildirilmemiştir, bu yüzden yanlışlıkla yapılan aşı gebeliği sonlandırma nedeni değildir.
+
+## 8.6 Sitomegalovirüs
+### Virüs
+Sitomegalovirüs (CMV) **Herpesviridae** ailesinin **beta herpesvirüs** alt grubundadır. ==**Çift iplikli, doğrusal (lineer) DNA**== genomunu ikozahedral simetrili bir kapsit çevreler; kapsidin dışında tegüment (matriks) tabakası, en dışta lipid zarf bulunur. ==**Herpesvirüsler içinde en büyük genoma sahiptir.**== Enfekte hücreden üç tip parçacık salınır: tipik virionlar, enfeksiyöz olmayan "yoğun cisimcikler" (dense bodies) ve DNA içermeyen, yalnız kapsit ve zarf taşıyan yapılar.
+
+**Replikasyon:** Virüs zarf glikoproteinleriyle hücre yüzeyine tutunur (ilk aşamada heparan sülfat rol alır), zarfla hücre zarı kaynaşır ve kapsit sitoplazmaya girer; viral DNA çekirdeğe ulaşır ve konak hücrenin RNA polimerazıyla yazılır. Yeni DNA kapsite paketlenir, kapsit zarfını çekirdek zarından alır ve hücreden ekzositozla çıkar.
+
+### Patoloji: baykuş gözü
+Virüs önce **tükürük bezi kanallarının epitel hücrelerini** ve fibroblastları enfekte eder. CMV **litik** bir virüstür ve kendine özgü bir sitopatik etki yapar: enfekte hücre ve çekirdeği çok büyür (**sitomegali,** ==dev hücre==); çekirdekte etrafı açık bir halo ile çevrili büyük inklüzyon cisimleri oluşur. Bu görünüme ==**"baykuş gözü" (owl eye)** denir ve CMV için patognomoniktir.== ==Sitomegalik hücre, **enfekte epitel hücresidir**== (tükürük bezi, böbrek tübülü, akciğer epiteli); lenfosit ya da kemik iliği hücresi değildir. Böbrek tübül hücreleri idrara döküldüğü için ==termde mikrosefaliyle doğan bebeğin **idrarında inklüzyon cisimcikleri** görülmesi konjenital CMV enfeksiyonunu düşündürür.== Virüs ilk enfeksiyondan sonra **lökositlerde** (monositlerde) latent kalır ve hücresel bağışıklığı yetersiz olanlarda yeniden etkinleşir.
+
+### Epidemiyoloji
+==CMV'nin **tek rezervuarı insandır;** türe özgü bir virüstür ve **evcil hayvanlardan bulaşmaz.**== (Kediden bulaşan TORCH etkeni toksoplazmadır.) Bulaş tükürük, idrar, cinsel ilişki, anne sütü, plasenta, doğum kanalı, kan ve organ nakliyle olur; küçük çocukların tükürük ve idrarı gebe için en önemli kaynaktır. Enfeksiyon endemiktir; kötü sosyoekonomik koşullar enfeksiyon oranını artırır. Türkiye'de kan bağışçılarında %72-96, çocuklarda %74-82 seropozitiflik bulunmuştur; yani gebelerin çoğu gebelikten önce enfekte olmuştur. Seronegatif kadınların %1-4'ünde gebelik sırasında serokonversiyon olur.
+
+### Konjenital CMV
+CMV **perinatal enfeksiyonların en sık nedenidir** (yenidoğanların %0,5-2'si) ve genetik olmayan doğumsal sağırlığın en sık nedenidir. Primer bağışıklık mekanizması hücreseldir; hücresel bağışıklığı yetersiz fetüs, annede virüs kandayken enfekte olur. Antikor bulunmasına karşın virüs yeniden etkinleşebildiği için bağışık annenin bebeği de (çok daha düşük oranda) enfekte olabilir.
+
+|= Annenin enfeksiyon türüne göre fetüs (sunumdan)
+|% 32 34 34
+| Annede | Fetüse geçiş | Etkilenme (doğumda bulgu)
+| **Primer enfeksiyon** | %40 | %10-15; bulgulu bebeklerin %90'ında sekel
+| **Reaktivasyon** | <%1 | %0-1
+
+**Hangi dönem daha tehlikeli?** Sunum, erken trimesterde enfeksiyonun fetüsü daha yüksek oranda etkilediğini ama son trimesterdeki enfeksiyonun bebekte daha fazla harabiyet yaptığını belirtir. Güncel bilgi bunun tersidir: toksoplazmada olduğu gibi CMV'de de fetüse geçiş gebelik ilerledikçe artar (ilk trimesterde yaklaşık %30, son trimesterde %70'e yakın), ama ağır nörolojik hasar ve sağırlık hemen tümüyle **ilk trimesterdeki** primer enfeksiyondan sonra görülür (Notlar).
+
+**Bulgular.** Düşük doğum ağırlığı, intrauterin gelişme geriliği, prematür doğum, ==mikrosefali, **periventriküler** (ventrikül çevresinde) **kalsifikasyonlar,**== ventrikülomegali, koryoretinit, hepatosplenomegali, hepatit, sarılık, hemolitik anemi, trombositopenik purpura ve peteşiler, mental-motor gerilik ve sensorinöral sağırlık. Sunumdaki tabloya göre bulgulu bebeklerde en sık bulgular **peteşi (%75), direkt bilirubin artışı (%80), ALT yüksekliği (%80) ve trombositopenidir (%77);** mikrosefali ve kalsifikasyon yarısında, koryoretinit %10'unda bulunur. ==Konjenital CMV enfeksiyonunda en sık rastlanan klinik ve laboratuvar bulguları peteşi ve ALT yüksekliğidir.== **Çeşitli derecelerde işitme kaybı en sık kalıcı sekeldir;** doğumda belirtisiz bebeklerde de gelişebilir ve yıllar içinde ilerleyebilir. Enfekte bebeklerin salgılarında yıllarca çok miktarda virüs bulunur.
+
+### Tanı
+**Gebede seroloji:**
+- IgG negatif, IgM negatif: CMV ile karşılaşmamış.
+- IgG pozitif, IgM negatif: geçirilmiş enfeksiyon; ileri araştırmaya gerek yoktur.
+- IgG ve IgM pozitif, **avidite yüksek:** tekrarlayan enfeksiyon (reaktivasyon ya da yeniden enfeksiyon); yalnızca seri ultrasonografiyle izlenir.
+- IgG ve IgM pozitif, **avidite düşük:** aktif primer enfeksiyon; ultrasonografi izlemi ve amniyosentezle amniyon sıvısında PCR ile CMV araştırılması gerekir.
+- Primer enfeksiyondan sonra IgM 16-20 hafta pozitif kalabilir; rekürren enfeksiyonda IgM pozitif olmayabilir. 2-3 hafta arayla IgG'nin dört kattan fazla artması da yeni enfeksiyonu gösterir.
+
+**Prenatal tanı:** En çok tercih edilen örnek **amniyon sıvısıdır** (PCR ile viral DNA; kültür). Fetüs idrarını amniyon sıvısına verdiği için, idrarla virüs atan enfekte fetüste amniyon sıvısı pozitifleşir. Fetal kanda (kordosentez) viral antijen, PCR ve IgM bakılabilir.
+
+**Yenidoğanda tanı:** ==Bebeğin **serumunda yüksek düzeyde CMV IgG saptanması tanıda yararlı değildir,**== çünkü IgG plasentayı geçer ve annenin antikorunu yansıtır; annelerin çoğu seropozitiftir. Yararlı olanlar bebeğin kendisinde virüsü ya da bebeğin yaptığı antikoru gösteren testlerdir: serumda **CMV IgM,** periferik kan hücrelerinde **CMV DNA'sı,** nazofarenks sürüntüsünde ya da tükürükte **virüs izolasyonu,** idrarda **inklüzyon cisimleri** ve virüs. Örnekler **yaşamın ilk 2-3 haftasında** alınmalıdır: bu süreden sonra bulunan virüs doğum sırasında ya da anne sütüyle edinilmiş olabilir ve konjenital enfeksiyonu kanıtlamaz.
+
+### Tedavi ve korunma
+Tedavide **gansiklovir** ve **foskarnet** kullanılır; konjenital enfeksiyonda (özellikle bulgulu bebekte) tedavi önerilir: ağızdan valgansiklovir altı ay işitme ve gelişim sonuçlarını iyileştirir. Korunma yolları antiviral profilaksi (özellikle organ nakli hastalarında), pasif immünoprofilaksi (hiperimmün globulin) ve aşıdır; lisanslı bir aşı henüz yoktur. Gebe için en etkili önlem **hijyendir:** küçük çocuğun bezini değiştirdikten, yüzünü sildikten sonra el yıkamak, çocukla çatal-kaşık ve bardak paylaşmamak.
+
+## 8.7 Herpes simpleks virüs
+### Virüs
+Herpes simpleks virüslerinin (HSV) iki farklı immünolojik tipi vardır. **Tip 1** klasik olarak belden yukarıda, cinsel yolla bulaşmayan lezyonlar (gingivostomatit, herpes labialis, göz enfeksiyonları, ensefalit), **tip 2** belden aşağıda, genital organlarda cinsel yolla bulaşan hastalık (genital herpes) yapar; günümüzde genital herpeslerin önemli bir kısmı tip 1 ile olmaktadır. Her ikisi de **zarflı, çift sarmallı DNA** virüsüdür. Doğal konağı ve tek kaynağı **insandır.** Lezyonlar genellikle embriyonik ektodermden köken alan dokularda (deri, mukoza, sinir sistemi, göz) oluşur. İlk enfeksiyondan sonra duyusal sinir ganglionlarında **latent** kalır ve tekrarlayan (rekürren) enfeksiyonlar yapar. Coğrafi bölge, sosyoekonomik durum ve yaş sıklığı etkiler.
+
+### Bebeğe nasıl geçer?
+**Mekanizma:** Annede alt genital sistemde ya da serviksteki lezyonlardan virüs salınır. **Membranlar sağlamsa fetüse bulaş olmaz;** fetüs zarlar ve amniyon sıvısıyla korunur. Bulaş, bebeğin **enfekte doğum kanalından geçişi** sırasında ya da membranlar yırtıldıktan sonra (EMR) yükselen virüsle olur. Bu yüzden:
+- ==**Ana bulaşma doğum sırasında, vajinal kanaldan olur**== (yaklaşık %85). Seyrek olarak doğumdan sonra annenin ya da çevredekilerin uçuğundan, ==**hastane personeli** dahil yakın temastan== (%10) ve çok nadiren anne karnında (%5) bulaşır.
+- **Annede primer enfeksiyonda neonatal enfeksiyon riski yüksektir** (doğuma yakın dönemde geçirilen ilk enfeksiyonda %30-50): annede henüz koruyucu antikor yoktur, virüs çok miktarda salınır ve uzun sürer. **Rekürren enfeksiyonda risk düşüktür** (%1'in altında): annenin plasentadan geçen IgG'si bebeği kısmen korur.
+- ==Neonatal herpes denince **HSV-2** akla gelir.==
+
+### Neonatal herpes
+Yenidoğanda **ilk dört hafta içinde** görülür. Üç biçimi vardır: deri, göz ve ağzı tutan **lokalize** form; **merkezi sinir sistemi** formu (ensefalit); karaciğer, akciğer, beyin ve böbreküstü bezi gibi büyük organları tutan **yaygın (dissemine)** form. Enfekte bebeklerde fulminan enfeksiyon birkaç gün içinde ölümle sonuçlanabilir; merkezi sinir sistemi tutulumu, karaciğer tutulumu ve pnömoni görülür, ensefalit sıktır; korneada skar, koryoretinit ve keratit yapar. ==Neonatal herpes **hafif seyirli değildir;**== tedavisiz yaygın formda ölüm oranı %80'in üzerindedir ve yaşayanların çoğunda nörolojik sekel kalır. Bebeklerin bir kısmında deri lezyonu hiç bulunmaz, bu yüzden tanı gecikebilir.
+
+**Konjenital (anne karnında edinilmiş) HSV** çok seyrektir: deri lezyonları ve skarlar, gelişme geriliği, intrakraniyal kalsifikasyon, mikrosefali, hipertonisite, konvülsiyonlar, koryoretinit ve mikroftalmi görülür.
+
+### Tanı, tedavi ve korunma
+Tanıda virüsü gösteren yöntemler (kültür, PCR, antijen) ve serolojik yöntemler kullanılır; sunuma göre **altın standart viral kültürdür** (günümüzde lezyon ve beyin-omurilik sıvısında PCR daha çok kullanılır). Tedavide **asiklovir** (yenidoğanda damar içinden, yüksek dozda) ve vidarabin kullanılır. Aktif bağışıklama (aşı) yoktur. ==Korunma **sezaryenle doğumdur:** doğum eylemi başladığında genital bölgede aktif lezyonu ya da öncü belirtisi (yanma, karıncalanma) olan kadında sezaryen endikasyonu vardır;== sezaryenin yararlı olması için membranlar yırtılmadan ya da yırtıldıktan kısa süre sonra yapılması gerekir. Tekrarlayan genital herpesi olan gebeye 36. haftadan itibaren baskılayıcı asiklovir verilerek doğumda lezyon olasılığı azaltılır.
+
+## 8.8 Varisella zoster virüs
+### Virüs ve hastalık
+Varisella zoster virüsü (VZV) Herpesviridae ailesinde yer alan **zarflı, çift iplikli DNA** virüsüdür. **Primer enfeksiyon** çocukluk çağında su çiçeğidir; virüs sonra **dorsal kök ganglionlarında** latent kalır ve yeniden etkinleşince zona (herpes zoster) yapar. **Erişkin ve gebede primer enfeksiyon şiddetlidir:** özellikle **varisella pnömonisi** gebede ölümcül olabilir; bu yüzden su çiçeği geçiren gebeye erken dönemde ağızdan, pnömonide damar içinden asiklovir verilir.
+
+### Konjenital varisella sendromu
+==Gebeliğin **13-20. haftaları** arasında (özellikle) geçirilen su çiçeği bebekte **koryoretinit, serebral kortikal atrofi, hidronefroz ve ekstremite defektleri** yapabilir;== bu tabloya konjenital varisella sendromu denir. Öteki bulgular derideki **dermatomal skarlar** (zikzak biçimli, iz bırakmış deri), ekstremitelerde kısalık ve kemik hipoplazisi, mikroftalmi, katarakt, hidrosefali ya da mikrosefali ve prematüritedir. Bulguların dermatom dağılımlı olması, virüsün anne karnında fetüsün sinir köklerinde etkinleşip o sinirin beslediği deri, kas ve kemiği hasarlamasıyla açıklanır.
+
+|= Gebelik haftasına göre konjenital varisella riski (sunumdan)
+|% 50 50
+| Annenin enfeksiyon dönemi | Konjenital malformasyon riski
+| 13. haftadan önce | %0,4
+| 13-20. hafta | %2
+| 20. haftadan sonra | Malformasyon riski yok; bebekte varisella lezyonları ya da ilerde zona görülebilir
+
+Sunum bu nedenle gebeliğin özellikle **13-20.** (tanı izlemi için 8-20.) haftalarını riskli dönem olarak vurgular.
+
+### Doğuma yakın su çiçeği: neonatal varisella
+Gebeliğin son döneminde annenin su çiçeği geçirmesi durumunda bebekte yalnızca su çiçeği döküntüleri olabilir; ama zamanlama kritikse tablo ağırdır (%15 yaygın iç organ ve merkezi sinir sistemi hastalığı, ölümcül olabilir). **Neden?** Annenin koruyucu IgG'sinin yapılıp plasentadan bebeğe geçmesi döküntüden sonra yaklaşık bir hafta sürer. Anne döküntüyü doğumdan kısa süre önce geçirirse bebek virüsü alır ama annenin antikorunu alamaz. Sunuma göre ==annede su çiçeği **doğumdan önceki 5 gün içinde** ya da doğumdan sonraki kısa dönemde ortaya çıkarsa bebeğe mutlaka **varisella zoster immünglobulini (VZIG)** yapılır== (sunum bu süreyi doğumdan sonra 2 hafta olarak verir; kılavuzlarda doğumdan sonraki 2 gün olarak geçer; Notlar).
+
+### Tanı ve korunma
+Tanıda ELISA ile antikorlar, **fetal kanda ve amniyon sıvısında VZV IgM** ve **PCR ile VZV DNA'sı** aranır; gebeliğin 8-20. haftaları arasında enfeksiyon gelişirse sıkı izlem yapılır.
+- Su çiçeği geçiren biriyle temas eden gebe daha önce su çiçeği geçirmediyse (ya da bilmiyorsa kanda **VZV IgG** bakılır ve negatifse) **VZIG** yapılır; sunuma göre temastan sonraki **96 saat içinde** uygulanmalıdır (güncel kılavuzlar 10 güne kadar izin verir). VZIG annede hastalığın ağırlığını azaltır.
+- Aşı **canlı atenüe** olduğu için **gebelikte kontrendikedir.** Gebelik öncesi uygulanabilir; sunuma göre aşıdan sonra 3 ay gebe kalınmamalıdır (çoğu kılavuz bir ay önerir).
+
+## 8.9 Parvovirüs B19
+### Virüs ve hastalıkları
+Parvovirüs B19, Parvoviridae ailesinin *Erythrovirus* (güncel adıyla *Erythroparvovirus*) cinsinin üyesidir. **Zarfsız, tek iplikli DNA** virüsüdür ve **insanda hastalık yapan en küçük DNA virüsüdür.** Çocuklarda ==**beşinci hastalığın, eritema infeksiyozumun** etkenidir:== yanaklarda "tokat atılmış" gibi kızarıklık, ardından gövde ve kollarda dantel ağı biçiminde döküntü. Erişkinlerde eklem ağrıları, hemolitik anemisi olanlarda aplastik kriz, bağışıklığı baskılanmışlarda kronik anemi yapar. Solunum yoluyla bulaşır.
+
+### Fetüste neden hidrops yapar?
+**Mekanizma adım adım:**
+1. Virüs eritrosit öncül hücrelerinin yüzeyindeki P antijenine (globozit) bağlanır ve bu hücrelerin içinde çoğalarak onları öldürür; virüsün yalnızca bölünen eritroit hücrelerde çoğalabilmesi bu seçiciliği açıklar.
+2. Fetüste eritrosit kütlesi hızla büyümek zorundadır ve fetal eritrositlerin ömrü kısadır. Eritrosit yapımı durunca (==**fetal kemik iliği aplazisi**==) birkaç haftada **ağır anemi** gelişir.
+3. Anemi dokulara giden oksijeni azaltır (**hipoksemi**); kalp debiyi artırmaya çalışır, damar duvarları hipoksiden hasar görür. Virüs kalp kasını da enfekte edebilir (miyokardit).
+4. **Kalp yetmezliği** ve damar sızıntısı gelişir; sıvı fetüsün vücut boşluklarında ve cilt altında birikir: ==**nonimmün hidrops fetalis.**==
+
+Enfeksiyon **gebeliğin ilk 20 haftasında** olursa düşük, ölü doğum ve nonimmün hidrops fetalise bağlı ölüm görülür (yaklaşık %9). ==Fetal otopside **eritroit öncül hücrelerde viral inklüzyon** görülmesi (çekirdeği büyümüş dev pronormoblastlar) parvovirüs B19 enfeksiyonunu gösterir;== 17 haftalık gebelikte fetal anemi ve hidropsla ölü doğum bu tablonun klasik örneğidir.
+
+### Tanı ve tedavi
+Annede ELISA ve immünofloresanla **IgG ve IgM** bakılır. **Kordon kanında IgM 22. gebelik haftasından önce negatiftir** (fetüs henüz yeterli IgM yapamaz); bu yüzden fetal B19 enfeksiyonu tanısı mutlaka **PCR** ile (amniyon sıvısı ya da fetal kan) konur. **Özgül tedavisi yoktur.** Fetüs izlenir (orta serebral arterde Doppler ile anemi taranır) ve ağır anemide **rahim içi kan transfüzyonu** yapılır. Virüs **teratojenik değildir** (yapısal anomali yapmaz); bu nedenle terapötik abortusa gerek yoktur.
+
+## 8.10 Listeria, sifiliz ve öteki etkenler
+### Listeria monocytogenes
+**Etken:** Gram pozitif, sporsuz, fakültatif anaerop bir basildir. Buzdolabı sıcaklığında (4 °C) bile çoğalabilmesi onu tehlikeli kılar: yumuşak peynirler, pastörize edilmemiş süt, şarküteri ürünleri, tütsülenmiş balık ve yıkanmamış sebzeler başlıca kaynaklardır.
+
+**Mekanizma:** ==Pişirilmeden yenen kontamine besinlerle alınan bakteri,== bağırsaktan kana geçer (**bakteriyemi**). Listeria hücre içinde yaşayan bir bakteridir ve hücreden hücreye geçebilir; ona karşı savunma büyük ölçüde hücresel bağışıklığa dayanır. Gebelikte hücresel bağışıklık göreli olarak baskılandığı için gebelerde listeriyoz riski belirgin artar ve plasenta bakteri için uygun bir yerleşim yeridir. Bakteri **transplasental** olarak fetüse geçer. Annede çoğu zaman yalnızca ateşli, grip benzeri hafif bir hastalık görülür.
+
+**Fetüs ve yenidoğanda sonuçlar:** ==Olguların yaklaşık %20'sinde **abortus, ölü doğum** ya da yenidoğan ölümü; **prematürite;**== yenidoğanda **sepsis ve menenjit** (meningoensefalit). En ağır biçimi ==**granülomatozis infantiseptika:**== karaciğer ve dalakta yaygın mikroapseler ve granülomlar, deride **püstüllü lezyonlar;** genellikle ölümle sonuçlanır.
+
+**Tanı:** Kültür (kan, beyin-omurilik sıvısı, amniyon sıvısı, plasenta, dışkı, gıda). **Tedavi:** Erken tanı ve **ampisilin** (çoğunlukla gentamisinle) tedavisiyle sağlıklı bebek doğma olasılığı vardır. Listeria sefalosporinlere doğal olarak dirençlidir; bu yüzden yenidoğan menenjitinin ampirik tedavisine ampisilin eklenir. **Korunma:** sebzelerin iyi yıkanması, gıdaların pişirilerek yenmesi; gebeler pastörize edilmemiş süt ürünlerinden ve hazır şarküteri ürünlerinden kaçınır.
+
+Sınav seçeneklerindeki öteki bakteriler bu tabloyu yapmaz: *Corynebacterium diphtheriae* (Gram pozitif basil) solunum yolunda psödomembran ve toksin hastalığı yapar; *Brucella melitensis* Gram negatif bir kokobasildir ve hayvanlarda yavru atmaya yol açsa da insanda granülomatozis infantiseptika yapmaz; *Yersinia enterocolitica* ve *Bacteroides fragilis* Gram negatiftir.
+
+### Konjenital sifiliz
+*Treponema pallidum* annede tedavi edilmemiş sifilizde (özellikle erken evrede) plasentayı geçer; gebeliğin herhangi bir döneminde bulaşabilir. Sunuma göre yenidoğanda **pnömoni alba** (beyaz, katılaşmış akciğer; ölü doğum nedeni), lenfadenopati, hepatosplenomegali ve sarılık, **avuç içi ve ayak tabanında döküntüler,** burun tıkanıklığı (sekresyonu bulaştırıcı "snuffles") ve iskelet sistemi anomalileri (osteokondrit, periostit) görülür. İki yaşından sonra geç bulgular ortaya çıkar: **Hutchinson dişleri** (çentikli kesici dişler), **dut azı dişleri, semer (eğer) burun,** gözde **interstisyel keratit,** işitme sorunları (sekizinci sinir sağırlığı) ve kaval kemiğinde (tibia) **kılıç kını deformitesi.** Klasik **Hutchinson üçlüsü** Hutchinson dişleri, interstisyel keratit ve sekizinci sinir sağırlığıdır. Gebelikte tarama (ilk izlemde serolojik test) ve penisilin tedavisi konjenital sifilizi önler. Sifiliz, döküntülerinin bir kısmı içi sıvı dolu (büllöz) olabildiği için veziküler lezyon yapan TORCH etkenleri arasında sayılır.
+
+### Öbür etkenler (sunumdan)
+- **Zona virüsü (VZV):** Prematür bebek, pnömoni, ensefalit, gözde katarakt ve koryoretinit, beyin anomalileri, ekstremitelerde kısalık (8.8).
+- **Parvovirüs B19:** Hidrops fetalis, aplastik tip anemi (8.9).
+- **Zika virüsü:** Mikrosefali; sivrisinekle (*Aedes*) ve cinsel yolla bulaşır.
+- **HIV:** Yaygın sistemik bulgular; gebelikte tarama ve antiretroviral tedaviyle bulaş %1'in altına indirilebilir.
+- **Öteki virüsler:** HBV, HCV, Batı Nil virüsü, kızamık, enterovirüs, adenovirüs, hantavirüs. Ayrıca sıtma, B grubu streptokok ve *Pasteurella multocida.*
+
+@KLINIK Döküntülü bir hastayla temas eden gebe | Önce bağışıklığı sorgulayın: rubella ve VZV için IgG bakın; IgG pozitifse gebe korunmaktadır.;; Rubella IgG negatifse 3 hafta arayla IgM ve IgG tekrarlayın; serokonversiyon gebelik haftasına göre risk konuşmayı gerektirir.;; VZV IgG negatifse 96 saat içinde VZIG yapın; su çiçeği gelişirse asiklovir verin ve pnömoni yönünden izleyin.;; Parvovirüs temasında IgM ve IgG bakın; yeni enfeksiyonda fetüsü haftalarca orta serebral arter Doppleriyle anemi yönünden izleyin.;; Canlı aşıları (kızamıkçık, su çiçeği) gebelikte yapmayın; doğumdan sonra, emzirirken yapılabilir.
+
+@MIT
+"Gebe kalan kadın evdeki kediyi uzaklaştırmalıdır." | Kedi evden çıkarılmaz; kediye çiğ et verilmez, kumunu her gün başkası ya da eldivenle değiştirir. İnsanlar toksoplazmayı daha çok az pişmiş etten ve topraktan alır.
+"Toksoplazma IgM pozitifliği gebelikte akut enfeksiyonu kanıtlar." | IgM bir yıldan uzun pozitif kalabilir; enfeksiyonun zamanını IgG avidite testi belirler.
+"Toksoplazma ve CMV'de hasar en çok son trimesterde olur." | Geçiş son trimesterde daha sık, ama ağır hasar erken gebelikteki enfeksiyondan sonra görülür.
+"Annesi CMV seropozitif olan bebek konjenital CMV'den tümüyle korunur." | Reaktivasyon ya da yeni suşla enfeksiyon nedeniyle risk düşük ama sıfır değildir; seropozitif annelerin çok olduğu toplumlarda konjenital CMV'lilerin çoğu bu annelerden doğar.
+"Yanlışlıkla gebelikte yapılan kızamıkçık aşısı gebeliği sonlandırma nedenidir." | Aşı gebelikte kontrendikedir, ama yanlışlıkla aşılananların bebeklerinde konjenital rubella sendromu bildirilmemiştir.
+"Neonatal herpes çoğunlukla hafif seyirlidir." | Yaygın ve merkezi sinir sistemi formları ağırdır; tedavisiz ölüm oranı yüksektir.
+"Gebelikte parvovirüs B19 geçiren kadına terapötik abortus önerilir." | Parvovirüs teratojen değildir; fetüs anemi yönünden izlenir, gerekirse rahim içi transfüzyon yapılır.
+@/MIT
+
+### Ayırt etme tabloları
+|= TORCH etkenlerinin ayırt edici bulguları
+|% 16 20 34 30
+| Etken | En riskli dönem | Tipik bulgu | Ayırt ettiren
+| **Toxoplasma** | Geçiş: 3. trimester; hasar: erken | Koryoretinit (en sık), hidrosefali, dağınık kalsifikasyon | Kedi, çiğ et; Sabin-Feldman; spiramisin
+| **Rubella** | İlk trimester (16. haftadan sonra nadir) | Katarakt, PDA, mikrosefali, sağırlık (en sık), blueberry muffin | Kalp hastalığı; gebelikte canlı aşı yapılmaz
+| **CMV** | Primer enfeksiyon, özellikle ilk trimester | Periventriküler kalsifikasyon, mikrosefali, peteşi, ALT artışı, sağırlık | İdrarda baykuş gözü inklüzyon; tek rezervuar insan
+| **HSV** | Doğum (primer genital enfeksiyon) | Veziküller, ensefalit, yaygın hastalık | Bulaş doğum kanalında; aktif lezyonda sezaryen
+| **VZV** | 13-20. hafta; doğuma yakın 5 gün | Dermatomal skar, ekstremite defekti, koryoretinit, kortikal atrofi, hidronefroz | Temasta 96 saat içinde VZIG
+| **Parvovirüs B19** | İlk 20 hafta | Ağır anemi, nonimmün hidrops | Eritroit öncülde inklüzyon; teratojen değil
+| **Listeria** | Her dönem | Granülomatozis infantiseptika, sepsis, menenjit, ölü doğum | Gram pozitif basil, besinle; ampisilin
+| **Sifiliz** | Her dönem | Pnömoni alba, avuç içi döküntüsü, burun akıntısı, kemik lezyonları | Hutchinson üçlüsü; penisilin
+
+|= Aynı bulgu, farklı etkenler (sunumdaki ayırt edici özellikler)
+|% 34 66
+| Bulgu | Etkenler
+| **İntrakraniyal kalsifikasyon** | Toxoplasma (dağınık), CMV (periventriküler)
+| **Katarakt** | Rubella, HSV
+| **Koryoretinit** | Toxoplasma, CMV
+| **Kemik lezyonları** | Sifiliz, rubella
+| **Konjenital kalp hastalığı** | Rubella
+| **Mikrosefali / hidrosefali** | CMV (mikrosefali) / Toxoplasma (hidrosefali)
+| **Veziküller** | HSV, VZV, sifiliz
+
+@YENISORULAR
+@YENISORU
+T: Kedi kumunun günlük değiştirilmesi
+S: Kedisi olan seronegatif gebeye kedi kumunun her gün değiştirilmesi önerilir. Bu önerinin dayandığı bilgi aşağıdakilerden hangisidir?
+A) Kedi dışkısındaki takizoitler birkaç saat içinde ölür
+B) Ookistler dışkıyla atıldıktan sonra sporlanarak bulaştırıcı hâle gelmek için birkaç gün gerektirir
+C) Doku kistleri kedi dışkısında 24 saat canlı kalır
+D) Ookistler yalnızca güneş ışığında bulaştırıcıdır
+E) Merozoitler kum içinde çoğalır
+D: B
+X: B doğrudur. Kedi dışkısıyla atılan ookist olgunlaşmamıştır; dışarıda 1-5 günde (çoğunlukla 3-4 günde) sporlanarak bulaştırıcı olur. Kum her gün temizlenirse bulaştırıcı ookist birikmez.
+X: A ve C yanlıştır: kedi dışkısında bulunan form ookisttir; takizoit ve doku kisti kedinin dışkısıyla atılmaz. D yanlıştır: ookist nemli ve gölgeli toprakta bir yıldan uzun canlı kalır, güneş ve kuruluk onu öldürür. E yanlıştır: merozoitler yalnızca kedinin bağırsak epitelinde bulunur.
+T: Fetal toksoplazmozun tedavisi
+S: Gebeliğin 20. haftasında amniyon sıvısında PCR ile Toxoplasma gondii DNA'sı saptanan gebede tedavi aşağıdakilerden hangisi ile sürdürülmelidir?
+A) Yalnız spiramisin
+B) Pirimetamin + sulfadiazin + folinik asit
+C) Trimetoprim-sulfametoksazol tek başına
+D) Gansiklovir
+E) Asiklovir
+D: B
+X: B doğrudur. Fetüsün enfekte olduğu kanıtlanınca plasentayı geçen pirimetamin ve sulfadiazine geçilir; folinik asit pirimetaminin annede yaptığı kemik iliği baskılanmasını önler.
+X: A yanlıştır: spiramisin plasentada yoğunlaşır ama fetüse yeterince geçmez, enfekte fetüsü tedavi etmez. C bu sunumdaki ve standart rejimin parçası değildir. D CMV'nin, E HSV ve VZV'nin ilacıdır.
+T: Konjenital CMV'nin en sık sekeli
+S: Doğumda belirtisiz olan ama yenidoğan döneminde idrarında CMV saptanan bir bebeğin izleminde en sık görülen kalıcı sekel aşağıdakilerden hangisidir?
+A) Katarakt
+B) Patent duktus arteriyozus
+C) Sensorinöral işitme kaybı
+D) Ekstremite hipoplazisi
+E) Hidrosefali
+D: C
+X: C doğrudur. İşitme kaybı konjenital CMV'nin en sık kalıcı sekelidir; doğumda belirtisiz bebeklerde de gelişebilir ve yıllar içinde ilerleyebilir. Bu yüzden bu bebeklerin işitmesi düzenli izlenir.
+X: A ve B konjenital rubellanın, D konjenital varisellanın, E konjenital toksoplazmozun tipik bulgusudur.
+T: Doğuma yakın su çiçeği
+S: Doğumdan 3 gün önce su çiçeği döküntüsü başlayan annenin bebeğine ilk yapılması gereken aşağıdakilerden hangisidir?
+A) Su çiçeği aşısı
+B) Varisella zoster immünglobulini
+C) Yalnızca izlem
+D) Parvovirüs IgM bakılması
+E) Sezaryen sonrası anneden ayırmadan emzirme ve taburculuk
+D: B
+X: B doğrudur. Annenin koruyucu IgG'sinin oluşup plasentadan geçmesi döküntüden sonra yaklaşık bir hafta sürer; doğumdan önceki 5 gün içinde döküntüsü başlayan annenin bebeği virüsü alır ama antikoru alamaz ve ağır, yaygın varisella geliştirebilir. Bu bebeğe hemen VZIG yapılır.
+X: A canlı aşıdır ve maruziyet sonrası yenidoğanı korumaz. C yanlıştır: bebekte ölümcül yaygın hastalık gelişebilir. D ilgisizdir. E bebeği korumaz.
+T: Listeriyozun tedavisi
+S: Ateşli, grip benzeri bir tablodan sonra 32. haftada erken doğum yapan gebenin kan kültüründe Gram pozitif, sporsuz basil üremiştir. Yenidoğanda sepsis düşünülmektedir. Etkene karşı tedavinin temel ilacı aşağıdakilerden hangisidir?
+A) Seftriakson
+B) Ampisilin
+C) Vankomisin tek başına
+D) Metronidazol
+E) Asiklovir
+D: B
+X: B doğrudur. Tablo listeriyozdur; Listeria monocytogenes'in tedavisinde ampisilin (çoğunlukla gentamisinle) kullanılır.
+X: A yanlıştır: Listeria sefalosporinlere doğal olarak dirençlidir; yenidoğan sepsisinde ampirik tedaviye ampisilin bu nedenle eklenir. C ve D ilk seçenek değildir. E antiviraldir.
+T: Parvovirüs ile fetal anemi
+S: Gebeliğin 19. haftasında parvovirüs B19 IgM pozitifliği saptanan gebede fetüsün izleminde en uygun yaklaşım aşağıdakilerden hangisidir?
+A) Gebeliğin sonlandırılması
+B) Orta serebral arter Doppleri ile fetal anemi taraması ve gerekirse rahim içi transfüzyon
+C) Anneye asiklovir başlanması
+D) Kordon kanında 20. haftada IgM bakılması
+E) Anneye canlı aşı yapılması
+D: B
+X: B doğrudur. Virüs eritroit öncülleri yıkarak ağır anemi ve hidrops yapar; anemik fetüste kan daha akışkan ve hızlıdır, orta serebral arterde akım hızı artar. Ağır anemide rahim içi transfüzyon yapılır.
+X: A yanlıştır: virüs teratojen değildir. C asiklovir parvovirüse etkisizdir. D yanlıştır: kordon kanında IgM 22. haftadan önce negatiftir; fetal tanı PCR ile konur. E parvovirüs aşısı yoktur.
+@/YENISORU
+
+@OZET
+- TORCH: Toxoplasma, Others (sifiliz, VZV, parvovirüs B19, Listeria...), Rubella, CMV, HSV; anneden bebeğe vertikal bulaş. IgG plasentayı geçer, IgM geçmez.
+- Avidite: antikorun antijene multivalan (çok değerlikli) toplam bağlanma gücü; afinite tek bağlanma bölgesinin gücüdür. Yüksek avidite en az 3-5 ay önce geçirilmiş enfeksiyon, düşük avidite yeni enfeksiyon.
+- Toxoplasma: takizoit hızla çoğalır; doku kistindeki yavaş form bradizoit (kistozoit); son konak kedi; kedide şizogoniyle merozoit, eşeyli çoğalmayla ookist; ookist kedi dışkısı, toprak ve suda. İnsanda yalnız takizoit ve bradizoit; organ nakliyle bradizoit bulaşır; hamam böceği mekanik taşır; sivrisinek rolü yok.
+- Akkiz toksoplazmoz çoğunlukla belirtisizdir; belirtili olanda LAP, mononükleoz benzeri tablo. Konjenitalde koryoretinit (en sık), hidrosefali, dağınık kalsifikasyon; veziküler döküntü ve kalp anomalisi yok. Geçiş 3. trimesterde fazla, hasar erken gebelikte fazla.
+- Az pişmiş hamburger + koryoretinit + Sabin-Feldman pozitif = toksoplazma. Gebede IgM ve IgG pozitif → IgG avidite; düşük avidite → 18. haftadan sonra amniyon sıvısında PCR. Annede spiramisin; fetüs enfekteyse pirimetamin + sulfadiazin + folinik asit.
+- Rubella: tek antijenik tip, +RNA, zarflı; ilk trimesterde risk yüksek, 16. haftadan sonra nadir. Mikrosefali + PDA + katarakt; sensorinöral sağırlık en sık tek defekt; mikroftalmi, miyokardit, meningoensefalit; blueberry muffin. Periventriküler kalsifikasyon yok; kalp hastalığı rubellada var, toksoplazmada yok. Aşı canlı, gebelikte kontrendike.
+- CMV: beta herpes, lineer dsDNA, en büyük herpes genomu; dev hücre, baykuş gözü inklüzyon (enfekte epitel hücresi); tek rezervuar insan, evcil hayvandan bulaşmaz. Konjenitalde periventriküler kalsifikasyon, mikrosefali, idrarda inklüzyon; en sık peteşi ve ALT artışı; en sık sekel işitme kaybı. Bebekte yüksek IgG tanı koydurmaz.
+- Neonatal herpes: çoğunlukla doğum kanalından, HSV-2; hastane personeli de bulaştırabilir; ağır seyirli; aktif genital lezyonda sezaryen.
+- VZV: 13-20. haftada koryoretinit, kortikal atrofi, hidronefroz, ekstremite defekti; doğuma 5 gün kala döküntüde bebeğe VZIG; temasta 96 saat içinde VZIG.
+- Parvovirüs B19: eritema infeksiyozum; fetal kemik iliği aplazisi → anemi → nonimmün hidrops; eritroit öncülde inklüzyon; teratojen değil.
+- Listeria: Gram pozitif basil, pişmemiş besin; granülomatozis infantiseptika, sepsis, menenjit, düşük, ölü doğum; ampisilin.
+@/OZET
+
+@SORULAR
