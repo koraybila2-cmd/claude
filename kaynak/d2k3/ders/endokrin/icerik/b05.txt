@@ -1,0 +1,343 @@
+# 5 | İnsülin, glukagon ve diyabetes mellitus | s5
+@KANCA Tedavi edilmemiş tip 1 diyabetli bir çocuğun kanında normalin beş katı glikoz bulunabilir; yine de çocuk zayıflar, sürekli acıkır ve hücreleri açlıktan ölmek üzere olan birininki gibi kendi yağını ve kasını yakar. Eksik olan yakıt değil, yakıtı hücreye sokan ve depolatan tek bir hormondur. || Bölüm 79 sunumu: İnsülin, glukagon ve diyabetes mellitus
+@KAVRAMLAR
+Langerhans adacığı | Pankreasın içine dağılmış, hormonlarını doğrudan kana veren küçük hücre kümeleri.
+Glikojen | Glikozun hayvan hücresindeki depo biçimi; karaciğer ve kasta bulunur.
+Glikojenoliz | Glikojenin glikoza parçalanması. (Glikojen **yapımına** glikojenez denir.)
+Glikoneojenez | Aminoasit, laktat ve gliserol gibi maddelerden yeni glikoz yapılması.
+GLUT | Glikozu zardan geçiren taşıyıcı proteinler. GLUT4 insüline duyarlıdır (kas, yağ), GLUT2 β hücresi ve karaciğerdedir.
+Glikokinaz | Karaciğer ve β hücresinde glikoza fosfat ekleyen enzim; fosfatlanan glikoz hücreden çıkamaz.
+Fosforilaz | Glikojenden glikoz birimlerini koparan enzim; glikojen yıkımının anahtarı.
+Hormona duyarlı lipaz | Yağ hücresinin **içindeki** depo yağı parçalayıp yağ asidi salan enzim.
+Lipoprotein lipaz | Kapiller duvarındaki, kandaki yağı parçalayıp yağ asidini hücreye **aldıran** enzim.
+Keton cisimleri | Karaciğerin aşırı yağ asidinden yaptığı asetoasetik asit, β-hidroksibütirik asit ve aseton.
+İnsülin direnci | Kanda yeterli ya da fazla insülin olduğu hâlde dokuların ona beklenenden az yanıt vermesi.
+Ozmotik diürez | İdrardaki çözünmüş maddenin (burada glikoz) suyu yanında sürükleyip idrarı artırması.
+@/KAVRAMLAR
+
+## 5.1 Langerhans adacıkları
+Pankreas iki ayrı iş yapan iki dokudan oluşur. **Asinüsler** sindirim sıvısını kanallarla onikiparmak bağırsağına akıtır. Aralarına dağılmış **Langerhans adacıkları** ise hormonlarını doğrudan **kana** verir. Adacıkta dört hücre tipi vardır.
+
+|= Adacığın hücreleri
+|% 14 12 30 44
+| Hücre | Pay | Salgısı | Komşularına etkisi
+| **α** | %25 | **Glukagon** | İnsülin salgısını uyarabilir
+| **β** | **%60** | **İnsülin ve amilin** | İnsülin glukagonu, amilin insülini baskılar
+| **δ** | %10 | **Somatostatin** | Hem insülini hem glukagonu baskılar
+| **PP** | Az | Pankreatik polipeptit | İşlevi tam bilinmez
+
+(Sunumda somatostatin salgılayan hücre "γ" olarak yazılmıştır; yerleşmiş adı δ hücresidir. Sunum da ilerleyen sayfada "delta" adını kullanır.)
+
+Bu hücrelerin yan yana durması rastlantı değildir. Salgıları önce komşu hücreye ulaşır ve onu etkiler; **parakrin** denetimin klasik örneği budur (1.1). Yemekten sonra insülin artarken glukagonun azalması, bir ölçüde insülinin yandaki α hücresini baskılamasındandır.
+
+@GORSEL e79_03.jpg | 0.45 | Langerhans adacığı ve çevresindeki asinüsler: α, β ve δ hücreleri. (Bölüm 79 sunumu)
+
+## 5.2 İnsülinin yapısı, reseptörü ve etkisinin zamanlaması
+İnsülin, enerji bolluğunun hormonudur. Besin, özellikle karbonhidrat bol geldiğinde salgılanır ve fazla enerjiyi **depolatır**: glikozu glikojen olarak karaciğer ve kasa, artanı yağ olarak yağ dokusuna; aminoasitleri de protein olarak hücrelere yerleştirir.
+
+### Yapım ve yıkım
+Ribozomda preprohormon olarak yapılır, ER'de **proinsüline** dönüşür. Proinsülin Golgi'de kesilir: birbirine disülfit bağlarıyla tutunan A ve B zincirleri **insülini**, aradan çıkan parça **C-peptidi** oluşturur. İkisi aynı granülde paketlenir ve **eşit sayıda** salgılanır.
+
+@KLINIK C-peptit neyi söyler? | Eczanedeki insülinde C-peptit yoktur. Kan şekeri çok düşük bir hastada insülin yüksek, C-peptit de yüksekse insülini kendi pankreası yapmıştır (örneğin insülinoma); C-peptit düşükse insülin dışarıdan verilmiştir ;; İnsülin iğnesi kullanan bir diyabetlide β hücrelerinin ne kadar çalıştığı da insülin değil C-peptit ölçülerek anlaşılır
+
+İnsülin kanda proteine bağlanmadan, serbest dolaşır. Yarı ömrü yaklaşık **6 dakikadır**; 10-15 dakika içinde, başlıca karaciğerdeki **insülinaz** enzimiyle temizlenir. Bu çabukluk sayesinde salgı durunca etki de hızla biter.
+
+@GORSEL e79_06.jpg | 0.5 | Proinsülinin kesilmesiyle A ve B zincirlerinden insülin, ara parçadan C-peptit oluşur. (Bölüm 79 sunumu)
+
+### Reseptör
+1. Reseptör dört parçadır: hücre dışında iki **α**, zarı geçip içeri uzanan iki **β** alt birimi.
+2. İnsülin **dıştaki α**'ya bağlanır.
+3. **İçteki β** alt birimleri birbirine fosfat ekler (**otofosforilasyon**) ve **tirozin kinaz** etkinliği kazanır.
+4. Etkinleşen kinaz, **insülin reseptör substratları (IRS)** denen proteinleri fosforlar.
+5. IRS'ler hücrenin farklı bölümlerine dağılır; bazı enzimler açılır, bazıları kapanır. Glikoz taşıyıcısı GLUT4'ü taşıyan kesecikler hücre zarına gider.
+
+@GORSEL e79_08.jpg | 0.52 | İnsülin reseptörü: α alt birimine bağlanma, β alt biriminin otofosforilasyonu ve IRS proteinleri üzerinden etkiler. (Bölüm 79 sunumu)
+
+### Zamana yayılan etkiler
+- **Saniyeler içinde:** Vücut hücrelerinin yaklaşık %80'inde, özellikle **kas ve yağda**, zarın glikoza geçirgenliği çok artar. Aynı anda aminoasit, **potasyum** ve fosfat da hücreye daha çok girer.
+- **10-15 dakika içinde:** Hücre içi metabolik enzimlerin fosforlanma durumu, dolayısıyla etkinliği değişir.
+- **Saatler ve günler içinde:** mRNA ve yeni protein yapımı değişir.
+
+@KLINIK İnsülin ve potasyum | İnsülin potasyumu hücreye soktuğu için tehlikeli hiperkalemide glikozla birlikte ilaç olarak kullanılır ;; Aynı etki, ketoasidoz tedavisinde tuzaktır: insülin başlanınca plazma potasyumu hızla düşebilir, bu yüzden yakından izlenir
+
+## 5.3 Karbonhidrat metabolizmasına etkisi
+### Kas
+Dinlenen kas, günün büyük bölümünde glikoz değil **yağ asidi** yakar. Bunun nedeni, insülin yokken kas zarının glikoza çok az geçirgen olmasıdır. Hücre dışındaki glikoz ne kadar yükselirse yükselsin, insülinsiz kasın içinde glikoz sıfıra yakın kalır. Kas iki durumda bol glikoz kullanır:
+1. **Orta ve ağır egzersizde:** Kasılmanın kendisi GLUT4'ü zara taşır; insüline gerek kalmaz. Egzersizin diyabetliye yararlı olmasının nedenlerinden biri budur.
+2. **Yemekten sonraki birkaç saatte:** İnsülin yüksektir ve ==glikozun hücre içine geçişini artırır.== Giren glikozun çoğu **kas glikojeni** olarak depolanır.
+
+@GORSEL e79_13.jpg | 0.46 | İnsülin yokken hücre dışı glikoz çok yükselse bile kas hücresinin içindeki glikoz sıfıra yakın kalır. (Bölüm 79 sunumu)
+
+### Karaciğer: yemekte depola, arada geri ver
+**Yemekten sonra** insülin birkaç basamağa birden dokunur:
+1. ==**Karaciğer fosforilazını inaktive eder.**== Fosforilaz glikojeni parçalayan enzimdir; kapatılınca ==glikojenin glikoza parçalanması engellenir.==
+2. ==**Glikokinazı artırır.**== Hücreye giren glikoz hemen fosfatlanır ve dışarı çıkamaz; karaciğer kandan glikoz çekmeyi sürdürür.
+3. **Glikojen sentazı artırır**; ==glikojen depolanır.== Depo karaciğer ağırlığının %5-6'sına, yaklaşık 100 grama ulaşabilir.
+4. ==**Glikoz fosfatazı baskılar.**== Bu enzim glikoz-6-fosfattan fosfatı koparıp glikozu serbest bırakır; kapalı olması glikozun kana kaçmasını önler.
+5. Depolar dolunca fazla glikozu ==**yağ asidine** çevirtir== ve **glikoneojenezi baskılar.**
+
+Beş maddenin ortak yönü bellidir: insülin glikozu içeri alan ve depolayan enzimleri açar, dışarı veren enzimleri kapatır. "İnsülin glikokinazı inhibe eder" ifadesi bu yöne aykırıdır; ==**glikokinaz insülinle artar.**==
+
+**Öğün arasında** sıra tersine döner. Kan glikozu düşmeye başlayınca insülin azalır, glukagon artar; glikojen yapımı durur; fosforilaz etkinleşip glikojeni glikoz fosfata parçalar; baskıdan kurtulan glikoz fosfataz fosfatı koparır ve glikoz kana verilir. Karaciğer böylece yemekte fazla glikozu alıp arada geri veren bir **tampon** gibi çalışır.
+
+### Beyin: insülinsiz çalışan organ
+Beyin hücreleri glikoza her zaman geçirgendir; glikozu almak için insüline **gereksinim duymaz.** Bu hem avantaj hem kırılganlıktır. Açlıkta insülin düştüğünde beyin glikoz almaya devam eder. Buna karşılık normalde başka yakıtı kolay kullanamadığı için kan glikozunun kritik düzeyin altına inmesine dayanamaz: 20-50 mg/dl'de bayılma, nöbet ve koma gelişir (5.9).
+
+|= İnsülinin karaciğer enzimlerine etkisi
+|% 30 20 50
+| Enzim | İnsülin | Sonuç
+| ==Fosforilaz== | ==**Azalır**== | Glikojen yıkılmaz
+| Glikojen sentaz | Artar | Glikojen yapılır
+| ==Glikokinaz== | ==**Artar**== | Glikoz hücrede tutulur
+| ==Glikoz-6-fosfataz== | ==**Azalır**== | Glikoz kana verilmez
+| Asetil-KoA karboksilaz | Artar | Fazla glikoz yağ asidine çevrilir
+
+## 5.4 Yağ ve protein metabolizmasına etkisi
+### İnsülin varken yağ depolanır
+1. Karaciğerde fazla glikoz piruvata, sonra **asetil-KoA**'ya çevrilir. Sitrik asit döngüsünde biriken sitrat ve izositrat **asetil-KoA karboksilazı** etkinleştirir; ==yağ asidi sentezi artar.== Yağ asitleri trigliserit hâline getirilir ve lipoproteinlerle kana verilir.
+2. Yağ dokusunun kapiller duvarındaki **lipoprotein lipaz** etkinleşir; kandaki trigliseritleri parçalar, yağ asitleri hücreye girer.
+3. Yağ hücresinin içinde **hormona duyarlı lipaz baskılanır**; depodaki yağ dışarı salınmaz.
+4. Hücreye giren glikozdan **α-gliserol fosfat** oluşur. Bu madde trigliseritin iskeletini sağlar; yağ asitleri onun üzerine dizilir.
+
+**İki lipazı ayırmak:** Lipoprotein lipaz kandaki yağı hücreye **aldırır**, insülin onu **artırır.** Hormona duyarlı lipaz depodaki yağı kana **verir**, insülin onu **azaltır.** İkisi de insülinin depolama yönündeki amacına uyar.
+
+### İnsülin yokken yağ çözülür ve ketoz gelişir
+1. Baskıdan kurtulan **hormona duyarlı lipaz** depo yağı hızla parçalar; plazmada **serbest yağ asidi** çok artar.
+2. Yağ asitleri dokuların ana yakıtı olur; fazlası karaciğere gider.
+3. Karaciğerde bir bölümü trigliserit, kolesterol ve fosfolipide çevrilir. Yüksek lipit yıllar içinde **ateroskleroza** ve kalp krizine zemin hazırlar.
+4. Kalan yağ asidinden aşırı **asetil-KoA** oluşur; ikişer ikişer birleşip **asetoasetik aside** dönüşür. Bunun bir bölümü **β-hidroksibütirik aside** ve **asetona** çevrilir.
+5. İnsülin yokluğu dokuların asetoasetik asidi kullanmasını da azaltır. Yapım artıp tüketim azalınca keton cisimleri birikir: **ketoz.** Asit nitelikte oldukları için kan pH'sı düşer: **ketoasidoz.**
+
+@GORSEL e79_24.jpg | 0.55 | Pankreas çıkarıldıktan sonra kan glikozu, serbest yağ asidi ve asetoasetik asidin yükselmesi. (Bölüm 79 sunumu)
+
+### Protein ve büyüme
+İnsülin aminoasitlerin (özellikle **valin, lösin, izolösin, tirozin ve fenilalanin**) hücreye girişini, mRNA'nın proteine çevrilmesini ve uzun sürede transkripsiyonu artırır; protein yıkımını ve karaciğerde aminoasitten glikoz yapımını azaltır. İnsülin yoksa protein deposu hemen hemen durur, plazma aminoasitleri ve idrarla atılan üre artar, kas erir. Ağır diyabetteki güçsüzlüğün ve organ bozukluklarının önemli bir nedeni budur.
+
+**Büyümek için iki hormon gerekir.** Pankreası ve hipofizi çıkarılmış sıçana yalnız büyüme hormonu ya da yalnız insülin verilirse hayvan çok az büyür; ikisi birlikte verilince büyüme belirgindir. İki hormon farklı aminoasitlerin hücreye girişini sağlar ve birbirini tamamlar.
+
+@GORSEL e79_29.jpg | 0.48 | Pankreası ve hipofizi alınmış sıçanda belirgin büyüme ancak büyüme hormonu ve insülin birlikte verilince görülür. (Bölüm 79 sunumu)
+
+## 5.5 İnsülin salgısının denetimi
+### β hücresi glikozu nasıl algılar?
+β hücresinin ayrı bir "şeker reseptörü" yoktur; glikozu **yakar** ve oluşan ATP'yi ölçer.
+1. Kan glikozu yükselince glikoz, **GLUT2** ile β hücresine derişimi oranında girer.
+2. **Glikokinaz** onu glikoz-6-fosfata çevirir. Bu basamak hücrenin glikoz ölçerdir.
+3. Glikoz-6-fosfat yakılır ve **ATP** artar.
+4. ATP, **ATP'ye duyarlı potasyum kanallarını kapatır.** Potasyum dışarı çıkamayınca zar **depolarize** olur.
+5. Voltaja duyarlı **kalsiyum kanalları** açılır, Ca²⁺ içeri girer.
+6. İnsülin granülleri zarla kaynaşır: **ekzositoz.**
+
+**Sülfonilüre** grubu diyabet ilaçları 4. basamaktaki potasyum kanalını doğrudan kapatır; glikoz yükselmeden de insülin salgılatır. β hücresi kalmamış tip 1 diyabette bu yüzden işe yaramazlar, fazla alındıklarında ise hipoglisemi yaparlar.
+
+@GORSEL e79_31.jpg | 0.52 | β hücresinde glikozun algılanması: GLUT2, glikokinaz, ATP, potasyum kanalının kapanması, kalsiyum girişi ve ekzositoz. (Bölüm 79 sunumu)
+
+### İki evreli salgı
+Kan glikozu 80-90 mg/dl iken insülin salgısı en düşük düzeydedir. Glikoz birden 2-3 katına çıkarılırsa salgı iki dalga hâlinde artar:
+- **Birinci evre (3-5 dakika):** Zarın yakınında **hazır bekleyen** granüller boşalır. Depo sınırlıdır; salgı 5-10 dakikada yarıya iner.
+- **İkinci evre (yaklaşık 15 dakikadan sonra):** Hem kalan hazır insülin hem **yeni yapılan** insülin salınır. Artış daha yüksek ve daha uzundur.
+
+@GORSEL e79_36.jpg | 0.48 | Kan glikozu birden yükseltildiğinde insülinin iki evreli artışı. (Bölüm 79 sunumu)
+
+### Glikoz dışındaki etkenler
+
+|= İnsülin salgısını etkileyen durumlar
+|% 52 48
+| Artıranlar | Azaltanlar
+| **Kan glikozunun yükselmesi**, serbest yağ asidi artışı | Kan glikozunun düşmesi, açlık
+| Aminoasitler (**arjinin, lizin**) | **Somatostatin**
+| Sindirim hormonları (gastrin, sekretin, CCK, **GIP**) | **α-adrenerjik etkinlik** (adrenalin, noradrenalin)
+| Glukagon, büyüme hormonu, kortizol, progesteron, östrojen | Leptin
+| Parasempatik uyarı (asetilkolin), β-adrenerjik uyarı | -
+| İnsülin direnci ve obezite; sülfonilüre ilaçları | -
+
+- **Aminoasitler** tek başına küçük bir artış yapar, ama glikozla birlikte verildiğinde yanıtı yaklaşık iki katına çıkarır.
+- **Sindirim hormonları** yemek bağırsağa ulaşır ulaşmaz artar; insülin, glikoz kana karışmadan önce yükselmeye başlar. Ağızdan alınan glikozun damardan verilenden daha çok insülin salgılatması bu yüzdendir.
+- **Glikozu yükselten hormonlar** β hücresini sürekli zorlar. Büyüme hormonu ya da kortizolün uzun süre yüksek kalması hücreleri yorabilir ve diyabete yol açabilir.
+- **Adrenalinin** α reseptörleri üzerinden insülini baskılaması anlamlıdır: kaçma ya da savaşma anında glikozun kasta ve yağda depolanması değil, kanda hazır bulunması gerekir.
+
+@GORSEL e79_37.jpg | 0.44 | Plazma glikozu ile insülin salgısı arasındaki ilişki: glikoz arttıkça salgı dik biçimde yükselir. (Bölüm 79 sunumu)
+
+## 5.6 Glukagon ve somatostatin
+### Glukagon: öğün arasının hormonu
+α hücresinden salınan 29 aminoasitlik bir peptittir. Etkilerinin çoğu insülinin tersidir; en önemlisi **kan glikozunu yükseltmesidir.** Birkaç mikrogramı, birkaç dakikada kan glikozunu iki katına çıkarabilir. Bunu karaciğerde iki yoldan yapar:
+
+**Glikojenoliz (hızlı yol):**
+1. Glukagon reseptörüne bağlanır, adenil siklaz etkinleşir.
+2. cAMP artar, protein kinaz A çalışır.
+3. Protein kinaz A, fosforilaz b kinazı etkinleştirir.
+4. Bu kinaz **fosforilaz b**'yi etkin olan **fosforilaz a**'ya çevirir.
+5. Fosforilaz a, glikojeni glikoz-1-fosfata parçalar; fosfat ayrılır ve glikoz kana geçer.
+
+Her basamak bir öncekini büyüttüğü için çok az hormon çok glikoz açığa çıkarır.
+
+**Glikoneojenez (süren yol):** Karaciğerin aminoasit almasını ve bunları glikoza çevirmesini artırır. Glikojen tükendikten sonra kan glikozunu ayakta tutan budur.
+
+**Yüksek düzeydeki öteki etkileri:** Yağ hücresi lipazını etkinleştirir, kalbin kasılma gücünü, böbrek kan akımını ve safra salgısını artırır, mide asidi salgısını azaltır.
+
+**Salgısını ne düzenler?** En güçlü etken kan glikozudur: glikoz **düştükçe** glukagon artar. Aminoasitler (**alanin, arjinin**) ve **egzersiz** de uyarır. Aminoasitlerin hem insülini hem glukagonu artırması ilk bakışta çelişkilidir. Yalnız protein yendiğinde insülin aminoasitleri dokulara yerleştirir, ama aynı anda kan glikozunu da düşürür; glukagon birlikte artarak hipoglisemiyi önler.
+
+@GORSEL e79_46.jpg | 0.44 | Kan glikozu düştükçe plazma glukagonunun artması. (Bölüm 79 sunumu)
+
+### Somatostatin: emilimi yavaşlatan fren
+δ hücresinden salınır. Yemekle ilgili her şey onu artırır: kanda glikoz, aminoasit ve yağ asidinin yükselmesi ile üst sindirim kanalı hormonları. Somatostatin insülini ve glukagonu baskılar; mide, onikiparmak bağırsağı ve safra kesesinin hareketini, sindirim kanalında hem salgıyı hem emilimi azaltır. Toplam etkisi **besinlerin kana geçişini uzun süreye yaymaktır**; besin birden kana dolup birden tükenmez. Hipotalamustan salınıp büyüme hormonunu baskılayan somatostatinle aynı moleküldür (2.4).
+
+## 5.7 Kan glikozunun düzenlenmesi
+Sağlıklı kişide açlık glikozu 80-90 mg/dl'dir; yemekten sonraki ilk saatte 120-140 mg/dl'ye çıkar ve yaklaşık iki saat içinde normale döner. Bu dar aralığı dört savunma katı korur:
+1. **Karaciğer tamponu:** Yemekle gelen glikozun yaklaşık üçte ikisini depolar, öğün arasında geri verir.
+2. **İnsülin ve glukagon:** Dakikalar içinde çalışan karşıt iki hormon.
+3. **Sempatik sinir sistemi:** Ağır hipoglisemide düşük glikoz hipotalamusu doğrudan uyarır; **adrenalin** salınır, karaciğer glikojeni hızla çözülür.
+4. **Büyüme hormonu ve kortizol:** Saatler-günler süren hipoglisemide artar; dokuların glikoz kullanımını azaltıp yağa kaydırır.
+
+**Neden düşmemeli?** Beyin, retina ve gonadların germinal epiteli normalde yakıt olarak yalnız glikoz kullanabilir. Öğün arasında glikoneojenezle yapılan glikozun büyük bölümü beyne gider.
+
+**Neden yükselmemeli?** Dört nedeni vardır: hücre dışındaki glikoz ozmozla hücreden su çeker; böbreğin geri emebileceğinden fazlası idrara kaçar; idrardaki glikoz suyu ve elektrolitleri yanında sürükler (**ozmotik diürez**); uzun süren yükseklik başta damarlar olmak üzere dokulara zarar verir.
+
+|= Glikoz ve yağ kullanımını yöneten hormonlar
+|% 22 26 26 26
+| Hormon | Dokuda glikoz kullanımı | Karaciğerden glikoz çıkışı | Yağ asidi salınımı
+| **İnsülin** | **Artar** | **Azalır** | **Azalır**
+| Glukagon | - | Artar (dakikalar) | Artar (yüksek düzeyde)
+| **Adrenalin** | Azalır | Artar (glikojenoliz) | **Çok artar**
+| Kortizol | Azalır | Artar (glikoneojenez) | Artar
+| Büyüme hormonu | Azalır | Artar | Artar
+
+Tablodan bir kural çıkar: kan glikozunu **düşüren** tek hormon insülindir; yükselten dört hormon vardır. Vücudun hipoglisemiye karşı bu kadar çok yedek bulundurması, beynin glikoza bağımlılığıyla açıklanır.
+
+## 5.8 Diyabetes mellitus
+Diyabetes mellitus, insülinin salgılanamaması ya da dokuların ona yeterince yanıt vermemesi nedeniyle karbonhidrat, yağ ve protein metabolizmasının birlikte bozulduğu bir sendromdur. Her iki tipte de sonuç benzerdir: hücreler glikozu yeterince alamaz ve kullanamaz, kan glikozu yükselir, enerji için yağ ve protein tüketilir.
+
+### Tip 1: insülin yok
+β hücreleri otoimmün olayla ya da viral enfeksiyonun tetiklemesiyle yıkılır. En sık 14 yaş dolayında başlar; eski adı "juvenil (gençlik) diyabeti"dir. Bulguların hepsi tek bir eksikten türer:
+1. Glikoz hücreye giremez, karaciğer durmadan glikoz yapar; kan glikozu 300-1000 mg/dl'ye çıkabilir.
+2. Böbreğin geri emme kapasitesi aşılır, glikoz idrara geçer (**glikozüri**).
+3. İdrardaki glikoz suyu sürükler: çok idrara çıkma (**poliüri**).
+4. Hem ozmotik su çekilmesi hem idrarla kayıp nedeniyle hücre içi ve dışı su azalır; susama merkezi uyarılır (**polidipsi**).
+5. Hücreler yakıtsız kaldığı için açlık artar (**polifaji**), ama yağ ve kas yıkıldığından **kilo kaybedilir.**
+6. Yağ yıkımı ketoasidoza ilerler. Vücut asidi atmak için hızlı ve derin solur (**Kussmaul solunumu**); nefeste **aseton** kokusu duyulur. Tedavi edilmezse koma ve ölüm gelir.
+
+Uzun süren yüksek glikoz kılcal damarlara ve sinirlere zarar verir. Ellerde ve ayaklarda duyu kaybı (**periferik nöropati**) ve otonom sinir sistemi bozukluğu, kontrolsüz diyabetin sık komplikasyonlarıdır.
+
+@GORSEL e79_57.jpg | 0.55 | Diyabet komasında kan bileşenleri: glikoz, keto asit ve kolesterol artar; bikarbonat, sodyum ve pH düşer. (Bölüm 79 sunumu)
+
+### Tip 2: insülin var, yanıt yok
+Bütün diyabetlilerin yaklaşık **%90'ı** tip 2'dir. Çoğunlukla 30 yaşından sonra, en sık 50-60 yaşlarında ortaya çıkar; en büyük risk etmeni **obezitedir.** Gelişimi iki aşamalıdır:
+1. Dokular insüline dirençli hâle gelir. β hücreleri açığı daha çok insülin salgılayarak kapatır; bu dönemde kan glikozu normal ya da hafif yüksek, plazma insülini **yüksektir.**
+2. Yıllar içinde β hücreleri yorulur ve gereken fazla insülini üretemez olur; kan glikozu belirgin yükselir.
+
+**İnsülin direncinin nedenleri:** Obezite (özellikle karın içi yağlanma), kortizol fazlalığı (Cushing sendromu ya da steroit ilaçları), büyüme hormonu fazlalığı (akromegali), gebelik, polikistik over sendromu, yağ dokusunun yokluğu (lipodistrofi), insülin reseptörüne karşı antikor ya da reseptör mutasyonu ve demir birikimi (hemokromatozis).
+
+**Metabolik sendrom**, tip 2 diyabetten önce gelen risk kümesidir: karında yağlanma, insülin direnci, açlık glikozunda yükselme, trigliserit artışı ve HDL azalması, hipertansiyon.
+
+### Yağ dokusu bir endokrin organdır
+Obezitenin insülin direnci yapmasının nedenlerinden biri, yağ dokusunun kana etkin maddeler salmasıdır. Yağ hücresinin salgıladığı bu haberci proteinlere **adipositokin** denir.
+- ==**Leptin:**== Yağ deposu büyüdükçe artar, hipotalamusa tokluk iletisi verir.
+- ==**Adiponektin:**== Dokuların insüline duyarlılığını **artırır**; obezlerde azalır.
+- ==**Rezistin:**== İnsülin direnciyle ilişkilidir; adını da buradan alır.
+- ==**Visfatin:**== Karın içi (visseral) yağdan salınır.
+
+==**Ghrelin bir adipositokin değildir.**== Başlıca **mideden** salgılanan açlık hormonudur; iştahı ve büyüme hormonu salgısını artırır (2.4). Leptinle birlikte anıldığı için karıştırılır, oysa kaynağı ve etkisi leptininkinin karşıtıdır.
+
+|= Tip 1 ve tip 2 diyabet
+|% 30 35 35
+| Özellik | Tip 1 | Tip 2
+| Temel sorun | β hücresi yıkımı | İnsülin direnci
+| Başlangıç yaşı | Çoğunlukla 20'den önce | Çoğunlukla 30'dan sonra
+| Sıklık | %5-10 | **Yaklaşık %90**
+| Vücut yapısı | Zayıf | **Obez**
+| Plazma insülini | **Düşük ya da yok** | Başta normal ya da **yüksek**
+| Plazma glukagonu | Yüksek, insülinle baskılanır | Yüksek, baskılanmaya dirençli
+| Ketoasidoz eğilimi | **Belirgin** | Seyrek
+| Tedavi | **İnsülin** | Kilo verme, egzersiz, ağızdan ilaç; gerekirse insülin
+
+### Tanı
+- **Açlık kan glikozu** ve **açlık insülini**: insülin tip 1'de düşük, tip 2'nin başında yüksektir.
+- **İdrarda glikoz:** Sağlıklı kişide saptanamayacak kadar azdır.
+- **Glikoz tolerans testi:** Aç kişiye kilogram başına 1 g glikoz içirilir. Normalde glikoz 120-140 mg/dl'ye çıkar ve iki saat içinde başlangıç düzeyine, hatta biraz altına iner. Diyabetlide daha yükseğe çıkar, 4-6 saatte iner ve başlangıcın altına düşmez.
+- **Nefeste aseton kokusu:** Ketozun, dolayısıyla ağır insülin eksikliğinin göstergesidir.
+
+@GORSEL e79_64.jpg | 0.46 | Glikoz tolerans testinde sağlıklı ve diyabetli kişinin eğrileri. (Bölüm 79 sunumu)
+
+**Tedavi.** Tip 1'de eksik hormon verilir: insülin. Tip 2'de önce diyet, egzersiz ve kilo kaybıyla direnç azaltılır; yetmezse ilaç eklenir. Her ikisinde ateroskleroz, enfeksiyon, retinopati, katarakt, hipertansiyon ve kronik böbrek yetmezliği yönünden izlem gerekir.
+
+## 5.9 İnsülinoma ve koma ayrımı
+**İnsülinoma**, adacığın insülin salgılayan adenomudur. Kan glikozu düştüğü hâlde insülin salgısı durmaz; glikoz hücrelere çekilir, beyin yakıtsız kalır. Beynin yanıtı glikozun düzeyine göre değişir ve önce uyarılma, sonra sönme biçimindedir:
+
+|= Hipogliseminin basamakları
+|% 24 76
+| Kan glikozu | Belirti
+| 50-70 mg/dl | Merkezi sinir sistemi aşırı uyarılır: sinirlilik, titreme, **terleme**
+| 20-50 mg/dl | Çırpınma nöbetleri ve bilinç kaybı
+| 20 mg/dl altı | Koma; uzarsa kalıcı beyin hasarı
+
+Diyabetli bir hasta bilinçsiz bulunduğunda iki karşıt olasılık vardır: insülin **fazla** gelmiştir (hipoglisemik koma) ya da **hiç yoktur** (ketoasidoz koması). Tedavileri birbirinin tersi olduğu için ayrım yaşamsaldır.
+
+|= Bilinci kapalı diyabetlide ayrım
+|% 28 36 36
+| Bulgu | Hipoglisemik koma | Diyabetik koma
+| Başlangıç | Dakikalar | Saatler-günler
+| Deri | **Terli, soğuk** (sempatik uyarı) | **Kuru, sıcak** (su kaybı)
+| Solunum | Normal | **Hızlı ve derin**
+| Nefeste aseton | **Yok** | **Var**
+| Tedavi | **Damardan glikoz**; olmazsa glukagon | İnsülin, sıvı, elektrolit
+
+Ayrım yapılamıyorsa önce glikoz verilir: diyabetik komadaki hastaya verilen bir miktar glikoz az zarar verir, hipoglisemideki hastaya verilen insülin ise öldürebilir.
+
+@AKILDA İnsülini tek cümleyle çıkarmak | İnsülin içeri alan ve depolayan her şeyi açar (GLUT4, glikokinaz, glikojen sentaz, lipoprotein lipaz, protein yapımı), dışarı veren ve parçalayan her şeyi kapatır (fosforilaz, glikoz-6-fosfataz, hormona duyarlı lipaz, glikoneojenez, protein yıkımı). İnsülin eksikliğinde listenin tamamı tersine döner.
+
+@YENISORULAR
+@YENISORU
+T: Terli hasta
+S: Tip 1 diyabetli bir hasta insülinini yapmış ama yemek yememiştir. Terli, titriyor ve bilinci bulanıktır; nefesinde koku yoktur, solunumu normaldir. İlk yapılması gereken hangisidir?
+A) İnsülin vermek
+B) Damardan glikoz vermek
+C) Bikarbonat vermek
+D) Potasyum vermek
+E) Beklemek
+D: B
+X: B doğrudur. Terleme ve titreme sempatik uyarının, normal solunum ve kokusuz nefes ketoasidoz olmadığının göstergesidir; tablo hipoglisemidir ve beyin dakikalar içinde zarar görür.
+X: A yanlıştır: glikozu daha da düşürür, öldürücü olabilir. C ve D yanlıştır: asidoz ve potasyum açığı ketoasidoz tedavisinin konusudur. E yanlıştır: gecikme kalıcı beyin hasarı yapar.
+T: İkinci evre
+S: Damardan glikoz verilen bir gönüllüde insülin 5. dakikada doruk yapıp düşüyor, 15. dakikadan sonra yeniden ve daha uzun süreli yükseliyor. İkinci yükseliş neyi yansıtır?
+A) Glukagonun insüline dönüşmesini
+B) Zara yakın hazır granüllerin ani boşalmasını
+C) Kalan hazır insülinle birlikte yeni yapılan insülinin salınmasını
+D) Karaciğerde insülinazın durmasını
+E) Somatostatinin artmasını
+D: C
+X: C doğrudur. Süren uyarı hem kalan granülleri harekete geçirir hem insülin yapan enzim sistemlerini çalıştırır.
+X: B yanlıştır: bu, birinci evrenin açıklamasıdır; iki dakika ile on dakika arasındaki sivri doruk ondandır. A yanlıştır: iki hormon ayrı hücrelerin ayrı ürünleridir. D yanlıştır: yıkım değişmemiştir. E yanlıştır: somatostatin insülini azaltır.
+T: C-peptit
+S: Kan glikozu 35 mg/dl bulunan bir kişide insülin yüksek, C-peptit ölçülemeyecek kadar düşüktür. En olası neden hangisidir?
+A) İnsülinoma
+B) Sülfonilüre ilacı almak
+C) Dışarıdan insülin uygulanması
+D) Uzamış açlık
+E) Glukagon fazlalığı
+D: C
+X: C doğrudur. Pankreas insülini C-peptitle eşit miktarda salgılar; C-peptitsiz yüksek insülin ancak dışarıdan verilmiş olabilir.
+X: A ve B yanlıştır: ikisinde de insülini β hücresi salgılar, C-peptit de yükselir. D yanlıştır: açlıkta insülin de düşer. E yanlıştır: glukagon kan glikozunu yükseltir.
+T: Adrenalin fazlalığı
+S: Adrenalin salgılayan medulla tümörü (feokromositoma) olan bir hastadaki hiperglisemiyi en iyi hangisi açıklar?
+A) α-adrenerjik uyarının insülin salgısını baskılaması ve karaciğerde glikojenin çözülmesi
+B) GLUT2 taşıyıcısının kaybı
+C) Glukagonun azalması
+D) Kasın insüline aşırı duyarlı hâle gelmesi
+E) Glikokinazın artması
+D: A
+X: A doğrudur. Adrenalin bir yandan β hücresini α reseptörleriyle frenler, öte yandan karaciğerdeki glikojeni parçalatır; glikozun girişi azalır, çıkışı artar.
+X: B yanlıştır: adrenalin taşıyıcıyı ortadan kaldırmaz. C yanlıştır: glukagon azalsaydı glikoz düşerdi. D ve E yanlıştır: ikisi de kan glikozunu düşürme yönünde etki eder.
+@/YENISORU
+
+@OZET
+- **β** hücresi insülin ve amilin (%60), **α** glukagon (%25), **δ** somatostatin (%10). İnsülin glukagonu, somatostatin ikisini baskılar.
+- İnsülin ile **C-peptit** eşit salgılanır; insülinin yarı ömrü 6 dakikadır. Reseptör **tirozin kinazdır** (α'ya bağlanır, β fosforlanır, IRS).
+- **Karaciğer:** insülin **fosforilazı ve glikoz-6-fosfatazı kapatır; glikokinazı ve glikojen sentazı artırır.** Beyin insüline bağımlı değildir; egzersizde kas insülinsiz glikoz alır.
+- **Yağ:** lipoprotein lipaz artar, hormona duyarlı lipaz azalır. İnsülinsizlikte serbest yağ asidi → keton cisimleri → ketoasidoz.
+- **Salgı:** GLUT2 → glikokinaz → ATP → K⁺ kanalı kapanır → Ca²⁺ → ekzositoz; iki evrelidir. α-adrenerjik uyarı ve somatostatin azaltır.
+- **Glukagon:** cAMP ile glikojenoliz ve glikoneojenez; uyaranı hipoglisemi, aminoasit, egzersiz.
+- **Tip 1:** β hücresi yıkımı, insülin yok, ketoasidoz. **Tip 2:** %90, insülin direnci, obezite, insülin başta yüksek.
+- **Adipositokinler:** leptin, adiponektin, rezistin, visfatin. **Ghrelin mideden gelir**, adipositokin değildir.
+- Hipoglisemik koma: terli, normal solunum, aseton yok. Diyabetik koma: kuru, derin solunum, aseton var.
+@/OZET
+
+@SORULAR

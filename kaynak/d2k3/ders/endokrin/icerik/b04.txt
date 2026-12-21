@@ -1,0 +1,287 @@
+# 4 | Böbreküstü bezi korteksinin hormonları | s4
+@KANCA Böbreküstü bezleri çıkarılan bir hayvan, bol yem bulsa bile tuz ve su verilmezse günler içinde şoktan ölür. Ona yalnızca aldosteron verilirse yaşar; ama hafif bir enfeksiyon ya da yaralanma onu yine öldürebilir. İlk ölüm tuz hormonunun, ikincisi stres hormonunun yokluğundandır ve ikisi de birkaç gramlık aynı bezin kabuğunda yapılır. || Bölüm 78 sunumu: Adrenokortikal hormonlar
+@KAVRAMLAR
+Korteks ve medulla | Bezin dış kabuğu (korteks, steroit hormon yapar) ve iç bölümü (medulla, adrenalin ve noradrenalin yapar).
+Mineralokortikoit | Sodyum ve potasyum gibi mineralleri düzenleyen korteks hormonu; başlıcası **aldosteron.**
+Glikokortikoit | Kan glikozunu yükselten, stres yanıtını yöneten korteks hormonu; başlıcası **kortizol** (hidrokortizon).
+Glikoneojenez | Karaciğerin aminoasit, laktat ve gliserol gibi karbonhidrat olmayan maddelerden glikoz yapması.
+Mobilizasyon | Depodaki bir maddenin serbestleştirilip kana verilmesi.
+Esas ve interkale hücre | Böbrek toplayıcı tübülünün iki hücre tipi: esas hücre sodyum-potasyum, interkale hücre asit-baz işini yapar.
+ENaC | Epitelyal sodyum kanalı; tübül sıvısındaki sodyumun hücreye girdiği kapı.
+Basınç natriürezi ve diürezi | Arter basıncı yükselince böbreğin daha çok tuz (natriürez) ve su (diürez) atması.
+Renin-anjiyotensin sistemi | Kan basıncı düşünce böbrekten salınan reninle başlayan, sonunda **anjiyotensin II** oluşturan ve damarı daraltıp aldosteronu artıran zincir.
+CRH (CRF) ve ACTH | Hipotalamusun kortikotropin serbestleştirici hormonu ve onun ön hipofizden salgılattığı, korteksi uyaran hormon.
+Atrofi | Bir dokunun, çoğu kez uyarılmadığı için küçülmesi.
+@/KAVRAMLAR
+
+## 4.1 Bezin yapısı: üç tabaka, üç hormon grubu
+Böbreküstü bezinin yaklaşık %20'si **medulladır**; sempatik sinir sisteminin bir uzantısı gibi çalışır, uyarılınca kana **adrenalin ve noradrenalin** verir. Geri kalanı **kortekstir** ve kolesterolden steroit hormon yapar. Korteks dıştan içe üç tabakadır. Tabakaların farklı hormon üretmesinin nedeni, her tabakada farklı enzimlerin bulunmasıdır.
+
+|= Korteksin tabakaları
+|% 24 14 30 32
+| Tabaka | Pay | Hormon | Denetleyen
+| **Zona glomeruloza** (dış) | %15 | **Aldosteron** | **Potasyum ve anjiyotensin II**
+| **Zona fasikülata** (orta) | **%75** | **Kortizol**, az miktarda kortikosteron | ==**ACTH**==
+| **Zona retikülaris** (iç) | Yaklaşık %10 | **DHEA ve androstenedion** (androjenler) | ==**ACTH**== ve kortikal androjen uyarıcı hormon
+
+Aldosteron yalnız glomerulozada yapılabilir, çünkü son basamağı yürüten **aldosteron sentaz** yalnız bu tabakada bulunur. ==**Fasikülata ile retikülarisin hormonlarını ise ACTH denetler.**== Aldosteronun denetimi kortizol ve androjenlerinkinden **bağımsızdır**: ACTH eksikliğinde fasikülata ve retikülaris küçülür, glomeruloza korunur. Hipofizi çalışmayan bir hastada kortizol düştüğü hâlde aldosteronun yeterli kalmasının ve hayati tuz kaybının olmamasının nedeni budur.
+
+@GORSEL e78_05.jpg | 0.6 | Böbreküstü bezinin tabakaları ve salgıladıkları hormonlar. (Bölüm 78 sunumu)
+
+## 4.2 Hormonların yapımı, taşınması ve yıkımı
+### Kolesterolden pregnenolona
+1. Hammadde **kolesteroldür** ve büyük bölümü kandaki **LDL**'den alınır. ACTH, korteks hücresindeki LDL reseptörlerini çoğaltır ve LDL'den kolesterolü serbestleştiren enzimleri hızlandırır.
+2. Kolesterol **mitokondriye** girer.
+3. ==**Kolesterol desmolaz** enzimi kolesterolün yan zincirini keser ve onu **pregnenolona** çevirir.== Bu, bütün adrenal steroitlerin ortak ve **hız sınırlayıcı** basamağıdır: hormonun ne kadar yapılacağını burası belirler. Fasikülatada ACTH, glomerulozada anjiyotensin II bu basamağı uyarır.
+4. Pregnenolon, mitokondri ile endoplazmik retikulum arasında gidip gelerek tabakanın enzimlerine göre aldosterona, kortizole ya da androjenlere dönüşür.
+
+@GORSEL e78_08.jpg | 0.66 | Kolesterolden aldosteron, kortizol ve androjenlere giden sentez basamakları. (Bölüm 78 sunumu)
+
+### Kandaki yolculuk
+Kortizolün %90-95'i plazma proteinlerine, özellikle **transkortin** denen kortizol bağlayıcı globuline bağlıdır; bu yüzden yavaş uzaklaşır. Aldosteron proteine daha zayıf bağlanır ve çabuk kaybolur. Bağlı bölüm, serbest hormondaki ani dalgalanmaları yumuşatır ve hormonun dokulara eşit dağılmasını sağlar. Her iki hormon karaciğerde yıkılır, glukuronik asit ve sülfatla birleştirilip atılır (1.4).
+
+|= İki ana hormon
+|% 40 30 30
+| Özellik | Kortizol | Aldosteron
+| Proteine bağlanma | **%90-95** | Yaklaşık %60
+| Yarı ömür | **60-90 dakika** | **Yaklaşık 20 dakika**
+| Kandaki derişim | 12 µg/100 ml | 6 ng/100 ml
+| Günlük salgı | 15-20 mg | 150 µg
+| Payı | Glikokortikoit etkinliğin %95'i | Mineralokortikoit etkinliğin %90'ı
+
+### Kortizol neden aldosteron gibi davranmaz?
+Kortizol, mineralokortikoit reseptöre **yüksek ilgiyle** bağlanabilir ve kandaki derişimi aldosteronun yaklaşık **2000 katıdır.** Bu durumda böbrekteki reseptörlerin sürekli kortizolle dolu olması beklenirdi. Bunu önleyen, aldosterona duyarlı böbrek hücrelerindeki **11β-hidroksisteroit dehidrogenaz tip 2** enzimidir: kortizolü, reseptöre zayıf bağlanan **kortizona** çevirir ve kapıyı aldosteron için açık tutar.
+
+Enzim doğuştan yoksa kortizol reseptörü uyarır; hastada aldosteron düşük olduğu hâlde aldosteron fazlalığının bulguları (hipertansiyon, düşük potasyum) görülür. Tabloya **görünür mineralokortikoit fazlalığı sendromu** denir. Meyan kökündeki bir madde enzimi baskıladığı için çok tüketenlerde benzer tablo gelişebilir. Kortizol aşırı yükseldiğinde de (Cushing sendromu) enzimin gücü yetmeyebilir ve mineralokortikoit etkiler ortaya çıkar.
+
+|= Seçilmiş steroitlerin göreli gücü (kortizol = 1)
+|% 40 30 30
+| Steroit | Glikokortikoit etki | Mineralokortikoit etki
+| Kortizol | 1 | 1
+| Kortikosteron | 0,3 | 15
+| **Aldosteron** | 0,3 | **3000**
+| Prednizolon (ilaç) | 4 | 0,8
+| **Deksametazon** (ilaç) | **30** | **0**
+
+## 4.3 Aldosteronun etkileri
+Aldosteronun işi, vücuttaki **sodyum miktarını ve onunla birlikte sıvı hacmini korumak, potasyumun fazlasını atmaktır.** Eksikliği günler içinde öldürücü olabildiği için yaşam kurtarıcı hormon olarak anılır.
+
+### Böbrek tübülünde
+Aldosteron en çok kortikal toplayıcı tübülde, daha az olarak distal tübül ve toplayıcı kanalda etki eder.
+1. **Esas hücrede** ==sodyum geri emilir== ve karşılığında ==potasyum idrara salgılanır.==
+2. ==Su==, ozmotik olarak sodyumu izler ve onunla birlikte ==geri emilir.==
+3. **İnterkale hücrede** sodyum-hidrojen değişimi ile ==hidrojen iyonu salgılanır.==
+4. Hidrojen iyonu idrara atıldığında, onu oluşturan tepkimenin öbür ürünü olan bikarbonat (HCO₃⁻) hücreden **kana** geçer. Aldosteron böbrekte bikarbonat atmaz, tersine kazandırır; fazlalığında hafif **alkaloz** olması bu yüzdendir. ==**Böbrek tübülünden bikarbonat salgılanması aldosteronun etkilerinden değildir.**==
+
+**Sodyum birikirken plazma sodyum derişimi neden çok az değişir?** Çünkü her sodyumla birlikte eşdeğer miktarda su da emilir. Toplam sodyum ve sıvı **miktarı** artar, ama ikisi birlikte arttığı için **oran** değişmez. Artan şey hücre dışı sıvı hacmi ve arter basıncıdır.
+
+### Aldosteronun fazlası ve yokluğu
+
+|= Aldosteron düzeyinin sonuçları
+|% 28 36 36
+| Değişken | Aldosteron fazla | Aldosteron yok
+| Hücre dışı sıvı ve kan hacmi | Artar | **Çok azalır, dolaşım şoku**
+| Arter basıncı | **Yükselir** | Düşer
+| Plazma sodyum derişimi | Çok az değişir | Düşer
+| Plazma potasyumu | **Düşer: ağır kas güçsüzlüğü** | **Yükselir: kalp kasılması zayıflar, aritmi**
+| Asit-baz | Hafif **alkaloz** | **Asidoz**
+
+Potasyum düşüklüğünün kası güçsüzleştirmesi, sinir ve kas zarının elektriksel uyarılabilirliğinin bozulmasına bağlıdır; aksiyon potansiyeli olağan biçimde iletilemez.
+
+### Aldosterondan kaçış
+Bir kişiye günlerce yüksek doz aldosteron verilirse vücudunda sonsuza kadar tuz birikmesi beklenir; oysa birikim birkaç gün içinde durur.
+1. İlk gün tuz ve su tutulur, hücre dışı sıvı hacmi artar.
+2. Hacim arttıkça arter basıncı yükselir.
+3. Yüksek basınç böbreğin tuz (**basınç natriürezi**) ve su (**basınç diürezi**) atmasını artırır.
+4. Atılan tuz alınana eşitlenir. Sodyum tutulmasından kurtulmuş görünen bu duruma **aldosterondan kaçış** denir.
+
+Kaçışın bedeli **kalıcı hipertansiyondur**: denge ancak yüksek basınç sürdükçe korunur. Aşırı aldosteronun belirgin ödem yapmamasının nedeni de bu düzendir. Potasyum kaybında ise böyle bir kaçış yoktur; potasyum düşmeye devam eder.
+
+@GORSEL e78_19.jpg | 0.5 | Aldosteron infüzyonunda arter basıncı yükselir; idrarla sodyum atılımı önce azalır, ikinci günden sonra normale döner. (Bölüm 78 sunumu)
+
+### Böbrek dışında
+Ter bezleri, tükürük bezleri ve bağırsakta da aldosteron sodyum klorürü geri aldırır, potasyumu attırır; sıcak iklimde terle ve ishalle tuz kaybını azaltır. Ter ve tükürük bezi kanallarında bu sırada potasyumla birlikte bikarbonat da salgılanır. Bu nokta böbrektekiyle karıştırılmamalıdır: bikarbonatın salgılanması bez kanalına özgüdür.
+
+### Hücresel yol
+1. Aldosteron zarı geçer, **sitoplazmadaki mineralokortikoit reseptöre** bağlanır.
+2. Kompleks çekirdeğe girer, mRNA yapımını artırır.
+3. İki protein çoğalır: sodyumun hücreye girdiği **ENaC** ve onu kana pompalayan **Na⁺/K⁺ ATPaz.**
+4. Etki, yeni protein yapılacağı için 30-45 dakika sonra başlar ve saatler içinde büyür.
+
+**Spironolakton** reseptörü, **amilorid** ENaC'yi engeller. İkisi de sodyum attırıp potasyumu tuttuğu için "potasyum tutucu idrar söktürücü" adını alır.
+
+@GORSEL e78_24.jpg | 0.52 | Aldosteronun hücresel etkisi: reseptör, mRNA, ENaC ve Na⁺/K⁺ ATPaz; spironolakton ile amiloridin etki noktaları. (Bölüm 78 sunumu)
+
+## 4.4 Aldosteron salgısının düzenlenmesi
+Dört etken vardır; önem sırasıyla:
+1. **Hücre dışı potasyumun artması** salgıyı güçlü biçimde artırır. Potasyum yükselince aldosteron yükselir, potasyum idrara atılır ve düzey normale döner. Potasyum kalbin ritmini doğrudan etkilediği için bu halka hayatidir.
+2. **Renin-anjiyotensin sisteminin etkinleşmesi** salgıyı güçlü biçimde artırır. Kan basıncı ya da hacmi düştüğünde böbrekten renin salınır, anjiyotensin II oluşur; hem damarları daraltır hem aldosteronla tuz tutulmasını sağlar.
+3. **Hücre dışı sodyumun artması** salgıyı çok az **azaltır.**
+4. **ACTH** salgının sürebilmesi için **gereklidir**, ama hızını belirlemede payı küçüktür.
+
+İkinci maddenin kanıtı bir deneydir: sodyumsuz beslenen köpeklerde anjiyotensin dönüştürücü enzim (ADE) engellendiğinde aldosteron düşer, dışarıdan anjiyotensin II verildiğinde yeniden yükselir; kortizol ise hemen hiç değişmez. Bu sonuç aldosteronla kortizolün ayrı denetlendiğini de gösterir.
+
+@GORSEL e78_27.jpg | 0.46 | Sodyumsuz beslenen köpekte ADE engellenince aldosteronun düşmesi ve anjiyotensin II verilince düzelmesi; kortizol etkilenmez. (Bölüm 78 sunumu)
+
+## 4.5 Kortizolün etkileri
+Kortizol kastan ve yağdan yapı taşı söküp karaciğere gönderen, karaciğerde bunlardan glikoz ve protein yaptıran hormondur. Etkileri tek tek ezberlemek yerine bu yönü akılda tutmak yeterlidir: **karaciğer dışında yıkım, karaciğerde yapım.**
+
+### Karbonhidrat metabolizması
+En iyi bilinen etkisi karaciğerde ==**glikoneojenezi uyarmasıdır;**== hızı 6-10 kat artırabilir. Bunun üç nedeni vardır:
+1. Aminoasitleri glikoza çeviren karaciğer enzimlerini çoğaltır.
+2. Başta kas olmak üzere karaciğer dışı dokulardan aminoasit çıkarıp karaciğere hammadde sağlar.
+3. İnsülinin glikoneojenezi baskılamasına karşı koyar.
+
+Yapılan glikozun bir bölümü **karaciğerde glikojen** olarak depolanır. Bu depo, adrenalin ve glukagon gibi hormonların öğün arasında kana verebileceği glikozu hazır bulundurur. Kortizol aynı zamanda dokuların glikoz kullanımını orta derecede azaltır. Yapım artıp kullanım azalınca ==kan glikozu yükselir;== artış belirginse **adrenal diyabet** adını alır. Dokular insüline dirençli olduğu için insülin vermek glikozu ancak orta derecede düşürür.
+
+### Protein metabolizması
+**Karaciğer dışında** protein yapımı azalır, yıkım artar, aminoasitlerin hücreye girişi azalır. ==**Kastan aminoasit salınımı artar**== ve kan aminoasitleri yükselir. **Karaciğerde** tersi olur: aminoasit girişi, protein yapımı ve kana verilen plazma proteinleri artar.
+
+Bu ayrım, travma sonrası yükselen kortizolle ilgili bir yanlışı da açıklar: kortizol ==kasta aminoasit salınımını **engellemez**, artırır.== Salınan aminoasitler hasarlı dokunun onarımı ve glikoz yapımı için kullanılır.
+
+### Yağ metabolizması
+Yağ dokusundan ==yağ asidi salınımı ve plazma yağ asidi artar;== hücreler yakıt olarak glikoz yerine yağ asidine kayar. Açlık ve streste glikoz böylece korunur. Kortizol uzun süre aşırı kaldığında ise yağ kol ve bacaklardan alınıp **gövdede, ensede ve yüzde** toplanır (4.7).
+
+### Stres yanıtı
+Travma, enfeksiyon, aşırı sıcak ya da soğuk, cerrahi girişim, hareketin kısıtlanması ve ağır hastalık gibi hemen her stres, dakikalar içinde ACTH'yi ve ardından kortizolü yükseltir; artış **20 kata** ulaşabilir. Olası yararı, aminoasit ve yağ asitlerini depolardan hızla çıkarıp enerji ve onarım için hazır etmesidir.
+
+@GORSEL e78_37.jpg | 0.46 | Bacak kemiği kırılan sıçanda kortikosteronun dakikalar içinde yükselmesi. (Bölüm 78 sunumu)
+
+### İltihabı baskılaması
+İltihap beş aşamada ilerler: hasarlı dokudan histamin, bradikinin ve prostaglandin gibi maddelerin salınması; kan akımının artması; kapiller geçirgenliğin artıp ödem oluşması; lökositlerin göç etmesi; günler-haftalar sonra bağ dokusuyla iyileşme. Yüksek kortizol, başlamamış iltihabı **önler**, başlamış olanı hızla **geriletir.** Bunu şöyle yapar:
+1. **Lizozom zarını kararlı kılar.** Doku yıkan enzimler lizozomda hapis kalır; erken aşamadaki iltihap maddelerinin salınması azalır. En önemli etki budur.
+2. **Kapiller geçirgenliği azaltır**; plazma sızması ve ödem azalır.
+3. **Lökositlerin göçünü ve fagositozu azaltır.**
+4. **Bağışıklığı baskılar**, özellikle T lenfosit yapımını azaltır.
+5. Lökositlerden **interlökin-1** salınmasını azaltarak **ateşi düşürür.**
+
+Kanda **eozinofil ve lenfosit azalır**, lenfoit dokular küçülür. Bu etkiler romatoit artrit, romatizmal ateş, akut glomerülonefrit ve alerjik hastalıkların tedavisinde kullanılır. Bedeli, enfeksiyona karşı savunmanın zayıflamasıdır.
+
+**Yara iyileşmesi üzerinde iki ayrı etki.** Kısa süreli yüksek kortizol iltihabı hızla geriletip dokuya aminoasit, glikoz ve yağ asidi sağladığı için iyileşmeyi hızlandırabilir. ==Uzun süre yüksek kalan kortizol ise bağ dokusu proteinini yıkıp bağışıklığı baskıladığı için **yaranın geç iyileşmesine** yol açar.==
+
+### Hücresel yol
+Kortizol zarı geçip sitoplazmadaki reseptörüne bağlanır; kompleks çekirdekte **glikokortikoit yanıt elemanlarına** oturur ve bazı genlerin transkripsiyonunu artırır, bazılarınınkini azaltır (1.7).
+
+## 4.6 CRH-ACTH-kortizol ekseni
+### Uyarı zinciri
+1. Bedensel ya da ruhsal stres, limbik sistem ve beyin sapından hipotalamusun **paraventriküler çekirdeğine** ulaşır.
+2. Çekirdek **CRH** salar; hormon medyan eminensten portal damarlarla ön hipofize gider.
+3. Kortikotrop hücreler **ACTH** salgılar.
+4. ACTH, fasikülata hücresinde adenil siklazı etkinleştirir; cAMP protein kinaz A'yı çalıştırır ve kolesterolün pregnenolona dönüşümü hızlanır (4.2).
+5. **Kortizol** artar; glikoneojenez, protein ve yağ mobilizasyonu ve lizozomların kararlı kalması sağlanır.
+6. Kortizol **hem hipotalamusu hem hipofizi** baskılar; CRH ve ACTH azalır.
+
+Güçlü bir stres bu baskıyı aşabilir; kortizol yüksek olduğu hâlde ACTH salgısı sürer.
+
+@GORSEL e78_49.jpg | 0.56 | Glikokortikoit salgısının düzenlenmesi: stres, CRH, ACTH ve kortizol ekseni ile negatif geri bildirim. (Bölüm 78 sunumu)
+
+### Gün içi ritim
+CRH, ACTH ve kortizol **sabah erken saatlerde en yüksek**, gece geç saatte en düşüktür. Ritim hipotalamustan gelir ve uyku-uyanıklık düzenine bağlıdır; gece çalışan birinde zamanla kayar. Kortizol ölçümünde kanın alındığı saat yazılmazsa sonuç yorumlanamaz: sabah için normal olan bir değer gece yarısı hastalık belirtisi olabilir.
+
+@GORSEL e78_51.jpg | 0.46 | Kortizolün gün içindeki değişimi: en yüksek düzey uyandıktan bir-iki saat sonradır. (Bölüm 78 sunumu)
+
+### POMC: bir öncülden birçok hormon
+ACTH tek başına yapılmaz; **proopiyomelanokortin (POMC)** adlı büyük bir öncül proteinden kesilerek çıkar. Aynı molekülde **melanosit uyarıcı hormon (MSH), β-lipotropin ve β-endorfin** de bulunur. Hangi parçanın çıkacağını hücredeki kesici enzimler belirler: ön hipofizde bulunan **prohormon konvertaz 1** ACTH'yi, hipotalamusta bulunan **prohormon konvertaz 2** ise α-MSH'yi oluşturur. Hipotalamustaki α-MSH iştahı azaltır.
+
+ACTH aşırı arttığında POMC'nin öteki ürünleri de artar. ACTH, yapısı MSH'ye benzediği için melanositleri uyarır; gücü MSH'nin 1/30'u kadardır, ama insanda saf MSH çok az salgılandığından deri rengini daha çok ACTH etkiler. Addison hastasının derisinin koyulaşması buna bağlıdır.
+
+@GORSEL e78_53.jpg | 0.58 | POMC'nin prohormon konvertaz 1 ve 2 ile dokuya göre farklı parçalara ayrılması. (Bölüm 78 sunumu)
+
+## 4.7 Adrenal androjenler ve korteks hastalıkları
+### Adrenal androjenler
+DHEA ve androstenedionun etkisi normalde zayıftır. Erkekte cinsel organların erken gelişiminde küçük bir payı vardır; **kadında koltuk altı ve genital kılların büyümesini** sağlar. Bir tümör ya da kortizol yapan enzimlerin eksikliği androjeni çoğaltırsa kadında erkek tipi kıllanma, ses kalınlaşması gibi değişiklikler (virilizasyon) görülür.
+
+### Addison hastalığı: korteks yetersizliği
+Çoğunlukla otoimmün yıkıma bağlı korteks **atrofisinden**, bir bölüm hastada tüberkülozdan gelişir. Bulgular üç eksiklikten çıkarılabilir:
+- **Aldosteron yok:** Tuz idrarla kaybedilir; hücre dışı sıvı azalır, **hiponatremi, hiperkalemi ve asidoz** gelişir. Tedavi edilmezse 4 gün ile 2 hafta arasında dolaşım şokuyla ölüm olur.
+- **Kortizol yok:** Öğün arasında glikoneojenez yetmez, kan glikozu düşer. Enerji mobilizasyonu yavaştır; hafif bir solunum yolu enfeksiyonu bile öldürücü olabilir.
+- **Negatif geri bildirim yok:** Kortizol azaldığı için ACTH ve onunla birlikte MSH artar; **deri ve mukozalar koyulaşır.**
+
+Tedavide her gün hem mineralokortikoit hem glikokortikoit verilir. **Addison krizi**, stres sırasında gereken ek glikokortikoidin sağlanamamasıyla ortaya çıkan ağır güçsüzlük ve şok tablosudur. Hasta ateşlendiğinde ya da ameliyat olacağında dozun **artırılması** bu yüzden gerekir.
+
+### Cushing sendromu: kortizol fazlalığı
+Dört kaynağı olabilir: ACTH salgılayan **hipofiz adenomu**, hipotalamustan aşırı CRH, başka bir organdaki tümörden **ektopik ACTH** ve **adrenal korteks adenomu.** En sık neden aşırı ACTH'dir. Dışarıdan uzun süre yüksek doz glikokortikoit alınması da aynı görünümü oluşturur.
+- **Yağın yer değiştirmesi:** Göğüs, ense ve karın üstünde toplanır; **bizon hörgücü** ve **aydede yüzü** oluşur, kol ve bacaklar incelir.
+- **Protein yıkımı:** Kas erir ve güçsüzleşir; deri altı bağ dokusu kolay yırtıldığı için **mor çizgiler** belirir; kemik matriksi azalır ve **osteoporoz** gelişir.
+- **Hiperglisemi:** Kan glikozu 200 mg/dl'ye kadar çıkabilir.
+- **Bağışıklık baskısı:** Enfeksiyonlara yatkınlık.
+
+### Conn sendromu: primer aldosteronizm
+Zona glomerulozadaki bir tümör, denetimden bağımsız aldosteron salgılar. **Hipokalemi, hipertansiyon,** hücre dışı sıvı artışı ve sodyumda hafif yükselme görülür. Artan hacim ve basınç renin salgısını baskıladığı için **plazma renininin düşük olması** önemli bir tanı ölçütüdür. Renal arter darlığında da aldosteron yüksektir, ama orada nedeni zaten yüksek olan renindir.
+
+|= Üç hastalığın karşılaştırılması
+|% 22 26 26 26
+| Özellik | Addison | Cushing | Conn
+| Kortizol | Düşük | **Yüksek** | Normal
+| Aldosteron | Düşük | Genellikle normal | **Yüksek**
+| Potasyum | **Yüksek** | Normal ya da düşük | **Düşük**
+| Arter basıncı | Düşük | Yüksek | **Yüksek**
+| Kan glikozu | Düşme eğilimli | **Yüksek** | Normal
+| Ayırt ettiren | **Deride koyulaşma** | Gövdede yağlanma, mor çizgi, osteoporoz | **Renin düşük**
+
+|= Kortizol ve ACTH birlikte okunursa sorunun yeri bulunur
+|% 24 20 56
+| Kortizol | ACTH | Sorunun yeri
+| Düşük | **Yüksek** | Böbreküstü bezi (Addison)
+| Düşük | Düşük | Hipofiz ya da hipotalamus; dışarıdan steroit alırken baskılanma
+| Yüksek | **Yüksek** | Hipofiz adenomu ya da ektopik ACTH
+| Yüksek | **Düşük** | Adrenal adenom ya da ilaç olarak alınan steroit
+
+@KLINIK Steroit ilacı neden birden kesilmez? | Dışarıdan alınan glikokortikoit CRH ve ACTH'yi baskılar; ACTH gelmeyen zona fasikülata haftalar içinde **atrofiye** uğrar ;; İlaç aniden kesilirse küçülmüş korteks yeterli kortizol yapamaz ve hasta Addison krizine benzer bir tabloya girebilir ;; Doz bu nedenle haftalara yayılarak azaltılır; eksenin yeniden uyanmasına zaman tanınır
+
+@YENISORULAR
+@YENISORU
+T: Hipokalemik hipertansiyon
+S: Hipertansiyonu olan bir hastada potasyum 2,8 mEq/L, plazma aldosteronu yüksek, plazma renini düşüktür. En olası tanı hangisidir?
+A) Addison hastalığı
+B) Conn sendromu
+C) Renal arter darlığı
+D) Diabetes insipidus
+E) Hipoparatiroidi
+D: B
+X: B doğrudur. Tümör kendi başına aldosteron salgılar; tutulan tuz hacmi ve basıncı yükseltir, yüksek basınç renini baskılar, potasyum idrarla kaybedilir.
+X: A yanlıştır: aldosteron eksiktir, potasyum yüksek ve basınç düşük olurdu. C yanlıştır: darlıkta renin **yüksektir** ve aldosteronu o artırır. D yanlıştır: su kaybı hastalığıdır, hipertansiyon yapmaz. E yanlıştır: kalsiyum düşer, potasyum ve basınç bu biçimde değişmez.
+T: Ani ilaç kesilmesi
+S: Aylardır prednizolon kullanan bir hasta ilacını birden bırakıyor ve iki gün sonra ağır halsizlik ve düşük tansiyonla başvuruyor. Bunun nedeni hangisidir?
+A) Aldosteronun birden artması
+B) Baskılanmış ACTH nedeniyle küçülen korteksin yeterli kortizol yapamaması
+C) Mineralokortikoit reseptörlerinin çoğalması
+D) Kortizolün aşırı salgılanması
+E) TSH eksikliği
+D: B
+X: B doğrudur. Dışarıdan alınan glikokortikoit CRH ve ACTH'yi baskılamış, uyarılmayan zona fasikülata atrofiye uğramıştır; ilaç kesilince gereksinim karşılanamaz.
+X: A, C ve D yanlıştır: üçü de kan basıncını yükseltme yönünde etki ederdi. E yanlıştır: tiroid eksikliği haftalar içinde yavaş gelişir, iki günde şoka benzer tablo yapmaz.
+T: ACTH ile yer belirleme
+S: Kortizolü yüksek bir hastada ACTH ölçülemeyecek kadar düşük bulunuyor. En olası neden hangisidir?
+A) Hipofiz adenomu
+B) Akciğer tümöründen ektopik ACTH
+C) Adrenal korteks adenomu
+D) Hipotalamustan aşırı CRH
+E) Addison hastalığı
+D: C
+X: C doğrudur. Adenom ACTH'ye gereksinim duymadan kortizol yapar; yüksek kortizol hipofizi baskılar.
+X: A, B ve D yanlıştır: üçünde de kortizolü yükselten şey ACTH'dir, bu yüzden ACTH yüksek bulunur. E yanlıştır: kortizol düşük, ACTH yüksektir.
+T: Aldosterondan kaçış
+S: Sağlıklı bir gönüllüye günlerce aldosteron veriliyor. Sodyum atılımının ikinci-üçüncü günden sonra normale dönmesini sağlayan etken hangisidir?
+A) Aldosteron reseptörlerinin tümüyle kaybolması
+B) Yükselen arter basıncının böbrekten tuz ve su atılımını artırması
+C) ADH'nin artması
+D) Kortizolün aldosteronun yerini alması
+E) Potasyumun yükselmesi
+D: B
+X: B doğrudur. Tutulan tuz ve su basıncı yükseltir; basınç natriürezi ve diürezi alınan tuzu yeniden atılanla dengeler.
+X: A yanlıştır: hormon etkisini sürdürür, potasyum kaybının devam etmesi bunu gösterir. C yanlıştır: ADH su tutar, sodyumu attırmaz. D yanlıştır: kortizolün böyle bir rolü yoktur. E yanlıştır: aldosteron verilirken potasyum düşer.
+@/YENISORU
+
+@OZET
+- **Glomeruloza:** aldosteron (potasyum ve anjiyotensin II). **Fasikülata:** kortizol. **Retikülaris:** androjen. Son ikisini **ACTH** denetler.
+- Hız sınırlayıcı basamak mitokondride **kolesterol desmolaz** ile kolesterol → pregnenolondur; kolesterol LDL'den gelir.
+- **Aldosteron:** sodyum ve su tutar, potasyum ve hidrojen attırır; bikarbonat **attırmaz.** Plazma sodyum derişimi az değişir, hacim ve basınç artar.
+- **Aldosterondan kaçış** basınç natriürezidir; bedeli hipertansiyondur.
+- 11β-hidroksisteroit dehidrogenaz tip 2, kortizolü kortizona çevirip mineralokortikoit reseptörü korur.
+- **Kortizol:** glikoneojenez, kan glikozu ve yağ asidi artar; **kastan aminoasit salınır**, karaciğer proteini artar; iltihap ve bağışıklık baskılanır; eozinofil ve lenfosit azalır; uzun sürede yara geç iyileşir.
+- Eksen: CRH → ACTH (cAMP) → kortizol; sabah yüksek, gece düşük. ACTH, POMC'den MSH ve β-endorfinle birlikte çıkar.
+- **Addison:** düşük sodyum, yüksek potasyum, koyu deri. **Cushing:** gövdesel yağlanma, mor çizgi, osteoporoz, hiperglisemi. **Conn:** düşük potasyum, hipertansiyon, düşük renin.
+@/OZET
+
+@SORULAR

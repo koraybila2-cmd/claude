@@ -1,0 +1,357 @@
+=== 1.1 | 2022-23
+S: Hangi sinyal ileti mekanizması diğerlerine göre daha yavaş fonksiyon gösterir?
+A) Otokrin ileti
+B) Endokrin ileti
+C) Temas bağımlı ileti
+D) Parakrin ileti
+E) Sinaptik ileti
+D: B
+E: En yavaş ileti yolu **endokrin** iletidir (haberci kanla taşınır).
+B doğrudur. Endokrin haberci kana verilir, bütün dolaşımda seyrelir ve uzaktaki hedefe ulaşmak için kılcal damardan yeniden çıkar; etkisi dakikalar ile günler içinde görülür.
+A ve D yanlıştır: otokrin ve parakrin habercinin aşacağı yol, hücreler arasındaki birkaç mikrometrelik sıvıdır. C yanlıştır: temas bağımlı iletide iki hücrenin zar proteinleri doğrudan birbirine değer, yol yoktur. E yanlıştır: sinaptik ileti milisaniyelerle ölçülür ve en hızlısıdır.
+
+=== 1.3 | 2022-23
+S: Negatif feedback nedir?
+A) Hormonların salınımının kontrolünü sağlayan mekanizma
+B) Gonadotropinlere özgü bir çalışma mekanizması
+C) Tiroid hormonunun metabolik etki göstermesine yarayan mekanizma
+D) Hedef hücrede reseptör duyarlılığını azaltan mekanizma
+E) Hormonların depolanmasında rol oynayan mekanizma
+D: A
+E: Negatif geri bildirim = **hormon salınımının denetimi** (reseptör duyarlılığı değil).
+A doğrudur. Hormonun kendisi ya da yarattığı ürün geriye dönüp salgıyı azaltır; böylece düzey dar bir aralıkta tutulur.
+B ve C yanlıştır: mekanizma tek bir hormon grubuna özgü değildir; hipofize bağlı bütün eksenlerde, kalsiyum ve glikoz denetiminde de vardır. D yanlıştır: bu, down-regülasyonun tanımıdır; orada salgı değil reseptör sayısı değişir. E yanlıştır: depolama hormonun kimyasal yapısına bağlıdır, geri bildirimle ilgisi yoktur.
+
+=== 1.4 | 2022-23 2024-25 2025-26
+S: Hidroksilasyon ve konjugasyon ile yıkılan hormon grubu aşağıdakilerden hangisidir?
+A) Metabolik hormonlar
+B) Peptit hormonlar
+C) Steroid hormonlar
+D) Kinetik etkili hormonlar
+E) Morfogenetik etkili hormonlar
+D: C
+E: Hidroksilasyon + konjugasyonla yıkılan grup: **steroitler** (karaciğer).
+C doğrudur. Steroit yağda çözünür ve olduğu gibi idrara geçemez. Karaciğer önce halkaya OH ekler (hidroksilasyon), sonra glukuronik asit ya da sülfat bağlar (konjugasyon); suda çözünür hâle gelen ürün safra ve idrarla atılır.
+B yanlıştır: peptit hormonlar proteaz enzimleriyle aminoasitlerine parçalanır. A, D ve E yanlıştır: "metabolik, kinetik, morfogenetik" adları hormonun yaptığı etkiyi anlatır; yıkım yolunu belirleyen ise etkisi değil kimyasal yapısıdır.
+
+=== 1.5 | 2024-25
+S: Hangisinin reseptörü hücre çekirdeğindedir?
+A) İnsülin
+B) FSH
+C) Parathormon
+D) Progesteron
+E) Triiyodotironin
+D: E
+E: Reseptörü **çekirdekte** olan hormon: **T<sub>3</sub>** (steroitlerinki sitoplazmada).
+E doğrudur. Tiroid hormonunun reseptörü çekirdekte, DNA'nın üzerinde hazır bekler; hormon hücreye girdikten sonra doğrudan oraya bağlanır.
+A, B ve C yanlıştır: üçü de protein ya da peptittir, hücreye giremez, reseptörleri zardadır. D bu sorunun güçlü çeldiricisidir: progesteron hücre içine girer, ama steroittir ve sunumdaki sınıflamada steroit reseptörleri **sitoplazmada** yer alır.
+
+=== 1.6 | 2024-25
+S: Hangisi cAMP kullanmaz?
+A) ACTH
+B) NO
+C) FSH
+D) TSH
+E) ADH
+D: B
+E: cAMP kullanmayan: **NO** (cGMP kullanır).
+B doğrudur. Nitrik oksit bir gazdır; zarı geçer, sitoplazmadaki guanilat siklazı etkinleştirir ve cGMP oluşturur.
+A, C ve D yanlıştır: ACTH, FSH ve TSH ön hipofizin bez uyaran hormonlarıdır ve hepsi G<sub>s</sub> proteini üzerinden adenil siklazı uyarır. E yanlıştır: ADH böbrek toplayıcı kanalında V<sub>2</sub> reseptörüyle cAMP'yi artırır; yalnız damardaki V<sub>1</sub> reseptörü kalsiyum yolunu kullanır.
+
+=== 1.6 | 2024-25
+S: Hangisi sinyal iletiminde görevli değildir?
+A) Tirozin kinaz
+B) Ca
+C) İyot
+D) cGMP
+E) cAMP
+D: C
+E: Sinyal iletiminde görevi olmayan: **iyot** (tiroid hormonunun hammaddesi).
+C doğrudur. İyot tiroglobulindeki tirozinlere bağlanarak tiroid hormonunun yapısına girer; hücre içinde haber taşımaz.
+B, D ve E yanlıştır: kalsiyum, cGMP ve cAMP bilinen ikinci habercilerdir. A yanlıştır: tirozin kinaz insülin ve büyüme faktörü reseptörlerinin enzimidir; haberi proteinleri fosforlayarak ilerletir.
+
+=== 1.7 | 2024-25 2025-26
+S: Steroid hormonlarda, hormon-reseptör protein kompleksinin çekirdek içerisine girmesi sonucu aşağıdakilerden hangisi gerçekleşir?
+A) mRNA yapımını artırır
+B) ATP'den cAMP sentezini sağlar
+C) cAMP, proteinleri fosforile eden fosfokinazları aktive eder
+D) İnozitol trifosfat (IP3) aktif hale gelir
+E) Hidroksilasyon ve konjugasyon meydana gelir
+D: A
+E: Steroit-reseptör kompleksi çekirdeğe girince **mRNA yapımı artar.**
+A doğrudur. Kompleks DNA'daki hormon yanıt elemanına bağlanır ve genin transkripsiyonunu başlatır; oluşan mRNA yeni protein yapımına götürür.
+B ve C yanlıştır: bunlar adenil siklaz yolunun ardışık iki basamağıdır ve zar reseptörü gerektirir. D yanlıştır: IP<sub>3</sub> fosfolipaz C yolunda, yine zarda oluşur. E yanlıştır: steroidin etkisini değil karaciğerdeki yıkımını anlatır.
+
+
+=== 2.3 | 2023-24
+S: Hangisi büyüme hormonunun metabolik etkilerinden biridir?
+A) Plazma glukoz konsantrasyonunda artma
+B) Plazma glukoz konsantrasyonunda azalma
+C) Plazma yağ asidi düzeyinde azalma
+D) Plazma üre düzeyinde artma
+E) Kas dokusunda protein sentezinde azalma
+D: A
+E: Büyüme hormonu **plazma glikozunu artırır** (diyabetojenik); yağ asidini de artırır.
+A doğrudur. GH kas ve yağ dokusunun glikoz alımını azaltır, karaciğerin glikoz yapımını artırır ve insülinin etkisine direnç oluşturur; kan glikozu yükselir.
+B yanlıştır: glikozu düşüren hormon insülindir. C yanlıştır: GH yağ dokusundan yağ asidi salınımını artırır, plazma düzeyi yükselir. D yanlıştır: protein yıkımı azaldığı için aminoasitlerden daha az üre oluşur. E yanlıştır: GH'nin temel etkisi dokularda protein yapımını artırmaktır.
+
+=== 2.4 | 2022-23
+S: Hangisi büyüme hormonunun sentezlenmesini ve sekresyonunu inhibe eder?
+A) Hipoglisemi
+B) Somatostatin
+C) Egzersiz
+D) Uyku
+E) Stres
+D: B
+E: Büyüme hormonunu baskılayan: **somatostatin** (hipoglisemi, egzersiz, uyku, stres artırır).
+B doğrudur. Somatostatin hipotalamustan salınan büyüme hormonu baskılayıcı hormondur; somatotrop hücrede cAMP'yi azaltarak hem yapımı hem salgıyı düşürür.
+A yanlıştır: hipoglisemi akut dönemin en güçlü uyaranıdır. C ve E yanlıştır: egzersiz ve stres enerji gereksinimini artırır, GH yağı harekete geçirmek için yükselir. D yanlıştır: günün en büyük GH dalgası derin uykunun ilk iki saatindedir.
+
+=== 2.6 | 2023-24
+S: Hangisi hipotalamusun supraoptik çekirdek hücre gövdesinden arka hipofizdeki sinir sonlanmalarına taşınır?
+A) FSH
+B) Growth hormon
+C) ADH
+D) Kalsiferol
+E) Prolaktin
+D: C
+E: Supraoptik çekirdekten arka hipofize taşınan: **ADH** (nörofizinle).
+C doğrudur. ADH supraoptik çekirdekteki nöronların gövdesinde yapılır, nörofizine bağlı olarak akson içinden arka hipofize iner ve orada depolanır.
+A, B ve E yanlıştır: FSH, büyüme hormonu ve prolaktin ön hipofizin kendi hücrelerinde yapılır; ön lob hipotalamustan akson almaz. D yanlıştır: kalsiferol (D vitamini) deride oluşur, karaciğer ve böbrekte etkinleşir; sinir hücresinde yapılmaz.
+
+=== 2.6 | 2023-24
+S: Aşağıdakilerden hangisi hipotalamusun supraoptik nukleusundan sentez edilir?
+A) LH
+B) Melatonin
+C) ACTH
+D) TSH
+E) Antidiüretik hormon
+D: E
+E: Supraoptik nukleusta sentezlenen: **antidiüretik hormon**; oksitosin paraventrikülerde.
+E doğrudur. Supraoptik çekirdeğin başlıca ürünü ADH'dir; oksitosin ağırlıklı olarak paraventriküler çekirdekte yapılır.
+A, C ve D yanlıştır: LH, ACTH ve TSH ön hipofizin gonadotrop, kortikotrop ve tirotrop hücrelerinin hormonlarıdır. B yanlıştır: melatonin epifiz (pineal) bezinin hormonudur.
+
+=== 2.6 | 2022-23
+S: Etkin kan volümünün azalması ile hangisinin salınımında artış olmaz?
+A) Betalipotropik hormon
+B) Adrenokortikotropik hormon
+C) Beta endorfin
+D) Vazopressin
+E) Tiroid stimulan hormon
+D: E
+E: Kan hacmi azalınca **TSH artmaz**; ADH, ACTH, β-lipotropin ve β-endorfin artar.
+E doğrudur. TSH'yi soğuk ve kandaki tiroid hormonu belirler; hacim kaybının yarattığı stres TSH'yi artırmaz, azaltma eğilimindedir.
+A, B ve C yanlıştır: hacim kaybı CRH'yi uyarır; kortikotrop hücre POMC'yi parçalar ve aynı öncülden ACTH, β-lipotropin ve β-endorfin birlikte çıkar. D yanlıştır: atriyumların az gerilmesi ADH (vazopresin) üzerindeki baskıyı kaldırır.
+
+
+=== 3.2 | 2024-25 2025-26
+S: İyodür tutulmasının hızı çeşitli faktörlerin düzeyine göre değişebilir. Bunlardan en önemlisi aşağıdakilerden hangisinin düzeyidir?
+A) Prolaktin
+B) TSH
+C) GH
+D) Tiroid peroksidaz
+E) FSH
+D: B
+E: İyodür tutulma hızını en çok belirleyen: **TSH.**
+B doğrudur. TSH cAMP üzerinden sodyum-iyodür taşıyıcısının (NIS) sayısını ve etkinliğini artırır; bez kandan daha çok iyodür toplar.
+D güçlü çeldiricidir ama yanlıştır: tiroid peroksidaz, iyodür hücreye alındıktan sonraki oksidasyon ve iyotlanma basamaklarını yürütür. A, C ve E yanlıştır: prolaktin meme bezini, büyüme hormonu bütün dokuların büyümesini, FSH yumurtalık ve testisi etkiler; tiroidin iyodür pompasını düzenlemezler.
+
+=== 3.2 | 2023-24
+S: Tiroid hormonlarının sentezi ile ilgili yanlış olan hangisidir?
+A) İyodinasyon işlemi sonucu MIT ve DIT'ler oluşur
+B) İyodun oksidasyonunu tiroid peroksidaz (TPO) gerçekleştirir
+C) İlk basamak olan iyodun tiroid hücresine alınması enerji harcanarak gerçekleşir
+D) Tiroid hormonunun yapısına girmeyen MIT ve DIT folikül hücresinde sentezlenir
+E) Proteoliz, hidroliz ve serbestleşme basamaklarından sonra tiroid hormonları kana verilir
+D: D
+E: MIT ve DIT **kolloidde** (tiroglobulin üzerinde) oluşur; "follikül hücresinde sentezlenir" yanlıştır.
+D yanlış ifadedir. İyotlanma follikül boşluğundaki kolloidde, tiroglobulindeki tirozinler üzerinde olur. Artan MIT ve DIT hücreye kolloidle birlikte girer; hücre onları yapmaz, deiyodinazla iyotlarını söküp yeniden kullanır.
+A doğrudur: tirozine bir iyot bağlanırsa MIT, iki iyot bağlanırsa DIT oluşur. B doğrudur: peroksidaz apikal zarda iyodürü oksitler. C doğrudur: NIS iyodürü sodyumla birlikte taşır ve gereken sodyum farkını ATP harcayan Na⁺/K⁺ ATPaz sağlar. E doğrudur: tiroglobulin lizozomda parçalanınca hormon serbest kalır.
+
+=== 3.4 | 2024-25 2025-26
+S: Tiroid hormonunun etkileri ile ilgili aşağıdakilerden hangisi yanlıştır?
+A) Fetal gelişimi düzenler / destekler
+B) Kardiyak kontraktiliteyi artırır
+C) Katekolamin etkinliğini azaltır
+D) Bağırsak hareketliliğini artırır
+E) LDL kolesterolü düşürür
+D: C
+E: Tiroid hormonu katekolaminlerin etkisini **artırır**; "azaltır" yanlıştır.
+C yanlış ifadedir. Hormon kalpte β-adrenerjik reseptörlerin sayısını artırır; adrenalin ve noradrenalin daha güçlü etki yapar. Hipertiroididen kaynaklanan çarpıntı ve tremor bu yüzden β engelleyicilerle azalır.
+A doğrudur: fetüsün, özellikle beynin gelişimi tiroid hormonu ister. B doğrudur: kasılma gücü ve hız artar. D doğrudur: hareket artışı fazlalıkta ishale yol açar. E doğrudur: LDL reseptörleri çoğalır, kolesterol safrayla daha hızlı atılır.
+
+=== 3.4 | 2024-25
+S: Hangisi tiroit hormonunun görevlerinden (özelliklerinden) değildir?
+A) Lipolizi arttırır
+B) Metabolizmayı artırır
+C) LDL'yi arttırır
+D) (sınav kaydında yok)
+E) Bol miktarda iyot içerir
+D: C
+E: Tiroid hormonu LDL'yi **düşürür**; "artırır" yanlıştır.
+C yanlış ifadedir. Tiroid hormonu karaciğerin LDL reseptörlerini artırır ve kolesterolün safrayla atılımını hızlandırır; plazma LDL'si düşer. Kolesterolün yükseldiği durum hormonun eksikliği, yani hipotiroididir.
+A doğrudur: yağ dokusundan yağ asidi salınımı artar. Plazmada yağ asidinin artıp LDL'nin düşmesi çelişki değildir; ikisi ayrı yollardır. B doğrudur: hormonun temel etkisidir. E doğrudur: T<sub>4</sub> molekülünde dört, T<sub>3</sub>'te üç iyot vardır.
+
+
+=== 4.1 | 2025-26
+S: Zona fasikülata ve zona retikülaristen salgılanan hormonlar aşağıdakilerden hangisinin kontrolü altındadır?
+A) ACTH
+B) Kalsitonin
+C) Anjiyotensin II + K+
+D) Kortizol uyarıcı androjen
+E) TSH
+D: A
+E: Fasikülata ve retikülarisi **ACTH** denetler; glomerulozayı anjiyotensin II ve potasyum.
+A doğrudur. ACTH kortizolü ve adrenal androjenleri birlikte artırır; hipofiz yetmezliğinde bu iki tabaka küçülür.
+C güçlü çeldiricidir ama yanlıştır: anjiyotensin II ve potasyum yalnız **zona glomerulozayı**, yani aldosteronu denetler. B yanlıştır: kalsitonin kemik ve kalsiyum hormonudur. D yanlıştır: böyle bir hormon yoktur; retikülarise katkısı olan etkenin adı "kortikal androjen uyarıcı hormon"dur. E yanlıştır: TSH tiroidi uyarır.
+
+=== 4.2 | 2025-26
+S: Hücreye giren kolesterol mitokondride hangi enzim ile pregnenolona dönüşür?
+A) Kolesterol desmolaz
+B) Sitokrom oksidaz
+C) Glutamat dehidrogenaz
+D) Aspartat transaminaz
+E) Tirozin transaminaz
+D: A
+E: Kolesterol → pregnenolon: **kolesterol desmolaz** (hız sınırlayıcı basamak).
+A doğrudur. Enzim kolesterolün yan zincirini keser; oluşan pregnenolon bütün steroit hormonların ortak öncülüdür. ACTH ve anjiyotensin II bu basamağı hızlandırır.
+B yanlıştır: sitokrom oksidaz da mitokondridedir, ama elektron taşıma zincirinin son enzimidir. C, D ve E yanlıştır: üçü de aminoasit metabolizmasının enzimidir; steroit yapımında görevleri yoktur.
+
+=== 4.3 | 2025-26
+S: Aşağıdakilerden hangisi aldosteronun etkilerinden biri değildir?
+A) Sodyum (Na+) reabsorpsiyonu
+B) Su geri emilimi
+C) Potasyum (K+) sekresyonu
+D) Hidrojen (H+) sekresyonu
+E) Bikarbonat (HCO3-) sekresyonu
+D: E
+E: Aldosteronun etkisi **olmayan**: bikarbonat (HCO₃⁻) sekresyonu.
+E doğru seçenektir. Aldosteron böbrekte hidrojen salgılatır; her hidrojene karşılık bir bikarbonat kana kazandırılır. Bikarbonat atılsaydı alkaloz değil asidoz olurdu.
+A ve C yanlış seçenektir: esas hücrede sodyum geri alınırken potasyum salgılanır. B yanlış seçenektir: su, emilen sodyumu ozmotik olarak izler. D yanlış seçenektir: interkale hücredeki hidrojen salgısı aldosteronla artar.
+
+=== 4.5 | 2023-24
+S: Hangisi travma sonrası artan kortizolün etkilerinden değildir?
+A) Yaranın geç iyileşmesi
+B) Kaslarda aminoasit salınımında inhibisyon
+C) Glukoneojenez aktivasyonu
+D) Kanda yağ asidi artışı
+E) Kanda glukoz artışı
+D: B
+E: Kortizol kasta aminoasit salınımını **artırır**; "inhibisyon" yanlıştır.
+B doğru seçenektir. Kortizol kas proteinini yıkar ve aminoasitleri kana verir; bunlar karaciğerde glikoz ve protein yapımında kullanılır.
+C, D ve E kortizolün doğrudan metabolik etkileridir. A da kortizole aittir: uzun süren yükseklik bağ dokusu yapımını ve bağışıklığı azaltarak yarayı geciktirir. Sunumda kısa süreli yüksek kortizolün iyileşmeyi hızlandırabileceği de yazar; bu yüzden A tartışılabilir görünse de fizyolojiye kesin olarak aykırı olan tek seçenek B'dir.
+
+
+=== 5.3 | 2025-26
+S: İnsülin, karaciğer glikojeninin glikoza parçalanmasını engellemek için hangi karaciğer enzimini inaktive eder?
+A) Fosforilaz
+B) Alanin aminotransferaz
+C) Alkalen fosfataz
+D) Gama-glutamil transferaz
+E) Aspartat aminotransferaz
+D: A
+E: İnsülinin karaciğerde inaktive ettiği enzim: **fosforilaz** (glikojen yıkımı durur).
+A doğrudur. Fosforilaz glikojenden glikoz-1-fosfat koparır; insülin onu kapatır, glukagon ve adrenalin açar.
+B ve E yanlıştır: ALT ve AST aminoasitlerin amino grubunu aktaran enzimlerdir; kanda ölçülmeleri karaciğer hücresi hasarını gösterir. C ve D yanlıştır: alkalen fosfataz ve GGT safra yolu hastalıklarında yükselen enzimlerdir. Dördünün de glikojen yıkımında görevi yoktur.
+
+=== 5.3 | 2023-24
+S: Hangisi insülinin metabolik etkilerinden değildir?
+A) Glikojeni depolar
+B) Yağ asidi sentezini artırır
+C) Glukozun hücre içine geçişini artırır
+D) Glukoz-6-fosfatazı inhibe eder
+E) Glukokinazı inhibe eder
+D: E
+N: Öğrenci kaydında soru kökü "etkilerindendir" biçiminde yazılmıştır; bu hâliyle dört şık birden doğru olur. Şıklar ancak "değildir" kökünde tek cevap verir (Notlar).
+E: İnsülin glikokinazı **artırır**; "glikokinazı inhibe eder" yanlıştır.
+E insülinin etkisi değildir. Glikokinaz glikozu fosforlayıp karaciğer hücresinde tutar; insülin bu enzimi artırır, böylece karaciğer kandan glikoz çekmeyi sürdürür.
+A, B, C ve D insülinin gerçek etkileridir. Glikojeni depolatır, fazla glikozu yağ asidine çevirtir, GLUT4'ü zara taşıyarak glikozu hücreye sokar ve glikoz-6-fosfatazı baskılayarak karaciğerin glikozu kana geri vermesini engeller.
+
+=== 5.8 | 2023-24
+S: Hangisi adipositokin değildir?
+A) Rezistin
+B) Visfatin
+C) Adiponektin
+D) Leptin
+E) Ghrelin
+D: E
+E: Adipositokin **olmayan**: ghrelin (mideden salgılanır, iştahı artırır).
+E doğru seçenektir. Ghrelin başlıca mide mukozasında yapılır; açken artar, iştahı ve büyüme hormonu salgısını uyarır.
+A, B, C ve D yağ dokusundan salınır. Leptin tokluk iletisi verir, adiponektin insülin duyarlılığını artırır, rezistin insülin direnciyle ilişkilidir, visfatin karın içi yağdan salınır.
+
+
+=== 6.2 | 2022-23
+S: Aşağıdaki ifadelerden hangileri doğrudur?
+1. Hiperkalsemide kas hücrelerinin uyarılabilirliği önemli derecede artar.
+2. Hipokalsemi nöromusküler uyarılabilirliği azaltır ve kalp aritmilerine yol açar.
+3. Asidozda daha az Ca⁺⁺ plazma proteinlerine bağlanır.
+4. Günde alınan 1000 mg Ca⁺⁺'un yaklaşık 900 mg'ı feçesle atılır.
+A) 3, 4
+B) 1, 2, 3, 4
+C) 1, 2, 4
+D) 1, 2
+E) 2, 3, 4
+D: A
+E: Doğru olanlar: **asidozda proteine bağlanan kalsiyum azalır** ve **1000 mg'ın yaklaşık 900 mg'ı dışkıyla atılır.** Hipokalsemi uyarır, hiperkalsemi baskılar.
+A doğrudur. 3 doğrudur: asidozda hidrojen iyonu albüminde kalsiyumun yerini alır, proteine bağlı bölüm azalır, iyonize bölüm artar. 4 doğrudur: 350 mg emilir ama 250 mg sindirim sıvılarıyla geri verilir; net kazanç 100 mg olduğu için kalan 900 mg dışkıyla gider.
+1 ve 2 birbirinin yerine yazılmıştır. Hiperkalsemi sinir ve kasın uyarılabilirliğini **azaltır**; hipokalsemi sodyum kanallarının kolay açılmasına yol açarak uyarılabilirliği **artırır** ve tetani yapar. 1 ya da 2'yi içeren B, C, D ve E bu yüzden yanlıştır.
+
+=== 6.4 | 2025-26
+S: Kalsiyum ve fosfatın ekstrasellüler sıvıda (ESS) çökerek hidroksiapatit kristali oluşumunu önleyen aşağıdakilerden hangisidir?
+A) İnsülin
+B) Progesteron
+C) PTH
+D) FSH
+E) Pirofosfat
+D: E
+E: Hücre dışı sıvıda hidroksiapatit çökmesini önleyen: **pirofosfat.**
+E doğrudur. Pirofosfat plazmada ve dokularda bulunan bir kristalleşme engelleyicisidir; kemikte alkalen fosfataz onu parçaladığı için çökme yalnız orada olur.
+C çeldiricidir ama yanlıştır: PTH kemikten kalsiyum çözer, fakat çökmeyi engelleyen madde değildir; aşırı yükselirse tersine yumuşak dokuda çökmeye yol açar. A, B ve D yanlıştır: insülin, progesteron ve FSH'nin kristalleşme üzerinde böyle bir görevi yoktur.
+
+=== 6.5 | 2022-23 2025-26
+S: D vitamini ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?
+A) Aktif formu 24,25(OH)₂D₃'tür
+B) Sentezi için güneş ışığına ihtiyaç vardır
+C) Bağırsakta kalsiyum emilimini kalbindin üzerinden yapar
+D) Aktif formunun kısa adı kalsitrioldür
+E) Dihidro kolekalsiferolden sentezlenir
+D: A
+E: D vitamininin aktif formu **1,25-(OH)₂D₃ (kalsitriol)**; "24,25" yanlıştır.
+A yanlış ifadedir. Etkin biçim 1,25-dihidroksikolekalsiferoldür. 24,25 biçimi, kalsiyum yeterli ve PTH baskılıyken böbreğin yaptığı etkisiz üründür.
+B doğrudur: derideki dönüşümü morötesi ışın sağlar. C doğrudur: kalbindin kalsiyumu bağırsak hücresine taşıyan proteindir. D doğrudur: kalsitriol, 1,25 biçiminin adıdır. E'nin yazımı bozuktur; derideki öncül 7-dehidrokolesteroldür. Sınavda doğru ifade olarak yer almıştır ve A kesin yanlış olduğu için cevabı değiştirmez.
+
+=== 6.6 | 2022-23 2024-25 2025-26
+S: Kalsiyum ve fosfatın böbreklerden/bağırsaklardan geri emilimini, atılımlarını ve ESS ile kemikler arasındaki değişimleri düzenleyerek bu iyonların hücre dışı sıvıdaki düzeylerini kontrol eden hormon aşağıdakilerden hangisidir?
+A) Kalsitonin
+B) Kalsiferol
+C) ACTH
+D) TRH
+E) Parathormon (PTH)
+D: E
+E: Kalsiyum ve fosfatın bağırsak, böbrek ve kemikteki hareketini düzenleyen hormon: **PTH.**
+E doğrudur. PTH kemik ve böbreği doğrudan, bağırsağı kalsitriol yapımını artırarak yönetir; üç organın hepsinde etkili olan tek hormon odur.
+A yanlıştır: kalsitonin başlıca kemik yıkımını azaltır ve erişkinde etkisi zayıftır. B yanlıştır: kalsiferol (D vitamini) etkinleşmek için PTH'ye gereksinim duyar ve başlıca bağırsakta çalışır. C ve D yanlıştır: ACTH böbreküstü bezini, TRH TSH salgısını uyarır.
+
+=== 6.7 | 2024-25 2025-26
+S: Kemik rezorpsiyonunu azaltarak fosfat ve kalsiyumun kemiğe girişini (emilimini) artıran aşağıdakilerden hangisidir?
+A) PTH
+B) Kalsitonin
+C) Glukagon
+D) D vitamini
+E) TRH
+D: B
+E: Kemik rezorpsiyonunu **azaltan** hormon: **kalsitonin.**
+B doğrudur. Kalsitonin osteoklastların etkinliğini ve yeni osteoklast oluşumunu azaltır; yapım sürdüğü için kalsiyum ve fosfat kemikte birikir.
+A yanlıştır: PTH osteoklastları artırır, etkisi tam tersidir. D yanlıştır: D vitamini bağırsaktan emilimi artırır; fazlası kemik yıkımını hızlandırır. C ve E yanlıştır: glukagon kan glikozunu, TRH tiroid eksenini düzenler.
+
+=== 6.8 | 2022-23
+S: D vitamini eksikliğinde PTH (parathormon) yükselmesi neden olur?
+A) Kan kalsiyumunun fazlalığını engellemek amacıyla
+B) Paratiroidin otonom salınması (primer hiperparatiroidi)
+C) Fizyolojik hiperparatiroidi (sekonder hiperparatiroidi)
+D) Takviye D vitamini kullanılması durumunda
+E) Paratiroid bezlerinde aktif hormon salgılayan adenomlar
+D: C
+E: D vitamini eksikliğinde PTH artışı: **fizyolojik (sekonder) hiperparatiroidi.**
+C doğrudur. D vitamini yokken kalsiyum emilimi azalır; sağlam paratiroit bezi düşen kalsiyumu düzeltmek için daha çok PTH salgılar.
+A yanlıştır: sorun kalsiyumun fazlalığı değil **azlığıdır.** B ve E yanlıştır: ikisi de bezin kendi hastalığı olan primer hiperparatiroidiyi anlatır; orada kalsiyum yüksektir. D yanlıştır: takviye alınırsa kalsiyum emilimi düzelir ve PTH azalır.

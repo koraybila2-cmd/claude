@@ -1,0 +1,252 @@
+# 3 | Tiroidin metabolik hormonları | s3
+@KANCA Sofra tuzuna eklenen çok az miktarda iyot bir çocuğun zekâsını belirleyebilir. Tiroid hormonu iyotsuz yapılamaz; bu hormon yaşamın ilk haftalarında yoksa beyindeki sinir hücreleri dallanamaz ve kayıp sonradan geri getirilemez. Aynı hormonun fazlası ise yetişkini zayıflatır, titretir ve uykusuz bırakır. || Bölüm 77 sunumu: Tiroidin metabolik hormonları
+@KAVRAMLAR
+Bazal metabolizma hızı (BMH) | Vücudun tam dinlenme hâlinde, yalnızca yaşamını sürdürmek için harcadığı enerji.
+Follikül | Tiroid bezinin yapı birimi: tek sıra hücreyle çevrili, içi kolloid dolu küçük kesecik.
+Kolloid | Follikülün içini dolduran, başlıca tiroglobulinden oluşan jel; hormonun yapıldığı ve saklandığı yer.
+Tiroglobulin | Follikül hücresinin yaptığı, üzerinde yaklaşık 70 tirozin taşıyan büyük protein; hormon bu tirozinlerin üzerinde oluşur.
+İyodür ve iyot | İyodür (I⁻) iyodun iyon biçimidir ve besinle böyle alınır; tirozine bağlanabilmesi için oksitlenip iyoda dönüşmesi gerekir.
+MIT ve DIT | Üzerinde bir (monoiyodotirozin) ya da iki (diiyodotirozin) iyot taşıyan tirozin; tiroid hormonunun yarı mamulleri.
+T<sub>4</sub> ve T<sub>3</sub> | Dört iyotlu tiroksin ve üç iyotlu triiyodotironin. T<sub>4</sub> bol ama zayıf, T<sub>3</sub> az ama güçlüdür.
+Bazolateral ve apikal zar | Hücrenin kan damarına bakan yüzü (bazolateral) ile follikül boşluğuna bakan yüzü (apikal).
+TSH ve TRH | Tiroidi uyaran hipofiz hormonu (tirotropin) ve onu salgılatan hipotalamus hormonu.
+Guatr | Nedeni ne olursa olsun tiroid bezinin büyümesi. Hormonun çok, az ya da normal olduğunu göstermez.
+@/KAVRAMLAR
+
+## 3.1 Tiroid bezi ve hormonları
+Tiroid bezi boynun önünde, larinksin hemen altında yer alır ve vücudun metabolizma hızını ayarlar. Etkisinin büyüklüğü iki uçtan anlaşılır: bez hiç salgı yapmazsa bazal metabolizma hızı normalin **%40-50 altına iner**, aşırı salgı yaparsa **%60-100 üstüne çıkar.**
+
+Bezin salgısının **%93'ü T<sub>4</sub>**, **%7'si T<sub>3</sub>**'tür. Buna karşın dokuda asıl işi yapan T<sub>3</sub>'tür: T<sub>4</sub>'ün hemen hemen tamamı hedef dokularda bir iyodunu kaybederek **T<sub>3</sub>'e çevrilir.** T<sub>3</sub> dört kat daha güçlüdür, ama kanda daha az bulunur ve daha kısa kalır. T<sub>4</sub>'ü bu nedenle dolaşımda bekleyen bir ön madde gibi düşünmek yararlıdır.
+
+Mikroskopta bez, içi **kolloid** dolu yuvarlak **folliküllerden** oluşur. Follikülün duvarını tek sıra kübik hücre döşer. Kan akımı çok fazladır, çünkü bez iyodu kandan sürekli toplamak zorundadır. Folliküllerin arasında bulunan **C hücreleri (parafoliküler hücreler)** tiroid hormonu değil **kalsitonin** salgılar; kalsitoninin yeri kalsiyum dengesidir (6.7).
+
+@GORSEL e77_04.jpg | 0.45 | Tiroid bezinin yeri ve mikroskobik yapısı: kolloid dolu folliküller, kübik epitel, C hücresi ve kapillerler. (Bölüm 77 sunumu)
+
+## 3.2 Hormonun yapımı, depolanması ve salınması
+Tiroid hormonunun yapımı, hammaddeyi kandan toplayıp bezin **hücre dışındaki** deposunda birleştiren bir üretim hattına benzer. Bunun için haftada yaklaşık **1 mg iyot** alınması yeterlidir. Alınan iyodun beşte birini bez tutar; kalanı böbrekle atılır.
+
+1. **İyodür tutulması.** Hücrenin kana bakan bazolateral zarında **sodyum-iyodür taşıyıcısı (NIS)** bulunur; bir iyodürü **iki sodyumla** birlikte içeri alır. İyodür hücre içinde kandakinden kat kat yoğundur, yani derişim farkına karşı taşınır; ==bu iş enerji gerektirir.== Enerji doğrudan NIS'ten değil, hücre içi sodyumu düşük tutan **Na⁺/K⁺ ATPaz**'dan gelir. ==İyodür tutulmasının hızını belirleyen en önemli etken **TSH düzeyidir.**==
+2. **Kolloide geçiş.** İyodür apikal zardan **pendrin** adlı taşıyıcıyla, klorür karşılığında follikül boşluğuna çıkar.
+3. **Tiroglobulin yapımı.** Hücre bir yandan ER ve Golgi'de tiroglobulini yapar ve kolloide salgılar.
+4. **Oksidasyon.** ==Apikal zardaki **tiroid peroksidaz (TPO)** iyodürü, tirozine bağlanabilecek oksitlenmiş biçime çevirir.== Enzimin tam bu noktada, tiroglobulinin kolloide çıktığı yerde durması iki maddenin karşılaşmasını sağlar.
+5. **Organifikasyon (iyotlanma).** Oksitlenmiş iyot, tiroglobulindeki tirozinlere bağlanır. ==Bu işlemin ürünleri **MIT ve DIT**'tir.==
+6. **Eşleşme.** Yan yana gelen iki iyotlu tirozin birleşir: **MIT + DIT = T<sub>3</sub>**, **DIT + DIT = T<sub>4</sub>**. Bu basamağı da peroksidaz yürütür.
+7. **Depolama.** Hormon tiroglobuline bağlı olarak kolloidde kalır. Her tiroglobulin molekülünde yaklaşık 30 T<sub>4</sub> ve birkaç T<sub>3</sub> bulunur. Bu depo vücudun **2-3 aylık** gereksinimini karşılar.
+8. **Salınma.** Hücre, kolloidden küçük damlaları **pinositozla** içine alır. Lizozomun proteazları tiroglobulini parçalar (**proteoliz**); ==serbest kalan T<sub>3</sub> ve T<sub>4</sub> kana geçer.==
+9. **İyodun geri kazanılması.** Aynı damlada bulunan MIT ve DIT kana **verilmez.** **Deiyodinaz** enzimi iyotlarını koparır; iyot yeni hormon için yeniden kullanılır.
+
+@GORSEL e77_09.jpg | 0.66 | Follikül hücresinde iyodürün NIS ile girişi, pendrinle çıkışı, peroksidazla oksidasyon ve eşleşme; ardından pinositoz ve hormonun kana verilmesi. (Bölüm 77 sunumu)
+
+**MIT ve DIT nerede oluşur?** ==MIT ve DIT follikül hücresinin içinde değil, follikül boşluğundaki **kolloidde**, tiroglobulin molekülünün üzerinde oluşur.== Hücre içinde bulunmalarının nedeni, kolloidin sonradan hücreye alınmasıdır; orada yapılmaz, iyotları **sökülür.** Hormonun yapısına girmemiş MIT ve DIT'in "follikül hücresinde sentezlendiği" ifadesi bu yüzden yanlıştır.
+
+**Büyük deponun iki sonucu.** İyot alımı bugün tümüyle kesilse bile hormon eksikliğinin belirtileri aylar sonra ortaya çıkar. Aynı nedenle, hormon yapımını durduran bir ilaç başlandığında hastanın yakınmaları hemen geçmez; depodaki hormonun tüketilmesi gerekir.
+
+@GORSEL e77_11.jpg | 0.52 | Tirozinden MIT ve DIT'e, onların eşleşmesiyle T<sub>3</sub>, ters T<sub>3</sub> ve T<sub>4</sub>'e giden kimyasal basamaklar. (Bölüm 77 sunumu)
+
+|= Yapım basamakları, yeri ve sorumlusu
+|% 26 40 34
+| Basamak | Yer | Taşıyıcı ya da enzim
+| İyodür tutulması | Bazolateral zar | NIS (2 Na⁺ + 1 I⁻); enerji Na⁺/K⁺ ATPaz'dan
+| Kolloide geçiş | Apikal zar | Pendrin (Cl⁻ karşılığında)
+| Oksidasyon | Apikal zar | ==Tiroid peroksidaz==
+| İyotlanma (MIT, DIT) | ==Kolloid, tiroglobulin üzerinde== | Tiroid peroksidaz
+| Eşleşme (T<sub>3</sub>, T<sub>4</sub>) | Kolloid, tiroglobulin üzerinde | Tiroid peroksidaz
+| Serbestleşme | Hücre içi lizozom | Proteazlar
+| İyodun geri kazanılması | Hücre içi | Deiyodinaz
+
+## 3.3 Taşınma ve hücreye etki
+Tiroid hormonları kanda başlıca **tiroksin bağlayıcı globuline** bağlı dolaşır. Dokuya ulaştıklarında hücre içindeki proteinlere yeniden bağlanırlar; yani hücrede ikinci bir depo oluşur ve hormon buradan günler, haftalar boyunca yavaş yavaş kullanılır. Etkinin **yavaş başlayıp uzun sürmesi** hem bu depolara hem de etkinin gen düzeyinde olmasına bağlıdır. Tek doz tiroksinin etkisi **10-12 günde**, T<sub>3</sub>'ünki **2-3 günde** en yükseğe çıkar.
+
+@GORSEL e77_14.jpg | 0.46 | Tek yüksek doz tiroksinden sonra bazal metabolizma hızı: etki günler sonra doruğa ulaşır ve haftalarca sürer. (Bölüm 77 sunumu)
+
+**Hücre içinde sırasıyla şunlar olur:**
+1. T<sub>4</sub> ve T<sub>3</sub>, ATP kullanan taşıyıcılarla hücreye girer.
+2. T<sub>4</sub>'ün çoğu deiyodinazla T<sub>3</sub>'e çevrilir.
+3. T<sub>3</sub> **çekirdekteki** reseptörüne bağlanır. Reseptör, retinoit X reseptörüyle çift oluşturmuş durumda DNA'nın **tiroid yanıt birimi** üzerinde hazır beklemektedir. Bağlanan moleküllerin %90'ından fazlası T<sub>3</sub>'tür.
+4. Yüzlerce genin transkripsiyonu değişir; yeni enzimler, taşıyıcılar ve reseptörler yapılır.
+
+@GORSEL e77_16.jpg | 0.55 | Hedef hücrede tiroid hormonu: T<sub>4</sub>'ün T<sub>3</sub>'e çevrilmesi, çekirdek reseptörü, transkripsiyon ve organlardaki etkiler. (Bölüm 77 sunumu)
+
+## 3.4 Tiroid hormonunun etkileri
+### Bütün hücrelerde: daha çok iş, daha çok ısı
+Tiroid hormonu hemen bütün dokuların metabolik etkinliğini artırır. Bunu iki yoldan yapar:
+- **Mitokondrilerin sayısını ve büyüklüğünü artırır.** Daha çok mitokondri, daha hızlı ATP yapımı ve daha çok oksijen tüketimi demektir.
+- **Na⁺/K⁺ ATPaz etkinliğini artırır.** Hücre zarı sodyuma daha geçirgen hâle gelir, pompa içeri sızan sodyumu dışarı atmak için daha çok çalışır. Pompanın harcadığı ATP'nin bir bölümü **ısıya** dönüşür. Hipertiroidili hastanın sıcağa dayanamamasının, hipotiroidili hastanın üşümesinin açıklaması budur.
+
+@GORSEL e77_24.jpg | 0.48 | Günlük tiroid hormonu salgısı ile bazal metabolizma hızı arasındaki ilişki. (Bölüm 77 sunumu)
+
+### Büyüme ve beyin gelişimi
+Hormonun büyümeye etkisi, büyüme dönemindeki çocuklarda belirgindir; hipotiroidili çocuk kısa kalır. Daha da önemlisi, tiroid hormonu ==fetal hayatta ve doğumdan sonraki ilk birkaç yılda gelişimi, özellikle **beynin gelişimini destekler.**== Sinir hücrelerinin dallanması ve miyelin yapımı bu hormona bağlıdır (3.7).
+
+### Yakıtlar
+**Karbonhidrat:** Metabolizmanın hemen her basamağı hızlanır. Bağırsaktan glikoz emilimi, hücrelerin glikoz alması, glikoliz, glikoneojenez ve insülin salgısı artar.
+
+**Yağ:** Yağ dokusundan yağ asidi salınımı (==**lipoliz**==) ==artar;== plazma serbest yağ asidi yükselir ve dokularda daha hızlı yakılır.
+
+**Plazma lipitleri:** Serbest yağ asidi artarken ==**kolesterol, LDL**,== fosfolipit ve trigliserit ==**düşer.**== İlk bakışta ters görünen bu durumun nedeni kolesterolün dolaşımdan daha hızlı uzaklaştırılmasıdır: tiroid hormonu karaciğer hücresindeki LDL reseptörlerini çoğaltır ve kolesterolün **safrayla atılmasını** hızlandırır. Hipotiroidide tam tersi olur; kolesterol yükselir ve ateroskleroz hızlanır.
+
+**Protein:** Olağan miktarda hormon büyüme için protein yapımını destekler; aşırısı protein yıkımını artırır ve kası zayıflatır.
+
+**Vitaminler:** Enzim ve koenzimler daha çok kullanıldığı için vitamin gereksinimi artar.
+
+**Vücut ağırlığı:** Hormon arttığında, iştah artsa bile **kilo kaybedilir**; harcanan enerji alınanı aşar.
+
+### Kalp ve dolaşım
+1. Metabolizması hızlanan doku daha çok oksijen tüketir ve daha çok atık üretir; damarları genişler, kan akımı artar.
+2. Venöz dönüş artar, **kalp debisi yükselir.**
+3. Hormonun kalp üzerinde doğrudan etkisi de vardır: **kalp hızı** ve ==**kasılma gücü (kontraktilite)** artar.==
+4. Her atımda daha çok kan pompalandığı için **sistolik basınç yükselir**; damarlar genişlediği için **diyastolik basınç düşer.** Ortalama basınç hemen hemen değişmez, nabız basıncı genişler.
+
+==**Tiroid hormonu katekolaminlerin etkisini azaltmaz, güçlendirir.**== Kalpte β-adrenerjik reseptörlerin sayısını artırdığı için aynı miktarda adrenalin daha büyük yanıt oluşturur. Hipertiroidideki çarpıntı ve titremenin β reseptör engelleyici ilaçlarla yatışması bu ilişkiyi gösterir.
+
+Hormonun çok uzun süre aşırı kalması ise protein yıkımıyla kalp kasını güçsüzleştirir.
+
+### Öteki sistemler
+- **Sindirim:** ==Bağırsak hareketleri== ve salgılar ==artar.== Fazlalığında **ishal**, eksikliğinde **kabızlık** görülür.
+- **Solunum:** Oksijen gereksinimi arttığı için hız ve derinlik artar.
+- **Sinir sistemi:** Uyarılabilirlik artar; fazlalığında sinirlilik, kaygı, uykusuzluk ve ellerde **ince tremor** olur. Tremorun, kas tonusunu ayarlayan omurilik sinapslarının aşırı etkinliğinden kaynaklandığı düşünülür.
+- **Endokrin bezler:** Birçok bezin salgısı artar; örneğin glikoz kullanımı arttığı için insülin gereksinimi de artar.
+- **Cinsel işlev:** Erkekte eksikliği libido kaybına, fazlalığı iktidarsızlığa; kadında ikisi de adet düzensizliğine yol açabilir.
+
+|= Etkilerin yönü ve sık karıştırılanlar
+|% 34 22 44
+| Değişken | Hormon artınca | Neden
+| Bazal metabolizma hızı, ısı | Artar | Mitokondri ve Na⁺/K⁺ ATPaz artışı
+| Lipoliz, plazma yağ asidi | ==Artar== | Yağ dokusundan salınım
+| ==LDL kolesterol== | ==**Azalır**== | LDL reseptörü ve safrayla atılım artar
+| Kalp hızı ve kasılma gücü | ==Artar== | Doğrudan etki ve β reseptörü artışı
+| ==Katekolaminlerin etkisi== | ==**Artar**== | β-adrenerjik reseptör sayısı artar
+| Diyastolik basınç | Azalır | Damarların genişlemesi
+| Bağırsak hareketi | ==Artar== | Motilite artışı; ishal
+
+T<sub>4</sub> molekülünde dört, T<sub>3</sub>'te üç iyot bulunur; ==tiroid hormonunun **iyot içermesi** bu yüzden doğru bir özelliktir.==
+
+## 3.5 Salgının düzenlenmesi
+Tiroid, üç katlı bir eksenin son halkasıdır: hipotalamus **TRH** salar, ön hipofiz **TSH** salgılar, tiroid **T<sub>4</sub> ve T<sub>3</sub>** üretir. Üretilen hormon geriye dönüp ilk iki halkayı baskılar.
+
+### TSH'nin tiroidde yaptıkları
+TSH, follikül hücresindeki reseptörüne bağlanır ve ikinci haberci olarak **cAMP** kullanır. Beş etkisi vardır:
+1. Depolanmış tiroglobulinin **proteolizini artırır.** En erken etki budur; hormon yaklaşık 30 dakika içinde kana geçmeye başlar.
+2. ==**İyodür pompasının etkinliğini artırır.**== NIS taşıyıcılarının sayısı ve hızı artar; iyodür tutulmasını belirleyen en önemli etkenin TSH olmasının nedeni budur.
+3. Tirozinlerin iyotlanmasını artırır.
+4. Follikül hücrelerinin boyutunu ve salgı etkinliğini artırır.
+5. Follikül hücrelerinin **sayısını** artırır.
+
+Son iki etki klinikte önemlidir: TSH uzun süre yüksek kalırsa bez **büyür** (guatr). Hormonun yapılamadığı durumlarda guatr oluşmasının yolu budur.
+
+### TRH ve hipotalamus
+TRH medyan eminensten portal sisteme verilir, tirotrop hücrede **fosfolipaz C** yolunu çalıştırır; DAG ve Ca²⁺ artar, TSH salınır. Portal damarlar tıkanırsa TSH salgısı büyük ölçüde azalır.
+- **Soğuk**, hipotalamusun sıcaklık merkezini uyarır; TRH ve TSH artar, metabolizma hızlanıp ısı üretilir.
+- **Heyecan ve endişe** gibi sempatik etkinliği artıran durumlar TSH'yi kısa süreli **azaltır.** Olası açıklama, sempatik etkinliğin zaten metabolizma hızını ve vücut ısısını yükseltmesi ve ısı merkezinde ters yönde etki oluşturmasıdır.
+
+### Negatif geri bildirim
+Kandaki tiroid hormonu artınca TSH azalır. Bu etkinin asıl yeri ön hipofizin kendisidir; hipotalamus üzerinden olan bölüm daha küçüktür. Sonuçta hormon düzeyi dar bir aralıkta tutulur.
+
+@GORSEL e77_33.jpg | 0.5 | Tiroid salgısının düzenlenmesi: hipotalamus, ön hipofiz ve tiroid arasındaki negatif geri bildirim halkası. (Bölüm 77 sunumu)
+
+### Antitiroid maddeler
+Üç madde üç ayrı noktadan etki eder; hangisinin nereyi engellediği yapım basamaklarından (3.2) çıkarılabilir.
+
+|= Tiroid işlevini baskılayan maddeler
+|% 28 36 36
+| Madde | Etki yeri | Sonuç
+| **Tiyosiyanat** (perklorat, nitrat da) | NIS için iyodürle yarışır | İyodür **tutulması** azalır
+| **Propiltiyourasil** | Peroksidazı engeller | Hormon **sentezi** azalır; T<sub>4</sub>'ün T<sub>3</sub>'e çevrilmesi de yavaşlar
+| **Yüksek doz inorganik iyodür** | Bezin etkinliğini ve kanlanmasını azaltır | Hormon salınımı ve **bezin boyutu** azalır
+
+Tiyosiyanat ve propiltiyourasil hormonu düşürdüğünde negatif geri bildirim zayıflar, TSH yükselir ve bez **büyür.** Hormon azalırken guatrın gelişmesi bu yüzden çelişki değildir. Yüksek doz iyodür ise tersine bezi küçültür ve kanlanmasını azaltır; tiroid ameliyatından önce verilmesinin nedeni budur.
+
+## 3.6 Hipertiroidizm
+En sık nedeni **Graves hastalığıdır.** Bağışıklık sistemi, TSH reseptörüne bağlanan ve onu uyaran bir antikor üretir: **tiroid uyarıcı immünoglobulin (TSI).** Antikor, TSH'nin yaptığı her şeyi yapar, ama iki farkla: geri bildirimle azalmaz ve tek bir bağlanmada etkisi yaklaşık 12 saat sürer (TSH'ninki 1 saat dolayındadır). Bez 2-3 kat büyür, hormon aşırı artar.
+
+**TSH neden düşüktür?** Kandaki bol T<sub>3</sub> ve T<sub>4</sub> hipofizi baskılar. Bez çalışmaya devam eder, çünkü onu artık TSH değil antikor uyarmaktadır.
+
+**Belirtiler** hormonun etkilerinden (3.4) çıkarılabilir: aşırı uyarılabilirlik, sıcağa dayanamama, terleme, iştaha karşın kilo kaybı, ishal, kas güçsüzlüğü, sinirlilik, aşırı yorgunluk ve buna karşın uyuyamama, ellerde ince tremor.
+
+**Ekzoftalmi (gözlerin öne çıkması)** hormon fazlalığının değil, **otoimmün olayın** sonucudur. Göz çukurunun arkasındaki dokular ödemle şişer, göz kasları bozulur ve göz küresini öne iter. Göz kapakları tam kapanamadığında kornea kurur ve ülserleşebilir. Hormon düzeyi tedaviyle normale dönse bile gözlerin hemen düzelmemesi bu ayrımla açıklanır.
+
+**Tanı ve tedavi:** Serbest T<sub>4</sub> yüksek, TSH düşük, TSI yüksektir; bazal metabolizma hızı artmıştır. Tedavide antitiroid ilaç, **radyoaktif iyot** ya da cerrahi kullanılır. Radyoaktif iyodun yalnız tiroidi etkilemesi, iyodürü yoğun biçimde toplayan başlıca dokunun bu bez olmasındandır.
+
+## 3.7 Hipotiroidizm
+### Nedenler
+- **Hashimoto hastalığı:** Hipertiroidi gibi bu da otoimmündür, ama antikorlar ve bağışıklık hücreleri bezi uyarmaz, **yıkar.** Bez önce iltihaplanır (tiroidit), sonra bağ dokusuna dönüşür ve hormon azalır.
+- **Endemik kolloid guatr:** Toprağı ve suyu iyottan yoksul bölgelerde görülür. İyot yoktur → hormon yapılamaz → TSH yükselir → follikül hücreleri kolloide sürekli tiroglobulin salar → hormonla dolmayan kolloid birikir ve bez dev boyutlara ulaşır. Tuzun iyotlanması bu hastalığı önler.
+- **İdiyopatik nontoksik kolloid guatr:** İyot yeterlidir, ama yapım basamaklarından biri bozuktur: iyodür tutulması, peroksidaz, iyotlu tirozinlerin eşleşmesi ya da deiyodinaz yetersizdir. Hormon düşer, TSH bezi büyütür. ("İdiyopatik": nedeni bilinmeyen; "nontoksik": hormon fazlalığı yapmayan.)
+- **Guatrojen besinler:** Şalgam ve lahana gibi besinlerde antitiroid etkili maddeler bulunur; çok ve sürekli yenirse bez TSH ile büyüyebilir.
+
+### Belirtiler
+Hormonun etkilerinin tersi görülür: aşırı uyku, kas güçsüzlüğü, kalp hızı ve debisinde azalma, kilo artışı, **kabızlık**, zihinsel yavaşlık, saç büyümesinde yavaşlama. Kolesterol yükseldiği için **ateroskleroz** gelişir. Tedavi eksik hormonun ağızdan verilmesidir (hormon replasmanı).
+
+**Miksödem**, hormonun hemen hiç bulunmadığı ağır tablodur. Dokular arasında proteine bağlı **hiyalüronik asit ve kondroitin sülfat** birikir. Bu maddeler suyu tutup jel oluşturur; yüz ve eller şişer. Su serbest değil jelin içinde tutulmuş olduğu için parmakla bastırıldığında **çukur kalmaz**; kalp yetmezliği ödeminden ayıran özellik budur.
+
+### Kretinizm: zamana karşı yarış
+Fetüste, bebekte ya da küçük çocukta görülen ağır hipotiroididir; büyüme geriliği ve **zihinsel gerilik** ile tanınır. Doğumda bebek çoğu zaman normal görünür, çünkü anneden geçen hormon onu bir ölçüde korumuştur.
+
+Tedavi geciktiğinde iki sonuç birbirinden ayrılır: **bedensel gerilik düzeltilebilir, zihinsel gerilik düzeltilemez.** Tedavi doğumdan sonraki **birkaç hafta** içinde başlamalıdır; çünkü merkezi sinir sistemindeki nöronların büyümesi, dallanması ve miyelinlenmesi bu kritik dönemde olur ve kaçırılan dönem geri gelmez. Yenidoğanların topuk kanında TSH taranmasının nedeni budur.
+
+|= Laboratuvarla ayırma
+|% 32 17 17 34
+| Durum | T<sub>3</sub>, T<sub>4</sub> | TSH | Yorum
+| **Graves hastalığı** | Yüksek | **Düşük** | Bezi antikor uyarır; hipofiz baskılanmıştır
+| **Primer hipotiroidi** (Hashimoto, iyot eksikliği) | Düşük | **Yüksek** | Sorun bezde; hipofiz bezi zorlar
+| **Hipofizer hipotiroidi** | Düşük | **Düşük** | Emir veren hipofiz susmuştur; bez küçülür
+| TSH salgılayan hipofiz tümörü | Yüksek | **Yüksek** | Geri bildirime uymayan özerk kaynak
+
+@AKILDA Guatr varsa sorulacak soru | Bez büyümesi bir tanı değil, bezin uzun süre **uyarıldığının** işaretidir. Uyaran TSH ise hormon düşük ya da normaldir (iyot eksikliği, enzim bozukluğu, antitiroid ilaç); uyaran antikor ise hormon yüksektir (Graves).
+
+@YENISORULAR
+@YENISORU
+T: Antitiroid ilacın gecikmesi
+S: Propiltiyourasil başlanan bir Graves hastasında belirtilerin haftalarca sürmesinin başlıca nedeni hangisidir?
+A) İlacın bağırsaktan emilmemesi
+B) Kolloidde depolanmış hormonun salınmaya devam etmesi
+C) TSH'nin artması
+D) T<sub>3</sub>'ün yarı ömrünün aylarca sürmesi
+E) Antikorun ilacı parçalaması
+D: B
+X: B doğrudur. İlaç yeni hormon yapımını durdurur, ama tiroglobuline bağlı 2-3 aylık hormon deposu boşalmaya devam eder; dokulardaki etkisi de yavaş söner.
+X: A yanlıştır: ilaç ağızdan emilir. C yanlıştır: hastada TSH baskılıdır. D yanlıştır: T<sub>3</sub> günler içinde kaybolur, uzun olan depodur. E yanlıştır: antikorun ilaç üzerinde etkisi yoktur.
+T: Laboratuvar yorumu
+S: Çarpıntı, kilo kaybı, ishal ve gözlerde öne çıkma yakınması olan bir hastada beklenen sonuç hangisidir?
+A) T<sub>4</sub> yüksek, TSH yüksek
+B) T<sub>4</sub> yüksek, TSH düşük
+C) T<sub>4</sub> düşük, TSH yüksek
+D) T<sub>4</sub> düşük, TSH düşük
+E) T<sub>4</sub> normal, TSH yüksek
+D: B
+X: B doğrudur. Tablo Graves hastalığıdır: antikor TSH reseptörünü uyarır, artan hormon negatif geri bildirimle TSH'yi baskılar.
+X: A yanlıştır: TSH salgılayan hipofiz tümörünün bulgusudur. C yanlıştır: primer hipotiroidide görülür ve belirtiler ters yönde olurdu. D yanlıştır: hipofizer hipotiroididir. E yanlıştır: belirti vermeyen erken hipotiroidiyi düşündürür.
+T: Kritik dönem
+S: Doğumsal hipotiroidisi 8 aylıkken saptanan bir bebeğe tiroksin başlanıyor. Hangi bulgunun düzelmesi en az beklenir?
+A) Kabızlık
+B) Boy kısalığı
+C) Zihinsel gerilik
+D) Kalp hızının yavaşlığı
+E) Vücut ısısının düşüklüğü
+D: C
+X: C doğrudur. Nöronların dallanması ve miyelinlenmesi doğumdan sonraki ilk haftalarda gerçekleşir; bu dönem hormonsuz geçtiyse kayıp kalıcıdır.
+X: A, D ve E yanlıştır: metabolizma hızına bağlı bulgular hormon verilince düzelir. B yanlıştır: epifiz plakları açık olduğu için bedensel büyüme büyük ölçüde yakalanabilir.
+T: Pendrin
+S: Pendrin taşıyıcısı doğuştan çalışmayan bir kişide tiroid hormonu yapımının hangi basamağı ilk olarak aksar?
+A) İyodürün kandan hücreye alınması
+B) İyodürün hücreden kolloide geçmesi
+C) Tiroglobulinin lizozomda parçalanması
+D) T<sub>4</sub>'ün dokuda T<sub>3</sub>'e çevrilmesi
+E) TSH'nin reseptörüne bağlanması
+D: B
+X: B doğrudur. Pendrin apikal zarda klorür karşılığında iyodürü follikül boşluğuna çıkarır; iyodür orada peroksidazla karşılaşır.
+X: A yanlıştır: bu, bazolateral zardaki NIS'in işidir. C yanlıştır: proteazların görevidir ve yapımın sonundadır. D yanlıştır: hedef dokudaki deiyodinazın işidir. E yanlıştır: reseptör bozukluğu ayrı bir hastalıktır.
+@/YENISORU
+
+@OZET
+- Salgının %93'ü T<sub>4</sub>, %7'si T<sub>3</sub>'tür; T<sub>4</sub> dokuda **T<sub>3</sub>'e çevrilir** (dört kat güçlü).
+- **Yapım:** NIS (2 Na⁺ + I⁻, enerji ister) → pendrin → peroksidazla oksidasyon, iyotlanma, eşleşme → kolloidde **2-3 aylık** depo → pinositoz ve proteoliz → kana salınma.
+- **MIT ve DIT** kolloidde, tiroglobulin üzerinde oluşur; kana verilmez, iyotları geri kazanılır.
+- İyodür tutulmasını en çok **TSH** belirler. TSH: cAMP; en erken etkisi tiroglobulin proteolizi. TRH: fosfolipaz C.
+- **Etkiler:** BMH, ısı, lipoliz, kalp hızı ve gücü, bağırsak hareketi artar; **LDL ve kolesterol azalır; katekolaminlerin etkisi güçlenir;** sistolik basınç artar, diyastolik azalır; beyin gelişimi için şarttır.
+- **Graves:** TSI antikoru, T<sub>4</sub> yüksek, TSH düşük, ekzoftalmi (otoimmün). **Hashimoto:** otoimmün yıkım.
+- **İyot eksikliği** → TSH artışı → kolloid guatr. **Miksödem:** çukur bırakmayan ödem.
+- **Kretinizm:** ilk haftalarda tedavi edilmezse zekâ geriliği kalıcıdır.
+@/OZET
+
+@SORULAR

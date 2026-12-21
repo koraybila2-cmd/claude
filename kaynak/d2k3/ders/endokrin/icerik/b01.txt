@@ -1,0 +1,264 @@
+# 1 | Hormonlar ve etki mekanizmaları | s1
+@KANCA Aynı kanda dolaşan aynı hormon, bir hücrede enzimleri çalıştırırken yanındaki hücrede hiçbir iz bırakmaz. Adrenalin saniyeler içinde kalbi hızlandırır; tiroid hormonunun etkisi ise haftalarca sürer. İki farkın da açıklaması hormonun kendisinden çok, hangi hücrede hangi reseptörle karşılaştığında ve o reseptörün hücrenin neresinde durduğundadır. || Bölüm 75 sunumu: Hormonlar ve etki mekanizmaları
+@KAVRAMLAR
+Hormon | Bir hücrenin kana ya da hücreler arası sıvıya bıraktığı, başka hücrelerin işleyişini değiştiren kimyasal haberci.
+Hedef hücre | Bir hormonun reseptörünü taşıyan, bu yüzden ona yanıt verebilen hücre. Reseptörü olmayan hücre aynı hormonla karşılaşsa da etkilenmez.
+Reseptör | Hormonu anahtar-kilit uyumuyla tanıyıp bağlayan protein; hücre zarında, sitoplazmada ya da çekirdekte bulunur.
+Hücre dışı sıvı (ESS) | Hücrelerin arasını ve damarların içini dolduran, hücrenin dışında kalan bütün sıvı.
+Ekzositoz | İçi salgı dolu keseciğin hücre zarıyla kaynaşıp içindekini dışarı boşaltması.
+İkinci haberci | Hormon zardaki reseptöre bağlandığında hücrenin içinde artan ve mesajı içeride taşıyan küçük molekül ya da iyon: cAMP, cGMP, IP<sub>3</sub>, DAG, Ca²⁺. (Birinci haberci hormonun kendisidir.)
+Fosforilasyon | Bir proteine fosfat eklenmesi; proteini açan ya da kapatan anahtar gibi çalışır. Fosfatı ekleyen enzime **kinaz** denir.
+G proteini | Zarın iç yüzünde duran, reseptörden aldığı uyarıyı bir enzime ileten aracı protein; üzerine GDP bağlıyken kapalı, GTP bağlıyken açıktır.
+Transkripsiyon | DNA'daki bir genin bilgisinin haberci RNA'ya (mRNA) kopyalanması; yeni protein yapımının ilk adımı.
+Lipofilik | Yağda çözünen. Lipofilik molekül hücre zarını kendiliğinden geçer, ama suda (plazmada) çözünemediği için taşıyıcıya gereksinim duyar.
+@/KAVRAMLAR
+
+## 1.1 Kimyasal haberciler ve ileti yolları
+Vücuttaki trilyonlarca hücrenin uyum içinde çalışması için birbirine haber göndermesi gerekir. Hücrelerin çoğu birbirine değmediğinden haber kimyasal bir molekülle taşınır: bir hücre molekülü salar, öteki hücre onu reseptörüyle yakalar. İleti yollarını birbirinden ayıran özellik, molekülün **salındığı yer ile etki ettiği yer arasındaki mesafe** ve bu mesafeyi nasıl aştığıdır.
+
+- **Nörotransmitter:** Sinir hücresinin akson ucundan sinaps aralığına salınır ve hemen karşıdaki hücreyi etkiler. Aralık bir milimetrenin elli binde biri kadardır; bu yüzden ileti milisaniyeler içinde tamamlanır. Asetilkolin ve noradrenalin örnektir.
+- **Endokrin hormon:** Bir bezden ya da özelleşmiş hücreden **kana** verilir ve vücudun başka bir yerindeki hedefi etkiler. Tiroksin ve insülin bu yolu kullanır.
+- **Nöroendokrin hormon:** Salgılayan hücre bir **sinir hücresidir**, ama ürününü sinapsa değil kana bırakır. Hipotalamusun ön hipofizi yöneten hormonları ile arka hipofizden salınan ADH ve oksitosin böyledir (2.2, 2.6).
+- **Parakrin haberci:** Hücre dışı sıvıya salınır ve **farklı tipteki komşu** hücreyi etkiler; kana karışması gerekmez. Pankreas adacığında δ hücresinden çıkan somatostatinin yandaki insülin ve glukagon hücrelerini baskılaması buna örnektir (5.1).
+- **Otokrin haberci:** Hücre dışı sıvıya salınır ve onu salan hücrenin **kendi** reseptörüne bağlanır. Hücre böylece kendi etkinliğini ayarlar; birçok büyüme faktörü böyle çalışır.
+- **Sitokin:** Hücre dışı sıvıya salınan peptitlerdir; duruma göre otokrin, parakrin ya da endokrin etki gösterebilirler. İnterlökinler ve yağ dokusundan salınan leptin bu gruptadır. Yağ dokusunun salgıladığı sitokinlere özel olarak **adipositokin** denir (5.8).
+
+### Neden endokrin ileti en yavaşıdır?
+==Endokrin ileti, öteki ileti yollarına göre daha yavaş çalışır.== Bunun üç nedeni vardır. Hormon önce kılcal damara geçmek, sonra bütün dolaşımı katetmek, en sonunda hedef dokunun kılcalından çıkıp hücreye ulaşmak zorundadır. Bu sırada litrelerce kana karıştığı için çok seyrelir; reseptörleri yeterince doldurması zaman alır. Ayrıca hormonların bir bölümü etkisini yeni protein yaptırarak gösterir ve bu iş en az onlarca dakika sürer (1.7). Buna karşılık otokrin ve parakrin haberci yalnızca birkaç mikrometre yol alır, temasa bağımlı iletide iki hücrenin zar proteinleri doğrudan birbirine değer, sinapsta ise mesafe daha da kısadır. Yavaşlığın karşılığı kapsamdır: kana verilen tek bir haber bütün vücuda aynı anda ulaşır.
+
+### Bir hormon neden bazı dokuları etkiler, bazılarını etkilemez?
+Kan her dokuya aynı hormonu götürür. Hangi dokunun yanıt vereceğini **reseptörün hangi hücrede bulunduğu** belirler. Büyüme hormonunun ve tiroksinin reseptörleri vücuttaki hücrelerin hemen hepsinde vardır; bu iki hormon bu yüzden neredeyse bütün dokuları etkiler. ACTH'nin reseptörü böbreküstü bezinin korteksinde, yumurtalık hormonlarının reseptörleri ise başlıca uterus ve memede yoğunlaşmıştır; bu hormonların etkisi de yalnızca o **hedef dokularda** görülür.
+
+@GORSEL e75_04.jpg | 0.5 | Vücuttaki başlıca endokrin bezler ve hormon salgılayan dokular. (Bölüm 75 sunumu)
+
+|= İleti yollarının karşılaştırılması
+|% 20 34 20 26
+| Yol | Molekülün izlediği yol | Hız | Örnek
+| **Sinaptik** | Akson ucu → sinaps aralığı → komşu hücre | Milisaniye | Asetilkolin
+| **Otokrin** | Hücre → hücre dışı sıvı → aynı hücre | Saniye | Büyüme faktörleri
+| **Parakrin** | Hücre → hücre dışı sıvı → farklı tipte komşu hücre | Saniye | Adacıkta somatostatin
+| **Endokrin** | Bez → **kan** → uzak hedef | ==En yavaş (dakika-gün)== | Tiroksin, insülin
+| **Nöroendokrin** | Nöron → **kan** → uzak hedef | Dakika | ADH, oksitosin
+
+## 1.2 Hormonların kimyasal yapısı ve yapımı
+Hormonlar kimyasal yapılarına göre üç gruba ayrılır. Bu ayrım ezberlenecek bir listeden fazlasıdır: yapı, hormonun suda mı yağda mı çözündüğünü belirler; çözünürlük de hormonun depolanıp depolanamayacağını, kanda nasıl taşınacağını, reseptörünün nerede olacağını ve etkisinin ne kadar süreceğini belirler.
+
+1. **Protein ve peptit hormonlar:** Ön ve arka hipofizin, **pankreasın** ve **paratiroit** bezinin hormonları. Üç aminoasitlik TRH'den yaklaşık iki yüz aminoasitlik büyüme hormonuna kadar değişen büyüklüktedirler.
+2. **Steroit hormonlar:** **Böbreküstü bezi korteksi, yumurtalık, testis ve plasentanın** hormonları. Hepsi kolesterolden yapılır ve kolesterolün halkalı iskeletini taşır.
+3. **Tirozin türevi (amin) hormonlar:** **Tiroid** bezinin ve **böbreküstü bezi medullasının** (adrenalin, noradrenalin) hormonları. Aynı aminoasitten türedikleri hâlde davranışları birbirine benzemez: tiroid hormonu steroitler gibi, adrenalin peptitler gibi davranır.
+
+### Peptit hormon: önce yapılır, saklanır, uyarı gelince boşaltılır
+Peptit hormonlar hücrenin dışarı verdiği bütün proteinler gibi granüllü endoplazmik retikulumda (ER) yapılır.
+1. Ribozomda önce uzun ve etkisiz bir öncül, **preprohormon** sentezlenir. Başındaki sinyal parçası proteini ER'nin içine yönlendirir.
+2. ER'de bu sinyal parçası kesilir; geriye **prohormon** kalır.
+3. Prohormon Golgi aygıtında keseciklere paketlenir. Keseciğin içindeki enzimler onu **etkin hormona** ve etkisi olmayan parçalara ayırır. İnsülin yapılırken ortaya çıkan C-peptit böyle bir parçadır (5.2).
+4. Kesecikler hücrede bekler. Uyarı geldiğinde hücre zarı depolarize olur, **sitozolde Ca²⁺ derişimi artar** (bazı hücrelerde cAMP artışı aynı işi görür) ve kesecik zarla kaynaşıp içindekini dışarı boşaltır: **ekzositoz.**
+
+Hazır depo bulunduğu için peptit hormonun salgısı saniyeler ile dakikalar içinde artabilir.
+
+@GORSEL e75_09.jpg | 0.42 | Peptit hormonun yapımı ve salgılanması: ER'de sentez, Golgi'de paketleme, kesecikte depolama; uyarıyla artan hücre içi Ca²⁺ ya da cAMP ekzositozu başlatır. (Bölüm 75 sunumu)
+
+### Steroit hormon: depolanamaz, gerektiğinde yapılır
+Steroitler yağda çözündüğü için bir keseciğin içinde tutulamaz; oluştukları anda zardan sızıp kana geçerler. Bu yüzden bezde hazır hormon deposu yok denecek kadar azdır. Hücre hormon yerine **hammaddeyi, yani kolesterol esterlerini** depolar; uyarı geldiğinde kolesterolü hızla hormona çevirir. Steroit salgısını artırmak bu nedenle salgılamayı değil **sentezi** hızlandırmak demektir. ACTH'nin kortizol salgısını artırması böyle olur (4.2).
+
+### Tirozin türevleri: aynı kökten iki ayrı davranış
+Tiroid hormonları yapıldıktan sonra **tiroglobulin** adlı büyük proteinin üzerinde, bezin folliküllerinde saklanır; gerektiğinde protein parçalanır ve hormon serbest kalır (3.2). Adrenalin ve noradrenalin ise medulla hücresinde keseciklerde bekler ve peptitler gibi ekzositozla salınır.
+
+|= Hormon gruplarının karşılaştırılması
+|% 17 27 27 29
+| Özellik | Protein ve peptit | Steroit | Tirozin türevi
+| Kaynak | Hipofiz, pankreas, paratiroit | Adrenal korteks, over, testis, plasenta | Tiroid; adrenal medulla
+| Hammadde | Aminoasitler | Kolesterol | Tirozin
+| Depo | Salgı keseciğinde | Hormon olarak yok; kolesterol esteri vardır | Tiroid: kolloidde tiroglobuline bağlı; medulla: kesecikte
+| Salınma | Ekzositoz | Zardan difüzyon | Tiroid: tiroglobulin yıkılınca; medulla: ekzositoz
+| Kanda | Çözünmüş, serbest | Proteine bağlı | Tiroid: proteine bağlı; adrenalin: başlıca serbest
+| Reseptör | Hücre zarı | Sitoplazma | ==Tiroid: çekirdek;== adrenalin: hücre zarı
+| Etki süresi | Dakikalar | Saatler-günler | Tiroid: günler-haftalar; adrenalin: saniyeler-dakikalar
+
+## 1.3 Salgının denetimi: geri bildirim ve döngüler
+Bir hormonun yararlı olabilmesi için miktarının dar bir aralıkta tutulması gerekir. Bunu sağlayan düzen geri bildirimdir: bez, yaptığı işin sonucundan haberdar olur ve salgısını buna göre değiştirir.
+
+**Negatif geri bildirim** kuraldır. Uyaran hormonu salgılatır; hormon etkisini gösterir; ortaya çıkan ürün ya da hormonun kendisi geriye dönüp salgıyı **azaltır.** Böylece hem aşırı salgılanma hem de hedef dokunun aşırı uyarılması önlenir. Evdeki termostat gibi düşünülebilir: oda ısınınca kalorifer kendiliğinden kısılır. Tiroksin arttığında hipotalamustan TRH'nin ve hipofizden TSH'nin azalması (3.5), kalsiyum yükseldiğinde paratiroit hormonunun azalması (6.6) aynı ilkenin örnekleridir. Kısaca ==negatif geri bildirim, hormonların salınımının kontrolünü sağlayan mekanizmadır.== Belirli bir hormon grubuna özgü değildir; endokrin eksenlerin hepsinde vardır. Hedef hücrede reseptör duyarlılığının azalmasıyla da karıştırılmamalıdır: orada değişen salgı değil, hücrenin yanıtıdır ve adı down-regülasyondur (1.5).
+
+**Pozitif geri bildirim** istisnadır. Bu kez hormonun etkisi salgıyı daha da **artırır**; sonuç, kendi kendini büyüten hızlı bir yükseliştir. Örneği yumurtlamadan hemen önce görülür: östrojen belirli bir düzeyin üzerinde yeterince uzun kaldığında, hipofizi baskılamak yerine uyarır ve **LH dalgası** oluşur. Bu yükseliş bir olayla (yumurtlama) sonlanır; sonlandıran bir olay olmasaydı düzen denetimden çıkardı. Pozitif geri bildirimin seyrek olmasının nedeni budur.
+
+**Döngüsel değişimler** geri bildirimin üzerine eklenir. Salgı mevsimle, gelişme ve yaşlanma evreleriyle, gün içindeki saatle ve uykuyla değişir. Kortizol sabah en yüksek, gece en düşüktür (4.6); büyüme hormonu derin uykunun ilk saatlerinde doruk yapar (2.4). Klinikteki karşılığı şudur: bir hormonun ölçülen değeri ancak **kanın alındığı saat** bilinirse yorumlanabilir.
+
+## 1.4 Taşınma ve kandan temizlenme
+### Suda çözünen ve yağda çözünen hormonların yolculuğu
+**Suda çözünen hormonlar** (peptitler ve katekolaminler) plazmada çözünmüş olarak dolaşır, kılcal damardan kolayca çıkıp hücre dışı sıvıya geçer ve hedefine ulaşır. Korunmasız oldukları için hızla yıkılırlar.
+
+**Steroit ve tiroid hormonları** suda çözünmez; başlıca **plazma proteinlerine bağlanarak** taşınırlar. Serbest kalan bölüm çok küçüktür; tiroksinde %1'in altındadır. Burada iki noktayı ayırmak gerekir:
+- Bağlı hormon hücreye giremez, dolayısıyla **biyolojik olarak etkisizdir.** Etkiyi serbest bölüm yapar.
+- Bağlı bölüm işe yaramaz değildir: **depo** görevi görür. Serbest hormon tüketildikçe proteinden yeni hormon ayrılır; ayrıca büyük proteine tutunmuş hormon böbrekten süzülüp kaybolmaz. Bağlı hormonların kanda uzun kalmasının nedeni budur.
+
+### Kandaki düzeyi iki hız belirler
+Bir musluğu açık lavabodaki su düzeyi gibi, kandaki hormon miktarı da **salgılanma hızı** ile **uzaklaştırılma hızı** arasındaki dengeye bağlıdır. Uzaklaştırma hızı metabolik klirensle ölçülür:
+
+**Metabolik klirens hızı = hormonun plazmadan kaybolma hızı / plazmadaki hormon derişimi**
+
+Hormon plazmadan dört yolla uzaklaşır: dokularda metabolik yıkım, dokulara bağlanma, karaciğerden **safrayla** atılma ve böbrekten **idrarla** atılma.
+
+**Yıkımın biçimi yapıya bağlıdır.** Peptit hormonlar kanda ve dokularda proteaz enzimleriyle aminoasitlerine kadar parçalanır; dolaşımda kalışları dakikalarla ölçülür. ==Steroit hormonlar ise başlıca karaciğerde **hidroksilasyon ve konjugasyon** ile yıkılır.== Hidroksilasyon halkaya bir OH grubu ekler; konjugasyon bu gruba glukuronik asit ya da sülfat bağlar. İki adım birlikte yağda çözünen molekülü suda çözünür hâle getirir; ancak bundan sonra safraya ve idrara geçebilir.
+
+@KLINIK Karaciğer yetmezliğinde hormonlar | Siroz gibi karaciğer hastalıklarında steroitlerin hidroksilasyonu ve konjugasyonu yavaşlar; hormon kanda daha uzun kalır ve etkisi uzar. Sirozlu erkeklerde görülen meme büyümesinde östrojenin yeterince yıkılamamasının payı vardır ;; Peptit yapılı bir hormon olan insülin dakikalar içinde yıkıldığı için ilaç olarak tek doz hâlinde bütün güne yetmez; uzun etkili biçimleri, deri altından yavaş emilecek şekilde hazırlanır
+
+## 1.5 Reseptörler ve duyarlılığın ayarlanması
+Hormonun etkisi, hedef hücredeki **özgül reseptörüne** bağlanmasıyla başlar. Reseptörün yeri, hormonun hücre zarını geçip geçemediğine bağlıdır:
+
+- **Hücre zarında:** Protein ve peptit hormonlar ile **katekolaminler.** Suda çözündükleri için zarın yağ tabakasını geçemezler; kapıda bekleyen bir reseptöre gereksinimleri vardır.
+- **Sitoplazmada:** **Steroit hormonlar.** Zarı difüzyonla geçer, reseptörlerini hücrenin içinde bulurlar.
+- **Çekirdekte:** ==**Tiroid hormonları** (T<sub>3</sub>, T<sub>4</sub>).== Reseptörleri DNA'nın üzerinde, hormonu bekler durumda hazır oturur.
+
+**Progesteron mu, triiyodotironin mi?** Her ikisinin de reseptörü hücre içindedir ve kolayca karıştırılır. Sunumdaki sınıflamaya göre progesteron bir steroittir ve reseptörü **sitoplazmada** gösterilir; reseptörü ==**çekirdekte** olan hormon triiyodotironindir (T<sub>3</sub>).== İnsülin, FSH ve parathormon peptit olduğu için reseptörleri zardadır. (Progesteron reseptörünün hücredeki gerçek dağılımı için Notlar'a bakınız.)
+
+### Reseptör sayısı sabit değildir
+Hücre, hormonun miktarına göre reseptörlerinin sayısını değiştirir; böylece duyarlılığını ayarlar.
+
+**Down-regülasyon (azaltıcı düzenleme):** Hormon uzun süre yüksek kaldığında hücre reseptörlerinin bir bölümünü içeri alır, bir bölümünü parçalar, bir bölümünü işlemez hâle getirir. Etkin reseptör azalınca aynı miktarda hormon daha küçük bir yanıt doğurur; doku **duyarsızlaşır.** Bu, hücrenin aşırı uyarılmaya karşı kendini korumasıdır. Tip 2 diyabette sürekli yüksek insüline karşı gelişen direncin bir bölümü böyle açıklanır (5.8).
+
+**Up-regülasyon (artırıcı düzenleme):** Bazı hormonlar reseptörlerin ya da hücre içi sinyal proteinlerinin yapımını artırır; doku hormona giderek **daha duyarlı** olur. Bir hormonun başka bir hormonun reseptörünü artırması da mümkündür: tiroid hormonu kalpte β-adrenerjik reseptörleri çoğaltır ve adrenalinin etkisini güçlendirir (3.4).
+
+|= Birbirine karışan üç kavram
+|% 24 38 38
+| Kavram | Değişen şey | Sonuç
+| **Negatif geri bildirim** | Bezin **salgısı** | Kandaki hormon azalır
+| **Down-regülasyon** | Hedef hücrenin **reseptör sayısı** | Hormon yüksek kalsa da etki azalır
+| **Up-regülasyon** | Hedef hücrenin **reseptör sayısı** | Aynı hormonla etki artar
+
+## 1.6 Hücre zarından başlayan sinyal ve ikinci haberciler
+Peptit hormon ya da katekolamin hücreye girmez; mesajını zardaki reseptöre teslim eder. Reseptörün şekli değişir ve bu değişiklik hücrenin içinde bir dizi olayı başlatır. Zardaki reseptörler sinyali içeri aktarma biçimlerine göre üç gruptur.
+
+### İyon kanalına bağlı reseptörler
+Asetilkolin ve noradrenalin gibi nörotransmitterler sinaps sonrası zardaki reseptörlerine bağlandığında, reseptörün parçası olan kanal açılır ya da kapanır; Na⁺, K⁺ ya da Ca²⁺ geçişi değişir. Hormonların çoğu ise kanalı doğrudan değil, G proteini ya da enzim bağlantılı reseptörler üzerinden **dolaylı** olarak etkiler.
+
+### G proteinine bağlı reseptörler
+1. Dinlenme hâlinde G proteininin α, β ve γ alt birimleri bir aradadır ve α üzerinde **GDP** bağlıdır; protein kapalıdır.
+2. Hormon reseptöre bağlanınca reseptörün hücre içindeki ucu G proteinini yakalar. α alt birimi GDP'yi bırakıp **GTP** alır: protein açılmıştır.
+3. GTP taşıyan α, β-γ ikilisinden ayrılır ve zarın iç yüzündeki bir hedef enzime gider; bu enzim **adenil siklaz** ya da **fosfolipaz C**'dir.
+4. Hedefin etkinliği değişir, hücre içinde ikinci haberci artar ya da azalır. **Uyarıcı** G proteini (G<sub>s</sub>) adenil siklazı hızlandırır, **baskılayıcı** G proteini (G<sub>i</sub>) yavaşlatır.
+5. α, üzerindeki GTP'yi GDP'ye yıkınca β-γ ile yeniden birleşir ve sinyal kapanır.
+
+@GORSEL e75_19.jpg | 0.62 | G proteininin etkinleşmesi: hormon reseptöre bağlanınca α alt biriminde GDP'nin yerini GTP alır, α ayrılır ve zardaki hedef enzimi etkiler. (Bölüm 75 sunumu)
+
+### Enzime bağlı reseptörler
+Bu grupta reseptör ya kendisi enzimdir ya da yanındaki enzimi çalıştırır. **İnsülin** reseptörünün hücre içindeki bölümü bir **tirozin kinazdır**: hormon dışarıdan bağlanır, enzim içeride proteinlere fosfat ekler. **Leptin** reseptörü ise yanında duran **JAK2** kinazını etkinleştirir; JAK2, STAT proteinlerini fosforlar, STAT'lar çekirdeğe gidip hedef genleri çalıştırır. **Atriyal natriüretik peptit (ANP)** reseptörü guanilat siklaz etkinliği taşır ve cAMP yerine **cGMP** oluşturur.
+
+@GORSEL e75_21.jpg | 0.5 | Leptin reseptörü: leptin bağlanınca JAK2 fosforlanır, STAT proteinleri etkinleşir ve hedef genlerin transkripsiyonu başlar. (Bölüm 75 sunumu)
+
+### Birinci yol: adenil siklaz ve cAMP
+G<sub>s</sub> adenil siklazı etkinleştirir; enzim ATP'den **siklik AMP** yapar; cAMP **protein kinaz A**'yı çalıştırır; bu kinaz hücredeki enzimleri fosforlar. Zincirin her basamağı bir öncekini **büyütür**: tek bir hormon molekülü çok sayıda cAMP, her kinaz da çok sayıda fosforlanmış enzim oluşturur. Nanogram düzeyindeki hormonun büyük etki yapabilmesi buna bağlıdır. Yanıtın ne olacağını cAMP değil, hücrenin içindeki enzim takımı belirler; aynı cAMP tiroid hücresinde hormon yapımını, böbrek hücresinde su geçirgenliğini artırır.
+
+cAMP yolunu kullanan başlıca hormonlar şunlardır: ==ACTH, TSH, FSH, LH, hCG;== CRH, glukagon, parathormon, kalsitonin, sekretin; β reseptörü üzerinden katekolaminler; ==böbrekte **V<sub>2</sub>** reseptörü üzerinden ADH.== Somatostatin aynı enzimi baskılar.
+
+@GORSEL e75_27.jpg | 0.5 | cAMP yolu: adenil siklaz ATP'den cAMP yapar, cAMP protein kinaz A'yı etkinleştirir, fosforlanan proteinler hücrenin yanıtını oluşturur. (Bölüm 75 sunumu)
+
+### İkinci yol: fosfolipaz C, IP<sub>3</sub> ve DAG
+Bu yolda G proteini **fosfolipaz C**'yi çalıştırır. Enzim zardaki bir fosfolipidi (PIP<sub>2</sub>) ikiye böler ve iki haberci birden ortaya çıkar:
+- **İnozitol trifosfat (IP<sub>3</sub>)** suda çözünür, sitoplazmaya geçer ve ER'deki depodan **Ca²⁺** saldırır.
+- **Diaçilgliserol (DAG)** zarda kalır ve kalsiyumun da yardımıyla **protein kinaz C**'yi etkinleştirir.
+
+**GnRH, TRH, oksitosin,** α reseptörü üzerinden katekolaminler, damar düz kasında **V<sub>1</sub>** reseptörü üzerinden ADH ve damarda anjiyotensin II bu yolu kullanır.
+
+@GORSEL e75_28.jpg | 0.5 | Fosfolipaz C yolu: PIP<sub>2</sub>'nin bölünmesiyle oluşan IP<sub>3</sub> ER'den kalsiyum salar, DAG protein kinaz C'yi etkinleştirir. (Bölüm 75 sunumu)
+
+### Üçüncü haberci: kalsiyum ve kalmodulin
+Dinlenen hücrenin sitozolünde Ca²⁺ derişimi 10⁻⁸-10⁻⁷ mol/L'dir; hücre dışından on bin kat kadar azdır. Bu düzey **kalmodulin** adlı bağlayıcı proteini çalıştırmaya yetmez. Derişim **10⁻⁶-10⁻⁵ mol/L**'ye çıktığında kalmodulin kalsiyumla dolar, şekli değişir ve protein kinazları etkinleştirir ya da baskılar. Kalmodulinin çalıştırdığı **miyozin kinaz**, miyozini fosforlayarak **düz kası kasar.** Aynı kalsiyum artışı iskelet kasında troponin C'yi etkinleştirir; iki sistemin eşiği hemen hemen aynıdır.
+
+### Aynı görünen eşleri ayırmak
+|= Yollara göre hormonlar
+|% 24 40 36
+| Yol | Hormonlar | Ayırt edici nokta
+| **cAMP** | ==ACTH, TSH, FSH, LH,== hCG, CRH, glukagon, PTH, kalsitonin, ==ADH (V<sub>2</sub>, böbrek)== | Ön hipofizin **bez uyaran** hormonlarının hepsi bu yoldadır
+| **Fosfolipaz C** | GnRH, TRH, oksitosin, ADH (V<sub>1</sub>, damar), anjiyotensin II (damar) | TSH cAMP, onu salgılatan **TRH** fosfolipaz C kullanır
+| **Tirozin kinaz / JAK-STAT** | İnsülin, IGF-1, büyüme hormonu, prolaktin, leptin, büyüme faktörleri | "Büyütme" ile ilgili hormonlar
+| **cGMP** | ANP, ==nitrik oksit (NO)== | cAMP kullanmaz
+
+==**Nitrik oksit cAMP kullanmaz.**== Gaz yapısında olduğu için zarı doğrudan geçer, sitoplazmadaki guanilat siklazı etkinleştirir ve **cGMP** oluşturur.
+
+Bir molekülün sinyal iletiminde yer alması için ya haberci (cAMP, cGMP, Ca²⁺) ya da haberi işleyen enzim (tirozin kinaz) olması gerekir. ==**İyot** bunlardan hiçbiri değildir;== tiroid hormonunun yapısına giren bir hammaddedir (3.2).
+
+## 1.7 Gene etki eden hormonlar
+Yağda çözünen hormonlar zarda takılmaz, hücrenin içine girer ve işi doğrudan genetik düzeyde yapar. Adrenal ve gonad steroitleri, tiroid hormonları, retinoitler ve D vitamini bu gruptadır.
+
+**Steroit hormonun izlediği yol:**
+1. Hormon zardan difüzyonla geçer ve **sitoplazmadaki** reseptörüne bağlanır.
+2. Hormon-reseptör kompleksi **çekirdeğe** girer.
+3. Kompleks, DNA'da **hormon yanıt elemanı** denen özgül bölgeye oturur ve o genin transkripsiyonunu başlatır ya da baskılar. ==Kompleksin çekirdeğe girmesinin sonucu **mRNA yapımının artmasıdır.**==
+4. mRNA sitoplazmaya çıkar, ribozomda **yeni protein** yapılır; hücrenin değişen davranışı bu proteinlerden gelir.
+
+Bu zincirde ATP'den cAMP yapımı, protein kinazların cAMP ile etkinleşmesi ya da IP<sub>3</sub> oluşumu **yoktur**; bunlar zar reseptörünün olaylarıdır (1.6). Hidroksilasyon ve konjugasyon da etki mekanizması değil, steroidin karaciğerdeki yıkımıdır (1.4).
+
+@GORSEL e75_25.jpg | 0.56 | Lipofilik hormonun etkisi: hormon zarı geçer, hücre içi reseptörüne bağlanır, kompleks DNA'daki hormon yanıt elemanına oturur; mRNA ve yeni protein yapılır. (Bölüm 75 sunumu)
+
+**Neden geç başlar ve uzun sürer?** Gen okunacak, mRNA işlenip taşınacak, protein yapılacaktır; ilk etki en erken yaklaşık 45 dakikada, tam etki saatler ile günler sonra görülür. Yapılan protein hormon kandan kaybolduktan sonra da hücrede kalır; etki bu yüzden uzar.
+
+**Tiroid hormonu** aynı mantığın uç örneğidir. Reseptörü zaten çekirdekte olduğundan hormon doğrudan oraya gider, yüzlerce genin transkripsiyonunu artırır ve reseptörüne bağlandıktan sonra **günlerce, haftalarca** etkisini sürdürebilir (3.3).
+
+@AKILDA Yapıdan etkiye giden zincir | Suda çözünen hormon → zarda reseptör → ikinci haberci → **var olan** enzimlerin açılıp kapanması → hızlı ve kısa etki. Yağda çözünen hormon → hücre içinde reseptör → mRNA → **yeni** protein → geç başlayan, uzun süren etki. Tek kural dışı grup katekolaminlerdir: tirozinden türer ama suda çözündüğü için birinci zinciri izler.
+
+### Ayırt etme: hormonun yapısından davranışı çıkarmak
+|= Örnek hormonlar
+|% 20 20 20 20 20
+| Hormon | Yapı | Reseptör | Haberci | Etki başlangıcı
+| Glukagon | Peptit | Zar | cAMP | Saniyeler-dakikalar
+| İnsülin | Protein | Zar (tirozin kinaz) | IRS proteinleri | Saniyeler; gen etkisi saatler
+| Adrenalin | Tirozin türevi | Zar | β: cAMP; α: Ca²⁺ | Saniyeler
+| Kortizol | Steroit | Sitoplazma | mRNA | Saatler
+| T<sub>3</sub> | Tirozin türevi | ==Çekirdek== | mRNA | Günler
+
+@YENISORULAR
+@YENISORU
+T: Down-regülasyon
+S: Uzun süre yüksek dozda bir hormon verilen hastada, kandaki hormon düzeyi yüksek kaldığı hâlde etkinin giderek azaldığı görülüyor. En olası açıklama hangisidir?
+A) Pozitif geri bildirim
+B) Up-regülasyon
+C) Down-regülasyon
+D) Metabolik klirensin durması
+E) Prohormonun kanda birikmesi
+D: C
+X: C doğrudur. Sürekli uyarılan hücre reseptörlerini içeri alır, parçalar ya da işlemez hâle getirir; hormon bol olduğu hâlde bağlanacağı etkin reseptör azalmıştır.
+X: A yanlıştır: pozitif geri bildirim salgıyı artırır, dokunun yanıtını azaltmaz. B yanlıştır: up-regülasyon duyarlılığı artırırdı. D yanlıştır: klirens dursaydı hormon daha da birikir, etki uzardı. E yanlıştır: hormon dışarıdan etkin biçimiyle verilmektedir, prohormonla ilgisi yoktur.
+T: Hormon ve haberci eşleştirmesi
+S: Aşağıdaki hormon-haberci eşleştirmelerinden hangisi yanlıştır?
+A) TSH: cAMP
+B) TRH: IP<sub>3</sub> ve DAG
+C) İnsülin: tirozin kinaz
+D) ANP: cAMP
+E) ADH (damar düz kası): IP<sub>3</sub> ve Ca²⁺
+D: D
+X: D yanlış eşleştirmedir. ANP reseptörü guanilat siklaz etkinliği taşır; oluşan haberci cGMP'dir.
+X: A ve B doğrudur ve birbirinden ayrılmalıdır: hipofiz hormonu TSH cAMP, onu salgılatan hipotalamus hormonu TRH fosfolipaz C kullanır. C doğrudur: insülin reseptörünün β alt birimi tirozin kinazdır. E doğrudur: damardaki V<sub>1</sub> reseptörü fosfolipaz C'ye bağlıdır; cAMP'yi artıran, böbrekteki V<sub>2</sub> reseptörüdür.
+T: Taşınma ve etki
+S: Plazmasında tiroksini bağlayan globulin artmış, serbest tiroksini normal olan sağlıklı bir gebede toplam tiroksin yüksek bulunuyor. Bu kişide hipertiroidi belirtisi görülmemesinin nedeni nedir?
+A) Tiroid reseptörlerinin sitoplazmaya taşınması
+B) Yalnızca proteine bağlı olmayan hormonun hücreye girip etki gösterebilmesi
+C) Bağlı hormonun böbrekten hızla süzülmesi
+D) Tiroksinin gebelikte cAMP üzerinden etki etmesi
+E) TSH'nin tiroksini parçalaması
+D: B
+X: B doğrudur. Bağlayıcı protein arttıkça daha çok tiroksin tutulur, toplam değer yükselir; dokunun gördüğü serbest hormon ise değişmediği için etki normaldir.
+X: A ve D yanlıştır: reseptör çekirdektedir ve etki mRNA üzerindendir. C yanlıştır: proteine bağlı hormon böbrekten süzülemez; bağlanma hormonu kanda tutar. E yanlıştır: TSH tiroksini yıkmaz, yapımını artırır.
+T: Depolanabilirlik
+S: Bir bez hücresine ekzositozu tümüyle durduran bir madde uygulanıyor. Aşağıdaki hormonlardan hangisinin salgısı bundan en az etkilenir?
+A) İnsülin
+B) Büyüme hormonu
+C) Adrenalin
+D) Kortizol
+E) Parathormon
+D: D
+X: D doğrudur. Kortizol steroittir; keseciklerde depolanmaz, yapıldıkça zardan difüzyonla çıkar.
+X: A, B ve E yanlıştır: peptit ve protein hormonlar keseciklerde bekler, ekzositoz olmadan çıkamaz. C yanlıştır: adrenalin tirozin türevidir ama suda çözünür ve medulla hücresinde kesecikte depolanır.
+@/YENISORU
+
+@OZET
+- **Endokrin ileti** en yavaş yoldur: haberci kana karışır, seyrelir, uzak hedefe gider. Parakrin komşuyu, otokrin hücrenin kendisini, nöroendokrin nörondan kana salınarak uzak hedefi etkiler.
+- **Yapı her şeyi belirler.** Peptit: kesecikte depo, serbest taşınır, zar reseptörü, hızlı-kısa. Steroit: depo yok, proteine bağlı, sitoplazma reseptörü, yavaş-uzun. Tiroid hormonu: kolloidde depo, proteine bağlı, **çekirdek** reseptörü, en uzun.
+- **Negatif geri bildirim** salınımın denetlenmesidir ve kuraldır; pozitif geri bildirim istisnadır (östrojen → LH dalgası).
+- **Steroitler** karaciğerde **hidroksilasyon ve konjugasyonla** yıkılır; peptitler proteazlarla.
+- **Down-regülasyon** reseptörü azaltır (duyarsızlaşma), **up-regülasyon** artırır.
+- **cAMP:** ACTH, TSH, FSH, LH, glukagon, PTH, ADH-V<sub>2</sub>. **Fosfolipaz C:** TRH, GnRH, oksitosin, ADH-V<sub>1</sub>. **Tirozin kinaz ve JAK-STAT:** insülin, IGF-1, GH, prolaktin, leptin. **cGMP:** ANP, **NO.**
+- Steroit-reseptör kompleksi çekirdekte **mRNA yapımını artırır.** İyot sinyal molekülü değildir.
+@/OZET
+
+@SORULAR

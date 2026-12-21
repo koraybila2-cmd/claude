@@ -1,0 +1,286 @@
+# 6 | Kalsiyum ve fosfat dengesi | s6
+@KANCA Vücuttaki kalsiyumun binde biri kanda ve hücreler arasındaki sıvıdadır, ama yaşam bu binde bire bağlıdır. Düzeyi yarıya inerse eller kasılıp kilitlenir, biraz daha inerse kalp durur. Bu yüzden vücut kalsiyum düşünce hiç duraksamadan kemiği eritir: iskelet yalnızca bir destek değil, kanın kalsiyum bankasıdır. || Bölüm 80 sunumu: Paratiroit hormonu, kalsitonin, kalsiyum ve fosfat metabolizması, D vitamini, kemik
+@KAVRAMLAR
+İyonize kalsiyum | Hiçbir şeye bağlı olmayan, serbest Ca²⁺; sinir, kalp ve kemik üzerinde etkili olan biçim.
+Tetani | Uyarılabilirliği artmış sinirlerin kendiliğinden ateşlenmesiyle oluşan, istem dışı ve süren kas kasılması.
+Karpopedal spazm | El ve ayakta tetani: bilek bükülür, parmaklar düz ve birbirine yapışık kalır.
+Hidroksiapatit | Kemiğin sertliğini veren kalsiyum-fosfat kristali.
+Osteoit | Osteoblastın salgıladığı, henüz kalsiyum çökmemiş yumuşak kemik matriksi.
+Osteoblast | Kemik yapan hücre.
+Osteoklast | Kemik yıkan, çok çekirdekli dev hücre.
+Osteosit | Yaptığı kemiğin içinde gömülü kalmış osteoblast; komşularıyla uzantılarla bağlantılıdır.
+Rezorpsiyon | Kemiğin yıkılıp kalsiyum ve fosfatının kana verilmesi.
+RANKL, RANK, osteoprotegerin (OPG) | Osteoblastın osteoklast öncüsünü olgunlaştıran anahtarı (RANKL), öncüdeki kilit (RANK) ve anahtarı yolda yakalayan tuzak (OPG).
+Kalsitriol | 1,25-dihidroksikolekalsiferol; D vitamininin etkin biçimi.
+Steatore | Yağın emilemeyip dışkıyla atılması; yağda çözünen vitaminler de birlikte kaybedilir.
+@/KAVRAMLAR
+Bu bölümün sunumu bu yılın klasöründe henüz yoktur; anlatım aynı öğretim üyesinin geçen yılki Bölüm 80 sunumuna dayanır.
+
+## 6.1 Kalsiyum ve fosfatın dağılımı
+Kalsiyum iskelet, kalp ve düz kasın kasılması, kanın pıhtılaşması ve sinir uyarısının iletilmesi için gereklidir. Bu kadar çok işlev tek iyona bağlı olduğu için plazma kalsiyumu çok dar bir aralıkta tutulur: **9,4 mg/dl (2,4 mmol/L).** Fosfat daha oynaktır; plazmada HPO₄²⁻ ve H₂PO₄⁻ biçimlerinde, toplam yaklaşık **4 mg/dl** bulunur.
+
+|= Kalsiyum ve fosfatın vücuttaki yeri
+|% 34 33 33
+| Bölüm | Kalsiyum | Fosfat
+| Kemik | **Yaklaşık %99** | **%85**
+| Hücre içi | Yaklaşık %1 | %14-15
+| Hücre dışı sıvı | **%0,1** | %1'den az
+
+Bir sayıya dikkat etmek gerekir: kemikte, hücre dışı sıvıdakinden yaklaşık **bin kat** fazla kalsiyum vardır. Kan kalsiyumunu düzeltmek için kemikten alınan miktar iskelet için küçük, kan için büyüktür. Kısa süreli hipokalsemi bu yüzden kemikte iz bırakmaz; aylar süren kayıp ise kemiği zayıflatır.
+
+### Plazma kalsiyumunun üç biçimi
+- **%50 iyonize:** Serbesttir, kapiller duvardan geçer. **Etkili olan biçim budur.**
+- **%41 proteine bağlı:** Başlıca albümine tutunur; kapillerden geçemez, böbrekten süzülmez.
+- **%9 anyonlara bağlı:** Sitrat ve fosfatla birleşmiştir; kapillerden geçer ama iyonize değildir.
+
+@GORSEL e80_05.jpg | 0.42 | Plazma kalsiyumunun iyonize, proteine bağlı ve anyonlara bağlı bölümleri. (Bölüm 80 sunumu)
+
+### pH, iyonize kalsiyumu değiştirir
+Hidrojen iyonu ile kalsiyum, albümin üzerindeki **aynı eksi yüklü yerlere** bağlanmak için yarışır.
+- **Asidozda** hidrojen çoğalır ve kalsiyumu yerinden eder. ==Asidozda daha az kalsiyum plazma proteinlerine bağlanır;== iyonize kalsiyum artar.
+- **Alkalozda** albümindeki yerler boşalır, serbest kalsiyum oraya bağlanır; iyonize kalsiyum **azalır.**
+
+Panik atakta hızlı soluyan birinin ellerinin kasılması buna örnektir: karbondioksit atılır, kan alkali olur, iyonize kalsiyum düşer. Toplam kalsiyum ölçümü bu sırada **normal** çıkar, çünkü kalsiyum kaybolmamış, yalnız yer değiştirmiştir.
+
+## 6.2 Hipokalsemi ve hiperkalsemi
+### Kalsiyum azalınca sinir neden aşırı uyarılır?
+Kalsiyum, kasın kasılması için gereken iyondur; azalınca kasın gevşemesi beklenebilir. Olan ise tam tersidir, çünkü belirleyici yer kas değil **sinir zarıdır.** Hücre dışındaki kalsiyum, sodyum kanallarının kapalı kalmasına yardım eder. Kalsiyum azalınca kanallar daha küçük uyarılarla açılır, sodyum geçirgenliği artar ve sinir lifi kendi kendine ateşlenmeye başlar. Kasta bunu izleyen sürekli kasılma **tetanidir.**
+
+Bu nedenle ==**hipokalsemi nöromusküler uyarılabilirliği artırır, hiperkalsemi azaltır.**== "Hiperkalsemide uyarılabilirlik artar" ve "hipokalsemi uyarılabilirliği azaltır" cümleleri iki durumu yer değiştirmiştir; ikisi de yanlıştır.
+
+|= Kalsiyum düşüklüğü ve yüksekliği
+|% 24 38 38
+| Bulgu | Hipokalsemi | Hiperkalsemi
+| Sinir sistemi | ==**Aşırı uyarılır**==; konvülsiyon | ==**Baskılanır**==; refleksler yavaşlar
+| Kas | **Tetani**, karpopedal spazm, larinks spazmı | Güçsüzlük
+| Kalp | QT aralığı uzar | **QT aralığı kısalır**
+| Sindirim | - | İştahsızlık, **kabızlık**
+| Eşikler | 6 mg/dl: tetani; 4 mg/dl: ölüm | 12 mg/dl: baskılanma; 17 mg/dl: dokularda kalsiyum fosfat çökmesi
+
+Hipokalsemide ölüm nedeni çoğunlukla larinks kaslarının spazmıyla solunumun durmasıdır.
+
+@GORSEL e80_09.jpg | 0.34 | Hipokalsemik tetanide el: karpopedal spazm. (Bölüm 80 sunumu)
+
+## 6.3 Emilim ve atılım
+### Bağırsak: alınanın çoğu geri çıkar
+Günde yaklaşık **1000 mg** kalsiyum alınır.
+1. Bunun %35'i, yani **350 mg**, ince bağırsaktan emilir.
+2. Sindirim sıvıları ve dökülen bağırsak hücreleriyle **250 mg** kalsiyum bağırsağa geri verilir.
+3. Net kazanç yalnızca **100 mg**'dır; ==alınan 1000 mg'ın yaklaşık **900 mg'ı dışkıyla atılır.**==
+4. Denge için aynı 100 mg **idrarla** atılır.
+
+Fosfat farklı davranır: büyük bölümü emilir ve fazlası **idrarla** atılır.
+
+@GORSEL e80_11.jpg | 0.55 | Günde 1000 mg kalsiyum alan kişide bağırsak, böbrek, kemik ve hücre dışı sıvı arasındaki alışveriş. (Bölüm 80 sunumu)
+
+### Böbrek: kalsiyumun ince ayarı
+Proteine bağlı %41 süzülmez, kalan %59 süzülür. Tübüller süzülenin **%99'unu** geri emer. Bu geri emilimin %90'ı proksimal tübülde, Henle kulpunda ve distal tübülün başında, gereksinimden bağımsız olur. Kalan **%10**, distal tübülün sonunda ve toplayıcı kanalda kan kalsiyumuna göre ayarlanır; burayı yöneten başlıca etken **paratiroit hormonudur (PTH).**
+
+### Böbrek: fosfatın taşma mekanizması
+Fosfat, tıpkı kenarına kadar dolu bir kaptan taşan su gibi atılır. Plazma fosfatı **1 mmol/L**'nin altındaysa süzülen fosfatın tamamı geri emilir, idrarda fosfat bulunmaz. Bu düzeyin üstündeki her artış, geri emilim kapasitesini aştığı için orantılı olarak idrara geçer. **PTH geri emilimi azaltarak kabın kenarını alçaltır** ve fosfat atılımını çok artırır.
+
+## 6.4 Kemik: yapı, çökme ve yeniden şekillenme
+### İki malzemeli yapı
+Kemik ağırlığının %30'u **organik matriks**, %70'i **tuzdur.** Matriksin %90-95'i **kollajen** liflerdir; kalanı kondroitin sülfat ve hiyalüronik asit içeren ana maddedir. Tuzun başlıcası **hidroksiapatittir.** Betonarmeyle karşılaştırılabilir: kollajen demir çubuklar gibi **gerilmeye**, kristaller beton gibi **sıkışmaya** direnir; aralarındaki sıkı bağ ikisini birlikte çalıştırır. Bu ayrım hastalıkları anlamak için de gereklidir: raşitizmde tuz, osteoporozda matriks eksiktir (6.8).
+
+### Kalsiyum ve fosfat neden bütün dokularda çökmez?
+Hücre dışı sıvıda kalsiyum ve fosfat, kristal oluşturmaya yetecek kadar yoğundur. Buna karşın damar duvarında ya da kasta taşlaşma olmaz. ==Kalsiyum ve fosfatın hücre dışı sıvıda çökerek hidroksiapatit oluşturmasını önleyen madde **pirofosfattır.**== Osteoblastlar ise kemikte pirofosfatı parçalayan **alkalen fosfataz** enzimini salgılar; engel yalnız orada kalkar ve kristal yalnız orada oluşur. Kemik yapımının arttığı hastalıklarda kanda alkalen fosfatazın yükselmesi buna bağlıdır.
+
+**Kemikleşme sırası:** Osteoblast kollajen ve ana maddeyi salgılar → lifler birleşip **osteoiti** oluşturur → birkaç gün içinde kalsiyum tuzları çökmeye başlar → haftalar içinde hidroksiapatit kristalleri tamamlanır.
+
+### Değişebilir kalsiyum: hızlı tampon
+Kemikteki kalsiyumun %0,5-1'i kristale yerleşmemiş, kolay çözünen tuzlar hâlindedir. Kana birden kalsiyum verildiğinde ya da kandan alındığında bu bölüm **yarım-bir saat** içinde dengeyi sağlar. Kalsiyum denetiminin **birinci savunma hattı** budur; ikinci hat hormonlardır (PTH ve kalsitonin).
+
+### Yapım ve yıkım yan yana sürer
+Büyüme dışında kemikte yapım ve yıkım hızı eşittir, toplam kütle değişmez. Buna rağmen iş hiç durmaz: **osteoklast** bir tünel açar, ardından **osteoblast** onu yeni kemikle doldurur. Osteoklastlar **monosit** kökenlidir, yaklaşık 50 çekirdek taşır ve kemiğe tutundukları yüzde tırtıklı bir zar geliştirir. Bu zardan iki silah salarlar:
+- **Proteolitik enzimler** organik matriksi,
+- **sitrik ve laktik asit** gibi asitler kalsiyum tuzlarını eritir.
+
+@GORSEL e80_22.jpg | 0.46 | Aynı kemikte yan yana osteoblastların yapım ve osteoklastların yıkım alanları. (Bölüm 80 sunumu)
+
+**Sürekli yenilenmenin yararı nedir?** Eskiyen ve kırılganlaşan matriks değiştirilir; kemik üzerine binen yüke göre biçimlenir. Fiziksel yük osteoblastları uyardığı için sporcunun kemiği kalındır; haftalarca yatan ya da kolu alçıda kalan kişinin kemiği incelir. Kırıkta periosttaki ve kemik içindeki osteoblastlar en yüksek düzeyde etkinleşir, öncü hücrelerden yenileri oluşur ve kırık uçlarının arasında yeni matriks ile tuzdan oluşan **kallus** gelişir.
+
+### PTH osteoklastı neden dolaylı uyarır?
+PTH kemik yıkımını artırır, ama osteoklastta PTH reseptörü **yoktur.** Emir osteoblast üzerinden iletilir:
+1. PTH **osteoblasttaki** reseptörüne bağlanır.
+2. Osteoblast **RANKL** ve makrofaj koloni uyarıcı faktör üretir.
+3. RANKL, osteoklast öncüsündeki **RANK**'a bağlanır; öncü hücre olgun osteoklasta dönüşür.
+4. PTH aynı anda **osteoprotegerin** yapımını **azaltır.** Osteoprotegerin RANKL'yi yakalayıp etkisiz bırakan bir tuzaktır; azalınca RANKL serbest kalır.
+5. Olgun osteoklast asit ve enzim salgılayarak kemiği yıkar.
+
+Östrojen osteoprotegerini artırır ve osteoklastların sayısını düşük tutar. Menopozdan sonra kemik kaybının hızlanması, bu korumanın kalkmasına bağlıdır.
+
+@GORSEL e80_23.jpg | 0.6 | PTH'nin osteoblast üzerinden etkisi: RANKL artar, osteoprotegerin azalır, osteoklast olgunlaşır. (Bölüm 80 sunumu)
+
+## 6.5 D vitamini
+### Etkin biçime giden üç durak
+1. **Deri:** ==Güneş ışığındaki morötesi ışın,== derideki 7-dehidrokolesterolü **kolekalsiferole** (D<sub>3</sub>) çevirir. Besinle alınan D vitamini de buradan zincire katılır.
+2. **Karaciğer:** Kolekalsiferol **25-hidroksikolekalsiferole** çevrilir. Bu basamak geri bildirimle sıkı denetlenir; D vitamini alımı kat kat artsa da 25-hidroksi biçimi az değişir. Karaciğer fazlasını aylarca depolar.
+3. **Böbrek:** ==**1,25-dihidroksikolekalsiferol,** kısa adıyla **kalsitriol**, oluşur. Etkin biçim budur.== Bu dönüşüm **PTH** ister.
+
+**24,25 biçimi neden etkisizdir?** Plazma kalsiyumu yüksekse PTH azalır; böbrek 25-hidroksi biçimini kalsitriole değil **24,25-dihidroksikolekalsiferole** çevirir. Bu ürünün hemen hiç etkisi yoktur. Vücut böylece kalsiyum yeterliyken emilimi kısar. ==D vitamininin **aktif formu 24,25 değil 1,25'tir.**==
+
+@GORSEL e80_27.jpg | 0.58 | D<sub>3</sub> vitamininin karaciğer ve böbrekte etkinleşmesi, bağırsaktaki etkisi ve PTH ile geri bildirim. (Bölüm 80 sunumu)
+
+### Etkileri
+- **Bağırsakta kalsiyum emilimini artırır.** Kalsitriol bir steroit gibi gen düzeyinde çalışır ve bağırsak hücresine kalsiyum bağlayan bir protein yaptırır: ==**kalbindin.**== Kalbindin kalsiyumu fırçamsı kenardan hücre içine taşır; emilim hızı bu proteinin miktarıyla orantılıdır. Kalsiyumla uyarılan ATPaz ve alkalen fosfataz yapımı da artar.
+- **Bağırsakta fosfat emilimini artırır.**
+- **Böbrekten kalsiyum ve fosfat atılımını azaltır** (zayıf etki).
+- **Kemikte** iki yönlüdür: az miktarda kalsifikasyonu destekler, aşırı miktarda PTH ile birlikte kemik yıkımını artırır.
+
+Plazma kalsiyumunun 9-10 mg/dl'nin biraz altına inmesi kalsitriol yapımını birkaç kat artırır; bu ani yanıt düşüşün bağırsaktan emilimle kapatılmasını sağlar.
+
+@GORSEL e80_30.jpg | 0.46 | Plazma kalsiyumu normalin altına inince kalsitriol yapımının birden artması. (Bölüm 80 sunumu)
+
+## 6.6 Paratiroit hormonu
+Tiroid bezinin arkasında dört küçük paratiroit bezi vardır. Hormonu **esas (şef) hücreler** yapar; oksifil hücrelerin işlevi bilinmez. PTH 84 aminoasitlik bir peptittir: ribozomda preprohormon olarak sentezlenir, Golgi'de olgunlaşır, kesecikte saklanır ve hedefinde **cAMP** kullanır.
+
+==**PTH; kalsiyum ve fosfatın bağırsaktan emilimini, böbrekten atılımını ve kemikle hücre dışı sıvı arasındaki değişimini düzenleyerek bu iyonların hücre dışı sıvıdaki düzeyini denetleyen hormondur.**==
+
+### Üç organda etkisi
+**Kemik, iki aşamada:**
+1. **Dakikalar içinde:** Osteosit ve osteoblastların kemik yüzeyini örten zar sistemi kalsiyuma daha geçirgen olur; kemik sıvısındaki kalsiyum kana pompalanır. Kemiğin yapısı bozulmaz.
+2. **Günler-haftalar içinde:** Var olan osteoklastlar etkinleşir, yenileri oluşur (6.4). Kemik matriksi ve tuzları birlikte yıkılır; kana hem kalsiyum hem fosfat geçer.
+
+**Böbrek:** Distal tübülün sonunda ve toplayıcı tübülde **kalsiyum geri emilimini artırır**, proksimal tübülde fosfat geri emilimini azaltıp **fosfat atılımını artırır.**
+
+**Bağırsak, dolaylı:** Böbrekte **kalsitriol** yapımını artırır; kalsitriol kalsiyum ve fosfat emilimini çoğaltır.
+
+### Kalsiyum neden artar, fosfat neden düşer?
+Kemikten ve bağırsaktan hem kalsiyum hem fosfat gelir; buna bakarak ikisinin de yükselmesi beklenir. Sonucu ayıran **böbrektir**: kalsiyumu tutar, fosfatı atar. Fosfatın idrarla kaybı kemikten gelişini aştığı için net sonuç **kalsiyumun artması, fosfatın azalmasıdır.** Bu ayrımın yararı vardır: fosfat da birlikte yükselseydi kalsiyumla çöker ve serbest kalsiyum artamazdı.
+
+@GORSEL e80_36.jpg | 0.48 | PTH infüzyonunun ilk saatlerinde plazma kalsiyumu yükselir, fosfat düşer. (Bölüm 80 sunumu)
+
+|= PTH'nin organlara göre etkisi
+|% 18 46 18 18
+| Organ | Etki | Kan Ca²⁺ | Kan fosfat
+| Kemik | Kalsiyum ve fosfat serbestleşir | Artar | Artar
+| Böbrek | Kalsiyum geri emilir, **fosfat atılır** | Artar | **Çok azalır**
+| Bağırsak | Kalsitriol üzerinden emilim | Artar | Artar
+| **Toplam** | - | **Artar** | **Azalır**
+
+### Salgısını ne düzenler?
+Esas hücrelerin zarında **kalsiyum algılayan reseptör** vardır. Hücre dışı kalsiyum **azalınca** PTH artar, artınca azalır (negatif geri bildirim). Duyarlılık çok yüksektir; kalsiyumdaki küçük ama kalıcı bir düşüş PTH'yi iki katına çıkarabilir. Düşüş uzarsa bezler büyür: raşitizmde, gebelikte ve emzirmede görülür. Kalsiyum uzun süre yüksekse bezler küçülür.
+
+@GORSEL e80_42.jpg | 0.52 | Kalsiyum düştüğünde PTH'nin kemik, böbrek ve bağırsaktaki etkileri. (Bölüm 80 sunumu)
+
+## 6.7 Kalsitonin
+Kalsitonin, tiroid bezinin **parafoliküler (C) hücrelerinden** salgılanır (3.1). Uyaranı kalsiyumun **artmasıdır** ve etkisi PTH'nin **tersidir**: plazma kalsiyumunu düşürür. Bunu kemikte yapar:
+1. **Hızlı etki:** Osteoklastların yıkım etkinliğini azaltır.
+2. **Yavaş etki:** Yeni osteoklast oluşumunu azaltır.
+
+Yapım sürerken yıkım azaldığı için denge kemiğe kayar: ==**kalsitonin kemik rezorpsiyonunu azaltarak kalsiyum ve fosfatın kemiğe girişini artırır.**==
+
+**Etkisi erişkinde neden zayıftır?** Yıkımı frenlemek ancak yıkım hızlıysa belirgin sonuç verir; erişkinde kemik döngüsü yavaştır. Ayrıca kalsiyum düşmeye başlar başlamaz PTH artıp etkiyi dengeler. Kemik döngüsünün hızlı olduğu **çocuklarda** ve Paget hastalığında etkisi belirgindir. Tiroidi alınan bir hastada kalsitonin eksikliğine bağlı kalsiyum bozukluğu görülmemesi de bu zayıflıkla açıklanır.
+
+@GORSEL e80_41.jpg | 0.46 | Plazma kalsiyumu arttıkça PTH azalır, kalsitonin artar. (Bölüm 80 sunumu)
+
+|= Kalsiyumu düzenleyen üç hormon
+|% 22 26 26 26
+| Özellik | PTH | Kalsitonin | Kalsitriol
+| Kaynak | Paratiroit esas hücresi | Tiroid C hücresi | Böbrek (son basamak)
+| Uyaran | Kalsiyum **azalması** | Kalsiyum **artması** | PTH, kalsiyum azalması
+| Kemik | Yıkımı artırır | ==Yıkımı **azaltır**== | Azı yapımı destekler, aşırısı yıkımı artırır
+| Bağırsak | Dolaylı | - | **Emilimi artırır**
+| Kan kalsiyumu | Artar | Azalır | Artar
+| Kan fosfatı | **Azalır** | Azalır | Artar
+
+## 6.8 Kalsiyum ve kemik hastalıkları
+### Hipoparatiroidi
+Tiroid ameliyatı sırasında paratiroit bezlerinin yanlışlıkla çıkarılması en bilinen nedendir. PTH yoktur; kalsiyum düşer, böbrek fosfatı atamadığı için fosfat yükselir. Bir-birkaç gün içinde **tetani** başlar; larinks kasları spazma girerse solunum durabilir. Tedavide D vitamini ve kalsiyum verilir.
+
+### Primer hiperparatiroidi
+Bezin kendisi hastadır; neden çoğunlukla PTH salgılayan bir **adenomdur.** Kalsiyum yüksek, fosfat düşüktür. Bulgular üç başlıkta toplanır:
+- **Kemik:** Osteoklastlar aşırı çalışır; kemikte çok çekirdekli hücrelerle dolu boşluklar oluşur (**osteitis fibroza sistika**). Yıkılan kemiği onarmaya çalışan osteoblastlar alkalen fosfatazı yükseltir.
+- **Böbrek:** Süzülen kalsiyum ve fosfat arttığı için idrarda çöker: **böbrek taşı.**
+- **Hiperkalsemi:** Sinir sisteminde baskılanma, kas güçsüzlüğü, kabızlık, karın ağrısı, peptik ülser.
+
+PTH ani ve aşırı yükselirse (**paratiroit zehirlenmesi**) kalsiyum fosfat, yumuşak dokularda çöker: akciğer alveollerinde, böbrek tübüllerinde, tiroidde, midenin asit salgılayan bölümünde ve arter duvarında. Buna **metastatik kalsifikasyon** denir; pirofosfatın koruması aşılmıştır.
+
+### Sekonder hiperparatiroidi
+Bez sağlamdır; PTH, düşen kalsiyumu telafi etmek için artar. ==**D vitamini eksikliğinde** kalsiyum emilimi azalır, kalsiyum düşme eğilimine girer ve PTH bunu düzeltmek için yükselir: fizyolojik bir yanıt olan **sekonder hiperparatiroidi.**== Kronik böbrek yetmezliğinde de böbrek kalsitriol yapamadığı için aynı tablo gelişir. Primer hastalıktan ayıran bulgu kalsiyumdur: primerde **yüksek**, sekonderde **düşük ya da normaldir.**
+
+### Raşitizm ve osteomalazi: tuz çökmez
+Çocukta D vitamini eksikliğinin kemikteki sonucu **raşitizmdir.** Zincir şöyle ilerler: D vitamini yok → kalsiyum ve fosfat emilimi azalır → kalsiyum düşmeye başlar → PTH artar → kemikten kalsiyum ve fosfat çekilir → böbrek kalsiyumu tutar, fosfatı atar. Sonuçta kalsiyum **hafif**, fosfat **çok** düşer; osteoit yapılır ama üzerine çökecek tuz bulunamaz, kemik yumuşak kalır ve bükülür.
+
+**Neden baharda ortaya çıkar?** Yazın karaciğerde depolanan D vitamini kış boyunca tükenir. **Neden erken dönemde tetani görülmez?** PTH kemikten kalsiyum çekerek kanı normale yakın tutar; tetani, kemikteki stok tükendiğinde, geç dönemde görülür.
+
+**Osteomalazi** aynı hastalığın erişkindeki biçimidir. Erişkinde yetersiz beslenmeden çok **steatore** sonucu gelişir: yağ emilemeyince yağda çözünen D vitamini de emilemez, kalsiyum yağ asitleriyle birleşip dışkıyla atılır.
+
+### Osteoporoz: matriks azalır
+Erişkinlerin en yaygın kemik hastalığıdır. Sorun tuzun çökmesi değil, **organik matriksin azalmasıdır**: kemik doğru yapılır ama azdır. Osteoblast etkinliği düşmüş ya da osteoklast etkinliği artmıştır. Kan kalsiyumu ve fosfatı bu yüzden **normaldir.** Nedenleri:
+- **Hareketsizlik:** Kemiğe yük binmezse osteoblast uyarılmaz.
+- **Kötü beslenme:** Matriks için protein yetmez.
+- **C vitamini eksikliği:** Osteoblast kollajen, dolayısıyla osteoit yapamaz.
+- **Östrojen yokluğu (menopoz):** Osteoklastların sayısı ve etkinliği artar.
+- **İleri yaş:** Büyüme hormonu ve öteki yapıcı etkenler azalır.
+- **Cushing sendromu:** Kortizol proteini yıkar (4.7).
+
+|= Hastalıkların kan bulgularıyla ayrımı
+|% 30 14 14 16 26
+| Hastalık | Ca²⁺ | Fosfat | PTH | Sorunun özü
+| Hipoparatiroidi | **Düşük** | **Yüksek** | Düşük | Hormon yok
+| Primer hiperparatiroidi | **Yüksek** | **Düşük** | Yüksek | Bezde tümör
+| ==Sekonder hiperparatiroidi (D vitamini eksikliği)== | Düşük ya da normal | Düşük | ==Yüksek== | ==Sağlam bezin telafisi==
+| Raşitizm, osteomalazi | Hafif düşük | **Çok düşük** | Yüksek | Matriks var, **tuz yok**
+| Osteoporoz | Normal | Normal | Normal | **Matriks az**
+
+@AKILDA Kalsiyum ve fosfatın yönüne bakmak | İkisi **ters yönde** değişmişse neden PTH'dir (azsa kalsiyum düşük-fosfat yüksek, çoksa tersi). İkisi **aynı yönde** değişmişse neden D vitaminidir (eksikse ikisi düşük, fazlaysa ikisi yüksek). İkisi de normalse kemik kaybında osteoporoz düşünülür.
+
+@YENISORULAR
+@YENISORU
+T: Ameliyat sonrası uyuşma
+S: Tiroidi çıkarılan bir hastada ertesi gün parmaklarda uyuşma ve elde istem dışı kasılma başlıyor. Beklenen kan bulguları hangisidir?
+A) Kalsiyum yüksek, fosfat düşük, PTH yüksek
+B) Kalsiyum düşük, fosfat yüksek, PTH düşük
+C) Kalsiyum düşük, fosfat düşük, PTH yüksek
+D) Üçü de normal
+E) Kalsiyum yüksek, fosfat yüksek, PTH düşük
+D: B
+X: B doğrudur. Paratiroit bezleri de çıkarılmış ya da zarar görmüştür; PTH yokluğunda kalsiyum düşer, böbrek fosfatı atamaz.
+X: A yanlıştır: primer hiperparatiroidinin bulgusudur. C yanlıştır: D vitamini eksikliğinde görülür ve aylar içinde gelişir. D yanlıştır: osteoporozda böyledir ve tetani yapmaz. E yanlıştır: D vitamini zehirlenmesini gösterir.
+T: Osteoklasta giden emir
+S: PTH'nin osteoklast sayısını artırırken ilk bağlandığı hücre ve bu hücrenin artırdığı molekül hangisidir?
+A) Osteoklast, RANK
+B) Osteoblast, RANKL
+C) Osteosit, osteoprotegerin
+D) Makrofaj, interlökin-1
+E) Kondrosit, IGF-1
+D: B
+X: B doğrudur. PTH reseptörü osteoblasttadır; osteoblastın ürettiği RANKL, osteoklast öncüsünü olgunlaştırır.
+X: A yanlıştır: osteoklastta PTH reseptörü yoktur; RANK öncü hücrenin yüzeyindeki alıcıdır. C yanlıştır: osteoprotegerin yıkımı engeller ve PTH ile **azalır.** D ve E yanlıştır: bu yolun parçası değildirler.
+T: Hızlı soluma
+S: Panik atak geçiren ve hızlı soluyan bir hastanın ellerinde kasılma oluyor; toplam kalsiyumu normaldir. En iyi açıklama hangisidir?
+A) Alkaloz, albümine bağlanan kalsiyumu artırıp iyonize kalsiyumu azaltmıştır
+B) Asidoz, iyonize kalsiyumu azaltmıştır
+C) PTH salgısı birden durmuştur
+D) Kalsitonin aşırı salgılanmıştır
+E) Kalsiyum kemiğe çökmüştür
+D: A
+X: A doğrudur. Hızlı soluma karbondioksiti attırır, hidrojen iyonu azalır; albüminde boşalan yerlere kalsiyum bağlanır. Etkili olan iyonize bölüm düştüğü için sinirler aşırı uyarılır.
+X: B yanlıştır: hızlı soluma asidoz değil alkaloz yapar; asidoz ise iyonize kalsiyumu artırır. C, D ve E yanlıştır: bu olaylar dakikalar içinde gelişmez ve toplam kalsiyumu değiştirirdi.
+T: Kırılan kalça
+S: 72 yaşında, menopozdan sonra hiç tedavi almamış bir kadının kalçası hafif bir düşmeyle kırılıyor. Kalsiyum, fosfat ve PTH normaldir. Temel bozukluk hangisidir?
+A) Osteoit yapıldığı hâlde tuzun çökmemesi
+B) Organik kemik matriksinin azalması
+C) PTH salgılayan adenom
+D) Pirofosfat fazlalığı
+E) Kalbindin yapımının durması
+D: B
+X: B doğrudur. Tablo osteoporozdur: östrojenin koruyucu etkisi kalkmış, yıkım yapımı aşmış, kemik azalmıştır; kan iyonları bu yüzden normaldir.
+X: A yanlıştır: osteomalazide böyledir; fosfat düşük, PTH yüksek olurdu. C yanlıştır: kalsiyum ve PTH yüksek bulunurdu. D yanlıştır: yaşlılıkta görülen kemik kaybının nedeni değildir. E yanlıştır: D vitamini eksikliğini anlatır, fosfat düşerdi.
+@/YENISORU
+
+@OZET
+- Plazma kalsiyumu **9,4 mg/dl**; %50 iyonize (etkin), %41 proteine bağlı, %9 anyona bağlı. **Asidozda proteine bağlanma azalır**, iyonize kalsiyum artar.
+- **Hipokalsemi uyarır** (tetani, 6 mg/dl), **hiperkalsemi baskılar** (kabızlık, kısa QT).
+- 1000 mg kalsiyumun **yaklaşık 900 mg'ı dışkıyla**, 100 mg'ı idrarla atılır. Fosfat taşma mekanizmasıyla idrarla atılır.
+- **Pirofosfat** yumuşak dokuda hidroksiapatit çökmesini önler; alkalen fosfataz onu kemikte parçalar.
+- **D vitamini:** güneş (deri) → karaciğer (25-OH) → böbrek (**1,25 = kalsitriol, etkin**). 24,25 etkisizdir. Emilimi **kalbindin** ile artırır.
+- **PTH:** kalsiyum ve fosfatın ana düzenleyicisi; kemik (osteoblast → RANKL artar, OPG azalır), böbrek, dolaylı olarak bağırsak. Net: kalsiyum artar, fosfat azalır.
+- **Kalsitonin:** C hücresinden, kalsiyum artınca; kemik yıkımını azaltır, erişkinde zayıf.
+- D vitamini eksikliğinde PTH artışı **sekonder** (fizyolojik) hiperparatiroididir.
+- **Raşitizmde tuz, osteoporozda matriks** eksiktir.
+@/OZET
+
+@SORULAR
