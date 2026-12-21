@@ -1,0 +1,361 @@
+# 7 | Gebelikte hipertansif hastalıklar ve preeklampsi | s7
+@KANCA 36 haftalık, ilk gebeliği olan bir kadın iki gündür geçmeyen baş ağrısı ve gözlerinin önünde ışık çakmaları yakınmasıyla geliyor; tansiyonu 168/112 mmHg. Bu hastalığın nedeni anne ile bebeğin birleştiği yerde, plasentada başlar; ama hasarı annenin beyninde, karaciğerinde ve böbreğinde görülür. Tek kesin tedavisi ilaç değil, plasentanın doğurtulmasıdır. || Eklampsi-preeklampsi patofizyolojisi sunumu
+@KAVRAMLAR
+Hipertansiyon (gebelikte) | En az 4 saat arayla iki ölçümde sistolik kan basıncının 140 mmHg ya da diyastolik kan basıncının 90 mmHg ve üzerinde olması.
+Ağır aralıkta kan basıncı | Sistolik 160 mmHg ya da diyastolik 110 mmHg ve üzeri; bu değerde inme riski belirgin artar ve dakikalar içinde doğrulanıp tedavi edilir.
+Proteinüri | İdrarla anormal miktarda protein kaybı; gebelikte 24 saatlik idrarda 300 mg ve üzeri ya da protein/kreatinin oranının 0,3 ve üzeri olması.
+Uç (son) organ hasarı | Yüksek tansiyonun ve damar iç yüzü hasarının hedef organlarda yaptığı işlev bozukluğu: trombosit düşüklüğü, böbrek ve karaciğer bozukluğu, akciğer ödemi, beyin ve göz belirtileri.
+Endotel | Damarların iç yüzünü döşeyen tek sıra hücre; damar tonusunu (NO, prostasiklin), geçirgenliği ve pıhtılaşmayı düzenler.
+Spiral arter | Uterus duvarında, plasentanın altındaki anne damarı; normal gebelikte trofoblast tarafından genişletilip düşük dirençli hâle getirilir.
+Trofoblast | Embriyonun dış hücre tabakasından gelişen, plasentayı yapan ve uterus duvarına giren hücreler (5.1).
+Anjiyogenez | Yeni damar oluşumu; VEGF ve PlGF bunu destekleyen (proanjiyogenik), sFlt-1 ve soluble endoglin bunu engelleyen (antianjiyogenik) proteinlerdir.
+Vazospazm | Damar duvarındaki düz kasın aşırı kasılmasıyla damarın daralması.
+Eklampsi | Preeklampsili kadında başka nedenle açıklanamayan, yeni başlayan genel tonik-klonik nöbet.
+HELLP sendromu | Hemoliz (Hemolysis), karaciğer enzimlerinde yükselme (Elevated Liver enzymes) ve trombosit düşüklüğü (Low Platelets) üçlüsü; preeklampsinin ağır bir biçimi.
+@/KAVRAMLAR
+
+## 7.1 Sınıflama ve tanımlar
+Gebelikte yüksek tansiyon tek bir hastalık değildir. Tansiyonun **ne zaman yükseldiği** (gebelikten önce mi, 20. haftadan sonra mı), **yanına neyin eklendiği** (proteinüri ya da uç organ hasarı) ve **doğumdan sonra ne olduğu** dört ayrı tablo tanımlar. Bu ayırım önemlidir, çünkü tabloların nedenleri, riskleri ve yönetimleri farklıdır.
+
+**Neden 20. hafta sınırı?** Preeklampsi, plasentanın gelişimindeki bir bozukluktan doğar ve plasentanın anneye zarar veren maddeleri salgılaması zaman alır; normal gebelikte bu tablo 20. haftadan önce görülmez. Ayrıca normal gebelikte ikinci trimesterde damarlar genişlediği için tansiyon fizyolojik olarak düşer. Bu yüzden 20. haftadan önce yüksek bulunan tansiyon büyük olasılıkla gebelikten önce de vardır, yani **kroniktir.** 20. haftadan önce preeklampsi tablosu gelişirse akla molar gebelik (çok fazla trofoblast dokusu) gelmelidir (5.4).
+
+- **Kronik hipertansiyon:** ==Gebelikten önce bilinen ya da gebeliğin 20. haftasından önce saptanan hipertansiyondur.== Doğumdan sonra 12 haftayı aşıp devam eden hipertansiyon da geriye dönük olarak kronik sayılır. Kronik hipertansiyon doğumdan sonra kendiliğinden düzelmez, çünkü nedeni gebelik değildir.
+- **Gebelik hipertansiyonu (gestasyonel hipertansiyon):** 20. haftadan sonra ilk kez ortaya çıkan, **proteinürinin ve uç organ hasarının eşlik etmediği** hipertansiyondur. Doğumdan sonraki 12 hafta içinde düzelir. Bu tanı geçicidir: gebelik hipertansiyonu tanısı alanların yaklaşık dörtte biri, 32. haftadan önce başlayanların ise yarıya yakını zamanla preeklampsiye ilerler.
+- **Preeklampsi:** 20. haftadan sonra ortaya çıkan hipertansiyona **proteinürinin ya da uç organ hasarının** eklenmesidir (ölçütler 7.4). Proteinüri artık zorunlu değildir; proteinürisiz ama trombositopenisi ya da karaciğer bozukluğu olan hasta da preeklampsidir.
+- **Süperempoze preeklampsi:** Kronik hipertansiyonu olan kadında preeklampsi gelişmesidir. Kronik hipertansiyonlu gebelerin **%13-40'ında** görülür. Tanısı, 20. haftadan sonra yeni proteinüri, tansiyonun ani artışı ya da uç organ hasarı belirtilerinin ortaya çıkmasıyla konur.
+- **Eklampsi ve HELLP sendromu,** preeklampsinin ağır biçimleridir (7.5).
+
+|= Gebelikte hipertansif hastalıkların sınıflaması
+|% 22 22 30 26
+| Tablo | Tansiyon ne zaman yükselir? | Proteinüri / uç organ hasarı | Doğumdan sonra
+| **Kronik hipertansiyon** | ==Gebelikten önce ya da 20. haftadan önce== | Gerekmez (böbrek hastalığı varsa proteinüri olabilir) | Düzelmez
+| **Gebelik hipertansiyonu** | 20. haftadan sonra | **Yok** | 12 hafta içinde düzelir
+| **Preeklampsi** | 20. haftadan sonra | **Var** (biri yeterli) | Çoğunlukla günler-haftalar içinde düzelir
+| **Süperempoze preeklampsi** | Önceden yüksek; 20. haftadan sonra ağırlaşır | Yeni başlar | Kronik hipertansiyon kalır
+
+Sınavın kronik hipertansiyonu gebelik hipertansiyonundan ayıran sorusundaki yanlış ifadeler bu tablodan anlaşılır. **160/110 mmHg** kronik hipertansiyonun sınırı değil, her iki tabloda da tansiyonun **ağır aralıkta** olduğunu gösteren eşiktir; hipertansiyonun sınırı 140/90 mmHg'dır. Preeklampside uç organ hasarını gösteren trombosit sınırı **100.000/µL**'dir; 60.000 diye bir sınır yoktur. Kronik hipertansiyon doğumdan sonra normale dönmez; doğumdan sonra düzelen tablo gebelik hipertansiyonudur. Proteinüri yalnızca gebelik hipertansiyonuna özgü değildir; tersine, gebelik hipertansiyonunun tanımı **proteinürinin olmamasını** gerektirir. Proteinüri preeklampsinin ve böbrek hastalığına bağlı kronik hipertansiyonun bulgusudur.
+
+**Kan basıncı nasıl ölçülür?** Gebe en az 5 dakika dinlendikten sonra oturur, kol kalp hizasında tutulur ve kolun çevresine uygun manşon kullanılır (dar manşon tansiyonu yüksek gösterir). Diyastolik basınç olarak seslerin kaybolduğu nokta (Korotkoff V) alınır. Sırtüstü yatan gebede büyük uterus vena kavaya bastığı için ölçüm yanıltıcı olabilir.
+
+## 7.2 Preeklampsinin patofizyolojisi
+Preeklampsi, Türkiye'de ve dünyada anne ölümlerinin başlıca nedenlerinden biridir (1.4). Tüm gebeliklerin yaklaşık **%4,6'sında** görülür. Türkiye'de doğrudan anne ölümü nedenleri arasında **kanamadan sonra ikinci sıradadır;** payı 2005'te %18,4, 2014'te %13,6, 2012-2015 döneminde %15,5'tir. Hastalığın nedeni tam bilinmemekle birlikte iki aşamalı bir modelle açıklanır: önce plasenta hatalı kurulur (birinci aşama, belirtisiz), sonra hasta plasentanın salgıladığı maddeler annenin bütün damarlarını bozar (ikinci aşama, belirtili). Patofizyolojide anneye, fetüse ve plasentaya ait etkenler rol oynar.
+
+### Plasenta şarttır, fetüs değil
+Hastalığın merkezinde plasenta vardır ve bunu gösteren gözlemler şaşırtıcı ölçüde açıktır:
+- ==Preeklampsinin gelişebilmesi için **plasenta (canlı trofoblast) dokusu gereklidir, fetüs gerekli değildir.**== Fetüsün hiç olmadığı komplet molde preeklampsi daha erken ve daha ağır görülür (5.4).
+- Gebeliğin uterusta olması gerekmez: karın içine yerleşmiş (abdominal) gebelikte de preeklampsi gelişebilir. Fetüsün canlı olması, gebeliğin ilk gebelik ya da tekiz olması da şart değildir; ilk gebelik ve çoğul gebelik yalnızca riski artırır.
+- Preeklampsi genellikle **plasenta doğduktan sonraki günler içinde iyileşir.** Hastalığın tek kesin tedavisinin doğum olmasının nedeni budur.
+- Nadiren preeklampsi **doğumdan sonra, 6-8 haftaya kadar** ilk kez ortaya çıkabilir. Bunun, antianjiyogenik maddelerin dolaşımdan geç temizlenmesine, doğumdan sonra kompleman sisteminin etkinleşmesine ve hücre dışı sıvının damar içine geri dönmesine bağlı olduğu düşünülür.
+
+### Birinci aşama: spiral arterler yeniden yapılanmaz
+**Normal gebelikte ne olur?**
+1. Gelişen plasentanın sitotrofoblast hücreleri desiduadan ve **miyometriyumun iç kısmından** geçerek anne spiral arterlerine ulaşır.
+2. Trofoblast, spiral arterin duvarındaki düz kası ve elastik dokuyu ortadan kaldırır ve damarın iç yüzüne yerleşir; bu sırada endotel hücresi gibi davranacak biçimde farklılaşır.
+3. Sonuçta dar, kaslı, direnci yüksek spiral arterler; **geniş, gevşek, direnci düşük** ve anne sinir-hormon uyarılarıyla daralamayan kanallara dönüşür. Böylece plasentaya bol ve kesintisiz kan gelir.
+4. Bu yeniden yapılanma birinci trimesterin sonlarında başlar ve **18-20. haftalarda tamamlanır.**
+
+**Preeklampside ne bozulur?**
+1. Sitotrofoblast hücreleri spiral arterlerin **desidual kısmına girer, ama miyometriyal kısmına geçemez.**
+2. Arterin miyometriyumdaki bölümü kaslı ve dar kalır; muskuloelastik duvar fibrinoid maddeyle kaplanır. Damar yeterince genişleyemez, **direnci yüksek kalır.**
+3. Plasentaya giden kan akımı azalır (**plasental hipoperfüzyon**). Fetüsün ihtiyacı gebelik ilerledikçe arttığı için hipoperfüzyon zamanla belirginleşir ve **iskemiye** ilerler.
+4. Bu plasentasyon kusuru yalnız preeklampsinin değil, ikinci trimesterde fetal ölümün, ablasyo plasentanın (6.2), fetal büyüme kısıtlılığının ve erken doğumun da ortak zeminidir.
+
+@GORSEL p4_spiral_arter.jpg | 0.72 | Normal gebelikte (A) trofoblast spiral arterlerin miyometriyal bölümüne kadar ilerler ve damarı geniş bir kanala çevirir; preeklampside (B) invazyon desiduada kalır, arterler dar ve kaslı kalır. (Sunumdan)
+
+İskemik plasentada geç dönemde **aterozis** (arteriyol duvarında yağ yüklü hücreler), **fibrinoid nekroz, tromboz,** arteriyollerin daralması ve **villus infarktları** görülür. Bu lezyonlar her preeklampsili hastada bulunmaz; özellikle **erken başlangıçlı ve ağır** preeklampside yaygındır. Geç başlayan (34. haftadan sonra) preeklampside plasenta çoğu zaman olağana yakındır; bu biçimde annenin önceden var olan damar ve metabolizma sorunlarının (obezite, kronik hipertansiyon, diyabet) büyük, yaşlanan bir plasentayla birleşmesi daha önemli görünür.
+
+**Trofoblastın hatalı yapılanmasının nedenleri.** Sunumda dört grup etken sayılır:
+- **Trofoblast farklılaşmasının bozulması:** Trofoblast damara girerken sitokinler, yapışma molekülleri, hücre dışı matriks molekülleri, metalloproteinazlar ve HLA-G gibi molekülleri değiştirerek "damar hücresine" dönüşür. Bu dönüşüm bozulursa trofoblast spiral artere yeterince giremez.
+- **Desidualizasyon kusuru:** Endometriyumun gebeliğe hazırlanması (desidualizasyon) eksik kalırsa trofoblast invazyonu azalır; koryon villus örneklerinin genetik incelemeleri bu ilişkiyi desteklemiştir.
+- **İmmünolojik etkenler:** Fetüs, babadan aldığı antijenler nedeniyle anne için yarı yabancıdır. Damara giren trofoblast (ekstravillöz trofoblast) HLA sınıf I antijenlerinden **HLA-C, HLA-E ve HLA-G**'yi taşır; desiduadaki doğal öldürücü (NK) hücreler bunları KIR, CD94 ve ILT reseptörleriyle tanır. Normalde bu temas NK hücrelerini damar yeniden yapılanmasını destekleyen sitokinler salgılamaya yöneltir. Preeklampside organ reddindekine benzer bir bozukluk görülür: NK hücre etkinliği artmış, bağışıklık yanıtını baskılayan **düzenleyici T hücreleri (Treg) azalmıştır;** sonuç hatalı implantasyondur.
+- **Genetik etkenler:** Vakaların çoğu ailesel değildir, ama ailesinde preeklampsi olan ilk gebeliğindeki kadının riski **2-5 kat** fazladır. sFlt-1 ve VEGF reseptörü 1'in (Flt-1) genleri **13. kromozomdadır;** genom boyu çalışmalar FLT1 lokusunun yakınındaki değişikliklerin preeklampsiye yatkınlık yaptığını göstermiştir (13. kromozomun üç kopya olduğu trizomi 13'te sFlt-1 fazla yapılır ve preeklampsi sıktır). PAI-1 4G/5G polimorfizmi de riski artırır.
+- **Kompleman etkinleşmesi:** Kompleman sisteminin düzensiz etkinleşmesi de rol oynar; preeklampsinin sistemik lupus eritematozus ve antifosfolipid sendromlu kadınlarda daha sık görülmesi bununla açıklanır.
+
+### İkinci aşama: annenin endoteli bozulur
+1. İskemik plasenta dolaşıma **antianjiyogenik** proteinler salar. Bunların başında **sFlt-1 (soluble fms benzeri tirozin kinaz 1)** gelir: VEGF reseptörünün dolaşımda serbest dolaşan bir parçasıdır ve VEGF ile PlGF'yi yakalayıp etkisiz bırakan doğal bir antagonisttir. Plasentadan gelen **soluble endoglin (sEng)** de endotel hücrelerinde TGF-β1 sinyalini engelleyen ikinci önemli antianjiyogenik proteindir.
+2. Normal gebeliğe göre preeklampside dolaşımdaki **sFlt-1 artar, serbest VEGF ve serbest PlGF azalır.** Bu değişiklikler hastalık belirtileri başlamadan haftalar önce saptanabilir.
+3. VEGF, endotel hücresinin sağlığı için gereklidir: endotelin nitrik oksit (NO) ve prostasiklin yapmasını ve kılcal damarların gözenekli yapısını (özellikle böbrek glomerülünde ve beyinde) korur. VEGF'nin yakalanması tüm vücutta **endotel disfonksiyonuna** yol açar.
+4. Hasta endotel damar genişletici maddeleri (NO, prostasiklin) daha az, damar daraltıcı maddeleri (endotelin, tromboksan A<sub>2</sub>) daha çok yapar; damarlar anjiyotensin II'ye aşırı duyarlı hâle gelir.
+5. Sonuç her organda aynı üç olaydır: **damarlar daralır, damar duvarından sıvı ve protein sızar, damar içinde pıhtılaşma eğilimi artar.**
+
+Sunumun vurguladığı gibi **preeklampsinin tüm klinik bulguları endotel disfonksiyonuyla açıklanabilir.** Hipertansiyon damar tonusunun endotelle denetiminin bozulmasından, proteinüri ve ödem artmış damar geçirgenliğinden, koagülopati pıhtılaştırıcı maddelerin endotelde anormal üretiminden doğar. Baş ağrısı, nöbetler, görme bozuklukları, epigastrik ağrı ve fetal büyüme kısıtlılığı ise beyin, karaciğer, böbrek ve plasenta gibi hedef organların kanlanmasının bozulmasının sonucudur.
+
+|= Endotel disfonksiyonundan klinik bulguya
+|% 18 46 36
+| Organ | Ne olur? | Bulgu
+| **Damarlar** | ==Yaygın vazospazm:== periferik damar direnci artar | ==Hipertansiyon==
+| **Böbrek** | Glomerül endotel hücreleri şişer ve kılcalların içini doldurur (**glomerüler endotelyoz**); glomerüler filtrasyon azalır | Proteinüri, kreatinin ve ürik asit artışı, oligüri
+| **Karaciğer** | Sinüzoidlerde fibrin birikir, periportal nekroz ve kanama olur; karaciğer şişer, kapsülü (Glisson) gerilir | Transaminaz artışı, sağ üst kadran/epigastrik ağrı, kapsül altı hematom
+| **Beyin** | Kan basıncı beynin kendi akım ayarlama sınırını aşar; sıvı damar dışına sızar (vazojenik ödem), özellikle arka (oksipital) bölgede | Baş ağrısı, görme bozukluğu, nöbet (eklampsi), kanama
+| **Akciğer** | Kılcal sızıntı, düşük plazma proteini, kalbin gevşeme bozukluğu | Akciğer ödemi
+| **Kan** | Endotel hasarı trombositleri tüketir; daralmış damarda eritrositler parçalanır | Trombositopeni, hemoliz (HELLP), DİK
+| **Plasenta** | Kanlanma azalır | Fetal büyüme kısıtlılığı, oligohidramniyos, ablasyo
+
+### Tansiyon neden yükselir?
+Normal gebelikte kalp debisi ve plazma hacmi yaklaşık %40-50 artar, ama damarlar genişlediği için tansiyon yükselmez, hatta ikinci trimesterde düşer. Preeklampside tansiyonu yükselten **periferik damar direncinin artmasıdır;** bunun nedeni de ==yaygın vazospazmdır.== Öteki seçeneklerin neden açıklama olmadığı fizyolojiden anlaşılır:
+- **Hipervolemi yoktur, tersine plazma hacmi azalmıştır.** Damar duvarından sıvı dokuya sızdığı için kan koyulaşır (hemokonsantrasyon); hematokritin yükselmesi ağırlaşmanın bir işaretidir. Bu yüzden preeklampside diüretik rutin olarak verilmez.
+- **Glomerüler filtrasyonun azalması** hipertansiyonun nedeni değil, böbrek endotelinin bozulmasının sonucudur.
+- **Sodyum tutulumu** belirleyici değildir; preeklampside renin-anjiyotensin-aldosteron sistemi normal gebeliğe göre baskılanmıştır. Ödemdeki sıvı damar içinde değil dokudadır.
+- **Fazla kilo almak** ödemin (dokuya sızan sıvının) sonucudur, tansiyonun nedeni değildir.
+
+@BIL Anjiyotensin direnci | Normal gebe, tansiyonunu 20 mmHg yükseltmek için gebe olmayan bir kadına gereken anjiyotensin II dozunun yaklaşık iki katına ihtiyaç duyar: gebelikte damarlar bu hormona dirençlidir. 1970'lerde yapılan bir çalışmada, ileride preeklampsi gelişecek kadınların bu direnci tansiyonları yükselmeden haftalar önce, 28. hafta civarında yitirdiği görüldü. Hastalık, belirtiler başlamadan çok önce damarlarda başlamıştır.
+
+## 7.3 Risk etmenleri ve korunma
+Risk etmenleri iki mekanizmayla anlaşılabilir: **plasentanın büyük ya da hatalı olması** ve **annenin damarlarının zaten hasarlı olması.** Üçüncü bir grup, bağışıklık sisteminin babaya ait antijenlerle henüz tanışmamış olmasıdır.
+
+|= Preeklampsi risk etmenleri ve nedenleri
+|% 38 62
+| Risk etmeni | Neden riski artırır?
+| ==**Nulliparite** (ilk gebelik)== | Anne bağışıklık sistemi babanın antijenlerine ilk kez karşılaşır; desiduada tolerans gelişmemiştir. Sonraki gebeliklerde aynı partnerle risk azalır.
+| **Önceki gebelikte preeklampsi** | En güçlü risk etmenlerinden biri; aynı yatkınlık sürer.
+| **40 yaş üstü ya da 18 yaş altı** | İleri yaşta damar hasarı, genç yaşta immünolojik ve sosyal etkenler.
+| **Ailede preeklampsi öyküsü** | Genetik yatkınlık (FLT1 lokusu); risk 2-5 kat.
+| **Kronik hipertansiyon, kronik böbrek hastalığı, damar hastalığı** | Endotel önceden hasarlıdır; süperempoze preeklampsi %13-40.
+| **Otoimmün hastalık** (antifosfolipid sendromu, sistemik lupus eritematozus) | Kompleman etkinleşmesi, plasentada tromboz (3.6).
+| ==**Diabetes mellitus**== (gebelik öncesi ve gestasyonel) | Damar hasarı, insülin direnci, büyük plasenta.
+| ==**Çoğul gebelik**== | Plasenta kütlesi büyüktür; daha çok sFlt-1 salınır.
+| **Obezite** | İnsülin direnci, yağ dokusundan inflamatuvar maddeler, endotel hasarı.
+| ==**Hidrops fetalis**== | Plasenta büyür ve ödemlenir (bu durumda annede de ödem ve preeklampsiye benzeyen bir tablo, "ayna sendromu" görülebilir).
+| ==**Polihidramniyos**== ve molar gebelik | Uterus aşırı gerilir ya da trofoblast kütlesi artar; polihidramniyos çoğu zaman diyabet, çoğul gebelik ve hidropsla birliktedir.
+| **Önceki gebelikte fetal büyüme kısıtlılığı, ablasyo plasenta ya da fetal ölüm** | Aynı plasentasyon kusurunun öteki yüzleridir.
+| **Partnerle ilgili etkenler** | Yeni partner ya da sınırlı sperm maruziyeti (örneğin bariyer yöntemi kullanımı): babanın antijenlerine tolerans gelişmemiştir.
+| **İn vitro fertilizasyon** | Özellikle yumurta bağışında fetüs anneye tümüyle yabancıdır; ayrıca anne yaşı ve çoğul gebelik sıktır.
+| **Obstrüktif uyku apnesi** | Gece yinelenen oksijensizlik ve sempatik uyarılma damar hasarını artırır.
+
+**Multiparite neden risk değildir?** ==Daha önce doğum yapmış olmak (multiparite) preeklampsi riskini artırmaz;== tersine, aynı partnerle olan ikinci ve sonraki gebeliklerde risk ilk gebeliğe göre belirgin azalır. Bunun nedeni, annenin önceki gebelikte babaya ait antijenlerle karşılaşıp onlara karşı **bağışıklık toleransı** geliştirmiş olmasıdır. Yeni bir partnerle gebelik kalan kadında risk yeniden ilk gebelik düzeyine yaklaşır. Benzer biçimde, uzun süreli birliktelik ve sperme sık maruz kalma koruyucu, kısa birliktelik ve bariyer yöntemi riski artırıcı bulunmuştur. Multiparite plasenta previa ve doğum sonu kanama gibi başka komplikasyonların risk etmenidir (6.1); preeklampsi için risk etmeni olan **nulliparitedir.**
+
+### Korunma
+Sunum, preeklampsinin prekonsepsiyonel dönemden başlayarak değerlendirilmesi ve riskli grupların erken tanınmasıyla çoklu organ hasarının önlenebileceğini vurgular. Bugün etkinliği gösterilmiş iki önlem vardır:
+- **Düşük doz aspirin:** Yüksek riskli (önceki preeklampsi, çoğul gebelik, kronik hipertansiyon, diyabet, böbrek hastalığı, otoimmün hastalık) ya da birden çok orta risk etmeni olan kadınlara verilir. Doz kılavuza göre 75-150 mg/gündür. **16. haftadan önce, ideal olarak 12. haftada başlanır** ve 36. haftaya dek sürdürülür. Mekanizma: düşük doz aspirin trombositlerde damar daraltıcı ve pıhtılaştırıcı tromboksan A<sub>2</sub> yapımını engeller, endotelin damar genişletici prostasiklin yapımını ise büyük ölçüde korur. Spiral arterlerin yeniden yapılanması 18-20. haftalarda tamamlandığı için geç başlanan aspirin daha az etkilidir.
+- **Kalsiyum desteği:** Diyetle kalsiyum alımı düşük toplumlarda günlük kalsiyum takviyesi riski azaltır.
+
+Tuz kısıtlaması, diüretikler, yatak istirahati, C ve E vitamini gibi antioksidanların preeklampsiyi önlediği gösterilmemiştir.
+
+## 7.4 Tanı ölçütleri ve ağır bulgular
+### Tanı ölçütleri
+Sunumdaki güncel tanım şudur: preeklampsi, **daha önce normotansif olan** kadında **20. haftadan sonra** gelişen hipertansiyona **proteinürinin ya da uç organ işlev bozukluğunun** eklenmesidir.
+
+|= Preeklampsinin tanı ölçütleri
+|% 30 70
+| Ölçüt | Değer
+| **Kan basıncı** | 20. haftadan sonra, en az 4 saat arayla iki kez sistolik ≥140 mmHg ya da diyastolik ≥90 mmHg; ya da tek ölçümde sistolik ≥160 mmHg ya da diyastolik ≥110 mmHg
+| **ve şunlardan biri:** | Aşağıdaki ölçütlerden en az biri
+| ==**Proteinüri**== | ==24 saatlik idrarda ≥300 mg (0,3 g)== ya da protein/kreatinin oranı ≥0,3 (bunlar yapılamıyorsa idrar çubuğunda 2+)
+| ==**Trombositopeni**== | ==Trombosit <100.000/µL==
+| ==**Böbrek yetmezliği**== | ==Serum kreatinin >1,1 mg/dL== ya da başka böbrek hastalığı yokken kreatininin iki katına çıkması
+| ==**Karaciğer tutulumu**== | ==Transaminazların normalin en az iki katına çıkması==
+| ==**Akciğer ödemi**== | Klinik ya da radyolojik
+| **Beyin ya da göz belirtileri** | Kalıcı baş ağrısı, görme bozukluğu
+
+Bu tabloda sınavın sorduğu ayrıntı **kreatinin eşiğidir.** Gebelikte glomerüler filtrasyon %50 kadar arttığı için normal gebede kreatinin gebe olmayan kadından düşüktür (yaklaşık 0,4-0,8 mg/dL). Böbrek tutulumunu gösteren değer **1,1 mg/dL'nin üzeridir.** ==Serum kreatininin 1 mg/dL'nin altında olması normal bir bulgudur, son organ hasarının göstergesi değildir.== Soruda öteki şıklar (trombosit <100.000/µL, akciğer ödemi, 24 saatlik idrarda >0,3 g proteinüri, karaciğer enzimlerinin normalin 2-5 katı yükselmesi) organ tutulumunun ölçütleridir.
+
+**Ödem neden ölçüt değil?** Ödem normal gebeliklerin çoğunda görülür (büyük uterus toplardamarlara basar, plazma proteinleri biraz düşer); preeklampsiye özgü değildir. Bu yüzden tanı ölçütlerinden çıkarılmıştır. Yine de **ani başlayan, yüzde ve ellerde belirgin ödem ya da haftada 1 kg'dan fazla kilo alımı** damar sızıntısını düşündürür ve tansiyon ölçümünü gerektirir.
+
+@BIL Tek kan testiyle bir hafta | Preeklampsiden kuşkulanılan gebede sFlt-1/PlGF oranı ölçülebilir. Büyük bir çok merkezli çalışmada bu oranın 38 ve altında olması, sonraki bir hafta içinde preeklampsi gelişmeyeceğini %99'un üzerinde doğrulukla gösterdi. Patofizyolojideki dengesizlik (antianjiyogenik madde artar, proanjiyogenik azalır) böylece tanı testine dönüşmüştür.
+
+### Ağır (şiddetli) preeklampsi
+Sunuma göre ==kan basıncı 160 mmHg ya da üzeri sistolik veya 110 mmHg ya da üzeri diyastolik olan== preeklampsili kadında uç organ işlev bozukluğu eşlik ediyorsa **şiddetli preeklampsi** tanısı konur. Ağır bulgular şunlardır: ağır aralıkta tansiyon, trombosit <100.000/µL, transaminazların iki kat artışı ya da ilaçla geçmeyen sağ üst kadran/epigastrik ağrı, kreatinin >1,1 mg/dL, akciğer ödemi, yeni başlayan ve geçmeyen baş ağrısı, görme bozukluğu.
+
+**En önemli uyarıcı bulgu neden kan basıncıdır?** Ağır preeklampsinin anneyi öldüren komplikasyonu çoğunlukla **beyin kanamasıdır** ve bunun riski doğrudan tansiyonun yüksekliğiyle, özellikle sistolik basınçla artar. Bu yüzden ==şiddetli preeklampside en önemli uyarıcı bulgu kan basıncının artmasıdır;== ağır aralıktaki tansiyon 15 dakika içinde doğrulanır ve 30-60 dakika içinde tedavi edilir (7.6). Öteki şıklar ağırlığı göstermez: **ödem** normal gebelikte de görülür, **proteinürinin miktarı** artık ağırlık ölçütü değildir (eskiden günde 5 g üstü "ağır" sayılırdı; miktarın sonuçla ilişkisi zayıf bulundu), **oligohidramniyos** fetüse ait bir bulgudur, **noktüri** gebelikte fizyolojiktir.
+
+### Belirtiler
+Preeklampsili hastaların yaklaşık **%25'inde** belirti vardır:
+- kalıcı ve/veya şiddetli **baş ağrısı;**
+- **görme bozuklukları:** skotom (görme alanında kör nokta ya da ışık çakmaları), fotofobi, bulanık görme, nadiren geçici körlük (oksipital korteksin ödemi);
+- **sağ üst kadran ya da epigastrik ağrı** (şişen karaciğerin kapsülünün gerilmesi);
+- **zihinsel durum değişikliği:** konfüzyon, ajitasyon;
+- yeni başlayan **nefes darlığı, ortopne** (akciğer ödemi).
+
+Bu yüzden tansiyonu yüksek bulunan her gebe bu belirtiler yönünden sorgulanır; belirtisi olmayan hastada da tanı laboratuvar incelemesiyle (tam kan sayımı, kreatinin, transaminazlar, idrarda protein) konur. Preeklampsi ilerleyen bir hastalıktır: bugün hafif olan tablo günler, hatta saatler içinde ağırlaşabilir.
+
+## 7.5 HELLP sendromu ve eklampsi
+### HELLP sendromu
+HELLP, preeklampsinin karaciğeri ve kanı ağır biçimde tutan biçimidir: ==**hemoliz, karaciğer enzimlerinde yükselme ve trombositopeni.**== Ağır preeklampsili hastaların yaklaşık %10-20'sinde gelişir.
+
+**Mekanizma adım adım:**
+1. Endotel hasarı küçük damarların içinde fibrin ağları oluşturur ve trombositleri etkinleştirir; trombositler hasarlı endotele yapışıp tükenir (**trombositopeni**).
+2. Eritrositler daralmış ve fibrin ağlarıyla dolu küçük damarlardan geçerken parçalanır (**mikroanjiyopatik hemoliz**): kan yaymasında parçalanmış eritrositler (şistositler) görülür, LDH ve indirekt bilirubin yükselir, haptoglobin düşer.
+3. Karaciğer sinüzoidlerinde fibrin birikir, kan akımı bozulur ve karaciğer hücreleri ölür (periportal nekroz): **AST ve ALT yükselir.**
+4. Karaciğer şişer, kapsülü gerilir (**sağ üst kadran ya da epigastrik ağrı,** bulantı-kusma); ağır olguda kapsülün altında kan birikir (**subkapsüler hematom**), hematom yırtılabilir ve **karaciğer yetmezliği** gelişebilir.
+
+|= HELLP sendromunun laboratuvar ölçütleri
+|% 30 70
+| Bileşen | Ölçüt
+| **Hemoliz** | Periferik yaymada şistositler, LDH ≥600 U/L, total bilirubin ≥1,2 mg/dL, haptoglobin düşük
+| **Karaciğer enzimleri** | AST ve ALT normalin iki katı ve üzeri (≥70 U/L)
+| **Trombosit** | <100.000/µL
+
+**Klinik.** En sık yakınma sağ üst kadran/epigastrik ağrı, halsizlik, bulantı ve kusmadır; hastalar çoğu zaman "mide gribi" ya da safra kesesi hastalığı sanılır. HELLP sinsi olabilir: hastaların yaklaşık %15'inde tansiyon belirgin yüksek değildir ya da proteinüri yoktur ve olguların yaklaşık üçte biri **doğumdan sonra** ortaya çıkar. Komplikasyonları DİK, ablasyo plasenta (6.2), akut böbrek hasarı, akciğer ödemi, karaciğer hematomu ve rüptürüdür.
+
+**Ayırıcı tanı.** Benzer tablolar yapan gebeliğin akut yağlı karaciğeri (hipoglisemi, belirgin pıhtılaşma bozukluğu), trombotik trombositopenik purpura (nörolojik bulgular, ADAMTS13 eksikliği) ve hemolitik üremik sendrom (böbrek yetmezliği ön planda) ayırt edilmelidir (bölüm sonundaki tablo).
+
+**Sınavdaki şık.** HELLP'de karaciğer enzimlerinde yükselme, hemoliz, trombositopeni ve ilerlemiş olguda karaciğer yetmezliği görülür. ==Pupillerde fiks dilatasyon HELLP'nin bulgusu değildir;== ışığa yanıt vermeyen geniş pupil beyin sapının basıya uğradığını (beyin fıtıklaşması) ya da beyin ölümünü gösterir. Bu bulgu ağır preeklampside ancak büyük bir beyin kanaması gibi ayrı bir felaketin sonucu olarak görülür.
+
+**Yönetim.** Hasta üçüncü basamak merkezde izlenir; tansiyon düşürülür, nöbetleri önlemek için magnezyum sülfat verilir. 34. haftadan sonra anne stabilize edilince doğum yaptırılır; 34. haftadan önce durum stabilse fetüsün akciğer olgunlaşması için kortikosteroid yapılıp 48 saat içinde doğum planlanır. Trombosit sayısı çok düşükse doğumdan önce trombosit verilebilir.
+
+### Eklampsi
+**Tanım.** Eklampsi, preeklampsili kadında başka bir nedenle (epilepsi, beyin kanaması, enfeksiyon, hipoglisemi) açıklanamayan, **yeni başlayan genel tonik-klonik nöbettir.** Adı Yunanca "şimşek çakması" anlamındaki sözcükten gelir: nöbet çoğu zaman uyarısız ve ani gelir. Nöbetlerin yaklaşık yarısı doğumdan önce, beşte biri doğum sırasında, geri kalanı doğumdan sonra (çoğunlukla ilk 48 saatte) olur. Eklampsilerin önemli bir bölümünde nöbetten önce tansiyon yalnızca hafif yüksektir ya da proteinüri yoktur; yani eklampsi hastalığın "son evresi" olarak beklenmez.
+
+**Neden nöbet olur?** Beyin damarları normalde kan basıncı değişse de beyne giden akımı sabit tutar (otoregülasyon). Tansiyon bu ayarın üst sınırını aşınca ve endotel hasarlıyken damarlar zorla genişler, sıvı beyin dokusuna sızar (**vazojenik ödem**). Ödem özellikle sempatik sinir desteği az olan **arka (oksipital-parietal) bölgelerde** belirgindir; buna "posterior geri dönüşümlü ensefalopati sendromu" (PRES) denir. Oksipital korteksin tutulması görme bozukluklarını ve geçici körlüğü, korteksin uyarılması nöbeti açıklar.
+
+**Uyarıcı belirtiler.** Baş ağrısı, görme bozukluğu, epigastrik ağrı, konfüzyon ve derin tendon reflekslerinin artması (hiperrefleksi, klonus) nöbetin habercisi olabilir.
+
+**Yönetim.**
+1. **Önce anneyi korumak:** Hasta sol yan yatırılır (aspirasyonu ve vena kava basısını önlemek için), havayolu açık tutulur, oksijen verilir, yaralanması önlenir. Nöbet çoğunlukla 1-2 dakikada kendiliğinden durur; nöbet sırasında fetal bradikardi olabilir ve anne düzelince çoğunlukla geçer. Bu yüzden nöbet sırasında acil sezaryene koşulmaz.
+2. **Nöbetin tekrarını önlemek:** İlk seçenek **magnezyum sülfattır** (doz, izlem ve toksisite 11.8). Magnezyum, eklampside diazepam ve fenitoinden daha etkilidir; ağır preeklampside eklampsi riskini yaklaşık yarıya indirir. Doğumdan sonra 24 saat sürdürülür.
+3. **Ağır aralıktaki tansiyonu düşürmek** (7.6).
+4. **Anne stabilize edildikten sonra doğum:** Eklampsi doğum endikasyonudur, ama sezaryen endikasyonu değildir; doğum şekli obstetrik duruma göre seçilir.
+
+@DIKKAT Preeklampside sık karıştırılanlar | Ödem tanı ölçütü değildir; proteinüri de zorunlu değildir: uç organ bulgusu yeterlidir.;; Preeklampside plazma hacmi azalmıştır; hipervolemi yoktur.;; Kreatinin sınırı 1,1 mg/dL'dir; 1 mg/dL'nin altı normaldir.;; Nulliparite risk etmenidir, multiparite değildir.;; Eklampsi doğumdan sonra da (çoğunlukla ilk 48 saatte) görülebilir.
+
+## 7.6 Yönetim ve doğum zamanlaması
+### Temel ilke: tedavi doğumdur
+Preeklampsinin kaynağı plasenta olduğu için hastalığı bitiren tek tedavi **doğumdur.** Antihipertansif ilaçlar ve magnezyum sülfat yalnızca anneyi komplikasyonlardan (inme, nöbet) korur; hastalığın gidişini değiştirmez. Yönetimde her zaman iki risk tartılır: gebeliği sürdürmek anneyi ve fetüsü preeklampsinin komplikasyonlarına maruz bırakır, erken doğum ise fetüsü prematüritenin risklerine. Karar gebelik haftasına ve ağır bulgu olup olmamasına göre verilir.
+
+|= Gebelik haftasına göre doğum zamanlaması
+|% 32 68
+| Durum | Yaklaşım
+| **Gebelik hipertansiyonu ya da ağır bulgusu olmayan preeklampsi, <37 hafta** | Hastane ya da yakın ayaktan izlem: tansiyon, belirtiler, haftalık laboratuvar (trombosit, kreatinin, transaminaz), fetüsün iyilik hâli (NST, biyofizik profil, büyüme ultrasonografisi)
+| **Gebelik hipertansiyonu ya da ağır bulgusu olmayan preeklampsi, ≥37 hafta** | Doğum
+| **Ağır bulgulu preeklampsi, ≥34 hafta** | Anne stabilize edilince doğum
+| **Ağır bulgulu preeklampsi, <34 hafta, anne ve fetüs stabil** | Üçüncü basamak merkezde bekleme; kortikosteroid (11.1); bozulma olursa doğum
+| **Eklampsi, HELLP, akciğer ödemi, kontrol edilemeyen tansiyon, ablasyo, fetal ölüm** | Gebelik haftasına bakılmaksızın stabilizasyon sonrası doğum
+
+### Beklenirken hangi bulgular doğumu gerektirir?
+Sınavda iki soru bu konuyu sorar: 3 haftadır preeklampsi nedeniyle izlenen 35 haftalık gebe ve 34 haftayı geçmiş hafif preeklampsili hasta. 34. haftadan sonra fetüsün akciğerleri büyük ölçüde olgunlaştığı için bekleyerek kazanılacak az şey vardır; aşağıdaki bulgulardan biri ortaya çıkarsa en kısa zamanda doğum yaptırılır, çünkü her biri ya anneyi ya fetüsü öldürebilecek bir komplikasyonun başladığını gösterir:
+- ==**Kalıcı baş ağrısı ve görme bozuklukları**== (beyin ödemi, eklampsinin habercisi);
+- ==**Bulantı-kusmayla birlikte şiddetli epigastrik ağrı**== (karaciğer tutulumu, HELLP, kapsül altı hematom);
+- ==**Şiddetli ve devam eden vajinal kanama**== (ablasyo plasenta, 6.2);
+- ==**Anormal biyofizik profil**== ya da anormal NST (fetüs plasental yetmezlikten zarar görmektedir);
+- ağır aralıkta, ilaçla denetlenemeyen tansiyon; trombositlerin 100.000/µL altına düşmesi; kreatininin yükselmesi; akciğer ödemi; eklampsi;
+- doğum eyleminin başlaması ya da membranların yırtılması; ağır büyüme kısıtlılığı ya da oligohidramniyos.
+
+Bu listeye girmeyen bulgular doğumu gerektirmez. ==**Yoğun vajinal akıntı artışı** (ya da vajinal akıntı ve kaşıntı)== preeklampsiyle ilgili değildir; çoğunlukla gebelikte sık görülen vajinal enfeksiyonların (kandidiyaz gibi) ya da fizyolojik akıntı artışının belirtisidir ve yerel tedaviyle yönetilir. Öteki soruda anahtar, ==**erken membran rüptürü (EMR) şüphesini**== doğum endikasyonu saymamıştır: şüphe önce spekulum muayenesi ve testlerle doğrulanır. Kılavuzlar ise 34 haftayı geçmiş preeklampside membran rüptürü kesinleşirse doğumu önerir (Notlar).
+
+### Antihipertansif tedavi
+**Amaç** anneyi inmeden korumaktır, tansiyonu "normale" indirmek değil: aşırı düşürme plasentanın kanlanmasını bozar. ==Ağır aralıktaki tansiyon== (≥160/110 mmHg) 15 dakika içinde doğrulanırsa 30-60 dakika içinde tedavi edilir; hedef yaklaşık 140-150/90-100 mmHg'dır.
+
+|= Gebelikte kullanılan antihipertansifler
+|% 24 40 36
+| İlaç | Kullanım | Ayrıntısı
+| **Labetalol** | Ağır hipertansiyonda damar içi; uzun süreli tedavide ağızdan | α ve β reseptörlerini birlikte bloke eder (10.4)
+| **Nifedipin** (kısa etkili) | Ağır hipertansiyonda ağızdan; uzun süreli tedavide uzun etkili biçimi | Kalsiyum kanal blokeri; magnezyumla birlikte dikkat (11.5)
+| **Hidralazin** | Ağır hipertansiyonda damar içi | Doğrudan arteriyol genişletici; refleks taşikardi, anne hipotansiyonu
+| **Metildopa** | Uzun süreli tedavi (kronik hipertansiyon) | Santral α<sub>2</sub> agonisti; gebelikte en uzun güvenlik deneyimi (10.1)
+| **ACE inhibitörleri, anjiyotensin reseptör blokerleri** | **Gebelikte kontrendike** | Fetüste böbrek gelişim bozukluğu, oligohidramniyos, kafatası kemiklerinde gelişim kusuru
+
+**Diüretikler** plazma hacmi zaten azalmış olduğu için rutin kullanılmaz; yalnızca akciğer ödeminde verilir. Sıvı tedavisi de kısıtlı tutulur (saatte yaklaşık 80 mL), çünkü kılcal sızıntı nedeniyle verilen sıvı kolayca akciğerde birikir.
+
+### Doğumdan sonra
+- Magnezyum sülfat doğumdan sonra 24 saat sürdürülür; tansiyon en az 72 saat yakından izlenir. Tansiyon doğumdan sonraki 3-6. günlerde, dokudaki sıvının damar içine dönmesiyle yeniden yükselebilir.
+- Preeklampsi doğumdan sonra 6 haftaya kadar ilk kez başlayabilir; lohusada baş ağrısı ve görme bozukluğu ciddiye alınır.
+- **Uzun dönem risk:** Preeklampsi geçiren kadının ileride kronik hipertansiyon, iskemik kalp hastalığı ve inme riski yaklaşık iki kat artar. Gebelik, annenin damarları için bir "zor test" işlevi görür; bu kadınlar yıllık tansiyon ve kardiyovasküler risk izlemine alınır.
+- Sonraki gebelikte preeklampsi riski artmıştır; 12-16. haftalarda düşük doz aspirin başlanır (7.3).
+
+@KLINIK Tansiyonu yüksek gebe | 20. haftadan sonra 140/90 mmHg ve üzerinde tansiyonu olan her gebeyi baş ağrısı, görme bozukluğu, epigastrik ağrı ve nefes darlığı yönünden sorgulayın.;; İdrarda protein, tam kan sayımı (trombosit), kreatinin ve transaminazları isteyin; proteinüri yoksa preeklampsiyi dışlamayın.;; 160/110 mmHg ve üzerindeki tansiyonu 15 dakika içinde doğrulayıp 30-60 dakika içinde tedavi edin.;; Ağır bulguda magnezyum sülfat başlayın; patella refleksini, solunum sayısını ve idrar çıkışını izleyin (11.8).;; 20. haftadan önce preeklampsi görürseniz molar gebeliği araştırın.
+
+@MIT
+"Ödem preeklampsinin tanı ölçütüdür." | Ödem normal gebeliklerin çoğunda görülür ve tanı ölçütlerinden çıkarılmıştır.
+"Proteinüri yoksa preeklampsi tanısı konmaz." | Proteinüri olmadan da trombositopeni, böbrek ya da karaciğer tutulumu, akciğer ödemi veya beyin-göz belirtileriyle tanı konur.
+"Proteinüri ne kadar fazlaysa hastalık o kadar ağırdır." | Proteinürinin miktarı ağırlık ölçütü değildir; ağırlığı tansiyon ve uç organ bulguları belirler.
+"Preeklampside dolaşan kan hacmi artmıştır." | Plazma hacmi azalmıştır; sıvı damar dışına sızar ve kan koyulaşır.
+"Preeklampsi doğumla birlikte hemen biter." | Çoğunlukla günler içinde düzelir, ama doğumdan sonra 6 haftaya kadar başlayabilir ve eklampsi lohusalıkta da görülür.
+"Tansiyon ilaçla düşürülünce hastalık geriler." | Antihipertansif inmeyi önler ama hastalığı durdurmaz; tek kesin tedavi plasentanın doğurtulmasıdır.
+"Preeklampsi yalnız yaşayan fetüsü olan uterus içi gebeliklerde olur." | Fetüs gerekli değildir (mol); karın içi gebelikte de görülür; gerekli olan trofoblast dokusudur.
+@/MIT
+
+### Ayırt etme tabloları
+|= HELLP sendromu ile benzerlerinin ayırımı
+|% 20 20 20 20 20
+| Özellik | HELLP | Gebeliğin akut yağlı karaciğeri | TTP | HUS
+| **Zaman** | Üçüncü trimester ya da doğum sonrası | Üçüncü trimester | Herhangi bir dönem | Sıklıkla doğum sonrası
+| **Hipertansiyon** | Çoğunlukla var | Olguların yarısında | Nadir | Sık
+| **Ön plandaki bulgu** | Trombositopeni, karaciğer enzimi artışı | Karaciğer yetmezliği, **hipoglisemi,** belirgin pıhtılaşma bozukluğu | **Nörolojik bulgular,** ağır trombositopeni | **Böbrek yetmezliği**
+| **Ayırıcı ipucu** | Glukoz ve ADAMTS13 normal | Glukoz düşük, amonyak yüksek, INR uzun | ADAMTS13 <%10 | Kreatinin belirgin yüksek, kompleman bozukluğu
+| **Doğumla düzelme** | Evet | Evet | Hayır (plazmaferez) | Hayır
+
+|= Preeklampsinin sayıları
+|% 50 50
+| Bilgi | Değer
+| Sıklık | Gebeliklerin yaklaşık %4,6'sı
+| Türkiye'de doğrudan anne ölümü nedeni olarak sırası | Kanamadan sonra ikinci
+| Tanıda tansiyon eşiği / ağır aralık | ≥140/90 (4 saat arayla iki kez) / ≥160/110
+| Proteinüri | ≥300 mg/24 saat ya da protein/kreatinin ≥0,3
+| Trombosit | <100.000/µL
+| Kreatinin | >1,1 mg/dL ya da iki katına çıkma
+| Transaminaz | Normalin en az iki katı
+| Spiral arterlerin yeniden yapılanmasının bitişi | 18-20. hafta
+| Ailede öykü olan ilk gebede risk | 2-5 kat
+| Kronik hipertansiyonda süperempoze preeklampsi | %13-40
+| Belirti gösteren hasta oranı | Yaklaşık %25
+| Doğumdan sonra preeklampsinin başlayabileceği süre | 6-8 hafta
+| Aspirine başlama zamanı | 16. haftadan önce (ideal 12. hafta)
+
+@YENISORULAR
+@YENISORU
+T: Antianjiyogenik denge
+S: Preeklamptik gebede normal gebeye göre dolaşımda aşağıdaki değişikliklerden hangisi beklenir?
+A) sFlt-1 azalır, PlGF artar
+B) sFlt-1 artar, serbest PlGF azalır
+C) VEGF artar, soluble endoglin azalır
+D) Renin ve aldosteron artar
+E) Plazma hacmi artar
+D: B
+X: B doğrudur. İskemik plasenta VEGF reseptörünün dolaşan parçası olan sFlt-1'i fazla salar; sFlt-1 serbest VEGF ve PlGF'yi yakalar, bu yüzden ölçülen serbest PlGF düşer. Bu dengesizlik endotel disfonksiyonunun başlangıcıdır.
+X: A tam tersidir. C yanlıştır: serbest VEGF azalır, soluble endoglin artar. D yanlıştır: preeklampside renin-anjiyotensin-aldosteron sistemi normal gebeliğe göre baskılanmıştır. E yanlıştır: sıvı damar dışına sızdığı için plazma hacmi azalır.
+T: Spiral arterlerdeki kusur
+S: Preeklampsinin birinci aşamasındaki temel plasental bozukluk aşağıdakilerden hangisidir?
+A) Trofoblastın miyometriyumu aşarak seroza ulaşması
+B) Trofoblastın spiral arterlerin miyometriyal bölümüne geçememesi
+C) Spiral arterlerin aşırı genişleyip kanaması
+D) Umbilikal arterin tek olması
+E) Plasentanın alt segmente yerleşmesi
+D: B
+X: B doğrudur. Preeklampside sitotrofoblast spiral arterin yalnızca desidual bölümüne girer; miyometriyal bölüm kaslı ve dar kalır, damar direnci yüksek kalır ve plasental hipoperfüzyon gelişir.
+X: A plasenta perkretanın tanımına yakındır ve aşırı, değil eksik invazyon gösterir. C tersine bir durumdur. D tek umbilikal arter fetal anomalilerle ilişkilidir. E plasenta previadır (6.1).
+T: Aspirinle korunma
+S: Önceki gebeliğinde erken başlangıçlı ağır preeklampsi geçirmiş bir kadın yeniden gebe kalmıştır. Bu gebelikte preeklampsiden korunmak için en uygun yaklaşım aşağıdakilerden hangisidir?
+A) 30. haftadan sonra tuz kısıtlaması
+B) 12-16. haftalarda düşük doz aspirine başlamak
+C) 28. haftadan itibaren diüretik vermek
+D) İkinci trimesterde yüksek doz C ve E vitamini
+E) Gebelik boyunca yatak istirahati
+D: B
+X: B doğrudur. Düşük doz aspirin trombosit tromboksan A2 yapımını baskılar; spiral arterlerin yeniden yapılanması 18-20. haftalarda tamamlandığı için 16. haftadan önce başlanır ve 36. haftaya dek sürdürülür.
+X: Tuz kısıtlaması (A), diüretik (C), antioksidan vitaminler (D) ve yatak istirahati (E) preeklampsiyi önlemez; diüretik plazma hacmini daha da azaltabilir.
+T: Gebelikte kontrendike antihipertansif
+S: Kronik hipertansiyonu olan ve gebe kalmayı planlayan kadında aşağıdaki ilaçlardan hangisi gebelik öncesinde değiştirilmelidir?
+A) Metildopa
+B) Labetalol
+C) Uzun etkili nifedipin
+D) Enalapril
+E) Hidralazin
+D: D
+X: D doğrudur. ACE inhibitörleri (ve anjiyotensin reseptör blokerleri) özellikle ikinci ve üçüncü trimesterde fetüsün böbrek gelişimini bozar; oligohidramniyos ve kafatası kemiklerinde gelişim kusuruna yol açar. Gebelik planlayan kadında gebelikte güvenli bir ilaçla değiştirilir.
+X: Metildopa (A), labetalol (B), nifedipin (C) ve hidralazin (E) gebelikte kullanılan antihipertansiflerdir.
+T: Eklampside ilk adım
+S: 38 haftalık preeklampsili gebe doğumhanede genel tonik-klonik nöbet geçiriyor; nöbet sırasında fetal kalp atımı 90/dk'ya iniyor. İlk yapılması gereken aşağıdakilerden hangisidir?
+A) Acil sezaryen
+B) Hastayı yan yatırıp havayolunu korumak, ardından magnezyum sülfat vermek
+C) Damar içi diazepam vermek ve izlemek
+D) Bilgisayarlı beyin tomografisi çektirmek
+E) Oksitosinle doğumu hızlandırmak
+D: B
+X: B doğrudur. İlk öncelik anneyi korumaktır: yan yatırma (aspirasyon ve vena kava basısını önler), havayolu ve oksijen. Nöbetin tekrarını önlemek için ilk seçenek magnezyum sülfattır. Nöbet sırasındaki fetal bradikardi anne düzelince çoğunlukla geçer.
+X: A yanlıştır: stabil olmayan anneye acil sezaryen yapılmaz; doğum stabilizasyondan sonra planlanır. C yanlıştır: magnezyum sülfat eklampside diazepamdan daha etkilidir. D ancak atipik tabloda (lateralizan bulgu, geç ya da tekrarlayan nöbet) gerekir. E stabilizasyondan önce yapılmaz.
+@/YENISORU
+
+@OZET
+- Kronik hipertansiyon: gebelikten önce ya da 20. haftadan önce; doğumdan sonra düzelmez. Gebelik hipertansiyonu: 20. haftadan sonra, proteinüri ve uç organ hasarı yok, 12 hafta içinde düzelir. Preeklampsi: 20. haftadan sonra hipertansiyon + proteinüri ya da uç organ hasarı. Süperempoze: kronik hipertansiyonda %13-40.
+- Preeklampsi için plasenta (canlı trofoblast) gereklidir, fetüs gerekli değildir; plasenta doğunca günler içinde düzelir, nadiren doğumdan 6-8 hafta sonra başlar.
+- Birinci aşama: trofoblast spiral arterlerin miyometriyal bölümüne geçemez, damar dar kalır, plasenta iskemiktir. İkinci aşama: sFlt-1 ve sEng artar, serbest VEGF ve PlGF azalır, endotel disfonksiyonu gelişir.
+- Hipertansiyonun nedeni yaygın vazospazmdır; plazma hacmi azalmıştır (hipervolemi yok), renin-aldosteron baskılanmıştır.
+- Risk: nulliparite, önceki preeklampsi, >40/<18 yaş, aile öyküsü, kronik hipertansiyon, böbrek ve otoimmün hastalık, DM, çoğul gebelik, obezite, hidrops, polihidramniyos, mol, yeni partner, IVF. Multiparite risk etmeni değildir.
+- Tanı: ≥140/90 (4 saat arayla iki kez) + proteinüri ≥300 mg/24 saat ya da trombosit <100.000, kreatinin >1,1, transaminaz ≥2 kat, akciğer ödemi, beyin-göz belirtileri. Kreatinin <1 mg/dL normaldir.
+- Şiddetli preeklampsi: ≥160/110 + uç organ bulgusu; en önemli uyarıcı bulgu kan basıncının artmasıdır. Ödem ve proteinüri miktarı ağırlık ölçütü değildir.
+- HELLP: hemoliz, karaciğer enzimi yüksekliği, trombositopeni; karaciğer yetmezliği ve rüptürü gelişebilir. Pupillerde fiks dilatasyon HELLP bulgusu değildir.
+- Eklampsi: preeklampside yeni nöbet; ilk adım anneyi korumak, nöbet önleme magnezyum sülfat, sonra doğum.
+- 34 hafta üzerinde doğum endikasyonları: kalıcı baş ağrısı ve görme bozukluğu, bulantı-kusmayla epigastrik ağrı, şiddetli vajinal kanama, anormal biyofizik profil. Vajinal akıntı artışı ve (anahtara göre) EMR şüphesi doğum endikasyonu değildir.
+@/OZET
+
+@SORULAR
