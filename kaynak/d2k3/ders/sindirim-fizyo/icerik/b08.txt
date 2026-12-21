@@ -1,0 +1,189 @@
+# 8 | Vücut sıcaklığının düzenlenmesi ve ateş | s8
+@KANCA Ateşi 39 dereceye çıkmakta olan hasta yorganın altında titrer ve "donuyorum" der. Birkaç saat sonra ateşi düşmeye başladığında ise terler ve üstünü açar. Vücudu ısınırken üşümesi, soğurken terlemesi çelişki değildir: hipotalamustaki termostatın ayarı değişmiştir ve vücut o ayarı yakalamaya çalışmaktadır. || Sindirim Fizyolojisi-5 sunumu: Vücut sıcaklığının düzenlenmesi ve ateş
+@KAVRAMLAR
+İç sıcaklık | Vücudun derin dokularının sıcaklığı; çok dar sınırda sabit tutulur.
+Deri sıcaklığı | Çevreyle birlikte değişen yüzey sıcaklığı; ısının dışarı verilebilmesini belirler.
+Işıma (radyasyon) | Isının, temas olmadan kızılötesi dalga ile çevredeki cisimlere yayılması.
+İletim (kondüksiyon) | Isının doğrudan değen havaya ya da cisme geçmesi.
+Konveksiyon | Isınan havanın akımla uzaklaşması ve yerine serin havanın gelmesi.
+Preoptik alan | Hipotalamusun ön bölümündeki, kanın sıcaklığını ölçen termostat.
+Ayar noktası | Isı üretimi ile kaybının eşitlendiği, vücudun ulaşmaya çalıştığı sıcaklık.
+Kimyasal termojenez | Kas kasılması olmadan, metabolizma hızlandırılarak ısı üretilmesi.
+Piloereksiyon | Kılların dikleşmesi ("tüylerin diken diken olması").
+Pirojen | Ayar noktasını yükselterek ateş yapan madde.
+Aklimatizasyon | Haftalar içinde sıcağa ya da soğuğa alışma.
+@/KAVRAMLAR
+Bu konudan incelenen sınavlarda soru çıkmadı; sunumda ayrıntılı işlendiği için bölüm aynı derinlikte yazıldı.
+
+## 8.1 Normal sıcaklık
+İç sıcaklık sağlıklı kişide yalnızca ±0,6 °C oynar. Çıplak bir insan kuru havada 13 °C ile 54 °C arasındaki ortamlarda bile iç sıcaklığını 36-37,8 °C arasında tutabilir. Deri sıcaklığı ise çevreyle birlikte iner çıkar; ayarlanan değil, ayarlamada kullanılan yüzeydir.
+
+|= Ölçüm yerine göre olağan değerler
+|% 50 50
+| Yer | Sıcaklık
+| Koltuk altı | 36,0-36,5 °C
+| Ağız | 36,5-37,0 °C
+| Rektum, kulak zarı | 37,0-37,5 °C (ağızdakinden yaklaşık 0,6 °C yüksek)
+| Skrotum | 32-34 °C (sperm yapımı için gereklidir)
+
+Sıcaklık sabah erken en düşüktür; ağır egzersiz, heyecan ve sıcak ortam yükseltir.
+
+@GORSEL ad5_21.jpg | 0.52 | Vücut sıcaklığının normal değerleri. (Sindirim Fizyolojisi-5 sunumu)
+
+## 8.2 Isının üretilmesi ve kaybı
+Vücut sıcaklığı bir hesap dengesidir: üretim kaybı aşarsa yükselir, kayıp üretimi aşarsa düşer.
+
+### Üretim
+Isı metabolizmanın yan ürünüdür. Dinlenmede başlıca **karaciğer, beyin ve kalpte**, hareket ederken **kasta** oluşur. Üretimi artıranlar: bazal metabolizma, kas etkinliği (titreme dahil), **tiroksin**, büyüme hormonu ve testosteron, **adrenalin, noradrenalin ve sempatik uyarı**, hücre sıcaklığının kendisi (ısınan hücrede tepkimeler hızlanır) ve besinlerin sindirimi için harcanan enerji.
+
+### Isının deriye ulaşması
+Isı içeride üretilir, dışarıda kaybedilir; arada ısıyı kötü ileten bir yalıtkan, **deri altı yağı** vardır (yağ ısıyı öteki dokuların üçte biri kadar iletir). Isı bu tabakayı **kanla** aşar.
+
+Derinin altındaki venöz ağa gelen kan, kalp debisinin **%0'ı ile %30'u** arasında değişebilir. Damarlar tümüyle daraldığında ile tümüyle genişlediğinde deriye ulaşan ısı arasında **8 kat** fark vardır. Deri bu yüzden, vanası ayarlanabilen bir **radyatör** gibi çalışır; vanayı hipotalamus, sempatik sinirlerle açıp kapatır.
+
+@GORSEL ad5_27.jpg | 0.46 | Ortam sıcaklığına göre deriden ısı iletimi: damarlar genişledikçe yaklaşık 8 kat artar. (Sindirim Fizyolojisi-5 sunumu)
+
+### Isının deriden ayrılması
+|= Isı kaybının dört yolu (oda sıcaklığında, çıplak ve oturan kişi)
+|% 26 18 56
+| Yol | Payı | Nasıl olur?
+| **Işıma** | **%60** | Vücut çevresindeki cisimlerden sıcaksa onlara dalga biçiminde ısı verir
+| **Buharlaşma** | **%22** | Her gram su buharlaşırken 0,58 kalori götürür; terlemeden de günde 600-700 ml su buharlaşır
+| Havaya iletim | %15 | Deriye değen hava ısınır; hava akımı (konveksiyon) onu uzaklaştırdıkça sürer
+| Cisimlere iletim | %3 | Sandalye, yatak gibi değen cisimlere
+
+**Ortam deriden sıcaksa** ilk üç yol tersine çalışır ve vücut ısı **kazanır**; ısı atmanın tek yolu **buharlaşma** kalır. Nemli havada ter buharlaşamadığı için aynı sıcaklık çok daha tehlikelidir.
+
+@GORSEL ad5_28.jpg | 0.5 | Vücuttan ısı kaybının yolları ve payları. (Sindirim Fizyolojisi-5 sunumu)
+
+## 8.3 Terleme
+Preoptik alan ısındığında uyarı omuriliğe, oradan sempatik sinirlerle ter bezlerine iner. Bu lifler bir istisnadır: **sempatik** oldukları hâlde uçlarından noradrenalin değil **asetilkolin** salgılarlar.
+
+Ter iki aşamada yapılır, tükürüğe benzer (4.2):
+1. Derindeki kıvrımlı bölüm, proteini olmayan ama iyonları plazmaya benzeyen **birincil salgı** yapar.
+2. Kanalda **sodyum ve klor** geri emilir. Sonuç hıza bağlıdır:
+- **Yavaş terlemede** neredeyse hepsi geri emilir (litrede 5 mEq'e iner); üre, laktik asit ve potasyum yoğunlaşır.
+- **Hızlı terlemede** geri emilime zaman kalmaz; sodyum ve klor 50-60 mEq'e çıkar ve tuz kaybı büyür.
+
+**Sıcağa alışma:** İlk günlerde terle günde 15-30 gram tuz kaybedilir. 4-6 hafta sonra bu miktar 3-5 grama iner; kaybedilen tuz **aldosteronu** artırmış, aldosteron da ter kanalında sodyum emilimini güçlendirmiştir. En yüksek terleme hızı da artar.
+
+@GORSEL ad5_31.jpg | 0.4 | Ter bezi: derin bölümde birincil salgı, kanalda sodyum ve klorün emilmesi. (Sindirim Fizyolojisi-5 sunumu)
+
+## 8.4 Hipotalamusun termostatı
+### Algılayıcılar
+- **Preoptik alan (ön hipotalamus):** Beyne gelen kanın sıcaklığını ölçer. Sıcağa duyarlı nöronları, soğuğa duyarlı olanların yaklaşık **üç katıdır.** Bu bölge ısıtılınca hemen terleme başlar, deri damarları genişler ve ısı üretimi kısılır.
+- **Deri:** Hem sıcak hem soğuk alıcısı vardır; soğuk alıcıları çok daha fazladır. Derinin görevi vücudu soğumaya karşı **önceden** uyarmaktır.
+- **Derin dokular:** Omurilik, karın organları ve büyük venlerin çevresindeki alıcılar da başlıca **soğuğa** duyarlıdır.
+
+Algılayıcıların görev paylaşımı anlamlıdır: aşırı ısınmayı beyin, soğumayı çevre erkenden haber verir.
+
+### Bütünleştirme
+Preoptik alandan ve çevreden gelen haberler **arka hipotalamusta** birleştirilir; ısı atma ya da ısı üretme kararı burada düzenlenir.
+
+### Ayar noktası: 37,1 °C
+İç sıcaklık **37,1 °C**'nin üstüne çıkınca terleme hızla artar ve kayıp üretimi geçer; altına inince üretim artar ve kaybı geçer. İki durumda da sıcaklık bu değere geri döner. Bütün düzenleme, vücudu bu **ayar noktasında** tutmaya yöneliktir.
+
+@GORSEL ad5_46.jpg | 0.52 | Isı üretimi ve buharlaşmayla kayıp eğrileri 37,1 °C'de kesişir: ayar noktası. (Sindirim Fizyolojisi-5 sunumu)
+
+## 8.5 Sıcakta ve soğukta yapılanlar
+|= Karşıt iki program
+|% 50 50
+| Vücut sıcakken | Vücut soğukken
+| **Damar genişlemesi:** arka hipotalamustaki sempatik merkez baskılanır, ısı aktarımı 8 kata çıkar | **Damar daralması:** aynı merkez uyarılır, ısı içeride tutulur
+| **Terleme:** 1 °C'lik artış, bazal ısı üretiminin 10 katını atabilecek terleme başlatır | **Piloereksiyon:** hayvanda yalıtkan hava tabakasını kalınlaştırır; insanda etkisizdir
+| **Isı üretiminin kısılması:** titreme ve kimyasal termojenez durur | **Isı üretiminin artırılması:** titreme, kimyasal termojenez, tiroksin
+
+**Titreme.** Merkezi, arka hipotalamusun üçüncü ventriküle yakın **dorsomedyal** bölümündedir. Preoptik alan sıcakken onu **susturur**; deri ve omurilikten gelen soğuk haberi **uyarır.** Kas tonusu belirli bir düzeyi aşınca titreme başlar ve ısı üretimi 4-5 katına çıkabilir.
+
+**Kimyasal termojenez.** Noradrenalin ve adrenalin metabolizmayı doğrudan hızlandırır. En etkili olduğu yer **kahverengi yağdır**: burada mitokondri, enerjiyi ATP yerine doğrudan ısıya çevirir. Erişkinde bu doku azdır ve katkısı %10-15'tir; titreyemeyen yenidoğanda ise ısı üretimini iki katına çıkarabilir.
+
+**Tiroksin** haftalar süren soğukta devreye girer: TRH ve TSH artar, bez büyür, bazal metabolizma yükselir. Dakikalar içinde etkisi yoktur.
+
+## 8.6 Ateş ve sıcak çarpması
+Ateş, ısı düzeninin bozulması değil, **ayar noktasının yükseltilmesidir.** Nedenleri arasında enfeksiyon, doku yıkımı, romatizmal hastalıklar, hipotalamusu etkileyen tümör ve ameliyatlar vardır.
+
+### Bakteriden ateşe
+1. Bakterinin yapısındaki **endotoksin** (lipopolisakkarit) kana ya da dokuya geçer. Bu maddeye dışarıdan geldiği için ekzojen pirojen denir.
+2. Lökositler, makrofajlar ve doğal öldürücü hücreler onu yutar ve **IL-1, IL-6, TNF-α ve interferon** salar: **endojen pirojenler.**
+3. IL-1 hipotalamusta araşidonik asitten **prostaglandin E<sub>2</sub>** yapımını artırır; bu işi **siklooksijenaz** enzimi yürütür.
+4. **Prostaglandin E<sub>2</sub>** ayar noktasını yükseltir. IL-1 kana verildikten sonra ateş 8-10 dakikada başlar.
+
+**Aspirin ve parasetamol** siklooksijenazı engeller, prostaglandin azalır, ayar noktası iner. Ateşi olmayan kişide sıcaklığı düşürmezler, çünkü indirecekleri yükselmiş bir ayar yoktur. Aspirinin mideye zararı da aynı enzimden gelir: mukozayı koruyan prostaglandinler de azalır (4.4).
+
+@GORSEL ad5_50.jpg | 0.4 | IL-1'in siklooksijenaz aracılığıyla araşidonik asitten PGE<sub>2</sub> yapımını artırması. (Sindirim Fizyolojisi-5 sunumu)
+
+### Üşüme ve kriz
+**Yükselirken:** Ayar 39 °C'ye çekilmiş, vücut 37 °C'dedir. Hipotalamusa göre vücut **soğuktur**; damarlar daralır, deri soğuk ve soluktur, tüyler diken diken olur, adrenalin artar, hasta **titrer.** Sıcaklık yeni ayara ulaşınca üşüme geçer, hasta kendini ne sıcak ne soğuk duyar.
+
+**Düşerken (kriz):** Etken ortadan kalkar, ayar birden 37 °C'ye iner. Bu kez vücut **sıcaktır**; damarlar genişler, deri kızarır ve **bol terleme** olur.
+
+@GORSEL ad5_51.jpg | 0.55 | Ayar noktasının birden yükselip düşmesi: önce üşüme ve titreme, sonra damar genişlemesi ve terleme. (Sindirim Fizyolojisi-5 sunumu)
+
+### Sıcak çarpması ateş değildir
+Sıcak çarpmasında ayar noktası **normaldir**; sorun, sıcak ve nemli ortamda ısının atılamamasıdır. İç sıcaklık 40,5-42 °C'ye çıkınca baş dönmesi, deliryum ve bilinç kaybı gelişir. Prostaglandin yolu devrede olmadığı için ateş düşürücü ilaç işe yaramaz; hasta **dışarıdan soğutulur.**
+
+|= Yüksek sıcaklığın iki nedeni
+|% 28 36 36
+| Özellik | Ateş | Sıcak çarpması
+| Ayar noktası | **Yükselmiş** | Normal
+| Neden | Pirojen, PGE<sub>2</sub> | Isının atılamaması
+| Yükselirken | Titreme, soluk deri | Kızarık deri, terleme yetersizleşir
+| Aspirin, parasetamol | **Etkili** | Etkisiz
+| Tedavi | Nedene yönelik; ateş düşürücü | Hızla soğutma
+
+@YENISORULAR
+@YENISORU
+T: Çölde ısı kaybı
+S: Ortam sıcaklığının 42 °C olduğu kuru bir günde vücudun ısı kaybedebildiği tek yol hangisidir?
+A) Işıma
+B) Havaya iletim
+C) Konveksiyon
+D) Buharlaşma
+E) Cisimlere iletim
+D: D
+X: D doğrudur. Çevre deriden sıcak olduğu için ısı ancak terin buharlaşmasıyla uzaklaşır.
+X: A, B, C ve E yanlıştır: bu yollar ısıyı sıcaktan soğuğa taşır; çevre daha sıcakken vücuda ısı kazandırır.
+T: Titreyen ateşli hasta
+S: Zatürresi olan hastanın ateşi yükselirken üşümesi ve titremesi nasıl açıklanır?
+A) Vücut sıcaklığı ayar noktasını aşmıştır
+B) Ayar noktası yükselmiştir, vücut sıcaklığı henüz onun altındadır
+C) Deri damarları genişlemiştir
+D) Preoptik alandaki sıcağa duyarlı nöronlar uyarılmıştır
+E) Aldosteron artmıştır
+D: B
+X: B doğrudur. Vücut yeni ayara göre soğuk sayılır; ısıyı tutma ve üretme programı çalışır.
+X: A yanlıştır: kriz evresini anlatır, terleme olurdu. C ve D yanlıştır: ikisi de ısı atma yanıtıdır. E yanlıştır: aldosteron tuz dengesiyle ilgilidir.
+T: Ateşin aracısı
+S: İnterlökin-1'in hipotalamustaki ayar noktasını yükseltmesine doğrudan aracılık eden madde hangisidir?
+A) Histamin
+B) Prostaglandin E<sub>2</sub>
+C) Bradikinin
+D) Serotonin
+E) Nitrik oksit
+D: B
+X: B doğrudur. IL-1 siklooksijenaz yoluyla PGE<sub>2</sub> yapımını artırır; aspirin bu basamağı engelleyerek ateşi düşürür.
+X: A, C, D ve E yanlıştır: iltihap, ağrı ve damar yanıtlarında görev alırlar, ama termostatın ayarını değiştiren aracı değildirler.
+T: Titreme merkezi
+S: Titremenin birincil motor merkezi nerededir?
+A) Ön hipotalamusun preoptik alanı
+B) Arka hipotalamusun dorsomedyal bölümü
+C) Ventromedyal çekirdek
+D) Medulla oblongata
+E) Beyincik
+D: B
+X: B doğrudur. Merkez üçüncü ventriküle yakındır; preoptik alandan gelen sıcak iletisiyle susar, deri ve omurilikten gelen soğuk iletisiyle uyarılır.
+X: A yanlıştır: preoptik alan termostattır ve titremeyi baskılar. C yanlıştır: tokluk merkezidir (7.1). D ve E yanlıştır: hareketin yürütülmesine katılırlar, titreme merkezi değildirler.
+@/YENISORU
+
+@OZET
+- İç sıcaklık ±0,6 °C oynar; rektal ölçüm ağızdakinden 0,6 °C yüksektir.
+- **Isı kaybı:** ışıma %60, buharlaşma %22, havaya iletim %15, cisimlere %3. Ortam deriden sıcaksa tek yol **buharlaşmadır.**
+- **Deri kan akımı** kalp debisinin %0-30'udur; damar daralması ile genişlemesi arasında 8 kat ısı iletimi farkı vardır.
+- **Ter bezleri** sempatik ama kolinerjiktir. Sıcağa alışmada **aldosteron** tuz kaybını 15-30 gramdan 3-5 grama indirir.
+- **Preoptik alan** termostattır (sıcağa duyarlı nöron çok); arka hipotalamus bütünleştirir; **ayar noktası 37,1 °C.**
+- **Titreme merkezi** arka hipotalamusun dorsomedyal bölümüdür; ısı üretimini 4-5 kat artırır.
+- **Ateş:** endotoksin → IL-1 → **PGE<sub>2</sub>** → ayar noktası yükselir. Yükselirken titreme, krizde terleme. Aspirin siklooksijenazı engeller.
+- **Sıcak çarpmasında** ayar normaldir; soğutma gerekir.
+@/OZET
+
+@SORULAR

@@ -1,0 +1,178 @@
+# 7 | Besin alımının düzenlenmesi | s7
+@KANCA Günde yalnız bir dilim ekmek kadar fazla enerji almak, on yılda onlarca kilo demektir. Çoğu insanın ağırlığı buna karşın yıllarca birkaç kilo içinde kalır. Beyin, midenin doluluğunu dakika dakika, yağ deposunun büyüklüğünü ise ay ay izler ve iştahı buna göre ayarlar; bu hesabın yapıldığı yer hipotalamusta toplu iğne başı kadar bir çekirdektir. || Sindirim Fizyolojisi-5 sunumu: Beslenmenin düzenlenmesi
+@KAVRAMLAR
+Oreksijenik ve anoreksijenik | İştahı açan (oreksijenik) ve iştahı kesen (anoreksijenik) madde.
+Hiperfaji ve afaji | Aşırı yeme ve yemeyi bırakma.
+Arkuat çekirdek | Hipotalamusun tabanındaki, kandaki hormonları algılayan çekirdek; iştahın terazisi.
+Paraventriküler çekirdek | Arkuat çekirdekten gelen emri yeme davranışına ve enerji harcamasına çeviren çekirdek.
+POMC | Proopiyomelanokortin; parçalanınca α-MSH veren öncül protein.
+α-MSH | Hipotalamusta iştahı kesen peptit (derideki etkisi melanin artışıdır).
+CART | Kokain ve amfetaminle düzenlenen transkript; POMC nöronunun iştahı kesen ikinci ürünü.
+NPY ve AgRP | Nöropeptit Y ve aguti ilişkili peptit; iştahı açan nöronun iki ürünü.
+MCR-3 ve MCR-4 | α-MSH'nin bağlandığı melanokortin reseptörleri; uyarılmaları iştahı keser.
+Leptin | Yağ hücresinin salgıladığı, yağ deposunun büyüklüğünü beyne bildiren hormon.
+Ghrelin | Midenin açken salgıladığı, iştahı açan hormon.
+@/KAVRAMLAR
+
+## 7.1 Enerji dengesi ve hipotalamusun merkezleri
+Alınan enerji harcanandan fazlaysa fark yağ olarak depolanır (yaklaşık her 9,3 kalori için 1 gram yağ); azsa depolardan karşılanır. Bir gram yağ 9,3, karbonhidrat 4,1, protein 4,35 kalori sağlar.
+
+**Açlık** besine duyulan genel gereksinimdir ve midede kasılmalarla birlikte gelir. **İştah** belirli bir yiyeceğe yönelen istektir. **Tokluk** yemeyi sonlandıran doygunluktur.
+
+### İki klasik merkez
+- **Lateral hipotalamus, beslenme merkezidir.** Uyarılınca hayvan aşırı yer; hasarlanınca yemeyi bırakır ve açlıktan ölebilir.
+- **Ventromedyal çekirdek, tokluk merkezidir.** Uyarılınca hayvan önündeki yemeği bırakır; hasarlanınca durmadan yer ve şişmanlar.
+
+Kan glikozunun yükselmesi tokluk merkezindeki nöronları hızlandırır, beslenme merkezindekileri yavaşlatır.
+
+### Hipotalamus neyi dinler?
+1. **Sindirim kanalından sinirle gelen haber:** midenin gerilmesi (vagus).
+2. **Kandaki besinler:** glikoz, aminoasit, yağ asidi.
+3. **Hormonlar:** ghrelin, CCK, peptit YY, GLP-1, insülin, leptin.
+4. **Beyin kabuğu:** görme, koku, tat, alışkanlık.
+
+@GORSEL ad5_07.jpg | 0.55 | Besin alımının geri bildirim yolları: midede gerilme ve ghrelin, bağırsak hormonları, pankreasta insülin, yağ dokusunda leptin. (Sindirim Fizyolojisi-5 sunumu)
+
+|= İştahı etkileyen maddeler
+|% 50 50
+| İştahı kesenler (anoreksijenik) | İştahı açanlar (oreksijenik)
+| ==**α-MSH, CART**== | ==**NPY, AgRP**==
+| Leptin, insülin | ==**Ghrelin**==
+| CCK, peptit YY, GLP-1 | Oreksin, endorfin, galanin
+| Serotonin, noradrenalin, CRH | Endokanabinoitler, kortizol, MCH
+
+## 7.2 Arkuat çekirdek: iki karşıt nöron
+İştahın son kararı, arkuat çekirdekteki iki nöron grubunun yarışmasıyla verilir. Aynı hormon birini uyarırken ötekini baskılar; terazinin bir kefesi inerken öbürü kalkar.
+
+### POMC/CART nöronu: iştahı keser
+1. ==Nöron, **POMC** yanında **CART** da üretir.==
+2. POMC parçalanır ve ==**α-MSH**== oluşur.
+3. ==α-MSH, **paraventriküler çekirdekteki** nöronların **melanokortin reseptörlerine**== (MCR-3 ve MCR-4) bağlanır.
+4. Sonuç: ==**besin alımı azalır**==, sempatik etkinlik ve **enerji harcaması artar.**
+
+### NPY/AgRP nöronu: iştahı açar
+1. Nöron **NPY** ve **AgRP** üretir.
+2. **AgRP, melanokortin reseptörünün doğal engelleyicisidir**; α-MSH'nin yerini tutup onu etkisiz bırakır. NPY ise kendi reseptörüyle iştahı doğrudan açar.
+3. Sonuç: ==**besin alımı artar, enerji harcaması azalır.**==
+
+"AgRP nöronu uyarılınca besin alımı azalır ve enerji harcaması artar" ifadesi iki nöronun etkisini yer değiştirmiştir ve yanlıştır.
+
+### Kim hangi nöronu uyarır?
+|= Arkuat çekirdeğin iki nöronu
+|% 30 35 35
+| Özellik | POMC/CART | NPY/AgRP
+| Uyaran | Leptin, insülin, CCK | ==**Ghrelin**==, açlık
+| Baskılayan | Açlık | Leptin, insülin, peptit YY
+| Ürün | ==α-MSH, CART== | NPY, AgRP
+| Melanokortin reseptörü | ==Uyarılır== | Engellenir
+| Besin alımı | ==**Azalır**== | ==**Artar**==
+| Enerji harcaması | Artar | Azalır
+
+@GORSEL ad5_13.jpg | 0.62 | Arkuat çekirdekte POMC/CART ve AgRP/NPY nöronları; α-MSH paraventriküler nöronda MCR-4'ü uyarır, AgRP engeller; leptin, insülin ve ghrelinin etki yerleri. (Sindirim Fizyolojisi-5 sunumu)
+
+**MCR-4 bozulursa ne olur?** α-MSH emrini iletemez, tokluk iletisi yolda kalır. İnsanda tek gene bağlı şişmanlığın **en sık** nedeni MCR-4 mutasyonudur; erken başlayan ağır şişmanlığın yaklaşık %5-6'sında bulunur.
+
+## 7.3 Bir öğünü başlatan ve bitiren sinyaller
+**Başlatan ghrelindir.** Midenin oksintik bezlerinden salınır; açken yükselir, yemekten hemen önce doruğa çıkar, yemekle hızla düşer. ==Ghrelin NPY ve AgRP üreten nöronları uyarır.== İştahı artıran başlıca sindirim kanalı hormonudur; ötekiler iştahı keser.
+
+**Bitirenler:**
+- **Gerilme:** Dolan mide ve duodenumdan vagusla giden haber yemeyi durdurur.
+- **CCK:** Yağ ve proteinle salınır, vagusun duyusal liflerini uyarır. Etkisi kısadır; öğünü sonlandırır ama kiloyu belirlemez. Sürekli CCK verilen hayvan daha küçük ama daha sık öğün yer.
+- **Peptit YY:** İleum ve kolondan, özellikle yağlı yemekten sonra salınır; NPY nöronlarını baskılar.
+- **GLP-1:** Aynı hücrelerden salınır, insülini artırır, mideyi yavaşlatır ve iştahı keser. Benzerleri diyabet ve şişmanlık tedavisinde kullanılır.
+- **Ağızdan geçen miktar:** Çiğneme, tat ve yutma da "sayılır". Yutulanın mideye ulaşmadan dışarı alındığı hayvan da bir süre sonra yemeyi bırakır; bu doygunluk 20-40 dakikada geçer.
+
+## 7.4 Enerji deposunu koruyan sinyaller
+### Leptin
+Yağ hücresinin hormonudur; yağ kütlesi arttıkça kandaki düzeyi artar. Kan-beyin engelini taşıyıcıyla geçer ve arkuat çekirdeğe ulaşır:
+- **POMC/CART nöronunu uyarır,** NPY/AgRP nöronunu baskılar;
+- iştahı azaltan CRH'yi artırır;
+- sempatik etkinliği ve enerji harcamasını artırır;
+- pankreasta insülin salgısını azaltır.
+
+Yağ deposu küçülünce leptin düşer, iştah artar; zayıflayan kişinin sürekli acıkması bu savunmadandır.
+
+**Şişman kişide leptin eksik değildir, yüksektir.** Sorun beynin ona yanıt vermemesidir: **leptin direnci.** Leptin geninin gerçekten bozuk olduğu çok seyrek durumda leptin düşüktür ve dışarıdan verilmesi kiloyu düşürür.
+
+### İnsülin ve kandaki besinler
+İnsülin de yağ dokusuyla birlikte artar ve hipotalamusta leptin gibi iştahı keser. Kan glikozu, aminoasit ya da yağ ürünleri azaldığında açlık artar; yükseldiğinde azalır (**glikostatik, aminostatik, lipostatik** düzenleme). Bunların en güçlüsü glikozdur; lipostatik düzenlemenin başlıca habercisi ise leptindir.
+
+**Soğukta** iştah artar, sıcakta azalır. Sıcaklık ve besin merkezleri hipotalamusta komşudur; soğukta çok yemek hem ısı üretimini hem yalıtım yapan yağı artırır.
+
+|= Ghrelin ile leptin
+|% 24 38 38
+| Özellik | Ghrelin | Leptin
+| Kaynak | **Mide** | **Yağ dokusu**
+| Ne zaman artar? | Açken, saatler içinde | Yağ deposu büyüdükçe, haftalar içinde
+| Uyardığı nöron | ==NPY/AgRP== | POMC/CART
+| İştah | **Artar** | **Azalır**
+
+## 7.5 Şişmanlık ve açlık
+### Şişmanlık
+Beden kitle indeksi (ağırlık / boyun karesi) 25-29,9 kg/m² ise fazla kilo, **30 ve üzeri** ise obezitedir. Etkenleri iç içedir: hareketsizlik, yüksek enerjili besinin kolay bulunması, stres; tokluk merkezini bozan hipotalamus hasarı; genetik yatkınlık (çoğunlukla çok sayıda genin küçük etkileri; tek gene bağlı olanların en sık olanı MCR-4).
+
+Tedavi enerji alımını harcamanın altına indirmektir. Ağır olgularda mide küçültme ve atlama ameliyatları yalnız hacmi sınırlamaz; ghrelini azaltıp peptit YY ve GLP-1'i artırarak iştahı da değiştirir.
+
+### İştah kaybı ve erime
+**Anoreksi** iştahsızlıkla besin alımının azalmasıdır. **Kaşeksi** ise kanser ve kronik iltihapta görülen, enerji harcamasının artıp kas ve yağın birlikte eridiği durumdur; TNF-α, IL-6 ve IL-1 melanokortin yolunu uyarıp iştahı keser. Kaşeksi bu yüzden yalnız çok yedirmekle düzelmez.
+
+### Uzun açlıkta depolar hangi sırayla tükenir?
+1. **Glikojen:** Yalnız birkaç yüz gramdır, **12-24 saatte** biter.
+2. **Yağ:** Haftalarca başlıca enerji kaynağıdır.
+3. **Protein:** İlk günlerde glikoneojenez için hızlı yıkılır; beyin keton cisimlerini kullanmaya başlayınca yıkım yavaşlar; yağ bitince yeniden hızlanır. Hücre proteinleri yarıya indiğinde ölüm kaçınılmaz olur.
+
+@YENISORULAR
+@YENISORU
+T: Yüksek leptin
+S: Ağır obezitesi olan bir hastada serum leptini normalin çok üstündedir. En olası açıklama hangisidir?
+A) Leptin geninin mutasyonu
+B) Hipotalamusun leptine direnç göstermesi
+C) Ghrelin salgısının baskılanması
+D) MCR-4 reseptörünün aşırı etkinliği
+E) Yağ hücresi sayısının azalması
+D: B
+X: B doğrudur. Leptin yağ kütlesiyle orantılı salgılanır; düzeyi yüksek olduğu hâlde beyin yeterince yanıt vermediği için iştah azalmaz.
+X: A yanlıştır: gen bozuksa leptin düşük olur. C yanlıştır: ghrelinin azalması iştahı keser, leptin yüksekliğini açıklamaz. D yanlıştır: MCR-4 aşırı çalışsa kişi zayıflardı. E yanlıştır: obezitede yağ dokusu artmıştır.
+T: Reseptör engelleyen peptit
+S: Arkuat çekirdekte üretilen ve melanokortin reseptörüne bağlanıp α-MSH'nin etkisini engelleyen peptit hangisidir?
+A) CART
+B) NPY
+C) AgRP
+D) CRH
+E) Peptit YY
+D: C
+X: C doğrudur. AgRP reseptörün doğal antagonistidir; tokluk iletisini kapatarak iştahı artırır.
+X: B güçlü çeldiricidir: aynı nöronda yapılır ve iştahı açar, ama etkisini kendi reseptörüyle gösterir. A yanlıştır: CART iştahı keser. D ve E yanlıştır: ikisi de iştahı azaltır ve melanokortin reseptörünü engellemez.
+T: Tokluk merkezi
+S: Bir deney hayvanında ventromedyal çekirdek iki yanlı olarak hasarlanıyor. Haftalar içinde ne beklenir?
+A) Yemeyi bırakıp zayıflaması
+B) Aşırı yiyip şişmanlaması
+C) Yalnız su alımının artması
+D) Besin alımının değişmemesi
+E) Yalnız yağlı besinden kaçınması
+D: B
+X: B doğrudur. Tokluk iletisi üretilemediği için yemeyi durduran fren kalkar.
+X: A yanlıştır: bu, lateral hipotalamus hasarının sonucudur. C, D ve E yanlıştır: ventromedyal çekirdek doğrudan toplam besin alımını sınırlar.
+T: Açlığın onuncu günü
+S: On gündür yalnız su alan sağlıklı bir kişide enerjinin en büyük bölümü nereden karşılanır?
+A) Karaciğer glikojeni
+B) Kas glikojeni
+C) Yağ dokusu
+D) Kas proteini
+E) Plazma glikozu
+D: C
+X: C doğrudur. Glikojen ilk gün biter; bu dönemde ana yakıt yağdır ve beyin de keton cisimlerini kullanır.
+X: A ve B yanlıştır: birkaç yüz gramlık depo 12-24 saatte tükenir. D yanlıştır: protein yıkımı bu evrede yavaşlamıştır; yağ bitince yeniden hızlanır. E yanlıştır: plazmadaki glikoz birkaç gramdır.
+@/YENISORU
+
+@OZET
+- **Lateral hipotalamus** beslenme, **ventromedyal çekirdek** tokluk merkezidir; ilki hasarlanınca yemez, ikincisi hasarlanınca durmadan yer.
+- **POMC/CART nöronu:** **α-MSH** ve **CART** üretir; paraventriküler çekirdekte **MCR-3 ve MCR-4**'ü uyarır; **besin alımı azalır, enerji harcaması artar.**
+- **NPY/AgRP nöronu:** besin alımı **artar**, harcama azalır; AgRP melanokortin reseptörünü engeller.
+- **Ghrelin** (mide) NPY/AgRP'yi, **leptin ve insülin** POMC'yi uyarır.
+- Öğünü bitiren: gerilme, CCK, peptit YY, GLP-1. Depoyu koruyan: leptin, insülin.
+- Şişmanlarda leptin yüksektir (**direnç**). Tek genli obezitenin en sık nedeni **MCR-4**.
+- Açlıkta sıra: glikojen (12-24 saat) → yağ (haftalar) → protein.
+@/OZET
+
+@SORULAR

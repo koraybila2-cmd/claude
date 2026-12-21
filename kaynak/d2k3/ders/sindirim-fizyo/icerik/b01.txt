@@ -1,0 +1,258 @@
+# 1 | Sindirim kanalının genel çalışma ilkeleri | s1
+@KANCA Bağırsağı beyne ve omuriliğe bağlayan bütün sinirler kesilse bile lokma yoluna devam eder, bezler salgılar, duvar kasılıp gevşer. Bunun nedeni sindirim kanalının kendi duvarına gömülü, omurilikteki kadar nöron taşıyan ayrı bir sinir ağına sahip olmasıdır. Dışarıdan gelen sinirler bu ağa emir vermekten çok, onu hızlandırır ya da yavaşlatır. || Sindirim Fizyolojisi-1 sunumu
+@KAVRAMLAR
+Motilite | Sindirim kanalının hareketi; içeriği karıştıran ve ilerleten kas etkinliği.
+Lümen | Boru biçimindeki organın iç boşluğu.
+Sfinkter | Kanalda iki bölümün arasını kapatan, sürekli kasılı duran halka kas.
+Gap junction (oluklu bağlantı) | İki hücrenin sitoplazmasını birbirine bağlayan, iyonların doğrudan geçtiği kanal.
+Sinsityum | Birbirine elektriksel olarak bağlı olduğu için tek hücre gibi davranan hücre topluluğu.
+Dinlenim zar potansiyeli | Uyarılmamış hücrede zarın içi ile dışı arasındaki elektrik farkı; içerisi eksi yüklüdür.
+Depolarizasyon ve hiperpolarizasyon | Zarın içinin daha az eksi hâle gelip uyarılmaya yaklaşması (depolarizasyon) ya da daha eksi olup uzaklaşması (hiperpolarizasyon).
+Pleksus | Sinir hücresi gövdeleri ve liflerinden oluşan ağ.
+Pregangliyonik ve postgangliyonik lif | Otonom yolun merkezden gangliyona gelen birinci ve gangliyondan organa giden ikinci siniri.
+Afferent ve efferent | Organdan merkeze bilgi taşıyan (duyusal) ve merkezden organa emir taşıyan (motor) lif.
+Splanknik dolaşım | Mide, bağırsak, pankreas, dalak ve karaciğerin birbirine bağlı kan dolaşımı.
+Kimus | Midede sıvılaşıp onikiparmak bağırsağına geçen yarı sindirilmiş besin.
+@/KAVRAMLAR
+
+## 1.1 Sindirim sisteminin işleri
+Yediğimiz besin, sindirim kanalının içinde bulunduğu sürece aslında vücudun **dışındadır**: ağızdan anüse uzanan bir borunun boşluğundadır. Sindirim sisteminin işi, bu boşluktaki suyu, elektrolitleri ve besin maddelerini vücudun içine almaktır. Bunun için beş iş birlikte yürür:
+1. **Hareket (motilite):** İçerik karıştırılır ve uygun hızda ilerletilir. Çok hızlı geçerse emilemez, çok yavaş geçerse birikir.
+2. **Salgı:** Tükürük, mide, pankreas, karaciğer ve bağırsak günde toplam 7-8 litre sıvı salgılar; bu sıvı enzim, mukus, asit ve bikarbonat taşır.
+3. **Sindirim:** Büyük moleküller emilebilecek küçük birimlere ayrılır: nişasta glikoza, protein aminoasit ve küçük peptitlere, trigliserit yağ asidi ve monogliseride.
+4. **Emilim:** Küçük birimler, su ve iyonlar epitelden geçip kana ya da lenfe karışır. Başlıca yeri ince bağırsaktır.
+5. **Kan dolaşımı:** Emilen maddeleri uzaklaştırır; emilimin sürmesi için gerekli derişim farkını ayakta tutar.
+
+Bu işlerin hepsi **yerel, sinirsel ve hormonal** düzeneklerle denetlenir. Denetimin başlangıcı mukozadaki algılayıcılardır: **kemoreseptörler** asit, glikoz, yağ ve aminoasitleri, **ozmoreseptörler** içeriğin yoğunluğunu, **mekanoreseptörler** gerilmeyi algılar. Algılanan bilgi ya bir refleks başlatır ya hormon salgılatır; yanıtı düz kas, salgı bezi ya da endokrin hücre verir.
+
+@GORSEL ad1_02.jpg | 0.4 | Sindirim kanalı ve ona salgı veren organlar. (Sindirim Fizyolojisi-1 sunumu)
+
+## 1.2 Bağırsak duvarı ve düz kasın birlikte kasılması
+### Katmanlar ve her birinin işi
+Bağırsağın enine kesitinde dıştan içe doğru şu katmanlar bulunur:
+1. **Seroza:** Dış örtü. Damar, sinir ve lenfatikler organa bu örtüyle bağlantılı mezenterden gelir.
+2. **Uzunlamasına (longitudinal) kas:** Kasılınca bağırsağı **kısaltır.**
+3. **Miyenterik (Auerbach) pleksus:** İki kas tabakasının **arasındaki** sinir ağı.
+4. **Dairesel (sirküler) kas:** Kasılınca lümeni **daraltır.** Midede bunun içinde bir de eğik (oblik) tabaka vardır.
+5. **Submukoza:** Gevşek bağ dokusu. İçinde büyük damarlar, bezler ve **submukozal (Meissner) pleksus** bulunur.
+6. **Mukoza:** Epitel, altındaki bağ dokusu (lamina propria) ve ince bir kas olan **muscularis mucosae.** Bu kas kasıldığında mukoza kıvrılır ve emilim yüzeyi yeni içerikle buluşur.
+
+Pleksusların yeri görevleriyle uyumludur: kasların arasındaki ağ hareketi, mukozaya yakın ağ salgı ve emilimi yönetir (1.4).
+
+@GORSEL ad1_03.jpg | 0.55 | Bağırsağın enine kesiti: seroza, kas tabakaları, miyenterik ve submukozal sinir ağları, mukoza. (Sindirim Fizyolojisi-1 sunumu)
+
+### Düz kas neden tek parça gibi kasılır?
+Düz kas hücreleri demetler oluşturur ve demetteki hücreler birbirine **gap junction**'larla bağlıdır. İyonlar bu kanallardan hücreden hücreye geçtiği için bir noktada başlayan elektriksel uyarı bütün demete yayılır; demet bir **sinsityum** gibi davranır. Uyarının gideceği uzaklık kasın o andaki uyarılabilirliğine bağlıdır: birkaç milimetrede sönebilir ya da bağırsağın tümünü dolaşabilir. İki kas tabakası arasında da bağlantılar olduğundan birinin uyarılması çoğu kez ötekini de uyarır.
+
+## 1.3 Düz kasın elektriksel etkinliği
+Sindirim kanalı düz kası sinirden emir beklemeden, kendi kendine sürekli elektriksel dalgalanma gösterir. Dinlenim zar potansiyeli sabit bir çizgi değildir, -50 ile -60 mV arasında gidip gelir; ortalama değeri ==**-56 mV**== kabul edilir. Bu zemin üzerinde iki ayrı dalga görülür.
+
+### Yavaş dalgalar: ritmi belirler
+Yavaş dalgalar aksiyon potansiyeli **değildir**; zar potansiyelinin 5-15 mV'lik yavaş iniş çıkışlarıdır. Kaynakları, kas tabakalarının arasındaki **Cajal'ın interstisyel hücreleridir.** Bu hücreler kalpteki sinüs düğümü gibi **ritim düzenleyicidir** ve düz kasa gap junction'larla bağlıdır.
+
+Yavaş dalga sırasında hücreye **sodyum** girer, kalsiyum girmez. Kasılma kalsiyum istediği için yavaş dalgalar tek başına kasılma **oluşturmaz.** Tek istisna midedir; orada dalga yeterince büyüktür ve zayıf bir kasılma yapabilir. Öteki bölgelerde yavaş dalganın görevi, kasılmanın ne zaman **olabileceğini** belirlemektir: kasılma ancak dalganın tepesinde ortaya çıkar. Bir bölgenin dakikadaki en yüksek kasılma sayısı da bu yüzden yavaş dalga sayısını aşamaz.
+
+|= Bölgelere göre yavaş dalga sıklığı
+|% 40 60
+| Bölge | Dakikadaki dalga
+| Mide gövdesi | 3
+| Onikiparmak bağırsağı | **12** (en yüksek)
+| İleumun sonu | 8-9
+| Kolon | 2-8
+
+Sıklığın onikiparmak bağırsağından ileuma doğru azalması içeriğin aşağı yönde ilerlemesini kolaylaştırır: yukarıdaki bölüm aşağıdakinden daha sık kasılır.
+
+### Dikensi potansiyeller: kasılmayı başlatır
+Dikensi potansiyeller gerçek aksiyon potansiyelleridir. ==Zar potansiyeli **-40 mV**'a ulaştığında ortaya çıkarlar.== Yavaş dalganın tepesi bu eşiği ne kadar aşarsa her dalganın üzerinde o kadar çok diken oluşur ve kasılma o kadar güçlü olur.
+
+Bu dikenleri sinirdeki aksiyon potansiyelinden ayıran özellik kanallarıdır. Sinirde hızlı sodyum kanalları çalışır; burada yavaş açılan ve uzun süre açık kalan **kalsiyum-sodyum kanalları** sorumludur. Sonuçları şunlardır:
+- Potansiyel sinirdekinden **10-40 kat uzun** sürer (10-20 milisaniye).
+- Diken sırasında hücreye bol **kalsiyum** girer ve bu kalsiyum doğrudan **kasılmayı başlatır.** Kasılmanın elektriksel olaya bağlandığı yer burasıdır.
+
+@GORSEL ad1_13.jpg | 0.55 | Düz kasta yavaş dalgalar ve dikensi potansiyeller; gerilme, asetilkolin ve parasempatik uyarı zarı depolarize, noradrenalin ve sempatik uyarı hiperpolarize eder. (Sindirim Fizyolojisi-1 sunumu)
+
+### Zar potansiyelini kaydıran etkenler
+Dinlenim potansiyeli eşiğe yaklaştırılırsa yavaş dalgalar kolayca diken oluşturur; uzaklaştırılırsa dalgalar sürer ama diken çıkmaz ve kas gevşek kalır.
+- **Depolarize edenler (uyarılabilirliği artırır):** kasın gerilmesi, **asetilkolin**, parasempatik uyarı, gastrin gibi bazı hormonlar.
+- **Hiperpolarize edenler (uyarılabilirliği azaltır):** **noradrenalin, adrenalin** ve sempatik uyarı.
+
+Örnek üzerinden bakılırsa: ==zar potansiyeli -56 mV'den -40 mV'a kayan bir hücre dinlenimden eşiğe gelmiştir ve **dikensi potansiyel oluşturma olasılığı artar.**== Yavaş dalganın sıklığı bundan etkilenmez, çünkü onu Cajal hücreleri belirler; sürekli kasılma da ortadan kalkmaz, tersine kolaylaşır.
+
+### Sürekli (tonik) kasılma
+Pilor, alt özofagus sfinkteri, ileoçekal sfinkter ve iç anal sfinkter gibi bölgeler ritmik kasılma yerine dakikalar, saatler boyunca kasılı kalır. Tonik kasılma yavaş dalgaların ritmine **bağlı değildir.** Üç yoldan sürdürülebilir: ardı ardına gelen dikenler, zarı sürekli depolarize tutan hormonlar ya da aksiyon potansiyeli olmadan kalsiyumun hücreye sürekli girmesi.
+
+|= İki dalganın karşılaştırılması
+|% 28 36 36
+| Özellik | Yavaş dalga | Dikensi potansiyel
+| Türü | Zar potansiyelinin dalgalanması | Gerçek aksiyon potansiyeli
+| Kaynağı | Cajal hücreleri | Düz kas hücresi
+| Eşik | Yok, kendiliğinden | ==-40 mV==
+| Hücreye giren iyon | Sodyum | **Kalsiyum** ve sodyum
+| Kasılma | Tek başına yapmaz (mide dışında) | **Başlatır**
+| Belirlediği şey | Kasılmanın ritmi | Kasılmanın kendisi ve gücü
+
+## 1.4 Enterik sinir sistemi
+Özofagustan anüse kadar duvarın içinde yer alan bu ağ yaklaşık **100 milyon** nöron içerir. Merkezi sinir sistemiyle bağlantısı kesildiğinde bile hareketi ve salgıyı yönetebilir. Otonom sinirler onu dışarıdan etkiler, ama ==enterik sinir sistemi parasempatik sistemin bir alt bölümü **değildir**;== kendi başına çalışan ayrı bir bölümdür.
+
+### İki pleksus, iki görev
+- ==**Miyenterik (Auerbach) pleksus**, iki kas tabakasının arasındadır ve başlıca **hareketleri** yönetir.== Uyarıldığında dört değişiklik olur: ==bağırsak duvarının tonusu artar, ritmik kasılmaların şiddeti artar, ritmin hızı biraz artar ve uyarı dalgalarının iletim hızı artarak peristaltizm hızlanır.== ==**Salgılar bu listede yoktur**==, çünkü onları öteki pleksus yönetir.
+- ==**Submukozal (Meissner) pleksus**, submukozadadır ve **salgıyı, emilimi ve yerel kan akımını** yönetir;== muscularis mucosae'yi de kasarak mukozayı kıvırır.
+
+Miyenterik pleksusun bütün nöronları uyarıcı değildir. Bir bölümü **baskılayıcıdır** ve pilor, ileoçekal ve alt özofagus sfinkterini gevşetir; aracıları VIP ve nitrik oksittir. Bu nöronlar olmasa lokma sfinkterde takılırdı.
+
+### Üç tür nöron
+Her iki pleksusta da ==**duyusal nöronlar, motor nöronlar ve bunları birbirine bağlayan internöronlar**== vardır. Duyusal nöron mukozadan ve kastan bilgi alır, internöron işler, motor nöron kasa, beze ya da damara emir verir. Bir pleksusun yalnız duyusal, ötekinin yalnız motor nöron taşıdığı doğru değildir; refleksin duvarın içinde tamamlanabilmesi üç türün bir arada bulunmasına bağlıdır.
+
+@GORSEL ad1_19.jpg | 0.6 | Bağırsak duvarının sinirsel denetimi: miyenterik ve submukozal ağlar, sempatik ve parasempatik lifler, epitelden bilgi toplayan duyusal nöronlar. (Sindirim Fizyolojisi-1 sunumu)
+
+### Enterik nöronların aracı maddeleri
+Sunumda on dört madde sayılır: asetilkolin, noradrenalin, ATP, serotonin, dopamin, kolesistokinin, P maddesi, VIP, somatostatin, leu-enkefalin, met-enkefalin, bombesin, nöropeptit Y ve nitrik oksit. İşe yarayan özet şudur: **asetilkolin sindirim kanalı etkinliğini artırır, noradrenalin azaltır.**
+
+|= Etkisine göre aracılar
+|% 24 40 36
+| Grup | Madde | Etki
+| Uyarıcı | **Asetilkolin**, P maddesi, serotonin | Kas kasılır, salgı artar
+| Baskılayıcı | ==**Nitrik oksit (NO)**,== **VIP**, ATP | ==Düz kas ve sfinkterler gevşer==
+| Gastrin salgılatan | GRP (bombesin) | Antrumdaki G hücresinden gastrin salınır
+
+### Nitrik oksiti kim salgılar, kim artırır?
+İki soru birbirine çok benzer, yanıtları farklıdır:
+- **Salgılayan:** ==NO'yu, duvarın içindeki baskılayıcı motor nöronlar, yani **enterik sinir sistemi** salgılar.==
+- **Salgılanmasını dışarıdan artıran:** Bu enterik nöronları uyaran dış lifler ==**parasempatik** (vagal) liflerdir.== Yutma sırasında alt özofagus sfinkterinin ve midenin üst bölümünün gevşemesi bu yolla olur (3.2, 3.3).
+
+Sempatik lifler NO değil noradrenalin salgılar. Somatik sinirler ise yalnız ağız, yutak, özofagusun üst bölümü ve dış anal sfinkterdeki çizgili kası çalıştırır.
+
+## 1.5 Otonom sinirlerin etkisi
+### Parasempatik: ağı canlandırır
+Parasempatik lifler iki ayrı bölgeden gelir:
+- **Kraniyal bölüm** hemen hemen tümüyle **vagus** siniridir. Özofagusu, mideyi, pankreası ve safra kesesini yoğun biçimde, ince bağırsağı ve kalın bağırsağın **ilk yarısını** daha seyrek uyarır.
+- **Sakral bölüm** omuriliğin **S2-S4** bölümlerinden çıkar ve kalın bağırsağın **son yarısını**, sigmoit kolonu, rektumu ve anal bölgeyi uyarır.
+
+Bu dağılım, vagusun kesilmesinin sonuçlarını belirler: özofagus, mide, pankreas ve safra kesesinin işlevi bozulur; ==**kalın bağırsağın son bölümü en az etkilenir**, çünkü siniri vagustan değil sakral bölümden gelir.==
+
+Postgangliyonik nöronların çoğu enterik ağın **içindedir.** Parasempatik uyarı bu nedenle tek tek kaslara değil ağın bütününe ulaşır ve hareketi, salgıyı, kan akımını birlikte artırır; sfinkterleri gevşetir.
+
+### Sempatik: ağı susturur
+Lifler omuriliğin **T5-L2** bölümlerinden çıkar, çöliak ve mezenterik gangliyonlarda sinaps yapar ve parasempatikten farklı olarak kanalın **her yerine** dağılır. Uçlarından başlıca **noradrenalin** salınır. Baskılama iki yolla olur:
+1. **Düz kas üzerine doğrudan etki:** Kas hücresi hiperpolarize olur. Bu etki hafiftir ve bir istisnası vardır: muscularis mucosae gevşemez, kasılır.
+2. ==**Enterik nöronların baskılanması:** Asıl güçlü etki budur.== Noradrenalin enterik nöronlardan asetilkolin salınmasını azaltır; ağ susunca hem hareket hem salgı durur.
+
+Güçlü sempatik uyarı besinin ilerlemesini tümüyle durdurabilir; sfinkterlerin tonusu ise artar. ==Yoğun bakımda yüksek doz noradrenalin alan bir hastada bağırsak seslerinin azalması, **enterik sinir sistemi nöronlarının baskılanmasıyla** açıklanır.==
+
+|= Otonom sinirlerin karşılaştırılması
+|% 24 38 38
+| Özellik | Parasempatik | Sempatik
+| Çıkış | Vagus ve ==S2-S4== | T5-L2
+| Dağılım | Vagus: kolonun ilk yarısına kadar; ==sakral: kolonun son yarısı== | Bütün kanal
+| Aracı | Asetilkolin | Noradrenalin
+| Enterik ağa etki | Uyarır | ==**Baskılar**==
+| Hareket ve salgı | Artar | Azalır
+| Sfinkterler | Gevşer | **Kasılır**
+
+### Bağırsaktan merkeze giden bilgi
+Duyusal lifler üç durumda uyarılır: mukozanın tahrişi, bağırsağın aşırı gerilmesi ve bazı kimyasal maddeler. Bilgi enterik ağa, sempatik gangliyonlara, omuriliğe ya da vagusla beyin sapına gider. Vagus liflerinin yaklaşık **%80'i duyusaldır**; bu sinir emir taşımaktan çok haber taşır.
+
+## 1.6 Refleksler
+Refleksin yolu ne kadar uzunsa birbirinden o kadar uzak bölgeleri bağlayabilir. Üç düzey vardır:
+1. **Yolu bağırsak duvarında kalanlar:** Peristaltizmi, karıştırma kasılmalarını, salgıyı ve yerel baskılamayı yürütür.
+2. **Bağırsaktan sempatik gangliyona gidip geri dönenler:** Uzak bölümleri birbirinden haberdar eder. **Gastrokolik refleks:** mide dolunca kolon boşalmaya hazırlanır (kahvaltıdan sonra tuvalet gereksinimi). **Enterogastrik refleks:** ince bağırsak dolunca midenin hareketi ve salgısı azalır. **Kolonoileal refleks:** kolon dolunca ileumun boşalması yavaşlar.
+3. **Omurilikten ya da beyin sapından geçenler:** Mide ve onikiparmak bağırsağından çıkıp vagusla geri dönen **vagovagal refleksler**, bütün kanalı baskılayan **ağrı refleksleri** ve omurilikten geçen **dışkılama refleksi.**
+
+Sinirsel denetimin yanında hormonlar da vardır; mukozadan kana verilir ve portal dolaşımla yayılırlar (Bölüm 2).
+
+## 1.7 İlerletici ve karıştırıcı hareketler
+### Peristaltizm
+Peristaltizm sindirim kanalının temel ilerletici hareketidir. Bağırsağın bir noktası gerildiğinde şunlar olur:
+1. Gerilme miyenterik pleksustaki duyusal nöronları uyarır.
+2. Gerilen noktanın **ağız tarafında** dairesel kas kasılır; aracılar **asetilkolin ve P maddesidir.**
+3. **Anüs tarafında** bağırsak birkaç santimetre boyunca gevşer (**karşılayıcı gevşeme**); aracılar **NO, VIP ve ATP**'dir.
+4. Kasılma halkası içeriği gevşemiş bölüme iter, sonra bir adım ileride yeniden oluşur.
+
+**Neden hep anüse doğru?** Uyarı iki yöne de başlayabilir, ama ağız yönünde kısa sürede söner. Bunun, miyenterik ağın anüse doğru yönlenmiş (**polarize**) olmasından kaynaklandığı düşünülür. Kasılma ve gevşemenin birlikte oluşturduğu kalıba **peristaltik (miyenterik) refleks**, hareketin anüse doğru ilerlemesine **bağırsak kanunu** denir.
+
+**Miyenterik ağ yoksa peristaltizm yoktur.** Kolonun bir bölümünde bu ağın doğuştan bulunmadığı Hirschsprung hastalığında o bölüm içeriği iletemez (6.6). Asetilkolini engelleyen atropin de hareketi zayıflatır.
+
+@GORSEL ad1_37.jpg | 0.55 | Bağırsak kanunu: kasılma halkasının önünde karşılayıcı gevşeme; birkaç saniye sonra halka ilerlemiştir. (Sindirim Fizyolojisi-1 sunumu)
+
+### Karıştırıcı hareketler
+Bağırsakta birkaç santimetre aralıklarla daraltıcı halkalar oluşur, **5-30 saniye** sürer, sonra gevşer ve bu kez aralarda yeni halkalar belirir. İçerik doğranır ve sindirim salgılarıyla karışır; belirgin biçimde ilerlemez. Buna **segmentasyon** denir. Peristaltik dalganın bir sfinkterle engellendiği yerde de karıştırma olur: pilor kapalıyken antrumun kasılması kimusu geri püskürtür (3.3).
+
+@GORSEL ad1_39.jpg | 0.5 | Segmentasyon: halkalar içeriği böler, gevşeyip başka noktalarda yeniden kasılır. (Sindirim Fizyolojisi-1 sunumu)
+
+## 1.8 Splanknik dolaşım ve bağırsağın bağışıklık dokusu
+### Kanın yolu
+Mide, bağırsak, pankreas ve dalaktan gelen kan doğrudan kalbe dönmez; **portal venle** karaciğere gider, sinüzoitlerden geçtikten sonra hepatik venlerle vena kavaya ulaşır. Bu düzenin iki yararı vardır: karaciğerdeki retiküloendotelyal hücreler bağırsaktan sızan bakterileri tutar; emilen glikoz ve aminoasitler bütün vücuda dağılmadan önce karaciğerden geçer. Yağların çoğu bu yolu izlemez, lenfe girer (5.3).
+
+@GORSEL ad1_40.jpg | 0.44 | Splanknik dolaşım: bağırsak, dalak ve pankreastan gelen kanın portal venle karaciğere gitmesi. (Sindirim Fizyolojisi-1 sunumu)
+
+### Kan akımı etkinliği izler
+Yemekten sonra bağırsağın kan akımı belirgin biçimde artar, 2-4 saat içinde dinlenim düzeyine döner. Artışın üç nedeni vardır:
+- Mukozadan salınan damar genişletici hormonlar: **CCK, VIP, gastrin, sekretin.**
+- Bezlerin salgıyla birlikte verdiği **kallidin ve bradikinin.**
+- Çalışan duvarda **oksijenin azalması**; tek başına akımı en az %50-100 artırabilir.
+
+**Sempatik uyarı** damarları güçlü biçimde daraltır, ama birkaç dakika sonra yerel oksijen eksikliği daralmayı yener ve akım normale yaklaşır: **otoregülatuvar kaçış.** Daralmanın değeri kısa süreli acil durumlardadır: ağır egzersizde kan kasa ve kalbe yönlendirilir. Bağırsak venlerinin daralması da genel dolaşıma 200-400 ml kan kazandırır.
+
+**Villusun zayıf noktası.** Villusta küçük arter ile ven yan yana ve zıt yönde akar. Oksijenin %80'e varan bölümü villusun ucuna ulaşmadan yandaki vene geçer. Normalde sorun yaratmayan bu kısa devre, şokta villus uçlarının oksijensiz kalıp ölmesine yol açar ve emilim ağır biçimde bozulur.
+
+@GORSEL ad1_44.jpg | 0.4 | Villusta arter ve venin ters yönlü akımı; ortada lenf damarı (lakteal). (Sindirim Fizyolojisi-1 sunumu)
+
+### GALT ve M hücreleri
+Bağırsak, dış dünyayla en geniş temas yüzeyidir ve bu yüzden kendi bağışıklık dokusunu taşır: ==**bağırsakla ilişkili lenfoit doku (GALT).**== İnce bağırsaktaki lenf düğümcüklerinin (Peyer plakları) üzerinde özelleşmiş epitel hücreleri, ==**M (mikrokıvrım) hücreleri**== bulunur. M hücreleri lümendeki antijeni yakalar ve altındaki lenfositlere **teslim eder**; yanıt sonunda plazma hücreleri lümene IgA salgılar. Bütün mukozaların lenfoit dokusuna birden MALT denir; GALT onun bağırsaktaki bölümüdür. BALT bronşlara, SALT deriye, CALT göz konjonktivasına aittir.
+
+@YENISORULAR
+@YENISORU
+T: Yavaş dalga
+S: Yavaş dalgalarla ilgili aşağıdaki ifadelerden hangisi yanlıştır?
+A) Cajal'ın interstisyel hücrelerinden kaynaklanır
+B) Aksiyon potansiyeli değildir
+C) Onikiparmak bağırsağında midedekinden daha sıktır
+D) İnce bağırsakta tek başına güçlü kasılma oluşturur
+E) Bir bölgedeki en yüksek kasılma sıklığını belirler
+D: D
+X: D yanlış ifadedir. Yavaş dalga sırasında hücreye sodyum girer; kasılma için gereken kalsiyum ancak dalganın tepesinde oluşan dikensi potansiyelle girer.
+X: A, B, C ve E doğrudur. Cajal hücreleri ritim düzenleyicidir; dalga, zar potansiyelinin yavaş salınımıdır; sıklık midede dakikada 3, onikiparmak bağırsağında 12'dir; kasılma ancak dalga tepesinde olabildiği için ritmin üst sınırı bu sıklıktır.
+T: Peristaltizmin aracıları
+S: Bağırsakta nitrik oksit yapımını engelleyen bir madde verildiğinde peristaltik refleksin hangi bölümü en çok bozulur?
+A) Gerilen noktanın ağız tarafındaki kasılma
+B) Gerilen noktanın anüs tarafındaki gevşeme
+C) Yavaş dalgaların oluşması
+D) Duyusal nöronların gerilmeyi algılaması
+E) Longitudinal kasın kasılması
+D: B
+X: B doğrudur. Karşılayıcı gevşemeyi baskılayıcı motor nöronlar NO, VIP ve ATP ile sağlar; NO olmayınca içerik gevşememiş bir bölüme itilmeye çalışılır.
+X: A ve E yanlıştır: kasılmanın aracıları asetilkolin ve P maddesidir. C yanlıştır: yavaş dalgayı Cajal hücreleri üretir. D yanlıştır: algılama NO gerektirmez.
+T: Egzersizde bağırsak
+S: Uzun süren sempatik uyarıya karşın bağırsak kan akımının birkaç dakika içinde normale yaklaşmasını sağlayan etken hangisidir?
+A) Noradrenalinin tükenmesi
+B) Oksijen eksikliğinin yerel damar genişlemesine yol açması
+C) Vagusun kendiliğinden devreye girmesi
+D) Portal venin daralması
+E) Miyenterik pleksusun damarları kasması
+D: B
+X: B doğrudur. Akım azalınca dokuda oksijen düşer, damar genişletici maddeler birikir ve sempatik daralma aşılır; olaya otoregülatuvar kaçış denir.
+X: A yanlıştır: uyarı sürdükçe noradrenalin salınır. C yanlıştır: olay sinirsel değil yereldir. D ve E yanlıştır: ikisi de akımı artırmaz.
+T: Sfinkter ve sempatik
+S: Ağır korku yaşayan bir kişide sempatik etkinlik çok artmıştır. Sindirim kanalında birlikte görülmesi beklenen değişiklik hangisidir?
+A) Hareket artar, sfinkterler gevşer
+B) Hareket azalır, sfinkterler kasılır
+C) Hareket artar, sfinkterler kasılır
+D) Hareket azalır, sfinkterler gevşer
+E) Yalnız salgı artar, hareket değişmez
+D: B
+X: B doğrudur. Noradrenalin enterik nöronları baskılayarak hareketi ve salgıyı azaltır, sfinkterlerin tonusunu artırır; iki etki birlikte içeriğin ilerlemesini durdurur.
+X: A yanlıştır: parasempatik uyarının sonucudur. C ve D yanlıştır: iki etkiden birini ters verir. E yanlıştır: salgı da azalır.
+@/YENISORU
+
+@OZET
+- Duvar dıştan içe: seroza, uzunlamasına kas, **miyenterik pleksus**, dairesel kas, submukoza (**Meissner pleksusu**), mukoza.
+- **Yavaş dalga** Cajal hücrelerinden gelir, aksiyon potansiyeli değildir, sodyum girişidir, ritmi belirler (mide 3, duodenum 12, ileum 8-9/dakika). **Dikensi potansiyel** -40 mV'da başlar, kalsiyum girişidir, kasılmayı yapar. Dinlenim ortalama **-56 mV.**
+- Gerilme, asetilkolin ve parasempatik uyarı depolarize; noradrenalin ve sempatik uyarı hiperpolarize eder.
+- **Miyenterik pleksus hareket, submukozal pleksus salgı-emilim-kan akımı.** İkisinde de duyusal, motor ve internöron vardır.
+- **NO'yu enterik nöronlar salgılar**; salgılanmasını parasempatik lifler artırır. Asetilkolin hızlandırır, noradrenalin **enterik nöronları baskılayarak** yavaşlatır.
+- **Vagus** kolonun ilk yarısına kadar; **kolonun son yarısı S2-S4.** Vagus kesilince en az etkilenen yer distal kolondur.
+- **Peristaltizm:** arkada kasılma (asetilkolin, P maddesi), önde gevşeme (NO, VIP, ATP); miyenterik ağ şarttır.
+- **M hücreleri** antijeni **GALT**'a taşır.
+@/OZET
+
+@SORULAR

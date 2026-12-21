@@ -309,7 +309,7 @@ def caption(t): return Paragraph(mk(t, "sans"), ST["cap"])
 import ayar
 YILS = ayar.A["yillar"]                      # kronolojik sinav anahtarlari, or. "2024-25"
 NY = len(YILS)
-NSINAV = f"{NY} sınav"
+NSINAV = ayar.A.get("nsinav", f"{NY} sınav")
 _YL = {y: y.replace("20", "", 1) if len(YILS) > 4 else y for y in YILS}
 def _yl(y): return _YL[y]
 

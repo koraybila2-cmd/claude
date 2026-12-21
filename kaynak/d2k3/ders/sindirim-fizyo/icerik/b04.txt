@@ -1,0 +1,307 @@
+# 4 | Sindirim kanalının salgıları | s4
+@KANCA Mide, çeliği paslandıracak kadar asit üretir ve bu asidin içinde kendisi sindirilmeden durur. Asidi yapan hücrenin zarında üç ayrı gaz pedalı ve iki fren vardır; bugün eczanedeki mide ilaçlarının hemen hepsi bu beş noktadan birine ya da hepsinin çalıştırdığı tek pompaya etki eder. || Sindirim Fizyolojisi-3 sunumu; Asit Sekresyonu ve Mukozal Korunma sunumu
+@KAVRAMLAR
+Seröz ve müköz salgı | Enzimden zengin sulu salgı (seröz) ve müsinden zengin koyu salgı (müköz).
+Asinüs ve kanal | Salgının yapıldığı uç kesecik (asinüs) ve onu dışarı taşırken bileşimini değiştiren boru (kanal).
+Proenzim (öncül) | Etkisiz biçimde salgılanıp lümende etkinleşen enzim; adı genellikle "-ojen" ya da "pro-" taşır.
+Paryetal (oksintik) hücre | Mide gövdesinde HCl ve intrinsik faktör yapan hücre.
+Esas (peptik) hücre | Pepsinojen yapan mide hücresi.
+ECL hücresi | Mide gövdesinde histamin salgılayan enterokromafin benzeri hücre.
+Proton pompası (H⁺/K⁺ ATPaz) | Paryetal hücrenin, ATP harcayarak hidrojeni dışarı atıp potasyumu içeri alan pompası.
+Gq, Gs, Gi | Reseptörden aldığı uyarıyı ileten üç G proteini: Gq kalsiyumu artırır, Gs cAMP'yi artırır, Gi cAMP'yi azaltır.
+Agonist ve antagonist | Reseptörü hormon gibi uyaran madde (agonist) ve ona bağlanıp uyarılmasını engelleyen madde (antagonist).
+Fırçamsı kenar | Bağırsak hücresinin mikrovilluslu yüzü; zarında sindirim enzimleri gömülüdür.
+Misel | Safra tuzlarının yağ sindirim ürünlerini içine alıp suda taşıyan küçük kümesi.
+Enterohepatik dolaşım | Safra tuzlarının bağırsaktan emilip karaciğere dönmesi ve yeniden salgılanması.
+@/KAVRAMLAR
+
+## 4.1 Salgının genel ilkeleri
+Sindirim kanalına günde yaklaşık 7 litre salgı dökülür; içtiğimiz sudan kat kat fazladır ve neredeyse tümü geri emilir. Salgının iki görevi vardır: besini sindirecek **enzimleri** sağlamak, kanalın yüzeyini **mukusla** kaplayıp kayganlaştırmak ve korumak.
+
+@GORSEL ad3_09.jpg | 0.6 | Sindirim kanalı salgılarının günlük hacmi ve pH'sı. En asidik salgı midenin, en alkali salgılar pankreasın ve Brunner bezlerininkidir. (Sindirim Fizyolojisi-3 sunumu)
+
+### Bir salgı hücresi nasıl çalışır?
+Protein salgısı (enzim, müsin) ER'de yapılır, Golgi'de paketlenir ve granüllerde bekler; uyarı hücre içi kalsiyumu artırınca ekzositozla boşalır. Su ve iyon salgısında ise hücre tabanından içeri klor alınır, tepeden lümene bırakılır; eksi yüklü klorun ardından sodyum, ikisinin ardından ozmozla **su** gelir. Su hiçbir zaman tek başına pompalanmaz, her zaman iyonları izler.
+
+### Salgıyı kim başlatır?
+- **Besinin teması:** Dokunma, gerilme ve kimyasal tahriş hem bezi doğrudan hem enterik ağı uyarır.
+- **Parasempatik sinirler:** Salgıyı belirgin artırır. Dokuzuncu ve onuncu kafa çiftleri tükürük, özofagus, mide, pankreas ve Brunner bezlerini; pelvik sinirler kolonun son bölümünü uyarır.
+- **Sempatik sinirler: çift yönlü.** Tek başına salgıyı biraz artırır. Bol salgı yapılırken eklenirse damarları daraltıp beze gelen kanı azaltır ve salgıyı **düşürür.**
+- **Hormonlar:** Özellikle mide ve pankreasta (Bölüm 2).
+
+### Mukus
+Mukus; su, elektrolit ve müsin denen glikoproteinlerden oluşur. Besine yapışır, duvarı kaplar, besinin kaymasını sağlar, dışkıyı bir arada tutar, sindirim enzimlerine dirençlidir ve az miktardaki asit ile alkaliyi tamponlar. Asetilkolin ve tahriş edici maddeler salgısını artırır.
+
+## 4.2 Tükürük
+Günde 800-1500 ml, pH 6-7. İki bölümü vardır: nişasta sindirimini başlatan **α-amilaz (pityalin)** içeren seröz salgı ve kayganlık veren müköz salgı.
+
+|= Tükürük bezleri
+|% 24 16 30 30
+| Bez | Payı | Salgı türü | Parasempatik siniri
+| **Parotis** | %25 | Seröz | Dokuzuncu (glossofaringeus)
+| **Submandibular** | **%70** | Karışık | Yedinci (fasiyal)
+| **Sublingual** | %5 | Karışık | Yedinci (fasiyal)
+| Bukkal bezler | Çok az | Yalnız müköz | -
+
+### İki aşamalı yapım
+1. **Asinüste** iyon bileşimi plazmaya benzeyen bir ilk salgı yapılır.
+2. **Kanaldan** geçerken bileşim değişir: **sodyum geri emilir, potasyum salgılanır.** Sodyum emilimi potasyum salgısını aştığı için lümen eksi yüklenir ve **klor** da sodyumun ardından emilir. **Bikarbonat** ise lümene salgılanır.
+3. Kanal suya geçirgen değildir; iyonlar emildiği hâlde su lümende kalır ve tükürük **hipotonik** olur. Ağızdaki sıvının seyreltik olması tat almayı da kolaylaştırır.
+
+|= Dinlenme tükürüğü ile plazma
+|% 24 24 20 32
+| İyon | Tükürük (mEq/L) | Plazma | Tükürük / plazma
+| ==**Potasyum**== | ==30== | 4 | ==**Yaklaşık 7 kat**==
+| Bikarbonat | 50-70 | 24 | 2-3 kat
+| Sodyum | 15 | 142 | Onda biri dolayında
+| Klor | 15 | 105 | Yedide-onda biri
+
+==Plazmayla oranlandığında tükürükte en çok artan iyon **potasyumdur.**== Tabloya bakarken **miktar** ile **oran** ayrılmalıdır: bikarbonat litrede daha çok bulunur, ama plazmanın yalnız 2-3 katıdır; potasyum daha azdır ama plazmanın yedi katıdır.
+
+**Salgı hızlanınca ne olur?** İlk salgı 20 kata kadar artabilir; sıvı kanaldan hızlı geçer ve iyon değişimine zaman kalmaz. Bileşim ilk salgıya, yani plazmaya yaklaşır: sodyum ve klor artar, potasyum plazmanın dört katına iner. Aldosteron kanalda sodyum emilimini ve potasyum salgısını artırır.
+
+@GORSEL ad3_11.jpg | 0.5 | Tükürük oluşumu: asinüste birincil salgı; kanalda sodyum ve klorun emilmesi, potasyum ve bikarbonatın salgılanması. (Sindirim Fizyolojisi-3 sunumu)
+
+### Görevleri ve düzenlenmesi
+Tükürük bakteri ve artıkları yıkar; **lizozim, tiyosiyanat, laktoferrin** ve antikorlarla bakterileri öldürür. Tükürük kuruduğunda ağızda ülserler ve hızlı diş çürümesi görülür.
+
+Denetimi esas olarak **parasempatiktir**: beyin sapındaki üst ve alt salivator çekirdekler tat (özellikle ekşi), dokunma ve iştahla uyarılır. Bulantıdan önce ağzın sulanması da bu çekirdeklerin mideden uyarılmasıdır. **Parasempatik uyarı bol ve sulu, sempatik uyarı az ve organik maddeden zengin** tükürük yapar; korkunca ağzın kuru ve yapışkan olması bundandır.
+
+Özofagusun salgısı bütünüyle müközdür: üst bölümde sürtünmeye, alt uçta mideden kaçan aside karşı korur.
+
+## 4.3 Mide asidi: yapımı, düzenlenmesi ve durdurulması
+### İki tür mide bezi
+- **Oksintik bezler** gövde ve fundusta (midenin %80'i) bulunur. **Paryetal hücre** HCl ve intrinsik faktör, **esas hücre** pepsinojen, **ECL hücresi** histamin, **D hücresi** somatostatin, müköz boyun hücresi mukus salgılar.
+- **Pilor bezleri** antrumdadır. **Paryetal hücre içermez**; başlıca mukus ve **G hücrelerinden** gastrin salgılar.
+
+Asidi yapan yer ile asidi artıran hormonu yapan yer bu nedenle ayrıdır: gastrin antrumdan kana geçer, dolaşımı katedip gövdedeki paryetal hücreye ulaşır.
+
+@GORSEL ad3_19.jpg | 0.36 | Oksintik bez: müköz boyun hücreleri, paryetal hücreler, ECL hücreleri ve en dipte esas hücreler. (Sindirim Fizyolojisi-3 sunumu)
+
+### Asit nasıl yapılır?
+1. Paryetal hücrede CO₂ ile su birleşir. ==Bu tepkimeyi hızlandıran enzim **karbonik anhidrazdır.**== Ürün hidrojen iyonu ve bikarbonattır.
+2. **Hidrojen**, tepedeki kanaliküle **H⁺/K⁺ ATPaz (proton pompası)** ile atılır; karşılığında potasyum içeri alınır ve sonra kanaldan geri sızar.
+3. **Bikarbonat** hücrenin kan tarafındaki yüzünden kana verilir, karşılığında **klor** girer.
+4. Klor kanaliküle geçer ve hidrojenle birlikte **HCl**'yi oluşturur; su ozmozla izler.
+
+Sonuçta lümende pH 0,8'e kadar iner: hidrojen derişimi plazmadakinin üç milyon katıdır. Buna karşılık her hidrojen için kana bir bikarbonat geçer; büyük bir yemekten sonra kan ve idrar hafifçe alkali olur (**alkali dalga**).
+
+**Dinlenen ve çalışan hücre.** Dinlenen hücrede pompalar sitoplazmadaki keseciklerin zarında saklıdır. Uyarı gelince kesecikler kanalikül zarıyla kaynaşır; pompalar lümene açılır ve salgı yüzeyi kat kat büyür.
+
+@GORSEL ad3_22.jpg | 0.62 | Paryetal hücrede HCl yapımı: karbonik anhidraz, tepedeki H⁺/K⁺ ATPaz, tabandaki klor-bikarbonat değişimi. (Sindirim Fizyolojisi-3 sunumu)
+
+### Üç gaz pedalı
+Paryetal hücrenin tabanında üç uyarıcı reseptör vardır:
+
+|= Asidi artıranlar
+|% 18 26 18 38
+| Uyarıcı | Geldiği yer | Reseptör | Hücre içi yol
+| **Asetilkolin** | Vagus ve enterik nöronlar | **M<sub>3</sub>** | Gq → fosfolipaz C ==etkinleşir== → IP<sub>3</sub> → ==**Ca²⁺ artar**==
+| **Gastrin** | Antrumun G hücresi, kanla | ==**CCK-B**== | Gq → fosfolipaz C ==etkinleşir== → ==**Ca²⁺ artar**==
+| **Histamin** | Komşu ECL hücresi | ==**H<sub>2</sub>**== | Gs → adenil siklaz → ==**cAMP artar**== → protein kinaz A
+
+Üç yol da aynı yerde buluşur: proton pompası. ==**H⁺/K⁺ ATPaz'ın etkinliğini düzenleyen hücre içi haberciler cAMP ve Ca²⁺'dur.**== IP<sub>3</sub> ve DAG kalsiyum yolunun ara basamaklarıdır; tek başlarına bütün düzenlemeyi anlatmazlar, çünkü en güçlü uyarıcı olan histaminin yolunu dışarıda bırakırlar.
+
+**Neden histamin merkezdedir?** Gastrin ve asetilkolin paryetal hücreyi doğrudan uyarmanın yanında ECL hücresinden **histamin** de salgılatır. Etkilerinin büyük bölümü bu dolaylı yoldandır. Ayrıca kalsiyum ve cAMP birlikte arttığında yanıt toplamdan büyüktür (**potansiyalizasyon**). Bu nedenle yalnız H<sub>2</sub> reseptörünü kapatmak üç uyarıcının etkisini birden zayıflatır.
+
+### İki fren
+==**Somatostatin** ve **prostaglandin E<sub>2</sub>**, paryetal hücrede **Gi** proteinini etkinleştirir. Gi adenil siklazı baskılar, **cAMP azalır** ve **H⁺/K⁺ ATPaz yavaşlar.**== Somatostatin ayrıca G hücresinden gastrini, ECL hücresinden histamini azaltır.
+
+Buradan genel bir çıkarım yapılabilir: ==Gi proteinini etkinleştiren **her** madde cAMP'yi düşürür ve asit salgısını azaltır.== Kalsiyumu ya da protein kinaz C'yi artırmaz, çünkü onlar Gq yolunun ürünleridir.
+
+@GORSEL ad3_25.jpg | 0.7 | Paryetal hücrenin reseptörleri ve ilaçların etki noktaları: atropin, simetidin ve omeprazol; somatostatin ve prostaglandinin cAMP'yi azaltması. (Sindirim Fizyolojisi-3 sunumu)
+
+@GORSEL ad3_27.jpg | 0.62 | G, ECL ve D hücrelerinin paryetal hücreyle ilişkisi: vagus asetilkolin ve GRP ile uyarır, somatostatin üç hücreyi birden baskılar. (Sindirim Fizyolojisi-3 sunumu)
+
+### Asidi azaltan ilaçlar nereye etki eder?
+|= İlaç grupları
+|% 28 24 48
+| Grup | Örnek | Etki
+| ==**Proton pompası engelleyicileri**== | Omeprazol | H⁺/K⁺ ATPaz'ı geri dönüşsüz kapatır; ==**en etkili gruptur**==
+| ==**H<sub>2</sub> reseptör antagonistleri**== | ==Simetidin==, famotidin | ==Histaminin H<sub>2</sub> reseptörüne bağlanmasını engeller==; cAMP artamaz
+| Antikolinerjikler | Atropin, pirenzepin | Muskarinik reseptörü engeller; etkisi sınırlı, yan etkisi çoktur
+| ==**Prostaglandin analogları**== | ==Misoprostol (PGE<sub>1</sub>)== | ==Gi → adenil siklaz baskılanır → **cAMP azalır**==; mukus ve bikarbonat artar
+| Antiasitler | Alüminyum ve magnezyum hidroksit | Salgıyı **azaltmaz**, oluşmuş asidi nötrler
+
+**Neden en etkilisi proton pompası engelleyicisidir?** Öteki ilaçlar üç pedaldan yalnız birini tutar; kalan ikisi pompayı çalıştırmayı sürdürür. Pompa ise bütün yolların **son ortak basamağıdır**; o kapanınca uyarı nereden gelirse gelsin asit çıkamaz.
+
+**Simetidin bir engelleyicidir.** H<sub>2</sub> reseptörüne bağlanır, ama onu **çalıştırmaz**; histaminin yerini tutup kapıyı kapatır. ==Bu nedenle "simetidin H<sub>2</sub> reseptörüne bağlanarak adenil siklazı aktive eder, cAMP'yi artırır" ifadesi yanlıştır.==
+
+## 4.4 Mide salgısının evreleri, pepsin, intrinsik faktör ve mukoza savunması
+### Üç evre
+**Sefalik evre (yaklaşık %30):** Besin daha mideye girmeden, onu görmek, koklamak, düşünmek ya da çiğnemekle başlar. İştah merkezlerinden gelen uyarı **vagusun dorsal motor çekirdeğine**, oradan vagusla mideye iner. Vagus dört iş yapar: paryetal hücreyi asetilkolinle uyarır; ECL hücresinden histamin salgılatır; ==enterik nöronlardan **gastrin salgılatıcı peptit (GRP)** saldırıp G hücresini uyarır==; somatostatini azaltır. Vagus kesilirse evre kaybolur.
+
+Yemeğe gitmeye **karar veren** kişide, daha kafeteryaya varmadan başlayan asit salgısı bu evredir. ==Vagusun uyardığı enterik nöronlardan salınıp asit salgısını başlatan aracı **GRP**'dir.== Aynı ağdan salınan VIP ve NO gevşetici, P maddesi kasıcı aracıdır; noradrenalin ise sempatik uçlardan gelir ve salgıyı azaltır.
+
+**Gastrik evre (yaklaşık %60):** Besin mideye girince duvar gerilir; yerel ve vagovagal refleksler çalışır, protein yıkım ürünleri gastrin salgılatır. En büyük pay bu evrenindir.
+
+**İntestinal evre (yaklaşık %10):** Duodenuma geçen besin az miktarda gastrin salgılatır.
+
+@GORSEL ad3_32.jpg | 0.55 | Mide salgısının evreleri: vagusla sefalik evre; yerel refleks, vagal refleks ve gastrin-histaminle mide evresi; bağırsak evresi. (Sindirim Fizyolojisi-3 sunumu)
+
+**Salgı nasıl durur?** Duodenumdaki asit, yağ, protein yıkım ürünleri ve yoğun sıvı hem enterogastrik refleksi başlatır (3.3) hem sekretin, GIP ve somatostatin salgılatır. Antrumda pH 3'ün altına inince gastrin azalır, somatostatin artar. Besin asidi tamponladığı sürece salgı sürer; mide boşalınca asit kendi kendini durdurur.
+
+### Pepsin
+Esas hücre etkisiz **pepsinojen** salgılar. Pepsinojen lümende HCl ile karşılaşınca **pepsine** dönüşür; oluşan pepsin de yeni pepsinojenleri dönüştürür. En iyi pH 1,8-3,5'te çalışır, **pH 5'in üzerinde etkisizdir.** Proteinlerin yalnız %10-20'sini sindirir, ama önemli bir ayrıcalığı vardır: et liflerini saran **kollajeni** parçalayabilir ve öteki enzimlere yol açar. Salgısını başlıca **asetilkolin** artırır.
+
+### Asidin görevleri
+Pepsinojeni etkinleştirir ve pepsin için uygun pH'yı sağlar; demiri emilebilen Fe²⁺ biçimine getirir, kalsiyumu çözer; besinle gelen mikropların çoğunu öldürür.
+
+### İntrinsik faktör
+==Paryetal hücre asidin yanında **intrinsik faktörü** de salgılar.== Bu glikoprotein B<sub>12</sub> vitaminine bağlanır, onu sindirilmekten korur ve **terminal ileumda** emilmesini sağlar.
+
+İki ürünün aynı hücreden gelmesi, birinin ötekini ele vermesi demektir. ==Pentagastrin (gastrin benzeri uyarıcı) verilen bir hastada **asit yanıtı düşükse** paryetal hücre kaybedilmiştir; **intrinsik faktör salgısının da azalması beklenir.**== Uzun süreli gastritte önce asit kaybolur; B<sub>12</sub> eksikliğine bağlı **pernisiyöz anemi** ise yıllar sonra ortaya çıkar, çünkü karaciğerdeki depo uzun süre yeter.
+
+### Mide kendini neden sindirmez?
+1. **Mukus ve bikarbonat:** Yüzeyi yaklaşık 1 mm kalınlığında jel örter; hücreler jelin altına bikarbonat salgılar. Lümende pH 2 iken hücre yüzeyinde 7 dolayındadır.
+2. **Sıkı bağlantılar:** Epitel hücrelerinin arasından asit sızamaz.
+3. **Hızlı yenilenme:** Hasarlı hücrelerin yeri birkaç günde dolar.
+4. **Prostaglandinler:** Mukusu, bikarbonatı ve kan akımını artırır, asidi azaltır.
+
+**Aspirin** prostaglandin yapımını durdurarak, **alkol** hücreleri doğrudan zedeleyerek bu engeli bozar; asit mukozaya sızar ve gastrit gelişir (6.2).
+
+@GORSEL fa_029.jpg | 0.5 | Mukus-bikarbonat engeli: lümende pH 2 dolayındayken hücre yüzeyinde pH 7 dolayında kalır. (Asit Sekresyonu sunumu)
+
+## 4.5 Pankreas salgısı
+Pankreas günde 1-1,5 litre salgı yapar. Bu sıvı iki ayrı hücrenin ortak ürünüdür: **asiner hücre enzimleri, duktus hücresi su ve bikarbonatı** verir. İkisi ayrı hormonlarla yönetildiği için gelen besine göre oranları değişir.
+
+### Enzimler
+- **Protein için:** tripsinojen, kimotripsinojen, prokarboksipeptidaz, proelastaz. Hepsi **etkisiz öncüldür.**
+- **Nişasta için:** pankreas amilazı; doğrudan etkin salgılanır.
+- **Yağ için:** pankreas lipazı (etkin), kolesterol esteraz ve fosfolipaz A<sub>2</sub> (öncül).
+
+### Etkinleşme zinciri
+Protein parçalayan enzimler hücrenin içinde etkin olsaydı pankreası sindirirdi; bu yüzden kilitli salgılanır ve anahtar duodenumdadır.
+1. Duodenum epitelinin fırçamsı kenarındaki **enterokinaz**, ==**tripsinojeni tripsine** çevirir.==
+2. ==Tripsin hem kalan tripsinojeni hem **öteki proenzimleri** etkinleştirir==: kimotripsinojen, prokarboksipeptidaz, proelastaz, profosfolipaz.
+3. Bezin içinde erken etkinleşmeyi, aynı hücrelerin salgıladığı **tripsin inhibitörü** önler. Kanal tıkanırsa ya da bez zedelenirse koruma aşılır ve pankreas kendini sindirir: **akut pankreatit.**
+
+**Zincirin ilk halkası yoksa:** ==Doğuştan **enterokinaz yokluğunda** tripsin oluşmaz, öteki proteazlar da etkinleşemez; **protein sindirimi ve emilimi azalır.**== Çocukta gelişme geriliği görülür. Amilaz ve lipaz etkin salgılandığı için karbonhidrat ve yağ sindirimi büyük ölçüde korunur.
+
+### Hangi enzimin etkinleşmesi gerekmez?
+Pepsin, tripsin ve kimotripsin lümene öncül olarak bırakılır ve **hücrenin dışında** etkinleşir. ==**Sükraz** ise bağırsak hücresinin fırçamsı kenar zarına yerleşik ve etkin durumdadır; hücre dışında etkinleşmesi gerekmez.== Lümene salgılanmaz, besin ona değdiğinde sindirim olur (5.1).
+
+|= Etkin ve etkisiz salgılanan enzimler
+|% 30 30 40
+| Enzim | Salgılanma biçimi | Etkinleştiren
+| Pepsin | Pepsinojen | HCl, pepsin
+| Tripsin | Tripsinojen | **Enterokinaz**, tripsin
+| Kimotripsin, karboksipeptidaz, elastaz | Öncül | **Tripsin**
+| Amilaz, lipaz | Etkin | -
+| ==**Sükraz**==, laktaz, peptidazlar | ==Fırçamsı kenar zarında, etkin== | -
+
+### Bikarbonat salgısı
+Duktus hücresinde de karbonik anhidraz CO₂ ve sudan bikarbonat yapar; bikarbonat lümene, hidrojen kana verilir. Paryetal hücrenin tam tersidir. Bikarbonat, klorla yer değiştirerek çıkar; gereken kloru lümene **CFTR** kanalı sağlar. Kistik fibrozda bu kanal bozuk olduğu için salgı koyulaşır ve kanalları tıkar. Bikarbonat 145 mEq/L'ye, plazmanın beş katına çıkabilir.
+
+@GORSEL gy_850.jpg | 0.5 | Duktus hücresinde bikarbonat salgısı. (Guyton)
+
+### Düzenlenme
+|= Pankreası uyaranlar
+|% 24 28 22 26
+| Uyaran | Nedeni | Hücre | Salgı
+| **Asetilkolin** | Vagus, enterik refleksler | Asiner | Enzim (Ca²⁺)
+| **CCK** | Duodenumda yağ ve protein | Asiner | **Enzim** (Ca²⁺)
+| **Sekretin** | Duodenumda asit | Duktus | **Su ve bikarbonat** (cAMP)
+
+Vagus ve CCK tek başına az hacimli, enzimden zengin bir salgı yapar; enzim kanalda kalır. Sekretin onu bağırsağa yıkayacak suyu getirir. Üçü birlikte olunca salgı, tek tek etkilerin toplamından büyüktür. Evrelerin payı mideninkinin tersidir: salgının yaklaşık %80'i **bağırsak evresindedir.**
+
+@GORSEL ad3_41.jpg | 0.55 | Pankreas salgısının düzenlenmesi: asit sekretini, yağ ve protein CCK'yı salgılatır; vagus asinüsleri uyarır. (Sindirim Fizyolojisi-3 sunumu)
+
+## 4.6 Safra
+Karaciğer günde 600-1000 ml safra yapar. Safra **enzim içermez**; iki işi vardır: safra tuzlarıyla yağın sindirim ve emilimini sağlamak, bilirubin ve fazla kolesterol gibi atıkları uzaklaştırmak. Hepatositin ilk salgısına safra kanallarında **sekretinin** etkisiyle bikarbonatlı su eklenir.
+
+### Kesede yoğunlaşma
+Safra kesesi yalnız 30-60 ml alır, ama 12 saatlik safrayı (450 ml) depolayabilir. Kese epiteli sodyumu **aktif olarak** emer; klor ve su onu izler. Safra normalde 5, en çok 20 kat yoğunlaşır. Kesedeki safrada safra tuzu, bilirubin, kolesterol ve kalsiyum artar; su, sodyum, klor ve bikarbonat azalır.
+
+Yağlı besin duodenuma ulaşınca **CCK** keseyi kasar ve Oddi sfinkterini gevşetir; yağsız yemekte kese pek boşalmaz.
+
+@GORSEL ad3_47.jpg | 0.55 | Safranın yapılması, kesede depolanması ve CCK ile boşalması. (Sindirim Fizyolojisi-3 sunumu)
+
+### Safra tuzlarının iki işi
+Karaciğer kolesterolden safra asitlerini yapar, glisin ya da taurinle birleştirir.
+- **Deterjan etkisi:** Yağ damlasının yüzey gerilimini azaltır; damla küçük damlacıklara bölünür ve suda çözünen lipazın çalışacağı yüzey artar.
+- **Misel oluşturma:** Yağ asidi, monogliserit ve kolesterolü içine alıp fırçamsı kenara taşır. Safra tuzu yoksa yağın yarıya yakını emilemez, dışkıyla atılır (**steatore**); A, D, E ve K vitaminleri de kaybedilir.
+
+### Enterohepatik dolaşım
+Safra tuzlarının **%94'ü** geri emilir; çoğu **terminal ileumda**, aktif taşımayla alınır. Portal kanla karaciğere döner ve yeniden salgılanır. Bir molekül atılmadan önce bu yolu ortalama 17 kez dolaşır. Terminal ileumu alınan ya da hastalanan kişide karaciğer kaybı karşılayamaz ve yağ emilimi bozulur.
+
+**Safra taşı.** Kolesterol suda çözünmez, safra tuzu ve lesitinle tutulur. Kesede fazla su emilirse, safraya fazla kolesterol salgılanırsa ya da kese iltihaplanırsa kolesterol çöker ve taş oluşur.
+
+## 4.7 Bağırsak salgıları
+**Brunner bezleri** duodenumun pilor ile safra kanalı ağzı arasındaki bölümündedir. ==**Bikarbonattan zengin alkali mukus** salgılayıp duvarı mide asidinden korurlar.== Dokunma, vagus ve sekretin salgılarını artırır, **sempatik uyarı azaltır.** Uzun süreli gerginlikte duodenumun korumasız kalması ve peptik ülserlerin yarısının bu bölgede oluşması bununla ilişkilendirilir.
+
+**Lieberkühn kriptaları** villusların arasındaki çukurlardır. Günde yaklaşık 1800 ml, neredeyse saf hücre dışı sıvı salgılar. Kripta hücresi lümene **klor** (CFTR kanalı, cAMP ile açılır) ve bikarbonat verir; sodyum ve su izler. Sıvı villuslarca hemen geri emilir; bu döngü besini çözüp emilim yüzeyine taşır. ==Kriptanın görevi duodenumu asitten korumak **değildir.**== Kriptalarda mukus yapan goblet hücreleri ve lizozim salgılayan Paneth hücreleri de bulunur.
+
+**Kolera** bu düzeneği bozar: toksin adenil siklazı sürekli açık tutar, cAMP yükselir, klor kanalları kapanmaz ve günde 5-10 litre su kaybedilir (5.4).
+
+**Epitelin yenilenmesi:** Bağırsak hücresi yaklaşık **5 gün** yaşar; kriptada bölünür, villusun ucuna göç eder ve dökülür.
+
+**Kalın bağırsak** villus ve enzim taşımaz; başlıca **mukus** ve bikarbonat salgılar. Mukus duvarı korur, dışkıyı birleştirir. Mukoza tahriş olunca bol su ve elektrolit salgılanır, tahriş edici madde seyreltilip ishalle atılır.
+
+|= Kısa karşılaştırma
+|% 30 34 36
+| Salgı | Özelliği | Başlıca uyaranı
+| Tükürük | Hipotonik, potasyumdan zengin | Parasempatik sinirler
+| Mide | Asit, pepsinojen, intrinsik faktör | Asetilkolin, gastrin, histamin
+| Pankreas | Enzim ve bikarbonat | CCK, sekretin, asetilkolin
+| Safra | Safra tuzu; enzim yok | Yapımı: safra asitleri, sekretin; boşalması: CCK
+| Brunner bezleri | Alkali mukus | Sekretin, vagus
+| Lieberkühn kriptaları | Bol sulu sıvı | Yerel refleksler, cAMP
+
+@YENISORULAR
+@YENISORU
+T: Terminal ileum
+S: Terminal ileumu cerrahi olarak çıkarılan bir hastada aşağıdakilerden hangisinin gelişmesi en az beklenir?
+A) Steatore
+B) B<sub>12</sub> vitamini eksikliği
+C) Safra tuzu havuzunun azalması
+D) Yağda çözünen vitamin eksikliği
+E) Pankreas amilazı eksikliği
+D: E
+X: E beklenmez. Amilazı pankreas salgılar ve salgısı ileumdan bağımsızdır.
+X: A, C ve D beklenir: safra tuzları terminal ileumdan geri emilir; kaybedilince misel oluşamaz, yağ ve yağda çözünen vitaminler emilemez. B beklenir: B<sub>12</sub>-intrinsik faktör birleşimi yalnız terminal ileumda alınır.
+T: Asit salgısının izi
+S: Bol etli bir yemekten sonra mide venindeki kanda, mide arterindekine göre hangi değişiklik beklenir?
+A) Bikarbonat artar, klor azalır
+B) Bikarbonat azalır, klor artar
+C) Hidrojen iyonu belirgin artar
+D) CO₂ artar, bikarbonat azalır
+E) Potasyum sıfıra iner
+D: A
+X: A doğrudur. Paryetal hücre her hidrojene karşılık kana bir bikarbonat verir ve kandan bir klor alır; bikarbonatın artışına alkali dalga denir.
+X: B, C ve D yanlıştır: hidrojen kana değil lümene gider, CO₂ ise tepkimede harcanır. E yanlıştır: potasyum lümenle hücre arasında döner, kanda tükenmez.
+T: Tek reseptör, üç etki
+S: H<sub>2</sub> reseptör antagonisti verilen bir kişide vagus uyarısının oluşturduğu asit yanıtı da belirgin azalıyor. En uygun açıklama hangisidir?
+A) İlaç asetilkolinin yıkımını hızlandırır
+B) Asetilkolinin etkisinin önemli bölümü histamin üzerinden gerçekleşir
+C) İlaç M<sub>3</sub> reseptörünü de kapatır
+D) Vagus yalnız G hücresini uyarır
+E) İlaç proton pompasını geri dönüşsüz bağlar
+D: B
+X: B doğrudur. Asetilkolin ECL hücresinden histamin salgılatır; ayrıca histaminin cAMP yolu, asetilkolinin kalsiyum yolunu güçlendirir. H<sub>2</sub> kapanınca iki katkı da kaybolur.
+X: A ve C yanlıştır: ilaç asetilkolinle ya da reseptörüyle ilgilenmez. D yanlıştır: vagus paryetal, ECL ve G hücrelerini birden uyarır. E yanlıştır: bu, omeprazolün etkisidir.
+T: Hızlanan tükürük
+S: Tükürük salgısı en yüksek hıza çıkarıldığında, dinlenmeye göre bileşimde ne beklenir?
+A) Sodyum azalır, potasyum artar
+B) Sodyum artar, potasyum azalır
+C) Bütün iyonlar kaybolur
+D) Klor sıfırlanır
+E) Tükürük plazmadan daha yoğun olur
+D: B
+X: B doğrudur. Sıvı kanaldan hızlı geçtiği için sodyum geri emilemez, potasyum yeterince salgılanamaz; bileşim plazmaya benzeyen ilk salgıya yaklaşır.
+X: A yanlıştır: yavaş akışın sonucudur. C ve D yanlıştır: ilk salgıda iyonlar plazmadaki kadardır. E yanlıştır: kanal suya geçirgen olmadığı ve iyon emdiği için tükürük plazmadan yoğun olmaz.
+@/YENISORU
+
+@OZET
+- **Tükürük:** kanalda sodyum ve klor emilir, potasyum ve bikarbonat salgılanır; hipotoniktir. Oransal en yüksek iyon **potasyumdur** (7 kat).
+- **HCl:** **karbonik anhidraz** hidrojen ve bikarbonat oluşturur; hidrojen H⁺/K⁺ ATPaz ile lümene, bikarbonat klor karşılığında kana gider.
+- **Pompa cAMP ve Ca²⁺ ile düzenlenir:** histamin-H<sub>2</sub> → cAMP; asetilkolin-M<sub>3</sub> ve gastrin-CCK-B → Ca²⁺. **Somatostatin ve PGE<sub>2</sub>: Gi → cAMP azalır.**
+- **Simetidin** H<sub>2</sub> antagonistidir; **misoprostol** cAMP'yi azaltır; **en etkili ilaç proton pompası engelleyicisidir.**
+- **Sefalik evre** vagusladır; gastrini enterik nöronlardan salınan **GRP** başlatır. Gastrik evre %60 ile en büyüktür.
+- **İntrinsik faktör** de paryetal hücredendir; asit yanıtı düşükse o da azalmıştır.
+- **Enterokinaz** tripsinojeni, **tripsin** öteki proenzimleri etkinleştirir; enterokinaz yoksa **protein emilimi** azalır. **Sükraz** zarda etkindir.
+- **CCK** enzim ve safra, **sekretin** bikarbonat. Safra tuzları terminal ileumdan geri emilir (%94).
+- Duodenumu **Brunner bezleri** korur; Lieberkühn kriptaları sulu sıvı salgılar.
+@/OZET
+
+@SORULAR

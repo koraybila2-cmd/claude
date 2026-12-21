@@ -1,0 +1,191 @@
+# 5 | Sindirim ve emilim | s5
+@KANCA Kolera hastası günde on litre su kaybedebilir ve ona yalnız tuzlu su içirmek işe yaramaz: su geldiği gibi çıkar. Aynı suya bir tutam şeker eklendiğinde hasta yaşar. Milyonlarca can kurtaran bu basit karışımın sırrı, bağırsak hücresinin zarında sodyum ile glikozu yalnız **birlikte** içeri alan tek bir taşıyıcıdır. || Sindirim Fizyolojisi-4 sunumu
+@KAVRAMLAR
+Hidroliz | Bir bağın, araya su eklenerek koparılması; bütün sindirim enzimlerinin yaptığı iş.
+Monosakkarit, disakkarit | Tek şeker birimi (glikoz, galaktoz, fruktoz) ve iki birimin birleşmesi (maltoz, sükroz, laktoz).
+Substrat | Enzimin üzerinde çalıştığı madde. Enzim adları "-az" (laktaz), şeker adları "-oz" (laktoz) ile biter.
+Enterosit | Bağırsağın emilim yapan epitel hücresi; tepesi (apikal) lümene, tabanı (bazolateral) kana bakar.
+Birincil aktif taşıma | ATP'yi doğrudan harcayan pompa: Na⁺/K⁺ ATPaz.
+İkincil (sekonder) aktif taşıma | Bir maddenin, sodyumun derişim farkından gelen enerjiyle, sodyumla birlikte taşınması.
+Kolaylaştırılmış difüzyon | Maddenin enerji harcanmadan, taşıyıcı protein yardımıyla çoktan aza geçmesi.
+Emülsiyon | Yağın suda küçük damlacıklar hâlinde dağılması.
+Şilomikron | Enterositin emdiği yağı paketlediği, proteinle kaplı taşıyıcı küre.
+Lakteal | Villusun ortasındaki lenf kılcalı.
+Steatore | Yağın emilemeyip dışkıyla atılması; dışkı bol, soluk ve yağlıdır.
+@/KAVRAMLAR
+
+## 5.1 Karbonhidratların sindirimi
+Üç besin grubu da **hidrolizle** parçalanır: enzim bağın arasına su sokar ve iki birimi ayırır. Fark, her bağı tanıyan enzimin ayrı olmasıdır.
+
+Besindeki başlıca karbonhidratlar **nişasta**, **sükroz** (sofra şekeri) ve **laktozdur** (süt şekeri). Selüloz da bir karbonhidrattır, ama bağını koparacak enzimimiz yoktur.
+
+1. **Ağız ve mide:** ==Tükürükteki **pityalin** (α-amilaz) nişastayı **maltoza ve küçük glikoz polimerlerine** ayırır.== Ağızda nişastanın ancak %5'i parçalanır, ama enzim lokmanın içinde, mide asidi oraya ulaşana kadar çalışmayı sürdürür ve toplam payı %20-40'a çıkar. pH 4'ün altında durur.
+2. **Duodenum:** **Pankreas amilazı** aynı işi çok daha güçlü yapar; nişastanın tümü duodenumun ya da jejunumun başında maltoz ve küçük polimerlere dönüşmüştür.
+3. **Fırçamsı kenar:** Enterositin mikrovilluslarına yerleşik enzimler son adımı atar. ==Bu enzimler **maltaz, sükraz, laktaz** ve α-dekstrinazdır.== Maltaz ve α-dekstrinaz glikoz; sükraz glikoz ve **fruktoz**; laktaz glikoz ve **galaktoz** verir.
+
+==**Maltoz, sükroz ve laktoz enzim değildir;** enzimlerin parçaladığı şekerlerdir.== İsimler tek harf farkıyla karışır: "-az" keser, "-oz" kesilir.
+
+Son ürünlerin **%80'inden fazlası glikozdur**, çünkü nişasta yalnızca glikozdan oluşur.
+
+@GORSEL ad4_07.jpg | 0.62 | Karbonhidrat sindiriminin basamakları. (Sindirim Fizyolojisi-4 sunumu)
+
+@KLINIK Süt neden dokunur? | Birçok insanda laktaz etkinliği çocukluktan sonra azalır. Parçalanamayan laktoz emilemez ve lümende su tutar ;; Kolona ulaşınca bakteriler onu mayalandırır, gaz oluşur: şişkinlik, kramp ve **ozmotik ishal** ;; Yoğurt daha iyi tolere edilir, çünkü laktozunun bir bölümünü bakteriler önceden parçalamıştır
+
+## 5.2 Proteinlerin sindirimi
+1. **Mide:** Pepsin proteinlerin %10-20'sini büyük parçalara böler. Önemi miktarından çok, etin bağ dokusundaki **kollajeni** açmasıdır.
+2. **Duodenum ve jejunum:** Asıl iş pankreas enzimlerinindir. **Tripsin ve kimotripsin** zinciri ortasından keser; **karboksipeptidaz** ucundan tek tek aminoasit koparır; **elastaz** elastin liflerini parçalar. ==Tripsini etkinleştiren elastaz değil **enterokinazdır**; elastazı ise tripsin etkinleştirir== (4.5).
+3. **Fırçamsı kenar:** ==**Aminopeptidazlar ve dipeptidazlar**== kalan parçaları üçlü, ikili peptitlere ve aminoasitlere ayırır.
+4. **Hücre içi:** İkili ve üçlü peptitler hücreye girdikten sonra sitoplazmadaki peptidazlarla aminoasitlere bölünür. Kana geçenin %99'undan fazlası tek aminoasittir.
+
+**Pankreas olmadan protein sindirilir mi?** Kısmen. ==Pankreası alınmış hastada protein emilimi azalır ama kaybolmaz, çünkü **fırçamsı kenardaki peptidazlar** pankreasa bağlı değildir ve çalışmayı sürdürür.== Midedeki pepsin de katkı verir; ama sindirimin yalnız midede olduğu söylenemez. Safra tuzlarının protein sindiriminde görevi yoktur, bütün proteinler olduğu gibi kana geçmez ve kolon protein emmez.
+
+@GORSEL ad4_13.jpg | 0.6 | Protein sindiriminin basamakları. (Sindirim Fizyolojisi-4 sunumu)
+
+## 5.3 Yağların sindirimi ve emilimi
+Yağın sorunu suda çözünmemesidir. Sindirim enzimi suda, yağ damlanın içindedir; ürünler de suda çözünmediği için hücreye kendiliğinden ulaşamaz. Safra tuzları iki engeli de aşar.
+
+### Lümende
+1. **Emülsiyon:** Safra tuzu ve özellikle lesitin damlanın yüzeyine yerleşir, yüzey gerilimini düşürür; bağırsak hareketi damlayı çok küçük parçalara böler. Toplam yüzey 1000 kat artabilir.
+2. **Hidroliz:** **Pankreas lipazı** trigliseridi iki **serbest yağ asidi** ve bir **2-monogliseride** ayırır. Ağız ve mide lipazının payı %10'dan azdır.
+3. **Misel:** Ürünler damlanın çevresinde birikirse tepkime durur. Safra tuzları ürünleri hemen **misellere** alıp fırçamsı kenara taşır, orada bırakıp yenilerini almak için geri döner. Kolesterol ve A, D, E, K vitaminleri de misel olmadan emilemez.
+
+==**Safra tuzu eksikliğinde yağ emiliminin belirgin azalmasının temel nedeni, ince bağırsak lümeninde yeterli misel oluşmamasıdır.**== Misel bolken yağın yaklaşık %97'si, misel yokken yalnız %40-50'si emilir. Bu sırada pankreas lipazı normal salgılanır, villus yüzeyi değişmez.
+
+@GORSEL ad4_18.jpg | 0.6 | Yağ sindirimi: safra ve çalkalanmayla emülsiyon, lipazla yağ asitleri ve 2-monogliserit. (Sindirim Fizyolojisi-4 sunumu)
+
+### Hücrede ve sonrasında
+1. Yağ asidi ve monogliserit, zarın yağ tabakasında çözündüğü için hücreye **basit difüzyonla** geçer.
+2. Düz ER'de yeniden **trigliserite** çevrilir.
+3. Kolesterol, fosfolipit ve apolipoprotein B ile paketlenir: **şilomikron.**
+4. Şilomikron kapillere giremeyecek kadar büyüktür; villustaki **laktealden lenfe**, oradan torasik kanalla toplardamara geçer.
+
+**İki ayrı çıkış yolu vardır.** ==**Şilomikronlar portal vene değil lenfe gider. Monosakkaritler ise trigliserite ya da şilomikrona dönüşmez; doğrudan portal vene geçer.**== Aminoasitler de portal yolu izler. Tereyağındaki gibi kısa ve orta zincirli yağ asitleri bir istisnadır: suda yeterince çözündükleri için onlar da portal vene geçebilir. Yağ emilimi bozuk hastalara orta zincirli yağ verilmesi bu yüzdendir.
+
+|= Üç besin grubunun yolu
+|% 20 28 28 24
+| Besin | Son ürün | Hücreye giriş | Çıkış
+| Karbonhidrat | Glikoz, galaktoz, fruktoz | SGLT-1 ya da GLUT-5 | ==Portal ven==
+| Protein | Aminoasit, küçük peptit | Sodyum ya da hidrojenle birlikte | Portal ven
+| Yağ | Yağ asidi, 2-monogliserit | Misel, sonra basit difüzyon | ==**Lenf** (şilomikron)==
+
+## 5.4 Emilim yüzeyi; su ve iyonların emilimi
+### Bir tenis kortu büyüklüğünde yüzey
+Yüzey üç kat katlanmayla büyür: **Kerckring kıvrımları** (3 kat), **villuslar** (10 kat), **mikrovilluslar** (20 kat). Toplam artış yaklaşık 1000 kattır ve 250 m²'ye ulaşır. Villuslar bağırsağın başında sık, sonunda seyrektir. Mide ise emilim organı değildir: villusu yoktur ve hücre araları sıkıdır; yalnız alkol ve aspirin gibi yağda çözünen maddeler az miktarda emilir.
+
+@GORSEL ad4_25.jpg | 0.5 | Villusun yapısı: kan kapilleri, merkezdeki lakteal ve fırçamsı kenarlı epitel. (Sindirim Fizyolojisi-4 sunumu)
+
+Günde 8-9 litre sıvı (içilen 1,5 litre, salgılanan 7 litre) bağırsaktan geçer; yaklaşık 1,5 litresi kolona ulaşır, dışkıyla 100 ml kadarı atılır. Kapasite gereksinimin çok üstündedir: günde 7-8 litre su emilir, 20 litre emilebilir.
+
+### Sodyum: emilimin motoru
+1. Enterositin **bazolateral** zarındaki ==**Na⁺/K⁺ ATPaz**== sodyumu hücreden hücreler arası boşluğa pompalar.
+2. Hücre içinde sodyum azalır ve içerisi eksi yüklü olur. Lümendeki sodyum için içeri doğru güçlü bir çekim doğar.
+3. Sodyum tepeden üç yolla girer: kanaldan tek başına, glikoz ya da aminoasitle **birlikte**, hidrojenle **yer değiştirerek.**
+4. Sodyumun toplandığı aralık yoğunlaşır ve **su** ozmozla oraya geçer.
+5. Sodyumun gidişi lümeni eksi yüklü bırakır ve **klor** onu izler.
+
+Sodyum, klor, su, glikoz ve aminoasit emilimi bu nedenle tek bir pompaya bağlanır. ==**İnce bağırsakta Na⁺ ve Cl⁻ emilimini artıran mekanizma, Na⁺/K⁺ ATPaz pompasının etkinleşmesidir.**== Klor taşıyıcılarının engellenmesi emilimi azaltır; sekretin iyon emdirmez, bikarbonat **salgılatır**; enterositte cAMP artışı da kloru emdirmez, lümene salgılatır.
+
+@GORSEL ad4_35.jpg | 0.62 | Enterositten iyon ve besin geçişi: tabandaki Na⁺/K⁺ ATPaz, tepedeki sodyumla birlikte taşıma ve değişim yolları, suyun ozmozla izlemesi. (Sindirim Fizyolojisi-4 sunumu)
+
+**Aldosteron** su kaybında 1-3 saat içinde, özellikle kolonda sodyum emilimini artırır; su da emilir ve dışkıyla kayıp sıfıra yaklaşır.
+
+### Öteki iyonlar
+- **Klor:** Duodenum ve jejunumda sodyumun ardından pasif olarak; ileum ve kolonda bikarbonatla yer değiştirerek emilir.
+- **Bikarbonat:** Üst bağırsakta lümene çıkan hidrojenle birleşip su ve CO₂ olur, CO₂ emilir. Kolonda ise tersine **salgılanır** ve bakteri asitlerini nötrler.
+- **Kalsiyum:** Duodenumdan aktif emilir; D vitamini ve PTH ile gereksinime göre ayarlanır.
+- **Demir:** En çok duodenumdan, Fe²⁺ biçiminde emilir; kansızlıkta artar.
+
+### Kolera: emilim sağlam, salgı kontrolsüz
+Kriptalar normalde de az miktarda klor ve su salgılar, villuslar bunu geri emer (4.7). Kolera toksini kripta hücresinde **cAMP**'yi sürekli yükseltir, klor kanalları açık kalır; klorun ardından sodyum ve su lümene akar, villusların kapasitesi aşılır.
+
+**Şekerli-tuzlu su neden işe yarar?** Toksin villustaki sodyum-glikoz taşıyıcısını bozmaz. Glikoz verilince taşıyıcı sodyumu da içeri alır, su onu izler. Salgı durmaz, ama emilim onu yakalar. Yalnız tuzlu suda glikoz olmadığı için taşıyıcı çalışamaz.
+
+## 5.5 Glikoz, fruktoz ve aminoasitlerin emilimi
+### Şekerlerin girişi iki ayrı kapıdandır
+- **Glikoz ve galaktoz:** Tepedeki ==**SGLT-1** taşıyıcısıyla, **sodyumla birlikte** girer.== Sodyumun içeri çekilme enerjisi glikozu, hücredeki derişimi daha yüksekken bile içeri sürükler: **ikincil aktif taşıma.** Lümende sodyum yoksa glikoz da emilemez.
+- **Fruktoz:** ==**GLUT-5** ile, sodyumdan bağımsız, **kolaylaştırılmış difüzyonla** girer.== Yalnız çoktan aza geçebildiği için hızı glikozun yaklaşık yarısıdır.
+- **Çıkış:** Üçü de tabandaki **GLUT-2** ile kana geçer.
+
+==Bu nedenle "monosakkaritlerin emiliminin **tamamı** sekonder aktif taşımayla olur" ifadesi yanlıştır; fruktoz istisnadır.==
+
+|= Şeker taşınmasında görev paylaşımı
+|% 24 30 46
+| Protein | Yeri | Görevi
+| ==**SGLT-1**== | Apikal zar | ==Glikoz ve galaktozu sodyumla içeri alır; karbonhidrat emiliminin **ana yoludur**==
+| GLUT-5 | Apikal zar | Yalnız **fruktozu** alır
+| GLUT-2 | Bazolateral zar | Şekerleri hücreden kana çıkarır
+| Na⁺/K⁺ ATPaz | Bazolateral zar | Sodyum farkını kurar; şekeri kendisi **taşımaz**
+| Proton bağımlı taşıyıcı (PepT1) | Apikal zar | İkili ve üçlü **peptitleri** alır
+
+Emilen karbonhidratın %80'inden fazlası glikoz olduğu için ==karbonhidrat emiliminde önemli taşıma sistemi sorulduğunda karşılığı SGLT-1'dir.==
+
+@GORSEL ad4_41.jpg | 0.6 | Şekerlerin emilimi: SGLT-1, GLUT-5, GLUT-2 ve gradyanı kuran Na⁺/K⁺ ATPaz. (Sindirim Fizyolojisi-4 sunumu)
+
+### Aminoasit ve peptitler
+Aminoasitlerin çoğu glikoz gibi **sodyumla birlikte** girer; birkaçı sodyumdan bağımsız geçer. İkili ve üçlü peptitler **hidrojenle birlikte** PepT1 ile alınır ve hücrede parçalanır. Tepedeki zarda en az 10 ayrı taşıyıcı bulunur; bu çeşitlilik, bir taşıyıcısı doğuştan bozuk kişilerde protein beslenmesinin genellikle sürmesini açıklar.
+
+## 5.6 Kalın bağırsakta emilim ve dışkı
+Günde yaklaşık 1500 ml kimus kolona girer; suyun ve elektrolitin çoğu **ilk yarıda** emilir. Kolon epiteli sıkı bağlantıları sayesinde sodyumu ince bağırsaktan daha büyük bir derişim farkına karşı emebilir. Kolonun en yüksek kapasitesi günde **5-8 litredir**; gelen sıvı bunu aşarsa ishal olur.
+
+**Bakteriler** az miktarda selülozu parçalar, gaz ve vitamin üretir. En önemlisi **K vitaminidir**; besinle alınan miktar pıhtılaşma için tek başına yetmez. Uzun antibiyotik tedavisinde kanama eğiliminin nedeni budur.
+
+**Dışkının** dörtte üçü su, dörtte biri katıdır; katının yaklaşık %30'u bakteridir. Kahverengi rengini bilirubinden türeyen sterkobilin verir; safra bağırsağa ulaşamazsa dışkı soluk renk alır.
+
+@AKILDA Emilimi tek pompadan çıkarmak | Tabandaki Na⁺/K⁺ ATPaz durursa sodyum farkı kaybolur; SGLT-1 glikozu alamaz, aminoasit taşınamaz, klor ve su izleyemez. Bundan etkilenmeyen yalnız kendi derişim farkıyla geçenlerdir: fruktoz (kısa süre) ve yağ ürünleri.
+
+@YENISORULAR
+@YENISORU
+T: Şekerli-tuzlu su
+S: Kolera ishali olan bir hastaya glikozlu-tuzlu sıvı içiriliyor. Tedavinin işe yaramasının temel nedeni hangisidir?
+A) Glikozun kripta hücresinde cAMP'yi azaltması
+B) Sodyum-glikoz taşıyıcısının (SGLT-1) toksinden etkilenmemesi
+C) Glikozun klor kanallarını kapatması
+D) Glikozun kolon bakterilerini öldürmesi
+E) Sodyumun GLUT-5 ile emilmesi
+D: B
+X: B doğrudur. Toksin kriptadaki klor salgısını artırır; villustaki SGLT-1 sağlamdır. Glikozla birlikte sodyum, ardından su emilir.
+X: A ve C yanlıştır: glikoz toksinin etkisini geri çevirmez, salgı sürer. D yanlıştır: böyle bir etkisi yoktur. E yanlıştır: GLUT-5 fruktoz taşıyıcısıdır, sodyum taşımaz.
+T: Lenf yolu tıkalı
+S: Bağırsak lenf damarları doğuştan tıkalı bir çocukta hangi besinin emilimi en çok bozulur, hangi beslenme değişikliği yarar sağlar?
+A) Glikoz; fruktoz verilmesi
+B) Uzun zincirli yağ; orta zincirli yağ verilmesi
+C) Aminoasit; peptit verilmesi
+D) Sodyum; potasyum verilmesi
+E) Demir; kalsiyum verilmesi
+D: B
+X: B doğrudur. Uzun zincirli yağ şilomikron olarak lenfe geçmek zorundadır; orta zincirli yağ asitleri portal vene doğrudan geçebilir.
+X: A ve C yanlıştır: şekerler ve aminoasitler portal yolu izler, lenf tıkanmasından etkilenmez. D ve E yanlıştır: iyonlar da kana geçer.
+T: Fruktozun farkı
+S: Bağırsak sıvısındaki sodyum deneysel olarak sıfırlanırsa hangi maddenin emilimi en az etkilenir?
+A) Glikoz
+B) Galaktoz
+C) Fruktoz
+D) Aminoasitlerin çoğu
+E) Su
+D: C
+X: C doğrudur. Fruktoz GLUT-5 ile kendi derişim farkı yönünde geçer; sodyum gerektirmez.
+X: A ve B yanlıştır: SGLT-1 sodyumsuz çalışamaz. D yanlıştır: aminoasitlerin çoğu sodyumla birlikte taşınır. E yanlıştır: su, emilen sodyumu izler.
+T: Misel ve vitamin
+S: Safra kanalı tümörle tıkanan bir hastada pıhtılaşma bozukluğu gelişiyor. Bunu en iyi hangisi açıklar?
+A) Karaciğerin glikojen yapamaması
+B) Misel oluşamadığı için K vitamininin emilememesi
+C) Pankreas amilazının azalması
+D) Şilomikronların portal vene geçmesi
+E) Proteinlerin sindirilememesi
+D: B
+X: B doğrudur. K vitamini yağda çözünür ve fırçamsı kenara misellerle taşınır; safra tuzu bağırsağa ulaşamazsa emilemez.
+X: A ve C yanlıştır: ikisinin pıhtılaşmayla doğrudan ilgisi yoktur. D yanlıştır: şilomikron lenfe geçer. E yanlıştır: protein sindirimi safra gerektirmez.
+@/YENISORU
+
+@OZET
+- **Karbonhidrat:** pityalin ve pankreas amilazı nişastayı maltoza; **maltaz, sükraz, laktaz** (fırçamsı kenar) monosakkaritlere. Maltoz, sükroz, laktoz **substrattır.**
+- **Protein:** pepsin → pankreas proteazları → **fırçamsı kenar peptidazları** → hücre içi peptidazlar. Pankreas yokken fırçamsı kenar işi kısmen sürdürür.
+- **Yağ:** safra tuzu ve lesitinle emülsiyon → lipaz → **misel** → difüzyon → trigliserit → **şilomikron → lenf.** Safra tuzu yoksa misel yetersizdir.
+- **Na⁺/K⁺ ATPaz** bütün emilimin motorudur; Na⁺ ve Cl⁻ emilimini artırır. Su ozmozla izler.
+- **Glikoz ve galaktoz SGLT-1** (sodyumla, ikincil aktif); **fruktoz GLUT-5** (kolaylaştırılmış difüzyon); çıkış GLUT-2.
+- Monosakkarit ve aminoasit **portal vene**, uzun zincirli yağ **lenfe** gider.
+- **Kolera:** cAMP → klor salgısı; şekerli-tuzlu su SGLT-1 ile emilir.
+- Kolon günde en çok 5-8 litre emer; bakterileri K vitamini üretir.
+@/OZET
+
+@SORULAR

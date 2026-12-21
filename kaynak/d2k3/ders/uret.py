@@ -69,7 +69,7 @@ def yil_grafigi(counts, w, h):
 def bolum_ayak(n):
     counts, nsoru, nfark, en = veri.ayak_bolum(n)
     if not nsoru and SIFIR_SORU_NOTU:     # bolumde hic cikmis soru yok (ilac kitabinin bazi bolumleri): bos grafik yerine kisa not
-        t0 = Table([[Paragraph(fb(f'<font name="Sans-Sb" size="6.8" color="{HEX(GREY)}">BU BÖLÜMDEN ÇIKAN SORULAR · {NY} SINAV</font>  '
+        t0 = Table([[Paragraph(fb(f'<font name="Sans-Sb" size="6.8" color="{HEX(GREY)}">BU BÖLÜMDEN ÇIKAN SORULAR · {NSINAV.replace("i","İ").upper()}</font>  '
                                   f'<font name="Sans" size="8.4" color="{HEX(GREY)}">Bu bölümden doğrudan soru çıkmadı; yeni sorulara hazırlık ve konuyu bütün olarak öğrenmek için yazıldı.</font>', "sans"),
                               ParagraphStyle("a0", fontName="Sans", fontSize=8.4, leading=11))]], colWidths=[CW])
         t0.setStyle(TableStyle([("BACKGROUND", (0, 0), (-1, -1), colors.HexColor("#FAF8F4")), ("BOX", (0, 0), (-1, -1), 0.5, RULE),
@@ -81,7 +81,7 @@ def bolum_ayak(n):
         for k in ks:
             if len(veri.KUME[k]) >= 3: sik.append(k)
     sik = sorted(set(sik), key=lambda k: (-len(veri.KUME[k]), k))[:4]
-    sol = [Paragraph(fb(f'<font name="Sans-Sb" size="6.8" color="{HEX(ACC)}">BU BÖLÜMDEN ÇIKAN SORULAR · {NY} SINAV</font>', "sans"), ParagraphStyle("a1", leading=9)),
+    sol = [Paragraph(fb(f'<font name="Sans-Sb" size="6.8" color="{HEX(ACC)}">BU BÖLÜMDEN ÇIKAN SORULAR · {NSINAV.replace("i","İ").upper()}</font>', "sans"), ParagraphStyle("a1", leading=9)),
            Paragraph(fb(f'<font name="Sans-Sb" size="27" color="{HEX(INK)}">{nsoru}</font> <font name="Sans" size="9.4" color="{HEX(INK2)}">soru · {nfark} farklı soru</font>', "sans"), ParagraphStyle("a2", leading=31))]
     if sik:
         sol.append(Paragraph(fb(f'<font name="Sans-Sb" size="6.6" color="{HEX(GREY)}">EN SIK TEKRAR EDENLER</font>', "sans"), ParagraphStyle("a3", leading=10, spaceBefore=3)))

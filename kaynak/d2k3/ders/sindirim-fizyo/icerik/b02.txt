@@ -1,0 +1,177 @@
+# 2 | Sindirim kanalının hormonları | s2
+@KANCA Bir öğünün içinde ne olduğunu bağırsak beyinden önce öğrenir. Mukozaya dağılmış tek tek hücreler lümendeki yağı, şekeri, proteini ve asidi tadar; her biri kendi habercisini kana bırakır ve safra kesesine, pankreasa, mideye "ne geldiğini" bildirir. Bu hücrelerin toplamı vücudun en büyük endokrin organıdır. || Sindirim Fizyolojisi-1 ve -2 sunumları; Gastrointestinal Peptidler sunumu
+@KAVRAMLAR
+Endokrin etki | Hormonun kana verilip uzaktaki hedefi etkilemesi.
+Parakrin etki | Salgının hücreler arası sıvıya bırakılıp komşu hücreyi etkilemesi.
+Nörokrin etki | Peptidin bir sinir ucundan salınıp aracı madde gibi çalışması.
+Paryetal hücre | Mide gövdesinde hidroklorik asit ve intrinsik faktör yapan hücre.
+Asiner ve duktus hücresi | Pankreasın enzim yapan (asiner) ve bikarbonatlı su salgılayan (duktus) hücreleri.
+Oddi sfinkteri | Safra ve pankreas kanalının onikiparmak bağırsağına açıldığı yerdeki kapak kası.
+Trofik etki | Bir dokunun büyümesini ve hücre sayısının artmasını sağlayan etki.
+İnkretin | Yemekle bağırsaktan salınan ve glikoza bağlı insülin salgısını artıran hormon.
+Göç eden motor kompleks (MMC) | Açken mideden ileumun sonuna doğru düzenli aralıklarla ilerleyen, artıkları süpüren kasılma dizisi; "sindirim arası miyoelektrik kompleks" de denir.
+@/KAVRAMLAR
+
+## 2.1 Hormonların ortak özellikleri
+Sindirim peptitlerini tek bir bez değil, mukozaya **tek tek serpilmiş** endokrin hücreler yapar. Hücrenin tepesi lümene bakar ve içeriği algılar, tabanı kapillere bakar ve hormonu oraya bırakır. Salgının uyaranı bu yüzden kandaki değil **lümendeki** maddedir: yağ emilmeden önce CCK, glikoz kana karışmadan önce GIP artar.
+
+Etki biçimi üç türlüdür:
+- **Endokrin:** gastrin, CCK, sekretin, GIP, motilin.
+- **Parakrin:** somatostatin, histamin.
+- **Nörokrin:** VIP, GRP, P maddesi, enkefalinler.
+
+### İki büyük aile
+Yapı benzerliği, reseptör ve haberci benzerliği demektir.
+- **Gastrin ailesi (gastrin ve CCK):** Zincirin etkin ucundaki son beş aminoasit aynıdır; bu yüzden biri ötekinin reseptörüne zayıf da olsa bağlanır. İkisi de fosfolipaz C üzerinden **Ca²⁺** kullanır.
+- **Sekretin ailesi (sekretin, GIP, VIP, glukagon, GLP-1):** Adenil siklaz üzerinden **cAMP** kullanır.
+
+İki yol aynı hücrede birlikte uyarılırsa yanıt toplamdan büyük olur (**potansiyalizasyon**). Karma bir yemekten sonra pankreasın verdiği güçlü salgının nedeni, kalsiyum kullanan CCK ve asetilkolin ile cAMP kullanan sekretinin aynı anda çalışmasıdır (4.5).
+
+## 2.2 Gastrin
+**Kaynağı** midenin son bölümü olan antrumdaki **G hücreleridir**; onikiparmak bağırsağının başında da az sayıda bulunur.
+
+**Salgılatan üç uyarı vardır:**
+1. ==**Protein içeren besinin mideye girmesi:**== peptitler ve aminoasitler G hücresini doğrudan uyarır; ==hormon **pilor (antrum) bezlerinden** salınır.==
+2. **Midenin gerilmesi:** yerel sinir refleksiyle.
+3. **Vagus uyarısı:** vagus burada asetilkolin değil **gastrin salgılatıcı peptit (GRP)** kullanır. Asetilkolin engelleyicisi olan atropin bu nedenle vagusun gastrin salgılatmasını durduramaz.
+
+**Durduran** asittir. Antrumda pH 3'ün altına inince D hücrelerinden somatostatin salınır ve G hücresini frenler. Böylece gastrin, yol açtığı asidin birikmesiyle kendi kendini sınırlar.
+
+**Etkileri:**
+- Paryetal hücreden **asit salgısını artırır.** Bunun küçük bölümü doğrudan, büyük bölümü histamin aracılığıyladır (4.3).
+- Pepsinojen salgısını ve antrum kasılmalarını artırır.
+- Mide ve bağırsak mukozasını **büyütür** (trofik etki).
+
+**Fazlalığı:** Pankreas ya da duodenumdaki bir tümör denetimsiz gastrin salgılarsa (Zollinger-Ellison sendromu) mide sürekli asit üretir; alışılmadık yerlerde çoklu ülserler ve ishal görülür. İshalin nedeni, aşırı asidin pankreas enzimlerini etkisiz bırakması ve bağırsağı tahriş etmesidir.
+
+## 2.3 Kolesistokinin (CCK)
+**Kaynağı** duodenum ve jejunumdaki **I hücreleridir.** Uyaranı lümendeki **yağ asitleri, monogliseritler, peptitler ve aminoasitlerdir.** Karbonhidrat CCK salgılatmaz.
+
+Etkilerinin hepsi, gelen yağın sindirilmesi için gereken koşulları hazırlar:
+- ==**Safra kesesini kasar;** kasılmayı başlatan en güçlü uyarandır.== Aynı anda **Oddi sfinkterini gevşetir**; safra bağırsağa akar ve yağı damlacıklara ayırır.
+- Pankreasın asiner hücrelerinden **enzim** salgılatır.
+- **Mide boşalmasını yavaşlatır.** Yağ yavaş sindirildiği için bağırsağa az az gelmelidir. CCK mide boşalmasını en güçlü yavaşlatan hormondur.
+- Vagusun duyusal lifleri üzerinden beyne **doygunluk** iletisi gönderir (7.3).
+
+Adı iki işini anlatır: *kole-sisto-kinin*, "safra kesesini hareket ettiren".
+
+## 2.4 Sekretin
+**Kaynağı** duodenum ve jejunumdaki **S hücreleridir.** Asıl uyaranı ==duodenuma geçen **asittir**== (pH 4,5'in altı). Bulunan ilk hormondur (1902).
+
+**Asidi etkisizleştirmek için iki cepheden çalışır:**
+1. ==Pankreasın duktus hücrelerinden **bol, bikarbonattan zengin sıvı** salgılatır.== Karaciğerin safra kanalcıkları ve duodenumun Brunner bezleri de bikarbonat verir.
+2. **Midenin asit salgısını ve boşalmasını azaltır;** yeni asit gelişi yavaşlar.
+
+Asit nötrleşince uyaran ortadan kalkar ve salgı durur. ==Mide ile duodenum arasındaki **asit-baz dengesini sağlayan hormon** bu yüzden **sekretindir**==; "doğal antiasit" adıyla da anılır.
+
+**CCK ile karıştırılan nokta:** ==Asitli içerik geldiğinde salgılanan hormon CCK değil **sekretindir.**== Asit → S hücresi → sekretin → su ve bikarbonat; yağ ve protein → I hücresi → CCK → enzim ve safra.
+
+## 2.5 GIP: üç besine birden yanıt veren hormon
+**Kaynağı** duodenum ve jejunumdaki **K hücreleridir.** Uyaranı özelliklidir: ==**karbonhidrat (glikoz), yağ ve protein**, üçü de salgılatır.== CCK karbonhidrata, gastrin yağ ve karbonhidrata, sekretin üçüne de belirgin yanıt vermez. Karma bir öğün duodenuma ulaştığında, üç besinin üçünü birden algılayan tek hormon GIP'tir.
+
+**Etkileri:**
+- **Glikoza bağlı insülin salgısını artırır.** Olağan düzeydeki asıl görevi budur ve bugünkü adı da buradan gelir: *glikoza bağımlı insülinotropik peptit.* ==Yoğun şeker tüketiminden sonra bağırsaktan salgılanan hormon **GIP**'tir.==
+- Yüksek düzeyde mide hareketini ve asit salgısını azaltır. İlk adı olan *gastrik inhibitör peptit* bu etkiden kalmıştır; adın ilk harfleri ikisinde de GIP'tir.
+
+**İnkretin etkisi:** Ağızdan içilen glikoz, damardan verilen aynı miktar glikozdan daha çok insülin salgılatır. Fark, bağırsaktan geçen glikozun GIP ve GLP-1'i uyarmasından doğar. Tip 1 diyabetli bir kişide şeker tüketilince GIP yine salgılanır, ama β hücresi kalmadığı için insülin artamaz ve kan şekeri yükselir. Uyaran lümendeki glikoz olduğu için hormonun salınması diyabetten etkilenmez.
+
+## 2.6 Motilin
+**Kaynağı** duodenum ve jejunumdaki enterokromafin (**M**) hücrelerdir. (Peyer plaklarındaki M hücreleriyle yalnız adı ortaktır.) Öteki hormonlardan farklı olarak **açken** salgılanır: yaklaşık 90 dakikada bir yükselir; yemek yenince azalır.
+
+==Motilin, **sindirim arası miyoelektrik komplekslerin (göç eden motor kompleks) başlıca düzenleyicisidir.**== Her yükselişinde mideden başlayıp ince bağırsağın sonuna doğru ilerleyen güçlü kasılmalar başlar; önceki öğünden kalan artıkları, dökülen hücreleri ve bakterileri kolona süpürür (3.4). Karnı aç birinin duyduğu gurultu bu dalganın sesidir.
+
+**Neden ghrelin değil?** Ghrelin de açken artar ve ikisi kolayca karışır. ==Ghrelin mideden salınır ve **iştahı** artırır; kasılma dizisinin düzenleyicisi değildir.== **Peptit YY** ise yemekten sonra ileum ve kolondan salınır, hareketi **yavaşlatır.** **P maddesi** kası kasan bir sinir aracısıdır; **guanilin** bağırsakta klor ve su salgısını artırır.
+
+@KLINIK Bir antibiyotiğin yan etkisi | Eritromisin motilin reseptörünü uyarır; kullananlarda karın krampı ve ishal sık görülür ;; Aynı etki, midesi yavaş boşalan hastalarda (örneğin diyabete bağlı mide felcinde) yarara çevrilir ve ilaç mideyi boşaltmak için verilir
+
+## 2.7 Somatostatin ve öteki peptitler
+**Somatostatin**, sindirim kanalının genel frenidir. Midenin D hücrelerinden, pankreas adacığından ve hipotalamustan salınır. Lümendeki **asit** salgısını artırır, **vagus** azaltır. Gastrin, CCK, sekretin, GIP, motilin, insülin ve glukagonu; mide asidini, pankreas salgısını, safra kesesi kasılmasını ve emilimi baskılar. Vagusun somatostatini susturması, asit salgısını başlatmasının yollarından biridir: fren kalkınca gastrin serbest kalır.
+
+|= Öteki peptitler
+|% 20 32 48
+| Peptit | Kaynak | Etki
+| **VIP** | Enterik nöronlar | Düz kası ve sfinkterleri gevşetir, damarı genişletir, bağırsakta su ve bikarbonat salgısını artırır; tümöründe şiddetli sulu ishal
+| **GRP** (bombesin) | Midedeki vagal sinir uçları | G hücresinden **gastrin** salgılatır
+| **Histamin** | Mide gövdesindeki ECL hücreleri | Paryetal hücrede H<sub>2</sub> reseptörüyle asidi artırır
+| **Ghrelin** | Mide | Açken artar; **iştahı** ve büyüme hormonunu artırır
+| **Peptit YY, GLP-1** | İleum ve kolonun L hücreleri | Yemekten sonra artar; mideyi ve bağırsağı yavaşlatır, doygunluk verir; GLP-1 inkretindir
+| **Pankreatik polipeptit** | Pankreas PP hücreleri | Pankreas enzimini ve safra kesesi kasılmasını azaltır
+| **Enkefalinler** | Enterik nöronlar | Hareketi azaltır; opioitlerin kabızlık yapması aynı reseptördendir
+| **P maddesi** | Enterik nöronlar | Düz kası kasar
+| **Guanilin** | Bağırsak epiteli | cGMP ile klor ve su salgısını artırır
+
+## 2.8 Beş hormonu birlikte görmek
+|= Uyaran, kaynak ve etki
+|% 14 14 26 46
+| Hormon | Hücre | Uyaran | Başlıca etki
+| **Gastrin** | G (antrum) | ==Protein==, gerilme, vagus | Mide asidi artar, mukoza büyür
+| **CCK** | I | Yağ, protein | ==Safra kesesi kasılır==, pankreas **enzimi** artar, mide boşalması yavaşlar
+| **Sekretin** | S | ==Asit== | ==Pankreastan **bikarbonat ve su**==; mide asidi azalır
+| **GIP** | K | ==**Glikoz, yağ ve protein**== | ==İnsülin== artar; mide yavaşlar
+| **Motilin** | M | ==Açlık== | ==Göç eden motor kompleks== başlar
+
+@GORSEL ad1_31.jpg | 0.92 | Sunumdaki hormon tablosu: uyaranlar, salgılandıkları hücreler, artırdıkları (yeşil) ve azalttıkları (kırmızı) işlevler. (Sindirim Fizyolojisi-1 sunumu)
+
+**Sunumdaki tabloda dikkat edilecek ayrıntılar.** Sunum bazı uyaranları yukarıdaki sade tablodan daha geniş verir: CCK için asidi, sekretin için yağı da ekler; motilin için yağ, asit ve sinirsel uyarıyı sayar. Bunlar ikincil uyaranlardır; hormonu ötekilerden **ayıran** uyaran yukarıda sarıyla işaretlenendir. Sunum ayrıca CCK ve sekretinin pankreası büyüttüğünü ve sekretinin pepsin salgısını artırdığını belirtir.
+
+**Mide boşalmasını yavaşlatmada sıralama:** CCK en güçlü, sekretin zayıf, GIP yağ ve aminoasite yanıt olarak orta düzeydedir. Hepsi duodenumdan salındığı için ortak iletileri aynıdır: "bağırsak dolu, yavaş gönder" (3.3).
+
+**Duodenumu asitten kim korur?** Sekretinin getirttiği bikarbonatın yanında, duodenumun başındaki **Brunner bezleri** alkali mukus salgılar. ==Lieberkühn kriptalarının salgısı ise bol ve sulu bir sıvıdır; duodenumu asitten korumakla görevli bikarbonatlı salgı **onlardan gelmez**== (4.7).
+
+@AKILDA Harften işe | **G**astrin → **G** hücresi → mide. **S**ekretin → **S** hücresi → **s**u ve bikarbonat. CC**K** → **I** hücresi → **k**ese ve enzim. G**I**P → **K** hücresi → **i**nsülin. **M**otilin → **M** hücresi → **m**otilite.
+
+@YENISORULAR
+@YENISORU
+T: Vagus ve somatostatin
+S: Somatostatinle ilgili aşağıdaki ifadelerden hangisi yanlıştır?
+A) Mide mukozasındaki D hücrelerinden salgılanır
+B) Lümendeki asit salgısını artırır
+C) Gastrin salgısını baskılar
+D) Vagus, somatostatini artırarak asit salgısını başlatır
+E) Pankreasın dış salgısını azaltır
+D: D
+X: D yanlış ifadedir. Vagus somatostatin salgısını **azaltır**; gastrin ve paryetal hücre üzerindeki fren kalkınca asit artar.
+X: A, B, C ve E doğrudur: hormon D hücresinden gelir, asitle artar, gastrini baskılar ve pankreas salgısını azaltan genel bir frendir.
+T: Atropin
+S: Atropin verilen bir gönüllüde vagus uyarıldığında gastrin salgısının yine arttığı görülüyor. En uygun açıklama hangisidir?
+A) Gastrin salgısı sinirsel denetim altında değildir
+B) Vagus, G hücresini asetilkolin yerine GRP ile uyarır
+C) Atropin G hücresini doğrudan uyarır
+D) Somatostatin atropinle artmıştır
+E) Vagus lifleri histamin salgılar
+D: B
+X: B doğrudur. Atropin asetilkolinin muskarinik reseptörünü engeller; GRP'nin reseptörü ayrıdır ve etkilenmez.
+X: A yanlıştır: artışın kendisi sinirsel denetimi gösterir. C yanlıştır: atropin uyarıcı değil engelleyicidir. D yanlıştır: somatostatin artsaydı gastrin azalırdı. E yanlıştır: histamin ECL hücresinden salınır.
+T: Oral ve damardan glikoz
+S: Aynı kişiye aynı miktar glikoz bir gün ağızdan, bir gün damardan veriliyor; kan şekeri eğrileri benzer tutulduğu hâlde ağızdan verildiğinde insülin belirgin yüksek bulunuyor. Farkı en iyi hangi hormon açıklar?
+A) Motilin
+B) Sekretin
+C) GIP
+D) Gastrin
+E) Peptit YY
+D: C
+X: C doğrudur. Bağırsak lümeninden geçen glikoz K hücrelerini uyarır; GIP, β hücresinin glikoza yanıtını güçlendirir. Damardan verilen glikoz bu hücrelerle karşılaşmaz.
+X: A yanlıştır: motilin açlıkta salgılanır. B yanlıştır: sekretinin uyaranı asittir. D yanlıştır: gastrin proteinle artar ve mideyi ilgilendirir. E yanlıştır: peptit YY doygunluk ve yavaşlatma iletisidir.
+T: CCK eksikliği
+S: CCK salgılayan hücreleri hasarlı bir hastada yemekten sonra hangi değişiklik beklenir?
+A) Safra kesesinin boşalamaması ve yağ sindiriminin bozulması
+B) Pankreas bikarbonatının tümüyle durması
+C) Midenin asit yapamaması
+D) Göç eden motor kompleksin kaybolması
+E) Mide boşalmasının aşırı yavaşlaması
+D: A
+X: A doğrudur. Safra kesesini kasan ve Oddi sfinkterini gevşeten başlıca hormon CCK'dır; pankreas lipazı da az salgılanır.
+X: B yanlıştır: bikarbonatı esas olarak sekretin salgılatır. C yanlıştır: asit gastrin, histamin ve asetilkolinle sürer. D yanlıştır: kompleksi motilin başlatır. E yanlıştır: CCK mideyi yavaşlatır; yokluğunda boşalma hızlanır.
+@/YENISORU
+
+@OZET
+- **Gastrin** (G, antrum): protein, gerilme, vagus-GRP ile artar; asit salgılatır, mukozayı büyütür; asit ve somatostatin durdurur.
+- **CCK** (I): yağ ve proteinle artar; **safra kesesinin en güçlü kasıcısıdır**, Oddi'yi gevşetir, pankreas **enzimi** salgılatır, mideyi en çok yavaşlatan hormondur, doygunluk verir.
+- **Sekretin** (S): **asitle** artar; pankreastan **bikarbonat** salgılatır, mide asidini azaltır; mide-duodenum asit-baz dengesinin hormonudur.
+- **GIP** (K): **glikoz, yağ ve proteinin üçüyle** artar; glikoza bağlı **insülin** salgılatır.
+- **Motilin** (M): açlıkta, 90 dakikada bir; **göç eden motor kompleksin** düzenleyicisi. Ghrelin iştahı artırır, kompleksi düzenlemez.
+- **Somatostatin** (D): asitle artar, vagusla azalır; genel frendir.
+- Gastrin ailesi kalsiyum, sekretin ailesi cAMP kullanır; ikisi birlikte birbirini güçlendirir.
+@/OZET
+
+@SORULAR
