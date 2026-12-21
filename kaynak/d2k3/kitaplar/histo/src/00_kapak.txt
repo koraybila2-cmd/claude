@@ -1,0 +1,57 @@
+!RAW
+  <style>
+    .fig-img { display: block; margin: 0 auto; max-width: 100%; height: auto; border-radius: 2px; }
+    .w35 { width: 35%; } .w40 { width: 40%; } .w45 { width: 45%; } .w50 { width: 50%; } .w55 { width: 55%; }
+    .w60 { width: 60%; } .w65 { width: 65%; } .w70 { width: 70%; } .w75 { width: 75%; } .w80 { width: 80%; }
+    .w85 { width: 85%; } .w90 { width: 90%; } .w100 { width: 100%; }
+    .fig-pair { display: flex; gap: 14px; justify-content: center; align-items: flex-end; }
+    .fig-pair .fig-img { margin: 0; }
+    .slide-ref { font-style: normal; font-size: 0.78rem; letter-spacing: 0.04em; color: var(--color-accent-700); }
+    .abbr-table td:first-child { white-space: nowrap; font-weight: 700; }
+    .tag-cyan { background: color-mix(in oklch, var(--color-accent) 13%, white); color: var(--color-accent-900); }
+    .card-title { break-inside: avoid; break-after: avoid; } .card-kicker { break-after: avoid; } .card-source { break-before: avoid; } .card-body p { orphans: 3; widows: 3; break-after: avoid; }
+    .tag-new { background: color-mix(in oklch, var(--color-neutral-700) 10%, white); color: var(--color-neutral-700); }
+  </style>
+  <section class="chapter-first">
+  <p class="book-kicker">ADÜ Tıp Fakültesi · Dönem 2 · 3. Kurul (2026-2027) · Histoloji ve Embriyoloji</p>
+  <h1 class="book-title">Histoloji ve Embriyoloji: Ayrıntılı Ders Kitabı ve Çıkmış Sorular</h1>
+  <p class="book-byline">Soru verisi: 2023-2024, 2024-2025, 2025-2026 3. kurul sınavları, 3. kurul derlemesi, 2022-2026 5. kurul sınavlarının endokrin soruları ve iki yılın uygulama sınavları. Anlatım kaynakları: Dr. Öğr. Üyesi Esra Gökmen Yılmaz, Prof. Dr. Kemal Ergin ve Dr. Öğr. Üyesi Gökçen Gökçe Tepeli'nin sunumları.</p>
+!END
+### Hangi bölüm hangi sunumdan?
+| Bölüm | Sunum | Yıl |
+| 1-3. Genel plan, ağız, tükürük bezi | Sindirim Sistemi Histolojisi 1 | Bu yıl |
+| 4-5. Özofagus, mide | Özofagus ve Mide Histolojisi | Bu yıl |
+| 6-7. Bağırsaklar | İnce ve Kalın Bağırsak Histolojisi | Bu yıl |
+| **8-10. Karaciğer, safra, pankreas** | Karaciğer, Safra Kesesi ve Pankreas Histolojisi | **Geçen yıl** |
+| 11-13. Endokrin | Endokrin Sistem Histolojisi ve Embriyolojisi | Bu yıl (şekiller geçen yılınki) |
+| 14. Yağ dokusu ve obezite | Yağ Dokusu ve Obezite | Bu yıl |
+| **15-18. Embriyoloji** | Sindirim Sistemi Embriyolojisi I ve II | **Geçen yıl** |
+Karaciğer ve pankreas sunumunun dosyası indirilemeyecek kadar büyük olduğu için metni okundu, şekiller Drive'daki **Pamukkale Üniversitesi** karaciğer ve pankreas sunumlarından ve histoloji uygulama kılavuzundan alındı; altyazılarda belirtilmiştir. Yağ dokusu sunumunun görselleri aynı nedenle yoktur.
+### Sorular nasıl okunmalı?
+Sınavların resmî anahtarı yoktur. 2025-2026 3. kurul yanıtları öğrenci kopyasındaki işaretlerle karşılaştırıldı ve hepsi sunumla uyumlu bulundu; ötekiler sunuma göre çözüldü. Aktarımı bozuk ya da tartışmalı sorularda "Önerilen cevap" yazar ve nedeni açıklanır. **Sunum sorusu** etiketi, öğretim üyesinin sunum sonuna koyduğu soruları gösterir; bunlardan ikisi 2025-2026 sınavına aynen girdi. <span class="tag tag-new">YENİ SORU</span> etiketliler, çıkmış sorusu az olan konular için yazıldı.
+!C histo_bolum_soru :: Bölümlere göre çıkmış teorik soru sayısı (sunum, uygulama ve yeni sorular sayılmadı).
+### İçindekiler
+!RAW
+    <ol class="toc">
+      <li><strong>1. Sindirim Kanalının Genel Planı</strong><span class="toc-sub">Dört tabaka · mikrodolaşım · DNES</span></li>
+      <li><strong>2. Ağız Boşluğu, Dil ve Dişler</strong><span class="toc-sub">Keratinleşme · papillalar · tat tomurcuğu · mine ve dentin</span></li>
+      <li><strong>3. Tükürük Bezleri</strong><span class="toc-sub">Seröz ve müköz · kanallar · bez biçimleri</span></li>
+      <li><strong>4. Özofagus</strong><span class="toc-sub">Bezler · kas bölümleri · kardiya bileşkesi</span></li>
+      <li><strong>5. Mide</strong><span class="toc-sub">Altı hücre · HCl yapımı · üç bölge</span></li>
+      <li><strong>6. İnce Bağırsak</strong><span class="toc-sub">Plika, villus · kripta hücreleri · Brunner ve Peyer</span></li>
+      <li><strong>7. Kalın Bağırsak ve Anal Kanal</strong><span class="toc-sub">Tenya · apendiks · üç epitel zonu</span></li>
+      <li><strong>8. Karaciğer</strong><span class="toc-sub">Üç lobül · zonlar · Disse aralığı, Kupffer, İto</span></li>
+      <li><strong>9. Safra Yolları ve Safra Kesesi</strong><span class="toc-sub">Bilirubin · kanal sırası · eksik tabakalar</span></li>
+      <li><strong>10. Pankreas</strong><span class="toc-sub">Asinüs · sentroasiner hücre · adacık · parotisten ayrım</span></li>
+      <li><strong>11. Endokrin Giriş, Hipotalamus ve Hipofiz</strong><span class="toc-sub">Peptit ve steroit hücresi · Rathke · Herring</span></li>
+      <li><strong>12. Pineal, Tiroit ve Paratiroit</strong><span class="toc-sub">Melatonin · folikül ve C hücresi · kese kökenleri</span></li>
+      <li><strong>13. Adrenal Bezler</strong><span class="toc-sub">Üç zon · kromaffin hücre</span></li>
+      <li><strong>14. Yağ Dokusu ve Obezite</strong><span class="toc-sub">Beyaz, bej, kahverengi · adipokinler · taç benzeri yapı</span></li>
+      <li><strong>15. Dil, Diş ve Damak Gelişimi</strong><span class="toc-sub">Yaylar · evreler · intermaksiller segment</span></li>
+      <li><strong>16. Primitif Bağırsak ve Ön Bağırsak</strong><span class="toc-sub">Mide dönüşü · karaciğer · pankreas tomurcukları</span></li>
+      <li><strong>17. Orta Bağırsak</strong><span class="toc-sub">Herniasyon, rotasyon, retraksiyon · omfalosel · Meckel</span></li>
+      <li><strong>18. Son Bağırsak ve Anal Kanal</strong><span class="toc-sub">Kloaka · linea pektinata · Hirschsprung</span></li>
+      <li><strong>19. Preparat Tanıma Rehberi</strong><span class="toc-sub">Uygulama sınavında çıkanlar · karar yolu</span></li>
+      <li><strong>Son Tekrar</strong><span class="toc-sub">Sorulmuş bilgiler, hafta takvimi, kökenler, isim tuzakları</span></li>
+    </ol>
+!END

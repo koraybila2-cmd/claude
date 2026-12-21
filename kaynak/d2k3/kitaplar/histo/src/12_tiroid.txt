@@ -1,0 +1,91 @@
+# Bölüm 12 · "Endokrin Sistem Histolojisi ve Embriyolojisi" (2026) | Pineal Bez, Tiroit ve Paratiroit
+> Üç bez, üç köken: pineal **nöroektoderm**, tiroit **farinks tabanı**, paratiroit **3. ve 4. farinks kesesi**. Paratiroitte numaralar yer değiştirir: **alttaki 3'ten, üstteki 4'ten** gelir.
+
+## 12.1. Pineal bez (epifiz)
+3. ventrikülün arka ucunda, kısa sapla beyne bağlı, pia materle örtülü, 100-200 mg'lık bezdir. **Diensefalon çatısının arka bölümündeki nöroektodermden** gelişir [[Endokrin Histoloji 2 · s. 2-7]].
+| Hücre / yapı | Özellik |
+| **Pinealosit** (≈%95) | Açık bazofil, düzensiz ökromatik çekirdek, uzun uzantı; triptofandan **melatonin** yapar |
+| **İnterstisyel (glial) hücre** (≈%5) | Modifiye astrosit, koyu uzun çekirdek, GFAP (+) |
+| **Korpora arenasea (beyin kumu)** | Kalsiyum ve magnezyumla mineralleşmiş protein; çocuklukta başlar, **yaşla artar**; filmde ve BT'de orta hat işareti |
+!P h2b_05 0.9 Pinealositler ve beyin kumu :: Pineal bez: pinealositler ve koyu boyanan beyin kumu. :: Endokrin Histoloji 2 · s. 5
+!P h2b_03 1.6 Pineal bezin gelişimi :: Pineal bezin diensefalon çatısından gelişimi. :: Endokrin Histoloji 2 · s. 3
+Işık yolu: retina → suprakiyazmatik çekirdek → torasik omurilik → **superior servikal ganglion** → pineal bez. **Karanlık melatonini artırır, ışık azaltır.**
+!K SIK KARIŞTIRILAN NOKTA: Melatonin GnRH'yi baskılar. Bezi **yıkan** tümör erken ergenliğe (puberte prekoks), melatonin **salgılayan** pinealosit tümörü gecikmiş ergenliğe yol açabilir.
+
+## 12.2. Tiroit bezi
+İki lob ve **istmustan** oluşur; 20-30 g. Kişilerin yaklaşık **%40'ında piramidal lob** bulunur.
+**Gelişim:** 4. haftada **primitif farinks tabanının endoderminden** kalınlaşma başlar, **tiroglossal kanal** ile aşağı iner, trakeanın önünde iki loba ayrılır. Kanal kapanır; kalıntısı piramidal lob ya da **tiroglossal kisttir**. Fetal tiroit **14. haftada** çalışmaya başlar; eksikliği nöron sayısını, miyelinleşmeyi ve zekâyı bozar.
+!P h2b_10 1.4 Tiroidin inişi :: Tiroidin farinks tabanından boyna inişi ve tiroglossal kanal. :: Endokrin Histoloji 2 · s. 10
+!P h2b_11 1.1 Tiroit folikülleri :: Tiroit folikülleri: folikül hücreleri, parafoliküler hücreler ve kolloit. :: Endokrin Histoloji 2 · s. 11
+| | **Folikül hücresi (tirosit)** | **Parafoliküler (C) hücre** |
+| Köken | Farinks tabanı endodermi | **Ultimobranşiyal cisim** (nöral krest hücreleri içerir) |
+| Yer | Folikülün duvarı, lümene değer | **Bazal lamina içinde, lümene DEĞMEZ** |
+| Görünüm | Kübik (etkinse prizmatik, durgunsa yassı) | Daha büyük, **soluk** |
+| Hormon | **T₃, T₄** | **Kalsitonin** (osteoklastı baskılar, Ca²⁺ ↓) |
+**Kolloit** = tiroglobulin, PAS (+); yaklaşık **3 aylık** hormon deposudur. Hormonunu hücre dışında depolayan tek endokrin bez tiroittir.
+### Hormonun yapımı ve salınması
+1. Tiroglobulin gER'de yapılır, kolloide verilir.
+2. İyodür bazal zardan alınır, tepede **TPO** ile okside edilir.
+3. TPO tiroglobulini iyotlar: **MIT** (1 iyot), **DIT** (2 iyot).
+4. MIT + DIT = **T₃**, DIT + DIT = **T₄**.
+5. TSH uyarısıyla **kolloit endositozla** hücreye alınır, **lizozomda** parçalanır, T₃ ve T₄ bazalden kana çıkar.
+!P h2b_13 0.8 Tiroit hormonu yapımı :: Folikül hücresinde tiroit hormonu yapımının ve salınmasının basamakları. :: Endokrin Histoloji 2 · s. 13
+!P h2b_16 0.9 Tiroit kesiti :: Kolloit dolu foliküller ve aralarında soluk parafoliküler hücreler. :: Endokrin Histoloji 2 · s. 16
+
+## 12.3. Paratiroit bezleri
+Tiroidin arkasında, ondan kapsülle ayrılan **dört** küçük bezdir (toplam 0,4 g).
+| Bez | Kese | Aynı keseden |
+| **İnferior** paratiroit | **3. farinks kesesi** | **Timus** (birlikte daha aşağı iner) |
+| **Superior** paratiroit | **4. farinks kesesi** | Ultimobranşiyal cisim (4./5. kese) |
+!P h2b_21 1.4 Paratiroitlerin göçü :: Paratiroitlerin 3. ve 4. keseden göçü; timusla inen alttaki bez. :: Endokrin Histoloji 2 · s. 21
+!P h2b_18 0.7 Paratiroitlerin yeri :: Tiroidin arka yüzünde dört paratiroit. :: Endokrin Histoloji 2 · s. 18
+| | **Esas hücre** | **Oksifil hücre** |
+| Sayı ve ortaya çıkış | Çok; embriyoda | Az; **ergenlikte** |
+| Boy, boya | Küçük, soluk, hafif asidofil | **Büyük**, belirgin **asidofil** (bol, tuhaf biçimli mitokondri) |
+| İşlev | **PTH** | Hormonu belirsiz |
+Yaşla bezde **yağ hücresi** artar.
+!P h2b_26 1.3 Esas ve oksifil hücreler :: Paratiroit: küçük esas hücreler ve büyük pembe oksifil hücreler. :: Endokrin Histoloji 2 · s. 26
+!P h2b_27 1.2 Tiroit ve paratiroit yan yana :: Paratiroit (hücre yığını), kapsül ve tiroit (kolloit dolu folikül). :: Endokrin Histoloji 2 · s. 27
+**PTH**: osteoklastı uyarır, böbrekten Ca²⁺ emilimini, bağırsaktan (D vitamini yoluyla) Ca²⁺ emilimini artırır; **kan Ca²⁺ ↑, fosfat ↓**. Etkisi yavaş ve uzun, **kalsitoninin** etkisi hızlı (≈1 saat) ve karşıttır. Tiroidektomide paratiroitler çıkarılırsa kalsiyum düşer, **tetani** ve solunum kası kasılmasıyla ölüm gelişir.
+= Pineal: nöroektoderm; pinealosit %95; karanlıkta melatonin; beyin kumu yaşla artar.
+= Tiroit: 4. hafta, farinks tabanı, tiroglossal kanal, piramidal lob %40.
+= C hücresi lümene değmez; ultimobranşiyal; kalsitonin.
+= Üst paratiroit 4. kese, alt paratiroit + timus 3. kese.
+= Esas hücre PTH; oksifil hücre bol mitokondri.
+!Q
+? 2025-2026 | Pineal bezin embriyolojik kökeni hangisidir?
+* A) Endoderm · B) Epiblast · C) Nöroektoderm · D) Nöral krest · E) Mezoderm
++ C. Diensefalon çatısının arka bölümü.
+~ B bütün germ yapraklarının öncülüdür, "en doğru" yanıt değildir.
+@ 2025-2026 5. Kurul, histoloji 9
+? 2024-2025 | Pineal bez histolojisi ile ilgili hangisi yanlıştır?
+* A) Esas hücreleri melatonin üretir · B) Işık arttıkça hormon salınımı artar · C) Bezin çoğu interstisyel(?) hücrelerden oluşur · D) Pineal bez tümörlerinde puberte prekoks oluşur · E) Yaş arttıkça korpora arenasea artar
++~ B. Melatonin **karanlıkta** artar.
+~ C de aktarıldığı haliyle yanlıştır (çoğu pinealosittir, %95); soruyu yazan öğrenci bu kelimeden emin değildir. Kesin yanlış B'dir.
+@ 2024-2025 5. Kurul, histoloji
+? 2025-2026 | Tiroit hormonlarının kana verilmesinde hangi süreç doğrudan rol oynar?
+* A) Mitokondriyal taşıma · B) Difüzyon ile direkt geçiş · C) Ekzositoz ile direkt geçiş · D) Kolloidin endositozu ve lizozomal yıkım · E) Ribozomal sentez
++ D. Hormon tiroglobuline bağlı durur; önce hücreye alınıp koparılmalıdır.
+@ 2025-2026 5. Kurul, histoloji 15
+? 2025-2026 | Hangisi PTH'nin etkilerinden biri değildir?
+* A) Kan fosfat düzeyinde artış · B) Kan kalsiyum düzeyinde artış · C) Böbreklerden kalsiyum geri emilimini artırmak · D) Bağırsaklardan kalsiyum emilimini artırmak · E) Osteoklast etkinliğinde artış
++ A. PTH böbrekten fosfat atılımını artırır, kan fosfatı **düşer**.
+@ 2025-2026 5. Kurul, histoloji 13
+? 2024-2025 | 55 yaşında, kemik ağrısı ve iştahsızlığı olan hastada kan kalsiyumu yüksek, fosfatı düşük. Hangi organın hangi hücresi aşırı çalışmaktadır?
+* A) Tiroit, foliküler h. · B) Tiroit, parafoliküler h. · C) Paratiroit, interstisyel glial h. · D) Paratiroit, oksifil h. · E) Paratiroit, esas h.
++ E. Ca²⁺ ↑ + fosfat ↓ = PTH fazlalığı.
+~ B kalsiyumu **düşürürdü**.
+@ 2024-2025 5. Kurul, histoloji
+? 2023-2024 | Tiroit ve paratiroit gelişimiyle ilgili ifadeler: A) Tiroit primordiyumu tiroglossal kanaldan geçerek trakeanın önünde 2 loba ayrılır · B) Ultimobranşiyal cisim 4. farinks kesesinden gelişir · C) İnferior paratiroit 5. farinks kesesinden oluşur · D) Superior paratiroit 4. farinks kesesinden gelişir · E) Piramidal lob nüfusun %40'ında bulunabilir. Hangisi yanlıştır?
++~ C. İnferior paratiroit **3.** keseden gelişir.
+~ Kaynakta soru kökü "hangisi doğrudur" diye yazılmıştır; ama A, B, D ve E sunuma göre doğrudur, tek yanlış C'dir. Kökün "yanlıştır" olması gerekir. Bazı kaynaklar ultimobranşiyal cismi 5. keseye bağlar.
+@ 2023-2024 5. Kurul, histoloji 10
+? 2022-2023 | Tiroidin C hücreleri nereden gelişir?
+* A) Rathke kesesi · B) Birinci farinks arkusu · C) İkinci farinks yarığı · D) Ultimobranşiyal cisim · E) Krista nöralis hücrelerinden
++ D.
+~ E tartışmalıdır: ultimobranşiyal cisme göçen hücrelerin nöral krest kökenli olduğu uzun süre kabul edilmiştir. Şıklarda ikisi birlikteyse sınavın beklediği **ultimobranşiyal cisimdir**.
+@ 2022-2023 5. Kurul, soru 70
+? 2022-2023 | Hangi hücrelerin hormonu parathormon ile zıt etkilidir?
+* A) Folikülo-stellat hücreler · B) Tiroidin foliküler hücreleri · C) Kromaffin hücreler · D) Tiroidin parafoliküler hücreleri · E) Pitüisitler
++ D. Kalsitonin.
+@ 2022-2023 5. Kurul, soru 73

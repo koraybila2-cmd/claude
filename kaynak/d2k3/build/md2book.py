@@ -181,10 +181,10 @@ def convert(path):
                 out.append("        <tr>" + "".join(f"<td>{inl(c)}</td>" for c in r) + "</tr>")
             out.append("      </tbody>\n    </table>")
             continue
-        elif re.match(r"- ", l) or re.match(r"\d+\. ", l):
+        elif re.match(r"- ", l) or re.match(r"\d+\. (?![a-zçğıöşü])", l):
             ol = not l.startswith("- ")
             it = []
-            while i < n and (lines[i].startswith("- ") if not ol else re.match(r"\d+\. ", lines[i])):
+            while i < n and (lines[i].startswith("- ") if not ol else re.match(r"\d+\. (?![a-zçğıöşü])", lines[i])):
                 it.append("      <li>" + inl(re.sub(r"^(- |\d+\. )", "", lines[i])) + "</li>"); i += 1
             t = "ol" if ol else "ul"
             out.append(f'    <{t} class="book-list">\n' + "\n".join(it) + f"\n    </{t}>")

@@ -1,0 +1,105 @@
+# Bölüm 14 · "Yağ Dokusu ve Obezite" (2026) | Yağ Dokusu ve Obezite
+> Bu yıl eklenen yeni konudur, henüz çıkmış sorusu yoktur; bu yüzden sınavda gelme olasılığı yüksektir. Bütün konu iki hücrenin karşılaştırmasıdır: **depolayan beyaz** ve **yakan kahverengi**. Obezite ise beyaz hücrenin fazla büyüyüp **oksijensiz kalması ve iltihaplanmasıdır**.
+Sunum indirme sınırını aştığı için bu bölüm metinden hazırlandı, slayt görseli yoktur.
+
+## 14.1. Genel özellikler
+Yağ dokusu, adipositlerin baskın olduğu, kapillerden zengin **özelleşmiş bağ dokusudur**; **mezenkimal kök hücreden (mezoderm)** gelişir. Erkekte vücut ağırlığının %15-20'si, kadında %20-25'idir. Adipositler **eksternal lamina** ile çevrilidir.
+| Görev | Açıklama |
+| **Enerji deposu** | Trigliserit, ≈9 kcal/g; su içermediği için karbonhidrat ve proteinin (4 kcal/g) iki katı |
+| Yalıtım | Hipodermis (panniculus adiposus) ısı kaybını önler |
+| Mekanik | Avuç, taban, perirenal, göz çevresinde yastık |
+| **Endokrin organ** | Adipokin salgılar |
+Göz kapağı, penis derisi, skrotum ve kulak kepçesinde yağ **birikmez**.
+| | **Subkutan** | **Visseral** |
+| Yer | Hipodermis; kalça-uyluk (jinoit) ya da karın duvarı (android) | Omentum, mezenter, retroperiton, perirenal |
+| Lipoliz | Dirençli | **Çok etkin**, katekolamine duyarlı |
+| Drenaj | Sistemik | **Portal ven → karaciğer** |
+| Risk | Nötr ya da koruyucu | **İnsülin direnci, tip 2 diyabet, damar hastalığı** |
+
+## 14.2. Beyaz, bej, kahverengi
+| | **Beyaz (uniloküler)** | **Bej (brite)** | **Kahverengi (multiloküler)** |
+| Yağ damlası | **Tek büyük** | Çok, küçük-orta | **Çok sayıda küçük** |
+| Hücre boyu | **50-150 µm** | Ara | **15-50 µm** |
+| Çekirdek | **Kenarda, yassı** | Merkez ya da hafif kaymış | **Merkezi, yuvarlak**, yassılaşmaz |
+| Mitokondri | Az | Uyarılınca artar | **Çok yoğun** |
+| **UCP1 (termogenin)** | **Yok** | Uyarılınca var | **Yüksek** |
+| Köken | Myf5 (–) mezenkimal | Myf5 (–), beyaz dokunun içinde | **Myf5 (+)**, iskelet kasıyla ortak |
+| Faktör | **PPARγ, C/EBPα** | PPARγ, PRDM16, PGC-1α | **PRDM16, PGC-1α** |
+| Görev | Depo, endokrin | Uyarılabilir ısı | **Titremesiz ısı üretimi** |
+| Sinir | Seyrek | | **Zengin sempatik**, doğrudan |
+### Beyaz adiposit
+Tek damla çekirdeği kenara iter: **taşlı yüzük** görünümü. Rutin takipte alkol ve ksilol yağı eritir, hücre **boş** görünür. Yağı görmek için **dondurma kesit** gerekir.
+| Boya | Yağın rengi |
+| **Osmiyum tetroksit** | **Siyah** |
+| **Sudan III, Sudan IV, oil red O, şarlak** | **Kırmızı-turuncu** |
+| **Sudan black** | **Siyah** |
+Damla **zarla çevrili değildir**; sınırında kondanse lipit katı ve **vimentin** filamanları vardır. Hücreler **tip III kolajen (retiküler)** ağıyla sarılıdır (gümüşle görünür); aralarında mast hücresi ve miyelinsiz sinir vardır.
+### Kahverengi adiposit
+Rengini mitokondrideki **sitokromlardan** ve zengin kapillerden alır. Yenidoğanda **interskapüler, aksiller, perirenal** bölgede boldur, ilk on yılda azalır; erişkinde servikal, supraklaviküler, paravertebral odaklar kalır.
+**Isı üretimi:** soğuk → **noradrenalin → β₃ reseptör** → lipoliz → mitokondri **iç zarındaki UCP1**, protonları ATP sentazı atlayarak geri sızdırır → enerji ATP yerine **ısı** olur.
+!K SIK KARIŞTIRILAN NOKTA: Çok damlalı görünen her hücre kahverengi yağ değildir: gelişmekte olan beyaz adiposit de **ara evrede (orta lipoblast) multilokülerdir**.
+
+## 14.3. Adipogenez
+Kök hücre küçük venüllerin adventisyasındadır: **mezenkimal kök hücre → erken lipoblast → orta lipoblast (çok damlalı) → geç lipoblast → olgun adiposit**. **PPARγ**, retinoit X reseptörü (RXR) ile birleşip süreci başlatır; C/EBPα tamamlar.
+**Esmerleşme (browning):** soğuk, egzersiz (**irisin**) ve β₃ agonist, beyaz doku içinde UCP1 (+) **bej** hücre çıkarır; güncel tedavi hedefidir.
+İyi huylu tümör **lipom**, kötü huylu **liposarkomdur**; liposarkomun alt tipleri lipoblast evrelerine karşılık gelir.
+
+## 14.4. Adipokinler
+| Adipokin | Etki | Obezitede |
+| **Leptin** (16 kDa, OB geni; yalnız adiposit) | Hipotalamus arkuat çekirdek: **NPY/AgRP ↓, POMC/CART ↑** → **iştah ↓**, enerji harcaması ↑ | **Yükselir ama direnç vardır** |
+| **Adiponektin** | **İnsülin duyarlılığı ↑**, yağ asidi oksidasyonu ↑ (AMPK), iltihap ve ateroskleroz karşıtı | **DÜŞER** |
+| **Rezistin**, RBP4 | **İnsülin direnci ↑** | Yükselir |
+| **TNF-α, IL-6, MCP-1** | İltihap, makrofaj çağırma | Yükselir |
+| Anjiyotensinojen | Kan basıncı ↑ | Yükselir |
+| PAI-1 | Fibrinolizi engeller | Yükselir |
+| **Aromataz** | Androjen → **östrojen** | Artar |
+| Adipsin, ASP | Trigliserit yapımı ↑ | |
+!H YÜKSEK OLASILIK: "Obezitede düzeyi **düşen** adipokin" → **adiponektin**. Leptin düşmez, yüksektir; işlemeyen **reseptör yanıtıdır** (leptin direnci).
+### Kilo düzenlenmesi
+| Süre | Sinyal |
+| **Kısa** (öğünden öğüne) | **Ghrelin** (mide; iştah ↑, GH ↑), **peptit YY** (ince bağırsak; iştah ↓) |
+| **Uzun** (aylar) | **Leptin, insülin**, tiroit hormonu, glukokortikoit |
+**Prader-Willi sendromu** (15. kromozom): ghrelin çok yüksek; doymayan yeme, erken ağır obezite.
+
+## 14.5. Obezite: dokuda ne olur?
+| | **Hipertrofik** | **Hiperplastik** |
+| Değişen | Hücre **boyu** (>150-200 µm) | Hücre **sayısı** |
+| Dönem | Erişkin | Çocukluk, ergenlik |
+| Oksijen | **Hipoksi (HIF-1α)**, ER stresi, nekroz | Korunur |
+| Metabolizma | İnsülin direnci, dislipidemi | Daha "sağlıklı"; ama kilo verince **sayı azalmaz, hacim küçülür** |
+### İltihap zinciri
+1. Adiposit büyür, damar yetişemez → **hipoksi**.
+2. Ölen hücre **MCP-1** salar → monosit gelir.
+3. Makrofaj **M2'den (IL-10, onarıcı) M1'e (TNF-α, IL-6)** döner; oranı ≈%10'dan **%40-50**'ye çıkar.
+4. M1 makrofajlar ölen adipositin çevresinde **taç benzeri yapı** kurar: obez yağ dokusunun **tanıtıcı bulgusu**.
+5. **CD8⁺ T ve Th1 artar; Treg ve eozinofil azalır.**
+6. **Tip VI kolajen** birikir, doku sertleşir.
+7. Depo dolunca yağ **karaciğere, kasa, pankreasa** taşar (**ektopik yağ, lipotoksisite**) → **IRS-1** sinyali bozulur → insülin direnci.
+**BKİ** = kilo / boy² (kg/m²); 25'e kadar normal kabul edilir. Obezite hipertansiyon, kalp-damar hastalığı, diyabet ve kanser riskini artırır.
+!K SIK KARIŞTIRILAN NOKTA: Sunumun bir yerinde bazal membranın sırası karışık yazılmıştır. Doğrusu epitelden bağ dokusuna: **lamina lusida → lamina densa → lamina retikülaris**. İlk ikisi **bazal laminadır** (yalnız elektron mikroskobu); üçü birlikte **bazal membrandır** (ışık mikroskobu, PAS). Glomerül ve alveolde iki bazal lamina kaynaşır, retiküler lamina yoktur.
+= Beyaz: tek damla, taşlı yüzük, PPARγ, Myf5 (–). Kahverengi: çok damla, UCP1, PRDM16, Myf5 (+).
+= Osmiyum ve Sudan black siyah; Sudan III/IV ve oil red O kırmızı.
+= Obezitede leptin ↑ (direnç), adiponektin ↓, rezistin ↑.
+= Taç benzeri yapı: M1 makrofaj + ölen adiposit. M2 → M1.
+= Visseral yağ portal vene boşalır, tehlikelidir.
+!Q
+? 2025-2026 | 12 yaşındaki obez çocukta açlık insülininin yüksek çıkmasının en önemli nedeni hangisidir?
+* A) Yağ dokusunun sadece enerji depolaması · B) Protein sentezlemesi · C) Kan akımını azaltması · D) Yağ dokusunun hormon salgılaması ve dengeyi bozması · E) İnsülin reseptör sayısının artması
++ D. Adiponektin düşer, rezistin ve TNF-α artar; doğan insülin direncini pankreas daha çok insülinle karşılar.
+~ E ters yöndedir, reseptör yanıtı azalır.
+@ 2025-2026 5. Kurul, panel 1
+? YENİ | Obez bir hastanın yağ dokusu biyopsisinde ölmekte olan adipositleri halka gibi saran hücre kümeleri görülüyor. Bu hücreler hangisidir?
+* A) M2 makrofaj · B) M1 makrofaj · C) Mast hücresi · D) Eozinofil · E) Fibroblast
++ B. Taç benzeri yapı; TNF-α ve IL-6 salar.
+? YENİ | Kahverengi yağ dokusunda ısı üretimini sağlayan protein ve yeri hangisidir?
+* A) UCP1, mitokondri iç zarı · B) UCP1, düz ER · C) ATP sentaz, dış zar · D) Perilipin, lipit damlası
++ A. Proton gradiyentini ATP yapmadan boşaltır.
+? YENİ | Hangi eşleştirme yanlıştır?
+* A) Osmiyum tetroksit – siyah · B) Sudan IV – kırmızı · C) Sudan black – siyah · D) Parafin kesit H-E – yağ pembe boyanır
++ D. Rutin takipte yağ erir, hücre boş görünür.
+? YENİ | Obezitede plazma düzeyi azalan ve insülin duyarlılığını artıran adipokin hangisidir?
+* A) Leptin · B) Rezistin · C) Adiponektin · D) IL-6 · E) PAI-1
++ C.
+? YENİ | Kahverengi adipositin köken ve belirleyici faktörü hangisidir?
+* A) Myf5 (–), C/EBPα · B) Myf5 (+), PRDM16 · C) Nöral krest, SOX10 · D) Endoderm, neurogenin-3
++ B. İskelet kasıyla ortak öncülden gelir.

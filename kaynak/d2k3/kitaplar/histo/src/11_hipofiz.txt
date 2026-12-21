@@ -1,0 +1,95 @@
+# Bölüm 11 · "Endokrin Sistem Histolojisi ve Embriyolojisi" (2026) | Endokrin Sisteme Giriş, Hipotalamus ve Hipofiz
+> Bir hücreye bakıp ne salgıladığını söyleyebilirsiniz: **granüllü ER + granül** görüyorsanız peptit, **düz ER + yağ damlacığı** görüyorsanız steroit. Hipofizde ise köken her şeydir: ön lob **ağızdan** (Rathke), arka lob **beyinden** gelir.
+Metin bu yılki sunumdan, şekiller aynı öğretim üyesinin geçen yılki üç parçalı sunumundandır (bu yılki dosya indirme sınırını aşar; içerik aynıdır).
+
+## 11.1. Endokrin organların ortak özellikleri
+- Salgıları **hormondur**; **boşaltım kanalları yoktur**, salgı kana verilir. Geliştikleri yüzey epiteliyle bağlantıları kaybolmuştur.
+- Çoğu **epitel kökenlidir**. **Mezenkim kökenliler**: adrenal **korteks**, Leydig hücreleri, over folikül hücreleri (steroit yapanlar).
+- Düzensiz sıkı bağ dokusu **kapsül**, **retiküler lif** stroma, geniş lümenli **pencereli kapiller**.
+- Hücreler **küme ve kordon** yapar; tek ayrık **tiroittir**: **folikül** yapar [[Endokrin Histoloji 1 · s. 5-13]].
+| | Peptit hormon hücresi | Steroit hormon hücresi |
+| Organel | **gER**, Golgi | **Düz ER**, **tübüler kristalı mitokondri** |
+| **Salgı granülü** | **Var** | **Yok** (yapılınca difüzyonla çıkar) |
+| **Yağ damlacığı** | Yok | **Var** (kolesterol) |
+| Örnek | Hipofiz, adacık, paratiroit | Adrenal korteks, Leydig, korpus luteum |
+!P h2a_03 0.8 Endokrin organlar :: Büyük endokrin bezler ve hormon salgılayan öteki organlar. :: Endokrin Histoloji 1 · s. 3
+!P h2a_06 1.4 Salgı denetimi :: Endokrin, parakrin ve otokrin denetim. :: Endokrin Histoloji 1 · s. 6
+
+## 11.2. Hipotalamus
+Üçüncü ventrikülün tabanındadır; otonom sinir sistemini, sıcaklığı, su dengesini, iştahı ve hipofizi yönetir. İki ayrı ürün takımı vardır:
+| Ürün | Çekirdek | Nereye? |
+| **ADH** | **Supraoptik** | Aksonla **arka hipofize** |
+| **Oksitosin** | **Paraventriküler** | Aksonla **arka hipofize** |
+| GHRH, CRH, GnRH, TRH, dopamin, somatostatin | Arkuat ve komşu çekirdekler | **Portal kanla ön hipofize** |
+!P h2a_18 1.1 Hipotalamus çekirdekleri :: Hipotalamus çekirdekleri: supraoptik (ADH), paraventriküler (oksitosin). :: Endokrin Histoloji 1 · s. 18
+!P h2a_50 1.1 Hipotalamus-hipofiz bağlantısı :: Hipotalamustan arka hipofize inen aksonlar ve ön hipofize giden damarlar. :: Endokrin Histoloji 1 · s. 50
+
+## 11.3. Hipofizin bölümleri ve gelişimi
+Sfenoit kemiğin **sella tursikasında**, 0,5-1,5 g.
+| Bölüm | Alt bölüm | Köken |
+| **Adenohipofiz** (bez) | **Pars distalis** (%75), pars tuberalis (sapı yaka gibi sarar), pars intermedia | **Rathke kesesi**: ağız çatısının **ektodermi** |
+| **Nörohipofiz** (sinir) | Pars nervosa, infundibulum, median eminens | **Diensefalon** tabanının **nöroektodermi** |
+!P h2a_27 1.6 Hipofizin gelişimi :: Rathke kesesi (kırmızı) yukarı, nöroektoderm uzantısı (mavi) aşağı ilerler. :: Endokrin Histoloji 1 · s. 27
+!P h2a_21 1 Hipofiz kesiti :: Hipofiz kesiti: PD pars distalis, PI pars intermedia, PN pars nervosa, PT pars tuberalis. :: Endokrin Histoloji 1 · s. 21
+!H SINAVDA SORULDU: "Pitüisitler Rathke kesesi kökenlidir" **yanlıştır** (2022-2023); pitüisit gliadır, **nöroektodermden** gelir. "Hipofizin tamamı ektodermal kökenlidir" cümlesi ise **doğrudur**: ağız ektodermi de nöroektoderm de ektodermdir.
+### Kan desteği
+**Superior hipofizer arter** pars tuberalis, infundibulum ve median eminensi; **inferior hipofizer arter** pars nervosayı besler. **Ön lobun büyük bölümünün doğrudan arteri yoktur**; kanını **portal sistemden** alır: birincil kapiller ağ (median eminens) → portal venler → ikincil kapiller ağ (pars distalis).
+!F h2a_25 w45 Hipofizin damarları :: Hipotalamohipofizeal portal sistem. :: Endokrin Histoloji 1 · s. 25
+
+## 11.4. Pars distalis: boya ile hormon
+Hücreler **kromofil** (asidofil %40, bazofil %10) ve **kromofob** (%50; granülünü boşaltmış ya da kök hücre) diye ayrılır.
+| Hücre | Oran | Boya | PAS | Hormon | Denetim |
+| **Somatotrop** | **%50** | **Asidofil** | – | GH | GHRH ↑, ghrelin ↑, somatostatin ↓ |
+| **Laktotrop** | %15-20 | **Asidofil** | – | **Prolaktin** | **Dopamin ↓**; TRH, VİP ↑ |
+| **Kortikotrop** | %15-20 | **Bazofil** | + | **POMC** → ACTH, β-LPH, MSH, β-endorfin | CRH ↑ |
+| **Gonadotrop** | %10 | **Bazofil** | + | FSH, LH (çoğu ikisini birden) | GnRH ↑ |
+| **Tirotrop** | %5 | **Bazofil** | + | TSH | TRH ↑ |
+!P h2a_29 0.8 Pars distalis hücreleri :: Pars distalis: Ac asidofil, Bas bazofil, Ch kromofob hücreler. :: Endokrin Histoloji 1 · s. 29
+!P h2a_31 1.2 Ön hipofiz hücreleri ve hedefleri :: Ön hipofizin beş hücresi ve hedef organları. :: Endokrin Histoloji 1 · s. 31
+!H YÜKSEK OLASILIK: **Asidofiller: GH ve prolaktin.** Gerisi bazofildir. "Pars distaliste **asidofil** boyanan ve **dopaminle baskılanan**" → **laktotrop** (2024-2025, iki kez). Laktotrop gebelik ve emzirmede büyür ve çoğalır; granülünü boşaltınca kromofob görünür.
+
+## 11.5. Pars intermedia ve tuberalis
+**Pars intermedia** Rathke kesesinin **lümen kalıntısını** çevreler; kolloit dolu küçük folikül ve kistler, bazofil ve kromofob hücreler içerir. İnsandaki işlevi belirsizdir; kurbağada **melanosit uyarıcı hormon (MSH)** yapar. **Pars tuberalis** portal damarların geçtiği çok damarlı bölgedir; hücreleri ACTH, FSH ve LH için pozitif boyanabilir.
+
+## 11.6. Arka hipofiz
+Arka lob **bez değildir**, depodur. Supraoptik ve paraventriküler nöronların **miyelinsiz aksonları** (hipotalamohipofizer traktus) burada, pencereli kapillerin yanında biter.
+| Yapı | Nedir? |
+| **Herring cisimciği** | Akson ucundaki genişleme; **ADH ya da oksitosin** + taşıyıcı **nörofizin** + ATP dolu |
+| **Pitüisit** | Arka loba **özgü tek hücre**; astrosite benzer **glia**, **GFAP (+)**; hormon yapmaz |
+| Öteki | Fibroblast, mast hücresi |
+!P h2a_46 1.5 Herring cisimciği ve pitüisit :: Arka hipofiz: HB Herring cisimciği, P pitüisit, Cap kapiller. :: Endokrin Histoloji 1 · s. 46
+!P h2a_43 0.8 Nörosekretuar granüller :: Akson uçlarındaki nörosekretuar granüller (elektron mikroskobu). :: Endokrin Histoloji 1 · s. 43
+**Oksitosin** doğumda uterus düz kasını, emzirmede memenin **miyoepitel** hücrelerini kasar. Doğuma yakın uterusun duyarlılığı yaklaşık 200 kat, gap junction sayısı da artar. **ADH** toplayıcı kanaldan su emilimini artırır; ozmolarite artışı ve kan hacmi azalması salgısını uyarır, ağrı, stres ve **nikotin** de artırır.
+= Peptit: gER + granül. Steroit: düz ER + tübüler krista + yağ; granül yok.
+= Adenohipofiz Rathke (ağız ektodermi); nörohipofiz diensefalon.
+= Asidofil: somatotrop, laktotrop. Bazofil: kortikotrop, gonadotrop, tirotrop (PAS +).
+= Herring: ADH + oksitosin + nörofizin. Pitüisit: glia, GFAP (+).
+= ADH supraoptik; oksitosin paraventriküler. MSH: pars intermedia.
+!Q
+? 2025-2026 | Nörohipofizdeki Herring cisimciklerinde hangi hormonlar depolanır?
+* A) GH · B) ADH ve oksitosin · C) TSH · D) PRL · E) ACTH
++ B.
+~ Ötekiler ön hipofiz hormonlarıdır.
+@ 2025-2026 5. Kurul, histoloji 2
+? 2025-2026 | Steroit hormon üreten hücrelerle ilgili hangi özellik doğrudur?
+* A) Granülsüz (düz) endoplazmik retikulumları gelişmiştir · B) Granüllü endoplazmik retikulumları gelişmiştir · C) Ribozomları ileri derecede özelleşmiştir · D) Salgı granülleri çok fazladır
++ A. Kolesterolden steroit yapan enzimler düz ER ve mitokondridedir.
+~ B, C ve D peptit salgılayan hücrenin özellikleridir.
+@ 2025-2026 5. Kurul, histoloji 11
+? 2024-2025 | Pars distaliste asidofilik boyanan veziküllere sahip olan ... hücrelerin salgısı dopaminin baskılayıcı denetimindedir. Boşluğa ne gelmelidir? (iki kez)
+* A) Somatotrop · B) Laktotrop · C) Tirotrop · D) Gonadotrop · E) Kortikotrop
++ B. Prolaktin, sürekli baskı altındaki tek ön hipofiz hormonudur.
+~ A da asidofildir ama baskılayıcısı **somatostatindir**. Öteki üçü bazofildir.
+@ 2024-2025 5. Kurul, histoloji
+? 2022-2023 | Hipofiz gelişimiyle ilgili hangisi yanlıştır?
+* A) Hipofizin tamamı ektodermal kökenlidir · B) Pars distalis Rathke kesesinden gelişir · C) Pitüisitler Rathke kesesi orijinlidir · D) İnfundibulum nörohipofizeal divertikülden gelişir · E) Pars intermedia Rathke kesesinden gelişir
++ C. Pitüisit nöroektoderm kökenli gliadır.
+@ 2022-2023 5. Kurul, soru 85
+? 2022-2023 | Melanositleri uyaran hormon muhtemelen nereden salgılanır?
+* A) Pars nervosa · B) Pars intermedia · C) Herring cisimcikleri · D) Pitüisitler · E) Asidofilik hücreler
++ B.
+@ 2022-2023 5. Kurul, soru 68
+? 2022-2023 | Hangisi endokrin organların genel özelliklerinden değildir?
+* A) Geliştikleri yüzey epiteliyle bağlantıları ortadan kalkar · B) Salgı kanalları mevcuttur · C) Tiroit dışındakiler hücre kordonu ya da kümelerinden oluşur · D) Stroması retiküler liflerden oluşur · E) Salgıları çok uzaktaki organları etkileyebilir
++ B. Kanal ekzokrin bezin özelliğidir.
+@ 2022-2023 5. Kurul, soru 76
