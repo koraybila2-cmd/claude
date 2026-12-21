@@ -1,0 +1,367 @@
+# 9 | Sempatik sistem ve sempatomimetik ilaçlar | s9
+@KANCA Adrenalin damara verildiğinde kalp hızlanır, damara noradrenalin verildiğinde ise yavaşlar. İki molekül arasındaki tek fark bir metil grubudur. Bu bölümdeki ilaçların hemen hepsi aynı mantıkla anlaşılır: hangi reseptörü uyardıkları, o reseptörün hangi organda ne yaptığı ve vücudun bu değişikliğe refleksle nasıl karşılık verdiği. || Sempatomimetik ve sempatolitik ilaçların farmakolojisi sunumu
+@KAVRAMLAR
+Otonom sinir sistemi | İstemsiz vücut işlevlerini (kalp, damarlar, düz kaslar, bezler) düzenleyen sinir sistemi; sempatik, parasempatik ve enterik bölümleri vardır.
+Preganglionik / postganglionik nöron | Merkezi sinir sisteminden gangliona giden ilk nöron / gangliondan hedef organa giden ikinci nöron.
+Adrenerjik | Noradrenalin ya da adrenalinle çalışan (sinir, reseptör ya da ilaç).
+Katekolamin | Benzen halkasında yan yana iki hidroksil grubu (katekol) ve bir amin taşıyan molekül: adrenalin, noradrenalin, dopamin, izoproterenol, dobutamin.
+Agonist / antagonist | Reseptöre bağlanıp onu etkinleştiren / reseptöre bağlanıp agonistin etkisini engelleyen ilaç.
+Doğrudan, dolaylı, karma etki | İlacın reseptörü kendisinin uyarması / sinir ucundaki noradrenalin miktarını artırması / ikisini birlikte yapması.
+G proteini | Reseptörden hücre içine sinyal ileten protein: Gs adenilat siklazı uyarır (cAMP artar), Gi baskılar (cAMP azalır), Gq fosfolipaz C'yi uyarır (hücre içi kalsiyum artar).
+İnotrop / kronotrop / dromotrop | Kalbin kasılma gücünü / hızını / iletim hızını etkileyen.
+Baroreseptör refleksi | Karotis ve aortadaki gerilme reseptörlerinin, tansiyon yükselince vagusu uyarıp kalbi yavaşlatması (düşünce tersi).
+Taşifilaksi | İlacın tekrarlanan dozlarına yanıtın kısa sürede azalması.
+Ön ilaç (prodrug) | Vücutta değişime uğradıktan sonra etkin hâle gelen ilaç.
+@/KAVRAMLAR
+
+## 9.1 Sempatik sinir ucu: sentez, depolama, salınım ve sonlanma
+### Otonom sinir sisteminin düzeni
+Otonom sinir sistemi istemsiz vücut işlevlerini düzenler; iç organların, damarların, düz kasların ve bezlerin işleyişini denetleyerek homeostazı korur. **Sempatik, parasempatik ve enterik** olmak üzere üç alt sistemi vardır. Merkezi kısmı (beyin sapı, özellikle hipotalamus ve omurilik) iki sistemi eşgüdümler; çevresel kısmı iki nöronla organa ulaşır:
+1. **Preganglionik nöron** merkezi sinir sisteminden gangliona gider; ganglionda **asetilkolin** salar ve **nikotinik** reseptörü uyarır (sempatik ve parasempatik sistemde aynı).
+2. **Postganglionik nöron** gangliondan organa gider. Sempatik sistemde **noradrenalin** salar ve **adrenerjik** reseptörü uyarır; parasempatik sistemde asetilkolin salar ve **muskarinik** reseptörü uyarır.
+3. İki istisna vardır: **ter bezleri** sempatik sinirle beslendiği hâlde asetilkolin ve muskarinik reseptörle çalışır; **adrenal medulla** tek nöronla beslenir: preganglionik lif doğrudan medulla hücresine ulaşır ve bu hücreler (aslında değişmiş postganglionik nöronlar) kana adrenalin salar.
+
+İki sistem çoğu organda karşıt çalışır. **Parasempatik** sistem dinlenme ve onarım sırasında "dinlen ve sindir" yanıtı oluşturur: kalp yavaşlar, sindirim çalışır, enerji depolanır. **Sempatik** sistem stres anında "savaş ya da kaç" yanıtı oluşturur: kalp hızlanır, bronşlar genişler, sindirim baskılanır, enerji depoları harekete geçer.
+
+**Sempatomimetik ilaçlar,** efektör organlardaki adrenerjik reseptörleri doğrudan ya da dolaylı olarak etkileyerek sempatik sistemi uyaran ilaçlardır. **Doğrudan** etkili ilaç reseptörle kendisi etkileşir; **dolaylı** etkili ilaç sinaptik aralıktaki nörotransmitter düzeyini değiştirir; **karma** etkili ilaç ikisini birlikte yapar. Çoğu seçici değildir; bazıları α ya da β reseptörlere, hatta alt tiplerine seçicidir.
+
+### Noradrenalinin yaşam döngüsü
+**Sentez** (sinir ucunun sitoplazmasında ve kesecikte):
+1. **Tirozin** kandan sinir ucuna taşınır ve **tirozin hidroksilaz** ile **DOPA**'ya dönüşür. Bu basamak **hız kısıtlayıcıdır;** metitirozin bu enzimi engeller (10.5).
+2. DOPA, **DOPA dekarboksilaz** ile **dopamine** dönüşür.
+3. Dopamin keseciklere taşınır ve kesecik içinde **dopamin β-hidroksilaz** ile **noradrenaline** dönüşür.
+4. Adrenal medullada noradrenalin, feniletanolamin-N-metiltransferaz (PNMT) ile bir **metil grubu** alarak **adrenaline** dönüşür. Adrenalin bu yüzden noradrenalinden "bir metil fazla"dır; noradrenalinin adı da Almanca "Nitrogen ohne Radikal" (azotta radikal yok) ifadesinden gelir.
+
+**Depolama:** Sitoplazmadaki dopamin ve noradrenalin, kesecik zarındaki **veziküler monoamin taşıyıcısı (VMAT)** ile keseciklere pompalanır. Kesecikte korunan noradrenalin yıkılmaz; sitoplazmada kalan noradrenalin ise mitokondrideki **MAO** tarafından parçalanır. Rezerpin VMAT'ı bloke ederek depoları boşaltır (10.5).
+
+**Salınım:** Aksiyon potansiyeli sinir ucuna ulaşınca voltaja duyarlı kalsiyum kanalları açılır; içeri giren kalsiyum keseciklerin zarla kaynaşmasını sağlar ve noradrenalin sinaptik aralığa salınır (**ekzositoz**).
+
+**Geri bildirim:** Sinir ucunun üzerindeki **presinaptik α<sub>2</sub> reseptörler** salınan noradrenalinle uyarılınca daha fazla salınımı **frenler** (negatif geri bildirim). Presinaptik β<sub>2</sub> reseptörler ise salınımı artırır; dolaşan adrenalin bu yolla noradrenalin salınımını artırabilir.
+
+**Sonlanma:**
+1. **Geri alım:** Salınan noradrenalinin büyük kısmı sinir ucundaki **noradrenalin taşıyıcısıyla (NET, "uptake 1")** sinir ucuna geri alınır ve yeniden keseciğe konur. Etkiyi sonlandıran asıl mekanizma budur. Kokain ve trisiklik antidepresanlar NET'i bloke eder.
+2. **Yıkım:** Sinir ucunun içinde **MAO,** sinaps dışında (karaciğer, böbrek, efektör hücre) **KOMT (katekol-O-metiltransferaz)** noradrenalin ve adrenalini yıkar. Son ürünler **metanefrin, normetanefrin ve vanilil mandelik asittir (VMA);** idrarda ölçülmeleri feokromositoma tanısında kullanılır.
+3. **Difüzyon:** Bir kısmı dolaşıma geçer.
+
+## 9.2 Adrenerjik reseptörler ve organ yanıtları
+### Reseptörler ve hücre içi yolakları
+Adrenerjik reseptörlerin hepsi G proteinine bağlı reseptörlerdir. Etkiyi belirleyen, reseptörün hangi G proteinine bağlı olduğu ve hangi dokuda bulunduğudur.
+
+|= Adrenerjik reseptörler
+|% 12 22 66
+| Reseptör | Yolak | Başlıca etkiler
+| ==**α<sub>1</sub>**== | Gq → fosfolipaz C → IP<sub>3</sub> ve DAG → hücre içi kalsiyum artar | ==En yaygın α reseptörü;== damarlarda **kasılma** (cilt, mukoza, iç organlar), periferik direnç ve tansiyon artışı, irisin radyal kasında kasılma (**midriyazis**), mesane iç sfinkteri ve trigonda kasılma, pilomotor kasılma, dalak kapsülünde kasılma, ejakülasyon
+| ==**α<sub>2</sub>**== | ==Gi → adenilat siklaz baskılanır, cAMP azalır== | ==**Baskılayıcı (inhibitör):**== presinaptik sinir ucunda noradrenalin salınımını azaltır; pankreas β hücresinde **insülin salınımını azaltır;** beyin sapında sempatik çıkışı azaltır
+| ==**β<sub>1</sub>**== | Gs → adenilat siklaz uyarılır, cAMP artar | ==Kalpte **pozitif inotrop**==, pozitif kronotrop ve dromotrop etki; böbrekte **renin salınımı;** lipoliz
+| ==**β<sub>2</sub>**== | Gs → cAMP artar | ==Düz kasta **gevşeme**==: bronşlar (bronkodilatasyon), iskelet kası ve karaciğer damarları (vazodilatasyon), **uterus,** mesane detrüsörü; karaciğer ve kasta glikojen yıkımı, glukagon salınımı; iskelet kasında tremor; mast hücresinden mediatör salınımını baskılar
+| ==**β<sub>3</sub>**== | Gs → cAMP artar | ==Yağ dokusunda **lipoliz;**== mesane detrüsöründe gevşeme
+
+Sınavın reseptör sorusundaki yanlış ifade ==**"α<sub>2</sub> reseptörleri uyarıcıdır"** ifadesidir:== α<sub>2</sub> reseptör Gi proteiniyle cAMP'yi azaltır ve uyarıldığı yerde işlevi **baskılar.** β<sub>1</sub> reseptörlerin uyarıcı (kalbi uyarır), β<sub>2</sub> reseptörlerin duraklatıcı ve gevşetici, β<sub>3</sub> reseptörlerin lipolitik olduğu ve α<sub>1</sub>'in en yaygın α reseptörü olduğu ifadeleri doğrudur.
+
+### Aynı cAMP, zıt sonuç: kalp kasılır, bronş gevşer
+β<sub>1</sub> ve β<sub>2</sub> reseptörlerin ikisi de Gs ile cAMP'yi artırır; biri kası kasar, öteki gevşetir. Fark, cAMP'nin uyardığı protein kinaz A'nın (PKA) **hangi kas tipinde ne yaptığından** doğar:
+- **Kalp kası (β<sub>1</sub>):** PKA, hücre zarındaki L tipi kalsiyum kanallarını fosforile eder; hücreye daha çok kalsiyum girer. Kalsiyum kasılma proteinlerinin (troponin-tropomiyozin) konumunu değiştirir ve aktin-miyozin etkileşimini artırır: **kasılma güçlenir.**
+- **Düz kas (β<sub>2</sub>; damar, bronş, uterus):** Düz kasın kasılması miyozin hafif zincirinin (MLC) **miyozin hafif zincir kinazı (MLCK)** ile fosforillenmesine bağlıdır. PKA, MLCK'yı fosforile ederek etkinliğini **baskılar;** MLC fosforilsiz (defosforile) kalır ve kas **gevşer.**
+
+### Organ yanıtları
+|= Sempatik uyarının organlardaki etkisi ve aracı reseptör
+|% 26 50 24
+| Organ | Etki | Reseptör
+| **Kalp** | Hız, kasılma gücü ve iletim artar; oksijen tüketimi artar | ==β<sub>1</sub>== (β<sub>2</sub> de katkı yapar)
+| **Damarlar: cilt, mukoza, iç organlar, böbrek** | Kasılma | α<sub>1</sub>
+| **Damarlar: iskelet kası, karaciğer** | Genişleme | β<sub>2</sub>
+| **Bronşlar** | Gevşeme (bronkodilatasyon) | β<sub>2</sub>
+| **Göz: iris radyal kası** | Kasılma, ==midriyazis== | ==α<sub>1</sub>==
+| **Göz: siliyer cisim** | Aköz hümör yapımı (β artırır, α<sub>2</sub> azaltır) | β, α<sub>2</sub>
+| **Mide-bağırsak** | Düz kas gevşer, sfinkterler kasılır, hareketler azalır; koyu kıvamlı tükürük | α, β<sub>2</sub>
+| **Mesane** | Detrüsör gevşer, trigon ve sfinkter kasılır: idrar tutulur | β<sub>2</sub>, β<sub>3</sub> / α<sub>1</sub>
+| **Uterus** | Gebe uterusta kasılma (α<sub>1</sub>) ya da gevşeme (β<sub>2</sub>) | α<sub>1</sub>, β<sub>2</sub>
+| **Karaciğer** | Glikojen yıkımı, glukoneogenez | β<sub>2</sub>, α<sub>1</sub>
+| **Pankreas** | İnsülin salınımı azalır | α<sub>2</sub>
+| **Yağ dokusu** | Lipoliz | β<sub>3</sub>, β<sub>1</sub>
+| **Böbrek** | Renin salınımı | β<sub>1</sub>
+| **Ter bezleri** | Terleme | Muskarinik (sempatik kolinerjik)
+
+### Reseptörle ilaç eşleştirme
+Sınavlar reseptörü ilaçla ya da etkiyle eşleştirmeyi sever. İki yol vardır:
+- **Etkiden reseptöre:** ==Kalpte pozitif inotrop etki β<sub>1</sub>== reseptörle olur; bronkodilatasyon ve uterus gevşemesi β<sub>2</sub>, insülin salınımının azalması α<sub>2</sub>, ter bezlerinin uyarılması muskarinik reseptörle olur.
+- **İki blokerin farkından:** ==Adrenalinin **fentolaminle bloke edilip asebutololle bloke edilmeyen** etkisi== bir α etkisidir, çünkü fentolamin α blokeri, asebutolol (β<sub>1</sub> seçici) β blokeridir. Seçeneklerde tek α etkisi ==**irisin radyal düz kasının kasılmasıdır**== (α<sub>1</sub>, midriyazis). Uterus gevşemesi ve bronkodilatasyon (β<sub>2</sub>), yağ dokusunda cAMP artışı (β<sub>1</sub>, β<sub>3</sub>) ve pozitif inotrop etki (β<sub>1</sub>) β etkileridir.
+- **İlaçtan reseptöre:** "Esas etki ettiği reseptör" ifadesi agonistleri ve antagonistleri birlikte kapsar. ==**Tamsulosin (α<sub>1</sub> blokeri), metoprolol (β<sub>1</sub> blokeri), terbutalin (β<sub>2</sub> agonisti)**== sırası α<sub>1</sub>-β<sub>1</sub>-β<sub>2</sub>'dir. Öteki seçeneklerde sıra bozulur: klonidin α<sub>2</sub> agonisti, fenoksibenzamin seçici olmayan α blokeri, timolol seçici olmayan β blokeridir; yohimbin α<sub>2</sub> blokeridir; adrenalin α ve β, izoproterenol β<sub>1</sub> ve β<sub>2</sub>, dopamin dopamin reseptörleri ve dozla β<sub>1</sub> ve α<sub>1</sub> üzerinden etkilidir; dobutamin β<sub>1</sub>, noradrenalin α<sub>1</sub>, formoterol β<sub>2</sub> agonistidir.
+
+## 9.3 Katekolaminler
+### Ortak özellikler
+Adrenalin, noradrenalin ve dopamin vücutta doğal olarak bulunur; **izoproterenol ve dobutamin sentetiktir.** Katekolaminler ağızdan alındığında bağırsak duvarında ve karaciğerde **MAO ve KOMT** ile hızla yıkıldığı için bu yolla etkisizdir; aerosol, püskürtme ya da parenteral yolla hızla emilir, deri altından emilimleri yavaştır (adrenalin kendi damar daraltıcı etkisiyle emilimini yavaşlatır). Suda çözünen, polar moleküller oldukları için **kan-beyin bariyerini geçmezler.** Etkileri kısa sürer. α ve β reseptörlere afiniteleri farklı olduğu için etkileri de farklıdır; düz kasta α reseptörler kasılmaya, β reseptörler gevşemeye yol açar. Katekolamin etkisine en duyarlı yapılar arteriyoller ve prekapiller sfinkterlerdir.
+
+|= Katekolaminlerin reseptör seçiciliği
+|% 30 70
+| Karşılaştırma | Sıralama
+| **α afinitesi** | Adrenalin > noradrenalin >> izoproterenol
+| **β afinitesi** | İzoproterenol > adrenalin > noradrenalin
+| **β<sub>1</sub> = β<sub>2</sub>** | İzoproterenol, adrenalin
+| **β<sub>1</sub> > β<sub>2</sub>** | Dobutamin, noradrenalin
+| **β<sub>2</sub> > β<sub>1</sub>** | Terbutalin, ritodrin, salbutamol, metaproterenol
+
+Sunum üç ilacı üç reseptör grubunun "temsilcisi" sayar: ==**adrenalin hem α hem β reseptörlerde belirgin agonisttir;**== noradrenalin α agonistini, izoproterenol β agonistini temsil eder.
+
+### Adrenalin (epinefrin)
+**Kaynak ve kinetik.** Adrenal medulladan kana salınan bir hormondur; dinlenmede plazma düzeyi yaklaşık 30 ng/L, streste 160 ng/L'ye çıkar. Adrenerjik sinir ucunda bulunmaz, ama presinaptik β<sub>2</sub> reseptörlerle noradrenalin salınımını artırarak dolaylı sinirsel etki de yapar. Kan-beyin bariyerini geçmez. MAO ve KOMT ile yıkılır; metabolitleri metanefrin ve VMA'dır. Işıkta bozunur; ampul ve çözeltileri ışıktan korunur. Kas içi ve deri altı olağan dozlarda kan basıncını genellikle artırır. Mast hücrelerinden histamin ve öteki bronş daraltıcı maddelerin salınımını baskılar.
+
+**Kalp-damar etkileri** (en önemli etkileri):
+1. **β<sub>1</sub>:** Pozitif inotrop ve kronotrop etki, atriyoventriküler iletinin hızlanması; kalp debisi artar. Kalbin oksijen tüketimi artar ve verimi azalır. Katekolaminlerin **aritmi yapma** etkisi vardır; en az olanı noradrenalindir.
+2. **Damarlar:** Adrenalin iki reseptörü birlikte uyardığı için yanıt, damar yatağında hangi reseptörün baskın olduğuna bağlıdır: deri, mukoza ve iç organların arteriyollerinde α aracılı **daralma,** karaciğer ve iskelet kası damarlarında β<sub>2</sub> aracılı **genişleme.** Böbrek kan akımı ve glomerüler filtrasyon azalır (α).
+3. **Tansiyon:** Olağan dozda **sistolik basınç artar** (kalp debisi), **diyastolik basınç hafifçe düşer** (iskelet kası damarlarında β<sub>2</sub> genişlemesi toplam direnci azaltır); nabız basıncı genişler. Yüksek dozda α etkisi baskın olur ve iki basınç birden yükselir.
+
+**Öteki etkiler.**
+- **Solunum:** Bronş düz kasında doğrudan (β<sub>2</sub>) **bronkodilatasyon;** alerjik ya da histamine bağlı bronş daralmasını ortadan kaldırır. Akut astım atağında nefes darlığını düzeltir; anafilaktik şokta hayat kurtarıcıdır.
+- **Metabolizma:** Lipolizi, glukagon salınımını ve karaciğerde glikojen yıkımını artırır (β); pankreas β hücrelerinde α<sub>2</sub> reseptörleri uyararak insülin salınımını azaltır. Sonuç **kan şekerinin yükselmesidir;** enerji üretimi ve oksijen tüketimi artar.
+- **Sindirim ve idrar yolu:** Sindirim kanalındaki düz kasları gevşetir, sfinkterleri kasar; koyu kıvamlı tükürük yapar. Detrüsörü gevşetip trigon ve sfinkteri kasarak idrar yapmayı engeller.
+- **Göz:** İrisin radyal kasını kasarak (α<sub>1</sub>) midriyazis yapar.
+- **Öteki:** Terlemeye yol açar (muskarinik ileti); ön hipofizden ACTH, böbrekten (β<sub>1</sub>) renin salınımını artırır; dalak kapsülünü kasarak depodaki kanı dolaşıma verir; pilomotor kasları kasarak tüyleri dikleştirir.
+
+**Endikasyonlar.**
+- ==**Akut alerjik reaksiyonlar** ve bronkospazm; **anafilaktik şok** ve ciddi anjiyoödem.== Anafilakside ilk ve en önemli ilaçtır: α<sub>1</sub> etkisi damarları daraltıp tansiyonu yükseltir ve mukoza ödemini azaltır, β<sub>1</sub> etkisi kalbi destekler, β<sub>2</sub> etkisi bronşları açar ve mast hücresinden mediatör salınımını baskılar.
+- **Kardiyak arrest.**
+- ==**Lokal anesteziklerle birlikte:**== lokal anestezikler genellikle 1:100.000 oranında adrenalin içerir. Adrenalin damarları daraltarak lokal anesteziğin dolaşıma geçişini yavaşlatır; böylece ilaç etki yerinde daha uzun kalır (**etki süresi uzar**), kanama azalır ve sistemik toksisite riski düşer.
+- ==**Açık açılı glokom:**== siliyer cisim damarlarını daraltarak aköz hümör yapımını azaltır ve göz içi basıncını düşürür; seyreltik (%2) topikal çözelti kullanılır. Günümüzde daha güvenli ilaçlar vardır. **Dar açılı glokomda kullanılmaz:** midriyazis yaparak irisin kalınlaşan kenarının trabeküler ağı daha çok tıkamasına ve akut açı kapanması krizine yol açabilir.
+
+==**Taşiaritmiler adrenalinin endikasyonu değildir;**== tersine, adrenalin β<sub>1</sub> etkisiyle aritmi yapar ve aritmide kontrendikedir.
+
+**İstenmeyen etkiler.** ==En önemlileri **kan basıncının yükselmesi ve kardiyak aritminin tetiklenmesidir.**== Şok tedavisinde adrenalin kullanılan hastada beklenen istenmeyen etki ==**kardiyak aritmidir;**== öteki seçenekler adrenalinin etkilerinin tersidir: adrenalin refleks bradikardi değil taşikardi yapar (doğrudan β<sub>1</sub> etkisi baroreseptör refleksini aşar), bronşları açar, renin salınımını artırır, kan şekerini yükseltir. Öteki istenmeyen etkiler uyanıklık, korku, huzursuzluk ve endişe; beyin kanaması riski, tremor, halsizlik, terleme, taşikardi, baş ağrısı, ciltte solukluk ve soğumadır.
+
+**Etkileşimler.** Hipertiroidide adrenerjik reseptör sayısı arttığı için adrenaline yanıt artar; kullanılacaksa doz azaltılır. MAO inhibitörü, trisiklik antidepresan, rezerpin ve kortizon kullananlarda katekolaminlere duyarlılık artar. **Kokain,** noradrenalin geri alımını engellediği için adrenalinin etkilerini şiddetlendirir.
+
+**Kontrendikasyonlar.** Koroner kalp hastalığı, konjestif kalp yetmezliği, kardiyak aritmiler, feokromositoma, hipertiroidi ve hipertansiyon, halotan ve sevofluran gibi **halojenli anesteziklerle** yapılan genel anestezi (bu ilaçlar kalbi katekolaminlere duyarlılaştırır ve aritmi riski artar) ve **gebelik** (fetüs kalbinde işlev bozukluğu; uterus kan akımının azalması). Hayatı tehdit eden anafilakside bu kontrendikasyonlar adrenalinin verilmesini engellemez.
+
+### Noradrenalin (norepinefrin)
+**Yapı.** Noradrenalin, adrenalinin azot atomunda **metil grubu taşımayan** türevidir; ==biyosentezde noradrenaline bir metil grubu eklenmesiyle adrenalin oluşur, tersi değil.== İlaç olarak kullanıldığında **levarterenol** adını da alır.
+
+**Etkiler.** Tedavi dozlarında **α etkileri belirgindir** (α<sub>1</sub>, α<sub>2</sub>); β<sub>1</sub> etkisi vardır, ama ==**β<sub>2</sub> etkisi adrenaline göre çok zayıftır;** bronş genişletici etkisi önemsizdir== ve astım tedavisinde kullanılmaz. Kalp-damar sistemi dışında farmakolojik etkinliği azdır. Aritmi yapma etkisi adrenalin ve izoproterenolden düşüktür.
+
+**Neden kalbi yavaşlatır?** Mekanizma adım adım:
+1. Noradrenalin β<sub>2</sub> genişletici etkisi olmadığı için **bütün damar yataklarında** α<sub>1</sub> aracılı daralma yapar; periferik direnç belirgin artar. Damar daraltıcı etkisi adrenalinden fazladır.
+2. ==**Hem sistolik hem diyastolik basınç yükselir.**==
+3. Karotis ve aortadaki baroreseptörler artan basıncı algılar; vagus etkinliği artar.
+4. Vagusun kalbi yavaşlatıcı etkisi, noradrenalinin doğrudan β<sub>1</sub> uyarısından baskın çıkar: ==**refleks bradikardi** oluşur.==
+5. Noradrenalinden önce **atropin** verilirse (vagusun kalp üzerindeki etkisi muskarinik reseptörde engellenir) refleks ortadan kalkar ve noradrenalinin doğrudan β<sub>1</sub> etkisi görünür: **taşikardi** gelişir.
+
+Adrenalinde bu refleks görülmez, çünkü diyastolik basınç yükselmez ve doğrudan β<sub>1</sub> etkisi güçlüdür. "Diyastolik basıncı artırırken sistolik basıncı hafif azaltır" ifadesi ne noradrenalini ne adrenalini tanımlar.
+
+**Kullanım.** Damar direncini artırdığı için şok tedavisinde yararlıdır. Sunum, böbrek kan akımını azalttığı için çoğu zaman dopamin ya da metaraminol gibi ilaçların tercih edildiğini belirtir; güncel kılavuzlarda ise noradrenalin **septik şokta ilk seçenek vazopresördür** (Notlar). ==Gebe uterusta ve doğum sırasında uterus kasılmalarını **artırır ve sıklaştırır** (α<sub>1</sub>);== "uterus üzerinde etkisi yoktur" ifadesi yanlıştır.
+
+### İzoproterenol
+Sentetik, **seçici olmayan ve güçlü bir β agonistidir** (β<sub>1</sub> ve β<sub>2</sub>); ==**α reseptörler üzerindeki etkisi minimaldir.**== Bu nedenle "potent β agonisti olup α etkileri minimal olan ilaç" izoproterenoldür; propranolol β, fentolamin α, yohimbin α<sub>2</sub> blokeridir, adrenalin ise α etkisi de güçlü olan bir agonisttir.
+- **Kalp:** Pozitif inotrop ve kronotrop etkiyle kalp debisini adrenalin kadar güçlü artırır. Atriyoventriküler blok ve kardiyak arrestte kalbi uyarmak için kullanılmıştır; aritmi riski nedeniyle kullanımı kısıtlıdır.
+- **Damarlar:** ==İskelet kası damarlarını **β<sub>2</sub> etkisiyle genişletir;** periferik direnç düşer. **Ortalama arter basıncı ve diyastolik basınç belirgin düşer;**== kalbi uyarıcı etkisi sistolik basıncı biraz artırır. Ortalama basıncın düşmesinin nedeni negatif inotrop etki (izoproterenol tersine pozitif inotroptur), baroreseptör baskılanması, α<sub>1</sub> blokajı ya da vagal etkinlik artışı değil, **β<sub>2</sub> aracılı vazodilatasyondur.**
+- **Taşikardinin iki kaynağı:** İzoproterenol kalbi hem doğrudan (β<sub>1</sub>) uyarır, hem de tansiyonu düşürdüğü için baroreseptör refleksiyle sempatik uyarıyı artırır. İki yolun ortak son noktası sinüs düğümündeki β<sub>1</sub> reseptördür; bu yüzden ==izoproterenole bağlı taşikardiyi **β blokeri** önler.== α blokeri damarları daha da genişletip refleks taşikardiyi artırır; parasempatolitik vagusun frenini kaldırarak taşikardiyi artırır; gangliyon blokeri yalnızca refleks bileşeni keser, doğrudan β<sub>1</sub> etkisini engellemez; kolinesteraz inhibitörü vagal etkiyi artırsa da doğrudan β<sub>1</sub> uyarısını ortadan kaldırmaz.
+- **Bronşlar:** Hızla başlayan güçlü bronş genişletici etkisi (β<sub>2</sub>) vardır; solunduğunda akut astım atağını hızla denetler, ama günümüzde bu amaçla nadiren kullanılır. Lipolizi ve kan şekerini artırma gibi metabolik etkileri klinik olarak önemsizdir.
+
+@GORSEL p7_kvs_etkiler.png | 0.86 | Noradrenalin, adrenalin, izoproterenol ve dopamin infüzyonunun (0-15. dakika) nabız, kan basıncı ve periferik direnç üzerine etkisi. Noradrenalinde direnç ve tansiyon artar, nabız refleksle yavaşlar; izoproterenolde direnç düşer, diyastolik basınç iner, nabız hızlanır. (Sunumdan)
+
+### Dopamin
+**Kaynak.** Adrenalin ve noradrenalinin metabolik öncüsü, levodopanın (L-DOPA) metabolitidir. Merkezi sinir sisteminde bazal ganglionlarda ve adrenal medullada doğal olarak bulunan bir nörotransmitterdir; motor işlevler, zevk, öfori, motivasyon ve dürtü gibi beyin işlevleri nedeniyle sempatik sistem dışında da etkinlik taşır. **Kan-beyin bariyerini geçmez;** Parkinson hastalığında olduğu gibi beyinde etki istendiğinde öncülü L-DOPA verilir.
+
+**Doza göre değişen etki.** Dopamin dozla sırayla üç reseptör grubunu uyarır; çünkü afinitesi D<sub>1</sub> > β<sub>1</sub> > α<sub>1</sub> sırasıyla azalır:
+|= Dopaminin doza bağlı etkileri
+|% 26 22 52
+| İnfüzyon hızı | Reseptör | Etki
+| **Düşük (0,5-2 µg/kg/dk)** | Yalnız dopamin (D<sub>1</sub>) | Böbrek, mezenter ve koroner damarlarda genişleme; böbrek kan akımı ve GFR artar; periferik direnç düşer; debi belirgin artmaz, tansiyon değişmez ya da hafif düşer
+| **Orta (2-10 µg/kg/dk)** | β<sub>1</sub> (ve D<sub>1</sub>) | Pozitif inotrop ve kronotrop etki; atım hacmi ve debi artar
+| **Yüksek (>10 µg/kg/dk)** | α<sub>1</sub> | Damar daralması; periferik direnç ve tansiyon artar
+
+Dopaminin β<sub>2</sub> üzerinde anlamlı etkisi yoktur; düşük dozdaki damar genişlemesi dopamin reseptörleri aracılığıyla olur. Presinaptik D<sub>2</sub> reseptörlerin uyarılması noradrenalin salınımını azaltır. Sunum dopamini şok tedavisinde ilk seçeneklerden sayar; güncel kılavuzlar ise aritmi riski daha düşük olan noradrenalini tercih eder ve "böbrek koruyucu düşük doz dopamin" uygulamasının yararı gösterilmemiştir (Notlar).
+
+**İstenmeyen etkiler.** Yüksek dozda taşiaritmi; ani kesilirse hipotansiyon; kısa süreli bulantı, kusma ve baş ağrısı. MAO ile yıkıldığı için MAO inhibitörleriyle birlikte etkileri şiddetlenir.
+
+### Dobutamin
+==Sentetik, **β<sub>1</sub> seçici bir agonisttir;** damarlar (β<sub>2</sub>) üzerine minimal etkilidir.== ==Dopaminerjik reseptörleri etkilemez.== Kalp debisini ve atım hacmini artırırken periferik direnci artırmaz ve kalp hızını belirgin artırmaz; bu yüzden ==miyokardın oksijen tüketimini öteki sempatomimetikler kadar artırmaz== ve bu onun öteki ilaçlara üstünlüğüdür. AV iletiyi hızlandırır; aritmide dikkatli kullanılır; uzun süreli kullanımda tolerans gelişebilir.
+
+**Neden damarları etkilemez?** Dobutamin iki stereoizomerin karışımıdır (rasemik): (−) izomer güçlü bir α<sub>1</sub> agonisti, (+) izomer güçlü bir β<sub>1</sub>-β<sub>2</sub> agonisti ve α<sub>1</sub> antagonistidir. İki izomerin damar etkileri birbirini büyük ölçüde dengeler; geriye kalan net etki kalpteki β<sub>1</sub> uyarısıdır: debi artar, sistemik direnç hafifçe azalır. Akut kalp yetmezliği ve kardiyojenik şokta, ayrıca stres ekokardiyografisinde kullanılır. Bronş genişletici değildir ve kronik astımda kullanılmaz.
+
+### Dipivefrin
+**Dipivefrin** adrenalinin bir **ön ilacıdır:** adrenaline iki pivalik asit grubu eklenmiştir. Bu gruplar molekülü yağda çok daha çözünür yapar; ilaç korneadan adrenalinden yaklaşık 17 kat daha iyi geçer ve korneadaki esterazlarla adrenaline dönüşür. Böylece göze çok daha düşük dozda adrenalin ulaştırılır, sistemik ve yerel yan etkiler azalır. ==Sınavda **glokom tedavisinde etkinlik olarak daha güçlü ve ilk tercih edilen ilaç dipivefrin** olarak sorulmuştur;== seçeneklerdeki noradrenalin, levodopa, dopamin ve dobutaminin glokomda yeri yoktur. Dipivefrin sunumda geçmez; günümüzde glokom tedavisinin ilk seçenekleri prostaglandin analogları ve β blokerlerdir (timolol, 10.3) ve dipivefrin pek çok ülkede piyasadan kalkmıştır (Notlar).
+
+## 9.4 α1 agonistler ve nazal dekonjestanlar
+### Fenilefrin
+**Yapı ve reseptör.** Esas olarak α reseptörlere **doğrudan** etkili sentetik bir ilaçtır; ==α<sub>1</sub> etkisi α<sub>2</sub>'den fazladır.== ==Bir katekol türevi olmadığı için **KOMT ile yıkılmaz**== (KOMT yalnızca katekol halkasındaki hidroksil grubuna metil ekleyebilir); MAO ile yıkılır. Endojen bir madde değildir (tirozinden türetilen endojen maddeler katekolaminlerdir); dolaylı etkisi yoktur ve tokolitik olarak kullanılmaz (tokolitikler β<sub>2</sub> agonistleridir).
+
+**Etkiler.** Damar daraltıcı etkisiyle hem sistolik hem diyastolik basıncı yükseltir. Kalp üzerine doğrudan etkisi yoktur, ama parenteral verildiğinde tansiyonu yükselttiği için baroreseptör refleksiyle ==**refleks bradikardiye** yol açar;== doğrudan kalp uyarısı olmadığı için refleks noradrenalindekinden de belirgindir. Seçeneklerdeki öteki ilaçlar refleks bradikardi yapmaz: mekamilamin gangliyon blokeri olduğu için refleksin kendisini keser; atropin vagusu bloke eder ve taşikardi yapar; izoproterenol ve salbutamol damarları genişletip taşikardi yapar.
+
+**Kullanım.**
+- **Burun mukozasında topikal dekonjestan;** göz damlasında **midriyazis** oluşturmak için (siliyer kası etkilemediği için akomodasyonu bozmaz).
+- Anestezide hipotansiyonun tedavisi.
+- **Supraventriküler taşikardi** ataklarını sonlandırmak için kullanılabilir: refleks vagal uyarı AV düğümde iletimi yavaşlatır.
+- Dekonjestan olarak **5 günden fazla kullanılması önerilmez:** rebound konjesyon (rinitis medikamentoza), bağımlılık ve tolerans, mukozada hasar, baş ağrısı ve anksiyete gelişir.
+- Yüksek dozları hipertansiyon, baş ağrısı ve aritmiye yol açabilir.
+
+### Metoksamin
+Doğrudan etkili **α agonistidir** (α<sub>1</sub> > α<sub>2</sub>). Noradrenaline benzer biçimde damarları daraltır, periferik direnci ve kan basıncını yükseltir; β etkisi yoktur. AV iletimi yavaşlattığı (**negatif dromotrop** etki) için sinüs ve atriyum kaynaklı taşikardi ataklarında yararlıdır.
+
+**Anestezideki yeri.** ==Ameliyat sırasında **halotana bağlı hipotansiyonun** tedavisinde etkilidir.== Halotan gibi halojenli anestezikler kalbi katekolaminlere duyarlılaştırır; β uyarıcı bir ilaç (adrenalin, efedrin) bu kalpte aritmi yapabilir. Metoksaminin β etkisi olmadığı için, ==çoğu adrenerjik agonistin aksine **duyarlı hâle gelmiş kalbi daha fazla uyarmaz.**== Ayrıca tansiyonu periferik direnci artırarak yükseltir ve refleks taşikardi oluşturmaz. Bu yüzden genel anestezide akut hipotansiyonda ==**refleks taşikardi oluşturmadan periferik direnci artırarak** tansiyonu yükselten en uygun ilaç metoksamindir.== Seçeneklerdeki izoproterenol ve salbutamol damarları genişletip tansiyonu düşürür; efedrin β<sub>1</sub> etkisiyle kalbi de uyarır; tiramin dolaylı etkilidir ve yanıtı öngörülemez; terbutalin ve ritodrin β<sub>2</sub> agonisti, pindolol β blokeridir. İstenmeyen etkileri hipertansiyon, baş ağrısı ve kusmadır.
+
+### Nazal dekonjestanlar
+**Mekanizma.** Burun mukozasında, kanla dolup şişebilen geniş venöz sinüzoidler (kapasitans damarları) bulunur. Alerji ya da enfeksiyonda bu damarlar genişler ve mukoza şişer. α agonistleri (α<sub>1</sub>, imidazolinlerde α<sub>2</sub> de) bu damarları daraltır, mukoza büzülür ve burun açılır. Uzun kullanımda damarlar uyarıya alışır (taşifilaksi), ilaç bırakılınca reaktif genişleme olur ve tıkanıklık eskisinden ağır döner: **rinitis medikamentoza.** Bu yüzden topikal dekonjestanlar 3-5 günden uzun kullanılmaz.
+
+|= Nazal dekonjestanlar
+|% 30 70
+| Grup | İlaçlar
+| **İmidazolinler (topikal, sprey ve damla)** | ==Nafazolin, **oksimetazolin** (uzun etkili, 8-12 saat), ksilometazolin, tetrahidrozolin, **indanazolin**==
+| **Fenil etilaminler** | Fenilefrin (topikal ve ağızdan), ==**psödoefedrin** (ağızdan, karma etkili), efedrin==
+| **Alifatik aminler (eski ilaçlar)** | ==**Tuaminoheptan, siklopentamin,**== propilheksedrin
+
+==**Metoksamin lokal dekonjestan değildir;**== damar içinden verilen bir vazopresördür. ==**Modafinil** de adrenerjik sistem üzerinde (dolaylı) etkisi olduğu hâlde **nazal dekonjestan olarak kullanılmaz;**== narkolepside ve vardiyalı çalışma uyku bozukluğunda uyanıklık sağlamak için kullanılan bir merkezi sinir sistemi uyarıcısıdır. Bu iki bilgi sunumda yer almaz.
+
+**Uzun etkili nazal sprey.** Sınavda "uzun etki süreli ve nazal sprey olarak kullanılan α<sub>1</sub> agonisti" sorulmuş, anahtar ==**psödoefedrin**== olarak verilmiştir. Standart bilgiye göre bu tanıma en iyi uyan ilaç **oksimetazolindir:** etkisi 8-12 saat sürer ve burun spreyi olarak kullanılır. Psödoefedrin ağızdan alınan, karma etkili bir dekonjestandır (Notlar). Tetrahidrozolin (seçenekte "tetrahidralazin") kısa etkilidir; fenilefrin kısa etkilidir; propranolol β blokeridir.
+
+## 9.5 β2 agonistler
+**Gruplar.** β<sub>2</sub> agonistler özellikle β<sub>2</sub> reseptör üzerinden oluşturdukları bronş genişletici etki nedeniyle **bronkospazm, astım ve KOAH**'ta kullanılır ve genellikle **solunarak** uygulanır. Solunum yoluyla verilmeleri ilacı doğrudan bronşa ulaştırır, kalbe ve iskelet kasına ulaşan miktarı azaltır.
+
+|= β2 agonistlerin etki süresine göre sınıflaması
+|% 30 22 48
+| Grup | Etki süresi | İlaçlar
+| **Kısa etkili** | 4-6 saat | ==**Salbutamol (albuterol)**==, terbutalin; metaproterenol (orsiprenalin; β<sub>2</sub> seçiciliği görece düşük)
+| **Uzun etkili** | 12 saat | Formoterol, salmeterol
+| **Ultra uzun etkili** | 24 saat | İndakaterol, vilanterol, olodaterol
+
+==Bronkodilatasyon amacıyla en çok tercih edilen β mimetik **salbutamoldür**== (akut atakta "kurtarıcı" ilaç). Seçeneklerdeki öteki β mimetikler bronş için kullanılmaz: **nilidrin** ve **izoksuprin** periferik damar genişleticidir (izoksuprin tokolitik olarak da kullanılmıştır), **ritodrin** tokolitiktir, **dopeksamin** β<sub>2</sub> ve dopamin reseptörü agonisti olup kalp yetmezliği ve ameliyat sırasında dolaşımı desteklemek için kullanılır.
+
+**Uterus.** ==**Ritodrin** ve bazen **terbutalin** uterusu gevşettikleri için preterm doğumu durdurmak (**tokoliz**) amacıyla parenteral yoldan kullanılır== (11.4). Bu yüzden ==astım tedavisinde ve prematüre doğumun önlenmesinde ortak olarak kullanılan grup **β<sub>2</sub> agonistlerdir.**== α<sub>1</sub> agonistler damar daraltıcı, α<sub>2</sub> agonistler santral antihipertansif, β<sub>1</sub> agonistler kalp uyarıcı, β<sub>3</sub> agonistler (mirabegron) aşırı aktif mesanede kullanılır.
+
+**Etkiler ve istenmeyen etkiler.** β<sub>2</sub> reseptörlerin bulunduğu her doku etkilenir:
+- ==**Tremor:**== en sık istenmeyen etkidir. İskelet kasındaki β<sub>2</sub> reseptörler kas liflerinin kasılma-gevşeme hızını ve kas iğciklerinin duyarlılığını artırır; ince titreme ortaya çıkar. Tremor bir β<sub>2</sub> etkisidir, α<sub>1</sub> sempatomimetiklerin yan etkisi değildir.
+- **Taşikardi ve çarpıntı:** iskelet kası damarlarındaki genişlemeye refleks yanıt, yüksek dozda kalpteki β<sub>1</sub> ve β<sub>2</sub> reseptörlerin doğrudan uyarılması.
+- **Hipokalemi:** Na<sup>+</sup>/K<sup>+</sup>-ATPaz uyarılır, potasyum hücre içine girer.
+- **Hiperglisemi** (karaciğer ve kasta glikojen yıkımı); hipoglisemi beklenmez.
+- **Vazodilatasyon** iskelet kası damarlarındadır; deri damarlarında α reseptörler baskındır ve β<sub>2</sub> agonistler deride belirgin vazodilatasyon yapmaz.
+- **Mast hücresi:** cAMP'yi artırarak (cGMP'yi değil) mediatör salınımını azaltır.
+- **Renin salınımının uyarılması** β<sub>1</sub> etkisidir.
+
+## 9.6 Dolaylı ve karma etkili sempatomimetikler
+### Dolaylı etkili ilaçlar
+Dolaylı etkili ilaçlar postsinaptik reseptörlere doğrudan etki etmez; ==**noradrenalinin sinaptik aralıktaki düzeyini artırarak**== endojen noradrenalinin etkisini güçlendirir. Üç yol vardır:
+1. **Sinir ucundan noradrenalin salınımını artırmak:** ==amfetamin ve türevleri (metilfenidat), tiramin.==
+2. **Noradrenalinin geri alımını engellemek:** ==**kokain** (dopamin ve serotonin geri alımını da engeller).==
+3. **Yıkımı engellemek:** MAO inhibitörleri (fenelzin, selejilin) ve KOMT inhibitörleri (entakapon).
+
+**Salınım nasıl olur? (amfetamin ve tiramin)**
+1. İlaç, noradrenalin taşıyıcısının (NET) **substratıdır;** taşıyıcıyla sinir ucuna girer.
+2. Sinir ucunda VMAT ile keseciklere girer ve noradrenalini keseciklerden sitoplazmaya **yer değiştirerek çıkarır.**
+3. Sitoplazmada biriken noradrenalin, NET'in **ters yönde** çalışmasıyla sinaptik aralığa çıkar. Bu salınım aksiyon potansiyeli ve kalsiyum gerektirmez.
+4. **Sonuçlar:** Etki sinir ucunun depolarına bağlıdır; depolar boşaldıkça yanıt azalır (**taşifilaksi**). Rezerpinle depoları boşaltılmış ya da sinirleri kesilmiş dokuda dolaylı ilaçlar etkisizdir; kokain NET'i bloke ederek tiraminin sinir ucuna girişini ve etkisini engeller.
+
+**Amfetamin ve metamfetamin ayrıca TAAR1'e bağlanır.** TAAR1 (iz amin ile ilişkili reseptör 1), sinir ucunun içinde bulunan bir G proteinine bağlı reseptördür; uyarılınca protein kinazlar dopamin ve noradrenalin taşıyıcılarını fosforile eder, taşıyıcılar ters çalışır ya da hücre içine çekilir. ==**Metamfetamin TAAR1'e yüksek afiniteyle bağlanır**== (sunumda yok).
+
+==Efedrin, amfetamin ve tiraminin etkilerinde önemli olan mekanizma **noradrenalin salıverilmesidir.**== ==Kokain gibi dolaylı etkili sempatomimetiklerin etkisi ise **NET (uptake 1) inhibisyonudur.**== Seçeneklerdeki VMAT inhibisyonu rezerpinin mekanizmasıdır ve tersine depoları boşaltıp sempatik etkiyi azaltır. (Klasik farmakolojide "uptake 2" VMAT değil, sinir dışı dokulardaki geri alımı ifade eder; sınav seçeneği VMAT'ı "uptake 2" diye adlandırmıştır.)
+
+### Amfetamin ve türevleri
+Güçlü **merkezi sinir sistemi uyarıcısıdır;** dikkat eksikliği-hiperaktivite bozukluğu, narkolepsi gibi durumların tedavisinde kullanılır; kötüye kullanım görülür. Önemli kalp-damar etkileri vardır: kalbi uyararak (β) ve damarları daraltarak (α) kan basıncını yükseltir. ==Amfetamin **doğrudan etkili değildir;**== reseptör seçiciliği yoktur ve β<sub>2</sub>'ye seçici bağlanmaz. **Hidroksiamfetamin** de dolaylı etkilidir: kan-beyin bariyerini geçmeyen, göz damlası olarak Horner sendromunda lezyonun yerini (postganglionik nöron sağlam mı) göstermek için kullanılan bir amfetamin türevidir. Sunum onu α mimetikler arasında sayar; sınav ise "doğrudan etkili olmayan" ilaç olarak amfetamini kabul etmiştir (Notlar). Seçeneklerdeki **dopamin, dobutamin ve metoksamin doğrudan etkilidir.** Sunumda MSS uyarıcıları arasında metamfetamin ve iştah kesici mazindol de sayılır.
+
+### Tiramin
+Klinikte kullanılan bir ilaç değildir. **Fermente ürünlerde** (eski peynir, şarap, sucuk, turşu), çikolatada ve kuruyemişte bulunur. Tirozin metabolizmasının ara ürünüdür ve bağırsak ile karaciğerdeki **MAO** tarafından ilk geçişte yıkılır. MAO inhibitörü kullanan kişide tiramin yıkılamaz, dolaşıma geçer, sinir uçlarından büyük miktarda noradrenalin salar ve **hipertansif krize** yol açar ("peynir reaksiyonu").
+
+### Kokain
+Sinir ucundaki noradrenalin taşıyıcısını (NET) bloke eder; salınan noradrenalin sinapsta birikir ve sempatik etki güçlenir. Dopamin ve serotonin geri alımını da engellediği için güçlü bir merkezi uyarıcı ve bağımlılık yapan maddedir. Aynı zamanda sodyum kanallarını bloke eden bir lokal anesteziktir; damar daraltıcı etkisi olan tek lokal anesteziktir. Kokain kullanımı adrenalinin etkilerini şiddetlendirir.
+
+### Karma etkili: efedrin
+==**Efedrin, *Ephedra* (deniz üzümü) ailesinden bitkilerde bulunan bir alkaloittir;**== günümüzde sentetik olarak da üretilir. **Karma etkilidir:** sinir ucundan noradrenalin salınımını artırır, ayrıca postsinaptik α ve β reseptörleri doğrudan uyarır.
+- Kalbi uyararak ve damarları daraltarak **sistolik ve diyastolik basıncı yükseltir.**
+- **Yavaş başlayan ve zayıf** bir bronş genişletici etkisi vardır: kronik astımda atak profilaksisinde etkili, akut atakta yararsızdır.
+- **Kan-beyin bariyerini geçer;** hafif uyarıcı etkiyle yorgunluğu azaltır, uyanıklık ve atletik performansı artırır (doping listesindedir).
+- Nazal dekonjestan olarak etkilidir.
+- **Katekolamin olmadığı için MAO ve KOMT ile yıkılmaz;** ağızdan etkilidir ve etki süresi uzundur.
+- Yeni türevlerin geliştirilmesiyle klinik kullanımı azalmaktadır. Psödoefedrin onun stereoizomeridir.
+
+@DIKKAT Sempatomimetiklerde sık karıştırılanlar | α<sub>2</sub> reseptör baskılayıcıdır (Gi); uyarıcı değildir.;; Noradrenalin refleks bradikardi, izoproterenol taşikardi yapar; adrenalinde diyastolik basınç hafif düşer, noradrenalinde yükselir.;; Adrenaline noradrenalinden bir metil eklenerek oluşur, tersi değil.;; Fenilefrin katekol değildir, KOMT ile yıkılmaz; tremor bir β<sub>2</sub> etkisidir.;; Dobutamin β<sub>1</sub> seçicidir ve dopamin reseptörlerini uyarmaz; dopamin düşük dozda D<sub>1</sub>, yüksek dozda α<sub>1</sub> etkilidir.;; Efedrin, amfetamin ve tiramin noradrenalin salar; kokain NET'i bloke eder; metoksamin dekonjestan değildir.
+
+@KLINIK Hangi durumda hangi sempatomimetik? | Anafilaksi: adrenalin (kas içine, uyluk dış yanına).;; Septik şok: noradrenalin; kardiyojenik şok ve akut kalp yetmezliğinde düşük debi: dobutamin.;; Spinal ya da genel anestezide hipotansiyon: α<sub>1</sub> agonist (fenilefrin, metoksamin); halojenli anestezikle aritmi riskinde β uyarıcılardan kaçın.;; Akut astım atağı: solunan kısa etkili β<sub>2</sub> agonist (salbutamol).;; MAO inhibitörü kullanan hastaya tiraminden zengin besinlerden ve dolaylı etkili sempatomimetiklerden kaçınmasını söyleyin.
+
+@MIT
+"Adrenalin her dozda iki basıncı birden yükseltir." | Olağan dozda iskelet kası damarlarındaki β<sub>2</sub> genişlemesi nedeniyle diyastolik basınç hafif düşer; iki basınç yüksek dozda birlikte yükselir.
+"Noradrenalin kalbi uyardığı için taşikardi yapar." | Tansiyonu belirgin yükselttiği için baroreseptör refleksiyle bradikardi yapar; taşikardi ancak atropinle refleks engellenince görülür.
+"Düşük doz dopamin böbreği korur." | Düşük dozda böbrek kan akımı artar, ama akut böbrek hasarını önlediği gösterilmemiştir.
+"Burun spreyleri istenildiği kadar kullanılabilir." | 3-5 günden uzun kullanımda rebound tıkanıklık (rinitis medikamentoza) gelişir.
+"Dolaylı etkili sempatomimetikler her koşulda aynı etkiyi yapar." | Etkileri sinir ucunun noradrenalin depolarına bağlıdır; rezerpinle depolar boşalınca etkisiz kalırlar ve tekrarlanan dozlarda taşifilaksi gelişir.
+@/MIT
+
+### Ayırt etme tablosu
+|= Başlıca sempatomimetiklerin karşılaştırması
+|% 18 20 30 32
+| İlaç | Reseptör | Kalp-damar | Başlıca kullanım
+| **Adrenalin** | α<sub>1</sub>, α<sub>2</sub>, β<sub>1</sub>, β<sub>2</sub> | Sistolik ↑, diyastolik hafif ↓, taşikardi | Anafilaksi, kardiyak arrest, lokal anestezik süresi
+| **Noradrenalin** | α<sub>1</sub>, α<sub>2</sub>, β<sub>1</sub> | Sistolik ve diyastolik ↑, refleks bradikardi | Şok (vazopresör)
+| **İzoproterenol** | β<sub>1</sub>, β<sub>2</sub> | Diyastolik ve ortalama ↓, taşikardi | AV blok, bradikardi (nadiren)
+| **Dopamin** | D<sub>1</sub> → β<sub>1</sub> → α<sub>1</sub> (dozla) | Doza bağlı | Şok, kalp yetmezliği
+| **Dobutamin** | β<sub>1</sub> | Debi ↑, direnç değişmez ya da hafif ↓ | Akut kalp yetmezliği, kardiyojenik şok
+| **Fenilefrin** | α<sub>1</sub> | Direnç ↑, refleks bradikardi | Dekonjestan, midriyatik, hipotansiyon
+| **Metoksamin** | α<sub>1</sub> | Direnç ↑, AV ileti yavaşlar | Halotana bağlı hipotansiyon
+| **Salbutamol** | β<sub>2</sub> | Taşikardi (refleks) | Astım, KOAH
+| **Efedrin** | Salınım + α, β | Sistolik ve diyastolik ↑ | Dekonjestan, astım profilaksisi
+| **Amfetamin, tiramin** | Salınım (dolaylı) | Tansiyon ↑ | Amfetamin: DEHB, narkolepsi
+
+@YENISORULAR
+@YENISORU
+T: Halojenli anestezik ve adrenalin
+S: Halotanla genel anestezi altındaki hastada cerrah kanamayı azaltmak için bölgeye yüksek konsantrasyonda adrenalin uygulamak istiyor. Bu uygulamanın en önemli riski aşağıdakilerden hangisidir?
+A) Bronkospazm
+B) Ventriküler aritmi
+C) Hipoglisemi
+D) Refleks bradikardi
+E) Miyozis
+D: B
+X: B doğrudur. Halojenli anestezikler kalbi katekolaminlere duyarlılaştırır; adrenalinin β1 etkisiyle ventriküler aritmi gelişebilir. Bu nedenle halojenli anestezi adrenalinin kontrendikasyonları arasındadır.
+X: A yanlıştır: adrenalin bronşları genişletir. C yanlıştır: kan şekerini yükseltir. D noradrenalin ve fenilefrinin etkisidir. E yanlıştır: adrenalin midriyazis yapar.
+T: Dopaminin düşük dozu
+S: Dopamin 1 µg/kg/dk hızında infüzyonla verildiğinde beklenen başlıca etki aşağıdakilerden hangisidir?
+A) Belirgin periferik vazokonstriksiyon
+B) Böbrek ve mezenter damarlarında genişleme
+C) Belirgin bronkodilatasyon
+D) Kalp debisinde belirgin artış
+E) Refleks bradikardi
+D: B
+X: B doğrudur. Düşük dozda (0,5-2 µg/kg/dk) dopamin yalnız D1 reseptörlerini uyarır; böbrek, mezenter ve koroner damarlar genişler, böbrek kan akımı ve GFR artar.
+X: A yüksek dozda (α1) görülür. C dopaminin β2 etkisi anlamlı değildir. D orta dozda (β1) görülür. E dopaminin beklenen etkisi değildir.
+T: Tiramin ve MAO inhibitörü
+S: Fenelzin kullanan bir hasta eski kaşar peyniri ve şarap tükettikten sonra şiddetli baş ağrısı ve 220/130 mmHg tansiyonla başvuruyor. Tablonun mekanizması aşağıdakilerden hangisidir?
+A) Tiraminin postsinaptik α1 reseptörleri doğrudan uyarması
+B) Yıkılamayan tiraminin sinir uçlarından noradrenalin salması
+C) Fenelzinin noradrenalin sentezini artırması
+D) Tiraminin NET'i bloke etmesi
+E) Alkolün β2 reseptörleri uyarması
+D: B
+X: B doğrudur. Tiramin normalde bağırsak ve karaciğerdeki MAO ile ilk geçişte yıkılır. MAO inhibitörü kullanan kişide dolaşıma geçer, NET ile sinir ucuna girer, keseciklerdeki noradrenalini sitoplazmaya ve oradan sinapsa çıkarır; hipertansif kriz gelişir.
+X: A yanlıştır: tiramin dolaylı etkilidir. C fenelzin sentezi artırmaz, yıkımı engeller. D NET'i bloke eden kokaindir; tiramin NET'in substratıdır. E ilgisizdir.
+T: Dobutamin ile dopamin farkı
+S: Kardiyojenik şokta dopamin yerine dobutamin seçilmesinin gerekçesi aşağıdakilerden hangisidir?
+A) Dobutaminin D1 reseptörleri daha güçlü uyarması
+B) Dobutaminin periferik direnci belirgin artırması
+C) Dobutaminin debiyi, periferik direnç ve kalp hızını belirgin artırmadan yükseltmesi
+D) Dobutaminin ağızdan etkili olması
+E) Dobutaminin kan-beyin bariyerini geçmesi
+D: C
+X: C doğrudur. Dobutaminin iki izomerinin damar etkileri birbirini dengeler; net etki kalpteki β1 uyarısıdır. Debi artarken direnç ve kalp hızı belirgin değişmediği için miyokardın oksijen tüketimi daha az artar.
+X: A yanlıştır: dobutamin dopamin reseptörlerini uyarmaz. B yanlıştır: direnç değişmez ya da hafif düşer. D ve E yanlıştır: dobutamin katekolamindir, ağızdan etkisizdir ve kan-beyin bariyerini geçmez.
+T: Dolaylı etki ve rezerpin
+S: Uzun süredir rezerpin kullanan bir hastada aşağıdaki ilaçlardan hangisinin kan basıncını yükseltici etkisi belirgin azalır?
+A) Noradrenalin
+B) Fenilefrin
+C) Tiramin
+D) Metoksamin
+E) Adrenalin
+D: C
+X: C doğrudur. Tiramin dolaylı etkilidir; etkisi sinir ucunun keseciklerindeki noradrenalini salmasına bağlıdır. Rezerpin VMAT'ı bloke edip depoları boşalttığı için tiraminin salacağı noradrenalin kalmaz.
+X: A, B, D ve E doğrudan etkili ajanlardır ve postsinaptik reseptörleri uyarır; rezerpin bu reseptörleri etkilemediği için etkileri sürer, hatta reseptör sayısı arttığı için artabilir.
+@/YENISORU
+
+@OZET
+- Sempatik postganglionik sinir noradrenalin salar (istisna ter bezleri: asetilkolin, muskarinik); adrenal medulla tek nöronla beslenir ve adrenalin salar. Sentez: tirozin → DOPA (tirozin hidroksilaz, hız kısıtlayıcı) → dopamin → noradrenalin → adrenalin (metil eklenir). Sonlanma başlıca NET (uptake 1) ile geri alım; yıkım MAO ve KOMT.
+- α1 Gq (kasılma, midriyazis, en yaygın α); α2 Gi, baskılayıcı (salınım ve insülin azalır); β1 kalpte pozitif inotrop, renin; β2 düz kas gevşemesi (bronş, uterus, iskelet kası damarı), tremor; β3 lipoliz.
+- Adrenalinin fentolaminle engellenip asebutololle engellenmeyen etkisi α etkisidir (iris radyal kası). Tamsulosin-metoprolol-terbutalin = α1-β1-β2.
+- Adrenalin α ve β agonisti; endikasyonları anafilaksi, alerji, kardiyak arrest, lokal anestezik süresinin uzatılması, açık açılı glokom; taşiaritmi endikasyon değil; şokta istenmeyen etkisi aritmi.
+- Noradrenalin: β2 etkisi zayıf; sistolik ve diyastolik ↑, refleks bradikardi; gebe uterusu kasar; adrenalin noradrenaline metil eklenerek oluşur.
+- İzoproterenol: potent β, α etkisi minimal; ortalama basınç β2 vazodilatasyonla düşer; taşikardisini β bloker önler.
+- Dobutamin: β1 seçici, damarlara minimal etkili, dopamin reseptörü yok, oksijen tüketimini az artırır. Dipivefrin: adrenalinin ön ilacı, glokomda.
+- Fenilefrin: doğrudan α1, KOMT ile yıkılmaz, refleks bradikardi, dekonjestan ve midriyatik. Metoksamin: α1, halotana bağlı hipotansiyonda, refleks taşikardisiz; dekonjestan değildir. Uzun etkili nazal sprey: oksimetazolin (anahtar psödoefedrin). Modafinil dekonjestan değildir.
+- β2 agonistler: salbutamol bronkodilatasyonda ilk tercih; astım ve tokolizde (ritodrin, terbutalin) β2 agonist; tremor β2 etkisidir.
+- Efedrin, amfetamin, tiramin: noradrenalin salıverilmesi; kokain: NET (uptake 1) inhibisyonu; metamfetamin TAAR1'e yüksek afiniteyle bağlanır; amfetamin doğrudan etkili değildir. Efedrin deniz üzümünden elde edilen karma etkili alkaloittir.
+@/OZET
+
+@SORULAR
