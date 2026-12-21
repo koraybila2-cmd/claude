@@ -1,0 +1,292 @@
+# 3 | Erken gebelik kayıpları | s3
+@KANCA Klinik olarak tanınan gebeliklerin yaklaşık beşte biri düşükle sonlanır; döllenmiş yumurtaların ise neredeyse yarısı kadın gebe olduğunu fark etmeden kaybedilir. Kaybın çoğu bir hata değil, bir eleme mekanizmasıdır: ilk üç ayda kaybedilen embriyoların yarısından fazlasının kromozom sayısı yanlıştır. || Modül 9 · Erken gebelik kanamaları sunumu (Alataş)
+@KAVRAMLAR
+Korpus luteum | Yumurtlamadan sonra boşalan folikülden gelişen, progesteron ve östrojen salgılayan geçici bez. Gebelik olursa hCG'nin uyarısıyla yaşamını sürdürür.
+Progesteron | Endometriyumu gebeliğe hazırlayan ve uterus kasını gevşek tutan hormon; erken gebelikte korpus luteumdan, 7-9. haftadan sonra plasentadan salgılanır.
+hCG (β-hCG) | İnsan koryonik gonadotropini: embriyonun dış hücre tabakası olan trofoblastın salgıladığı, korpus luteumu yaşatan hormon. Gebelik testleri onun β alt birimini ölçer.
+Trofoblast | Blastosistin dış hücre tabakası; uterus duvarına tutunur, plasentayı oluşturur ve hCG salgılar.
+Abortus (düşük) | Gebeliğin 20. haftasından önce ya da fetüs 500 g'dan hafifken sonlanması.
+Serviks ve internal os | Uterusun vajinaya açılan boyun kısmı; iç ağzı (internal os) uterus boşluğuna, dış ağzı (eksternal os) vajinaya bakar. Düşük sınıflaması serviksin açık ya da kapalı olmasına dayanır.
+FKA | Fetal kalp atımı; transvajinal ultrasonografide çoğunlukla 6. haftadan itibaren görülür.
+Transvajinal ultrasonografi (TVUSG) | Probu vajinaya yerleştirilerek yapılan, uterusa çok yakın olduğu için erken gebelik yapılarını karından yapılan incelemeden daha erken gösteren ultrasonografi.
+Anöploidi | Kromozom sayısının 46'nın tam katı olmayacak biçimde artması ya da azalması (trizomi: 47; monozomi: 45). **Poliploidi** ise kromozom takımının tümüyle artmasıdır (triploidi: 69; tetraploidi: 92).
+Müller kanalları | Paramezonefrik kanallar: embriyoda iki yanda gelişen, birleşerek uterusu, serviksi ve vajinanın üst kısmını, birleşmeyen üst uçlarıyla tüpleri oluşturan kanallar.
+HSG | Histerosalpingografi: serviksten verilen kontrast maddeyle uterus boşluğunu ve tüpleri röntgenle gösteren inceleme.
+Histeroskopi | Serviksten sokulan ince bir kamerayla uterus boşluğunun doğrudan görülmesi ve bu yolla ameliyat (ör. septum kesilmesi) yapılması.
+Trombofili | Kanın pıhtılaşma eğiliminin kalıtsal ya da edinsel olarak artması.
+Antifosfolipit antikorları | Hücre zarındaki fosfolipitlere bağlanan proteinlere karşı oluşan otoantikorlar: lupus antikoagülanı, antikardiyolipin ve anti-β2-glikoprotein I.
+Karyotip | Bir hücrenin kromozomlarının sayı ve yapı olarak dizilip incelenmesi.
+@/KAVRAMLAR
+
+## 3.1 Erken gebeliğin fizyolojik temeli
+Erken gebelik kayıplarını anlamak için gebeliğin ilk haftalarında hangi hormonun hangi işi gördüğünü bilmek gerekir; çünkü düşüklerin bir kısmı bu hormon zincirinin kopmasından doğar.
+
+**Yumurtlamaya hazırlık ve servikal mukus.** Adet döngüsünün ilk yarısında (foliküler faz) büyüyen folikül giderek artan miktarda **östradiol (E2)** salgılar. E2 serviks bezlerini uyarır: mukus bol, ince, kaygan ve berrak olur, uzatıldığında kopmadan 8-10 cm'ye kadar ip gibi uzar (spinnbarkeit), lam üzerinde kurutulduğunda eğrelti otu yaprağı biçiminde kristalleşir. ==Servikal mukusun yumurtlama öncesi akışkanlığından E2 sorumludur.== Bu mukusun görevi spermlere yol açmaktır: glikoproteinleri paralel kanallar oluşturur, spermler bu kanallarda serviksten uterusa ilerler. Yumurtlamadan sonra korpus luteumun salgıladığı **progesteron** ise mukusu koyulaştırır, azaltır ve geçirgenliğini ortadan kaldırır; serviks yeniden bir tıkaç gibi kapanır. LH ve FSH hipofiz hormonlarıdır, mukusa doğrudan etki etmezler; LH'nin döngü ortasındaki ani yükselişi (LH piki) yumurtlamayı tetikler.
+
+**Döllenme, tutunma ve hCG.** Döllenme tüpün ampulla bölümünde olur. Embriyo 5-6 gün içinde blastosist evresinde uterusa ulaşır ve döllenmeden yaklaşık 6-7 gün sonra endometriyuma tutunur (implantasyon). Tutunma sırasında trofoblast endometriyumdaki küçük damarları açabilir; bu, kadının beklenen adet zamanına denk gelen hafif bir lekelenme yapabilir (**implantasyon kanaması**). Tutunur tutunmaz trofoblast **hCG** salgılamaya başlar. hCG'nin ilk görevi korpus luteumu yaşatmaktır: gebelik olmasa korpus luteum 14 günde geriler, progesteron düşer ve endometriyum adet kanamasıyla dökülür. hCG bu gerilemeyi durdurur; progesteron yüksek kalır ve endometriyum (artık "desidua") embriyoyu besler.
+
+**Luteoplasental geçiş.** Progesteronun kaynağı gebeliğin 7-9. haftaları arasında korpus luteumdan plasentaya geçer. Bu yüzden 7. haftadan önce korpus luteum çıkarılırsa (ör. over kisti ameliyatında) progesteron birden düşer ve düşük olur; 10. haftadan sonra çıkarılması gebeliği etkilemez. Bu zamanlama, progesteron yetersizliğine bağlı düşüklerin neden **10. haftadan önce** görüldüğünü açıklar (3.3).
+
+**hCG'nin seyri.** hCG beklenen adet gününde yaklaşık 100 IU/L'dir; sağlıklı bir gebelikte, 10.000 IU/L'yi geçene kadar yaklaşık **iki günde bir ikiye katlanır** (48 saatte en az yaklaşık %66 artış) ve 8-10. haftada 50.000-100.000 IU/L ile tepe yapar, sonra azalır. Seri hCG ölçümlerinin yorumu ve ultrasonografiyle ilişkisi, en çok ektopik gebelik ayırımında kullanıldığı için 4.3'te anlatılır.
+
+## 3.2 Abortus: tanım, sınıflama ve klinik türler
+**Tanım.** Sunuma göre abortus, ==gebeliğin 20. haftasından önce sonlanması ya da 500 g'dan hafif fetüsle sonlanan gebeliktir.== 20 hafta ve 500 g sınırları, fetüsün rahim dışında yaşayabilme olasılığının çok düşük olduğu dönemi tanımlar. Zamanına göre **erken abortus (4-12. hafta)** ve **geç abortus (12-20. hafta)** diye ayrılır. Kendiliğinden olana **spontan abortus**, bilerek sonlandırılana **provoke abortus** denir; provoke abortus yasal sınırlar içinde yapılırsa **medikal (tıbbi, elektif)**, yasal ve yetkili olmayan kişilerce yapılırsa **kriminal abortus**tur (yasal çerçeve 12.2).
+
+**Ne kadar sık?** Sunumdaki sayılar: ==gebelerin %20-25'inde kanama olur, abortus oranı %15-25'tir==; döllenmeden itibaren sayıldığında, kadının fark etmediği çok erken kayıplarla birlikte gebelik kaybı %50'ye varabilir. Kanamalı her gebe düşük yapmaz: kanamanın obstetrik nedenleri (düşük, ektopik gebelik, mol, alt yerleşimli plasenta, kaybolan ikiz) yanında obstetrik olmayan nedenleri de vardır: serviks ya da vajinada polip, tümör, enfeksiyon, travma; kan hastalıkları; heparin, aspirin gibi ilaçlar; rektum ya da üretradan gelen kanamanın vajinal kanama sanılması.
+
+### Klinik türler
+Abortusun türü üç soruyla belirlenir: **serviks açık mı kapalı mı? Gebelik ürünü uterusta mı, serviks kanalında mı, atılmış mı? Fetüs yaşıyor mu?** Sunumdaki türler, bir düşüğün geçirdiği evreler gibi sıralanabilir:
+
+1. **Abortus imminens (düşük tehdidi):** ==Vajinal kanama vardır, serviks kapalıdır, gebelik uterus içinde yerinde ve fetüs canlıdır (FKA pozitif).== Kanama hafif ya da orta, kramp hafif olabilir; bazen ağrı belirgindir, ama serviks kapalı ve fetüs canlı olduğu sürece tanı imminenstir. Sunuma göre bu gebeliklerin ==yaklaşık yarısı abortusla sonlanır;== devam edenlerde de intrauterin büyüme geriliği ve erken doğum riski artar. Anne Rh negatifse anti-D immünoglobulin yapılır, çünkü kanama sırasında fetüs kanı anneye geçebilir. Yatak istirahatinin düşüğü önlediği gösterilmemiştir.
+2. **Abortus incipiens (kaçınılmaz düşük):** ==Serviks açılmıştır;== amniyon sıvısı akabilir, kanama ve kramplar şiddetlidir, serviks kanalında fetal yapılar görülebilir. Serviks bir kez açıldıktan sonra gebeliği korumanın yolu yoktur; bu yüzden "kaçınılmaz" denir.
+3. **Abortus incompletus (tam olmayan düşük):** Gebelik ürününün bir kısmı atılmış, bir kısmı uterusta ya da serviks kanalında kalmıştır. ==Servikal os açıktır, kanama şiddetlidir, serviks kanalında fetal parça görülür.== Kalan doku uterusun kasılıp damarları sıkıştırmasını engellediği için kanama sürer; tedavi kalan dokunun boşaltılmasıdır (vakum aspirasyonu ya da misoprostol).
+4. **Abortus completus (tam düşük):** Gebelik ürünü tümüyle atılmıştır; ==servikal os kapalı, kanama hafiftir, ultrasonografide normal endometriyal çizgi görülür.== Uterus boşaldığı için kasılır, kanama durur ve serviks yeniden kapanır.
+5. **Missed abortus (gecikmiş düşük):** ==Fetüs kalp atımı olmayan, ama bütünüyle uterus içinde kalmayı sürdüren gebelik.== Kanama olmayabilir; kadın yalnızca gebelik belirtilerinin (bulantı, meme hassasiyeti) azaldığını fark eder. Ölü gebelik ürünü uzun süre (genellikle 4 haftadan fazla, özellikle ikinci trimesterde) uterusta kalırsa dokudan salınan tromboplastin pıhtılaşma sistemini tüketebilir; sunumun vurguladığı **koagülasyon defektleri** (yaygın damar içi pıhtılaşma) bu yüzden gelişir. Ultrasonografide embriyo hiç gelişmeden boş kalan kese (**anembriyonik gebelik, blighted ovum**) da bu gruptadır.
+6. **Septik abortus:** Düşüğe uterus enfeksiyonunun eklenmesidir. En sık, steril olmayan koşullarda yapılan **kriminal abortusun** ardından görülür; spontan ya da yasal düşükten sonra da gelişebilir. Mekanizma: serviksten sokulan alet ya da madde vajinadaki bakterileri (*E. coli*, anaeroplar, streptokoklar, *Clostridium*) uterusa taşır; uterusta kalan ölü doku ve kan bu bakteriler için mükemmel bir besiyeridir. Müdahaleden 1-2 gün sonra **ateş, üşüme-titreme, karın ağrısı, kötü kokulu akıntı** başlar; tedavi edilmezse peritonit, septik şok ve böbrek yetmezliğine ilerler. Tedavi geniş spektrumlu damar içi antibiyotik ve uterusun hemen boşaltılmasıdır. Güvenli olmayan düşüklerin bir dönem anne ölümlerinin önemli bir nedeni olması bu tablodan kaynaklanıyordu (1.3).
+
+Ultrasonografide erken gebelik kaybının kesin tanısı için kullanılan ölçütler (tek ölçümde): **baş-popo uzunluğu 7 mm ve üstü olan embriyoda kalp atımının olmaması** ya da **ortalama kese çapı 25 mm ve üstü olan kesede embriyonun olmaması.** Bu sınırların altında tanı koymak için 1-2 hafta sonra tekrar bakılır; erken bir gebeliği yanlışlıkla "ölü" saymamak için.
+
+### Ağrının yeri
+Uterus pelvisin ortasında duran bir organdır; kasılmasından doğan ağrı **orta hatta, suprapubik bölgede (orta alt kadran)** ve kramp tarzında hissedilir, bele vurabilir. ==Abortus incipienste ağrı orta alt kadrandadır.== Tek taraflı alt kadran ağrısı (sağ ya da sol) tüpü ya da overi düşündürür: ektopik gebelik, over kisti rüptürü, adneks torsiyonu (4.3). McBurney noktasındaki ağrı apandisitin, karaciğer altında başlayıp diyaframa ve omuza yansıyan ağrı karın içine dolan kanın ya da perihepatitin, bacak arkası boyunca dize vuran ağrı siyatik sinir tutulumunun işaretidir.
+
+|= Abortus türlerinin ayırımı
+|% 18 13 14 20 18 17
+| Tür | Kanama | Serviks | Gebelik ürünü | Ultrasonografi | Ne yapılır?
+| **İmminens** | Hafif-orta | **Kapalı** | Uterusta | FKA **pozitif** | İzlem; Rh negatifse anti-D
+| **İncipiens** | Şiddetli, kramp, sıvı akışı | **Açık** | Uterusta ya da kanalda | Kese aşağı inmiş olabilir | Boşaltma
+| **İncompletus** | Şiddetli | **Açık** | Bir kısmı atılmış, kanalda parça | Uterusta kalıntı | Boşaltma (vakum ya da misoprostol)
+| **Completus** | Hafif, azalan | **Kapalı** | Tümüyle atılmış | Normal endometriyal çizgi | İzlem
+| **Missed** | Yok ya da hafif | Kapalı | Uterusta, ölü | FKA **negatif** ya da boş kese | Bekleme, misoprostol ya da boşaltma; pıhtılaşmaya dikkat
+| **Septik** | Kötü kokulu akıntı | Açık ya da kapalı | Çoğunlukla kalıntı | Kalıntı | Antibiyotik + boşaltma
+
+@DIKKAT Klinik tablodan tanıya | Serviks kapalı + FKA pozitif = imminens; kanama ya da ağrının şiddeti tanıyı değiştirmez.;; IVF gebeliği, yüksek hCG ya da ikizlik tanıyı değiştirmez; ölçüt yine serviks ve FKA'dır.;; Daha önce canlı görülen (tekiz ya da ikiz) gebelikte kanama olmadan FKA'nın kaybolması missed abortustur; ikizden ikize transfüzyon sendromu ikinci trimesterde, tek koryonlu ikizlerde gelişir.;; Kriminal müdahaleden 1-2 gün sonra ateş, titreme, karın ağrısı = septik abortus.
+
+## 3.3 Abortusun nedenleri
+Sunumdaki etiyoloji şeması nedenleri altı başlıkta toplar: fetal, maternal endokrin, maternal sistemik, maternal çevresel, maternal yerel (uterus ve serviks) ve immünolojik; buna babaya bağlı etmenler eklenir.
+
+### Fetal nedenler: kromozom bozuklukları
+==İlk trimester abortuslarının yarısından fazlasında fetal kromozom bozukluğu vardır.== Sunumdaki grafikte kromozom anomalisi sıklığı ilk trimester düşüklerinde **%53**, ikinci trimester düşüklerinde **%36**, üçüncü trimester ölü doğumlarında **%5**, canlı doğumlarda ise yalnızca **%0,6**'dır. Bu düşüş bir eleme sürecini gösterir: ağır kromozom bozukluğu olan embriyoların çoğu ilk haftalarda kaybedilir, yalnızca yaşamla bağdaşan birkaçı (trizomi 21, 18, 13, 45,X'in bir kısmı) doğuma ulaşır.
+
+Düşük materyalindeki kromozom bulgularının dağılımı (sunumdaki iki seride yaklaşık değerler):
+
+|= Abortus materyalinde kromozom bulguları (%)
+|% 50 25 25
+| Bulgu | Kaji (1980) | Simpson (1980)
+| Normal (46,XX ya da 46,XY) | 46 | 54
+| Otozomal trizomi | 31 | 22
+| Monozomi X (45,X) | 10 | 9
+| Triploidi (69 kromozom) | 7 | 8
+| Tetraploidi (92 kromozom) | 2 | 3
+| Yapısal anomali | 3 | 2
+
+Bu bozuklukların çoğu ebeveynden kalıtılmaz, yumurta ya da sperm oluşurken yeni ortaya çıkar. **Trizomiler** çoğunlukla annenin yumurtasındaki birinci mayoz bölünmesinde kromozomların ayrılmamasından doğar ve bu hata anne yaşıyla artar; otozomal trizomiler arasında düşüklerde en sık **trizomi 16** bulunur (canlı doğumda hiç görülmez). Tek başına en sık kromozom bozukluğu **45,X**'tir. **Triploidi** bir yumurtanın iki spermle döllenmesinden (ya da diploit bir spermle) olur ve parsiyel molün karyotipidir (5.3). **Yapısal anomaliler** (dengeli translokasyon taşıyan ebeveynden geçen dengesiz kromozomlar) tekrarlayan kayıplarda önem kazanır (3.6).
+
+**Anne yaşı.** Sunumdaki grafikte spontan abortus riski 20-29 yaşlarında en düşüktür (yaklaşık %10-12), 35 yaştan sonra hızla yükselir ve 45 yaşın üstünde %50'yi aşar; daha önce düşük yapmış kadınlarda her yaşta eğri daha yüksektir. Nedeni yumurtaların yaşlanması ve ayrılmama hatalarının artmasıdır.
+
+### Anneye bağlı nedenler
+- **Endokrin:** Hipotiroidi, kontrolsüz diyabet ve **progesteron eksikliği (korpus luteum yetersizliği).** ==Korpus luteumun yetersiz işlevi abortusa neden olabilir;== progesteron düşükse endometriyum embriyoyu destekleyemez. Ancak progesteron 7-9. haftalardan sonra plasentadan sağlandığı için bu tür kayıplar **10. haftadan önce** olur; ==progesteron yetersizliğine bağlı abortusların 10-13. haftalarda sık görüldüğü ifadesi yanlıştır.== Sunum ayrıca tiroit işlevi normal olduğu hâlde tiroit otoantikorları pozitif olan kadınlarda meta-analiz sonuçlarını gösterir: açıklanamayan infertilite (olasılık oranı yaklaşık 1,5), düşük (yaklaşık 3,7), tekrarlayan düşük (yaklaşık 2,3) ve erken doğum (yaklaşık 1,9) riski antikoru olmayanlara göre artmıştır. Subklinik hipotiroidide erken doğum riski artmış bulunmamıştır.
+- **Sistemik:** Enfeksiyonlar (bruselloz, listeriyoz, sifiliz ve TORCH etkenleri gibi; Bölüm 8), kronik hastalıklar, tüberküloz, karsinomatozis, çölyak hastalığı.
+- **Çevresel:** Sigara, alkol, yüksek miktarda kafein, radyasyon, rahim içi araçla birlikte gebelik (araç başarısızlığı), anestezik gazlara mesleki maruziyet.
+- **Yerel (uterus ve serviks):** Uterus miyomları (özellikle boşluğa doğru büyüyen submukoz miyomlar), Asherman sendromu (küretaj sonrası uterus içinde yapışıklıklar), Müller kanalı anomalileri (3.4), dietilstilbestrole (DES) rahimde maruz kalmış kadınlar, servikal yetmezlik (3.5), fiziksel travma.
+- **İmmünolojik:** Antifosfolipit antikorları ve kalıtsal trombofililer (3.6).
+- **Babaya bağlı etmenler:** Spermdeki kromozom bozuklukları ve ileri baba yaşı.
+
+@AKILDA Hangi hafta, hangi neden? | 10. haftadan önce: kromozom bozukluğu ve progesteron yetersizliği. 10. haftadan sonra ve ikinci trimesterde: antifosfolipit sendromu, uterus anomalisi, servikal yetmezlik (ağrısız açılma) ve enfeksiyon. Kaybın haftası, aranacak nedeni seçtirir.
+
+## 3.4 Uterus anomalileri ve Müller kanallarının gelişimi
+**Uterus nasıl oluşur?** Kız embriyoda, 6. haftadan itibaren iki yanda birer **Müller (paramezonefrik) kanalı** gelişir. Uterusun oluşması üç ardışık adımla olur; her adımın aksaması ayrı bir anomali doğurur:
+
+1. **Gelişme (organogenez):** İki kanal aşağı doğru uzar. Her iki kanal da hiç gelişmezse uterus, serviks ve vajinanın üst kısmı oluşmaz (agenezi); ==bir kanal hiç gelişmezse ya da eksik gelişirse tek boynuzlu uterus, **uterus unicollis unicornis** oluşur.== Gelişmeyen taraf bazen küçük bir "rudimenter boynuz" olarak kalır; aynı taraftaki böbrek de çoğu zaman yoktur, çünkü böbrek ve Müller kanalları aynı bölgeden (mezonefrik kanal komşuluğunda) gelişir.
+2. **Birleşme (füzyon):** İki kanalın alt kısımları orta hatta yan yana gelip birleşir; tek uterus ve tek serviks böyle oluşur. ==Kanallar orta hatta hiç birleşmezse iki ayrı uterus, iki ayrı serviks oluşur: **uterus didelfis**== (çoğunlukla vajinada da boyuna bir perde vardır). Birleşme yalnızca üst kısımda eksik kalırsa fundusta dışarıdan görülen bir çentik ve iki boynuz oluşur, serviks tektir: **uterus bicornis unicollis** (birleşme serviks düzeyine kadar hiç olmamışsa bicornis bicollis).
+3. **Ara duvarın erimesi (rezorpsiyon):** Kanallar birleştikten sonra aralarında kalan duvar aşağıdan yukarıya doğru erir ve tek bir boşluk oluşur; bu süreç yaklaşık 20. haftada tamamlanır. ==Ara duvar erimezse dış görünüşü normal, ama içi bir perdeyle ikiye bölünmüş uterus oluşur: **uterus septatus**== (perde serviks kadar iniyorsa komplet, kısmen eriyorsa **subseptus**). Erime neredeyse tamamlanıp fundusta yalnızca hafif bir iç çöküntü kalırsa **arkuat uterus** oluşur; bu çoğu zaman normal bir varyant gibi davranır.
+
+Sunumdaki şekil, Amerikan Fertilite Derneği'nin (AFS, bugün ASRM) sınıflamasıdır: **I** hipoplazi/agenezi (vajinal, servikal, fundal, tubal, kombine), **II** unikornuat (iletişimli ya da iletişimsiz rudimenter boynuzlu, boşluksuz boynuzlu, boynuzsuz), **III** didelfis, **IV** bikornuat (komplet, parsiyel), **V** septat (komplet, parsiyel), **VI** arkuat, **VII** DES ilişkili (T biçimli uterus).
+
+|= Müller kanalı anomalileri: hangi adım aksadı, ne olur?
+|% 22 26 26 26
+| Anomali | Aksayan adım | Görünüm | Gebelik sonucu ve tedavi
+| **Agenezi (MRKH)** | Her iki kanal gelişmez | Uterus ve vajinanın üst kısmı yok | Gebelik olanaksız; vajina oluşturma ameliyatı
+| **Unikornuat** | Bir kanal gelişmez | Tek boynuz, tek tüp; rudimenter boynuz olabilir | Düşük, erken doğum, anormal geliş; rudimenter boynuzda gebelik rüptüre olabilir
+| **Didelfis** | Birleşme hiç yok | İki uterus, iki serviks | Görece iyi; erken doğum ve makat geliş artar
+| **Bikornuat** | Birleşme üstte eksik | Fundusta dış çentik, tek serviks | Erken doğum ve anormal geliş; ameliyat nadiren gerekir
+| **Septat** | Ara duvar erimez | Dış kontur normal, iç perde | **En kötü düşük sonucu;** histeroskopik septum rezeksiyonu
+| **Arkuat** | Erime hafif eksik | Fundusta hafif iç çöküntü | Çoğunlukla normal
+
+### Neden septum ameliyat edilir?
+Septat uterus en sık Müller anomalisidir ve **düşük riskini en çok artıran** anomalidir. Nedeni perdenin dokusudur: septum, kanlanması zayıf fibromüsküler bir dokudur; embriyo septumun üzerine tutunursa plasenta yeterli kan alamaz ve gebelik çoğunlukla ilk trimester sonunda ya da ikinci trimesterde kaybedilir. Perde histeroskopiyle kolayca, karın açılmadan kesilebilir (**histeroskopik metroplasti**); kesildiğinde kalan duvar normal miyometriyumdur ve düşük oranı belirgin azalır. Bu yüzden ==düşüğü önlemek amacıyla cerrahi önerilen anomali uterus septustur.== Didelfis, bikornuat ve unikornuat uteruslarda sorun duvarın kendisinde değil, boşluğun küçüklüğündedir; boşluğu büyütecek basit bir ameliyat yoktur, bu yüzden rutin cerrahi önerilmez. Arkuat uterus çoğunlukla sorunsuzdur.
+
+**Septat ile bikornuat nasıl ayrılır?** HSG yalnızca boşluğun içini gösterdiği için ikisi HSG'de birbirine benzer (iki boşluk). Ayırım **dış kontura** bakarak yapılır: septatta fundusun dış yüzü düz ya da hafif çukurdur, bikornuatta derin bir çentik vardır. Dış kontur üç boyutlu ultrasonografi, MR ya da laparoskopiyle görülür. Bu ayırım önemlidir, çünkü histeroskopiyle bikornuat uterusun "perdesi" kesilmeye çalışılırsa uterus duvarı delinir.
+
+### Mayer-Rokitansky-Küster-Hauser (MRKH) sendromu
+Müller kanallarının her iki tarafta gelişmemesidir: uterus yoktur (ya da yalnızca küçük kas kalıntıları vardır), vajinanın üst üçte ikisi gelişmemiştir. Kız ergenlik çağında **primer amenore** (hiç adet görmeme) ile başvurur. Sendromun özellikleri, Müller kanallarının nelerden sorumlu olmadığından çıkarılabilir:
+- ==Kromozom yapısı 46,XX'tir;== sorun cinsiyet belirlenmesinde değil, kanalların gelişmesindedir.
+- ==Overler normaldir,== çünkü overler Müller kanallarından değil, gonad kıvrımından gelişir; bu yüzden ==östrojen sentezi normaldir;== memeler, kıllanma ve vücut yapısı normal kadın ergenliğini gösterir, yumurtlama olur.
+- ==Vajina kısa, kör bir poş hâlinde sonlanır;== çünkü vajinanın alt üçte biri ürogenital sinüsten gelişir ve vardır.
+- Östrojen normal olduğu için kemik olgunlaşması ve epifiz kapanması da normaldir; ==kemik yaşının kronolojik yaşa göre belirgin geri olması MRKH'nin özelliği değildir== (östrojen eksikliğiyle seyreden hipogonadizmin özelliğidir). Hastaların yaklaşık üçte birinde böbrek anomalisi (tek böbrek, pelvik böbrek), bir kısmında iskelet (omurga) anomalileri bulunabilir.
+
+@BIL İkiz uterus, ikiz gebelik | Uterus didelfisli kadınlarda her iki uterusta aynı anda birer gebelik olabilir; literatürde iki uterustan, günler arayla doğan "ikizler" bildirilmiştir. Her uterusun kendi serviksi ve kendi doğum eylemi vardır.
+
+## 3.5 Servikal yetmezlik ve serklaj
+**Servikal yetmezlik,** serviksin gebeliği taşıyamayacak kadar zayıf olması nedeniyle, **kasılma ve ağrı olmadan**, ikinci trimesterde (çoğunlukla 16-24. haftalar) açılması ve gebeliğin kaybedilmesidir. Normalde serviks, büyük kısmı bağ dokusu (kolajen) olan sıkı bir halkadır ve uterus içindeki artan basınca karşı kapalı kalır. Yetmezlikte bu halka zayıftır; uterus büyüdükçe artan ağırlık serviksi kısaltır ve açar, zarlar vajinaya sarkar ve yırtılır.
+
+**Nedenleri:** Doğuştan bağ dokusu zayıflığı, rahimde DES maruziyeti, Müller anomalileri ve servikse yapılan travmalar: serviksin konizasyonu (kanser öncülleri için koni biçiminde parça çıkarılması), önceki doğumlarda serviks yırtıkları, düşük ya da küretaj sırasında zorlu dilatasyon.
+
+**Tanı** çoğunlukla öyküyle konur: önceki gebeliklerde ikinci trimesterde **ağrısız** serviks açılması ve düşük ya da çok erken doğum. Ağrısızlık ayırıcıdır: ağrılı, kasılmalı bir kayıpta sorun uterusun kasılmasındadır (preterm eylem, enfeksiyon), servikste değil. Önceki erken doğum öyküsü olan bir gebede transvajinal ultrasonografide 24. haftadan önce serviks uzunluğunun **25 mm'nin altında** ölçülmesi de yetmezliği düşündürür.
+
+**Serklaj** serviksin çevresine bir dikiş geçirilip büzülerek kapatılmasıdır. Mekanik bir çözümdür: zayıf halkanın yerine dikiş, serviksi kapalı tutar. En sık iki teknik vardır: McDonald (serviksin çevresine kese ağzı dikişi) ve Shirodkar (dikişin mukozanın altından, iç ağza daha yakın geçirilmesi).
+
+Üç tür serklaj vardır:
+1. **Öyküye dayalı (profilaktik) serklaj:** Öyküsü servikal yetmezliği düşündüren kadında, ==gebeliğin 12-14. haftaları civarında (sınav anahtarlarında 13-14 ve 14-15. hafta)== yapılır. Zamanın mantığı iki sınırdan gelir: **daha erken yapılmaz,** çünkü ilk trimester düşüklerinin çoğu kromozom bozukluğuna bağlıdır; bu dönemi geçmiş, ultrasonografide canlı ve büyük yapısal anomalisi olmayan bir fetüs görüldükten sonra dikiş konması anlamlıdır. **Daha geç kalınmaz,** çünkü yetmezlikte açılma çoğunlukla 16. haftadan sonra başlar; dikişin serviks henüz kapalı ve uzunken konması gerekir.
+2. **Ultrasonografiye dayalı serklaj:** Önceki erken doğum öyküsü olan ve 24. haftadan önce serviks uzunluğu 25 mm'nin altına inen gebelerde.
+3. **Fizik muayeneye dayalı (acil, kurtarma) serklaj:** İkinci trimesterde serviks ağrısız biçimde açılmış ve zarlar görülüyorsa; başarı şansı daha düşüktür.
+
+Dikiş **36-37. haftada** ya da doğum eylemi başlarsa hemen alınır; alınmazsa kasılan uterus serviksi yırtar. Serklaj aktif kanamada, doğum eyleminde, zarların yırtılmasında, uterus enfeksiyonunda (koryoamniyonit) ve yaşamla bağdaşmayan fetal anomalide yapılmaz.
+
+## 3.6 Tekrarlayan gebelik kaybı
+**Tanım ve sıklık.** Sunumda tekrarlayan gebelik kaybı ==üç ve üzerinde fetal kayıp== olarak tanımlanır (güncel kılavuzlar iki ve üzeri kaybı da yeterli sayar). Tek bir düşük sıktır (%10-15), ama arka arkaya kayıplar giderek azalır: sunuma göre bir kadının ikinci kaybı yaşama olasılığı **%2,3**, üçüncü kaybı yaşama olasılığı **%0,34**'tür. Bu yüzden ==üç kez düşük yapma riski %1-2'den azdır.== Bu sayılar, tekrarlayan kayıpların yalnızca şans eseri birikmiş tek tek düşükler olmadığını, bir kısmında **sürekli etkili bir neden** bulunduğunu düşündürür; araştırma bunun için yapılır. Sunuma göre tekrarlama riski kadının daha önce **canlı doğumu varsa %30, yoksa %46**'dır.
+
+### Nedenler
+==Tekrarlayan gebelik kayıplarına yol açabilen nedenler:==
+- **Genetik:** Çiftlerin yaklaşık %2-5'inde ebeveynlerden birinde **dengeli kromozom yeniden düzenlenmesi** vardır: karşılıklı (resiprok) ya da Robertson tipi translokasyon, inversiyon, ==mozaisizm.== Taşıyıcının kendisi sağlıklıdır, çünkü genetik malzemesi eksiksizdir; ama yumurta ya da spermlerinin bir kısmı dengesiz kromozom takımı taşır ve bu embriyolar düşükle sonlanır.
+- **Anatomik:** ==Anatomik bozukluklar== (septat uterus, Asherman sendromu, submukoz miyom, servikal yetmezlik; 3.4, 3.5).
+- **Endokrin:** Kontrolsüz diyabet, tiroit hastalıkları, hiperprolaktinemi, polikistik over sendromu.
+- **Otoimmün:** ==Antifosfolipit sendromu== (aşağıda).
+- **Trombofililer:** Kalıtsal pıhtılaşma eğilimleri.
+- **Enfeksiyonlar ve çevresel etmenler:** Enfeksiyonlar tek bir düşüğe yol açabilir, ama sürekli tekrarlayan kayıpların kanıtlanmış bir nedeni değildir; çünkü bir enfeksiyon ya iyileşir ya da kronikleşip bağışıklık kazandırır. **Bruselloz** hayvanlarda (sığır, koyun, keçi) yavru atmanın klasik nedenidir; insanda gebelikteki akut bruselloz bir düşüğe yol açabilir, ama ==Brusellanın insanlarda tekrarlayan gebelik kaybına yol açtığı ifadesi anahtarda yanlış kabul edilmiştir.==
+
+### Antifosfolipit sendromu (APS)
+APS, fosfolipitlere bağlanan proteinlere karşı oluşan otoantikorların hem damarlarda pıhtı hem de gebelik kayıpları yaptığı **otoimmün** bir hastalıktır. Mekanizma adım adım şöyledir: antikorlar trofoblast hücrelerine ve plasenta damarlarının iç yüzüne bağlanır → kompleman sistemi etkinleşir ve iltihap gelişir → trofoblastın uterus duvarına derin yerleşmesi bozulur → plasenta damarlarında pıhtılar oluşur → plasenta yeterince kan alamaz. Sonuç, 10. haftadan sonra fetüs ölümü, ağır preeklampsi ve plasental yetmezliktir.
+
+Sunumdaki tanı ölçütlerine göre en az bir klinik ve en az bir laboratuvar ölçütü gerekir:
+- **Klinik:** (1) herhangi bir organda gösterilmiş arteriyel ya da venöz tromboz; (2) gebelik morbiditesi: a) 10. hafta ve sonrasında, morfolojisi normal fetüsün en az bir açıklanamayan kaybı; b) 34. haftadan önce, preeklampsi, eklampsi ya da plasental yetmezlik nedeniyle en az bir erken doğum; c) 10. haftadan önce açıklanamayan üç ya da daha çok ardışık kayıp.
+- **Laboratuvar** (en az 12 hafta arayla iki kez pozitif): lupus antikoagülanı; ==antikardiyolipin antikoru== IgG ve/veya IgM (40 GPL/MPL'nin ya da 99. persentilin üzerinde); anti-β2-glikoprotein I antikoru IgG ve/veya IgM (99. persentilin üzerinde). İki ölçümün gerekmesinin nedeni, enfeksiyonlar sırasında geçici olarak pozitifleşebilmeleridir.
+
+==Tekrarlayan gebelik kaybında antikardiyolipin antikoru testi **otoimmün** nedeni göstermeyi amaçlar.== Antikor kişinin kendi bağışıklık sisteminin kendi dokusuna karşı ürettiği bir antikordur; bu yüzden otoimmündür. **Alloimmün** neden, annenin fetüsteki babadan gelen yabancı antijenlere karşı yanıtı demektir (kanıtı zayıftır); Faktör V Leiden ise bir gen mutasyonudur, antikorla gösterilmez. Tedavi **düşük doz aspirin ile profilaktik dozda düşük molekül ağırlıklı heparindir;** canlı doğum oranını belirgin artırır.
+
+### Kalıtsal trombofililer
+Sunumdaki trombofili testleri iki gruptur: **doğuştan** (antitrombin, protein C, protein S eksikliği, Faktör V Leiden ve protrombin G20210A mutasyonları) ve **edinsel** (lupus antikoagülanı, antikardiyolipin ve anti-β2-glikoprotein I antikorları). Sunumdaki prevalans tablosuna göre genel toplumda en sık kalıtsal trombofili **Faktör V Leiden'dir** (yaklaşık %3-7); onu protrombin mutasyonu (%0,7-4) izler, antitrombin (%0,02), protein C (%0,2) ve protein S (%0,03-0,13) eksiklikleri çok nadirdir. ==Tekrarlayan gebelik kaybı etiyolojisinde en çok karşılaşılan trombofili nedeni Faktör V Leiden mutasyonudur.== Mutasyon, faktör V molekülünde aktive protein C'nin kestiği noktayı değiştirir; faktör V'in kapatılması güçleşir ve pıhtılaşma eğilimi artar (aktive protein C direnci). Hemofili A ise bir kanama hastalığıdır (faktör VIII eksikliği), trombofili değildir.
+
+### İlk inceleme
+Tekrarlayan kayıpla başvuran çiftte araştırma, sürekli etkili ve tedavi edilebilir nedenlere yöneliktir:
+
+|= Tekrarlayan gebelik kaybında ilk inceleme
+|% 30 40 30
+| İnceleme | Neyi arar? | Gerekli mi?
+| **Maternal ve paternal karyotip** | Ebeveynde dengeli translokasyon | Evet
+| **Antifosfolipit antikorları** (lupus antikoagülanı, antikardiyolipin, anti-β2GPI) | Antifosfolipit sendromu | Evet
+| **Uterus değerlendirmesi** (HSG, 3B ultrasonografi, sonohisterografi, histeroskopi) | Septum, yapışıklık, miyom | Evet
+| **Endokrin inceleme** (TSH, şeker, prolaktin) | Tiroit, diyabet, hiperprolaktinemi | Evet
+| **Trombofili testleri** | Kalıtsal trombofili | Sunum ve anahtar: evet (güncel kılavuzlar seçici önerir)
+| **Elektrolitler** | Kayıplarla ilişkisi yok | ==Hayır==
+| **Probe küretaj** | Tanısal değeri yok; Asherman riskini artırır | ==Hayır==
+| **Luteal faz yetmezliği için endometriyal biyopsi** | Endometriyal tarihleme güvenilir değil, tedaviyi değiştirmez | ==Hayır==
+
+Kapsamlı araştırmaya karşın çiftlerin yaklaşık yarısında neden bulunamaz. Bu çiftlerde bile, yakın izlem ve destekle sonraki gebeliğin canlı doğumla sonuçlanma olasılığı yüksektir (çoğu seride %60-70).
+
+@KLINIK Tekrarlayan kayıpta pratik yaklaşım | Kaybın haftasını öğrenin: 10. haftadan önceki kayıplar genetik ve endokrin, sonraki kayıplar APS ve anatomik nedenleri düşündürür.;; Mümkünse düşük materyalinden karyotip isteyin; anöploidi bulunursa kayıp büyük olasılıkla rastlantısaldır.;; APS'de aspirin + heparin, septumda histeroskopik rezeksiyon, servikal yetmezlikte serklaj tedavi edilebilir nedenlerdir.;; Probe küretaj ve elektrolit ölçümü araştırmanın parçası değildir.
+
+@MIT
+"Kanaması ve ağrısı şiddetliyse imminens olamaz." | Tanı serviks kapalı ve FKA pozitif olmasına dayanır; şiddet tanıyı değiştirmez.
+"Progesteron yetersizliğine bağlı düşükler 10-13. haftalarda olur." | Progesteron 7-9. haftadan sonra plasentadan gelir; bu düşükler 10. haftadan önce olur.
+"Bikornuat uterusta düşüğü önlemek için cerrahi yapılır." | Cerrahi önerilen anomali septat uterustur; bikornuatta nadiren gerekir.
+"MRKH'de overler ve östrojen yoktur." | Overler ve östrojen normaldir; uterus ve vajinanın üst kısmı yoktur.
+"Servikal yetmezlikte serklaj ilk trimesterde yapılmalıdır." | 12-14. haftalarda, kromozom kaynaklı düşük dönemi geçtikten ve canlı fetüs görüldükten sonra yapılır.
+"Antikardiyolipin testi alloimmün nedeni araştırır." | Otoimmün nedeni (antifosfolipit sendromunu) araştırır.
+"Tekrarlayan kayıpta probe küretaj yapılır." | Tanısal değeri yoktur, Asherman sendromuna yol açabilir.
+@/MIT
+
+### Ayırt etme: benzer sorulan noktalar
+|= Sık karıştırılan eşleşmeler
+|% 45 55
+| Soru | Doğru eşleşme
+| Bir Müller kanalı hiç gelişmez | Uterus unicollis unicornis
+| Kanallar orta hatta hiç birleşmez | Uterus didelfis
+| Birleşme üstte eksik | Uterus bicornis unicollis
+| Ara duvar erimez | Uterus septatus
+| Erime hafif eksik | Arkuat uterus
+| Düşüğü önlemek için cerrahi | Uterus septatus (histeroskopik)
+| Antikardiyolipin testi | Otoimmün neden (APS)
+| En sık kalıtsal trombofili | Faktör V Leiden
+| Servikal mukusun akışkanlığı | Östradiol (E2)
+| Kanama + serviks kapalı + FKA pozitif | Abortus imminens
+| Canlı görülen gebelikte FKA'nın kaybolması | Missed abortus
+| Kriminal müdahale + ateş, titreme | Septik abortus
+
+@YENISORULAR
+@YENISORU
+T: Abortus incompletus
+S: 9 haftalık gebeliği olan bir kadın şiddetli vajinal kanama ve kramp tarzı ağrıyla başvuruyor. Muayenede servikal os açık, kanalda doku parçaları görülüyor; ultrasonografide uterus içinde düzensiz kalıntı izleniyor, FKA yok. En uygun yaklaşım aşağıdakilerden hangisidir?
+A) Yatak istirahati ve progesteron
+B) Serklaj
+C) Uterusun boşaltılması (vakum aspirasyonu ya da misoprostol)
+D) Bir hafta sonra kontrol ultrasonografisi
+E) Metotreksat
+D: C
+X: C doğrudur. Tablo abortus incompletustur: kalan doku uterusun kasılıp damarları sıkıştırmasını engellediği için kanama sürer; tedavi kalıntının boşaltılmasıdır.
+X: A yanlıştır: serviks açılmış ve fetüs canlı değildir; korunacak bir gebelik yoktur. B yanlıştır: serklaj ikinci trimesterde, canlı gebelikte servikal yetmezlik için yapılır. D yanlıştır: şiddetli kanamada beklemek tehlikelidir. E yanlıştır: metotreksat ektopik gebelikte trofoblastı durdurmak için kullanılır (4.4).
+T: Kromozom bozuklukları
+S: İlk trimester spontan abortus materyalinde aşağıdaki bulgulardan hangisi en sık saptanır?
+A) Yapısal kromozom anomalisi
+B) Otozomal trizomi
+C) Tetraploidi
+D) Triploidi
+E) Dengeli translokasyon
+D: B
+X: B doğrudur. Anöploit düşüklerin en büyük grubu otozomal trizomilerdir (sunumdaki serilerde %22-31); en sık trizomi 16'dır. Trizomiler çoğunlukla annenin birinci mayozunda ayrılmama hatasından doğar ve anne yaşıyla artar.
+X: A ve E yanlıştır: yapısal anomaliler yalnızca %2-3'tür; dengeli translokasyon düşük materyalinde değil, ebeveynde aranır. C (%2-3) ve D (%7-8) trizomilerden azdır.
+T: Septat ile bikornuat ayırımı
+S: HSG'de uterus boşluğu iki ayrı boşluk olarak izlenen bir kadında septat uterus ile bikornuat uterusun ayırımı için en önemli bulgu aşağıdakilerden hangisidir?
+A) Serviks sayısı
+B) Boşluklar arasındaki açı
+C) Fundusun dış konturu
+D) Tüplerin açıklığı
+E) Böbrek anomalisi varlığı
+D: C
+X: C doğrudur. Septatta fundusun dış yüzü düzdür ya da hafif çukurdur, bikornuatta derin bir çentik vardır; dış kontur MR, 3B ultrasonografi ya da laparoskopiyle görülür.
+X: A yanlıştır: iki anomalide de serviks çoğunlukla tektir. B yanlıştır: HSG'deki açı yol gösterebilir ama güvenilir değildir, çünkü HSG yalnızca boşluğun içini gösterir. D ve E ayırımda belirleyici değildir.
+T: Antifosfolipit sendromu tedavisi
+S: Üç kez 10. haftadan önce açıklanamayan gebelik kaybı yaşamış, 12 hafta arayla iki kez lupus antikoagülanı pozitif bulunan kadın yeniden gebe kalmıştır. En uygun tedavi aşağıdakilerden hangisidir?
+A) Yalnızca progesteron
+B) Düşük doz aspirin ve profilaktik dozda düşük molekül ağırlıklı heparin
+C) Kortikosteroid
+D) Varfarin
+E) Tedavi gerekmez
+D: B
+X: B doğrudur. APS'de antikorlar plasenta damarlarında pıhtı ve trofoblast hasarı yapar; aspirin ve heparin bu süreci azaltarak canlı doğum oranını artırır.
+X: A yanlıştır: progesteron APS'nin mekanizmasını etkilemez. C yanlıştır: kortikosteroidin yararı gösterilmemiştir ve preeklampsi, diyabet riskini artırır. D yanlıştır: varfarin plasentayı geçer ve ilk trimesterde embriyopati yapar. E yanlıştır: tedavisiz canlı doğum oranı düşüktür.
+T: Servikal yetmezlik
+S: Aşağıdaki öykülerden hangisi servikal yetmezliği en çok düşündürür?
+A) 8. haftada kanama ve kramp ile düşük
+B) 19. haftada ağrısız, kasılmasız serviks açılması ve zarların sarkması
+C) 30. haftada ağrılı düzenli kasılmalarla erken doğum
+D) 11. haftada kalp atımı kaybı, kanama yok
+E) 6. haftada şiddetli tek taraflı alt karın ağrısı
+D: B
+X: B doğrudur. Servikal yetmezlik ikinci trimesterde, ağrı ve kasılma olmadan serviksin açılmasıyla kendini gösterir.
+X: A tipik bir ilk trimester spontan düşüğüdür (çoğunlukla kromozom kaynaklı). C preterm eylemdir: sorun uterusun kasılmasındadır. D missed abortustur. E ektopik gebeliği düşündürür.
+T: Tekrarlama riski
+S: Daha önce hiç canlı doğumu olmayan ve üç ardışık ilk trimester kaybı yaşamış bir kadında, araştırmada neden bulunamamıştır. Sunumdaki verilere göre bir sonraki gebelikte kayıp riski yaklaşık ne kadardır?
+A) %5
+B) %15
+C) %30
+D) %46
+E) %90
+D: D
+X: D doğrudur. Sunuma göre tekrarlayan kayıp öyküsü olan kadında tekrarlama riski, daha önce canlı doğumu yoksa yaklaşık %46, varsa yaklaşık %30'dur.
+X: C canlı doğumu olan kadın içindir. A ve B tek bir düşüğün genel riskine yakındır. E yanlıştır: nedeni bulunamayan çiftlerin çoğu sonraki gebelikte canlı doğum yapar.
+@/YENISORU
+
+@OZET
+- Abortus: 20. haftadan önce ya da 500 g altında sonlanan gebelik; erken 4-12, geç 12-20. hafta. Gebelerin %20-25'inde kanama olur, abortus %15-25.
+- Serviks kapalı + FKA pozitif = imminens (yarısı düşükle sonlanır; Rh negatifse anti-D); serviks açık = incipiens ya da incompletus; os kapalı, boş uterus = completus; FKA yok, ürün içeride = missed (koagülasyon defekti); kriminal müdahale + ateş = septik abortus.
+- Abortus ağrısı orta alt kadrandadır; tek taraflı ağrı adneksi düşündürür.
+- İlk trimester düşüklerinin yarısından fazlasında kromozom bozukluğu vardır (en sık otozomal trizomi, tek başına en sık 45,X).
+- Servikal mukus akışkanlığı E2'ye bağlıdır; korpus luteum 7-9. haftaya kadar progesteron sağlar, progesteron yetersizliği düşükleri 10. haftadan öncedir.
+- Müller: bir kanal gelişmez → unikornuat; birleşmez → didelfis; ara duvar erimez → septat (düşüğü önlemek için cerrahi önerilen tek anomali).
+- MRKH: 46,XX, overler ve östrojen normal, vajina kör poş, kemik yaşı normal.
+- Serklaj: öyküye dayalı, 12-14. haftalarda (anahtarlar 13-14 / 14-15); 36-37. haftada alınır.
+- Tekrarlayan kayıp: sunumda ≥3 kayıp; üç kez düşük riski %1'in altında; tekrarlama riski canlı doğum varsa %30, yoksa %46.
+- İlk inceleme: ebeveyn karyotipi, antifosfolipit antikorları, uterus (HSG), endokrin, trombofili; elektrolit, probe küretaj ve endometriyal biyopsi gerekmez. Antikardiyolipin = otoimmün; en sık kalıtsal trombofili FVL.
+@/OZET
+
+@SORULAR
