@@ -1,0 +1,317 @@
+# 1 | Anne ölümleri ve güvenli annelik | s1
+@KANCA Dünyada her dakika 380 kadın gebe kalıyor; bunlardan 190'ı planlamadığı ya da istemediği bir gebelikle karşılaşıyor, 110'unda gebeliğe bağlı bir komplikasyon gelişiyor ve her dakika bir kadın bu yüzden ölüyor. Bu ölümlerin çoğunu önlemek için pahalı bir teknolojiye değil, doğru zamanda doğru yerde bulunan bir sağlık çalışanına ihtiyaç var. || Modül 9 · Anne ölümleri ve güvenli annelik sunumu (Özşahin)
+@KAVRAMLAR
+Lohusalık (puerperium) | Doğumdan (ya da gebeliğin herhangi bir yolla sonlanmasından) sonra vücudun gebelik öncesi durumuna döndüğü yaklaşık altı haftalık dönem. Anne ölümü tanımındaki "42 gün" bu dönemden gelir.
+Obstetrik komplikasyon | Gebeliğin, doğumun ya da lohusalığın kendisinden doğan sorun: kanama, preeklampsi-eklampsi, enfeksiyon (sepsis), uzamış veya engellenmiş doğum, uterus yırtılması, ektopik gebelik, düşük komplikasyonları.
+Canlı doğum | Doğan bebeğin, gebelik haftasından bağımsız olarak, doğumdan sonra solunum, kalp atımı ya da istemli kas hareketi gibi herhangi bir yaşam belirtisi göstermesi. Nüfus kayıtlarına girdiği için anne ölümü göstergelerinin paydasında kullanılır.
+Doğurgan çağ | Kadının gebe kalabildiği yaş aralığı; istatistikte 15-49 yaş alınır.
+Oran ve hız | Epidemiyolojide **hız (rate)** risk altındaki nüfusa göre hesaplanır (ör. 100 bin doğurgan çağ kadında); **oran (ratio)** iki farklı sayının birbirine bölünmesidir (ör. anne ölümü sayısı / canlı doğum sayısı). Anne ölümünde ikisi farklı şeyi ölçer (1.2).
+Sağlık hizmeti basamakları | **Birinci basamak:** aile hekimliği ve toplum sağlığı merkezleri; **ikinci basamak:** devlet hastaneleri gibi genel hastaneler; **üçüncü basamak:** eğitim-araştırma ve üniversite hastaneleri.
+DÖB | Doğum öncesi bakım: gebeliğin sağlık çalışanı tarafından düzenli izlenmesi (Bölüm 2).
+UAÖÇ | Ulusal Anne Ölümleri Çalışması (2004-2006): Türkiye'de anne ölümlerinin düzeyini, nedenlerini, yerini ve önlenebilirliğini gösteren, Sağlık Bakanlığı'nın yaptırdığı büyük çalışma. Bu bölümdeki yüzdelerin çoğu bu çalışmadandır.
+Önlenebilir ölüm | Uygun bakım zamanında verilseydi büyük olasılıkla engellenebilecek ölüm. Hangi halkanın koptuğu (aile, sağlık çalışanı, altyapı) ayrıca sınıflanır.
+CYBE | Cinsel yolla bulaşan enfeksiyonlar (sifiliz, gonore, klamidya, HIV, hepatit B gibi).
+@/KAVRAMLAR
+
+## 1.1 Anne ölümünün tanımları
+Bir gebe kadının ölümü her zaman "anne ölümü" sayılmaz. Ölümün gebeliğe mi, yoksa gebelikle çakışan bağımsız bir olaya mı bağlı olduğu, ayrıca ne zaman gerçekleştiği ayrı ayrı sorulur. Tanımlar bu iki soruya göre kurulmuştur: **neden** (gebelikle ilişkili mi, tesadüfi mi?) ve **zaman** (gebelikte ve ilk 42 günde mi, daha sonra mı?).
+
+**Anne ölümü,** Dünya Sağlık Örgütü'nün (DSÖ) tanımıyla, ==bir kadının gebelik sırasında, doğumda ya da gebeliğin sonlanmasından sonraki 42 gün içinde, gebeliğin süresine ve yerine bakılmaksızın, gebelik durumuna veya gebelik sürecine bağlı (doğrudan) ya da bunların şiddetlendirdiği (dolaylı), ancak tesadüfi olmayan bir nedenle ölmesidir.== Tanımın her parçasının bir işlevi vardır:
+- **"42 gün":** Doğum sonu kanama, sepsis, eklampsi ve tromboemboli gibi ölümcül tabloların çoğu lohusalık içinde ortaya çıkar; sınır, bu dönemi tamamen içine alacak biçimde çizilmiştir.
+- **"Süresine ve yerine bakılmaksızın":** 7 haftalık bir ektopik gebelik (rahim dışı gebelik, Bölüm 4) ya da 10 haftalık bir düşük komplikasyonu da anne ölümüdür. Erken gebelik ölümleri bu ifade sayesinde dışarıda kalmaz.
+- **"Tesadüfi olmayan":** Trafik kazası, cinayet, zehirlenme gibi gebelikle ilişkisi olmayan olaylar anne ölümü sayılmaz; bunlar aşağıdaki "gebeliğe bağlı ölüm" içinde kalır.
+
+Anne ölümü nedenine göre ikiye ayrılır:
+- **Doğrudan (direkt) anne ölümü:** ==Gebelik, doğum ve doğum sonu dönemdeki obstetrik komplikasyonlardan, yapılan tıbbi müdahalelerden, ihmallerden, yanlış tedavilerden ya da bunların birbirini etkilemesinden== kaynaklanan ölüm. Kanama, preeklampsi-eklampsi, gebeliğe bağlı enfeksiyon, uterus rüptürü, amniyon sıvısı embolisi, anestezi komplikasyonu bu gruptadır. Ölümün nedeni, gebelik olmasaydı hiç ortaya çıkmayacak bir olaydır.
+- **Dolaylı (indirekt) anne ölümü:** ==Daha önceden (gebelik öncesinde) var olan bir hastalık ya da gebelik sırasında gelişen ama obstetrik kaynaklı olmayan bir hastalık nedeniyle, gebeliğin fizyolojik etkisiyle şiddetlenerek== meydana gelen ölüm. Örneğin mitral darlığı olan bir kadında gebelikte kan hacmi ve kalp debisi arttığı için akciğer ödemi gelişir; hastalık gebelikten önce de vardı, ama gebelik onu öldürücü hâle getirdi. Kalp hastalıkları, kanserler, tüberküloz, sıtma ve öteki enfeksiyöz-parazitik hastalıklar, kan hastalıkları bu gruptadır.
+
+Gebelikle çakışan ama nedeni gebelik olmayan ölümler için iki ayrı kavram daha kullanılır:
+- **Gebeliğe bağlı ölüm:** ==Ölümün nedeni dikkate alınmaksızın, gebelik sırasında ya da gebeliğin sonlanmasından sonraki 42 gün içinde meydana gelen bütün kadın ölümleridir.== Anne ölümlerine ek olarak tesadüfi ölümleri de (trafik kazası, cinayet) kapsar. Neden bilinmese bile gebelik durumu ve tarih biliniyorsa sayılabildiği için, kayıt sistemi zayıf ülkelerde de hesaplanabilir.
+- **Geç anne ölümü:** ==Doğrudan ya da dolaylı obstetrik nedenlerle, gebeliğin sonlanmasından 42 gün sonra ama bir yıl dolmadan== gerçekleşen ölüm. Yoğun bakım sayesinde bir eklampsi ya da kanama hastası 42. günü aşıp ardından ölebilir; peripartum kardiyomiyopati (gebeliğin sonunda ya da doğumdan sonraki aylarda gelişen kalp kası zayıflığı) da aylar sonra öldürebilir. Bu ölümler anne ölümü istatistiğine girmez, ayrı sayılır; böylece tıbbın ilerlemesi ölümleri yalnızca 42 günün ötesine "itmiş" mi, gerçekten mi azaltmış, görülebilir.
+
+|= Gebelikle ilişkili ölüm kavramları: zaman ve neden
+|% 22 30 28 20
+| Kavram | Zaman | Neden | Tesadüfi ölüm dahil mi?
+| **Anne ölümü** | Gebelik, doğum ve sonraki 42 gün | Doğrudan + dolaylı obstetrik nedenler | Hayır
+| **Doğrudan anne ölümü** | Aynı | Obstetrik komplikasyon, müdahale, ihmal, yanlış tedavi | Hayır
+| **Dolaylı anne ölümü** | Aynı | Önceden var olan ya da gebelikte gelişen, gebeliğin şiddetlendirdiği hastalık | Hayır
+| **Gebeliğe bağlı ölüm** | Gebelik ve sonraki 42 gün | Herhangi bir neden | **Evet**
+| **Geç anne ölümü** | 42. günden sonra, 1 yıl dolmadan | Doğrudan + dolaylı obstetrik nedenler | Hayır
+
+@AKILDA İki soruyla sınıflayın | Önce **zamana** bakın: 42 günü geçtiyse ve bir yıl dolmadıysa geç anne ölümü adayıdır. Sonra **nedene** bakın: neden gebeliğin kendisiyse doğrudan, gebeliğin ağırlaştırdığı başka bir hastalıksa dolaylı, gebelikle ilgisizse (kaza, cinayet) tesadüfidir; tesadüfi ölüm anne ölümü değil, yalnızca gebeliğe bağlı ölümdür.
+
+## 1.2 Anne ölümünü ölçmek: oran, hız ve yaşam boyu risk
+Bir ülkede yılda 140 anne ölümü olması tek başına bir şey söylemez: ülke küçükse ve az doğum oluyorsa bu sayı büyüktür, nüfus kalabalıksa küçüktür. Ölümü karşılaştırılabilir kılmak için bir **paydaya** bölmek gerekir. Hangi payda seçildiğine göre üç gösterge çıkar ve her biri farklı bir soruyu yanıtlar.
+
+**1. Anne ölüm oranı (maternal mortalite oranı, ratio):** ==Belli bir zaman diliminde her yüz bin canlı doğuma düşen anne ölümü sayısıdır.== Payda canlı doğum olduğu için ==kadının bir gebelik süresindeki (mevcut gebeliğindeki) ölüm riskini== gösterir: "Gebe kalan bir kadın bu gebelik yüzünden ne olasılıkla ölür?" Gerçekte riske giren gebelik sayısıdır, ama düşükler ve ektopik gebelikler kayda geçmediği için gebelik sayısı bilinmez; kayıtlı canlı doğum sayısı bunun yerine kullanılır. ==Anne ölümünde en yaygın kullanılan gösterge budur;== ülkeler ve yıllar bu göstergeyle karşılaştırılır. Sağlık Bakanlığı'nın açıkladığı "yüz binde 13,5" değeri de bu göstergedir (1.3); gündelik dilde ve bazı sınav şıklarında buna da "hız" dendiği görülür.
+
+**2. Anne ölüm hızı (maternal mortalite hızı, rate):** ==Belli bir zaman diliminde her yüz bin doğurgan çağ (15-49 yaş) kadına düşen anne ölümü sayısıdır.== Payda gebe olsun olmasın bütün doğurgan çağ kadınlar olduğu için bu gösterge iki şeyi birlikte yansıtır: gebeliğin tehlikesi ve kadınların ne sıklıkla gebe kaldığı. Doğurganlığı yüksek bir toplumda, gebelik başına risk aynı kalsa bile, hız yükselir. Bu nedenle ==sıklıkla doğurganlığa bağlı maruz kalınan riski== yansıttığı söylenir.
+
+**3. Yaşam boyu risk:** 15 yaşındaki bir kızın, doğurgan çağ boyunca bir anne ölümüyle ölme olasılığıdır. Hem gebelik başına riski hem de bir kadının hayatı boyunca kaç kez gebe kaldığını birleştirir. Sunumdaki örnekte, ==Sahra altı Afrika'da her 16 kadından biri== doğurgan çağı boyunca anne ölümü riski altındadır: orada hem gebelik başına risk yüksektir hem de kadın çok sayıda gebelik geçirir. Gelişmiş ülkelerde bu risk binlerde, on binlerde birdir.
+
+|= Aynı ölüm sayısı, farklı paydalar (varsayımsal bir ülke)
+|% 30 26 44
+| Gösterge | Hesap | Neyi söyler?
+| Anne ölüm **oranı** | 140 ölüm / 1 000 000 canlı doğum × 100 000 = **14** | Bir gebeliğin ölüm riski (en çok kullanılan)
+| Anne ölüm **hızı** | 140 ölüm / 22 000 000 doğurgan çağ kadın × 100 000 = **0,64** | Doğurgan çağdaki bir kadının, gebe kalma sıklığı da hesaba katılmış riski
+| Yaşam boyu risk | Gebelik başına risk × bir kadının hayatı boyunca geçirdiği gebelik sayısı (yaklaşık) | 15 yaşındaki bir kızın ileride anne ölümüyle ölme olasılığı
+
+### Anne ölümü neden eksik sayılır?
+Anne ölümleri, iyi bir kayıt sistemi olan ülkelerde bile eksik bildirilir. Sunum dört kaynak sayar:
+- **Gebelik durumu bilinmiyor:** Kayıt ve ölüm bildirimi iyi olsa da ölen kadının gebe olduğu bilinmez ya da kaydedilmez; erken gebelikte ölen ve gebeliği fark edilmemiş kadınlar böyle kaybolur.
+- **Ölüm nedeni bildirilmiyor:** Doğum ve ölüm kaydı vardır, ama ölüm belgesine gebelikle ilişki yazılmaz ("kalp durması" gibi son olay yazılır).
+- **Doğum ve ölüm kayıtları yetersizdir:** Ev doğumlarının ve ev ölümlerinin bildirilmediği yerlerde hem pay hem payda eksik kalır.
+- **Kız kardeş yöntemi (sisterhood) kullanılır:** Kaydın olmadığı ülkelerde erişkinlere "kız kardeşlerinizden gebelik ya da doğum nedeniyle ölen oldu mu?" diye sorularak dolaylı tahmin yapılır. Ucuzdur, ama çok büyük örneklem gerektirir ve geçmişe dönük (yıllar öncesini yansıtan) bilgi verir.
+
+@BIL Kız kardeşlere sormak | Kayıt sistemi olmayan bir ülkede anne ölümünü ölçmenin en ucuz yolu, herkese kız kardeşlerini sormaktır. Her erişkinin birkaç kız kardeşi olduğu için az sayıda görüşmeyle çok sayıda kadının yaşam öyküsüne ulaşılır. Bedeli şudur: bulduğunuz ölümler son yılların değil, son on-on beş yılın ortalamasıdır; yeni bir programın etkisini bu yöntemle hemen göremezsiniz.
+
+## 1.3 Dünyada ve Türkiye'de anne ölümleri
+**Dünyada** anne ölümlerinin ==neredeyse tamamı gelişmekte olan ülkelerde== olur. Güvenli Annelik programı başlatıldığında yılda yaklaşık 600 bin anne ölümü tahmin ediliyordu ve bunların %99'u gelişmekte olan ülkelerdeydi (1.6). Ölüm yükü en çok Sahra altı Afrika'dadır; onu Güney Asya ülkeleri izler. DSÖ'nün güncel tahminleri bu sayının 2000'den beri belirgin azaldığını, ama hâlâ yılda birkaç yüz bin olduğunu gösterir.
+
+**Türkiye'de** anne ölüm oranı son elli yılda on beş kattan fazla düşmüştür:
+
+|= Türkiye'de anne ölüm oranı (yüz bin canlı doğumda)
+|% 30 20 50
+| Yıl | Oran | Kaynak
+| 1975 | 208 | Türkiye Nüfus ve Sağlık Araştırması (TNSA)
+| 1989 | 132 | TNSA
+| 1998 | 49 | Anne Ölümleri ve Nedenleri Araştırması
+| 2004-2006 | 38,3 (kent 28,2; kır 53,7) | Ulusal Anne Ölümleri Çalışması (UAÖÇ)
+| 2018 | 14,6 | Sağlık Bakanlığı
+| 2023 | ==13,5== | ==Sağlık Bakanlığı (en son açıklanan değer)==
+
+Düşüşün arkasında birkaç büyük değişiklik vardır. Doğumların büyük kısmı evden sağlık kuruluşlarına taşınmış, doğum öncesi bakım ve aile planlaması yaygınlaşmıştır. Bir diğer kırılma noktası ==1983'te çıkan 2827 sayılı Nüfus Planlaması Hakkında Kanun'dur:== bu yasa gebeliğin 10. haftası doluncaya kadar istek üzerine sonlandırılmasını yasallaştırdı (12.2). Yasadan önce kadınlar istenmeyen gebeliği kendi kendine ya da sağlık personeli olmayan kişilere sonlandırtıyor, kanama ve sepsisten ölüyordu; düşük sağlık kuruluşuna girince bu ölümler hızla azaldı. Bugün erken gebelik ölümlerinin doğrudan nedenler arasında son sırada olması bunun sonucudur (1.4). ==İsteğe bağlı düşüğün "2000'li yıllarda serbest bırakıldığı" ifadesi bu yüzden yanlıştır;== yasal düzenleme 1983 tarihlidir.
+
+Ülke ortalaması büyük bir eşitsizliği gizler. UAÖÇ'ye göre ==anne ölüm riski kırsal alanda kente göre yaklaşık 3 kat,== Kuzeydoğu Anadolu'da İstanbul'a göre yaklaşık 11 kat fazladır. Kırsalda doğum yapılan sağlık kuruluşu uzaktır, kış koşullarında yol kapanır, uzman ve kan bankası azdır; her biri 1.5'te anlatılan gecikmeleri uzatır.
+
+Anne ölüm riski **yaşla** da değişir: ==yaş arttıkça risk artar.== Sunumdaki grafikte 35 yaş üzerindeki kadınlarda risk, 20-24 yaş grubuna göre 5-14 kat yüksektir; 18 yaşın altındaki gebeler de yüksek risk grubundadır. İleri yaşta kronik hipertansiyon, diyabet, kalp hastalığı ve plasenta sorunları sıklaşır; çok genç yaşta ise pelvis ve beden gelişimi tamamlanmamıştır ve gebeliklerin önemli kısmı istenmeyen, izlenmeyen gebeliklerdir.
+
+@DIKKAT Türkiye eğilimi ile ilgili şıklar | Sunumdaki en son iki değer (2018: 14,6; 2023: 13,5) azalmayı gösterir. 2025 sınavının anahtarı "anne ölümleri son birkaç yılda artış göstermiştir" ifadesini doğru saymıştır; bu durum Notlar'da tartışılmıştır ;; 2018 TNSA'ya göre oranın "yüz binde 10'un altına düştüğü" bilgisi yoktur; en son açıklanan resmi değer 13,5'tir
+
+## 1.4 Anne ölümlerinin nedenleri, dönemi ve yeri
+**Doğrudan mı, dolaylı mı?** Türkiye'de ==anne ölümlerinin yaklaşık beşte dördü (%80) doğrudan, beşte biri dolaylı nedenlerle== olur (UAÖÇ'de %78,8 ve %21,2). Yani ölümlerin büyük kısmı gebeliğin kendi komplikasyonlarındandır; bu komplikasyonların çoğu da tanınması ve tedavisi bilinen tablolardır. Bu, ölümlerin büyük kısmının önlenebilir olduğu anlamına gelir (1.5).
+
+|= Doğrudan anne ölümü nedenleri (UAÖÇ)
+|% 8 56 18 18
+| Sıra | Neden | Doğrudan ölümler içinde | Tüm anne ölümleri içinde
+| 1 | ==Hemoraji (kanama)== | %32,2 | %24,9
+| 2 | Ödem, proteinüri ve hipertansif bozukluklar (preeklampsi-eklampsi) | %23,4 | %18,4
+| 3 | Diğer doğrudan nedenler: emboli, cerrahi komplikasyon, uterus rüptürü | %19,9 | %15,7
+| 4 | Bilinmeyen doğrudan nedenler | %12,9 | %10,1
+| 5 | Gebeliğe bağlı enfeksiyonlar (sepsis) | ~%6 | %4,6
+| 6 | İntiharlar | %4,1 | %3,2
+| 7 | ==Erken gebelik dönemi ölümleri== (ektopik gebelik, düşük) | ==%2,3 (son sırada)== | %1,8
+
+Bu sıralamanın mantığı şöyle kurulur:
+1. **Kanama neden birinci?** Doğum sonunda plasenta ayrıldıktan sonra plasenta yatağındaki damarlar, ancak rahim kası kasılıp onları sıkıştırırsa kapanır. Rahim kasılmazsa (atoni) ya da plasenta parçası içeride kalırsa dakikada yüzlerce mililitre kan kaybedilebilir. Doğum sonu kanama tedavi edilmezse sağlıklı bir kadını birkaç saat içinde öldürebilir; bu yüzden doğumun bu iş için donanımlı bir yerde yapılmaması ve müdahalenin gecikmesi doğrudan ölüme dönüşür.
+2. **Hipertansif bozukluklar neden ikinci?** Preeklampsi damar iç yüzünü (endotel) bozarak beyin kanaması, eklampsi nöbeti, akciğer ödemi ve karaciğer-pıhtılaşma bozukluğu (HELLP) yapar (Bölüm 7). İzlemde tansiyon ve idrar proteini düzenli bakılmazsa bu tablo geç tanınır.
+3. **Erken gebelik ölümleri neden son?** Düşüğün 1983'ten beri sağlık kuruluşunda güvenle yapılabilmesi, güvenli olmayan düşüğe bağlı kanama ve sepsisi büyük ölçüde ortadan kaldırmıştır (1.3).
+
+**Kanama ve enfeksiyonların arkasındaki nedenler** de sayılmalıdır, çünkü önleme bunlara yöneliktir: ==doğumların sağlık kurumlarında yapılmaması,== doğuma sağlık personeli yardımının olmaması, gerekli tıbbi ya da cerrahi müdahalenin yapılmaması, doğumun ve düşüğün yapıldığı ortamın ve kullanılan malzemelerin temiz olmaması; geçmiş yıllarda düşüğün yasal olmaması, sağlık personeli olmadan ya da kendi kendine yapılan düşükler, istenmeyen ve evlilik dışı gebelikler ve sağlık personelinin yeterli beceriye sahip olmaması.
+
+|= Dolaylı anne ölümü nedenleri (UAÖÇ)
+|% 8 62 30
+| Sıra | Neden | Dolaylı ölümler içinde
+| 1 | ==Dolaşım sistemi hastalıkları== (kalp kapak hastalıkları, kardiyomiyopati, ritim bozukluğu, inme) | %47,8
+| 2 | Diğer nedenler | %17,3
+| 3 | ==Kanserler== | %13,0
+| 4 | İntiharlar | %8,7
+| 5 | Kan ve kan yapan organ hastalıkları | %4,3
+| 6 | ==Enfeksiyöz ve paraziter hastalıklar== (tüberküloz, sıtma ve diğerleri) | %4,3
+| 7 | Nörolojik hastalıklar | %2,2
+
+**Dolaşım sistemi hastalıkları neden birinci?** Gebelikte plazma hacmi yaklaşık %40-50, kalp debisi %30-50 artar; bu yük 28-34. haftalarda tepe yapar, doğumda ve doğumdan hemen sonra rahimden dolaşıma geri dönen kanla (otomatik transfüzyon) bir kez daha artar. Sağlam bir kalp bu yükü kaldırır; dar bir mitral kapak, zayıf bir kalp kası ya da pulmoner hipertansiyon kaldıramaz ve akciğer ödemi, ritim bozukluğu gelişir.
+
+Buradan iki sınıflama kuralı çıkar: ==tüberküloz, sıtma ve öteki paraziter hastalıklar ile neoplazmlar (kanserler) doğrudan değil, dolaylı anne ölümü nedenleridir;== gebeliğe bağlı enfeksiyonlar (doğum sonu sepsis, septik düşük) ise doğrudan nedendir. Kan ve kan yapan organ hastalıkları da dolaylıdır. ==Sıtmanın Türkiye'de anne ölümlerinin üçte birinden sorumlu olduğu bilgisi yanlıştır:== enfeksiyöz ve paraziter hastalıkların tamamı dolaylı ölümlerin yalnızca %4,3'ünü oluşturur; sıtma Sahra altı Afrika gibi yerli bulaşın yoğun olduğu bölgelerde anne ölümünün önemli bir nedenidir, Türkiye'de değil.
+
+**Tesadüfi ölümler** anne ölümü sayılmaz, ama gebeliğe bağlı ölümlerin küçümsenmeyecek bir kısmıdır: sunumdaki grafiğe göre ==gebelik, doğum ve lohusalık dönemindeki ölümlerin yaklaşık %23'ü tesadüfi nedenlerledir.== Bu ölümlerin dağılımı:
+
+|= Tesadüfi nedenlerle meydana gelen gebeliğe bağlı ölümler (UAÖÇ)
+|% 10 60 30
+| Sıra | Neden | Pay
+| 1 | ==Trafik kazaları== | ==%47,1==
+| 2 | Diğer nedenler | %10,3
+| 3-5 | Yaralanmalar, zehirlenmeler, cinayetler | Her biri %8,8
+
+==Tesadüfi ölümlerin en önemli nedeni trafik kazalarıdır; intihar değildir.== İntihar, lohusalık depresyonu ya da psikozu gibi gebelikle ilişkili bir ruhsal tabloya bağlıysa doğrudan, önceden var olan bir ruhsal hastalığın gebelikte ağırlaşmasına bağlıysa dolaylı neden listesine girer; bu yüzden iki listede de görünür.
+
+### Ölümler ne zaman olur?
+Ölümlerin zamanlaması, hangi dönemin daha sıkı izlenmesi gerektiğini gösterir:
+
+|= Gebeliğe bağlı ölümlerin dönemi (Türkiye)
+|% 34 22 44
+| Dönem | Pay | Neden bu dönemde?
+| Doğum öncesi (antepartum) | %37,0 | Preeklampsi, ektopik gebelik ve düşük komplikasyonları, dolaylı nedenler
+| Doğum sırasında (intrapartum) | %8,9 | Uterus rüptürü, amniyon embolisi; doğum saatler sürer, dönem kısadır
+| ==Doğum sonrası (postpartum)== | ==%54,1== | Doğum sonu kanama, eklampsi, sepsis, tromboemboli; ilk 24 saat en tehlikelisidir
+
+==Ölümlerin yarıdan fazlası doğum sonrası dönemdedir; en sık dönem doğum sırası (intrapartum) değildir.== Doğum sırası en kısa dönem olduğu için payı küçüktür; doğumun hemen ardından gelen saatler ise kanama, eklampsi nöbeti ve sepsisin başladığı dönemdir. Lohusa kadının taburcu olduktan sonra tehlike işaretleri için izlenmesinin (2.5) nedeni budur.
+
+### Ölümler nerede olur?
+|= Anne ölümlerinin gerçekleştiği yer ve doğumun yapıldığı yer (UAÖÇ)
+|% 36 14 36 14
+| Ölümün gerçekleştiği yer | Pay | Doğumun yapıldığı yer | Pay
+| ==İkinci basamak sağlık kuruluşu== | ==%31,7== | ==İkinci basamak sağlık kuruluşu== | ==%50,0==
+| Üçüncü basamak sağlık kuruluşu | %28,3 | Ev | %18,9
+| Ev | %21,0 | Üçüncü basamak sağlık kuruluşu | %15,4
+| Yolda / sevk sırasında | %10,4 | Bilinmeyen | %12,9
+| Ev dışında kaza yeri | %7,8 | ==Birinci basamak sağlık kuruluşu== | ==%2,8==
+
+==Anne ölümleri en sık ikinci basamak sağlık kuruluşlarında gerçekleşir; birinci basamakta değil.== Bunun iki nedeni vardır: doğumların yarısı ikinci basamakta yapıldığı için komplikasyonlar da en çok orada ortaya çıkar; ayrıca durumu ağırlaşan kadınlar ikinci basamağa getirilir ve bir kısmı sevk edilemeden orada ölür. ==Doğumlar en sık ikinci basamakta yapılır;== birinci basamak kuruluşlarındaki doğum payı ==yaklaşık %3'tür (%2,8); "%4" ya da "üçte bir evde" gibi rakamlar bu veriyle uyuşmaz== (ev doğumu %18,9). Ölümlerin %10'unun yolda, sevk sırasında olması da ikinci gecikmenin (1.5) somut göstergesidir.
+
+@BIL Ölümün yeri, gecikmenin haritasıdır | Bir kadın evde ölmüşse sorun çoğunlukla birinci gecikmededir (tehlike tanınmadı ya da yardım istenmedi), yolda ölmüşse ikinci gecikmededir (ulaşım), hastanede ölmüşse üçüncü gecikmeye (kan, personel, ameliyathane eksikliği) bakılır. UAÖÇ'nün yer verisi, 1.5'teki üç gecikme modelinin sahadaki karşılığıdır.
+
+## 1.5 Önlenebilirlik ve üç gecikme modeli
+UAÖÇ, her anne ölümünü uzmanlardan oluşan kurullara inceleterek "uygun bakım verilseydi bu ölüm önlenebilir miydi?" sorusunu yanıtladı. Sonuç: ==Türkiye'de anne ölümlerinin yarıdan fazlası, yaklaşık üçte ikisi (%61,6) önlenebilir== nitelikteydi (kentte %59,1, kırda %63,6). Tesadüfi ölümleri de içeren gebeliğe bağlı ölümlerde bu pay %49,3'tür; kazalar sağlık hizmetiyle daha az önlenebildiği için oran düşer.
+
+Önlenebilir ölümlerde zincirin hangi halkasının koptuğu da sınıflandı:
+
+|= Önlenebilir anne ölümlerinde katkıda bulunan etmenler (UAÖÇ)
+|% 46 18 36
+| Etmen grubu | Pay | Bu grubun en büyük alt başlıkları
+| ==Hane halkı / toplumsal etmenler== | ==%58,8== | ==Sorunun tanımlanmasında gecikme (%38,1),== tedavi için başvurmada gecikme (%34,2), doğum öncesi bakım alınmaması (%17,6), istenmeyen gebelik (%10,1)
+| Sağlık personeline bağlı etmenler | %22,2 | Kadın doğum ekibi (%34,6), ebe (%21,2), pratisyen hekim (%17,2), düşük kaliteli doğum öncesi bakım (%17,2), sevk sorunları (%9,8)
+| Diğer | %15,6 | —
+| Sağlık hizmeti / altyapıya bağlı etmenler | ~%3,4 | Malzeme, kan, donanım eksikliği
+
+Tablonun söylediği şudur: ==önlenebilir ölümlerin en büyük kısmını hane halkı ve toplumsal etmenler oluşturur; en önemli hane halkı etmeni de kadının ve ailesinin sorunu fark etmesindeki ve sağlık hizmeti almaya karar vermesindeki gecikmedir.== Sağlık personelinin sayıca yetersizliği ya da bilgi-beceri eksikliği önemlidir, ama ilk sırada değildir; personel ve altyapı etmenleri birlikte bile ölümlerin yarısına ulaşmaz.
+
+### Üç gecikme modeli
+Ağır komplikasyon gelişen bir kadının ölmemesi için üç kapıdan zamanında geçmesi gerekir. **Üç gecikme modeli** (Thaddeus ve Maine) bu kapıları sırayla adlandırır; her gecikme bir sonrakini uzatır:
+
+1. ==**Birinci gecikme: hizmeti almaya karar vermede yaşanan gecikme.**== Kadın ya da ailesi bir sorun olduğunu fark etmez veya fark edip yardım istemeyi erteler. Nedenleri: ==kadının karar verme sürecindeki statüsünün düşüklüğü== (kararı eşin ya da büyüklerin vermesi), ==tehlike işaretleri ve bulguları konusunda yeterli bilgi sahibi olmaması,== yanlış inanışlar, maliyet kaygısı. Hane halkı etmenlerinin karşılığı bu gecikmedir.
+2. **İkinci gecikme: hizmete ulaşmada yaşanan gecikme.** Karar verildikten sonra uygun bir sağlık kuruluşuna varılamaz. Nedenleri: ulaşım sorunları, ekonomik yetersizlik, yerel sağlık kuruluşlarının azlığı ya da yeterli uzaklıkta olmaması, organizasyon bozukluğu (sevk zincirinin işlememesi).
+3. **Üçüncü gecikme: hizmeti almada yaşanan gecikme.** Kadın kuruluşa ulaşmıştır, ama yeterli bakımı zamanında alamaz: malzeme (kan, ilaç) ve personel eksikliği, hizmet sunucuların kapasite eksikliği.
+
+Sağlık hizmetine ulaşılabilirlik yalnızca uzaklık demek değildir; ==mesafe, ekonomik sorunlar ve kültürel ulaşılabilirlik== (kadının erkek hekime muayene olmayı reddetmesi, dil sorunu, hizmetin topluma yabancı gelmesi) birlikte değerlendirilir. Benzer biçimde, sunum obstetrik nedenlerle olan ölümlerin arkasındaki sorunları üç başlıkta toplar: sağlık insan gücü, sağlık altyapısı ve ulaşılabilirlik. ==Sağlık insan gücünün nitelik ve nicelik olarak artırılması,== sağlık kurumlarına ulaşmanın önündeki engellerin kaldırılması ve altyapının güçlendirilmesi bu yüzden çözümün parçasıdır.
+
+@KLINIK Gecikmeleri kısaltan uygulamalar | **Birinci gecikmeye karşı:** gebeye ve ailesine tehlike işaretlerinin (kanama, şiddetli baş ağrısı, görme bozukluğu, nöbet, yüksek ateş, bebek hareketlerinin azalması) öğretilmesi, kadının statüsünün ve eğitiminin yükseltilmesi ;; **İkinci gecikmeye karşı:** doğum planı (nerede doğuracağı, nasıl gideceği, kan verecek kişi), acil ambulans ve sevk zinciri, doğum öncesi bekleme evleri ;; **Üçüncü gecikmeye karşı:** her doğum yapılan kuruluşta kan, oksitosin, magnezyum sülfat, antibiyotik ve eğitimli ekip bulundurulması
+
+Sunum çözümü iki düzeyde özetler: doğrudan nedenler anne ölümlerinin yaklaşık %70'ini oluşturduğu için doğum öncesi bakım, güvenli doğum ve doğum sonu bakımı güçlendiren girişimler ölümlerin büyük kısmını hedefler; dolaylı nedenler için ise her alt alana ayrı (dikey) müdahaleler gerekir: sıtma ile mücadele, beslenme, AIDS ile mücadele gibi. Doğum öncesi bakıma (güvenli annelik) ilişkin toplumun ve sağlık çalışanlarının tutumunun güçlendirilmesi ve yasal düzenlemeler de bu çözüm listesindedir.
+
+## 1.6 Güvenli annelik programı ve anne-bebek paketi
+==1987 yılında DSÖ öncülüğünde Nairobi'de== yapılan uluslararası bir toplantıda, temel amacı anne ve yenidoğan ölümlerini azaltmak olan **Güvenli Annelik Programı** başlatıldı. Program bugün yüzden fazla ülkede uygulanır; ==Türkiye'de 1994 yılında pilot uygulamalarla== başlamıştır. Gerekçesi açıktır: o yıllarda dünyada bir yılda ==yaklaşık 600 bin anne ölümü== oluyor ve ==bunların %99'u gelişmekte olan ülkelerde== gerçekleşiyordu.
+
+Programın çıkış noktası, annenin ve bebeğin **aynı olaylar yüzünden** ölmesidir. Anne ölümlerinin başlıca nedenleri kanama, enfeksiyon ve toksemidir (preeklampsi-eklampsinin eski adı); yenidoğan ölümlerinin başlıca nedenleri gebelikte yetersiz bakım, doğumda yanlış yaklaşım, engellenmiş doğum, doğum asfiksisi (bebeğin doğumda oksijensiz kalması), sağlıksız düşük, hipotermi ve enfeksiyondur. Bunların çoğu aynı doğumda, aynı saatlerde ortaya çıkar; bu yüzden ikisine birlikte bakan bir paket tasarlandı. Bu ölümlerin önlenmesi ==pahalı ilaç, araç-gereç ya da yüksek teknoloji genellikle gerektirmez.==
+
+**Anneliği güvenli yapmak** üç hedefe dayanır:
+- ==İstenmeyen ve yüksek riskli gebelik sayısının azaltılması:== kadınların ve ailelerin gebeliğin zamanlamasını, sayısını ve aralığını ayarlayabilmesi (aile planlaması). Çok genç ya da ileri yaşta, çok sık ve çok sayıda gebelik ölüm riskini artırır; ==iki gebelik arasında en az 2 yıl bulunması programın hedeflerindendir,== çünkü kısa aralıkta anemi, erken doğum ve düşük doğum ağırlığı sıklaşır.
+- Obstetrik komplikasyonların azaltılması: gebelerin temel obstetrik bakıma ulaşması.
+- Komplikasyon gelişen kadınlarda ölüm riskinin azaltılması: acil obstetrik bakım ve sevk.
+
+### Anne-Bebek Paketi
+**Anne-Bebek Paketi** (DSÖ), anne ve yenidoğan ölümlerini ve hastalıklarını azaltmada etkisi kanıtlanmış ==basit, geçerli ve maliyet-etkin müdahalelerin== bir araya getirildiği uygulama setidir. Temeli dört ayaktır: aile planlaması; anne ve yenidoğan için doğum öncesi, doğum ve doğum sonu bakım; komplikasyonlar için temel obstetrik bakım; özel yenidoğan bakımı. Müdahaleler toplum ile sağlık sistemi arasında süreklilik gösteren bir bağ kurar.
+
+|= Anne-Bebek Paketindeki müdahaleler
+|% 24 76
+| Dönem | Müdahaleler
+| Gebelikten önce ve gebelikte | Aile planlaması bilgilendirmesi ve hizmeti; gebe tespiti ve izlenmesi; ==tetanoza karşı bağışıklama== (2.4); ==CYBE/HIV'in önlenmesi== ve gerekli yaklaşım; gebede mevcut hastalıkların (tüberküloz, sıtma vb.) tespiti ve tedavisi; beslenme ve diyet önerileri; ==demir ve folat verilmesi;== gebelik komplikasyonlarının (preeklampsi-eklampsi, kanama, düşük, anemi) zamanında tespiti ve tedavisi
+| Doğum sırasında | Temiz, güvenli (atravmatik) doğumun sağlanması; komplikasyonların (kanama, eklampsi, uzamış eylem, engellenmiş doğum) erken fark edilmesi ve sağlık ocağı ya da hastane düzeyinde uygun müdahale
+| Doğum sonrası: anne | Doğum sonu komplikasyonların (kanama, sepsis, eklampsi) erken fark edilmesi ve müdahale; doğum sonu bakım (==emzirmenin teşviki,== meme komplikasyonlarına yaklaşım); ==aile planlaması bilgilendirmesi ve hizmeti;== tetanoza karşı bağışıklama; CYBE/HIV'in önlenmesi
+| Doğum sonrası: bebek | ==Canlandırma (resüsitasyon); hipoterminin önlenmesi; erken ve yalnızca anne sütü verilmesi; enfeksiyonun önlenmesi (kordon bakımı ve yenidoğan oftalmisinin önlenmesi, örneğin göze gümüş nitrat ya da antibiyotikli damla)==
+
+Paketin bebeğe yönelik müdahaleleri, doğumdan sonraki ilk dakika ve saatlerde bebeği öldüren dört tehlikeye karşı seçilmiştir: nefes alamama (asfiksi: canlandırma), üşüme (hipotermi: kurulama, sarma, ten tene temas), beslenememe ve enfeksiyon (erken ve yalnız anne sütü, temiz kordon bakımı, göz profilaksisi). ==Bebeğe D vitamini ya da folat verilmesi, bebeğe doğar doğmaz tetanoz aşısı yapılması, anneye magnezyum ve çinko verilmesi ve topuk kanıyla fenilketonüri taraması paketin müdahaleleri arasında değildir.== Bunların bir kısmı Türkiye'nin kendi ulusal programlarında vardır (bebeklere D vitamini desteği, topuk kanıyla yenidoğan taraması), ama DSÖ'nün asgari, düşük maliyetli Anne-Bebek Paketi'ne girmez. Tetanoz şıkkının neden yanlış olduğu ayrıca önemlidir: yenidoğan tetanozu, **anneye** gebelikte yapılan aşıyla önlenir; annede oluşan antikorlar plasentadan geçerek bebeği ilk haftalarda korur (2.4). Doğumda bebeğe yapılan bir tetanoz aşısı yoktur; bebeğe düşen pay temiz kordon bakımıdır.
+
+Paket uygulandığında azalmalar çarpıcıdır:
+
+|= Anne-Bebek Paketi uygulandığında ölümlerdeki azalma
+|% 50 50
+| Ölüm nedeni | Azalma
+| Annede kanamaya bağlı ölümler | %55
+| Annede sepsise bağlı ölümler | %75
+| ==Annede eklampsiye bağlı ölümler== | ==%80==
+| ==Yenidoğanda doğum asfiksisine bağlı ölümler== | ==%40-60==
+| Yenidoğanda tetanoza bağlı ölümler | %80
+| Yenidoğanda doğum travmasına bağlı ölümler | %40-60
+
+==Program eklampsiye ve yenidoğan asfiksisine bağlı ölümlerde de başarılıdır;== aksini söyleyen şıklar yanlıştır. Eklampside azalmanın büyük olması, preeklampsinin doğum öncesi bakımda tansiyon ve idrar proteiniyle erken tanınabilmesinden ve magnezyum sülfatın nöbeti önlemedeki etkisinden (11.8) kaynaklanır. ==Gebedeki sistemik hastalıkların erken tanı ve tedavisi== ve ==emzirmenin teşviki== de programın içindedir.
+
+@MIT
+Trafik kazasında ölen gebe kadın anne ölümü sayılır. | Hayır. Tesadüfi ölüm anne ölümü değildir; **gebeliğe bağlı ölüm** içinde sayılır (1.1).
+Anne ölümlerinin çoğu dolaylı nedenlerledir. | Tersine: yaklaşık **%80'i doğrudan,** %20'si dolaylıdır.
+Tüberküloz ve kanserler doğrudan anne ölümü nedenidir. | **Dolaylıdır:** gebelik onları yaratmaz, ağırlaştırır.
+Anne ölümleri en çok doğum sırasında olur. | En sık **doğum sonrası** (%54,1); doğum sırası en küçük paydır (%8,9).
+Önlenebilir ölümlerin başlıca nedeni sağlık personeli eksikliğidir. | En büyük pay **hane halkı/toplumsal etmenlerdir** (%58,8); başta sorunun tanınması ve karar vermede gecikme.
+Anne ölüm hızı en sık kullanılan göstergedir. | En sık kullanılan **anne ölüm oranıdır** (yüz bin canlı doğumda); hız doğurgan çağ kadını payda alır.
+Bebeğe doğumda tetanoz aşısı Anne-Bebek Paketindedir. | Hayır. Tetanoz aşısı **anneye** yapılır; bebeği annenin antikorları korur.
+@/MIT
+
+### Ayırt etme: bir ölüm hangi gruba girer?
+|= Örnek ölümler ve sınıflandırılması
+|% 52 48
+| Örnek | Sınıf
+| Doğumdan 3 saat sonra atoniye bağlı kanamadan ölüm | Doğrudan anne ölümü
+| Gebeliğin 32. haftasında eklampsi nöbeti ve beyin kanaması | Doğrudan anne ölümü
+| Septik düşük sonrası sepsis | Doğrudan anne ölümü
+| 8. haftada rüptüre ektopik gebelikten kanama | Doğrudan anne ölümü (erken gebelik ölümü)
+| Mitral darlığı olan gebede 30. haftada akciğer ödemi | Dolaylı anne ölümü (dolaşım sistemi)
+| Gebelikte ağırlaşan akciğer tüberkülozu | Dolaylı anne ölümü (enfeksiyöz-paraziter)
+| 24. haftada trafik kazası | Tesadüfi; anne ölümü değil, **gebeliğe bağlı ölüm**
+| Doğumdan 4 ay sonra peripartum kardiyomiyopatiden ölüm | **Geç anne ölümü**
+
+@YENISORULAR
+@YENISORU
+T: Gösterge seçimi
+S: Doğurganlık hızı çok yüksek olan bir ülkede, gebelik başına ölüm riski değişmeden kadınlar daha sık gebe kalmaya başlarsa aşağıdaki göstergelerden hangisi en belirgin artar?
+A) Anne ölüm oranı (yüz bin canlı doğumda)
+B) Anne ölüm hızı (yüz bin doğurgan çağ kadında)
+C) Gebeliğe bağlı ölümlerde tesadüfi ölümlerin payı
+D) Doğrudan ölümlerin dolaylı ölümlere oranı
+E) Geç anne ölümü sayısının anne ölümüne oranı
+D: B
+X: B doğrudur. Hız, doğurgan çağdaki bütün kadınları payda alır; kadınlar daha sık gebe kaldıkça aynı nüfusta daha çok ölüm olur ve hız yükselir. Bu yüzden hız doğurganlığa bağlı maruz kalınan riski de yansıtır.
+X: A yanlıştır: oran canlı doğum başına hesaplandığı için gebelik başına risk değişmedikçe sabit kalır. C, D ve E yanlıştır: gebelik sayısı arttıkça ölümlerin nedenlere ve zamana göre dağılımı değişmez; yalnızca toplam sayı artar.
+T: Üç gecikme modeli
+S: Doğum sonu kanaması olan bir kadın, köyden ilçe devlet hastanesine iki saatte ulaştırılmıştır; ancak hastanede kan bankası ve kadın doğum uzmanı bulunmadığı için müdahale gecikmiş ve hasta ölmüştür. Hastanedeki bu gecikme üç gecikme modelinde hangisine karşılık gelir?
+A) Birinci gecikme
+B) İkinci gecikme
+C) Üçüncü gecikme
+D) Dördüncü gecikme
+E) Hiçbiri; tesadüfi ölümdür
+D: C
+X: C doğrudur. Kadın kuruluşa ulaşmış, ama malzeme (kan) ve personel eksikliği yüzünden yeterli bakımı alamamıştır: hizmeti almada yaşanan üçüncü gecikme.
+X: A yanlıştır: birinci gecikme karar vermede yaşanır (sorunun fark edilmemesi, kadının statüsü). B yanlıştır: iki saatlik yol ikinci gecikmedir, ama soru hastanedeki gecikmeyi sormaktadır. D yanlıştır: modelde dördüncü gecikme yoktur. E yanlıştır: doğum sonu kanama doğrudan obstetrik nedendir.
+T: Ölüm tanımları
+S: Ağır preeklampsi nedeniyle doğum yapan ve yoğun bakımda izlenen bir kadın, doğumdan 50 gün sonra böbrek yetmezliği ve sepsisle ölmüştür. Bu ölüm nasıl sınıflandırılır?
+A) Doğrudan anne ölümü
+B) Dolaylı anne ölümü
+C) Geç anne ölümü
+D) Tesadüfi ölüm
+E) Gebelikle ilişkisiz kadın ölümü
+D: C
+X: C doğrudur. Neden obstetriktir (preeklampsi ve komplikasyonları), ama ölüm 42 günden sonra ve bir yıl dolmadan gerçekleşmiştir; bu zaman aralığındaki doğrudan ya da dolaylı obstetrik ölümler geç anne ölümüdür.
+X: A yanlıştır: neden doğrudandır, ama anne ölümü tanımı 42 günle sınırlıdır. B yanlıştır: neden önceden var olan bir hastalık değildir. D ve E yanlıştır: ölüm gebeliğin komplikasyonundan kaynaklanmıştır.
+T: Anne-Bebek Paketinin etkisi
+S: Anne-Bebek Paketi uygulandığında aşağıdaki ölüm nedenlerinin hangisinde en büyük oransal azalma beklenir?
+A) Annede kanamaya bağlı ölümler
+B) Annede eklampsiye bağlı ölümler
+C) Yenidoğanda doğum asfiksisine bağlı ölümler
+D) Yenidoğanda doğum travmasına bağlı ölümler
+E) Annede dolaşım sistemi hastalığına bağlı ölümler
+D: B
+X: B doğrudur. Eklampsiye bağlı ölümlerde azalma %80'dir (yenidoğan tetanozuyla birlikte en büyük azalma); preeklampsi doğum öncesi bakımda erken tanınabilir ve magnezyum sülfatla nöbet önlenebilir.
+X: A yanlıştır: kanamada azalma %55'tir. C ve D yanlıştır: asfiksi ve doğum travmasında %40-60'tır. E yanlıştır: dolaylı nedenler paketin değil, dikey müdahalelerin hedefidir.
+T: Ölümün yeri
+S: Ulusal Anne Ölümleri Çalışmasına göre Türkiye'de anne ölümlerinin yaklaşık onda biri nerede gerçekleşmektedir ve bu en çok hangi gecikmeyi yansıtır?
+A) Evde; birinci gecikme
+B) Yolda ya da sevk sırasında; ikinci gecikme
+C) Birinci basamakta; üçüncü gecikme
+D) Üçüncü basamakta; birinci gecikme
+E) Kaza yerinde; üçüncü gecikme
+D: B
+X: B doğrudur. Ölümlerin %10,4'ü yolda ya da sevk sırasında olur; karar verilmiş ama uygun kuruluşa zamanında ulaşılamamıştır: ikinci gecikme.
+X: A yanlıştır: evdeki ölümler %21'dir ve daha çok birinci gecikmeyi yansıtır. C yanlıştır: birinci basamakta ölüm payı çok küçüktür. D yanlıştır: üçüncü basamaktaki ölümler (%28,3) çoğunlukla üçüncü gecikmeyi ya da hastalığın ağırlığını yansıtır. E yanlıştır: kaza yerindeki ölümler tesadüfidir.
+@/YENISORU
+
+@OZET
+- **Anne ölümü:** gebelikte ve sonlanmadan sonraki 42 gün içinde, doğrudan ya da dolaylı, tesadüfi olmayan nedenle ölüm. **Gebeliğe bağlı ölüm:** aynı sürede her nedenle (kazalar dahil). **Geç anne ölümü:** 42 gün-1 yıl arası obstetrik nedenli ölüm.
+- **Doğrudan:** obstetrik komplikasyon, müdahale, ihmal, yanlış tedavi. **Dolaylı:** önceden var olan ya da gebelikte gelişen hastalığın gebelikle ağırlaşması (kalp, kanser, tüberküloz, sıtma, kan hastalıkları).
+- **Anne ölüm oranı** (yüz bin canlı doğumda) en çok kullanılan göstergedir ve bir gebeliğin riskini gösterir; **hız** (yüz bin doğurgan çağ kadında) doğurganlığı da yansıtır.
+- Türkiye: 208 (1975) → 38,3 (2004-06) → 14,6 (2018) → **13,5 (2023).** Kırsalda risk kentin ~3 katı; yaşla artar. İsteğe bağlı düşük 1983'te yasallaştı.
+- Ölümlerin **%80'i doğrudan;** doğrudanlarda **kanama** birinci, erken gebelik ölümleri son; dolaylılarda **dolaşım sistemi** birinci; tesadüfilerde **trafik kazası** birinci.
+- Ölümler en sık **doğum sonrası** (%54) ve **ikinci basamak** kuruluşlarda; doğumlar en sık ikinci basamakta, birinci basamakta ~%3.
+- Ölümlerin **~üçte ikisi önlenebilir;** en büyük etmen **hane halkı** (sorunun tanınması ve karar vermede gecikme). Üç gecikme: karar verme, ulaşma, hizmet alma.
+- Güvenli Annelik: DSÖ, **Nairobi 1987;** Türkiye **1994.** Anne-Bebek Paketi: aile planlaması, tetanoz bağışıklaması, CYBE/HIV önleme, demir-folat, temiz doğum, canlandırma, hipotermi önleme, erken ve yalnız anne sütü, kordon ve göz bakımı. D vitamini, folat, bebeğe tetanoz, Mg-çinko, topuk kanı **pakette yok.**
+@/OZET
+
+@SORULAR

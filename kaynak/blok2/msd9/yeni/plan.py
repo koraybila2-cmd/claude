@@ -33,7 +33,7 @@ P = [
  ("2.1", "Doğum öncesi bakımın amacı ve izlem takvimi", ["2026-5"], "var", "Birinci basamakta gebe izlemleri"),
  ("2.2", "Riskli gebelik", [], "var", "Birinci basamakta gebe izlemleri"),
  ("2.3", "İlk izlem: öykü, muayene, laboratuvar ve destek", [], "var", "Birinci basamakta gebe izlemleri"),
- ("2.4", "Gebelikte tetanoz aşılaması", ["2025-5"], "var", "Birinci basamakta gebe izlemleri"),
+ ("2.4", "Gebelikte tetanoz aşılaması", ["2025-5"], "kismen", "Gebe izlemi: ilk doz zamanı var, 5 dozluk aralıklar yok"),
  ("2.5", "Sonraki izlemler, tehlike işaretleri ve sevk", ["2022-23-4"], "var", "Birinci basamakta gebe izlemleri"),
  ("3.1", "Erken gebeliğin fizyolojik temeli", ["2019-2-20"], "kismen", "hCG ve progesteron var; servikal mukus yok"),
  ("3.2", "Abortus: tanım, sınıflama ve klinik türler", ["2026-15", "2022-23-20", "2022-23-21", "2025-25"], "var", "Erken gebelik kanamaları"),

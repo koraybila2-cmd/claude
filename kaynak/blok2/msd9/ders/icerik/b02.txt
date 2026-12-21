@@ -1,0 +1,290 @@
+# 2 | Birinci basamakta gebe izlemi | s2
+@KANCA Doğum öncesi bakım almamış annelerin doğumda ölme olasılığı daha yüksektir, daha çok düşük doğum ağırlıklı bebek doğururlar ve bebekleri ilk haftalarda daha sık ölür. Gebe izlemi pahalı bir teknoloji değildir: bir tansiyon aleti, bir idrar çubuğu, bir mezura, bir hemoglobin ölçümü ve doğru sorulmuş birkaç soru. || Modül 9 · Birinci basamakta gebe izlemleri ve riskli gebelikler sunumu (Özşahin)
+@KAVRAMLAR
+DÖB | Doğum öncesi bakım: gebeliğin, sağlıklı gidişi doğrulamak ve sorunları erken yakalamak için sağlık çalışanınca belirli aralıklarla izlenmesi. Birinci basamakta aile hekimi ve aile sağlığı elemanı (ebe, hemşire) tarafından yürütülür.
+Gebelik haftası | Gebeliğin süresi; son adetin ilk gününden (SAT) itibaren sayılır. Döllenme bundan yaklaşık iki hafta sonra olduğu için "gebelik haftası" embriyonun gerçek yaşından iki hafta fazladır. Normal gebelik yaklaşık 40 haftadır.
+Trimester | Gebeliğin üçe bölünmüş dönemleri: birinci trimester 0-13 hafta, ikinci 14-27 hafta, üçüncü 28 hafta-doğum.
+Gravida ve parite | **Gravida:** bu gebelik dahil toplam gebelik sayısı. **Parite:** daha önceki doğum sayısı (gebeliğin 20. haftasından sonra sonlanan gebelikler; ikizler tek doğum sayılır). İlk kez gebe olan kadın primigravida, çok doğum yapmış kadın multipardır.
+Naegele formülü | Son adet tarihinden tahmini doğum tarihini hesaplama kuralı: SAT + 7 gün − 3 ay (+1 yıl).
+Fundus yüksekliği | Uterusun en üst noktası (fundus) ile simfiz pubisin üst kenarı arasındaki mezura ile ölçülen uzaklık. 20. haftadan sonra santimetre olarak yaklaşık gebelik haftasına eşittir.
+FKS | Fetüs kalp sesi; normalde dakikada 120-160 atım (güncel kaynaklarda 110-160).
+El Doppleri | Ses dalgalarını gönderip fetüs kalbinden yansıyan dalgaların frekans değişimini sese çeviren cep aleti; FKS'yi fetal stetoskoptan çok daha erken duyurur.
+Rh uygunsuzluğu | Rh(D) antijeni taşımayan (Rh negatif) annenin, Rh pozitif fetüsün kan hücrelerine karşı antikor geliştirmesi. Antikorlar sonraki gebeliklerde plasentayı geçip fetüsün eritrositlerini yıkar (fetal hemolitik hastalık).
+İndirekt Coombs testi | Annenin serumunda eritrositlere karşı serbest antikor (ör. anti-D) olup olmadığını gösteren test. Pozitifse anne duyarlanmıştır.
+Asemptomatik bakteriüri | Belirti olmadan idrarda anlamlı sayıda bakteri bulunması.
+Proteinüri | İdrarda normalden fazla protein bulunması; gebelikte günde 300 mg ve üstü ya da test çubuğunda en az (+) anlamlı kabul edilir.
+Td aşısı | Tetanoz ve difteri toksoidlerini birlikte içeren erişkin aşısı. Toksoid, hastalık yapma gücü kimyasal olarak yok edilmiş ama bağışıklık uyarma gücünü koruyan bakteri toksinidir.
+Leopold manevraları | Gebenin karnını dört aşamada elle muayene ederek fetüsün duruşunu, gelen kısmını ve sırtının yerini bulma yöntemi.
+Sevk | Hastanın, kendi basamağında karşılanamayan bir gereksinim için bir üst basamağa yönlendirilmesi.
+@/KAVRAMLAR
+
+## 2.1 Doğum öncesi bakımın amacı ve izlem takvimi
+**Gebeleri neden izleriz?** Gebelik çoğu kadında sorunsuz geçer; ama komplikasyonların büyük kısmı, ortaya çıkmadan önce sessiz bir dönem geçirir. Preeklampsi önce yalnızca tansiyon ve idrar proteinindeki artışla, anemi yalnızca düşük hemoglobinle, idrar yolu enfeksiyonu yalnızca bakteriüriyle kendini belli eder; kadın kendini iyi hisseder. Sunum, doğum öncesi bakım almamış annelerin, alan annelere göre ==doğumda daha fazla ölüm riski taşıdığını, daha fazla düşük doğum ağırlıklı bebek doğurduğunu ve bebeklerinin perinatal dönemde (gebeliğin 22. haftasından doğum sonrası 7. güne kadar) ölme olasılığının daha yüksek olduğunu== vurgular.
+
+DÖB'ün üç amacı vardır:
+1. **Riskli gebeliklerin erken dönemde belirlenmesi:** Kimin daha yakın izlenmesi, kimin doğumunu donanımlı bir merkezde yapması gerektiği baştan belirlenir (2.2).
+2. **Gebelik komplikasyonlarının erken tanısı ve tedavisi:** Her izlemde tansiyon, idrar, hemoglobin ve fetüsün büyümesi kontrol edilir; sorun belirti vermeden yakalanır.
+3. **Özel bakım gerektiren durumlarda gebenin uygun merkeze sevk edilmesi:** Birinci basamak her sorunu çözemez; ama doğru zamanda doğru yere gönderebilir. Bu, Bölüm 1'deki ikinci ve üçüncü gecikmeleri (1.5) kısaltır.
+
+### Kaç kez izlenmeli?
+Ülkemizde ve dünyada yerleşik rutin uygulama, gebeyi ==32. haftaya kadar ayda bir, 32-36. haftalar arasında iki haftada bir, 36. haftadan sonra her hafta, 41. haftadan sonra üç günde bir== görmektir; bu da toplam **yaklaşık 12-15 izlem** eder. Sıklığın gebelik ilerledikçe artmasının nedeni, ciddi komplikasyonların (preeklampsi, fetüsün büyüme geriliği, plasental sorunlar, erken doğum eylemi) çoğunun son trimesterde ortaya çıkması ve hızla ilerlemesidir. 41. haftadan sonra plasentanın işlevi azalmaya başlar ve gün aşımı fetüs için risk taşır; bu yüzden aralık üç güne iner.
+
+Sağlık Bakanlığı'nın Doğum Öncesi Bakım Yönetim Rehberi ise birinci basamakta, riski olmayan bir gebe için **en az dört izlem** tanımlar ve her birinin zamanını ve içeriğini belirler:
+
+|= Sağlık Bakanlığı rehberine göre en az dört doğum öncesi izlem
+|% 18 22 60
+| İzlem | Zaman | Öne çıkan işler
+| **1. izlem** | ==İlk 14 hafta içinde== | Ayrıntılı öykü, gebeliğin doğrulanması ve tahmini doğum tarihi, risk değerlendirmesi, temel laboratuvar (idrar, hemoglobin, kan grubu ve Rh, HBsAg), demir ve tetanoz planı
+| **2. izlem** | 18-24. hafta | Tehlike işaretleri, fundus yüksekliği, FKS, glukoz tarama testi, temel obstetrik ultrasonografi, Rh negatif annede indirekt Coombs
+| **3. izlem** | 30-32. hafta | Ödemin yeri (üst vücutta ödem), çoğul gebelik şüphesi, hemoglobin
+| **4. izlem** | 36-38. hafta | Leopold manevralarıyla gelen kısım ve pozisyon, makat şüphesi, obstetrik vajinal muayene, doğum yeri planı
+
+İlk izlemin **en geç 14. haftaya kadar** yapılmasının nedeni, bu dönemde yapılabilecek işlerin daha sonra yapılamamasıdır: gebelik haftası en doğru biçimde erken dönemde belirlenir; kronik hastalığı olan bir kadının ilaçları (ör. bazı antiepileptikler, ACE inhibitörleri) organ gelişimi sürerken değiştirilebilir; anemi, bakteriüri ve Rh uygunsuzluğu erkenden yakalanır. "İlk izlem 16. haftada yapılmalıdır" ifadesi bu yüzden yanlıştır.
+
+@BIL Dört mü, sekiz mi? | DSÖ 2016'da, dört izlemli eski modeli yeterli bulmayarak en az **sekiz temas** önerdi (ilki 12. haftaya kadar, sonra 20, 26, 30, 34, 36, 38 ve 40. haftalarda). Gerekçe, son trimesterdeki seyrek izlemin ölü doğumları kaçırmasıydı. Sunum ve sınav, Türkiye rehberindeki "en az dört izlem" çerçevesini kullanır.
+
+## 2.2 Riskli gebelik
+**Riskli (yüksek riskli) gebelik,** anne ya da fetüs için kötü sonuç olasılığının toplum ortalamasından yüksek olduğu gebeliktir. Riskli gebelik "kötü sonuçlanacak gebelik" demek değildir; daha sık izlenmesi, bazı testlerin eklenmesi ve doğumun donanımlı bir merkezde planlanması gereken gebelik demektir. Sunum risk etmenlerini üç grupta toplar.
+
+### Anneye bağlı etmenler
+Her etmenin arkasında belirli bir mekanizma vardır; listeyi ezberlemek yerine "bu etmen hangi komplikasyonu artırır?" diye okumak kalıcı olur.
+
+|= Anneye bağlı risk etmenleri ve nedenleri
+|% 30 70
+| Etmen | Neden risklidir?
+| **Yaş 18'in altında** | Pelvis kemikleri büyümesini tamamlamamıştır, sefalopelvik uyumsuzluk (bebeğin başının pelvisten geçememesi) ve uzamış doğum sıklaşır; preeklampsi, anemi ve erken doğum daha sıktır; gebelik çoğu zaman planlanmamış ve geç fark edilmiştir.
+| **Yaş 35'in üstünde** | Yumurtalardaki kromozom ayrılma hataları yaşla artar (Down sendromu ve öteki trizomiler, düşük); kronik hipertansiyon, diyabet ve miyom sıklaşır.
+| **Boy 152 cm'nin altında** | Kısa boy dar pelvisin göstergesi olabilir; sefalopelvik uyumsuzluk riski artar.
+| **Kilo 45 kg'ın altında** | Yetersiz beslenmenin göstergesidir; düşük doğum ağırlıklı bebek ve anemi riski artar.
+| **Kilo 85 kg'ın üstünde (VKİ 30'un üstünde)** | İnsülin direnci gestasyonel diyabeti, endotel işlev bozukluğu preeklampsiyi artırır; iri bebek (makrozomi), sezaryen, tromboemboli ve yara enfeksiyonu sıklaşır.
+| **Rahim anomalileri** (çift uterus, septalı uterus, miyoma uteri) | Uterus boşluğu küçük ya da biçimi bozuktur; düşük, erken doğum ve anormal geliş artar (3.4).
+| **Kötü sosyoekonomik durum, mental retardasyon, kötü beslenme** | Bakıma geç ve seyrek başvurulur, tehlike işaretleri fark edilmez (birinci gecikme, 1.5); anemi ve enfeksiyon sıklaşır.
+| **Multiparite** (çok doğum yapmış olmak) | Her gebelikte gerilen uterus kası doğumdan sonra iyi kasılamaz; doğum sonu kanama (atoni), plasenta previa ve anormal geliş artar.
+| **Ektopik gebelik öyküsü** | Tüp hasarı sürer; yeni gebeliğin yine tüpe yerleşme olasılığı artar (4.2).
+| **Önceki doğumlarla ilgili sorunlar, önceki gebelik komplikasyonları** (preeklampsi, eklampsi) | Pek çok komplikasyon sonraki gebelikte tekrarlama eğilimindedir (7.3).
+| **Kronik tıbbi hastalıklar** | Kalp-damar, böbrek, karaciğer, akciğer, tiroit hastalıkları, diyabet, epilepsi, kan ve bağışıklık sistemi hastalıkları, genetik hastalıklar ve enfeksiyonlar; gebeliğin yükü hastalığı ağırlaştırır (dolaylı anne ölümü, 1.4), hastalık ya da ilacı fetüsü etkiler.
+| **Önceden geçirilmiş jinekolojik ameliyat ya da sezaryen** | Uterus duvarındaki skar doğumda yırtılabilir (uterus rüptürü); plasenta skar üzerine anormal yapışabilir.
+| **Genetik anomali öyküsü olan akraba evliliği** | Aynı çekinik geni taşıma olasılığı artar; çekinik kalıtılan hastalıklar ortaya çıkar.
+| **Alkol, sigara, madde kullanımı** | Sigara plasentada damar daralması ve karbonmonoksit ile fetüsün büyümesini geriletir; alkol fetal alkol sendromuna yol açar.
+| **Tekrarlayan gebelik kaybı** | Altta yatan neden (antifosfolipit sendromu, uterus anomalisi, kromozom yeniden düzenlenmesi) sürmektedir (3.6).
+
+### Bebeğe bağlı etmenler
+- **Kan uyuşmazlıkları:** Rh negatif annenin Rh pozitif fetüse karşı duyarlanması (2.5).
+- **İkiz ve çoğul gebelikler:** Erken doğum, preeklampsi, anemi ve doğum sonu kanama artar; uterus aşırı gerildiği için erken kasılır.
+- **Makat ya da yan geliş:** Fetüsün baş dışında bir kısmının doğum kanalına ilerlemesi; normal doğum güçleşir ya da olanaksızlaşır.
+- **Ultrasonografide bebeğin normalden iri ya da küçük olması** ve **normal dışı görünüm** (yapısal anomali).
+
+### Gebelik sırasında ortaya çıkabilecek sorunlar
+Başlangıçta riski olmayan bir gebelik de izlem sırasında riskli hâle gelebilir. Sunumun listesi: preeklampsi ve eklampsi (Bölüm 7), gestasyonel diyabet, enfeksiyonlar (Bölüm 8), pıhtılaşma bozuklukları (tromboflebit), plasenta sorunları (plasenta previa, plasentanın erken ayrılması, plasenta tümörleri; Bölüm 5 ve 6), erken doğum eylemi (Bölüm 11), zarların erken yırtılması, gün aşımı (tahmini doğum tarihi geçmesine rağmen doğumun olmaması), amniyon sıvısının az (oligohidramniyos) ya da çok (polihidramniyos) olması, anormal ikili-üçlü-dörtlü tarama testleri (β-hCG, AFP, serbest estriol, inhibin-A), yüksek alfa-fetoprotein, doğumsal anomaliler, gelişme bozuklukları ve çoğul gebelik.
+
+@AKILDA Risk etmeni bir etiket değil, bir plandır | Bir gebe "riskli" diye işaretlendiğinde amaç onu korkutmak değil, hangi komplikasyonun beklendiğini bilmektir: 16 yaşındaki gebede tansiyon ve hemoglobin, 38 yaşındakinde tarama testleri ve glukoz, multiparda doğum sonu kanama hazırlığı, önceki sezaryenlide doğum yeri planı öne çıkar.
+
+## 2.3 İlk izlem: öykü, muayene, laboratuvar ve destek
+İlk izlem en uzun izlemdir; çünkü sonraki bütün izlemlerin karşılaştırma noktası burada kurulur. Dört bölümü vardır: öykü, fizik muayene, laboratuvar ve destek-danışmanlık.
+
+### Öykü
+**Kişisel ve sosyal bilgiler.** Kimlik ve iletişim bilgileri, yaş, medeni hal (bekâr ya da dul anne sosyal destekten yoksun olabilir), akraba evliliği ve derecesi (birinci derece: kardeş çocukları arasında; ikinci derece: kardeş torunları arasında), evin tipi, büyüklüğü ve hane halkı sayısı, tuvalet ve su kaynağı, elektrik ve ısınma, eğitim düzeyi, ekonomik kaynaklar, kadının ve eşinin mesleği ve çalışma durumu, en yakın sağlık kuruluşuna uzaklık, ulaşım koşulları ve sosyal güvence. Bu soruların klinikle ilgisi şudur: uzaklık ve ulaşım ikinci gecikmeyi, eğitim ve ekonomik durum birinci gecikmeyi öngörür (1.5); su ve tuvalet koşulları enfeksiyon riskini gösterir.
+
+**Tıbbi öykü.** Kronik hastalıklar (diyabet, hipertansiyon, kalp ve böbrek hastalığı, epilepsi, tiroit hastalığı), geçirilmiş ya da süren enfeksiyonlar (tüberküloz, bruselloz, parazitozlar), CYBE öyküsü, madde bağımlılığı, toprak ya da benzeri maddeleri yeme (pika; çoğunlukla demir eksikliğinin işaretidir), psikiyatrik hastalık, kan nakli, talasemi taşıyıcılığı, geçirilmiş ameliyatlar (özellikle uterusa yapılanlar: histerotomi, miyomektomi), ilaç alerjisi, aile öyküsü (diyabet, tekrarlayan fetal anomali, çift yumurta ikizi), sürekli kullanılan ilaçlar (antiepileptik, insülin, antihipertansif) ve gebelikten önce kullanılan aile planlaması yöntemi.
+
+**Obstetrik öykü.** Gravida, parite, yaşayan çocuk sayısı, son gebeliğin sonlanma tarihi ve yeri sorulur. Sonra her gebelik tek tek ele alınır: doğumu kim, nerede yaptı; gebelik nasıl ve kaçıncı haftada sonlandı (canlı doğum, ölü doğum, kendiliğinden ya da isteyerek düşük, ektopik, mol gebelik); bebek ya da çocuk ölümü ve nedeni; erken doğum (37. haftadan önce); geç doğum (tahmini doğum tarihinden iki hafta ya da daha sonra); ikiz gebelik; tekrarlayan birinci ve ikinci trimester düşükleri; gebelikte, doğumda ve doğum sonrasında yaşanan komplikasyonlar (kanama, preeklampsi-eklampsi, gestasyonel diyabet, tromboz, plasentanın erken ayrılması, plasenta previa, anormal geliş, uzamış eylem, üçüncü derece perine yırtığı, plasentanın elle çıkarılması, sepsis, depresyon, meme absesi); doğumun şekli (normal, sezaryen, forseps ya da vakum); önceki bebeklerle ilgili sorunlar (hidrops fetalis, canlandırma gereksinimi, kromozom anomalisi ya da malformasyon, düşük doğum ağırlığı, intrauterin gelişme geriliği, makrozomi), bebeklerin cinsiyeti, doğum ağırlığı, anne sütü alma süresi ve **tetanoz toksoidi aşılarının** sayısı ve tarihleri.
+
+**Mevcut gebelik öyküsü.** En önemli bilgi **son adet tarihidir (SAT, son adetin ilk günü).** Tahmini doğum tarihi ==Naegele formülüyle hesaplanır: SAT − 3 ay + 7 gün== (yıl gerekiyorsa bir artırılır). Örnek: SAT 10 Mart 2026 ise 10 Mart + 7 gün = 17 Mart; 3 ay geri = 17 Aralık; tahmini doğum tarihi 17 Aralık 2026'dır. Formül 28 günlük düzenli döngü varsayar; adetleri düzensiz kadında gebelik haftası SAT ile uyumsuz olabilir. SAT bilinmiyorsa ilk gebelik testi tarihi, gebelikten ilk şüphelenilen tarih ve fetüs hareketlerinin ilk hissedildiği tarih yardımcı olur (en güvenilir yöntem erken ultrasonografidir). Ayrıca adetlerin düzeni, gebelik yakınmaları (bulantı-kusma, aşırı tükürük salgısı, pika, sık idrara çıkma, meme hassasiyeti, kabızlık, mide yanması, bacak krampları, nefes darlığı, çarpıntı, halsizlik), tehlike işaretlerine ait yakınmalar, alışkanlıklar (sigara, alkol, madde) ve kullanılan ilaçlar sorulur.
+
+### Fizik muayene
+- **Boy ve kilo:** Başlangıç vücut kitle indeksi, sonraki kilo alımının değerlendirilmesi için gerekir.
+- **Kan basıncı ve nabız:** ==Sistolik basıncın 140, diyastolik basıncın 90 mmHg'nin altında olması normaldir.== İlk izlemdeki değer, sonraki izlemlerdeki yükselmenin karşılaştırılacağı başlangıç değeridir (2.5).
+- **Ciddi anemi bulguları:** El tırnaklarında, konjonktivada ve ağız mukozasında solukluk, nefes almakta güçlük, dakikada 30'un üzerinde solunum.
+- **Tehlike işaretleri:** Nefes darlığı, öksürük, yüksek ateş.
+- **Göğüs ve kalp oskültasyonu, pretibial ödem muayenesi.**
+- **Vajinal muayene:** Gebelik haftası ile uterus büyüklüğünün uyumunu değerlendirmek için; belirtisi olan CYBE varsa değerlendirilir.
+- **Fetüs kalp sesleri:** ==FKS fetal stetoskopla 16-20. haftadan, el Doppleri ile 10-12. haftadan itibaren duyulabilir.== Fark, iki aletin çalışma ilkesinden gelir: fetal stetoskop (Pinard) yalnızca kalbin mekanik sesini kulağa iletir, bu yüzden ses ancak kalp yeterince büyüyüp uterus karın duvarına yaklaşınca duyulur; el Doppleri ise ses dalgalarının hareket eden kalp duvarından yansımasını algılar ve çok küçük hareketleri bile sese çevirir.
+- Anneden **bebeğin ilk hareketlerini hissettiği zamanı** kaydetmesi istenir (ilk gebelikte çoğunlukla 18-20., sonrakilerde 16-18. hafta).
+- ==Uterus büyüklüğü ile gestasyonel hafta arasında uyumsuzluk varsa sevk edilir.== Uterus beklenenden büyükse ikiz gebelik, mol gebelik (Bölüm 5), polihidramniyos ya da yanlış tarih; küçükse büyüme geriliği, oligohidramniyos, fetüs ölümü ya da yanlış tarih düşünülür.
+
+### Laboratuvar
+- **İdrar tahlili:** Bakteriüri ve proteinüri açısından test çubuğuyla, mümkünse mikroskopla. Gebelikte progesteron üreterlerin düz kasını gevşetir, büyüyen uterus üreterlere bası yapar; idrar akımı yavaşlar ve bakteriler böbreğe kolay çıkar. Tedavi edilmeyen asemptomatik bakteriüri bu yüzden gebelikte sık olarak piyelonefrite ilerler; piyelonefrit de erken doğumu tetikler. Proteinüri ise preeklampsinin habercisi olabilir.
+- **Kan sayımı ya da hemoglobin-hematokrit:** İlk izlemde ve sonraki bütün izlemlerde bakılır.
+- **Kan grubu:** ==İlk izlemde gebenin ve eşinin kan grubuna Rh uygunsuzluğu açısından mutlaka bakılır.== Eşin kan grubunun gerekmesinin nedeni, eş Rh negatifse fetüsün de Rh negatif olacağı ve uygunsuzluk riskinin bulunmayacağıdır.
+- **HBsAg:** Hepatit B taşıyıcısı annenin bebeğine doğumda virüs geçer; bebeğe doğumdan sonraki ilk 12 saatte hepatit B immünoglobulini ve aşı yapılırsa bulaşın çoğu önlenir. Bunun için annenin durumu doğumdan önce bilinmelidir.
+
+### İlaç desteği, tedavi ve bağışıklama
+- **Demir:** ==16. gebelik haftasından itibaren günde 40-60 mg elementer demir== desteğine başlanır (Sağlık Bakanlığı Gebelere Demir Destek Programı; doğumdan sonra üç ay sürer). Demir gereksinimi ikinci trimesterden sonra, artan kan hacmi ve fetüsün depolaması nedeniyle belirgin artar; ilk trimesterde bulantıyı artırabildiği için rutin destek 16. haftada başlatılır.
+- **Tetanoz toksoidi ile aşılama** yapılır (ayrıntısı 2.4).
+- **İdrar yolu enfeksiyonu ve diğer enfeksiyonlar** tedavi edilir. ==İdrar yolu enfeksiyonu tedavisinin ardından kontrol izlemde enfeksiyon hâlâ sürüyorsa bir üst basamağa sevk edilir.==
+- Türkiye'nin ulusal programlarında ayrıca gebelere **D vitamini desteği** (12. haftadan itibaren) vardır; gebelikten önce başlanan **folik asit** nöral tüp defekti riskini azaltır. Bunlar DSÖ'nün Anne-Bebek Paketi'nde değil, ulusal programlarda yer alır (1.6).
+
+### Danışmanlık ve tehlike işaretleri
+Gebeye danışmanlık verilmesi gereken konular: beslenme ve diyet, fiziksel aktivite ve çalışma koşulları, gebelikte cinsel yaşam, hijyen ve vücut bakımı, ağız ve diş sağlığı, sigara-alkol-madde kullanımı, ilaç kullanımı ve tetanoz bağışıklaması.
+
+Danışmanlığın en önemli parçası **gebelikte tehlike işaretleridir;** çünkü izlemler arasındaki haftalarda sorunu ilk fark edecek kişi gebenin kendisidir. Gebe şunlardan biri olduğunda beklemeden sağlık kuruluşuna başvurmalıdır:
+
+|= Gebelikte tehlike işaretleri ve neyi düşündürdükleri
+|% 38 62
+| Tehlike işareti | Neyi düşündürür?
+| **Vajinal kanama** | Erken gebelikte düşük, ektopik gebelik, mol; geç gebelikte plasenta previa ya da plasentanın erken ayrılması (Bölüm 3-6)
+| **Konvülziyon (kasılma nöbeti)** | Eklampsi (7.5)
+| **Baş ağrısıyla birlikte görme bozukluğu** | Ağır preeklampsi (beyin damarlarında ödem ve spazm)
+| **Ateş ve/veya ciddi güçsüzlük** | Enfeksiyon (piyelonefrit, koryoamniyonit, sepsis)
+| **Ciddi karın ağrısı** | Ektopik gebelik, plasentanın erken ayrılması, preterm eylem, HELLP'te sağ üst kadran ağrısı
+| **Solunum güçlüğü veya sık solunum** | Ağır anemi, kalp yetmezliği, pulmoner emboli
+| **Suyunun gelmesi** | Zarların erken yırtılması; enfeksiyon ve erken doğum riski
+| **Yüz, el ve bacaklarda şişme** | Preeklampsi
+| **Fetüs hareketlerinin hissedilmemesi** (ikinci izlemden itibaren sorgulanır) | Fetüsün sıkıntıda olması ya da ölümü
+
+@KLINIK İlk izlemde atlanmaması gerekenler | Tahmini doğum tarihi (Naegele) ve gebelik haftası;; Kan basıncının başlangıç değeri;; Gebenin ve eşinin kan grubu ve Rh'si;; İdrarda bakteriüri ve proteinüri;; Hemoglobin ve HBsAg;; Tetanoz aşı öyküsü ve ilk doz planı;; Tehlike işaretlerinin gebeye öğretilmesi
+
+## 2.4 Gebelikte tetanoz aşılaması
+**Neden gebeye aşı?** Yenidoğan tetanozu, *Clostridium tetani* sporlarının doğumda kesilen göbek kordonuna (temiz olmayan aletle kesme, kordona toprak, kül, hayvan dışkısı sürme gibi geleneksel uygulamalar) bulaşmasıyla gelişir. Bakterinin ürettiği tetanospazmin, omurilikteki inhibitör nöronlardan salınan GABA ve glisin salınımını engeller; kaslar sürekli kasılır. Bebek yaşamın ilk iki haftasında emmeyi bırakır, ağzını açamaz (trismus), sonra yaygın kasılmalar başlar; ölüm hızı çok yüksektir. Yenidoğanı korumanın en etkili yolu **anneyi aşılamaktır:** annenin oluşturduğu IgG sınıfı antitoksin antikorları plasentadan geçer ve bebeği doğumdan sonraki ilk haftalarda korur. Aynı antikorlar anneyi de, düşük ya da doğum sonrasında gelişebilecek anne tetanozuna karşı korur. Bebeğe doğumda tetanoz aşısı yapılmaz; bebeğin kendi aşılaması iki aylıkta karma aşılarla başlar (1.6).
+
+**Ne zaman başlanır?** Sunuma göre ==tetanoz bağışıklaması 12. haftadan itibaren yapılabilir; gebenin geç tespit edilebileceği düşünülürse 4. ayda veya ilk izlemde birinci dozun yapılması uygundur.== Aşı takvimine uygun olarak diğer dozlarla devam edilir. Toksoid canlı bir aşı olmadığı için gebelikte güvenlidir; ilk trimesterin beklenmesinin nedeni, organ gelişimi sırasında gereksiz hiçbir müdahalede bulunmama ilkesidir. İkinci izlemde (18-24. hafta) birinci ve ikinci dozların yapılıp yapılmadığı kontrol edilir.
+
+**Beş dozluk takvim.** Türkiye'de gebelere bugün tetanoz-difteri (Td) aşısı yapılır. Hiç aşılanmamış ya da aşı durumu bilinmeyen bir gebede şema şöyledir:
+
+|= Doğurgan çağ kadınlarında ve gebelerde tetanoz (Td) aşı şeması
+|% 14 46 40
+| Doz | Zaman | Sağladığı koruma süresi
+| **1. doz** | ==Gebeliğin 4. ayında== ya da ilk karşılaşmada | Koruma sağlamaz (yalnızca bağışıklık belleğini başlatır)
+| **2. doz** | ==1. dozdan en az 4 hafta sonra== | 3 yıl
+| **3. doz** | ==2. dozdan en az 6 ay sonra== | 5 yıl
+| **4. doz** | ==3. dozdan en az 1 yıl sonra== | 10 yıl
+| **5. doz** | ==4. dozdan en az 1 yıl sonra== | Doğurgan çağ boyunca (yaklaşık 20 yıl ve üstü)
+
+Toplam ==beş doza tamamlanır.== Aralıkların mantığı bağışıklık belleğinin olgunlaşmasıdır: ilk iki doz arasındaki dört hafta, birincil yanıtın oluşması için gereken en kısa süredir; sonraki dozlar arasındaki uzayan aralıklar, bellek B hücrelerinin olgunlaşmasına ve her yeni dozda daha güçlü, daha uzun süren bir antikor yanıtı oluşmasına izin verir. Bu yüzden **ikinci doz doğumdan en az iki hafta önce** yapılmış olmalıdır; yoksa antikorlar bebeğe geçecek düzeye ulaşmaz.
+
+Önceki gebeliklerinde ya da çocuklukta aşılanmış kadında şema baştan başlatılmaz, kaldığı dozdan sürdürülür; çünkü bağışıklık belleği yıllar sonra da yeni bir dozla uyarılabilir. Kaç doz yapıldığı belgelenemiyorsa kadın hiç aşılanmamış kabul edilir ve **birinci dozdan başlanarak** beş doz tamamlanır; "dört doz yeterlidir" diye bir kural yoktur.
+
+@DIKKAT Tetanoz aşısı şıkları | Doğru şema: 4. ay → 4 hafta → 6 ay → 1 yıl → 1 yıl; toplam 5 doz.;; "İlk trimesterde tek doz yeterli", "6. ayda ilk doz, toplam 3 doz", "gebelik bittikten sonra başla" ve "2'şer ay arayla 3 doz" şıkları yanlıştır.;; Dozlar gebelik aylarına (3., 6., 9. ay) bağlanmaz; bir önceki dozdan geçen süreye bağlanır.;; Aşı anneye yapılır; bebeğe doğumda tetanoz aşısı yapılmaz.
+
+## 2.5 Sonraki izlemler, tehlike işaretleri ve sevk
+Sonraki üç izlemin iskeleti aynıdır: son izlemden bu yana olan yakınmalar ve tehlike işaretleri sorulur, kilo-tansiyon-nabız ölçülür, anemi bulgularına bakılır, uterus ve fetüs değerlendirilir, idrar ve hemoglobin tekrarlanır, demir desteği sürdürülür ve sevk ölçütleri gözden geçirilir. Her izlemin kendine özgü eklemeleri vardır.
+
+### İkinci izlem (18-24. hafta)
+- **Tehlike işaretleri** sorgulanır; bu izlemden itibaren listeye **fetüs hareketlerinin hissedilmemesi** eklenir. Demir dışında alınan ilaçlar ve demirle ilgili yakınmalar (kabızlık, mide yakınmaları) sorulur.
+- **Fundus yüksekliği** ölçülür ve kaydedilir. 20. haftadan sonra fundus-simfiz uzaklığı (cm) yaklaşık gebelik haftasına eşittir (kabaca: 12. haftada simfizin hemen üstü, 20. haftada göbek hizası, 36. haftada ksifoit çıkıntı). ==Beklenenle arasında 4 cm fark varsa sevk edilir.==
+- **Ödem:** Gebeliğin son aylarında ayaklarda, büyüyen uterusun alt ekstremite toplardamarlarına basısı ve hidrostatik basınç nedeniyle ödem olabilir; bu fizyolojiktir.
+- **Vajinal muayene** yalnızca karın ağrısı olan gebelerde yapılır. Suyu gelen ve kanaması olan gebeye ise **spekulum muayenesi** yapılır ve bu hastalar ikinci basamakta izlenir; kanaması olan gebede parmakla muayene, plasenta previa varsa ağır kanamayı tetikleyebilir (6.1).
+- **FKS** uygun teknikle değerlendirilir: ==dakikada 120-160 atım== olmalıdır.
+- **Laboratuvar:** İdrar (bakteriüri, proteinüri), her izlemde hemoglobin; ilk izlemde bakılmadıysa kan grubu.
+- **Rh uygunsuzluğu:** ==Anne Rh negatif, baba Rh pozitif ise indirekt Coombs testi yapılır. Sonucu negatif olanlar birinci basamakta, pozitif olanlar ikinci basamakta izlenir.== Mantığı şudur: negatif test annenin henüz duyarlanmadığını gösterir; bu anne birinci basamakta izlenir ve duyarlanmayı önlemek için 28. haftada ve doğumdan sonra (bebek Rh pozitifse) anti-D immünoglobulin yapılır. Pozitif test annede anti-D antikorlarının oluştuğunu, yani fetüsün eritrositlerinin yıkılma tehlikesinde olduğunu gösterir; bu durumda fetal anemi Doppler ile izlenmelidir ve bu birinci basamağın işi değildir.
+- **Glukoz tarama testi** (sağlık kuruluşunda yapılamıyorsa üst basamağa yönlendirilir) ve **temel obstetrik ultrasonografi** önerilir: fetüs sayısı, kalp atımı, biyometrik ölçümler, plasentanın yeri ve amniyon sıvısı miktarı değerlendirilir.
+- Tetanoz aşısının birinci ve ikinci dozlarının yapılıp yapılmadığı kontrol edilir.
+
+### Üçüncü izlem (30-32. hafta)
+İkinci izlemin işleri tekrarlanır, ayrıca meme muayenesi yapılır, varis ve tromboflebit bulgularına bakılır. Bu izlemde **ödemin yeri** önem kazanır: alt ekstremitedeki ödem çoğu zaman fizyolojiktir; ==vücudun üst kısmında (ellerde, göz kapaklarında) ödem görülmesi preeklampsinin ilk belirtisi olabilir.== Fark, mekanizmadan gelir: bacak ödemi yerçekimi ve toplardamar basısıyla açıklanır; el ve yüz ödemi ise yerçekimine karşı biriktiği için damar geçirgenliğinin yaygın biçimde arttığını, yani endotel hasarını düşündürür (7.2).
+
+### Dördüncü izlem (36-38. hafta)
+Karın ağrısı ve kasılmalar da sorgulanır; tehlike işaretlerine **kostovertebral açı hassasiyeti** (piyelonefrit) eklenir. Uterus yüksekliği ölçülür, **Leopold manevralarıyla** fetüsün gelen kısmı ve pozisyonu belirlenir, çoğul gebelik karın palpasyonu ve oskültasyonla aranır. **Obstetrik değerlendirme amaçlı vajinal muayene** yapılır (pelvis yapısı, serviks, gelen kısım). Bu izlemin amacı doğuma hazırlıktır: makat gelişte ya da dar pelviste doğumun nerede ve nasıl yapılacağı planlanır.
+
+### Sevk edilmesi gereken durumlar
+Sevk ölçütleri izlemden izleme az değişir. Birlikte okunduğunda liste şudur:
+
+|= Birinci basamakta gebe izleminde sevk ölçütleri
+|% 40 60
+| Durum | Neden sevk?
+| **Hemoglobinin 7 g/dL ve altında olması** | Ciddi anemi; nedenin araştırılması, parenteral demir ya da kan gerekebilir; doğumdaki kanamaya dayanıksızdır
+| **Kanama ya da lekelenme** | Düşük, ektopik gebelik, plasenta previa, erken ayrılma ayırımı ultrasonografi gerektirir
+| **Preeklampsi belirtileri** | Hipertansiyon: ==140/90 mmHg'nin üzerinde olması ya da başlangıç tansiyonuna göre sistolik basıncın 30, diyastolik basıncın 15 mmHg'den fazla yükselmesi, ve/veya proteinüri== (ayrıntısı 7.4)
+| **Uterus yüksekliğinin beklenen haftaya göre büyük ya da küçük olması** (±4 cm) | İkiz, polihidramniyos, makrozomi ya da büyüme geriliği, oligohidramniyos
+| **Fetüs hareketlerinin hissedilmemesi ya da el Doppleriyle FKS'nin duyulmaması** | Fetüs sıkıntısı ya da ölümü
+| **Önceki izlemde saptanan bakteriürinin tedaviye rağmen sürmesi** | Dirençli etken ya da üriner sistem anomalisi; piyelonefrit riski
+| **Tehlike işaretlerinin varlığı** | 2.3'teki tablo
+| **Gebeliğe eşlik eden sistemik hastalık** (kalp, böbrek, diyabet, astım, tiroit) | Uzman izlemi ve ilaç ayarı
+| **Çoğul gebelik şüphesi** (3. ve 4. izlem) | Doğrulamak ve doğumu planlamak için
+| **Makat prezentasyonu şüphesi** (4. izlem) | Doğumun yeri ve şekli planlanmalıdır
+| **Rh uygunsuzluğunda indirekt Coombs pozitifliği** | Fetal hemolitik hastalık izlemi
+
+Preeklampsi ölçütündeki "başlangıç değerine göre 30/15 mmHg artış" kısmı, gebenin ilk izlemde ölçülen değerini karşılaştırma noktası olarak kullanır; bu yüzden ilk izlemdeki tansiyon ölçümü atlanmamalıdır.
+
+@DIKKAT Preeklampsi tanımındaki sayılar | Sunumdaki ve anahtardaki tanım: 140/90 mmHg'nin üzeri ya da başlangıca göre sistolik 30 / diyastolik 15 mmHg artış, ve/veya proteinüri.;; Sayıların yerini değiştiren şıklar (sistolik 15, diyastolik 30) ve 150/100 ya da 130/80 eşikleri yanlıştır.;; Konvülziyon preeklampsinin değil eklampsinin göstergesidir; tanımda yer almaz.;; Güncel kılavuzlar "başlangıca göre artış" ölçütünü artık kullanmaz; tanı 20. haftadan sonra ≥140/90 ile proteinüri ya da organ hasarı bulgusuna dayanır (7.4; Notlar).
+
+@MIT
+"İlk izlem 16. haftada yapılmalıdır." | İlk izlem en geç 14. haftaya kadar yapılır; 16. hafta demir desteğinin başlama zamanıdır.
+"Fetüs kalbi ancak 20. haftadan sonra duyulur." | Fetal stetoskopla 16-20., el Doppleriyle 10-12. haftadan itibaren duyulur.
+"Gebeye tetanoz aşısı ilk trimesterde tek doz yapılır." | 12. haftadan sonra, pratikte 4. ayda başlanır; 4 hafta, 6 ay, 1 yıl, 1 yıl arayla 5 doza tamamlanır.
+"Aşı durumu bilinmeyen gebeye 4 doz yeterlidir." | Belgelenemeyen aşı yapılmamış sayılır; birinci dozdan başlanır.
+"Bacaklardaki her ödem preeklampsiyi gösterir." | Son aylarda ayak ödemi çoğu zaman fizyolojiktir; el ve göz kapağı ödemi preeklampsiyi düşündürür.
+"Rh negatif her anne ikinci basamakta izlenmelidir." | İndirekt Coombs negatifse birinci basamakta izlenir; pozitifse sevk edilir.
+@/MIT
+
+### Ayırt etme: gebe izleminde sayılar
+|= Sık karıştırılan sayılar
+|% 45 55
+| Bilgi | Değer
+| İlk izlemin en geç zamanı | İlk 14 hafta
+| İzlem sıklığı (rutin) | 32. haftaya kadar ayda bir; 32-36 iki haftada bir; 36 sonrası haftada bir; 41 sonrası 3 günde bir (12-15 izlem)
+| En az izlem (Türkiye rehberi) | 4: ilk 14 hafta, 18-24, 30-32, 36-38
+| FKS'nin duyulduğu hafta | Fetal stetoskop 16-20; el Doppleri 10-12
+| Normal FKS | 120-160/dk
+| Demir desteği | 16. haftadan itibaren 40-60 mg/gün elementer demir
+| Tetanoz ilk doz | 12. haftadan sonra; pratikte 4. ay ya da ilk izlem
+| Sevk gerektiren hemoglobin | 7 g/dL ve altı
+| Sevk gerektiren fundus farkı | 4 cm
+| Preeklampsi eşiği (sunum) | >140/90 ya da başlangıca göre +30 sistolik / +15 diyastolik, ve/veya proteinüri
+
+@YENISORULAR
+@YENISORU
+T: Naegele formülü
+S: Son adet tarihi 20 Ocak 2026 olan, adetleri 28 günde bir düzenli gelen bir kadının tahmini doğum tarihi aşağıdakilerden hangisidir?
+A) 13 Ekim 2026
+B) 27 Ekim 2026
+C) 20 Ekim 2026
+D) 27 Kasım 2026
+E) 13 Kasım 2026
+D: B
+X: B doğrudur. Naegele formülü: SAT + 7 gün − 3 ay (+1 yıl). 20 Ocak 2026 + 7 gün = 27 Ocak 2026; 3 ay geri = 27 Ekim 2025; bir yıl eklenince 27 Ekim 2026.
+X: A yanlıştır: 7 gün eklenmek yerine çıkarılmıştır. C yanlıştır: 7 gün eklenmemiştir. D yanlıştır: 3 ay yerine 2 ay geri gidilmiştir. E yanlıştır: hem gün çıkarılmış hem 2 ay geri gidilmiştir.
+T: Rh uygunsuzluğu
+S: Birinci basamakta izlenen 22 haftalık gebenin kan grubu O Rh negatif, eşininki A Rh pozitiftir. Yapılan indirekt Coombs testi negatiftir. Aşağıdakilerden hangisi doğrudur?
+A) Gebe hemen ikinci basamağa sevk edilmelidir.
+B) Gebe birinci basamakta izlenmeye devam eder.
+C) Eşin Rh pozitif olması fetüsün kesinlikle Rh pozitif olacağını gösterir.
+D) İndirekt Coombs negatifliği fetüsün Rh negatif olduğunu gösterir.
+E) Annede anti-D antikorları oluşmuştur.
+D: B
+X: B doğrudur. Negatif indirekt Coombs testi annenin henüz duyarlanmadığını, serumunda fetüs eritrositlerine karşı antikor bulunmadığını gösterir; bu gebeler birinci basamakta izlenir.
+X: A yanlıştır: sevk ölçütü indirekt Coombs pozitifliğidir. C yanlıştır: Rh pozitif baba heterozigot (Dd) olabilir; fetüs Rh negatif de olabilir. D yanlıştır: test annenin serumundaki antikoru gösterir, fetüsün kan grubunu göstermez. E yanlıştır: antikor oluşsaydı test pozitif olurdu.
+T: Ödemin yeri
+S: 31 haftalık gebede aşağıdaki bulgulardan hangisi preeklampsinin ilk belirtisi olarak en çok kuşku uyandırır?
+A) Akşamları artan, sabah azalan bilateral ayak bileği ödemi
+B) Varis bulunan bacakta tek taraflı hafif ödem
+C) Göz kapaklarında ve ellerde ödem
+D) Uzun süre ayakta kaldıktan sonra pretibial ödem
+E) Bacaklarda kramp
+D: C
+X: C doğrudur. Yerçekimine karşı biriken el ve yüz ödemi, kılcal damar geçirgenliğinin yaygın olarak arttığını, yani preeklampsideki endotel hasarını düşündürür.
+X: A ve D yanlıştır: son trimesterde alt ekstremitede hidrostatik basınç ve uterusun toplardamar basısına bağlı ödem çoğu zaman fizyolojiktir. B yanlıştır: tek taraflı bacak ödemi derin ven trombozunu ya da varisi düşündürür, preeklampsiyi değil. E yanlıştır: bacak krampları sık görülen bir gebelik yakınmasıdır.
+T: Fundus yüksekliği
+S: Son adet tarihine göre 28 haftalık bir gebede fundus-simfiz uzaklığı 34 cm ölçülüyor. Aşağıdakilerden hangisi bu bulgunun nedenleri arasında yer almaz?
+A) İkiz gebelik
+B) Polihidramniyos
+C) Gebelik haftasının yanlış hesaplanması
+D) Oligohidramniyos
+E) Makrozomi
+D: D
+X: D doğrudur (aranan şık). Fundus beklenenden (yaklaşık 28 cm) 6 cm büyüktür; oligohidramniyos uterusu beklenenden küçük gösterir.
+X: A, B, C ve E uterusu beklenenden büyük gösteren nedenlerdir: fazla fetüs, fazla amniyon sıvısı, gebeliğin gerçekte daha ileri olması ve iri bebek. 4 cm'den büyük fark sevk nedenidir.
+T: Tehlike işaretleri
+S: Aşağıdakilerden hangisi gebeye öğretilmesi gereken, beklemeden sağlık kuruluşuna başvurmayı gerektiren tehlike işaretlerinden biri değildir?
+A) Baş ağrısıyla birlikte görme bulanıklığı
+B) Suyunun gelmesi
+C) Sabah bulantısı ve aşırı tükürük salgısı
+D) Fetüs hareketlerinin hissedilmemesi
+E) Ateşle birlikte ciddi güçsüzlük
+D: C
+X: C doğrudur (aranan şık). Bulantı-kusma ve aşırı tükürük salgısı, özellikle ilk trimesterde sık görülen olağan gebelik yakınmalarıdır.
+X: A ağır preeklampsiyi, B zarların erken yırtılmasını, D fetüsün sıkıntısını ya da ölümünü, E enfeksiyonu düşündürür; dördü de tehlike işaretidir.
+@/YENISORU
+
+@OZET
+- DÖB'ün amaçları: riskli gebeliği erken belirlemek, komplikasyonları erken tanıyıp tedavi etmek, gerekeni uygun merkeze sevk etmek.
+- Rutin sıklık: 32. haftaya kadar ayda bir, 32-36 iki haftada bir, 36 sonrası her hafta, 41 sonrası 3 günde bir (12-15 izlem). Türkiye rehberi en az 4 izlem: ilk 14 hafta, 18-24, 30-32, 36-38.
+- İlk izlem en geç 14. haftaya kadar yapılır; 16. hafta demirin (40-60 mg/gün) başlama zamanıdır.
+- FKS: fetal stetoskopla 16-20, el Doppleriyle 10-12. haftadan itibaren; normal 120-160/dk.
+- İlk izlemde gebenin ve eşinin kan grubu; anne Rh negatif, baba Rh pozitifse indirekt Coombs: negatif birinci basamakta, pozitif ikinci basamakta izlenir.
+- Tetanoz: 4. ay → 4 hafta → 6 ay → 1 yıl → 1 yıl; toplam 5 doz; aşı anneye yapılır.
+- Sevk: Hb ≤7 g/dL, kanama, preeklampsi belirtileri (>140/90 ya da başlangıca göre +30/+15, ve/veya proteinüri), ±4 cm fundus farkı, fetüs hareketinin ya da FKS'nin olmaması, tedaviye rağmen süren bakteriüri, sistemik hastalık, çoğul gebelik ve makat şüphesi.
+- Üst vücutta (el, göz kapağı) ödem preeklampsinin ilk belirtisi olabilir; ayak ödemi çoğu zaman fizyolojiktir.
+@/OZET
+
+@SORULAR
