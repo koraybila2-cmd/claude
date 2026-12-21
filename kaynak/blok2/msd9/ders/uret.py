@@ -2,6 +2,7 @@
 # MSD-9 ders kitabi uretimi.  Kullanim:
 #   python3 -I uret.py                 -> tum kitap
 #   python3 -I uret.py --bolum 1 2     -> yalniz secili bolumler (hizli deneme; icindekiler yok)
+#   python3 -I uret.py --ara N         -> ara surum: 1..N. bolumler + icindekiler + ezber ozeti (test ve Notlar yok)
 import sys, os, re, time
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from yazi import *
@@ -480,6 +481,8 @@ def main():
     secili = None
     if "--bolum" in args:
         secili = [int(x) for x in args[args.index("--bolum") + 1:] if x.isdigit()]
+    ara = int(args[args.index("--ara") + 1]) if "--ara" in args else None   # yazim surerken ara teslim
+    nbolum = ara or NBOLUM
     ctx = Ctx()
     bolum_adlarini_oku(ctx)
     for p in veri.dogrula(): ctx.sorun.append("veri: " + p)
@@ -490,7 +493,7 @@ def main():
         story += [Paragraph("İçindekiler", ST["h1"]), toc]
         if os.path.exists(os.path.join(ICERIK, "giris.txt")):
             story += parse(oku("giris.txt"), ctx)
-    for n in (range(1, NBOLUM + 1) if tam else secili):
+    for n in (range(1, nbolum + 1) if tam else secili):
         yol = os.path.join(ICERIK, f"b{n:02d}.txt")
         if os.path.exists(yol):
             story += parse(oku(f"b{n:02d}.txt"), ctx)
@@ -498,7 +501,8 @@ def main():
             ctx.sorun.append(f"bolum dosyasi yok: b{n:02d}.txt")
     if tam:
         import son
-        story += son.parcalar(ctx, parse)
+        if ara: son.NBOLUM = ara; story += son.ezber_ozeti(ctx)
+        else: story += son.parcalar(ctx, parse)
     doc = Doc(os.path.abspath(OUT) if tam else os.environ.get("MSD9_DENEME", os.path.join(os.path.dirname(os.path.abspath(OUT)), "deneme_bolum.pdf")), title=DOC_TITLE, author="MSD-9 ders kitabı")
     os.makedirs(os.path.dirname(os.path.abspath(OUT)), exist_ok=True)
     doc.multiBuild(story) if tam else doc.build(story)
