@@ -3,10 +3,13 @@
 #   1 İlk trimester kanamasının nedenleri · 2 İntrauterin enfeksiyonlar · 3 HSG · 4 Hegar bujisi
 # Çıkmış soru yoktur: soru şeridi, bölüm soru grafiği, sarı vurgu, SUNUM satırı, soru kartı ve test bulunmaz.
 # MSD-9 ders kitabı hattını (yazi.py, uret.parse, sekil.py) kullanır; ayarlar çalışma anında yamanır, ana kitap etkilenmez.
-#   içerik: icerik/hedef_giris.txt, hedef_b1..b4.txt, hedef_son.txt ; şekiller: sekil_hedef.py
+# İki sürüm vardır; şekiller ortaktır (sekil_hedef.py):
+#   20 sayfalık sürüm (varsayılan; 20 kesin üst sınır): icerik/hedef20_giris.txt, hedef20_b1..b4.txt, hedef20_son.txt
+#   ayrıntılı sürüm (36 sayfa):                          icerik/hedef_giris.txt, hedef_b1..b4.txt, hedef_son.txt
 # Kullanım:
-#   python3 -I uret_hedef.py     -> ciktilar/blok2/MSD9_Ogrenme_Hedefleri_2026-27.pdf
-#   HEDEF_CIKTI=<yol>            -> çıktı yolunu değiştirir (geliştirirken scratchpad yolu ver)
+#   python3 -I uret_hedef.py               -> ciktilar/blok2/MSD9_Ogrenme_Hedefleri_2026-27.pdf ; sonda SAYFA n / 20
+#   python3 -I uret_hedef.py --ayrintili   -> ciktilar/blok2/MSD9_Ogrenme_Hedefleri_2026-27_Ayrintili_36s.pdf
+#   HEDEF_CIKTI=<yol>                      -> çıktı yolunu değiştirir (geliştirirken scratchpad yolu ver)
 import sys, os, time
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
@@ -15,8 +18,59 @@ import veri
 veri.HARITA, veri.SUNUM, veri.BOLUM_OF = {}, {}, {}     # bu kitapta soru eşlemesi yok
 
 ICERIK = os.path.join(HERE, "icerik")
-DOSYALAR = ["hedef_giris.txt"] + [f"hedef_b{n}.txt" for n in range(1, 5)] + ["hedef_son.txt"]
-OUT = os.environ.get("HEDEF_CIKTI") or os.path.join(HERE, "..", "..", "..", "..", "ciktilar", "blok2", "MSD9_Ogrenme_Hedefleri_2026-27.pdf")
+KISA = "--ayrintili" not in sys.argv
+SAYFA_SINIRI = 20
+ON = "hedef20" if KISA else "hedef"
+DOSYALAR = [f"{ON}_giris.txt"] + [f"{ON}_b{n}.txt" for n in range(1, 5)] + [f"{ON}_son.txt"]
+OUT = os.environ.get("HEDEF_CIKTI") or os.path.join(HERE, "..", "..", "..", "..", "ciktilar", "blok2",
+                                                    "MSD9_Ogrenme_Hedefleri_2026-27" + ("" if KISA else "_Ayrintili_36s") + ".pdf")
+SEKIL_OLCEK = {"kanama_akis": 0.86, "bulas_yollari": 0.78, "neden_haritasi": 0.84, "dusuk_turleri": 0.86, "hsg_duzenek": 0.84,
+               "hsg_goruntuler": 0.90, "hsg_zaman": 0.95, "hegar_set": 0.80, "hegar_teknik": 0.84}     # yalnız 20 sayfalık sürüm
+
+
+def sikistir():
+    """20 sayfalık sürümün yerleşimi: dar kenar boşluğu, küçük punto, sayfa açmayan bölümler, küçültülmüş şekiller."""
+    import yazi, uret
+    from yazi import ST, cm
+    for m in (yazi, uret):
+        m.LM = m.RM = 1.6 * cm
+        m.TM, m.BM = 1.9 * cm, 1.6 * cm
+        m.CW = m.PW - m.LM - m.RM
+    for ad, sa in (("body", 4.2), ("bodyL", 4.2), ("bullet", 1.9), ("num", 1.9)):
+        st = ST[ad]; st.fontSize, st.leading, st.spaceAfter = 10.6, 13.2, sa
+    for ad in ("box", "boxB"): ST[ad].fontSize, ST[ad].leading = 10.2, 12.8
+    ST["boxB"].spaceAfter = 0.6
+    ST["boxT"].fontSize, ST["boxT"].leading, ST["boxT"].spaceAfter = 9.4, 11.8, 1.5
+    for ad in ("cell", "cellB", "cellH"): ST[ad].fontSize, ST[ad].leading = 8.1, 9.9
+    ST["cellS"].fontSize, ST["cellS"].leading = 9.9, 12
+    c = ST["cap"]; c.fontSize, c.leading, c.spaceBefore, c.spaceAfter = 7.9, 9.7, 2, 5
+    ST["h1num"].fontSize, ST["h1num"].leading = 10, 12
+    for ad, d in (("h1", (18, 21.5, 2, 6)), ("h2", (12.6, 15.4, 8, 3)), ("h3", (10.6, 13, 5, 2))):
+        h = ST[ad]; h.fontSize, h.leading, h.spaceBefore, h.spaceAfter = d
+    ST["quote"].fontSize, ST["quote"].leading = 11.2, 14.4
+
+    def daralt(f, ust, alt):        # tablo dolgularını ve dış boşlukları küçült
+        def g(*a, **k):
+            t = f(*a, **k); n = len(t._cellvalues)
+            for satir in t._cellStyles:
+                for h in satir:
+                    h.topPadding = min(h.topPadding, ust) if h.topPadding < 8 else 5.5
+                    h.bottomPadding = min(h.bottomPadding, alt) if h.bottomPadding < 8 else 6
+            t.spaceBefore = 3; t.spaceAfter = 5
+            return t
+        return g
+    for ad in ("table", "kavram_tablosu", "mit_gercek"):
+        setattr(uret, ad, daralt(getattr(yazi, ad), 2.6, 3.4))
+    uret.quote = daralt(yazi.quote, 2, 2)
+    yazi._box_table = daralt(yazi._box_table, 1, 1)
+    uret.UZUN_TABLO, uret.UZUN_SATIR = 9 * cm, 9        # bölümler yeni sayfadan başlar; tablolar bölünmez
+    sg = uret.sekil_getir
+
+    def kucuk(ad):
+        d = sg(ad); k = SEKIL_OLCEK.get(ad, 0.88)
+        d.scale(k, k); d.width *= k; d.height *= k
+        return d
+    uret.sekil_getir = kucuk
 
 
 def oku(ad):
@@ -26,6 +80,7 @@ def oku(ad):
 def pdf():
     t0 = time.time()
     import uret, sekil_hedef  # noqa: F401  (sekil_hedef: şekilleri sekil.FIG'e kaydeder)
+    if KISA: sikistir()
     from yazi import ST, Paragraph, Spacer, box, mk, TocPara2, TEAL, TEAL_L, ACC, ACC_L, LAV, INK2, ozet_kutusu, ParagraphStyle
     from reportlab.platypus import NextPageTemplate, PageBreak, KeepTogether, CondPageBreak, Table, TableStyle, Flowable
     from reportlab.platypus.tableofcontents import TableOfContents
@@ -109,13 +164,33 @@ def pdf():
     toc.levelStyles = [ParagraphStyle("ht1", parent=ST["toc1"], leading=14.5, spaceBefore=3), ParagraphStyle("ht2", parent=ST["toc2"], leading=13.2, spaceBefore=0, spaceAfter=0)]
     toc.tableStyle = TableStyle([("VALIGN", (0, 0), (-1, -1), "TOP"), ("LEFTPADDING", (0, 0), (-1, -1), 0), ("RIGHTPADDING", (0, 0), (-1, -1), 0),
                                  ("TOPPADDING", (0, 0), (-1, -1), 0.6), ("BOTTOMPADDING", (0, 0), (-1, -1), 0.6)])
+    if KISA:                         # içindekiler: yalnız ana başlıklar, giriş sayfasının başında
+        toc.levelStyles = [ParagraphStyle("ht1", parent=ST["toc1"], fontSize=9.4, leading=11.6, spaceBefore=0)]
+        class YalnizAna(TableOfContents):      # alt başlıklar yalnız PDF yer imlerinde
+            def notify(self, kind, stuff):
+                if kind == "TOCEntry" and stuff[0] > 0: return
+                TableOfContents.notify(self, kind, stuff)
+        ls, ts = toc.levelStyles, toc.tableStyle
+        toc = YalnizAna(); toc.levelStyles, toc.tableStyle = ls, ts
     story += [Paragraph("İçindekiler", ST["h1"]), toc]
-    for ad in DOSYALAR:
-        story += basligi_bagla(bolunebilir(uret.parse(oku(ad), ctx)))
+    for k, ad in enumerate(DOSYALAR):
+        fl = uret.parse(oku(ad), ctx)
+        if KISA:                     # giriş, kapanış ve Notlar yeni sayfa açmaz
+            ara = [Spacer(1, 10)] if k == 0 else [CondPageBreak(6 * uret.cm), Spacer(1, 10)]
+            if 0 < k < 5: ara = [PageBreak()]
+            fl = [y for f in fl for y in (ara if isinstance(f, PageBreak) else [f])]
+            story += fl
+        else:
+            story += basligi_bagla(bolunebilir(fl))
     # en son: ezber özeti (yalnız bölüm özetleri; soru kalıbı yok)
     story += uret.parse(["# * | Ezber özeti | ezber",
                          "Dört konunun tek oturumda tekrarı. Bir satır yabancı geliyorsa parantezdeki başlığı açıp okuyun."], ctx)
-    for n in sorted(ctx.ozet):
+    if KISA:                         # başlık yeni sayfa açmaz; özetler kutu yerine madde listesi
+        i = max(j for j, f in enumerate(story) if isinstance(f, PageBreak))
+        story[i:i + 1] = [CondPageBreak(6 * uret.cm), Spacer(1, 10)]
+        for n in sorted(ctx.ozet):
+            story += [CondPageBreak(2.5 * uret.cm), Paragraph(mk(f"Bölüm {n} · {ctx.bolum_adlari[n]}", "sans"), ST["h3"])] + uret.B(ctx.ozet[n])
+    for n in ([] if KISA else sorted(ctx.ozet)):
         story += [KeepTogether([TocPara2(f"Bölüm {n} · {ctx.bolum_adlari[n]}", f"ezber{n}"), ozet_kutusu(ctx.ozet[n])]), Spacer(1, 6)]
 
     # sayfa sonundan hemen önceki boşluk, dolu sayfada tek başına yeni (boş) sayfa açmasın
@@ -131,6 +206,7 @@ def pdf():
     doc = uret.Doc(out, title="Dört öğrenme hedefi: ilk trimester kanaması, intrauterin enfeksiyonlar, HSG, Hegar bujisi", author="MSD-9 öğrenme hedefleri")
     doc.multiBuild(story)
     for s in ctx.sorun: print("UYARI:", s)
+    if KISA: print(f"SAYFA {doc.page} / {SAYFA_SINIRI}" + ("" if doc.page <= SAYFA_SINIRI else "  SINIR AŞILDI"))
     print(f"tamam: {len(story)} bilesen, {doc.page} sayfa, {time.time() - t0:.0f} sn ->", out)
 
 
