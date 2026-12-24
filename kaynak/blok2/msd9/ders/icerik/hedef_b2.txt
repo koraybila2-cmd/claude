@@ -1,0 +1,170 @@
+# 2 | İntrauterin enfeksiyonlar | s2
+@KANCA 1941’de Avustralyalı göz hekimi Norman Gregg, muayenehanesine art arda katarakt ile doğmuş bebekler gelmesine şaşırdı. Anlatıldığına göre bağlantıyı, bekleme odasında sohbet eden annelerin gebeliğin başında kızamıkçık geçirdiklerini duyunca kurdu. O yıllarda yaygın kanı, plasentanın bebeği dışarıdan gelen zararlardan koruduğuydu.
+@KAVRAMLAR
+İntrauterin | Uterusun (rahmin) içinde olan.
+Vertikal bulaş | Enfeksiyonun anneden bebeğe geçmesi: gebelikte plasentadan, doğumda doğum kanalından ya da sonra emzirmeyle.
+Konjenital enfeksiyon | Bebeğin doğmadan önce, anne karnında edindiği enfeksiyon.
+Plasenta | Anne ile fetüs arasında besin, oksijen ve antikor alışverişini sağlayan organ. İki tarafın kanı burada karışmaz, ince bir hücre tabakasıyla ayrılır.
+Koryon, amniyon | Fetüsü saran iki zar: dışta koryon, içte amniyon. Amniyonun içi, fetüsün yüzdüğü ve yuttuğu amniyon sıvısıyla doludur.
+Teratojen | Gelişmekte olan organlarda yapısal bozukluk yapan etken (ilaç, virüs, ışın gibi).
+Primer enfeksiyon, reaktivasyon | **Primer:** etkenle ilk karşılaşma; anne henüz bağışık değildir. **Reaktivasyon:** vücutta sessiz kalan virüsün yeniden çoğalması.
+IgM, IgG | **IgM:** enfeksiyonun başında yapılan, plasentayı geçmeyen antikor. **IgG:** sonra yapılan, uzun yıllar kalan ve plasentayı geçen antikor.
+Avidite | IgG’nin mikroba ne kadar sıkı tutunduğu. Yeni IgG gevşek, aylar önce yapılmış IgG sıkı tutunur; böylece enfeksiyonun yaşı tahmin edilir.
+Hidrops fetalis | Fetüste cilt altında ve vücut boşluklarında yaygın sıvı birikmesi; çoğunlukla ağır kansızlık ya da kalp yetmezliği sonucudur.
+@/KAVRAMLAR
+
+## 2.1 Terim neyi anlatır, mikrop nereden girer?
+“İntrauterin enfeksiyon” iki farklı hastalık grubu için kullanılır. İkisi farklı mikroplarla, farklı yollardan olur ve farklı tedavi edilir; bu yüzden anlatıma bu ayrımla başlamak gerekir.
+1. **Konjenital (fetal) enfeksiyonlar.** Annenin kanındaki mikrop plasentayı geçip **fetüsü** hasta eder. Annede çoğu kez hafif ya da belirtisizdir. TORCH kısaltmasıyla bilinir.
+2. **Rahim içi (intraamniyotik) enfeksiyon.** Vajinadaki bakteriler yukarı çıkıp zarları, plasentayı ve amniyon sıvısını iltihaplandırır; eski adı **koryoamniyonittir.** Annede ateş yapar ve doğumu gerektirir.
+Bunlara, gebelik ürününün enfekte olduğu **septik düşük** ile doğumdan ya da girişimden sonra uterusun iç tabakasının iltihabı olan **endometrit** eklenir (2.7).
+@SEKIL bulas_yollari | Şekil 2.1. Mikropların rahim içine ulaşma yolları. İlk üçünde enfeksiyon rahmin içinde olur; dördüncüsünde bebek doğum kanalından geçerken bulaşır.
+
+| Özellik | Konjenital enfeksiyon | İntraamniyotik enfeksiyon
+|% 24 38 38
+| **Yol** | Anne kanı → plasenta → fetüs | Vajina → serviks → zarlar → amniyon sıvısı
+| **Etken** | Çoğunlukla virüs, parazit, *Treponema* | Vajina florasının birden çok bakterisi
+| **Zaman** | Gebeliğin her dönemi | Çoğunlukla zarlar yırtıldıktan sonra, doğuma yakın
+| **Annede tablo** | Belirtisiz ya da hafif | Ateş, hızlı nabız, uterusta hassasiyet
+| **Tanı** | Seroloji, amniyon sıvısında PCR, ultrasonografi | Klinik; gerekirse amniyon sıvısı incelemesi
+| **Tedavi** | Etkene göre ilaç, fetüsün izlemi | Damar içi antibiyotik ve doğum
+|= İki grubun temel farkları.
+
+*Listeria* iki grubun ortasında durur: bir bakteridir, ama aşağıdan değil, kan yoluyla plasentadan gelir ve hem fetüsü hem amniyon sıvısını enfekte eder.
+
+## 2.2 Zaman her şeyi neden değiştirir?
+Aynı mikrop 8. haftada ağır bir kalp hastalığı bırakabilir, 35. haftada ise yalnız belirtisiz bir bebek. Bunu iki kural açıklar.
+**Kural 1: Hasarın türünü organların o sırada ne yaptığı belirler.** Döllenmeden sonraki 3-8. haftalar organların kurulduğu dönemdir (organogenez); bu, son adete göre 5-10. haftalara denk gelir. Bu sırada hücre bölünmesini durduran bir virüs, organın eksik ya da kusurlu kurulmasına yol açar: katarakt, kalp ve büyük damar kusuru, sağırlık. Organlar kurulduktan sonra gelen mikrop yeni bir anomali yapmaz; var olan dokuyu iltihapla yıkar: beyinde kireçlenme, gözde iltihap, karaciğerde büyüme.
+**Kural 2: Gebelik ilerledikçe geçiş kolaylaşır, hasar hafifler.** Plasenta büyüdükçe yüzeyi genişler, anne ile fetüs arasındaki tabaka incelir ve mikrobun geçme olasılığı artar. Buna karşılık fetüsün bağışıklığı olgunlaşır, organları tamamlanır. Toksoplazmada geçiş ilk trimesterde yaklaşık %20 iken üçüncü trimesterde %70’e çıkar; ağır hasar ise erken enfeksiyonda görülür.
+@SEKIL gecis_hasar | Şekil 2.2. Toksoplazma ve sitomegalovirüste izlenen genel eğilim (şematik). Yazılı oranlar toksoplazma içindir.
+### Neden bebeklerin çoğu birbirine benzer?
+Konjenital enfeksiyonların ortak bir “imzası” vardır, çünkü hepsi fetüsün kan yapan ve hızlı bölünen dokularına yerleşir:
+- **Büyüme geriliği:** plasenta hasarlıdır, hücre sayısı azdır.
+- **Karaciğer ve dalak büyüklüğü, sarılık:** fetüste kan karaciğerde ve dalakta da yapılır; iltihap bu organları büyütür.
+- **Peteşi ve purpura:** kemik iliği baskılanır, trombosit azalır.
+- **Beyin ve göz bulguları:** mikrosefali ya da hidrosefali, kafa içi kalsifikasyon, koryoretinit (gözün ağ ve damar tabakasının iltihabı).
+Ultrasonografide de benzer bir küme görülür: büyüme geriliği, beyinde ya da karaciğerde parlak odaklar, beyin karıncıklarında genişleme, bağırsakta artmış parlaklık, hidrops, amniyon sıvısında azalma ya da artma. Bu bulgular enfeksiyonu düşündürür, etkeni söylemez.
+
+## 2.3 TORCH grubu: etkenlerin tek tek tanıtımı
+**TORCH** harfleri şunları anlatır: **T**oksoplazma, **O**thers (ötekiler: sifiliz, suçiçeği virüsü, parvovirüs B19, *Listeria*, Zika, HIV, hepatit B ve benzerleri), **R**ubella, **C**ytomegalovirus, **H**erpes simpleks.
+### Toksoplazma
+**Etken ve bulaş.** *Toxoplasma gondii* tek hücreli bir parazittir. Anne onu iki yoldan alır: az pişmiş etteki kistlerle ya da kedi dışkısıyla kirlenmiş toprak, su ve sebzedeki ookistlerle. Kan yoluyla plasentaya, oradan fetüse geçer. Risk, gebelikte **ilk kez** enfekte olan annededir; gebelikten önce geçirilen enfeksiyon bağışıklık bırakır.
+**Fetüste.** Klasik üçlü **koryoretinit, hidrosefali ve beyinde dağınık kalsifikasyondur.** Bebeklerin çoğu doğumda belirtisizdir; göz bulgusu yıllar sonra ortaya çıkabilir.
+**Tanı ve tedavi.** Annede IgM ve IgG pozitifse IgG avidite testi yapılır. Yüksek avidite, enfeksiyonun en az 3-5 ay önce geçirildiğini gösterir. Yeni enfeksiyonda anneye **spiramisin** başlanır; ilaç plasentada yoğunlaşır ve geçişi azaltmayı hedefler. 18. haftadan sonra amniyon sıvısında PCR yapılır. Fetüs enfekteyse plasentayı geçen **pirimetamin + sulfadiazin + folinik asit** verilir.
+### Sifiliz
+**Etken ve bulaş.** *Treponema pallidum* tedavi edilmemiş annede gebeliğin her döneminde plasentayı geçer; annenin hastalığı ne kadar yeniyse kandaki bakteri o kadar çok, bulaş o kadar olasıdır.
+**Fetüste.** Düşük, ölü doğum, hidrops. Doğan bebekte kanlı-iltihaplı burun akıntısı, avuç içi ve ayak tabanında döküntü, kemik zarı iltihabı görülür. İki yaşından sonra **Hutchinson üçlüsü** ortaya çıkar: çentikli kesici dişler, kornea iltihabı (interstisyel keratit), sinirsel sağırlık.
+**Tanı ve tedavi.** Kan testiyle taranır (VDRL ya da RPR ile treponemal test). Tedavi **penisilindir;** gebede etkinliği kanıtlanmış tek seçenektir, alerjisi olan gebede bile duyarsızlaştırma yapılıp penisilin verilir. Konjenital sifiliz, bir tarama testi ve penisilinle bütünüyle önlenebilen bir hastalıktır.
+### Suçiçeği (varisella zoster virüsü)
+**Bulaş.** Solunum yolu ve temas. Gebede suçiçeği zatürresi ağır seyredebilir.
+**Fetüste.** Enfeksiyon ilk 20 haftada, özellikle **13-20. haftalarda** geçirilirse yaklaşık %2 olasılıkla konjenital varisella sendromu gelişir: bir sinirin beslediği deri şeridinde iz (skar), aynı taraftaki kol ya da bacakta kısalık, göz ve beyin bozukluğu. Dağılımın deri şeridine uyması, virüsün fetüsün sinir köklerinde hasar yapmasındandır.
+**Doğuma yakın.** Annede döküntü doğumdan önceki 5 gün ile sonraki 2 gün arasında başlarsa bebek virüsü alır ama annenin antikoru henüz oluşmadığı için korunmasız doğar; ağır yenidoğan suçiçeği riski vardır. Bebeğe hemen **varisella zoster immünoglobulini (VZIG)** yapılır.
+**Temas.** Bağışık olmayan gebe suçiçekli biriyle karşılaşırsa olabildiğince erken, tercihen 96 saat içinde VZIG yapılır. Aşı canlıdır, gebelikte yapılmaz.
+### Parvovirüs B19
+**Bulaş.** Çocuklarda “beşinci hastalık” yapar; solunum yoluyla geçer.
+**Fetüste nasıl hidrops yapar?** Virüs yalnızca bölünmekte olan eritrosit öncüllerinde çoğalır ve onları öldürür. Fetüsün eritrositleri kısa ömürlüdür ve sürekli yenilenmek zorundadır; üretim durunca haftalar içinde ağır anemi, ardından kalp yetmezliği ve hidrops gelişir. Risk, enfeksiyon ilk 20 haftada geçirildiğinde en yüksektir.
+**İzlem ve tedavi.** Kansızlık arttıkça kan sulanır ve daha hızlı akar; orta beyin atardamarında Doppler ile ölçülen akım hızı bu yüzden anemiyi gösterir. Ağır anemide göbek kordonundan rahim içi kan transfüzyonu yapılır. Virüs organ anomalisi yapmaz.
+### Listeria
+**Bulaş.** *Listeria monocytogenes* buzdolabı ısısında çoğalabilen bir bakteridir; pastörize edilmemiş sütten yapılan yumuşak peynir, hazır şarküteri ürünü ve yıkanmamış sebzeyle alınır, bağırsaktan kana geçer.
+**Sonuç.** Annede grip benzeri ateş; fetüste düşük, ölü doğum, erken doğum. Ağır biçimi **granülomatozis infantiseptikadır:** organlarda yaygın küçük apseler. Yenidoğanda sepsis ve menenjit yapar.
+**Tedavi.** **Ampisilin,** çoğunlukla gentamisinle. *Listeria* sefalosporinlere doğal olarak dirençlidir.
+### Zika, hepatit B, HIV
+**Zika virüsü** *Aedes* sivrisineğiyle ve cinsel yolla bulaşır; fetüsün sinir öncül hücrelerini öldürerek ağır **mikrosefali** yapar. Enfeksiyonu doğrulanmış gebeliklerin büyük bir ABD kaydında Zika ile ilişkili doğum kusuru ilk trimesterde %8, ikincide %5, üçüncüde %4 bulunmuştur. Aşısı ve özgül tedavisi yoktur; salgın bölgesine yolculuktan kaçınılır.
+**Hepatit B ve HIV** çoğunlukla rahim içinde değil doğum sırasında bulaşır; yine de TORCH’un “ötekiler” grubunda sayılır, çünkü annede taranırsa büyük ölçüde önlenir. HBsAg pozitif annenin bebeğine ilk 12 saatte hepatit B immünoglobulini ve aşı yapılır. HIV’li anne gebelikte antiretroviral tedavi alırsa bulaş %1’in altına iner.
+### Rubella (kızamıkçık)
+**Bulaş.** Solunum yolu; annede üç gün süren hafif döküntü ve kulak arkası lenf bezi şişliği, çoğu kez hiç belirti yok.
+**Fetüste.** Virüs organ kurulurken hücre bölünmesini durdurur. İlk 12 haftada geçirilen enfeksiyonda fetüslerin çoğu enfekte olur ve büyük bölümünde kusur gelişir; 16. haftadan sonra risk belirgin azalır. Klasik üçlü (Gregg üçlüsü) **katarakt, kalp hastalığı (en çok patent duktus arteriyozus) ve sağırlıktır.** Deride mor kabartılar biçiminde “yaban mersinli kek” (blueberry muffin) görünümü olabilir.
+**Tedavi ve korunma.** Fetüsü iyileştiren bir tedavi yoktur. Aşı canlıdır, gebelikte yapılmaz; bağışık olmayan kadına gebelikten önce ya da doğumdan sonra yapılır ve aşıdan sonra en az bir ay gebe kalınmaz.
+### Sitomegalovirüs (CMV)
+**Önemi.** En sık konjenital enfeksiyondur (yenidoğanların yaklaşık %0,5-2’si) ve kalıtsal olmayan doğumsal sağırlığın en sık nedenidir. Anne virüsü çoğunlukla küçük çocukların tükürük ve idrarından alır.
+**Fetüste.** Annede **primer** enfeksiyonda geçiş yaklaşık %30-40, reaktivasyonda %1-2’dir ya da daha azdır. Bulgular: mikrosefali, beyin karıncıklarının çevresinde (**periventriküler**) kalsifikasyon, peteşi, karaciğer-dalak büyüklüğü. Bebeklerin yaklaşık %90’ı belirtisiz doğar, ama bunların bir kısmında sağırlık yıllar sonra gelişir.
+**Tanı ve tedavi.** Annede IgG’nin yeni pozitifleşmesi ya da düşük avidite; fetüste 20. haftadan sonra ve anne enfeksiyonundan en az 6-8 hafta sonra amniyon sıvısında PCR. İlk trimesterdeki primer enfeksiyondan sonra annenin yüksek doz **valasiklovir** (günde 8 g) alması fetüse geçişi azaltır; çalışmaların birleşik analizinde ilaç alanlarda geçiş olasılığı almayanların yaklaşık üçte biri bulunmuştur. Belirtili yenidoğanda valgansiklovir işitmeyi korumaya yardım eder.
+### Herpes simpleks virüsü (HSV)
+**Bulaş.** Rahim içi bulaş çok seyrektir (yaklaşık %5). Asıl yol, doğum kanalındaki lezyonlardan **doğum sırasında** bulaştır (yaklaşık %85). Annenin **ilk** genital herpesi doğuma yakınsa risk %30-50’dir, çünkü bebeğe geçecek koruyucu antikor henüz oluşmamıştır; tekrarlayan herpeste %1 dolayında ya da altındadır.
+**Yenidoğanda.** Deri-göz-ağız hastalığı, ensefalit ya da ölümcül olabilen yaygın hastalık. **Asiklovir** verilir.
+**Korunma.** Doğum başladığında genital lezyon ya da öncü yanma-karıncalanma varsa sezaryen yapılır. Tekrarlayan herpesi olan gebeye 36. haftadan sonra asiklovir verilir.
+
+## 2.4 Etkenleri ayırt etme
+| Etken | En riskli dönem | Tipik bulgu | Yaklaşım
+|% 17 21 36 26
+| **Toksoplazma** | Hasar: erken; geçiş: geç | Koryoretinit, hidrosefali, dağınık kalsifikasyon | Spiramisin; fetüs enfekteyse pirimetamin + sulfadiazin
+| **Sifiliz** | Her dönem | Burun akıntısı, avuç içi döküntüsü; geç dönemde Hutchinson üçlüsü | Penisilin
+| **Suçiçeği** | 13-20. hafta; doğum çevresi | Deri şeridinde skar, kol-bacak kısalığı | Temasta VZIG
+| **Parvovirüs B19** | İlk 20 hafta | Anemi, hidrops | Doppler izlemi, rahim içi transfüzyon
+| *Listeria* | Her dönem, çoğu üçüncü trimester | Yaygın apseler, sepsis, ölü doğum | Ampisilin
+| **Zika** | İlk trimester | Ağır mikrosefali | Korunma
+| **Rubella** | İlk 12-16 hafta | Katarakt, PDA, sağırlık | Gebelik öncesi aşı
+| **CMV** | İlk trimester, primer enfeksiyon | Periventriküler kalsifikasyon, mikrosefali, sağırlık | Hijyen; seçilmiş olguda valasiklovir
+| **HSV** | Doğum anı | Veziküller, ensefalit | Aktif lezyonda sezaryen, asiklovir
+|= Konjenital ve doğum sırasında edinilen enfeksiyonların ayırt edici özellikleri. PDA: patent duktus arteriyozus.
+
+@DIKKAT Toksoplazma ile CMV | İkisi de kafa içi kalsifikasyon ve koryoretinit yapar. Toksoplazmada kalsifikasyon beyne **dağınıktır** ve hidrosefali öndedir; CMV’de karıncıkların **çevresindedir** ve mikrosefali öndedir. ;; Kedi toksoplazmanın kaynağıdır; CMV’nin kaynağı insandır, hayvandan bulaşmaz. ;; Kalp hastalığı ve katarakt ikisini değil rubellayı düşündürür.
+
+## 2.5 Tanı basamakları
+1. **Kuşku.** Gebede döküntü, ateş, döküntülü çocukla temas; ultrasonografide 2.2’deki bulgular; açıklanamayan ölü doğum ya da hidrops.
+2. **Annede seroloji.** IgM ve IgG birlikte istenir. IgG pozitif, IgM negatif: geçirilmiş enfeksiyon, bağışık. İkisi de negatif: duyarlı, korunma anlatılır. IgM pozitif: yeni enfeksiyon olabilir, ama IgM aylarca, bazen bir yıldan uzun pozitif kalabilir; **tek başına IgM ile gebelik sonlandırılmaz.**
+3. **Zamanlama.** IgG avidite testi ya da 2-3 hafta arayla alınan iki kanda IgG artışı enfeksiyonun gebelikten önce mi sonra mı olduğunu gösterir.
+4. **Fetüste kanıt.** Amniyosentezle alınan amniyon sıvısında PCR. Erken yapılırsa yanlış negatif çıkar, çünkü mikrobun plasentayı geçip fetüsün idrarıyla amniyon sıvısına ulaşması haftalar alır.
+5. **Yenidoğanda.** IgG annenindir, tanı koydurmaz. Bebeğin IgM’si ya da kan, idrar ve tükürükte mikrobun kendisi aranır. CMV için örnek **ilk 3 haftada** alınmalıdır; sonrasında bulunan virüs doğumdan sonra da edinilmiş olabilir.
+
+## 2.6 İntraamniyotik enfeksiyon (koryoamniyonit)
+**Tanım.** Amniyon sıvısı, plasenta, zarlar, desidua ya da fetüsün enfeksiyonu ve buna bağlı iltihabıdır. “Koryoamniyonit” adı patologların zarlarda gördüğü iltihabı anlatır ve klinik tabloya her zaman uymaz; bu yüzden güncel kaynaklar “intraamniyotik enfeksiyon” terimini kullanır.
+### Nasıl gelişir?
+1. Sağlam zarlar ve serviksin koyu mukus tıkacı, vajina bakterilerini uterustan ayırır.
+2. Zarlar yırtılınca ya da serviks uzun süre açık kalınca bu engel kalkar. Vajinadaki bakteriler (*Ureaplasma*, *Mycoplasma*, *E. coli*, B grubu streptokok, anaeroplar) yukarı çıkar. Olguların çoğunda birden çok bakteri bulunur.
+3. Bakteriler amniyon sıvısında çoğalır. Fetüs bu sıvıyı yutar ve solur; bu yolla yenidoğan zatürresi ve sepsisi gelişebilir.
+4. İltihap hücreleri prostaglandin ve zarları eriten enzimler salgılar. Prostaglandin uterusu kasar, enzimler zarları zayıflatır. Yani enfeksiyon, erken doğumun ve zarların erken yırtılmasının hem **sonucu** hem **nedeni** olabilir.
+**Risk etmenleri:** zarların 18-24 saatten uzun süredir yırtık olması, uzayan doğum eylemi, zarlar yırtıkken çok sayıda vajinal muayene, içeriden fetal ya da uterus monitörü, erken doğum, B grubu streptokok taşıyıcılığı.
+### Bulgular ve tanı
+Annede ateş, hızlı nabız, uterusta hassasiyet; fetüste hızlı kalp atımı; kötü kokulu amniyon sıvısı ya da servikste iltihaplı akıntı. Tanı kliniktir:
+
+| Durum | Ölçüt
+|% 30 70
+| **Yalnız ateş** | 38,0-38,9 °C, 30 dakika sonra yinelenen ölçümde de sürüyor; başka bulgu yok
+| **Kuşkulu enfeksiyon** | 39,0 °C ve üstü ateş; ya da 38,0-38,9 °C ateş + bir bulgu (annede lökositoz, fetal taşikardi, servikste iltihaplı akıntı)
+| **Kesin enfeksiyon** | Amniyon sıvısında Gram boyama, kültür ya da düşük glukoz; ya da plasentada patolojik kanıt
+|= Doğum sırasında ateşi olan gebede tanı basamakları. Epidural analjezi de enfeksiyon olmadan ateş yapabilir.
+
+### Tedavi ve sonuçlar
+Kuşku yeterlidir, kesin tanı beklenmez. **Ampisilin + gentamisin** damar içinden başlanır, ateş parasetamolle düşürülür ve **doğum sağlanır,** çünkü enfeksiyonun kaynağı ancak uterus boşalınca ortadan kalkar. Enfeksiyon tek başına sezaryen nedeni değildir; sezaryen yapılırsa anaerop bakterilere karşı klindamisin ya da metronidazol eklenir. Enfeksiyon varken doğumu durdurmaya (tokoliz) çalışılmaz ve servikste dikiş varsa alınır.
+Annede sepsis, uterusun kasılamaması nedeniyle doğum sonrası kanama ve endometrit; bebekte sepsis, zatürre, menenjit ve daha ileride serebral palsi riski artar.
+
+## 2.7 Septik düşük ve endometrit
+### Septik düşük
+Düşük sırasında ya da sonrasında uterusta kalan ölü doku ve kan, bakteriler için hazır bir besiyeridir. Steril olmayan araçla yapılan girişim, uzun süre içeride kalan ürün ya da tam boşaltılmamış uterus en sık nedenlerdir. Etkenler *E. coli* ve öteki enterik basiller, streptokoklar, stafilokoklar ve anaeroplardır; *Clostridium perfringens* ve A grubu streptokok saatler içinde ölümcül olabilen tablolar yapar.
+**Belirtiler:** genellikle 24-48 saat içinde başlayan ateş, titreme, karın ağrısı, kötü kokulu akıntı, kanama; ilerlerse hipotansiyon, idrar azalması, bilinç bulanıklığı.
+**Tedavi iki adımdır ve ikisi birlikte yapılır:** kan kültürü alınıp hemen geniş spektrumlu damar içi antibiyotik başlanır (**klindamisin + gentamisin,** gerekirse ampisilin eklenir); hasta stabilleşir stabilleşmez uterus boşaltılır. Yalnız antibiyotik yetmez, çünkü kanlanmayan ölü dokuya ilaç ulaşamaz. Enfekte uterus yumuşaktır ve kolay delinir; bu yüzden vakum aspirasyonu keskin küretaja yeğlenir.
+### Endometrit
+**Doğum sonrası endometrit** çoğunlukla doğumdan sonraki ilk 10 günde ateş, uterusta hassasiyet ve kötü kokulu loşi (doğum sonrası akıntı) ile görülür. En önemli risk etmeni **sezaryendir,** özellikle doğum eylemi başladıktan sonra yapılanı: kesi yerindeki dikiş ve zedelenmiş doku bakterilere tutunacak yer verir. Tedavi klindamisin + gentamisindir; sezaryenden önce verilen tek doz antibiyotik sıklığını belirgin azaltır.
+**Gebelik dışındaki akut endometrit** genellikle pelvik inflamatuvar hastalığın (klamidya, gonokok ve vajina bakterilerinin uterus ve tüplere yayılması) parçasıdır. HSG gibi girişimlerden sonra da görülebilir (3.6).
+**Kronik endometrit** sessizdir; tanısı endometriyum biyopsisinde plazma hücresi görülmesiyle konur. Tekrarlayan düşüğü ve tüp bebekte tutunma başarısızlığı olan kadınlarda sık bildirilir ve çoğunlukla doksisiklinle tedavi edilir, ama ölçütleri çalışmadan çalışmaya değiştiği için sıklığı ve düşüğe katkısı tartışmalıdır. **Tüberküloz endometriti** ülkemizde infertilitenin seyrek ama önemli bir nedenidir; tüpleri kalıcı olarak kapatır.
+
+## 2.8 Korunma
+| Ne zaman? | Ne yapılır? | Neyi önler?
+|% 24 46 30
+| **Gebelikten önce** | Rubella ve suçiçeği bağışıklığı sorgulanır; bağışık değilse aşı, sonra en az bir ay korunma | Konjenital rubella, suçiçeği
+| **İlk izlem** | HBsAg her gebede; sifiliz ve HIV taraması önerilir | Hepatit B, sifiliz, HIV
+| **Gebelik boyunca** | Et iyi pişirilir, sebze yıkanır, pastörize edilmemiş süt ürünü yenmez; kedi kumunu başkası temizler ya da eldiven takılır | Toksoplazma, listeriyoz
+| **Gebelik boyunca** | Küçük çocuğun bezinden, tükürüğünden sonra el yıkama; çatal-bardak paylaşmama | CMV
+| **Temastan sonra** | Bağışık değilse 96 saat içinde VZIG | Ağır suçiçeği
+| **Doğumda** | Aktif herpeste sezaryen; B grubu streptokok taşıyıcısında doğum sırasında penisilin; gereksiz vajinal muayeneden kaçınma | Yenidoğan herpesi, sepsis, intraamniyotik enfeksiyon
+|= İntrauterin ve doğum sırasındaki enfeksiyonlardan korunma.
+
+@MIT
+“Gebenin evindeki kedi uzaklaştırılmalıdır.” | Gerekmez. Ev kedisine çiğ et verilmez, kumu her gün başkası temizler; asıl kaynak az pişmiş et ve yıkanmamış sebzedir.
+“IgM pozitifse bebek enfektedir.” | IgM aylarca pozitif kalabilir ve yalnız anneyi gösterir. Zamanı avidite, fetüsü amniyon sıvısında PCR belirler.
+“Koryoamniyonitte antibiyotik verilir, doğum beklenir.” | Kaynak uterusun içindedir; antibiyotikle birlikte doğum sağlanır.
+“Parvovirüs geçiren gebe gebeliği sonlandırmalıdır.” | Virüs anomali yapmaz; fetüs anemi yönünden izlenir.
+@/MIT
+
+@AKILDA Bir dakikada anlatım | “İntrauterin enfeksiyon denince iki ayrı grup anlaşılır. Birincisi TORCH: annenin kanından plasentayı geçip fetüsü hasta eden etkenler. Bunlarda belirleyici olan gebelik haftasıdır; erken enfeksiyon daha seyrek geçer ama daha ağır hasar yapar. Rubella katarakt, kalp hastalığı ve sağırlık; toksoplazma koryoretinit ve hidrosefali; CMV periventriküler kalsifikasyon ve sağırlık; parvovirüs anemi ve hidrops yapar. İkinci grup intraamniyotik enfeksiyondur: zarlar yırtılınca vajina bakterileri yukarı çıkar, annede ateş olur, tedavi ampisilin, gentamisin ve doğumdur.”
+
+@OZET
+- Terim iki grubu kapsar: anne kanından plasenta yoluyla geçen konjenital enfeksiyonlar ve vajinadan yukarı çıkan intraamniyotik enfeksiyon (2.1).
+- Gebelik ilerledikçe geçiş artar, hasar hafifler; ilk trimesterde yapısal anomali, sonra doku yıkımı görülür (2.2).
+- Toksoplazma: koryoretinit, hidrosefali, dağınık kalsifikasyon; spiramisin. CMV: periventriküler kalsifikasyon, sağırlık. Rubella: katarakt, PDA, sağırlık (2.3).
+- Suçiçeği 13-20. hafta: skar, kol-bacak kısalığı; temasta VZIG. Parvovirüs: anemi, hidrops. Sifiliz: penisilin. *Listeria*: ampisilin. HSV: doğumda bulaşır, aktif lezyonda sezaryen (2.3).
+- IgM tek başına yeni enfeksiyonu kanıtlamaz; avidite zamanı, amniyon sıvısında PCR fetüsü gösterir (2.5).
+- İntraamniyotik enfeksiyon: ateş + lökositoz, fetal taşikardi ya da iltihaplı akıntı; ampisilin + gentamisin ve doğum (2.6).
+- Septik düşük: klindamisin + gentamisin ve uterusun boşaltılması. Doğum sonrası endometritte en önemli risk sezaryendir (2.7).
+@/OZET
