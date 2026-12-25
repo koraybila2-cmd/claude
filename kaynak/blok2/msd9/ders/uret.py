@@ -216,6 +216,7 @@ def sorular_bolumu(n, ctx):
              f"Kartın sağ üstündeki rozet sorunun kaç kez sorulduğunu gösterir (**turuncu = 3 ve üzeri**); altında çıktığı bütün sınavlar yazılıdır. "
              f"Her kartta doğru şıkkın ardından çeldiricilerin neden yanlış olduğu açıklanır."), Spacer(1, 4)]
     for sid, ks in gruplar:
+        if not ks: continue          # cikmis sorusu olmayan baslik burada gosterilmez
         out.append(Paragraph(mk(f"{sid} · {ctx.baslik.get(sid, '')}", "sans"), ST["h3"]))
         for k in ks:
             out.append(kart(k))

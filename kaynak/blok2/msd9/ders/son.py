@@ -47,6 +47,7 @@ def ezber_ozeti(ctx):
         items = ctx.ozet.get(n)
         if items: out += [ozet_kutusu(items), Spacer(1, 4)]
         for sid, ks in veri.kumeler_bolum(n):
+            if not ks: continue
             out.append(Paragraph(mk(f"{sid} · {ctx.baslik.get(sid, '')}", "sans"), ST["h3"]))
             for k in ks:
                 a = veri.A[k]; q = veri.D[k]
