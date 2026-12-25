@@ -13,7 +13,7 @@ pat = re.compile(r'\((?:bkz\.?\s*)?(\d{1,2}\.\d{1,2}(?:\s*(?:,|ve|ile|–|-)\s*\
 tok = re.compile(r'\d{1,2}\.\d{1,2}')
 bolpat = re.compile(r'Bölüm\s+(\d{1,2})\b(?!\.\d)')
 sorun = []
-for f in sorted(glob.glob(D + '*.txt')):
+for f in sorted(f for f in glob.glob(D + '*.txt') if not os.path.basename(f).startswith('hedef')):   # hedef*: ayrı kitap
     ad = os.path.basename(f)
     if ad.startswith(('ek_', 'coz_', 'ders_', 'ilac_')): continue   # ilac kitabi: araclar/ilac_capraz_gonderme.py
     for n, l in enumerate(open(f, encoding='utf-8'), 1):

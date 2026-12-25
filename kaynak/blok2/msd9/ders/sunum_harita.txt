@@ -19,13 +19,13 @@
 4.1 | var | Erken gebelik kanamaları
 4.2 | var | Erken gebelik kanamaları
 4.3 | var | Erken gebelik kanamaları
-4.4 | yok | Tedavi seçenekleri sunumda yok
-5.1 | yok | Patoloji dersi klasörde yok
-5.2 | kismen | Erken gebelik kanamaları: mol tablosu
-5.3 | kismen | Erken gebelik kanamaları: mol tablosu
-5.4 | kismen | Erken gebelik kanamaları: mol tablosu
-5.5 | yok | Patoloji dersi klasörde yok
-5.6 | yok | Patoloji dersi klasörde yok
+4.4 | var | İlk trimester kanamaları (2026-27)
+5.1 | var | Gestasyonel trofoblastik hastalıklar (patoloji)
+5.2 | var | Trofoblastik hastalıklar + erken gebelik kanamaları
+5.3 | var | Trofoblastik hastalıklar + erken gebelik kanamaları
+5.4 | kismen | Klinik var; tedavi ve hCG izlemi yok
+5.5 | var | Gestasyonel trofoblastik hastalıklar (patoloji)
+5.6 | kismen | PSTT var; abartılı plasental alan ve ETT yok
 6.1 | yok | Sunumlarda yok
 6.2 | yok | Sunumlarda yok
 6.3 | yok | Sunumlarda yok
@@ -35,16 +35,19 @@
 7.4 | var | Preeklampsi
 7.5 | kismen | Eklampsi var; HELLP yok
 7.6 | yok | Doğum endikasyonları sunumda yok
-8.1 | var | TORCH
-8.2 | var | TORCH
-8.3 | var | TORCH
-8.4 | var | TORCH
-8.5 | var | TORCH
-8.6 | var | TORCH
-8.7 | var | TORCH
-8.8 | var | TORCH
-8.9 | var | TORCH
-8.10 | var | TORCH
+8.1 | var | TORCH infeksiyonları (2026-27)
+8.2 | var | TORCH infeksiyonları (2026-27)
+8.3 | var | TORCH infeksiyonları (2026-27)
+8.4 | var | TORCH infeksiyonları (2026-27)
+8.5 | var | TORCH infeksiyonları (2026-27)
+8.6 | var | TORCH infeksiyonları (2026-27)
+8.7 | var | TORCH infeksiyonları (2026-27)
+8.8 | var | TORCH infeksiyonları (2026-27)
+8.9 | var | TORCH infeksiyonları (2026-27)
+8.10 | var | TORCH infeksiyonları (2026-27)
+8.11 | var | TORCH infeksiyonları (2026-27)
+8.12 | var | TORCH infeksiyonları (2026-27)
+8.13 | var | TORCH infeksiyonları (2026-27)
 9.1 | var | Sempatomimetik ve sempatolitik ilaçlar
 9.2 | var | Sempatomimetik ve sempatolitik ilaçlar
 9.3 | var | Sempatomimetik ve sempatolitik ilaçlar (dipivefrin yok)
