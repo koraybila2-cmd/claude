@@ -4,10 +4,11 @@
 # Çıkmış soru yoktur: soru şeridi, bölüm soru grafiği, sarı vurgu, SUNUM satırı, soru kartı ve test bulunmaz.
 # MSD-9 ders kitabı hattını (yazi.py, uret.parse, sekil.py) kullanır; ayarlar çalışma anında yamanır, ana kitap etkilenmez.
 # İki sürüm vardır; şekiller ortaktır (sekil_hedef.py):
-#   20 sayfalık sürüm (varsayılan; 20 kesin üst sınır): icerik/hedef20_giris.txt, hedef20_b1..b4.txt, hedef20_son.txt
-#   ayrıntılı sürüm (36 sayfa):                          icerik/hedef_giris.txt, hedef_b1..b4.txt, hedef_son.txt
+#   güncel sürüm (varsayılan): 2026-27 sunumlarına göre, TORCH ayrıntılı: icerik/hedefg_giris.txt, hedefg_b1..b4.txt, hedefg_son.txt
+#   ayrıntılı eski sürüm (36 sayfa; geçen yılki sunumlara göre):          icerik/hedef_giris.txt, hedef_b1..b4.txt, hedef_son.txt
+#   (kullanıcının ilk istediği 20 sayfalık sürüm git 5e4eb08’dedir: icerik/hedef20_*.txt)
 # Kullanım:
-#   python3 -I uret_hedef.py               -> ciktilar/blok2/MSD9_Ogrenme_Hedefleri_2026-27.pdf ; sonda SAYFA n / 20
+#   python3 -I uret_hedef.py               -> ciktilar/blok2/MSD9_Ogrenme_Hedefleri_2026-27.pdf ; sonda SAYFA n / SAYFA_SINIRI
 #   python3 -I uret_hedef.py --ayrintili   -> ciktilar/blok2/MSD9_Ogrenme_Hedefleri_2026-27_Ayrintili_36s.pdf
 #   HEDEF_CIKTI=<yol>                      -> çıktı yolunu değiştirir (geliştirirken scratchpad yolu ver)
 import sys, os, time
@@ -19,17 +20,18 @@ veri.HARITA, veri.SUNUM, veri.BOLUM_OF = {}, {}, {}     # bu kitapta soru eşlem
 
 ICERIK = os.path.join(HERE, "icerik")
 KISA = "--ayrintili" not in sys.argv
-SAYFA_SINIRI = 20
-ON = "hedef20" if KISA else "hedef"
+SAYFA_SINIRI = 32
+ON = "hedefg" if KISA else "hedef"
 DOSYALAR = [f"{ON}_giris.txt"] + [f"{ON}_b{n}.txt" for n in range(1, 5)] + [f"{ON}_son.txt"]
 OUT = os.environ.get("HEDEF_CIKTI") or os.path.join(HERE, "..", "..", "..", "..", "ciktilar", "blok2",
                                                     "MSD9_Ogrenme_Hedefleri_2026-27" + ("" if KISA else "_Ayrintili_36s") + ".pdf")
-SEKIL_OLCEK = {"kanama_akis": 0.86, "bulas_yollari": 0.78, "neden_haritasi": 0.84, "dusuk_turleri": 0.86, "hsg_duzenek": 0.84,
-               "hsg_goruntuler": 0.90, "hsg_zaman": 0.95, "hegar_set": 0.80, "hegar_teknik": 0.84}     # yalnız 20 sayfalık sürüm
+SEKIL_OLCEK = {"kanama_akis": 0.86, "bulas_yollari": 0.78, "neden_haritasi": 0.72, "dusuk_turleri": 0.86, "hsg_duzenek": 0.84,
+               "hsg_goruntuler": 0.90, "hsg_zaman": 0.95, "hegar_set": 0.80, "hegar_teknik": 0.84,
+               "riskli_haftalar": 0.98, "gecis_hasar2": 0.86, "tokso_akis": 0.86, "beyin_kalsifikasyon": 0.78}     # yalnız güncel (sıkı) sürüm
 
 
 def sikistir():
-    """20 sayfalık sürümün yerleşimi: dar kenar boşluğu, küçük punto, sayfa açmayan bölümler, küçültülmüş şekiller."""
+    """Güncel sürümün yerleşimi: dar kenar boşluğu, küçük punto, sayfa açmayan bölümler, küçültülmüş şekiller."""
     import yazi, uret
     from yazi import ST, cm
     for m in (yazi, uret):
@@ -80,6 +82,7 @@ def oku(ad):
 def pdf():
     t0 = time.time()
     import uret, sekil_hedef  # noqa: F401  (sekil_hedef: şekilleri sekil.FIG'e kaydeder)
+    sekil_hedef.ESKI = not KISA
     if KISA: sikistir()
     from yazi import ST, Paragraph, Spacer, box, mk, TocPara2, TEAL, TEAL_L, ACC, ACC_L, LAV, INK2, ozet_kutusu, ParagraphStyle
     from reportlab.platypus import NextPageTemplate, PageBreak, KeepTogether, CondPageBreak, Table, TableStyle, Flowable

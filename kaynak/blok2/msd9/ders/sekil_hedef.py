@@ -2,6 +2,8 @@
 # Öğrenme hedefleri kitabının şekilleri (uret_hedef.py açıkça içe aktarır). Hepsi şematik çizimdir.
 from sekil import *
 
+ESKI = False      # True: 36 sayfalık eski sürüm (geçen yılki sunumun hCG sınırı, %66)
+
 ET = colors.HexColor("#E9C9BD")       # miyometriyum
 ET2 = colors.HexColor("#C98C78")      # miyometriyum çizgisi
 BOS = colors.HexColor("#FBF4F0")      # boşluk
@@ -116,9 +118,9 @@ def kanama_akis():
     yp = 322
     s.box(0, yp, W, 24, "Hiçbiri görülmüyorsa: yeri bilinmeyen gebelik → 48 saat arayla β-hCG", [], "ink", 8.8)
     ww = (W - 2 * ara) / 3.0
-    sec = [("Yaklaşık %66 ve üzeri artış", ["Büyük olasılıkla normal gebelik; hCG eşiği geçince ultrasonografi yinelenir"], "teal"),
-           ("Yavaş artış ya da plato", ["Ektopik gebelik ya da erken kayıp; ektopik dışlanana kadar izlem"], "acc"),
-           ("%50’den fazla düşüş", ["Büyük olasılıkla kendiliğinden sonlanan gebelik; hCG sıfırlanana kadar izlem"], "plum")]
+    sec = [("Yaklaşık %66 ve üzeri artış" if ESKI else "%63’ten fazla artış", ["Büyük olasılıkla normal gebelik; hCG eşiği geçince ultrasonografi yinelenir" if ESKI else "Olası uterus içi gebelik; 7-14 gün içinde ultrasonografi yinelenir"], "teal"),
+           ("Yavaş artış ya da plato" if ESKI else "Arada kalan değişim", ["Ektopik gebelik ya da erken kayıp; ektopik dışlanana kadar izlem" if ESKI else "Ektopik gebelik olasılığı; 24 saat içinde yeniden değerlendirme"], "acc"),
+           ("%50’den fazla düşüş", ["Büyük olasılıkla kendiliğinden sonlanan gebelik; hCG sıfırlanana kadar izlem" if ESKI else "Kendiliğinden sonlanan gebelik; 14 gün sonra gebelik testi"], "plum")]
     for i, (b, m, t) in enumerate(sec):
         x = i * (ww + ara)
         s.arrow(x + ww / 2, yp + 25, x + ww / 2, yp + 38, C_INK, 1.1, 5)
@@ -179,6 +181,142 @@ def gecis_hasar():
     s.text(x1 + 6, y0 - 10, "Hasarın ağırlığı", 8.4, "Sans-Sb", "start", INK)
     s.line(x1 + 6, y0 - 5, x1 + 72, y0 - 5, C_TEAL, 2)
     s.text(16, y0 - 2, "az", 7.6, "Sans", "start", GREY); s.text(16, y1 + 8, "çok", 7.6, "Sans", "start", GREY)
+    return s.done()
+
+
+# riskli dönem renkleri: tek renk, üç koyuluk
+R3, R2, R1 = colors.HexColor("#A9452F"), colors.HexColor("#DB9079"), colors.HexColor("#F3D9CF")
+
+
+@fig
+def riskli_haftalar():
+    sat = [  # ad, [(ilk hafta, son hafta, düzey, yazı)]
+        ("Rubella", [(1, 12.5, 3, "çoklu organ kusuru"), (12.5, 16.5, 2, "sağırlık"), (16.5, 20, 1, "")]),
+        ("Zika", [(1, 13.5, 3, "ağır mikrosefali"), (13.5, 40, 1, "risk sürer, daha düşük")]),
+        ("CMV (primer)", [(1, 13.5, 3, "beyin hasarı, sağırlık"), (13.5, 40, 1, "geçiş sık, hasar seyrek")]),
+        ("Toksoplazma", [(1, 13.5, 3, "geçiş %6, hasar ağır"), (13.5, 27.5, 2, "geçiş %40"), (27.5, 40, 1, "geçiş %72, hasar hafif")]),
+        ("Suçiçeği", [(1, 12.5, 1, "%0,4"), (12.5, 20.5, 3, "%2"), (39.2, 40.8, 3, "")]),
+        ("Parvovirüs B19", [(1, 20.5, 3, "ağır anemi, hidrops, fetüs kaybı"), (20.5, 32, 1, "seyrek")]),
+        ("Sifiliz", [(1, 40, 3, "her dönemde geçer; düşük, ölü doğum, konjenital sifiliz")]),
+        ("Listeria", [(13.5, 27.5, 1, "seyrek"), (27.5, 40, 3, "erken doğum, sepsis")]),
+        ("Herpes simpleks", [(34, 39.2, 2, "ilk atak"), (39.2, 40.8, 3, "")]),
+    ]
+    rh, y0 = 20, 46
+    s = Sekil(y0 + rh * len(sat) + 40)
+    s.title("Etkenlere göre tehlikeli dönem (gebelik haftası)")
+    x0, x1 = 92, W - 22
+    X = lambda h: x0 + (x1 - x0) * h / 40.0
+    yb = y0 + rh * len(sat)
+    for i, (a, b, ad) in enumerate(((0, 13.5, "1. trimester"), (13.5, 27.5, "2. trimester"), (27.5, 40, "3. trimester"))):
+        s.text(X((a + b) / 2), 28, ad, 7.8, "Sans-Md", "middle", INK2)
+        if i: s.line(X(a), 32, X(a), yb, GREY, 0.6, [2, 2])
+    s.text(X(40), 28, "doğum", 7.8, "Sans-Md", "middle", INK2)
+    for i, (ad, par) in enumerate(sat):
+        y = y0 + i * rh
+        if i % 2 == 0: s.rect(0, y - 2, W, rh, colors.HexColor("#F8F5F0"), None, 0, 0)
+        s.text(4, y + 11, ad, 8.2, "Sans-It" if ad == "Listeria" else "Sans-Sb", "start", INK)
+        for a, b, dz, yz in par:
+            s.rect(X(a) + 0.6, y + 1.5, X(b) - X(a) - 1.2, rh - 7, (None, R1, R2, R3)[dz], None, 0, 1.5)
+            if yz: s.text(X((a + b) / 2), y + 10.6, yz, 7.1, "Sans-Md", "middle", colors.white if dz == 3 else INK)
+    s.line(X(40), 32, X(40), yb, INK2, 1.0)
+    s.line(x0, yb, x1 + 6, yb, GREY, 0.8)
+    for h in range(0, 41, 4):
+        s.line(X(h), yb, X(h), yb + 3, GREY, 0.7); s.text(X(h), yb + 12, str(h), 7.3, "Sans", "middle", INK2)
+    xx = x0
+    for r, ad in ((R3, "ağır hasar ya da kayıp riski yüksek"), (R2, "orta"), (R1, "düşük")):
+        s.rect(xx, yb + 21, 13, 8, r, None, 0, 1.5); s.text(xx + 17, yb + 28, ad, 7.4, "Sans", "start", INK2)
+        xx += 28 + zwidth(ad, "Sans", 7.4)
+    return s.done()
+
+
+@fig
+def gecis_hasar2():
+    s = Sekil(158, 420)
+    s.title("Toksoplazma: annenin enfeksiyon haftasına göre risk")
+    x0, x1, y0, y1 = 40, 300, 128, 28
+    X = lambda h: x0 + (x1 - x0) * (h - 10) / 28.0
+    Yy = lambda v: y0 - (y0 - y1) * v / 80.0
+    for v in (0, 20, 40, 60, 80):
+        s.line(x0, Yy(v), x1, Yy(v), RULE if v else GREY, 0.5 if v else 0.8)
+        s.text(x0 - 5, Yy(v) + 2.6, "%" + str(v), 7.2, "Sans", "end", INK2)
+    ha = (13, 26, 36)
+    for h in ha: s.text(X(h), y0 + 12, f"{h}. hafta", 7.6, "Sans", "middle", INK2)
+    for ds, r, ad, yy in (((6, 40, 72), C_ACC, "Fetüse geçiş", 72), ((61, 25, 9), C_TEAL, "Enfekte fetüste bulgu çıkması", 9)):
+        s.path([("M" if i == 0 else "L", X(h), Yy(v)) for i, (h, v) in enumerate(zip(ha, ds))], stroke=r, sw=2)
+        for h, v in zip(ha, ds):
+            s.circle(X(h), Yy(v), 3.8, r, colors.white, 1.2)
+            if v == 6: s.text(X(h) + 8, Yy(v) + 3, "%6", 7.8, "Sans-Sb", "start", INK)
+            else: s.text(X(h), Yy(v) + (13 if v == 25 else -7), "%" + str(v), 7.8, "Sans-Sb", "middle", INK)
+        s.para(x1 + 4, Yy(yy) + 0.5, ad, 112, 8.2, "Sans-Sb", "start", INK, 10)
+    return s.done()
+
+
+@fig
+def tokso_akis():
+    s = Sekil(330)
+    s.title("Gebede toksoplazma: testten tedaviye")
+    c = W / 2
+    s.box(c - 90, 22, 180, 32, "Gebede IgG ve IgM", ["kuşku ya da tarama"], "ink", 8.8, 7.5)
+    w = (W - 24) / 3.0
+    ust = [("IgG − / IgM −", ["Duyarlı: korunma anlatılır, gerekirse test yinelenir"], "teal"),
+           ("IgG + / IgM −", ["Gebeliğin başındaysa eski enfeksiyon: bebek korunur"], "teal"),
+           ("IgG + / IgM +", ["Yeni enfeksiyon olabilir: IgG aviditesi bakılır"], "gold")]
+    s.line(c, 54, c, 66, C_INK, 1.1); s.line(w / 2, 66, W - w / 2, 66, C_INK, 1.1)
+    for i, (b, m, tn) in enumerate(ust):
+        x = i * (w + 12)
+        s.arrow(x + w / 2, 66, x + w / 2, 77, C_INK, 1.1, 5)
+        s.box(x, 78, w, 44, b, m, tn, 8.8, 7.5)
+    xr = 2 * (w + 12)
+    s.arrow(xr + w * 0.7, 122, xr + w * 0.7, 147, C_INK, 1.1, 5)
+    s.text(xr + w * 0.7 - 5, 137, "düşük avidite", 7.4, "Sans-It", "end", INK2)
+    s.elbow([(xr + 14, 122), (xr + 14, 168), (w + 12 + w, 168)], C_TEAL, 1.1, 5)
+    s.box(w + 12, 148, w, 40, "Yüksek avidite", ["İlk 12-16 haftada: enfeksiyon gebelikten önce; izlem yeter"], "teal", 8.6, 7.4)
+    s.box(xr + 28, 148, w - 28, 40, "Hemen spiramisin", ["3 × 1 g/gün"], "acc", 8.8, 7.6)
+    s.elbow([(xr + w * 0.7, 188), (xr + w * 0.7, 202), (c, 202), (c, 211)], C_INK, 1.1, 5)
+    s.box(c - 125, 212, 250, 34, "Amniyon sıvısında PCR", ["gebelik en az 18 hafta VE enfeksiyondan en az 4 hafta sonra"], "ink", 8.8, 7.5)
+    hw = (W - 20) / 2.0
+    s.line(c, 246, c, 256, C_INK, 1.1); s.line(hw / 2, 256, W - hw / 2, 256, C_INK, 1.1)
+    for i, (b, m, tn) in enumerate((("PCR negatif", ["Spiramisin doğuma kadar sürer. Bebek yine de 12. aya kadar serolojiyle izlenir"], "teal"),
+                                    ("PCR pozitif: fetüs enfekte", ["Spiramisin kesilir; pirimetamin + sulfadiazin + folinik asit, 2-4 haftada bir ultrasonografi. Bebek de tedavi edilir"], "acc"))):
+        x = i * (hw + 20)
+        s.arrow(x + hw / 2, 256, x + hw / 2, 267, C_INK, 1.1, 5)
+        s.box(x, 268, hw, 52, b, m, tn, 8.8, 7.6)
+    return s.done()
+
+
+@fig
+def beyin_kalsifikasyon():
+    s = Sekil(196)
+    s.title("Yenidoğan beyninde kalsifikasyonun yeri")
+    bey, kab, su, kal = colors.HexColor("#F4E6DC"), colors.HexColor("#C79A86"), colors.HexColor("#A9CDD3"), colors.HexColor("#D9722E")
+    w = W / 3.0
+
+    def beyin(cx, cy, k, vk):
+        s.ellipse(cx, cy, 50 * k + 5, 60 * k + 5, colors.HexColor("#E3E0DA"), GREY, 0.7)      # kafatası
+        s.ellipse(cx, cy, 50 * k, 60 * k, bey, kab, 2.2)
+        s.line(cx, cy - 60 * k, cx, cy - 27 * k, kab, 0.8); s.line(cx, cy + 34 * k, cx, cy + 60 * k, kab, 0.8)
+        for sg in (-1, 1):                                                                  # yan karıncıklar
+            X = lambda v: cx + sg * v * vk * k
+            Yy = lambda v: cy + v * vk * k
+            s.path([("M", X(3), Yy(-22)), ("Q", X(17), Yy(-30), X(15), Yy(-12)), ("Q", X(10), Yy(2), X(17), Yy(16)), ("Q", X(20), Yy(32), X(11), Yy(26)),
+                    ("Q", X(2), Yy(6), X(3), Yy(-22))], fill=su, stroke=C_TEAL, sw=0.7, close=True)
+
+    def nokta(pts, r=2.1):
+        for x, y in pts: s.circle(x, y, r, kal, None, 0)
+    cy = 92
+    # CMV: karıncık çevresi
+    cx = w / 2; beyin(cx, cy, 0.92, 1.12)
+    nokta([(cx + sg * a, cy + b) for sg in (-1, 1) for a, b in ((8, -29), (16, -27), (20, -18), (17, -8), (15, 1), (18, 10), (22, 20), (20, 31), (13, 31))])
+    # Toksoplazma: dağınık + geniş karıncık
+    cx = w * 1.5; beyin(cx, cy, 1.0, 1.62)
+    nokta([(cx + a, cy + b) for a, b in ((-40, -14), (-34, 26), (-24, 46), (-37, 8), (-12, -50), (14, -52), (36, -24), (40, 4), (31, 32), (17, 50), (-29, -39), (27, -42), (-4, 40), (39, 20), (4, -44))])
+    # Zika: kabuk altı, küçük beyin
+    cx = w * 2.5; beyin(cx, cy + 8, 0.66, 1.25)
+    nokta([(cx + 26.5 * math.cos(math.radians(g)), cy + 8 + 32.5 * math.sin(math.radians(g))) for g in range(12, 372, 24)], 1.9)
+    for i, (b, m) in enumerate((("CMV", "karıncıkların çevresinde (periventriküler), mikrosefali"), ("Toksoplazma", "beyne dağınık, karıncıklar geniş (hidrosefali)"),
+                                ("Zika", "kabuğun hemen altında (subkortikal), ağır mikrosefali"))):
+        s.text(w * (i + 0.5), 170, b, 9, "Sans-Sb", "middle", INK)
+        s.para(w * (i + 0.5), 181, m, w - 14, 7.7, "Sans", "middle", INK2, 9.6)
     return s.done()
 
 
