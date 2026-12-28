@@ -6,3 +6,8 @@ video/**/ses/
 # Python önbelleği
 __pycache__/
 *.pyc
+
+# Video indirici: indirilenler ve kurulum ortamı repoya girmez
+video-indir/indirilenler/
+video-indir/.ortam/
+*cookies*.txt
