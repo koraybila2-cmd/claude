@@ -55,6 +55,26 @@ def sure_sn(ffmpeg, dosya):
     return None
 
 
+def mp4_yap(ffmpeg, dosya):
+    """MP4 değilse MP4'e çevirir: önce yeniden kodlamadan, olmazsa H.264 + AAC olarak. Başaramazsa özgün dosya kalır."""
+    if dosya.suffix.lower() == ".mp4":
+        return dosya
+    hedef, gecici = dosya.with_suffix(".mp4"), dosya.with_suffix(".gecici.mp4")
+    print(f"MP4'e çevriliyor: {dosya.name}", file=sys.stderr)
+    for kodek in (["-c", "copy"],
+                  ["-c:v", "libx264", "-crf", "20", "-preset", "veryfast", "-pix_fmt", "yuv420p",
+                   "-vf", "scale=trunc(iw/2)*2:trunc(ih/2)*2", "-c:a", "aac"]):
+        s = subprocess.run([ffmpeg, "-v", "error", "-y", "-i", str(dosya), "-map", "0:v:0", "-map", "0:a?", *kodek,
+                            "-movflags", "+faststart", str(gecici)], capture_output=True, text=True)
+        if s.returncode == 0:
+            gecici.replace(hedef)
+            dosya.unlink()
+            return hedef
+    gecici.unlink(missing_ok=True)
+    print(f"UYARI: MP4'e çevrilemedi, özgün dosya bırakıldı: {s.stderr.strip()[-300:]}", file=sys.stderr)
+    return dosya
+
+
 def bol(ffmpeg, dosya, sinir_mb):
     """Yeniden kodlamadan böler. Kesim anahtar karelere denk geldiği için sığana dek parça sayısı artırılır."""
     sinir = sinir_mb * 1_000_000
@@ -120,8 +140,8 @@ def main():
         k += ["-f", "ba[ext=m4a]/ba/b", "-x", "--audio-format", "m4a"]
     else:
         # iPhone/QuickTime da açsın diye aynı çözünürlükte H.264 + AAC öncelikli
-        k += ["-f", "bv*+ba/b", "-S", f"res:{s.kalite},vcodec:h264,acodec:aac",
-              "--merge-output-format", "mp4", "--remux-video", "mp4"]
+        k += ["-f", "bv*+ba/b", "-S", f"res:{s.kalite},vcodec:h264,acodec:aac,ext:mp4:m4a",
+              "--merge-output-format", "mp4/mkv"]
     k += ["-P", str(kls), "-o", "%(title).80B [%(id).40B].%(ext)s", "--windows-filenames",
           "--print-to-file", "after_move:filepath", str(kayit), "--progress", "--newline", "--progress-delta", "5",
           "--", *s.baglanti]
@@ -132,6 +152,8 @@ def main():
         dosyalar = [Path(x) for x in dict.fromkeys(kayit.read_text(encoding="utf-8").splitlines()) if x]
         kayit.unlink()
     for d in dosyalar:
+        if not s.ses:
+            d = mp4_yap(ffmpeg, d)
         for p in bol(ffmpeg, d, s.sinir) if s.sinir else [d]:
             print(f"HAZIR: {p} ({p.stat().st_size / 1e6:.1f} MB)")
     if kod or not dosyalar:
