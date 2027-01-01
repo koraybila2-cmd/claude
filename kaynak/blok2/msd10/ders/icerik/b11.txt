@@ -1,0 +1,224 @@
+# 11 | HIV laboratuvar tanısı | s11
+@KANCA Riskli bir temastan üç gün sonra gelen hastaya "testin negatif, geçmiş olsun" demek, en sık yapılan hatalardan biridir. Çünkü testlerin her biri vücutta farklı bir şeyi arar ve her biri farklı bir günde pozitifleşir. Bu bölüm, hangi testin ne zaman ve neyi gösterdiğini; negatif bir sonucun ne zaman gerçekten negatif sayılabileceğini anlatır. || HIV laboratuvar tanı sunumu
+@KAVRAMLAR
+Pencere dönemi | Virüs bulaştıktan sonra, kullanılan testin henüz pozitifleşmediği süre.
+Eklips dönemi | Bulaşın ilk günleri: hiçbir testin pozitif olmadığı dönem (yaklaşık ilk 10 gün).
+Serokonversiyon | Antikorların saptanabilir duruma gelmesi.
+Tarama testi | Duyarlılığı yüksek, hastalığı kaçırmamak için yapılan ilk test.
+Doğrulama testi | Özgüllüğü yüksek, tarama testinin reaktif sonucunu kesinleştiren test.
+Reaktif | Tarama testinin "pozitif sinyal verdi" sonucu. Tanı demek değildir.
+ELISA (EIA) | Enzime bağlı antikor/antijen arama yöntemi.
+4. kuşak ELISA | Antikorlarla birlikte p24 antijenini de arayan test.
+NAAT | Nükleik asit arama testi: virüsün RNA'sını ya da proviral DNA'sını arar.
+Proviral DNA | Hücre genomuna yerleşmiş viral DNA (8.4).
+Western blot (WB) | Ayrılmış viral proteinlere karşı antikorları şerit üzerinde gösteren eski doğrulama testi.
+LIA (line immunoassay) | Şeride basılmış viral peptitlerle çalışan, WB benzeri doğrulama yöntemi.
+Ayırt edici hızlı doğrulama testi | HIV-1 ve HIV-2 antikorlarını birbirinden ayıran, 30 dakikada sonuç veren doğrulama testi.
+Yalancı reaktiflik | Enfeksiyon olmadığı hâlde testin reaktif sonuç vermesi.
+@/KAVRAMLAR
+
+## 11.1 Belirteçler hangi sırayla ortaya çıkar?
+@SEKIL belirtec_sirasi | Belirteçlerin saptanabilir duruma gelme sırası. Günler yaklaşıktır; kişiden kişiye değişir.
+
+Vücutta sırayla üç şey olur ve testler bu üçünü arar: **önce virüsün kendisi çoğalır, sonra virüs proteini kana geçer, en sonunda bağışıklık sistemi antikor üretir.** Testlerin pozitifleşme sırası bu biyolojiyi izler.
+
+1. ==**HIV-1 RNA (NAAT):** Enfeksiyonun yaklaşık **10. gününden** başlayarak saptanır.== En erken pozitifleşen belirteçtir. Testler ≤30 kopya/mL'yi %100 duyarlılıkla yakalayacak biçimde tasarlanmıştır.
+2. ==**p24 antijeni:** RNA'dan **4-10 gün sonra** saptanabilir düzeye çıkar.== Kanda serbest kapsid proteinidir (8.1); antikorlar çıkınca onlara bağlanıp ölçülemez duruma gelebilir.
+3. **4. kuşak ELISA:** Antikor ve p24'ü birlikte aradığı için antijen eşiğe ulaşır ulaşmaz pozitifleşir.
+4. **3. kuşak ELISA:** Yalnız antikor arar; IgM'i de yakaladığı için hızlı testlerden biraz erken pozitifleşir.
+5. **Hızlı antikor testleri:** Yalnız IgG tipi antikorları saptar; bu yüzden daha geç pozitifleşir.
+6. ==**Western blot:** **En geç pozitifleşen** testtir.== Nedeni şudur: şerit üzerindeki her banda karşı ayrı ayrı antikor oluşması ve bunların "pozitif" sayılacak kalıbı (örneğin iki zarf bandı) tamamlaması haftalar alır. Yaklaşık 55-60. günde pozitifleşir.
+
+==**Serokonversiyon (antikorların saptanabilir duruma gelmesi) 14-45 gün sürer.**== Duyarlı bir antijen/antikor testi 13. günde olguların %25'ini, 18. günde %50'sini, 44. günde %100'ünü yakalar; yalnız antikor arayan bir test aynı oranlara 18, 23 ve 50. günlerde ulaşır.
+
+**Pratikteki karşılığı:** Temastan üç gün sonra yapılan hiçbir test güvenilir değildir. ==**Temastan 45 gün sonra yapılan 4. kuşak test negatifse,** bu süre içinde yeni bir temas ya da serokonversiyonu geciktiren bir durum (bağışıklığı baskılayan tedavi gibi) yoksa sonuç **%99 olasılıkla negatif** kabul edilir.==
+
+@BIL DSÖ'nün 5C kuralı | Her HIV testi beş koşulla yapılır: **rıza** (sözlü onam yeterlidir; kişi reddedebileceğini bilmelidir), **mahremiyet** (sonuç paylaşılacaksa kişinin onayıyla), **doğru sonuç**, hizmete **bağlantı** (tedavi ve bakıma yönlendirme) ve **danışmanlık.** Bu beş koşul, testin tıbbi değil etik çerçevesidir: kişinin bilgisi dışında HIV testi yapılamaz (15.4).
+
+## 11.2 Tarama testleri ve kuşaklar
+Tarama testinden beklenen, hastalığı kaçırmamaktır; bu yüzden duyarlılığı yüksek, özgüllüğü görece düşüktür. Reaktif bir tarama sonucu **tanı değildir.**
+
+|= ELISA kuşakları
+|% 20 44 36
+| Kuşak | Ne arar? | Durumu
+| 1., 2. ve 3. | Yalnız antikor | ==**Artık önerilmiyor**==
+| ==**4.**== | ==**HIV-1 (M ve O grubu) ve HIV-2 antikorları + p24 antijeni, aynı anda**== | ==**Bugün yaygın olarak kullanılan tarama testi**==
+| 5. | Aynı belirteçleri **ayrı ayrı** raporlar | Sınırlı kullanımda
+| Hızlı tarama testleri | Yalnız IgG tipi antikorlar (immünokromatografi, immünofiltrasyon) | Saha ve birinci basamakta; pozitif sonuç laboratuvarda 4. kuşak EIA ile yinelenmeli
+
+Dördüncü kuşak testin önemi, **akut enfeksiyonların %80-90'ını** yakalamasıdır: antikor henüz yokken p24 antijeni ile pozitif sinyal verir (10.3).
+
+### Testler nerede yapılır?
+Türkiye'de basamaklı bir düzen vardır: gönüllü danışmanlık ve test merkezleri ile birinci basamakta hızlı test; hastanelerde ELISA ve hızlı NAT; **yetkilendirilmiş doğrulama laboratuvarları** ve ulusal referans laboratuvarında doğrulama testleri. ==Tanı, tarama yapan kurumda değil **doğrulama merkezinde** konur.==
+
+### Yalancı sonuçların nedenleri
+Bu liste, "testi neden yineliyoruz?" sorusunun yanıtıdır.
+
+|= ELISA'da yalancı sonuç nedenleri
+|% 50 50
+| **Yalancı reaktiflik (enfeksiyon yokken pozitif)** | **Yalancı nonreaktiflik (enfeksiyon varken negatif)**
+| Otoimmün hastalıklar (SLE, romatoid artrit) | ==**Pencere dönemi (akut enfeksiyon)**==
+| ==**Gebelik, özellikle çok doğum yapmış kadınlarda**== | Hipogamaglobulinemi, B hücre işlev bozukluğu
+| Çoklu kan transfüzyonu, hemodiyaliz, organ nakli | Bağışıklığı baskılayan tedavi, kemik iliği nakli
+| Hipergamaglobulinemi | Temas öncesi ya da sonrası profilaksi alınması
+| Yakın zamanda aşılama (hepatit B, tetanoz, grip) ya da pasif bağışıklama | İleri evre AIDS (seyrek)
+| Akut viral enfeksiyonlar, hepatit A IgM, anti-HBc IgM, HSV, tüberküloz, sıtma | HIV-1 O grubu ve seyrek varyantlar
+| Malign hastalık, alkolik hepatit, primer biliyer siroz | Teknik: örneğin ısıyla inaktive edilmesi, uygun olmayan saklama
+
+## 11.3 Doğrulama ve tanı algoritması
+@SEKIL hiv_algoritma | Tarama ve doğrulamanın basamakları.
+
+### Tarama basamağı
+- **Nonreaktif sonuç:** Akut enfeksiyon bulgusu ya da riskli temas öyküsü yoksa kişi **negatif** kabul edilir. Varsa **HIV-1 RNA** istenir ya da temasın **30. ve 45. gününde** 4. kuşak test yinelenir.
+- **Reaktif sonuç:** Aynı ya da farklı günde **iki kez** yinelenir. İkisi de nonreaktifse negatif; en az biri reaktifse örnek **doğrulama merkezine** gönderilir.
+
+### Doğrulama basamağı
+==**Doğrulama, HIV-1/2 antikor ayırt edici hızlı doğrulama testiyle yapılır.**== Nitroselüloz şerit üzerinde HIV-1'e özgü **gp160, gp41, p31, p24** ve HIV-2'ye özgü **gp36, gp140** peptitleri bulunur; hangi şeride bağlanma olduğuna bakılarak virüsün tipi ayırt edilir.
+
+- **HIV-1 pozitif** → HIV-1 enfeksiyonu.
+- **HIV-2 pozitif** → HIV-2 enfeksiyonu.
+- **İkisi de pozitif** → ayrım için nükleik asit testi.
+- ==**Negatif ya da belirsiz** → **HIV-1 RNA (NAAT)** istenir==: pozitifse **akut HIV-1 enfeksiyonu;** negatifse HIV-1 kanıtı yoktur (kuşku sürüyorsa HIV-2 RNA araştırılır).
+
+### Western blot neden bırakıldı?
+==**Dünya Sağlık Örgütü ve CDC, uzun süre kullanılan Western blot ve line immunoassay'in doğrulama amacıyla kullanımını artık önermemektedir.**== Üç nedeni vardır: en geç pozitifleşen test olduğu için erken dönemde negatif ya da belirsiz kalır (11.1); belirsiz sonuç oranı yüksektir; HIV-1 ile HIV-2'yi güvenilir biçimde ayırmaz. ==Yerini alan **ayırt edici hızlı doğrulama testi** 30 dakikada sonuç verir, otomatik okuyucuyla değerlendirilir, deneyimli personel gerektirmez, daha az belirsiz sonuç verir ve WB'den **daha erken** pozitifleşir.== Tek zayıf yanı, **akut enfeksiyonda yetersiz** kalmasıdır; bu boşluğu NAAT kapatır.
+
+==**Tarama testleri (1. kuşak ELISA, 4. kuşak ELISA, lateks aglütinasyon, hızlı tarama testleri) doğrulama testi olarak kullanılamaz;** HIV RNA kantitasyon testi de bir doğrulama testi değil, izlem testidir (11.5).==
+
+## 11.4 Gebe, yenidoğan ve 18 aydan küçük bebek
+@SEKIL bebek_algoritma | 18 aydan küçük bebekte tanı neden ve nasıl farklıdır.
+
+### Gebe
+Her gebeye HIV testi önerilir; amaç bebeğe bulaşı önlemektir (10.8). Gebelikte ==**yalancı reaktiflik sık görülür**==; bu yüzden reaktif sonuç farklı bir test kitiyle yinelenir ya da HIV RNA istenir.
+
+### 18 aydan küçük bebek
+==**Bu yaş grubunda antikor testi kullanılmaz.**== Nedeni basittir: annenin IgG tipi antikorları plasentadan geçer ve bebekte **18 aya kadar** kalabilir. Bebek enfekte olmasa bile antikor testi pozitif çıkar; test bebeğin değil annenin durumunu gösterir.
+
+==Bu yüzden virüsün kendisi aranır: **HIV-1 proviral DNA ya da HIV RNA (PCR / nükleik asit testi).**==
+
+|= Örnek alma zamanları
+|% 30 70
+| Risk | Zamanlama
+| **Düşük riskli** (anne düzenli tedavi almış, viral yükü baskılanmış) | 14-21. gün, 1-2. ay, 4-6. ay
+| **Yüksek riskli** (anne tedavi almamış ya da viral yükü yüksek) | ==**Doğumda hemen**==, 14-21. gün, 1-2. ay, 4-6. ay
+
+Üç kural: **kordon kanı tercih edilmez** (anne kanıyla kirlenebilir), **pozitif sonuç en kısa sürede yinelenir** ve ==**anne sütü verilmez**== (virüs sütle bulaşır, 10.2).
+
+### Temas sonrası izlem
+Sağlık çalışanında iğne batması ya da başka bir riskli temas sonrası: temas anında, **30. günde** ve **45. günde** 4. kuşak ELISA yapılır (10.8).
+
+## 11.5 Tanıdan sonra: izlem testleri
+Tanı konduktan sonra üç soru yanıtlanır: bağışıklık ne durumda, virüs ne kadar çoğalıyor, tedavi işe yarıyor mu?
+
+- ==**Bazal CD4+ T lenfosit sayısı:**== Bağışıklığın ne kadar yıprandığını gösterir; hangi fırsatçı enfeksiyonun beklendiğini ve profilaksi gerekip gerekmediğini belirler (10.6).
+- ==**Bazal HIV RNA kopya sayısı (viral yük):**== Tedavi öncesi düzey seyri öngörür (viral set point, 10.3); tedavi sırasında başarının ölçütüdür. Hedef, **saptanamayan** düzeydir.
+- **Direnç testleri:** Tedavi başarısızlığında hangi ilaca direnç geliştiğini gösterir. Revers transkriptazın hata yapması direnci kaçınılmaz kılar (8.4).
+- **Eşlik eden enfeksiyonların taranması:** sifiliz, hepatit B ve C, tüberküloz, öteki cinsel yolla bulaşan enfeksiyonlar (10.7).
+- **Araştırma düzeyinde biyobelirteçler:** iltihap (TNF-α, IL-6, CRP), pıhtılaşma (D-dimer), mikrobiyal translokasyon (çözünür CD14, anti-LPS antikorları) ve bağışıklık etkinleşmesi (çözünür CD27, CD38) göstergeleri. Bunlar kronik etkinleşmenin (9.6) ölçüsüdür; günlük uygulamada kullanılmazlar.
+
+@KLINIK Hangi testi ne zaman isteyeyim? | Riskli temas + akut tablo (ateş, döküntü, farenjit): **HIV RNA ya da p24** (4. kuşak testle birlikte).;; Tarama isteği, belirti yok: **4. kuşak ELISA**; temastan 45 gün geçmişse negatif sonuç güvenilirdir.;; ELISA reaktif: yinele, sonra **ayırt edici hızlı doğrulama testi.**;; Doğrulama negatif ya da belirsiz ama kuşku sürüyor: **HIV-1 RNA.**;; Annesi HIV pozitif bebek: **antikor değil, NAAT.**
+
+@AKILDA Erkenden geçe sıra | **RNA (10. gün) → p24 → 4. kuşak ELISA → 3. kuşak → hızlı antikor testi → Western blot.** En erken RNA, en geç Western blot. Doğrulama artık **ayırt edici hızlı testle** yapılır; WB ve LIA önerilmiyor.
+
+@MIT
+"Reaktif ELISA HIV tanısı koydurur." | Tarama testidir; yinelenir ve doğrulama testiyle kesinleştirilir.
+"Doğrulama Western blot ile yapılır." | DSÖ ve CDC artık önermiyor; yerini ayırt edici hızlı doğrulama testi aldı.
+"4. kuşak test her dönemde güvenilirdir." | İlk 10 günde (eklips) negatiftir; akut kuşkuda RNA istenir.
+"Bebekte antikor testi tanı koydurur." | Anne antikorları 18 aya kadar kalır; NAAT gerekir.
+"Negatif test riski sıfırlar." | Ancak 45. günde yinelenen negatif test, yeni temas yoksa güvenilirdir.
+"HIV RNA kantitasyonu doğrulama testidir." | İzlem testidir; doğrulama algoritmasında yalnız belirsiz sonuçta kullanılır.
+@/MIT
+
+Üç test grubunun amacı ve kullanım yeri sık karıştırılır.
+
+|= Ayırt etme tablosu: test grupları
+|% 24 24 26 26
+| Test | Neyi arar? | Ne zaman pozitifleşir? | Kullanım yeri
+| **4. kuşak ELISA** | Antikor + p24 antijeni | ~18-20. gün | ==Tarama== (doğrulama değil)
+| **Hızlı antikor testi** | Yalnız IgG | ~25-30. gün | Saha taraması; pozitifse laboratuvarda yinelenir
+| ==**Ayırt edici hızlı doğrulama testi**== | HIV-1 ve HIV-2 antikorlarını ayrı ayrı | WB'den erken | ==**Doğrulama**==
+| **Western blot / LIA** | Bantlara karşı antikorlar | ==En geç (55-60. gün)== | Artık önerilmiyor
+| **NAAT (HIV RNA, proviral DNA)** | Virüsün nükleik asidi | ~10. gün | Akut enfeksiyon, belirsiz doğrulama, **18 aydan küçük bebek**
+| **HIV RNA kantitasyonu** | Kopya sayısı | — | ==İzlem ve tedavi başarısı== (doğrulama değil)
+
+@YENISORULAR
+@YENISORU
+T: 11.1 · pencere dönemi
+S: Riskli temastan beş gün sonra başvuran, belirtisi olmayan kişide hangi yaklaşım doğrudur?
+A) 4. kuşak ELISA negatifse kişi HIV negatif kabul edilir
+B) Western blot istenir
+C) Şu an hiçbir test güvenilir değildir; temasın 30 ve 45. gününde 4. kuşak test yinelenir
+D) Hızlı antikor testi en duyarlı seçenektir
+E) CD4 sayımı tanı koydurur
+D: C
+X: İlk 10 gün eklips dönemidir: virüs çoğalmaya başlamıştır ama hiçbir test henüz pozitif değildir. Temas sonrası izlem 30 ve 45. günlerde 4. kuşak testle yapılır.
+X: Beşinci günde negatif test enfeksiyonu dışlamaz (A). Western blot en geç pozitifleşen testtir (B). Hızlı antikor testleri yalnız IgG aradığı için en geç pozitifleşen antikor testlerindendir (D). CD4 sayımı tanı testi değildir (E).
+
+T: 11.3 · doğrulama
+S: 4. kuşak ELISA'sı iki kez reaktif bulunan hastada doğrulama testi "belirsiz" olarak raporlanmıştır. Sıradaki adım hangisidir?
+A) Western blot
+B) HIV-1 RNA (NAAT)
+C) 1. kuşak ELISA
+D) Lateks aglütinasyon testi
+E) Test altı ay sonra yinelenir
+D: B
+X: Ayırt edici hızlı doğrulama testi negatif ya da belirsizse, bu durum çoğu zaman antikorların henüz tam oluşmadığı akut enfeksiyonu gösterir. FDA onaylı bir NAAT ile HIV-1 RNA aranır: pozitifse akut HIV-1 enfeksiyonu tanısı konur.
+X: Western blot artık önerilmez ve bu dönemde zaten negatif kalır (A). Eski kuşak ELISA ve lateks aglütinasyon tarama testleridir (C, D). Altı ay beklemek, bulaştırıcılığın en yüksek olduğu dönemi kaçırmak demektir (E).
+
+T: 11.4 · bebek
+S: Annesi HIV pozitif olan iki aylık bebekte antikor testinin tanı için kullanılamamasının nedeni hangisidir?
+A) Bebeklerde antikor üretimi hiç olmaz
+B) Anneden geçen IgG antikorları 18 aya kadar bebekte kalabilir
+C) Antikor testleri bu yaşta teknik olarak çalışılamaz
+D) Bebekte viral yük ölçülemez
+E) Anne sütü testi bozar
+D: B
+X: Plasentadan geçen anne IgG'si bebekte 18 aya kadar saptanabilir. Bu yüzden pozitif antikor sonucu bebeğin değil annenin enfeksiyonunu gösterir; virüsün kendisi (HIV DNA ya da RNA) aranır.
+X: Bebek antikor üretebilir, ama anneden gelenle karışır (A). Testin teknik bir engeli yoktur (C). Viral yük ölçülebilir ve zaten bu amaçla kullanılır (D). Anne sütü testi bozmaz; ayrı bir bulaş yoludur (E).
+
+T: 11.2 · yalancı sonuç
+S: Gebe bir kadında 4. kuşak ELISA reaktif bulunmuştur. Bu sonuç için hangisi doğrudur?
+A) Tanı kesindir, tedavi hemen başlanır
+B) Gebelikte yalancı reaktiflik sık olduğu için sonuç doğrulanmadan tanı konmaz
+C) Gebelikte HIV testi yapılmaz
+D) Sonuç yalancı negatiftir
+E) Yalnız doğumdan sonra yinelenir
+D: B
+X: Gebelik, özellikle çok doğum yapmış kadınlarda, yalancı reaktifliğin bilinen nedenlerindendir. Reaktif sonuç yinelenir, farklı bir kitle çalışılır ya da HIV RNA istenir; tanı doğrulama testiyle konur.
+X: Tarama testi tek başına tanı koydurmaz (A). Her gebeye test önerilir (C). Sonuç reaktiftir, yalancı negatif değildir (D). Gebelikte bulaşın önlenebilmesi için doğrulama beklemeden izlem başlatılır, doğum sonrasına ertelenmez (E).
+
+T: 11.5 · izlem
+S: Tedavi alan bir hastada tedavinin başarısını gösteren temel test hangisidir?
+A) Western blot bant sayısı
+B) HIV antikor titresi
+C) Plazma HIV RNA (viral yük) ölçümü
+D) p24 antijeni varlığı
+E) Ayırt edici hızlı doğrulama testi
+D: C
+X: Tedavinin amacı viral yükü saptanamayan düzeye indirmek ve orada tutmaktır; başarı bu ölçümle izlenir. CD4 sayısı bağışıklığın onarımını gösteren ikinci ölçüttür.
+X: Antikorlar tedaviyle kaybolmaz ve titreleri başarıyı göstermez (A, B). p24 antijeni duyarlı bir izlem ölçütü değildir (D). Ayırt edici hızlı test tanı aşamasına aittir (E).
+
+T: 11.1 · testlerin sırası
+S: Akut HIV enfeksiyonunda aşağıdaki testlerden hangisi en erken pozitifleşir?
+A) Western blot
+B) Hızlı antikor testi
+C) 3. kuşak ELISA
+D) HIV-1 RNA (NAAT)
+E) HIV-1/2 ayırt edici hızlı doğrulama testi
+D: D
+X: Nükleik asit testleri, virüsün çoğalmaya başladığı ilk günlerde (yaklaşık 10. gün) pozitifleşir; p24 antijeni bundan 4-10 gün sonra, antikor testleri ise daha sonra saptanabilir duruma gelir.
+X: Western blot en geç pozitifleşen testtir (A). Hızlı antikor testleri yalnız IgG arar (B). 3. kuşak ELISA antikor temellidir (C). Ayırt edici doğrulama testi de antikor arar ve akut dönemde yetersizdir (E).
+@/YENISORU
+
+@SORULAR
+
+@OZET
+- Sıra: **HIV-1 RNA (~10. gün) → p24 (4-10 gün sonra) → 4. kuşak ELISA → 3. kuşak ELISA → hızlı antikor testi → Western blot (en geç, 55-60. gün).** Serokonversiyon 14-45 gün.
+- Tarama: **4. kuşak ELISA** (antikor + p24; akut olguların %80-90'ı). 1-3. kuşak önerilmiyor; hızlı testler yalnız IgG arar ve pozitifse laboratuvarda yinelenir.
+- Reaktif tarama → iki kez yinele → doğrulama merkezi. **Doğrulama: HIV-1/2 antikor ayırt edici hızlı doğrulama testi** (gp160, gp41, p31, p24 / gp36, gp140). **Western blot ve LIA artık önerilmiyor.**
+- Doğrulama negatif ya da belirsiz → **HIV-1 RNA**: pozitifse akut HIV-1; negatifse HIV-1 kanıtı yok (gerekirse HIV-2 RNA).
+- Nonreaktif tarama + riskli temas → RNA ya da temasın 30. ve 45. gününde yineleme. 45. günde negatif test %99 güvenilirdir.
+- Yalancı reaktiflik: gebelik (çok doğum), otoimmün hastalık, aşılama, transfüzyon, hemodiyaliz, hipergamaglobulinemi. Yalancı negatiflik: pencere dönemi, hipogamaglobulinemi, profilaksi, ileri AIDS, O grubu.
+- 18 aydan küçük bebekte **antikor testi kullanılmaz** (anne IgG'si 18 aya kadar kalır); **HIV DNA/RNA (NAAT)** istenir. Düşük risk: 14-21. gün, 1-2. ay, 4-6. ay; yüksek risk: doğumda hemen + aynı sıra. Kordon kanı tercih edilmez, anne sütü verilmez.
+- İzlem: bazal CD4, bazal ve izlem viral yükü, direnç testleri; eşlik eden enfeksiyonların taranması. DSÖ 5C kuralı: rıza, mahremiyet, doğru sonuç, bağlantı, danışmanlık.
+@/OZET
