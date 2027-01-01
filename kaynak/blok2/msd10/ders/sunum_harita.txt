@@ -1,0 +1,119 @@
+# sid | durum (var/kismen/yok/okunamadi) | etiket   (yeni/plan.py uretir)
+1.1 | yok | Katmanlar sunumda ayrıca anlatılmıyor
+1.2 | var | Dermatoloji propedötik
+1.3 | var | Dermatoloji propedötik
+1.4 | var | Dermatoloji propedötik
+1.5 | var | Dermatoloji propedötik
+1.6 | var | Dermatoloji propedötik
+1.7 | var | Dermatoloji propedötik
+1.8 | var | Dermatoloji propedötik
+1.9 | var | Dermatoloji propedötik
+1.10 | var | Dermatoloji propedötik
+1.11 | var | Dermatoloji propedötik
+2.1 | var | CYBE'ye genel yaklaşım; Birinci basamakta CYBH
+2.2 | var | Birinci basamakta CYBH; CYBE'ye genel yaklaşım
+2.3 | var | Birinci basamakta CYBH; CYBE'ye genel yaklaşım
+2.4 | var | CYBE'ye genel yaklaşım; Birinci basamakta CYBH
+2.5 | var | Birinci basamakta CYBH
+2.6 | var | Birinci basamakta CYBH
+2.7 | var | Birinci basamakta CYBH
+3.1 | var | CYBE'ye genel yaklaşım
+3.2 | kismen | Etken adı var; yapı ve virülans yok
+3.3 | var | CYBE'ye genel yaklaşım
+3.4 | kismen | Gram boyama ve kültür var; duyarlılık, oksidaz-glukoz yok
+3.5 | var | CYBE'ye genel yaklaşım; Birinci basamakta CYBH
+3.6 | yok | Klamidya mikrobiyolojisi sunumlarda yok
+3.7 | kismen | Klinik ve tedavi var; kültür özellikleri yok
+3.8 | kismen | Yalnız etken olarak anılıyor
+3.9 | var | CYBE'ye genel yaklaşım; Birinci basamakta CYBH
+4.1 | yok | Flora sunumlarda yok
+4.2 | kismen | Akıntı ve ölçütler kısaca var
+4.3 | kismen | Klinik ve tedavi kısaca var
+4.4 | var | CYBE'ye genel yaklaşım; Kandidalar
+4.5 | var | CYBE'ye genel yaklaşım
+5.1 | var | CYBE'ye genel yaklaşım
+5.2 | var | CYBE'ye genel yaklaşım
+5.3 | kismen | Klinik var; mikrobiyoloji yok
+5.4 | var | CYBE'ye genel yaklaşım
+5.5 | var | CYBE'ye genel yaklaşım
+5.6 | var | CYBE'ye genel yaklaşım; Birinci basamakta CYBH
+5.7 | yok | Molluskum sunumlarda yok
+5.8 | var | CYBE'ye genel yaklaşım
+6.1 | var | Sifiliz tanı testleri
+6.2 | var | Sifiliz; Sifiliz tanı testleri
+6.3 | var | Sifiliz
+6.4 | var | Sifiliz
+6.5 | var | Sifiliz
+6.6 | var | Sifiliz
+6.7 | var | Sifiliz
+6.8 | var | CYBE'ye genel yaklaşım
+7.1 | var | Sifiliz tanı testleri
+7.2 | var | Sifiliz tanı testleri
+7.3 | var | Sifiliz tanı testleri
+7.4 | var | Sifiliz tanı testleri
+7.5 | var | Sifiliz tanı testleri
+7.6 | var | Sifiliz tanı testleri
+8.1 | var | HIV viral özellikler ve replikasyon; AIDS
+8.2 | var | HIV viral özellikler ve replikasyon
+8.3 | var | HIV viral özellikler ve replikasyon; AIDS
+8.4 | var | HIV viral özellikler ve replikasyon
+8.5 | var | HIV viral özellikler ve replikasyon
+8.6 | var | HIV viral özellikler ve replikasyon
+9.1 | var | HIV immünopatogenez; AIDS
+9.2 | var | HIV immünopatogenez
+9.3 | var | HIV immünopatogenez
+9.4 | var | HIV immünopatogenez
+9.5 | var | HIV immünopatogenez
+9.6 | var | HIV immünopatogenez; AIDS
+10.1 | var | AIDS
+10.2 | var | AIDS
+10.3 | var | AIDS
+10.4 | var | AIDS
+10.5 | var | AIDS
+10.6 | var | AIDS
+10.7 | var | AIDS
+10.8 | kismen | İlaç sınıfları var; PrEP, PEP ayrıntısı yok
+11.1 | var | HIV laboratuvar tanı; AIDS
+11.2 | var | HIV laboratuvar tanı
+11.3 | var | HIV laboratuvar tanı; AIDS
+11.4 | var | HIV laboratuvar tanı; AIDS
+11.5 | var | HIV laboratuvar tanı
+12.1 | var | Kandidalar
+12.2 | var | Kandidalar
+12.3 | var | Kandidalar
+12.4 | var | Kandidalar
+12.5 | var | Kandidalar
+12.6 | var | Kandidalar
+12.7 | var | Kandidalar
+12.8 | var | Kandidalar
+12.9 | var | Kandidalar
+12.10 | var | Kandidalar
+13.1 | var | Antifungal ilaçlar
+13.2 | var | Antifungal ilaçlar
+13.3 | var | Antifungal ilaçlar
+13.4 | var | Antifungal ilaçlar
+13.5 | var | Antifungal ilaçlar
+13.6 | var | Antifungal ilaçlar
+13.7 | var | Antifungal ilaçlar
+13.8 | var | Antifungal ilaçlar
+13.9 | var | Antifungal ilaçlar
+13.10 | kismen | İlaçların BOS geçişi var; bariyerin yapısı yok
+13.11 | var | Antifungal ilaçlar
+14.1 | var | Tetrasiklinler ve makrolidler
+14.2 | var | Tetrasiklinler ve makrolidler
+14.3 | var | Tetrasiklinler ve makrolidler
+14.4 | var | Tetrasiklinler ve makrolidler
+14.5 | var | Tetrasiklinler ve makrolidler
+14.6 | var | Tetrasiklinler ve makrolidler
+14.7 | var | Tetrasiklinler ve makrolidler
+14.8 | var | Tetrasiklinler ve makrolidler
+14.9 | var | Tetrasiklinler ve makrolidler
+14.10 | var | Tetrasiklinler ve makrolidler
+14.11 | var | Tetrasiklinler ve makrolidler
+14.12 | var | Tetrasiklinler ve makrolidler
+15.1 | var | Etik ilkeler, etik sorunlar
+15.2 | var | Etik ilkeler, etik sorunlar
+15.3 | var | Etik ilkeler, etik sorunlar
+15.4 | var | Etik ilkeler, etik sorunlar
+15.5 | var | Etik ilkeler, etik sorunlar
+15.6 | var | Etik ilkeler, etik sorunlar
