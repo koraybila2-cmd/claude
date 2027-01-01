@@ -1,0 +1,359 @@
+# 12 | Candida ve kandidoz | s12
+@KANCA Ağzınızda şu anda büyük olasılıkla Candida var ve size hiçbir zararı yok. Aynı mantar, yoğun bakımdaki bir hastada kana geçtiğinde ölümcül olabilir. Arada ne değişiyor? Mantar değil, konak. Bu bölüm, zararsız bir ev sakininin hangi koşullarda ve hangi silahlarla saldırgana dönüştüğünü anlatır. || Kandidalar sunumu
+@KAVRAMLAR
+Maya (yeast) | Tek hücreli, tomurcuklanarak çoğalan mantar biçimi.
+Küf | İplikçikler (hif) oluşturan mantar biçimi.
+Hif | Mantarın boru biçimindeki uzantısı; bölmeli (septalı) olabilir.
+Miselyum | Hiflerin oluşturduğu ağ.
+Blastokonidyum (blastospor) | Tomurcuklanmayla oluşan maya hücresi.
+Yalancı hif (pseudohif) | Ayrılmayan tomurcukların uç uca dizilmesiyle oluşan, aralarında boğum bulunan zincir.
+Germ tüp (çimlenme borusu) | Maya hücresinden çıkan, boğumsuz ilk hif uzantısı.
+Klamidospor | Hif ucunda oluşan, kalın duvarlı dayanıklı hücre.
+Artrospor (artrokonidyum) | Hifin bölmelerinden kırılarak parçalanmasıyla oluşan spor.
+Dimorfizm | Bir mantarın koşullara göre maya ya da hif biçiminde bulunabilmesi.
+Kommensal | Konakta zarar vermeden yaşayan mikroorganizma.
+Fırsatçı patojen | Yalnız savunma zayıfladığında hastalık yapan mikroorganizma.
+Adezin | Mikroorganizmanın konak hücresine yapışmasını sağlayan yüzey molekülü.
+Biyofilm (slime) | Yüzeye yapışmış mikroorganizmaların salgıladığı, onları koruyan şekerli-proteinli örtü.
+Mannan | Candida hücre duvarının en dışında bol bulunan polisakkarit.
+Ergosterol | Mantar hücre zarının kolesterole karşılık gelen sterolü (13.1).
+Endojen enfeksiyon | Dışarıdan bulaşmayan, kişinin kendi florasından kaynaklanan enfeksiyon.
+@/KAVRAMLAR
+
+## 12.1 Mantar hücresi ve Candida cinsi
+**Mantarlar ökaryottur:** çekirdekleri, mitokondrileri ve zara bağlı organelleri vardır. Bakterilerden üç noktada ayrılırlar ve bu üç fark, hem tedavinin hem tanının temelidir:
+- **Hücre duvarı** kitin, glukan ve mannoproteinlerden yapılmıştır (bakterideki peptidoglikan yoktur). Bu yüzden ==**hiçbir antibakteriyel ilaç mantara etki etmez.**==
+- **Hücre zarında kolesterol değil ergosterol** bulunur; antifungal ilaçların çoğu bu molekülü hedef alır (13.1).
+- Çekirdekleri ve ökaryot ribozomları vardır; bu da insan hücresine benzedikleri için ilaç bulmayı güçleştirir.
+
+Dünyada 1,5-5 milyon mantar türü olduğu tahmin edilir; ==bunlardan yalnızca **birkaç yüz tanesi** insanda hastalık yapar.== Mantar enfeksiyonlarının çoğundan **Candida** türleri sorumludur.
+
+### Candida nedir, nerede bulunur?
+Candida, tomurcuklanarak çoğalan, yalancı hif yapabilen bir **maya** cinsidir. En önemli özelliği şudur: ==**sağlıklı kişilerin %30-50'sinin ağzında ve sindirim kanalında bulunan bir kommensaldir.**== Deri, ağız boşluğu, özofagus, bağırsak, vajina ve damar sisteminde kolonize olur.
+
+Bunun iki sonucu vardır:
+1. ==**Kandidoz endojen bir enfeksiyondur:**== etken dışarıdan bulaşmaz, kişinin kendi florasından gelir. (C. auris bu kuralın önemli istisnasıdır, 12.9.)
+2. Balgam ya da dışkıda Candida üremesi **tek başına enfeksiyon kanıtı değildir** (12.10).
+
+==**Kandidoz dünyanın her yerinde en sık görülen fırsatçı mikozdur**== ve sistemik mikozlar içinde ilk sıradadır. Candida türleri **hastane kökenli kan dolaşımı enfeksiyonlarında dördüncü sıradadır** ve ölüm oranı **%35** dolayındadır.
+
+### Adlar neden değişti?
+Moleküler yöntemlerle akrabalıklar yeniden belirlendikçe birçok tür başka cinslere taşındı. Sınavda eski ve yeni ad birlikte verilir:
+
+|= Ad değişiklikleri
+|% 50 50
+| Eski ad | Yeni ad
+| ==*Candida glabrata*== | ==*Nakaseomyces glabrata*==
+| ==*Candida krusei*== | ==*Pichia kudriavzevii*==
+| ==*Candida auris*== | ==*Candidozyma auris*==
+| *Candida kefyr* | *Kluyveromyces marxianus*
+| *Candida lusitaniae* | *Clavispora lusitaniae*
+| *Candida guilliermondii* | *Meyerozyma guilliermondii*
+| *Candida lipolytica* | *Yarrowia lipolytica*
+
+### İnvazif hastalık yapan beş tür
+==Yaklaşık 15 Candida türü insanda hastalık yapar; **invazif hastalıkların %90'ından fazlasından beş tür sorumludur:** *C. albicans, C. parapsilosis, C. tropicalis, C. glabrata, C. krusei.*== Albicans dışı türlerle olan enfeksiyonlar artmaktadır, ama ==***C. albicans* hâlâ en sık görülen mantar patojenidir.**==
+
+## 12.2 Morfoloji: tomurcuk, yalancı hif, gerçek hif
+@SEKIL candida_morfoloji | Candida'nın dört görünümü ve bunların anlamı.
+
+Klinik örnekte ve kültürde Candida, ==**3-6 µm büyüklüğünde, oval ya da yuvarlağımsı, tomurcuklanan hücreler (blastokonidyum)**== olarak görülür. Ayrıca yalancı hif yapar.
+
+- ==**Yalancı hif,** arka arkaya tomurcuklanan blastokonidyumların birbirinden ayrılmayıp uzayarak ve **aralarında boğum oluşturarak** yaptıkları hücre zinciridir.== Gerçek hiften farkı budur: gerçek hifin kenarları düzdür, boğum yoktur.
+- ==***C. albicans,* blastokonidyum ve yalancı hifin yanında gerçek hif de yapar; yani dimorfiktir.** Candida türleri içinde miselyum üreterek çoğalabildiği bilinen tek tür *C. albicans*'tır.==
+- ==***C. glabrata*** 2-4 µm çapındadır ve **yalancı hif yapmaz;**== öteki türlerin yalancı hifleri 4-10 µm çapındadır.
+
+### Candida'da görülmeyen yapı: artrospor
+**Artrospor (artrokonidyum),** hifin bölmelerinden kırılarak parçalanmasıyla oluşan spordur ve ==***Candida albicans* kültüründe görülmez.**== Bu yapı *Geotrichum* ve *Trichosporon* gibi mayalarda bulunur. *C. albicans* kültüründe görülebilecekler: blastokonidyum, yalancı hif, gerçek hif, germ tüp ve klamidospor.
+
+### Boyanma ve koloni
+==Candida, bütün mantarlar gibi **Gram pozitif** boyanır.== Sabouraud-dekstroz agarda (SDA) oda ısısında ve 37 °C'de 24 saatte ürer; kirli beyaz-krem renkli, yumuşak kıvamlı, mayamsı kokulu koloniler yapar. Koloninin besiyeri **üstünde** kalan bölümü blastokonidyumlardan, **altında** kalan bölümü yalancı hiflerden oluşur.
+
+==**Dokuda ya da örnekte yalancı hif görülmesi, Candida'nın dokuya girdiğini, yani enfeksiyonu gösterir.**== Yalnız maya hücreleri görülmesi kolonizasyonla uyumludur.
+
+## 12.3 Virülans faktörleri
+Bir kommensalin hastalık yapabilmesi için yapışması, dokuya girmesi, savunmadan kaçması ve çoğalması gerekir. Candida'nın virülans faktörleri tam olarak bu dört işi yapar.
+
+|= Candida'nın virülans faktörleri
+|% 22 78
+| Faktör | Nasıl iş görür?
+| ==**1. Tür ve köken**== | Türler arasında (ve aynı türün kökenleri arasında) virülans farkı vardır
+| ==**2. Yapışma (adezyon)**== | Kolonizasyonun ilk adımıdır; adezinlerle olur (aşağıda)
+| ==**3. Germ tüp**== | Ağız epitelyumuna bağlanmayı artırır; baskılanması bağlanmayı azaltır
+| ==**4. Dimorfizm**== | Hif oluşturarak fagositoza direnir; ısı, pH ve besinle düzenlenir
+| ==**5. Toksinler**== | Yüksek molekül ağırlıklı glikoprotein toksinler (kanditoksin) ve düşük molekül ağırlıklı toksinler
+| ==**6. Enzimler**== | Proteinazlar ve fosfolipazlar: konak zarını ve proteinlerini parçalar
+| ==**7. Hücre yüzeyi**== | Mannoprotein ve hidrofobisite: hem yapışmayı hem bağışıklık yanıtını etkiler
+| ==**8. Slime (biyofilm)**== | Kateter ve protez yüzeyinde koruyucu örtü
+| ==**9. Fenotip değişimi**== | Beyaz-opak geçişi: direnç ve yapışma değişir
+
+==**Kapsül polisakkaritleri Candida'nın virülans faktörü değildir:** Candida kapsülsüzdür.== Kapsül, maya görünümlü bir başka mantar olan *Cryptococcus neoformans*'ın özelliğidir ve sınavda çeldirici olarak tam bu yüzden kullanılır. ==**Hücre içine yerleşerek bağışıklıktan kaçmak** da Candida'nın yolu değildir;== Candida hücre dışında kalır ve hif yaparak fagositozdan kurtulur.
+
+### Yapışma: iki yol, üç adezin
+**Özgül yapışma** reseptör-ligand ilişkisine dayanır: endotele **integrin benzeri yüzey molekülleriyle,** epitele **mannoproteinlerle** tutunur. **Özgül olmayan yapışma** elektrostatik çekim, iyon ilişkisi, van der Waals bağları ve **hidrofobisite** ile olur.
+
+Üç adezin grubu tanımlanmıştır:
+1. **Lektin benzeri yüzey proteinleri:** konak epitel glikoproteinlerinin **fukoz** kısımlarını tanır.
+2. **Yüzey proteinleri:** fibronektin, fibrinojen, kompleman reseptörleri ve integrin benzeri moleküllerle protein-protein ilişkisi kurar.
+3. ==**Mannan:** hücre duvarının en dışındaki bol polisakkarittir, antijeniktir ve konak epitel hücrelerine bağlanır.==
+
+Adezyondan sorumlu yüzey proteinlerini kodlayan en önemli gen ailesi **ALS** (*agglutinin-like sequence*) ailesidir; **HWP1** geni germ tüp ve hif biçiminde gösterilmiştir.
+
+**Türler arasında yapışma farkı vardır:** *C. albicans, C. tropicalis* ve *C. stellatoidea*'da yüksek, *C. parapsilosis*'te düşüktür; *C. guilliermondii, C. krusei* ve *C. kefyr*'de gösterilememiştir. Bu sıralama, hangi türün neden daha sık hastalık yaptığını açıklar.
+
+### Enzimler
+- ==**Proteinazlar:** Peptit bağlarını parçalar.== *C. albicans* ve *C. tropicalis*'te proteolitik ve keratolitik **karboksil proteinaz,** *C. parapsilosis*'te **aspartik proteinaz** bulunur; *C. albicans* ayrıca kollajen parçalayan enzimler salgılar. ==Proteolitik enzimler **yalnız en patojen türlerce** salgılanır== (en çok *C. albicans,* daha az *C. tropicalis,* orta derecede *C. parapsilosis*).
+- **Fosfolipazlar ve lizofosfolipazlar:** Hücre zarının fosfogliseritlerini parçalar. İki işe yarar: maya gelişiminin denetimi ve **konak dokusuna yayılma.**
+
+### Toksinler ve hücre yüzeyi
+Glikoprotein yapıdaki **kanditoksin** sitotoksiktir ve enfeksiyonu artırır. Hif ve yalancı hif duvarındaki glikoproteinler **nötrofillerin canlı hife yapışmasını engeller** ve nötrofil işlevini bozar. **Mannan** nötrofilleri baskılar, epitele yapışmayı kolaylaştırır; **mannoprotein** güçlü bir bağışıklık düzenleyicidir, yanıtı artırabilir ya da baskılayabilir ve enfeksiyonun sürekliliğine katkıda bulunur.
+
+**Hidrofobisite,** mantarın plastik yüzeylere ve insan epitel hücrelerine yapışma yeteneğiyle doğru orantılıdır. Besiyerindeki şeker yoğunluğu arttıkça hücre yüzeyi değişir ve yapışma artar; **karbonhidrattan zengin beslenen kişilerde ağız kandidozunun sık ve inatçı olmasının** bir açıklaması budur.
+
+### Biyofilm ve fenotip değişimi
+**Biyofilm (slime):** Mantar, kateter ya da protez gibi yapay yüzeye yapışır, hareketsizleşir ve üremeyi sürdürerek yüzeyi polisakkarit-glikoprotein örtüyle kaplar. Bu örtü ==**fagositozdan ve antimikrobiyal maddelerden korur.**== Yabancı cisim vücutta fibronektin, fibrinojen, vitronektin ve laminin ile kaplanır; mantar bu matriks proteinlerine yapışır. ==***C. albicans* ve *C. parapsilosis* kateterde biyofilm yaparak hastane enfeksiyonuna yol açar.**==
+
+**Fenotip değişimi:** *C. albicans* kökenleri **beyaz** ve **opak** olarak adlandırılan iki koloni biçimi arasında geri dönüşümlü olarak geçiş yapar (10⁻²-10⁻⁴ sıklıkta, en az yedi fenotip). Beyaz hücreler düzgün yüzeyli ve yuvarlaktır; opak hücreler yassı, pürtüklü ve uzundur. Opak hücreler daha hidrofobiktir; **beyaz hücreler ağız epiteline daha iyi bağlanır.** Bu değişim, konak savunmasına karşı direnci ve **ilaç duyarlılığını** değiştirdiği için bir virülans faktörüdür.
+
+## 12.4 Konak savunması ve kana geçiş yolları
+### İki engel, iki savunma kolu
+Candida'nın karşısında **deri-mukoza engeli** ve **bağışıklık sistemi** vardır. Hangisinin bozulduğu, hangi hastalığın çıkacağını belirler:
+- ==**Hücresel bağışıklık (T hücreleri)** deri ve mukoza kandidozundan korur.== Bozulursa pamukçuk, özofajit, kronik mukokutanöz kandidiyazis görülür (HIV'de olduğu gibi, 10.6).
+- ==**Nötrofiller** sistemik kandidiyazisten korur.== Nötropenide kandidemi ve organ tutulumu görülür.
+
+**Mantar nasıl tanınır?** Fagositler Candida'yı ya opsoninlerle kaplanmış olarak opsonin reseptörleriyle ya da doğrudan **kalıp tanıyan reseptörlerle (PRR: CD14, TLR2, TLR4, beta-glukan reseptörü)** tanır. Tanıma hücre içinde bir sinyal zinciri başlatır: **MAPK etkinleşir → NF-κB çekirdeğe girer → sitokin ve kemokin genleri yazılır → TNF-α, IL-1α/β, IL-10 salınır.** Bu sitokinler hem savunmayı çağırır hem dokuda hasara katkıda bulunur.
+
+### Kana geçişin altı yolu
+@SEKIL candida_kana_gecis | Kommensal mantarın kana ulaşma yolları.
+
+### Hazırlayıcı (predispozan) etkenler
+Derinin maserasyonu (ıslak kalması), **diabetes mellitus,** hücresel bağışıklık yetmezlikleri, **geniş etkili antibiyotikler,** kortikosteroid ve öteki bağışıklık baskılayıcılar, **nötropeni,** organ nakli ile kalp ve sindirim sistemi ameliyatları, ağır yanıklar, **AIDS,** kronik yatağa bağımlılık, damardan uyuşturucu kullanımı.
+
+**Hangi hastada hangi mantar beklenir?** Yoğun bakım hastasında **Candida,** malignite ve kemoterapi alanda **Aspergillus,** ağır bağışıklık baskılanması ve nakil hastasında **Mucor** öne çıkar.
+
+## 12.5 Yüzeyel kandidoz
+Yüzeyel kandidozda mantar, deri ya da mukozadaki bir çatlaktan **yalancı hifleriyle** doku içine girer.
+
+### Ağız kandidozu (pamukçuk)
+Lezyonlar ayrı ayrı küçük odaklar ya da birleşmiş beyaz bir katman biçimindedir; kazınınca kanayan kırmızı bir taban bırakır. ==Antibiyotik ya da kortikosteroid kullananlarda, **diyabetlilerde,** AIDS hastalarında ve hücresel bağışıklığı bozuk kişilerde görülür.== ==**Yenidoğandaki ağız kandidozunun kaynağı genellikle enfekte anne vajinasıdır.**== ==**AIDS'li hastada özofajitin en sık etkeni *C. albicans*'tır**== (10.5: özofagus kandidozu AIDS tanımlayıcıdır, ağız kandidozu değildir).
+
+### Genital kandidoz
+Vulvovajinitin en sık nedenlerindendir; hazırlayıcı etkenler antibiyotik kullanımı, diyabet, doğum kontrol hapı ve doğumdur. Kaşıntı, yanma ve beyaz, kesilmiş süt görünümünde akıntı yapar. Erkekte **balanit** ve üretrit görülebilir. Tam panel ve tedavi 4.4'tedir.
+
+### Deri kandidozu (intertrigo)
+Derinin **nemli ve sıcak kat yerlerinde** görülür: koltuk altı, meme altı, anüs çevresi, el ve ayak parmak araları. Lezyonlar kızarık, nemli, yüzeyel erozyonlar biçimindedir; kenarında uydu lezyonlar bulunur, bazen vezikül gelişir.
+
+**Bez dermatiti (diaper rash):** Bezi sık değiştirerek, bölgeyi temiz ve kuru tutarak önlenir; tedavide antifungal krem ve gerekirse hafif kortikosteroid kullanılır.
+
+### Onikomikoz ve paronişi
+==Candida'ya bağlı tırnak tutulumu **ellerde daha sıktır** ve tipik olarak **tırnak çevresindeki yumuşak doku da (paronişi)** enfekte olur==; bu, dermatofit onikomikozundan ayıran noktadır. En önemli hazırlayıcı etken **nem**dir: elleri sürekli ıslak kalan kişilerde görülür.
+
+### Oküler kandidoz
+Göz içi lezyonlar ve bulanık görme yapar. Kandidemi sırasında kan yoluyla, kalıcı kateter, damardan uyuşturucu kullanımı, göz travması ya da cerrahisi sonrası gelişir. ==Tedavisinde **amfoterisin B**== kullanılır (13.3).
+
+### Candida'ya bağlı olmayan tablo
+==**Tinea capitis (saçlı deri mantarı) Candida'ya bağlı değildir;**== etkenleri *Microsporum* ve *Trichophyton* gibi **dermatofitlerdir.** Candida saçlı deride bu tabloyu yapmaz. Ağız kandidozu, bez dermatiti, paronişi, balanit ve vulvovajinit ise Candida'ya bağlıdır.
+
+## 12.6 Kronik mukokutanöz kandidiyazis
+Bu tablo, bağışıklığın **tek bir kolunun** bozulmasının ne anlama geldiğini gösterdiği için öğreticidir.
+
+==**T lenfositlerinin Candida antijenlerine karşı yanıtsızlığıyla tanımlanır.**== Deride, mukozada ve tırnaklarda iyileşmeyen, siğilimsi (verrüköz) kandida lezyonları vardır; özellikle el tırnaklarında geçmeyen onikomikoz görülür. Otozomal kalıtsal yatkınlık taşır; ==**eşlik eden endokrinopati (özellikle hipoparatiroidizm)**== ve demir eksikliği sık görülür. Kalıtsal zeminde AIRE (APECED), IL-17 yolağı (IL-17RA, IL-17F, ACT1), STAT1 ve STAT3 gibi genlerin bozuklukları tanımlanmıştır.
+
+==**Nötrofil işlevleri normal olduğu için iç organ tutulumu görülmez ve hastalık sistemik yayılmaz.**== Bu, 12.4'teki iş bölümünün doğrudan kanıtıdır: T hücresi yüzeyi, nötrofil derinliği korur.
+
+==**Tedavisi en uzun süren ve en zor kandida enfeksiyonudur:**== aylarca, bazen yıllarca süren sistemik antifungal gerekir ve kesilince yineler.
+
+## 12.7 Derin ve sistemik kandidoz
+Derin kandidozda çoğu kez önce **sindirim kanalında kolonizasyon** vardır; mukozayı geçerek kana ulaşan mantar, fagositik etkinliği yetersiz hastalarda hemen her organa yerleşebilir.
+
+**Tutulabilen yerler:** özofajit, sistit, piyelonefrit, endokardit, miyokardit, peritonit, hepatosplenik kandidoz, endoftalmit, artrit, osteomiyelit, menenjit, pulmoner enfeksiyon ve deri lezyonları.
+
+**Kateterin rolü merkezîdir:** kateterde biyofilm oluşur, mantar oradan kana geçer ve çoğu kez septisemiyle sonuçlanır. ==**Parenteral beslenme (hiperalimentasyon) sıvıları, tıbbi cihazlar ve damar içi kateterlerde kolonizasyon nedeniyle fungemi etkeni olarak en sık izole edilen tür *C. parapsilosis*'tir.**== Nedeni şudur: bu tür şekerli sıvılarda çok iyi ürer, plastik yüzeylere yapışıp biyofilm yapar ve **sağlık çalışanlarının ellerinde taşınabilir** (epitel hücrelerine yapışması düşük olduğu hâlde kateterlerde başı çekmesinin açıklaması budur).
+
+**Kandida skoru,** ağır sepsisli hastada invazif kandidoz olasılığını değerlendirir: ağır sepsis 2 puan, total parenteral beslenme 1, her cerrahi girişim 1, çok odaklı Candida kolonizasyonu 1 puan (santral venöz kateter hesaba katılmaz). Karın cerrahisi geçirmiş, kolonize ve skoru 3'ün üzerinde olan hastada tedaviden daha iyi sonuç alınır. Skor **tek başına yetmez** (12.10).
+
+## 12.8 Türler: aynı cinsin farklı davranışları
+|= Türlerin ayırt edici özellikleri
+|% 20 26 26 28
+| Tür | Morfoloji | Direnç | Klinik özellik
+| ==***C. albicans***== | ==Germ tüp (+), klamidospor (+), gerçek hif yapan tek tür== | Genellikle duyarlı | En sık etken; pamukçuk, vajinit, özofajit
+| ==***C. dubliniensis***== | ==Germ tüp (+), klamidospor (+): albicans'a çok benzer; **42-45 °C'de ÜREYEMEZ**== | ==HIV'li hastada oral kandidozda **flukonazol direnci**== | Fenotipik olarak albicans sanılır
+| ==***C. glabrata***== | ==Küçük (2-4 µm), yalnız maya; **yalancı hif YAPMAZ**; germ tüp (−)== | ==Azollere azalmış duyarlılık (flukonazol direnci %11,9)== | ==Riskli hasta: **ileri yaş, malignite, diyabet**==
+| ==***C. krusei***== | ==Yalancı hif; uzun, **"ağaca benzer"** dizilim== | ==**İntrinsik (doğuştan) flukonazol direnci**== | Tür düzeyinde tanımlanması bu yüzden klinik önem taşır
+| ==***C. parapsilosis***== | ==Yalancı hif boyunca tek tek blastokonidyum; **arada iri hifler (dev hücreli maya)**== | Ekinokandinlere görece az duyarlı | ==**Kateter, protez ve parenteral beslenme sıvılarında en sık fungemi etkeni**==
+| ***C. tropicalis*** | Yalancı hif boyunca tek tek ya da küçük kümeler | Flukonazol direnci %11,6 | Nötropenik hastada sık
+| *C. kefyr* | Blastokonidyumlar koşut dizilir ("ırmakta yüzen kütükler") | — | Seyrek
+| *C. lusitaniae, C. guilliermondii* | — | ==Amfoterisin B direnci (%5-20)== | Seyrek ama tedavi seçimini değiştirir
+
+### Neden tür tanımlaması gerekir?
+1. ==**Flukonazol direnci türe bağlıdır:** *C. krusei* doğuştan dirençlidir; *C. glabrata*'da duyarlılık azalmıştır.== Ampirik flukonazol bu iki türde işe yaramaz.
+2. **Amfoterisin B direnci** *C. lusitaniae* ve *C. guilliermondii*'de görülür.
+3. **Profilaksi tür dağılımını değiştirir:** ==flukonazol kullanımıyla *C. krusei* iki kat, posakonazol ve itrakonazol kullanımıyla *C. glabrata* iki-dört kat artar.== Tarımda azol kullanımı da dirençli kökenlerin yayılmasına katkıda bulunur.
+4. Ekinokandin direnci bugün düşüktür (%0-2,8).
+
+### İki testle çözülen iki soru
+==**"Germ tüp (+), ama 42-45 °C'de üreyemiyor"** → *C. dubliniensis.*== Ürer olsaydı *C. albicans* olurdu. Bu ayrım özellikle HIV'li hastalarda önemlidir, çünkü *C. dubliniensis* flukonazole direnç geliştirebilir.
+
+==**"Yalancı ya da gerçek hif oluşturmadan yalnız küçük maya hücreleri"** → *C. glabrata.*== Öteki Candida türleri en azından yalancı hif yapar.
+
+## 12.9 Candida auris (Candidozyma auris)
+==**2009'da Japonya'da bir hastanın dış kulak akıntısından**== ilk kez ayrıldı; bugün 40'tan çok ülkede, Türkiye dahil görülmektedir. CDC'nin üç nedenle endişe duyduğu etkendir:
+
+1. ==**Çoklu ilaç direnci:** Flukonazol ve amfoterisin B'ye yüksek oranda, ekinokandinlere değişen oranlarda dirençlidir.== ==Bilinen **bütün antifungal sınıflara** karşı belirgin ve bazen tedavi edilemeyen direnç gösteren **ilk mantar patojenidir.**==
+2. ==**Hastane salgını yapar.**== Candida'nın genel kuralının (endojen enfeksiyon) istisnasıdır: deriden deriye temasla **kişiden kişiye bulaşır,** deride uzun süre kolonize kalır ve çevrede (yatak, cihaz yüzeyleri) haftalarca canlı durur. Özellikle yaşlı bakımevlerinde salgınlara yol açar.
+3. ==**Standart laboratuvar yöntemleriyle tanımlanması zordur.**== API 20C AUX, VITEK-2 YST, BD Phoenix ve MicroScan gibi biyokimya temelli sistemler onu başka bir tür sanabilir. ==Doğru tanımlama **MALDI-TOF ya da PCR** (gerekirse tüm genom dizileme) ile yapılır.==
+
+==**Ayırt edici biyolojik özelliği:** Öteki Candida türlerinden farklı olarak **yüksek tuz yoğunluğunda ve yüksek sıcaklıkta** çoğalabilir.== Bu özellik hem çevrede kalıcılığını hem seçici besiyerlerinde üretilebilmesini açıklar.
+
+**Klinik:** En sık kan dolaşımı enfeksiyonu, cerrahi yara enfeksiyonu ve kulak enfeksiyonu yapar; miyokardit, menenjit ve kemik enfeksiyonu bildirilmiştir. ==Enfeksiyon gelişenlerde ölüm oranı **%30-60**'tır.== Denetimi, sürekli gözetim, hızlı tanı ve titiz enfeksiyon kontrolü gerektirir.
+
+## 12.10 Laboratuvar tanısı
+@SEKIL tanimlama_akisi | Mayadan türe giden laboratuvar akışı.
+
+==**Kandidozda önemli olan doğrudan tanıdır;** serolojik testlerin duyarlılık ve özgüllüğü sınırlıdır.==
+
+### Örnek ve mikroskopi
+- **Yüzeyel kandidoz:** deri ve tırnak kazıntısı, mukoza sürüntüsü.
+- **Derin kandidoz:** kan, BOS, balgam, idrar, doku biyopsisi, damar içi kateter.
+- Sert örnekler (deri, tırnak) **%15'lik KOH** ya da **kalkoflor beyazı** ile hazırlanır; KOH keratini eritir, mantar görünür kalır. BOS ve idrar gibi sıvılar 1500 devirde 10 dakika santrifüj edilip Gram boyanır.
+- Preparatta **tomurcuklanan hücreler ve yalancı hifler** aranır.
+
+### Kültür
+Örnekler antibiyotikli SDA'ya ekilir ve hem oda ısısında (22-26 °C) hem 37 °C'de bekletilir; koloniler genellikle 24 saatte çıkar, 48 saatte belirginleşir. Sonra saf kültürden **mısır unu-Tween 80** besiyerine ekim yapılır.
+
+@SEKIL misirunu | Türlerin mısır unu-Tween 80 agardaki tipik görünümleri.
+
+==**Üremenin anlamı örneğe göre değişir:**==
+- ==Balgam ve dışkıda Candida üremesi **tanı koydurmaz** (kommensaldir).==
+- ==Kan ve BOS gibi **steril bölge** örneklerinden üremesi derin kandidoz tanısı sağlar.==
+- ==**BOS'ta Candida saptanması menenjit için kesin kanıttır.**==
+- Pozitif kan kültürü sistemik kandidozu ya da katetere bağlı geçici kandidemiyi gösterir; bu yüzden derin kandidoz kuşkusunda kan **hem periferik damardan hem kateterden** ve **yinelenerek** alınır.
+
+### Tür tanımlama basamakları
+1. ==**Germ tüp testi:** Serum içinde 37 °C'de 2 saat bekletilir. **Pozitif → *C. albicans* ya da *C. dubliniensis*;** negatif → albicans dışı türler.==
+2. ==**Mısır unu-Tween 80 agar:** *C. albicans* tipik olarak iri, küre biçimli **klamidospor** yapar; öteki türler kendilerine özgü dizilim gösterir.==
+3. **Üreaz:** Candida'da genellikle negatiftir; üreaz pozitif + yalancı hif pozitif + artrokonidyum negatif ise *C. krusei,* *C. lipolytica* gibi türler düşünülür.
+4. **Karbonhidrat fermantasyon ve asimilasyon testleri** (API 20C, VITEK, Auxacolor) türü kesinleştirir.
+5. ==**MALDI-TOF ya da PCR:** biyokimyasal testlerin yanıltabildiği durumlarda, özellikle **C. auris** kuşkusunda.==
+
+### İnvazif kandidozda yardımcı testler
+|= İnvazif kandidozda kullanılan testler
+|% 26 74
+| Test | Değeri
+| **Beta-D-glukan** | Pozitif öngörü değeri düşük, **negatif öngörü değeri yüksektir** (negatifse dışlamaya yarar). Arka arkaya iki pozitif değer güveni artırır. Yalancı pozitiflik: yoğun bakımın ilk üç günü, cerrahi spançlar, hemodiyaliz membranı, albümin ve immünglobulin verilmesi
+| **Mannan / anti-mannan** | Serum ve BOS'ta çalışılır; **ikisi birlikte** kullanıldığında duyarlılık %83, özgüllük %86. *C. albicans* enfeksiyonlarında duyarlılık daha yüksektir
+| **Kandida skoru ve kolonizasyon indeksi** | Klinik tahmin araçlarıdır (12.7)
+| **Gerçek zamanlı PCR** | Henüz valide edilmemiştir; yoğun bakımda erken tanı için umut vericidir
+
+==**Hiçbiri tek başına invazif kandidoz tanısı koydurmaz;**== öngörü değeri sıralaması beta-D-glukan > kandida skoru > kolonizasyon indeksidir ve birleştirildiklerinde değerleri artar. Tanının temeli hâlâ **steril bölgeden etkenin üretilmesidir.**
+
+@KLINIK Pratikte karar anları | Yoğun bakımda ateşi düşmeyen, geniş etkili antibiyotik alan, kateteri olan hastada kandidemi düşün: kan kültürünü hem kateterden hem periferden al.;; İdrarda maya üreyen hastada germ tüp ve 42 °C üremesini iste: tür, ilacı değiştirir.;; Flukonazol profilaksisi altında gelişen kandidemide *C. krusei* ve *C. glabrata*'yı düşün.;; Yenidoğanda pamukçuk: annenin vajinal kandidozunu da tedavi et.;; *C. auris* bildirilen hastayı izole et ve çevre temizliğini yoğunlaştır.
+
+@AKILDA Üç tür, üç cümle | ***C. glabrata*:** yalancı hif yapmaz, azollere dirençlidir. ***C. krusei*:** ağaca benzer dizilim, doğuştan flukonazol direnci. ***C. parapsilosis*:** kateter ve parenteral beslenme sıvısı, dev hücreli maya. ***C. dubliniensis*:** germ tüp (+) ama 42-45 °C'de üremez. ***C. auris*:** tuzda ve sıcakta ürer, yanlış tanımlanır, kişiden kişiye bulaşır.
+
+@MIT
+"Kapsül Candida'nın virülans faktörüdür." | Candida kapsülsüzdür; kapsül *Cryptococcus*'un özelliğidir.
+"Candida hücre içine girerek bağışıklıktan kaçar." | Hücre dışında kalır; hif yaparak fagositozdan kurtulur.
+"Balgamda Candida üremesi pnömoni tanısı koydurur." | Candida ağız florasındadır; balgamdaki üreme tanı koydurmaz.
+"Bütün Candida türleri yalancı hif yapar." | *C. glabrata* yapmaz.
+"Germ tüp pozitifliği kesin *C. albicans* demektir." | *C. dubliniensis* de germ tüp yapar; ayrım 42-45 °C'de üreme ile olur.
+"Kronik mukokutanöz kandidiyaziste iç organlar da tutulur." | Nötrofiller normal olduğu için sistemik yayılım olmaz.
+"Tinea capitis Candida'ya bağlıdır." | Etkenleri dermatofitlerdir.
+"C. auris de endojen bir enfeksiyondur." | Hastanede kişiden kişiye ve çevreden bulaşır.
+@/MIT
+
+Yüzeyel, kronik mukokutanöz ve derin kandidoz üç ayrı savunma kusuruna karşılık gelir.
+
+|= Ayırt etme tablosu: üç kandidoz biçimi
+|% 22 26 26 26
+| Özellik | Yüzeyel | Kronik mukokutanöz | Derin / sistemik
+| **Bozulan savunma** | Yerel engel, hücresel bağışıklık | T hücresi yanıtsızlığı (Candida'ya özgül) | **Nötropeni**, engelin delinmesi
+| **Tutulum** | Ağız, vajina, deri katları, tırnak | Deri, mukoza, tırnak; **iç organ YOK** | Kan, göz, kalp, karaciğer-dalak, beyin
+| **Tipik hasta** | Diyabet, antibiyotik kullanan, bebek | Genetik yatkınlık + endokrinopati | Yoğun bakım, kateter, kemoterapi
+| **Tanı** | Klinik + KOH / kültür | Klinik + bağışıklık incelemesi | **Steril bölgeden kültür**, beta-D-glukan
+| **Tedavi** | Çoğunlukla topikal (13.9) | Uzun süreli sistemik; en zor tablo | Ekinokandin ya da amfoterisin B (13.11)
+
+@YENISORULAR
+@YENISORU
+T: 12.2 · morfoloji
+S: Dokudan alınan örnekte Candida'ya ait yalancı hif görülmesi neyi gösterir?
+A) Yalnız kolonizasyon olduğunu
+B) Mantarın dokuya girdiğini, yani enfeksiyonu
+C) Etkenin kesinlikle *C. glabrata* olduğunu
+D) Örneğin kirlendiğini
+E) Antifungal tedavinin başarılı olduğunu
+D: B
+X: Saprofit Candida neredeyse hep maya biçimindedir. Yalancı hif ve hif oluşumu doku istilasıyla ilişkilidir; preparatta görülmesi enfeksiyonun işareti sayılır.
+X: Yalnız maya görülmesi kolonizasyonla uyumludur (A). *C. glabrata* yalancı hif yapmaz (C). Kirlenme ya da tedavi başarısı çıkarımı yapılamaz (D, E).
+
+T: 12.3 · virülans
+S: Candida türlerinin virülans faktörleri için hangisi yanlıştır?
+A) Biyofilm (slime) fagositozdan ve antifungallerden korur
+B) Proteinaz ve fosfolipaz dokuya yayılmayı kolaylaştırır
+C) Polisakkarit kapsül fagositozu engeller
+D) Fenotip değişimi yapışmayı ve ilaç duyarlılığını değiştirir
+E) Dimorfizm fagositoza direnç sağlar
+D: C
+X: Candida kapsülsüz bir mantardır. Polisakkarit kapsül, maya görünümündeki *Cryptococcus neoformans*'ın virülans faktörüdür ve sınavda bu yüzden çeldirici olarak kullanılır.
+X: Biyofilm (A), hidrolitik enzimler (B), fenotip değişimi (D) ve dimorfizm (E) Candida'nın tanımlanmış virülans faktörleridir.
+
+T: 12.6 · kronik mukokutanöz
+S: Kronik mukokutanöz kandidiyaziste iç organ tutulumunun görülmemesinin nedeni hangisidir?
+A) Etkenin virülansının düşük olması
+B) Nötrofil işlevlerinin normal olması
+C) Hastaların sürekli antifungal kullanması
+D) Candida'nın deri dışında üreyememesi
+E) Antikor düzeyinin yüksek olması
+D: B
+X: Bu hastalarda kusur, T lenfositlerinin Candida antijenlerine yanıtsızlığıdır; yüzeyel tutulum bu yüzden olur. Sistemik kandidiyazisten koruyan nötrofiller sağlam olduğu için mantar kana geçip organlara yerleşemez.
+X: Etken aynı mantardır (A). Tedavi sürekli olsa bile koruma nötrofillerden gelir (C). Candida her dokuda üreyebilir (D). Antikorlar bu enfeksiyonda koruyucu değildir (E).
+
+T: 12.8 · tür seçimi
+S: Flukonazol profilaksisi alan nötropenik bir hastada kandidemi gelişmiştir. Hangi tür özellikle düşünülmelidir?
+A) C. albicans
+B) C. krusei
+C) C. kefyr
+D) C. lusitaniae
+E) C. dubliniensis
+D: B
+X: *C. krusei* flukonazole doğuştan (intrinsik) dirençlidir; flukonazol kullanımıyla sıklığı yaklaşık iki kat artar. *C. glabrata* da azol baskısı altında öne çıkar.
+X: *C. albicans* genellikle flukonazole duyarlıdır (A). *C. kefyr* seyrek etkendir (C). *C. lusitaniae*'nin önemi amfoterisin B direncidir (D). *C. dubliniensis* direnci özellikle HIV'li hastalarda oral kandidozda gelişir (E).
+
+T: 12.10 · kültürün yorumu
+S: Yoğun bakımdaki hastanın balgam kültüründe *Candida albicans* üremiştir. Doğru yorum hangisidir?
+A) Kandida pnömonisi tanısı konur ve tedavi başlanır
+B) Üreme kolonizasyonla açıklanır; tek başına tanı koydurmaz
+C) Hemen amfoterisin B başlanır
+D) Örnek kirlenmiştir, yinelenmemelidir
+E) Beta-D-glukan testi tanıyı kesinleştirir
+D: B
+X: Candida ağız ve sindirim kanalı florasındadır; balgam ve dışkıda üremesi enfeksiyon kanıtı sayılmaz. Tanı için kan, BOS gibi steril bölge örnekleri gerekir.
+X: Pnömoni tanısı konamaz ve tedavi başlanmaz (A, C). Üreme gerçek olabilir, kirlenme diye geçilmez (D). Beta-D-glukan tek başına tanı koydurmaz; negatif öngörü değeri yüksektir (E).
+
+T: 12.9 · C. auris
+S: Candida auris'in öteki Candida türlerinden ayrılan en önemli epidemiyolojik özelliği hangisidir?
+A) Yalnız endojen enfeksiyon yapması
+B) Hastanede kişiden kişiye bulaşarak salgın yapması
+C) Yalancı hif oluşturmaması
+D) Yalnız çocuklarda görülmesi
+E) Bütün antifungallere duyarlı olması
+D: B
+X: Candida enfeksiyonları kural olarak kişinin kendi florasından kaynaklanır. C. auris deride uzun süre kolonize kalır, deriden deriye temasla bulaşır ve çevre yüzeylerinde canlı kalarak hastane salgınlarına yol açar.
+X: Bu yüzden yalnız endojen değildir (A). Yalancı hif oluşturmama *C. glabrata*'nın ayırt edici özelliğidir (C). Her yaşta görülür (D). Bilinen bütün antifungal sınıflara direnç gösterebilen ilk türdür (E).
+@/YENISORU
+
+@SORULAR
+
+@OZET
+- Mantar ökaryottur: duvarında kitin-glukan-mannan, zarında **ergosterol**; antibakteriyeller etkisizdir. Candida sağlıklı kişilerin **%30-50'sinin** ağız ve bağırsağında bulunur; kandidoz **endojen** ve en sık görülen fırsatçı mikozdur. Hastane kan dolaşımı enfeksiyonlarında **4. sırada**, ölüm %35.
+- İnvazif hastalığın %90'ından fazlası beş türdendir: albicans, parapsilosis, tropicalis, glabrata, krusei. Yeni adlar: glabrata → *Nakaseomyces*, krusei → *Pichia kudriavzevii*, auris → *Candidozyma*.
+- Morfoloji: blastokonidyum (3-6 µm), **boğumlu yalancı hif**, gerçek hif (**yalnız *C. albicans***), germ tüp, klamidospor. **Artrospor Candida'da görülmez.** Gram pozitif boyanır. Dokuda yalancı hif = istila.
+- Virülans: tür-köken, yapışma (lektin benzeri proteinler, mannan, ALS/HWP1), germ tüp, dimorfizm, toksinler (kanditoksin), enzimler (proteinaz, fosfolipaz), hücre yüzeyi-hidrofobisite, **biyofilm**, fenotip değişimi. **Kapsül yoktur** ve hücre içine yerleşmez.
+- Savunma: **hücresel bağışıklık yüzeyi**, **nötrofiller derini** korur. PRR: CD14, TLR2, TLR4, beta-glukan reseptörü → MAPK → NF-κB → sitokinler. Kana geçiş: kateter, cerrahi, geniş etkili antibiyotik, yanık, kemoterapi, üriner tıkanma.
+- Yüzeyel: pamukçuk (yenidoğanda kaynak **anne vajinası**; AIDS'te özofajitin en sık etkeni *C. albicans*), vulvovajinit (4.4), intertrigo, bez dermatiti, **onikomikoz + paronişi (ellerde)**, balanit, oküler kandidoz (amfoterisin B). **Tinea capitis Candida'ya bağlı değildir.**
+- Kronik mukokutanöz: **T hücresi yanıtsızlığı + endokrinopati**; iç organ tutulumu yok; **tedavisi en uzun süren** kandida enfeksiyonu.
+- Derin: özofajit, endokardit, endoftalmit, menenjit, hepatosplenik. **Kateter ve parenteral beslenmede en sık *C. parapsilosis*.** Kandida skoru: sepsis 2, TPN 1, cerrahi 1, çok odaklı kolonizasyon 1.
+- Türler: **glabrata** yalancı hif yapmaz, azol direnci; **krusei** ağaca benzer dizilim, intrinsik flukonazol direnci; **dubliniensis** germ tüp (+) ama 42-45 °C'de üremez; **parapsilosis** dev hücreli maya, kateter; lusitaniae-guilliermondii AmB direnci.
+- **C. auris:** 2009 Japonya (dış kulak), **yüksek tuz ve yüksek sıcaklıkta ürer**, standart yöntemlerle yanlış tanımlanır (MALDI-TOF/PCR gerekir), çoklu direnç, **kişiden kişiye bulaşır**, ölüm %30-60.
+- Tanı: doğrudan tanı esastır. KOH %15/kalkoflor, Gram, antibiyotikli SDA, mısır unu-Tween 80. **Balgam-dışkı tanı koydurmaz; BOS'ta Candida menenjit kanıtıdır.** Germ tüp → albicans/dubliniensis. Beta-D-glukan NPV yüksek; mannan+anti-mannan duyarlılık %83, özgüllük %86; hiçbiri tek başına tanı koydurmaz.
+@/OZET
