@@ -1,0 +1,142 @@
+=== 2026-21
+L: Tetrasiklin = 30S, aminoaçil-tRNA'nın A noktasına bağlanmasını engeller
+E: Tetrasiklinler 30S alt birimine geri dönüşümlü bağlanır; aminoaçil-tRNA A (akseptör) noktasına oturamaz, protein sentezi durur.
+Üç sınavda sorulmuştur: 2026 S21 C, 2024-25 S21 D (boşluk doldurma: 30S - tRNA), 2019 S6. Adım adım: ilaç 30S'e oturur, A noktası kapanır, sıradaki aminoaçil-tRNA yerleşemez, peptit zincirine yeni aminoasit eklenemez, bakteri çoğalamaz. Etki bakteriyostatik ve geri dönüşümlüdür. Çeldiriciler başka sınıfların mekanizmalarıdır: DNA giraz inhibisyonu kinolonların, 50S'e bağlanıp translokasyonu engellemek makrolidlerin, peptidoglikan çapraz bağlarını bozmak beta-laktamların, RNA polimerazı bloke etmek rifampisinin etkisidir. 2024-25 S21'deki "30S - mRNA" seçeneği de yanlıştır: bağlanması engellenen mRNA değil, aminoaçil-tRNA'dır.
+
+=== 2023-24-24
+E: Kısa etkili tetrasiklin (6-9 saat): OKSİTETRASİKLİN (tetrasiklin ve klortetrasiklin ile birlikte).
+C doğru. Tetrasiklinler etki sürelerine göre üçe ayrılır: kısa etkili (tetrasiklin, oksitetrasiklin, klortetrasiklin; 6-9 saat, günde 2-4 doz), orta etkili (demeklosiklin, metasiklin; ~12 saat), uzun etkili (doksisiklin, minosiklin; 16-18 saat, günde 1-2 doz). Çeldiricilerin hepsi daha uzun etkilidir: minosiklin ve doksisiklin uzun, demeklosiklin ve metasiklin orta etkilidir. Sürenin klinik karşılığı doz sıklığıdır: uzun etkililer günde tek doza izin verdiği için hasta uyumu daha iyidir.
+
+=== 2026-20
+E: Sunuma göre tetrasiklin direncinde en önemli fenotipik mekanizma hücre içine girişin azalmasıdır (taşıyıcı proteinin bozulması).
+C doğru. Tetrasiklin bakteriye pasif difüzyon ve sitoplazma zarındaki aktif taşıma ile girer; taşıyıcı bozulursa ilaç yeterli hücre içi düzeye ulaşamaz. Sunumdaki direnç listesi bu mekanizmayla başlar. Çeldiriciler de gerçek tetrasiklin direnci mekanizmalarıdır ama soruda "en önemli" istenmiştir: enerjiye bağımlı efluks pompaları (A) yaygındır ve gram negatiflerde Tet(AE) olarak adlandırılır, ilacı etkisizleştiren enzimler (B) ve ribozom koruyucu proteinler (D) de tanımlanmıştır. E seçeneği konu dışıdır: DNA giraz kinolonların hedefidir. Not: birçok standart kaynak efluksu en sık mekanizma olarak verir; bu ayrım Notlar'da kayıtlıdır.
+
+=== 2019-10
+E: Tet(AE) efluks pompasının substratı OLMAYAN tetrasiklin: TİGESİKLİN.
+E doğru. Tigesiklin, minosiklinden türetilmiş bir glisilsiklindir ve tam olarak direnci aşmak için tasarlanmıştır: 30S alt birimindeki H34 sarmal bölgesine bağlanır, ribozom koruyucu proteinlerden etkilenmez ve Tet(AE) gibi klasik tetrasiklin efluks pompaları tarafından dışarı atılmaz. Bu yüzden tetrasikline dirençli mikroorganizmalarda kullanılabilir; VRE, MRSA ve *Acinetobacter baumannii* etki alanındadır. Çeldiricilerin hepsi (doksisiklin, metasiklin, oksitetrasiklin, klortetrasiklin) bu pompanın substratıdır. Tigesiklinde de direnç görülebilir: *Proteus* gibi türlerde kromozomal efluks pompalarının aşırı üretimi buna yol açar.
+
+=== 2026-22
+E: Minosiklinin *N. meningitidis*-*Nocardia* etkinliği ve vestibüler yan etkisi, EN LİPOFİLİK tetrasiklin olmasından kaynaklanır.
+A doğru. Lipofillik iki sonucu birden açıklar: ilaç yağdan zengin engelleri (kan-beyin bariyeri, hücre zarı, iç kulak sıvısı çevresi) daha kolay geçer. Bu yüzden minosiklin merkezî sinir sistemine ve hücre içine iyi girer, *Neisseria meningitidis* ve *Nocardia*'ya etkilidir; aynı nedenle iç kulak sıvısında birikir ve baş dönmesiyle giden vestibüler bozukluk yapar. Çeldiriciler yanlıştır: molekül ağırlığı belirleyici değildir (B), daha hidrofilik olmak tam tersi sonuç verirdi (C), atılım yolu doku dağılımını açıklamaz (D) ve minosiklin plazma proteinlerine bağlanır (E).
+
+=== 2021-5
+E: Tetrasiklinlerin emilimi Mg²⁺ ve Al³⁺ gibi katyonlarla ARTMAZ, AZALIR (şelasyon).
+Sorudaki yanlış ifade budur. Tetrasiklin molekülü çok değerlikli katyonlarla (Ca²⁺, Mg²⁺, Al³⁺, Fe²⁺) emilemeyen bir şelat oluşturur; süt ve süt ürünleri, antasitler ve demir hapları bu yüzden ilaçla birlikte alınmaz, arada en az 2 saat bırakılır. Aynı şelasyon eğilimi, ilacın kalsifikasyon sürmekte olan diş ve kemiğe yerleşmesini de açıklar. Doksisiklinin biyoyararlanımı yiyecekten belirgin etkilenmez, ama katyon etkileşimi onda da geçerlidir. Dosyada sorunun öteki seçenekleri verilmemiştir.
+
+=== 2024-25-17
+E: Lyme hastalığında (*Borrelia burgdorferi*) öncelikli tercih: DOKSİSİKLİN.
+E doğru. *B. burgdorferi* hücre içi ve hücre dışı yerleşen bir spiroketdir; doksisiklin hem etkene etkilidir hem de dokuya iyi geçer, ayrıca kene tutunmasıyla birlikte bulaşabilen *Anaplasma*'yı da kapsar. Çeldiricilerin hiçbiri bu etkeni kapsamaz: sefazolin birinci kuşak sefalosporindir ve spiroketlere uygun değildir, gentamisin aminoglikozittir ve hücre içi etkenlerde etkisizdir, siprofloksasin *Borrelia*'ya etkisizdir, fosfomisin idrar yolu enfeksiyonu ilacıdır. Gebe ve 8 yaş altı çocukta doksisiklin yerine amoksisilin ya da sefuroksim seçilir.
+
+=== 2024-25-24
+E: III ve IV doğrudur: riketsiyada doksisiklin etkilidir; oksitetrasiklin yalnız haricen uygulanır.
+E doğru. IV doğrudur: oksitetrasiklinin bugün yalnız topikal müstahzarları kullanılır. III, sınav anahtarına göre doğrudur; riketsiya enfeksiyonlarında doksisiklin gerçekten ilk tercihtir. I ve II yanlıştır: serum proteinlerine en fazla bağlanan doksisiklin, en az bağlanan oksitetrasiklindir; öncüllerde bu ilişki ters verilmiştir (aynı ters ifade 2022-23 S29'un II. öncülünde de yanlış sayılmıştır). Dikkat: III. öncüldeki "sarı humma" bir virüs hastalığıdır ve antibiyotikten etkilenmez; öncül yalnız riketsiya kısmı nedeniyle doğru kabul edilmiş görünmektedir. Bu ayrıntı Notlar'da kayıtlıdır.
+
+=== 2022-23-27
+E: Riketsiya / oksitetrasiklin (yalnız topikal) / tigesiklin (safrayla atılır, yalnız IV).
+E doğru. Üç boşluk tetrasiklinlerin üç ayrı özelliğini sorar. Tetrasiklinler riketsiya enfeksiyonlarında en çok tercih edilen antibiyotiklerdir; riketsiyalar hücre içi yerleşen bakterilerdir ve beta-laktamlar onlara ulaşamaz. Oksitetrasiklinin yalnız haricen uygulanan müstahzarları kullanılır. Tigesiklin yeni kuşak bir tetrasiklin türevidir, ağırlıklı olarak safra yoluyla değişmeden atılır ve yalnız damar içine verilir. Çeldiricilerdeki hatalar: doksisiklin topikal değil sistemik kullanılır ve safra yoluyla atılsa da yalnız IV değildir; stafilokok ve enterokok tetrasiklinlerin ilk tercih olduğu alanlar değildir; minosiklin topikal bir ilaç değildir.
+
+=== 2022-23-29
+E: I ve III doğrudur: tetrasiklin kısa (6-9 sa), tigesiklin uzun (15-36 sa) etkilidir; süt ve antasit emilimi azaltır.
+D doğru. I doğrudur: etki süresi sınıflaması tetrasiklini kısa, tigesiklini çok uzun etkili gruba koyar. III doğrudur: süt ürünlerindeki kalsiyum ve antasitlerdeki alüminyum-magnezyum ilacı şelatlayarak emilimi düşürür. II yanlıştır: protein bağlanması ters verilmiştir, en fazla bağlanan doksisiklindir. IV yanlıştır: minosiklin ve doksisiklinin ana atılım yolu böbrek değildir; doksisiklin dozun %90'ına kadarını bağırsak ve safra yoluyla atar, bu yüzden böbrek yetmezliğinde güvenle kullanılır.
+
+=== 2022-23-47
+E: I ve III doğrudur: tetrasiklinler protein sentezini inhibe ederek bakteriyostatik etki yapar; minosiklin *N. meningitidis*'e de etkilidir.
+C doğru. I, tetrasiklinlerin tanımıdır. III, minosiklinin lipofilliğinden kaynaklanan ayırt edici özelliğidir. II yanlıştır: tetrasiklinler geniş etki alanlıdır ama "en selektif toksisiteye sahip ve en geniş spektrumlu antibiyotikler" değildir; seçiciliği en yüksek grup beta-laktamlardır, çünkü insanda karşılığı olmayan hücre duvarını hedeflerler. IV yanlıştır ve iki hata içerir: iç kulak denge organını bozan ilaç doksisiklin değil minosiklindir, ayrıca doksisiklin tedavide en çok kullanılan tetrasiklindir, kullanımdan kalkmamıştır.
+
+=== 2019-8
+E: Anti-ADH etkili tetrasiklin METASİKLİN değil, DEMEKLOSİKLİNDİR.
+Sorudaki yanlış ifade budur. Demeklosiklin böbrek toplayıcı kanalında antidiüretik hormonun etkisini baskılar; bu yüzden uygunsuz ADH salınımı sendromunda (SIADH) suyun atılmasını sağlamak için kullanılır. Aynı etkinin istenmeyen yüzü nefrojenik diabetes insipidustur: hasta çok su kaybeder ve susar. Metasiklin de orta etkili bir tetrasiklindir ama bu özelliği taşımaz. Sınavda iki ilacın adı benzer olduğu için yer değiştirilerek sorulur. Dosyada sorunun öteki seçenekleri verilmemiştir.
+
+=== 2023-24-22
+L: 8 yaş altında diş-kemik diskolorasyonu = tetrasiklin
+E: 8 yaş altı çocukta ve gebede dişlerde renk değişikliği ve kemikte gelişme bozukluğu yapan ilaç: TETRASİKLİN.
+2023-24 S22 A ve 2021 S31 aynı konuyu sorar. Mekanizma şelasyondur: tetrasiklin kalsiyumla birleşir ve kalsifikasyonun sürdüğü dokuya (gelişmekte olan diş minesi ve kemik) yerleşir. Sonuç kalıcı kahverengi renk değişikliği, mine hipoplazisi ve kemikte birikmedir. Bu yüzden tetrasiklinler 8 yaş altında ve gebelikte kontrendikedir; plasentayı geçerler ve kordon kanında anne düzeyinin ~%60'ına ulaşırlar. Doksisiklin kalsiyuma daha az bağlandığı için riski en düşük üyedir ve Amerikan Pediatri Akademisi her yaşta 21 günü aşmayan kullanıma izin verir; buna karşın 2021 S31'de "doksisiklin gebelerde ve emziren annelerde güvenle kullanılabilir" ifadesi yanlış sayılmıştır, çünkü kural hâlâ gebelikte kaçınmaktır. Çeldiriciler bu etkiyi yapmaz: makrolidler (azitromisin, klaritromisin, spiramisin) ve kloramfenikol dişe bağlanmaz; kloramfenikolün yenidoğandaki sorunu gri bebek sendromudur.
+
+=== 2023-24-25
+E: İç kulak sıvısında birikip vestibüler bozukluk yapan tetrasiklin: MİNOSİKLİN.
+A doğru. Minosiklin tetrasiklinlerin en lipofilik üyesidir; iç kulak sıvılarına geçip orada birikir ve baş dönmesi, dengesizlik, bulantı gibi vestibüler belirtilere yol açar. Bu yan etki ilacı bırakmayı gerektirebilir ve kadınlarda daha sık bildirilmiştir. Aynı lipofillik, minosiklinin BOS'a iyi geçmesini ve *N. meningitidis* ile *Nocardia*'ya etkili olmasını da açıklar. Çeldiricilerin hiçbirinde bu etki görülmez: tetrasiklin, demeklosiklin, klortetrasiklin ve oksitetrasiklin daha hidrofiliktir; demeklosiklinin ayırt edici yan etkisi fotosensitivite ve anti-ADH etkisidir.
+
+=== 2021-6
+E: Oral biyoyararlanımı çok iyi olan ve BOS'a iyi geçen tetrasiklin: MİNOSİKLİN.
+Minosiklin hem ağızdan neredeyse tam emilir hem de en lipofilik üye olduğu için merkezî sinir sistemine geçer. Doksisiklin de BOS'a geçer ama düzeyi serumun %11-56'sı kadardır; minosiklinin geçişi daha iyidir. Bu özellik minosiklini meningokok taşıyıcılığında ve *Nocardia* enfeksiyonlarında kullanılabilir kılar. Bedeli vestibüler yan etkidir. Dosyada sorunun öteki seçenekleri verilmemiştir.
+
+=== 2026-23
+E: Eritromisin 50S'e bağlanır ve peptidil-tRNA'nın A bölgesinden P bölgesine TRANSLOKASYONUNU engeller.
+C doğru. Makrolidler 50S alt biriminin 23S rRNA'sına geri dönüşümlü bağlanır. Protein zincirinin uzaması için peptidil-tRNA'nın A noktasından P noktasına kayması gerekir; bu adım bloke edilince elongasyon durur ve protein sentezi baskılanır. Çeldiricilerin yanlışları: makrolidler peptidil transferaz enzimini doğrudan inhibe etmez, o kloramfenikolün etkisidir (A); 30S'e bağlanıp mRNA'nın yanlış okunmasına yol açmak aminoglikozitlerin özelliğidir (B); bağlanma geri dönüşümlüdür ve etki bakteriyostatiktir, irreversibl değildir (D); 30S'te A noktasını kapatmak tetrasiklinlerin mekanizmasıdır (E).
+
+=== 2026-17
+E: Makrolid direncinde en sık kazanılmış mekanizma: erm geniyle 23S rRNA'da adenin metilasyonu (MLS(B) çapraz direnci).
+A doğru. erm (ermA, ermB, ermC) genleri 23S rRNA'daki adenin kalıntılarını metilleyerek ilacın bağlanma bölgesini değiştirir. Sonuç yüksek düzey makrolid direncidir ve aynı bölgeye bağlanan linkozamidler (klindamisin) ile streptogramin B'yi de kapsar; buna MLS(B) çapraz direnci denir. İkinci mekanizma msrA/msrB efluks pompalarıdır ve düşük-orta düzey direnç yapar. Çeldiriciler başka ilaç sınıflarına aittir: 30S'teki S12 mutasyonu aminoglikozit direncidir, PABA antagonizması sülfonamitlerin etki mekanizmasıdır, beta-laktamaz beta-laktamları yıkar, D-alanil-D-alanin ucunun değişmesi vankomisin direncidir.
+
+=== 2023-24-23
+E: Eliminasyon yarı ömrü en uzun makrolid: AZİTROMİSİN (hücre içinde 40-68 saat).
+C doğru. Azitromisin dokuya ve hücre içine çekilir, oradan yavaş salınır; bu yüzden serum düzeyi düşük, dağılım hacmi ve yarı ömrü çok yüksektir. Klinik karşılığı günde tek doz ve beş günlük rejimdir; bu rejim öteki makrolidlerin on günlük tedavisi kadar etkilidir. Çeldiricilerin yarı ömürleri çok daha kısadır: eritromisin birkaç saat, klaritromisin 3-7 saat, roksitromisin ~12 saat, spiramisin orta düzeydedir. Uzun doku düzeylerinin bir sakıncası da vardır: ilaç düzeyi düşerken uzun süre düşük kalması direnç seçilimini kolaylaştırabilir.
+
+=== 2019-9
+E: Klaritromisin böbrek yetmezliğinde DOZ AYARI GEREKTİRİR (CrCl < 30 mL/dk'da doz yarıya iner).
+C yanlış olduğu için doğru seçenektir. Makrolidler genel olarak karaciğerden metabolize olur, ama klaritromisin bu kuralın istisnasıdır: idrarla atılımı belirgindir, bu yüzden kreatinin klirensi 30 mL/dk'nın altına indiğinde doz yarıya indirilir ya da doz aralığı iki katına çıkarılır. Doz ayarı gerekmeyen makrolid azitromisindir. Öteki seçenekler doğrudur: klaritromisin streptokok ve stafilokoklarda eritromisinden daha güçlüdür (A), mide asidine dayanıklıdır ve oral biyoyararlanımı iyidir (B), hücre içinde yüksek derişime ulaşır (D) ve *H. influenzae, M. catarrhalis* ya da *S. pneumoniae* kaynaklı akut otitis mediada endikedir (E).
+
+=== 2022-23-38
+E: Estolat (en iyi emilen, en çok yan etkili tuz) / etil süksinat / klaritromisin eritromisinden daha UZUN yarı ömürlüdür.
+A doğru. Eritromisin mide asidinde bozulduğu için tuz ve ester biçimleri geliştirilmiştir: estolat tuzu en iyi emilen biçimdir, ama kolestatik hepatit başta olmak üzere en çok yan etkiyi de o yapar. Sunuma göre tek kas içi kullanımı olan biçim etil süksinat esteridir. Klaritromisinin yarı ömrü eritromisininkinden uzundur, bu yüzden günde iki kez verilir. Çeldiricilerdeki hatalar: stearat en iyi emilen tuz değildir, glukoheptonat parenteral bir biçimdir ve klaritromisinin yarı ömrü kısa değildir. Not: birçok kaynakta kas içi değil damar içi parenteral biçimler (glukoheptonat, laktobiyonat) öne çıkar; bu ayrım Notlar'da kayıtlıdır.
+
+=== 2026-18
+E: Eritromisine doğal (intrinsik) dirençli kabul edilen etken: *Bacteroides fragilis*.
+B doğru. Makrolidler gram pozitifler ve atipik etkenler üzerinde güçlüdür; anaerop *B. fragilis* bu gruba girmez ve eritromisine doğal dirençli sayılır (anaerop karın içi enfeksiyonda metronidazol ya da beta-laktam-beta-laktamaz inhibitörü seçilir). Çeldiricilerin hepsi eritromisine duyarlıdır: *Mycoplasma pneumoniae* hücre duvarı olmadığı için beta-laktamlara dirençlidir ama makrolid ilk tercihtir, *N. gonorrhoeae* ve *C. trachomatis* makrolidlerle (özellikle azitromisin) tedavi edilir, *T. pallidum* için penisilin alerjisi olanlarda makrolid seçenektir. Doğal direnç gram negatif basillerde (Enterobacterales, *Pseudomonas*, *Acinetobacter*) dış zar geçirgenliğinin düşüklüğüne bağlıdır.
+
+=== 2024-25-22
+E: Makrolidlerin terapötik etkinliği OLMAYAN etken: *Pseudomonas aeruginosa*.
+A doğru. *P. aeruginosa* dış zar geçirgenliğinin düşüklüğü ve efluks pompaları nedeniyle makrolidlere doğal dirençlidir; makrolid bu etkenin tedavisinde kullanılmaz. Kistik fibrozlu hastalarda azitromisinin denenmesi bir tedavi değildir: etkisi iltihabı baskılama, biyofilmi bozma ve bağışıklığı düzenleme üzerinden açıklanır. Çeldiricilerin hepsi makrolidlerin klasik kullanım alanıdır: *Bordetella pertussis* (boğmaca), *Legionella pneumophila* (lejyoner hastalığı), *Corynebacterium diphtheriae* (difteri) ve *Chlamydia trachomatis*.
+
+=== 2019-2
+E: Makrolidler aerobik gram negatif bakterilerin ÇOĞUNDA güçlü etkinlik göstermez.
+C yanlış olduğu için doğru seçenektir. Makrolidlerin güçlü olduğu alan gram pozitifler ve hücre içi/atipik etkenlerdir; gram negatifler içinde yalnız birkaçı (N. gonorrhoeae, M. catarrhalis, B. pertussis, Legionella, azitromisinle H. influenzae) duyarlıdır, Enterobacterales ve *Pseudomonas* doğal dirençlidir. Öteki seçenekler doğrudur: 50S'e bağlanıp translokasyonu engellerler (A); boğmaca, lejyoner ve mikoplazma pnömonisinde etkilidirler (B); bakterilerin ürettiği metilaz (erm ürünü) direnç oluşumunda rol oynar (D); bakteriyostatiktirler ama duyarlı patojenlerde yüksek yoğunlukta bakterisidal olabilirler (E).
+
+=== 2022-23-26
+E: Anahtara göre I ve III doğru sayılmıştır; II (bakterisid) ve IV (azitromisin CYP450 ile inaktive olur) kesin olarak yanlıştır.
+B doğru. Soru eleme ile çözülür: II yanlıştır, çünkü makrolidler bakteriyostatiktir (yüksek yoğunlukta duyarlı suşlarda bakterisidal olabilirler, ama sınıf bakteriyostatik sayılır). IV yanlıştır, çünkü 15 üyeli lakton halkası taşıyan azitromisin sitokrom P450 ile inaktive edilmez; CYP3A4'ü inhibe eden üyeler eritromisin ve klaritromisindir. Geriye yalnız I ve III'ü birlikte veren seçenek kalır. Ancak bu iki öncül standart bilgiyle tam örtüşmez: makrolidler "özellikle aerobik gram negatif kok ve basillere" etkili değildir (güçlü oldukları alan gram pozitifler ve atipiklerdir) ve riketsiya enfeksiyonlarında en etkin grup makrolidler değil tetrasiklinlerdir. Bu çelişki Notlar'da kayıtlıdır; soruda doğru seçeneğe yine de eleme ile ulaşılır.
+
+=== 2022-23-28
+E: I ve II doğrudur: makrolidler CYP3A4 inhibitörüdür ve 50S'te kloramfenikol ile linkozamidlerle aynı bölge için yarışır.
+A doğru. I: eritromisin ve klaritromisin karaciğer ve bağırsak hücrelerinde CYP3A4'ü inhibe eder; karbamazepin, siklosporin, teofilin, statinler ve varfarin gibi ilaçların düzeyi yükselir. II: makrolidler, kloramfenikol ve linkozamidler 50S alt biriminde örtüşen bölgelere bağlanır, birbirlerinin bağlanmasını engelleyerek etkiyi azaltırlar; bu yüzden birlikte verilmezler. III yanlıştır: makrolidler penisilin alerjisi olanlarda kontrendike değil, tam tersine alternatiftir. IV yanlıştır: 6-aminopenisilanik asit penisilinlerin çekirdeğidir; makrolidler makrosiklik lakton halkasına desozamin ya da kladinoz şekerinin bağlandığı bileşiklerdir.
+
+=== 2022-23-43
+E: Eritromisin gebelikteki klamidya enfeksiyonlarında kullanılabilir.
+2022-23 S43 C ve 2021 S32 aynı bilgiyi sorar. Gebede doksisiklin kontrendike olduğu için klamidyal enfeksiyonda makrolid seçilir; azitromisin ilk tercihtir, eritromisin de kullanılabilir. Öteki seçenekler yanlıştır: eritromisinin antibakteriyel etkinliği alkali pH'da azalmaz, artar (A); penisilin alerjisinde kontrendike değil, tam tersine alternatiftir (B); akne tedavisinde topikal ve oral biçimleri kullanılır, kas içi uygulaması yoktur (D); BOS'a geçişi kötüdür, merkezî sinir sisteminde birikmez (E).
+
+=== 2023-24-21
+E: Gebelikte ve çocuklarda klamidyal enfeksiyonda ilk tercih: AZİTROMİSİN.
+A doğru. Doksisiklin gebede ve 8 yaş altı çocukta diş-kemik etkileri nedeniyle kullanılamaz; azitromisin tek doz verilebilmesi, gebelikte güvenli kabul edilmesi ve *C. trachomatis*'e yüksek etkinliği nedeniyle ilk sıraya geçer. Çeldiriciler uygun değildir: spiramisin klamidyada değil toksoplazmozda kullanılır, kloramfenikol ağır kemik iliği toksisitesi ve gri bebek sendromu riski taşır, seftriakson klamidyaya etkisizdir (gonorede kullanılır), roksitromisin bu endikasyonda standart seçenek değildir.
+
+=== 2021-33
+E: Azitromisin, *H. influenzae* gibi gram negatif bakterilerde eritromisinden DAHA ETKİLİDİR (daha az değil).
+Sorudaki yanlış ifade budur. Azitromisin ve klaritromisin, eritromisine göre daha geniş etki alanına sahiptir; azitromisinin *H. influenzae* üzerindeki etkinliği belirgin biçimde daha iyidir ve bu, onu otitis media ile üst solunum yolu enfeksiyonlarında kullanışlı kılar. Azitromisinin öteki üstünlükleri: mide asidine dayanıklıdır, dokuda ve hücre içinde çok yüksek düzeylere ulaşır, yarı ömrü 40-68 saattir, CYP3A4'ü inaktive etmez ve böbrek yetmezliğinde doz ayarı gerektirmez. Dosyada sorunun öteki seçenekleri verilmemiştir.
+
+=== 2024-25-18
+E: *Helicobacter pylori* eradikasyonunda kullanılan makrolid: KLARİTROMİSİN.
+C doğru. Klaritromisin mide asidine dayanıklıdır, mide mukozasında yüksek düzeye ulaşır ve *H. pylori*'ye etkilidir; bu yüzden proton pompası inhibitörü ve amoksisilin (ya da metronidazol) ile birlikte standart eradikasyon rejimlerinin parçasıdır. Direnç oranı yüksek bölgelerde bizmutlu dörtlü tedaviye geçilir; o rejimde tetrasiklin de yer alır. Çeldiriciler uygun değildir: vankomisin ağızdan emilmez ve *C. difficile* kolitinde kullanılır, telitromisin solunum yolu ketolididir, klindamisin anaeroplara yöneliktir, eravasiklin yeni bir tetrasiklin türevidir ve karın içi enfeksiyonlarda damar içine verilir.
+
+=== 2019-1
+E: 15 üyeli lakton halkasına sahip, CYP450 ile inaktive olmayan makrolid: AZİTROMİSİN.
+A doğru. Azitromisin, eritromisinin 14 üyeli halkasına bir azot eklenerek elde edilen 15 üyeli bir azaliddir. Bu yapı iki şey sağlar: mide asidine dayanıklılık ve sitokrom P450 ile anlamlı etkileşim olmaması. Sonuç olarak varfarin, statin, karbamazepin, siklosporin gibi CYP3A4 ile yıkılan ilaçları kullanan hastalarda güvenle tercih edilir. Çeldiricilerden spiramisin ve diritromisin de CYP3A4'ü inaktive etmez, ama 15 üyeli halka tanımı yalnız azitromisine uyar; klaritromisin ve eritromisin ise güçlü CYP3A4 inhibitörleridir.
+
+=== 2024-25-20
+E: Bebekte klamidyal pnömoni + kolestatik hepatit + geri dönüşümlü işitme kaybı + motilin etkisi = ERİTROMİSİN.
+B doğru. Dört ipucu tek ilaçta birleşir. Eritromisin yenidoğan ve süt çocuğundaki *C. trachomatis* pnömonisinde kullanılır. Kolestatik hepatit özellikle estolat tuzuyla görülür. Yüksek dozda geri dönüşümlü işitme kaybı bildirilmiştir. Motilin reseptörünü uyararak mide boşalmasını ve bağırsak hareketini hızlandırır; bu etki hem bulantı-kramp gibi yan etkilerin hem de gastroparezide prokinetik olarak kullanılmasının nedenidir. Çeldiriciler başka yan etki profilleri taşır: vankomisin hızlı infüzyonda kırmızı adam sendromu ve nefrotoksisite, linezolid miyelosupresyon ve serotonin sendromu, klindamisin psödomembranöz kolit, eravasiklin ise tetrasiklin benzeri etkiler yapar.
+
+=== 2023-24-27
+E: QT aralığını uzatan ilaçlarla birlikte kullanılmaması gereken: ERİTROMİSİN.
+E doğru. Makrolidler kalpte potasyum kanallarını etkileyerek repolarizasyonu uzatır; QT uzaması torsades de pointes denen ölümcül ritim bozukluğuna zemin hazırlar. Kinidin ve öteki antiaritmikler, bazı antipsikotikler de QT'yi uzattığı için birliktelik riski katlar; ileri yaş, elektrolit bozukluğu ve uzun QT öyküsü riski artırır. Eritromisin ayrıca CYP3A4'ü inhibe ederek bu ilaçların kan düzeyini de yükseltir, yani risk iki yoldan birden artar. Çeldiriciler bu etkiyi belirgin biçimde yapmaz: kloramfenikolün sorunu kemik iliği baskılanması, seftriaksonunki safra çamuru ve alerji, tetrasiklin ile oksitetrasiklininki diş-kemik etkileri ve fotosensitivitedir.
+
+=== 2023-24-26
+E: Gebede toksoplazmozda fetüse geçişi önlemek için ve koksidiyozda kullanılan makrolid: SPİRAMİSİN.
+2023-24 S26 E ve 2021 S7 aynı ilacı sorar. Spiramisin plasentada yüksek yoğunluğa ulaşır; amaç paraziti annede yok etmek değil, plasentadan fetüse geçişi azaltmaktır. Fetal enfeksiyon kanıtlanırsa tedavi pirimetamin-sülfadiyazine çevrilir. Spiramisin ayrıca koksidiyozda ve *Cryptosporidium* enfeksiyonlarında kullanılır; dokuda serumdan çok daha yüksek düzeylere birikir, uzun postantibiyotik etkisi vardır ve sindirim sistemi toleransı çok iyidir. Çeldiriciler bu endikasyonu taşımaz: klaritromisin *H. pylori* ve solunum yolu, azitromisin klamidya ve atipik pnömoni, roksitromisin genel solunum yolu enfeksiyonları, seftriakson ise gonore ve menenjit ilacıdır.
+
+=== 2024-25-26
+E: Günde tek doz, yarı ömrü en uzun, dokuya en çok geçen makrolid AZİTROMİSİN; gebede toksoplazmoz ve rifampisin kontrendikeyse meningokok profilaksisinde SPİRAMİSİN.
+A doğru. Azitromisinin hücre içi yarı ömrü 40-68 saattir, dokuda plazmanın 10-100 katına ulaşır ve günde tek doz kullanılır. Spiramisin gebelikteki toksoplazmozda fetal korunma için verilir; rifampisinin kontrendike olduğu durumlarda meningokok profilaksisinde de yer alır. Çeldiricilerdeki eşleştirmeler yanlıştır: diritromisin günde tek doz kullanılsa da dokuya en çok geçen üye değildir, telitromisin bir ketoliddir ve solunum yolu patojenlerine yöneliktir, azitromisin toksoplazmozda fetal profilaksi ilacı değildir.
+
+=== 2026-19
+L: Telitromisin = ketolid; dirençli pnömokoklara etkili, solunum yoluna çok iyi geçer
+E: Telitromisin, penisiline ve eritromisine dirençli *S. pneumoniae* suşlarına etkili olabilen, toplum kökenli pnömonide günde tek doz 800 mg kullanılan bir ketoliddir.
+Üç sınavda sorulmuştur: 2026 S19 C, 2019 S11 E, 2021 S34. Ketolidler 14 üyeli makrolid halkasındaki kladinoz şekerinin keto grubuyla değiştirilmesiyle elde edilir; bu değişiklik ribozoma ilgiyi artırır ve erm metilasyonuna bağlı dirençten daha az etkilenmesini sağlar. Solunum yollarına penetrasyonu çok iyidir: bronkopulmoner doku, tonsil, sinüs ve orta kulak sıvılarına hızla geçer, PMN lökositlerde yoğunlaşır. 2026 S19'un öteki seçenekleri yanlıştır: 50S'e bağlanır, 30S'e değil (A); etki alanı makrolidlerinkine benzerdir ve klamidya ile mikoplazmaya etkilidir (B); ağızdan kullanılır (D); QT'yi uzatabilir, bu açıdan eritromisinden güvenli değildir (E). 2019 S11'de de D seçeneği yanlıştır: halka 14 üyelidir ve kladinozun yerini metil değil keto grubu alır.

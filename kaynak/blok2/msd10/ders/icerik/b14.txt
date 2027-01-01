@@ -1,0 +1,382 @@
+# 14 | Tetrasiklinler ve makrolidler | s14
+@KANCA Bir bakteriyi öldürmeden durdurmak işe yarar mı? Tetrasiklinler ve makrolidler bakteriyi öldürmez; yalnız protein yapmasını engeller. Yine de klamidyadan Lyme hastalığına, boğmacadan *H. pylori*'ye kadar uzun bir listede ilk tercihtirler. Bu bölüm, iki ilaç ailesinin aynı hedefe (ribozom) iki ayrı noktadan nasıl vurduğunu ve bu küçük farkın klinikte neyi değiştirdiğini anlatır. || Tetrasiklinler ve makrolidler sunumu
+@KAVRAMLAR
+Bakteriyostatik | Bakteriyi öldürmeyen, çoğalmasını durduran etki; temizliği bağışıklık sistemi yapar.
+Bakterisid | Bakteriyi doğrudan öldüren etki.
+Ribozom | Protein üreten yapı; bakteride 70S (30S + 50S), insanda 80S (40S + 60S).
+Aminoaçil-tRNA | Ribozomun A noktasına gelip zincire eklenecek aminoasidi getiren tRNA.
+Translokasyon | Peptidil-tRNA'nın A noktasından P noktasına kayması; zincirin uzaması için gerekli adım.
+Şelasyon | İlacın metal iyonuyla emilemeyen bir bileşik oluşturması.
+Efluks pompası | Bakterinin ilacı hücre dışına atan zar proteini.
+Biyoyararlanım | Ağızdan alınan ilacın dolaşıma değişmeden ulaşan oranı.
+CYP3A4 | Karaciğer ve bağırsakta ilaçları yıkan başlıca enzim; inhibisyonu öteki ilacın düzeyini yükseltir.
+MLS(B) direnci | Makrolid-linkozamid-streptogramin B çapraz direnci.
+Postantibiyotik etki | İlaç düzeyi düştükten sonra bakteri üremesinin bir süre daha baskılı kalması.
+Matriks metalloproteinaz (MMP) | Bağ dokusunu yeniden şekillendiren çinkoya bağımlı enzimler.
+Motilin | Mide-bağırsak hareketini başlatan hormon; eritromisin reseptörünü uyarır.
+QT uzaması | EKG'de repolarizasyonun uzaması; torsades de pointes denen ölümcül ritim bozukluğuna zemin hazırlar.
+Ketolid | Makrolid halkasındaki kladinoz şekerinin keto grubuyla değiştirildiği türev.
+@/KAVRAMLAR
+
+## 14.1 Ribozomu hedeflemek
+@SEKIL ribozom_hedef | Tetrasiklinlerin ve makrolidlerin ribozomdaki hedefleri.
+
+Antibakteriyel ilaçlar beş ana yoldan iş görür:
+
+|= Antibakteriyellerin etki yolları
+|% 30 70
+| Hedef | İlaçlar
+| Hücre duvarı sentezi | Penisilinler, sefalosporinler, aztreonam, karbapenemler, vankomisin, teikoplanin, basitrasin, fosfomisin, sikloserin
+| Zar geçirgenliği | Polimiksinler, daptomisin (ve antifungal polienler)
+| ==**Ribozomda protein sentezi**== | ==**Tetrasiklinler, makrolidler, ketolidler**==, klindamisin, kloramfenikol, linezolid, aminoglikozitler, streptograminler, mupirosin, fusidik asit
+| Nükleik asit sentezi | Kinolonlar, metronidazol, rifampisin, nalidiksik asit
+| Antimetabolit (folat) | Sülfonamitler, trimetoprim, izoniazid, etambutol, PAS
+
+Protein sentezini bozan ilaçların seçiciliği şuradan gelir: bakteri ribozomu **70S**'dir (30S + 50S alt birimi), insan ribozomu **80S**'dir (40S + 60S). İlaç bakterinin alt birimine bağlanır, insanınkine bağlanmaz.
+
+==**Tetrasiklinler ve makrolidlerin ikisi de bakteriyostatiktir.**== Bu, ilacın bakteriyi öldürmediği, yalnız çoğalmasını durdurduğu anlamına gelir; enfeksiyonu bitiren asıl güç konağın bağışıklık sistemidir. Bağlanmaları **geri dönüşümlüdür;** ilaç ortamdan kalkınca ribozom yeniden çalışır. Bu yüzden nötropenik hastada ya da menenjit gibi bağışıklığın yetersiz kaldığı bölgelerde tek başlarına tercih edilmezler.
+
+Bakterisid ilaçlar (aminoglikozitler, beta-laktamlar, vankomisin, kinolonlar, rifampisin, metronidazol, ==**ketolidler**==) ile bakteriyostatikler (kloramfenikol, klindamisin, ==**makrolidler**==, ==**tetrasiklinler**==, sülfonamitler, trimetoprim, linezolid, etambutol) ayrımı budur.
+
+## 14.2 Tetrasiklinler: üyeler ve etki mekanizması
+İlk üye **klortetrasiklin** 1948'de *Streptomyces aureofaciens*'ten elde edildi.
+
+### Hücreye nasıl girerler?
+Tetrasiklinler bakteri hücre zarından **pasif difüzyonla** geçer, sonra sitoplazma zarındaki bir ==**aktif taşıma sistemiyle hücre içine pompalanır.**== ==Bu taşıma sistemi memeli hücresinde bulunmaz;== ilacın bakteride birikip insan hücresinde birikmemesinin nedeni budur.
+
+### Etki mekanizması
+==**Tetrasiklinler 30S alt birimine geri dönüşümlü bağlanır ve aminoaçil-tRNA'nın mRNA-ribozom kompleksindeki akseptör (A) noktasına bağlanmasını engeller.**== Yeni aminoasit getirilemeyince peptit zinciri uzayamaz, translasyon durur ve protein sentezi inhibe olur. Etki **bakteriyostatiktir.**
+
+Adım adım: (1) İlaç 30S'e oturur. (2) A noktası kapanır. (3) Sıradaki aminoaçil-tRNA yerleşemez. (4) Zincire aminoasit eklenemez. (5) Bakteri yeni protein yapamaz ve çoğalamaz.
+
+### Üyeler
+|= Tetrasiklin türevleri
+|% 24 38 38
+| Grup | Üyeler | Not
+| **Doğal** | ==Tetrasiklin, klortetrasiklin, **oksitetrasiklin**==, demeklosiklin | ==Oksitetrasiklinin bugün yalnız **haricen (topikal)** uygulanan müstahzarları kullanılır==
+| **Yarı sentetik** | Limesiklin, metasiklin, ==**minosiklin**==, rolitetrasiklin, ==**doksisiklin**== | ==**Minosiklin en lipofilik ve en aktif üyedir**==
+| **Glisilsiklinler** | ==**Tigesiklin**== | ==Yalnız damar içi; ağırlıkla safra yoluyla atılır==
+| **Yeni tetrasiklinler** | Eravasiklin, saresiklin, omadasiklin | Eravasiklin: komplike karın içi enfeksiyonlar; omadasiklin: toplum kökenli pnömoni, deri-yumuşak doku (IV ve oral); saresiklin: 9 yaş üstü akne
+
+### Etki süresine göre sınıflama
+|= Etki süresi
+|% 28 30 42
+| Süre | İlaçlar | Doz sıklığı
+| ==**Kısa etkili (6-9 saat)**== | ==Tetrasiklin, **oksitetrasiklin**, klortetrasiklin== | ==Günde **2-4 doz**==
+| **Orta etkili (~12 saat)** | Demeklosiklin, metasiklin | Günde 2 doz
+| ==**Uzun etkili (16-18 saat)**== | ==**Doksisiklin, minosiklin**== | ==Günde **1-2 doz**==
+| **Çok uzun (15-36 saat)** | ==**Tigesiklin**== | Günde 2 doz (IV)
+
+### Antibakteriyel etki alanı
+Tetrasiklinler **geniş etki alanlı** ilaçlardır:
+- **Aerobik gram pozitifler:** *S. pneumoniae, S. aureus* (==MRSA'da pratik olarak etkisizdir==), *Listeria monocytogenes.*
+- **Gram negatifler:** *H. influenzae, N. gonorrhoeae, Brucella* spp., *V. cholerae, Y. pestis.*
+- ==**Atipik ve hücre içi etkenler:** *Chlamydia* spp., *Mycoplasma pneumoniae*, *Rickettsia* spp., *Borrelia burgdorferi* (Lyme), sınırlı olarak *Treponema pallidum.*==
+- ==**Minosiklin,** öteki tetrasiklinlerden farklı olarak ***Neisseria meningitidis* ve *Nocardia*'ya etkilidir.**== Nedeni yapısaldır: en lipofilik üye olduğu için merkezî sinir sistemine ve hücre içine daha iyi girer. Aynı lipofillik, iç kulak sıvısında birikip **vestibüler yan etki** yapmasının da nedenidir (14.6).
+
+## 14.3 Tetrasiklin direnci ve tigesiklin
+Direnç genleri ==plazmitler ve transpozonlar gibi aktarılabilir öğelerle== yayılır. Dört mekanizma tanımlanmıştır:
+
+1. ==**Hücre içine girişin azalması:** sitoplazma zarındaki taşıyıcı proteinin bozulmasıyla ilaç içeri alınmaz.== Sunumda **en önemli fenotipik mekanizma** olarak bu verilir.
+2. ==**Efluks pompaları:** enerjiye bağımlı pompalar ilacı dışarı atar (gram negatiflerde Tet(AE) pompası).==
+3. **Ribozom koruyucu proteinler:** Ribozomu örten protein, ilacın hücre içi düzeyi yüksek olsa bile protein üretiminin sürmesini sağlar.
+4. **İlacı etkisizleştiren enzimler.**
+
+### Tigesiklin: direnci aşmak için tasarlanmış türev
+==**Tigesiklin ribozom koruyucu proteinlerden ve efluks pompalarından etkilenmez**== (Tet(AE) pompasının substratı değildir); bu yüzden tetrasikline dirençli mikroorganizmalarda kullanılabilir. Bağlanma yeri de biraz farklıdır: ==30S alt birimindeki **H34 sarmal bölgesine** geri dönüşümlü bağlanır.== *Proteus* gibi bazı türlerde kromozomal efluks pompalarının aşırı üretilmesiyle yine de direnç gelişebilir.
+
+**Etki alanı öteki tetrasiklinlerden geniştir:**
+- **Gram pozitif:** *Enterococcus* spp. (==vankomisine dirençli enterokoklar, VRE==), *Listeria,* streptokoklar, ==metisiline duyarlı ve dirençli *S. aureus* (MRSA)==, *S. epidermidis.*
+- **Gram negatif:** *Acinetobacter baumannii, Citrobacter, Enterobacter, E. coli, Klebsiella, Pasteurella multocida, Serratia marcescens, Stenotrophomonas maltophilia.*
+- ==**Antipsödomonal etkinliği yoktur.**==
+
+**Kullanım:** Komplike deri ve yumuşak doku enfeksiyonları, komplike karın içi enfeksiyonlar, toplum kökenli pnömoni. **Yalnız damar içine** verilir.
+
+**Uyarılar:** FDA 2010'da ==artan ölüm riski nedeniyle kara kutu uyarısı== yayımladı. Varfarinle birlikte verilince varfarin klirensi azalır, protrombin zamanı izlenmelidir. Oral kontraseptiflerin etkinliğini azaltır. Hafif-orta karaciğer yetmezliğinde (Child-Pugh A-B) doz ayarı gerekmez; Child-Pugh C'de başlangıç dozu aynı kalır, idame doz azaltılır.
+
+## 14.4 Tetrasiklinlerin farmakokinetiği
+@SEKIL tetrasiklin_emilim | Tetrasiklinlerin emilimi, şelasyon sorunu ve atılımı.
+
+### Emilim
+Emilim **mide ve proksimal ince bağırsakta** olur.
+- ==**Al³⁺, Ca²⁺, Fe²⁺ ve Mg²⁺ gibi çok değerlikli katyonlar tetrasiklinlerle şelat yapar ve emilimi DÜŞÜRÜR.**== Pratikte bu, süt ve süt ürünleri, antasitler ve demir haplarıyla birlikte alınmaması demektir. (Sınavda bu ilişki sık sık tersine çevrilerek "emilimi artar" diye sorulur; doğrusu azalmasıdır.)
+- ==Tetrasiklinin biyoyararlanımı yiyecekle yaklaşık **%50 azalır**; **doksisiklininki belirgin etkilenmez.**==
+
+### Dağılım
+Tetrasiklinler dokulara ve vücut sıvılarına genel olarak iyi geçer; geçişin belirleyicisi **lipit çözünürlüğüdür** ve sıralama ==**minosiklin > doksisiklin**=='dir.
+- **Doksisiklin** terapötik düzeylere şu bölgelerde ulaşır: aköz hümör, ==**BOS (serum düzeyinin %11-56'sı)**==, periton sıvısı, gözyaşı, akciğer, sinüsler, sindirim kanalı ve safra yolları, böbrek, karaciğer, prostat, ayrıca kemik ve yağ dokusu.
+- ==**Minosiklin**, oral biyoyararlanımı çok iyi olan ve **BOS'a iyi geçen** tetrasiklindir.==
+- **Tigesiklin** safra, BOS ve akciğere iyi nüfuz eder.
+
+### Atılım ve doz ayarı
+- ==**Doksisiklin ağırlıklı olarak bağırsak-safra yoluyla atılır (dozun ~%90'ına kadarı);** glomerüler filtrasyonun payı ~%20'dir.== Yani doksisiklin ve minosiklinin ana atılım yolu **böbrek değildir** — bu, sınavda sık sorulan yanlış ifadedir.
+- **Tigesiklin** değişmeden dışkıyla atılır.
+- ==**Böbrek yetmezliğinde doksisiklin ve tigesiklin doz ayarı gerektirmez ve bu hastalarda tercih edilir; öteki tetrasiklinler böbrek yetmezliğinde kullanılmamalıdır.**==
+- Ağır karaciğer yetmezliğinde doksisiklin ve tigesiklin için doz ayarı gerekebilir; minosiklin karaciğer yetmezliğinde birikmez.
+- ==Tetrasiklinler **diyalizle vücuttan atılamaz.**==
+
+### Serum proteinlerine bağlanma
+Bağlanma oranı üyeden üyeye değişir; ==**en yüksek bağlanma doksisiklinde, en düşük bağlanma oksitetrasiklindedir.**== Sınavda bu ilişki ters çevrilmiş biçimde ("en az bağlanan doksisiklin, en fazla bağlanan oksitetrasiklin") verilip **yanlış** olarak işaretlenir.
+
+## 14.5 Tetrasiklinlerin kullanım alanları
+|= Tetrasiklinlerin başlıca kullanım alanları
+|% 26 74
+| Alan | Açıklama
+| ==**Zoonotik enfeksiyonlar**== | ==**Riketsiyoz, bruselloz ve tularemide ilk tercihtir.**== Brusellozda doksisiklin, etkinliği artırmak ve direnci önlemek için ==rifampisin ya da streptomisinle birlikte== verilir
+| ==**Cinsel yolla bulaşan enfeksiyonlar**== | ==***Chlamydia trachomatis* tedavisinde doksisiklin**== (3.6; gebede kullanılmaz, yerine azitromisin 14.9)
+| ==**Solunum yolu**== | Atipik pnömoni etkenleri: ==*Mycoplasma pneumoniae, Chlamydophila pneumoniae*==, bazı durumlarda *Legionella*
+| ==**Lyme hastalığı**== | ==***Borrelia burgdorferi* enfeksiyonunda doksisiklin yaygın olarak kullanılır ve ilk tercihtir**==
+| ==**Sıtma profilaksisi**== | ==Endemik bölgeye seyahat edenlerde **doksisiklin**==
+| ==***H. pylori* eradikasyonu**== | Dörtlü tedavi rejimlerinde (bizmut subsitrat + metronidazol + PPİ ile birlikte)
+| ==**Akne**== | ==**Doksisiklin ve minosiklin**==, inflamatuvar aknede tercih edilir; hem bakteriyostatik hem **antiinflamatuvar** etkileri vardır
+| **Kolera, veba** | *V. cholerae, Y. pestis*
+
+### Antimikrobiyal dışı etkiler
+Tetrasiklinler yalnız bakteriyi durdurmaz; iltihabı, bağışıklık yanıtını, hücre çoğalmasını ve damar yapımını da etkiler. Bunun moleküler karşılığı ==**matriks metalloproteinazların (MMP) inhibisyonudur.**== MMP'ler bağ dokusunun yeniden şekillenmesinde görev alan, çinkoya bağımlı endopeptidazlardır; embriyogenez, yara iyileşmesi, romatoid artrit ve tümör yayılımında rol oynarlar.
+
+Bu etki nedeniyle tetrasiklinler şu tablolarda da denenmiştir: rozasea, büllöz dermatozlar, sarkoidoz, Kaposi sarkomu, piyoderma gangrenozum, hidradenitis süpürativa, Sweet sendromu, α1-antitripsin eksikliği, pannikülit, pitiriyazis likenoides kronika, romatoid artrit, skleroderma, kanser ve kardiyovasküler hastalıklar (abdominal aort anevrizması, akut miyokard enfarktüsü).
+
+### İki özel nokta
+- ==**Demeklosiklin anti-ADH (antidiüretik hormon karşıtı) etkilidir**==: böbrek toplayıcı kanalında ADH yanıtını baskılar. Bu yüzden uygunsuz ADH salınımı (SIADH) tedavisinde kullanılır; yan etkisi nefrojenik diabetes insipidustur. (Sınavda bu etki **metasikline** atfedilerek yanlış ifade kurulur.)
+- ==**Penisilin + tetrasiklin birlikte verilirse penisilinin bakterisidal etkisi azalabilir.**== Nedeni basittir: penisilin yalnız **çoğalan** bakterinin duvarını bozar; bakteriyostatik tetrasiklin çoğalmayı durdurunca penisilinin vuracağı hedef kalmaz. Mümkünse bu birliktelikten kaçınılır.
+
+## 14.6 Tetrasiklinlerin yan etkileri, gebelik ve çocuk
+|= Tetrasiklinlerin yan etkileri
+|% 26 74
+| Sistem | Yan etki
+| **Sindirim** | Epigastrik ağrı, bulantı, kusma, iştahsızlık, ishal; ==**özofagusta ülserasyon ve darlık**== (ilacın bol suyla ve dik otururken alınmasının nedeni budur)
+| ==**Diş ve kemik**== | ==**8 yaş altındaki çocuklarda dişlerde kahverengi renk değişikliği ve mine hipoplazisi; kemikte birikme.**== Neden: tetrasiklin kalsiyumla şelat yapar ve kalsifikasyon sürerken dokuya yerleşir
+| **Deri** | ==Güneş gören bölgelerde maküler ve veziküler döküntüler (fotosensitivite)==
+| **Karaciğer** | Yüksek dozda karaciğer yetmezliği ve ölüm; ==nadir ama ölümcül hepatotoksisite (tetrasiklin, minosiklin)==
+| **Böbrek** | Var olan ==böbrek yetmezliğini ağırlaştırabilir==
+| ==**İç kulak**== | ==**Minosiklin** iç kulak sıvısında birikir ve **vestibüler bozukluk** (baş dönmesi, dengesizlik) yapar==
+| **Etkileşim** | ==Oral kontraseptiflerin etkinliğini azaltabilir==
+
+### Çocukta kullanım
+- ==Tetrasiklinler yinelenen ya da uzun süreli kullanımda **8 yaş altı çocuklarda kalıcı diş renk değişikliği** yapar.==
+- ==**Doksisiklin kalsiyuma daha az bağlanır;** kısa süreli kullanımda diş lekelenmesi riski en azdır.== Amerikan Pediatri Akademisi her yaşta çocukta **21 günü aşmayan** doksisiklin kullanımına izin verir.
+
+### Gebelik ve emzirme
+Tetrasiklinler plasentayı geçer; kordon plazmasında anne düzeyinin ~%60'ına, amniyon sıvısında ~%20'sine ulaşabilir; fetal kemik ve dişte birikme riski vardır.
+
+==**Çoğu tetrasiklin gebelikte kontrendikedir:**== annede hepatotoksisite, fetüste (özellikle 2. ve 3. trimesterde) süt dişlerinde kalıcı renk değişikliği ve büyümede geçici duraklama yapar. **Doksisiklinde** bu olaylar çok seyrektir ve gözlemsel veriler güvenliği destekler; bir sistematik derlemede gebelikte doksisiklinle teratojenite ya da diş lekelenmesi ilişkisi bulunmamıştır. Yine de ==bu, "doksisiklin gebede güvenle kullanılır" demek değildir;== kural gebelikte kaçınmaktır, ancak Kayalık Dağlar benekli ateşi gibi ciddi enfeksiyonlarda alternatif yoksa yarar riskten üstündür.
+
+Anne sütünde düzeyi yüksek olsa da bebekteki düzey düşüktür, çünkü süt kalsiyumu ilacı şelatlar ve oluşan bileşik emilmez.
+
+## 14.7 Makrolidler: üyeler, etki mekanizması ve direnç
+**Eritromisin** 1952'de *Saccharopolyspora erythraea*'dan elde edildi. Aile üyeleri: ==**eritromisin, klaritromisin, azitromisin, roksitromisin, spiramisin, diritromisin**== ve makrolid benzeri bir türev olan ==**telitromisin (ketolid)**==.
+
+Yapıları **makrosiklik lakton halkası** ve ona glikozid bağıyla bağlanmış **desozamin ya da kladinoz** şekerlerinden oluşur. (Sınavda "6-aminopenisilanik asit içerirler" diye verilen ifade yanlıştır: o, penisilinlerin çekirdeğidir.) Eritromisin ve klaritromisin **14 üyeli**, ==**azitromisin 15 üyelidir**== (azalid olarak da adlandırılır).
+
+### Etki mekanizması
+==**Makrolidler 50S alt biriminin 23S rRNA'sına geri dönüşümlü bağlanır ve peptidil-tRNA'nın A noktasından P noktasına translokasyonunu engeller.**== Zincir uzayamaz, elongasyon durur, protein sentezi baskılanır. Etki **bakteriyostatiktir;** duyarlı bakterilerde yüksek yoğunlukta bakterisidal olabilir.
+
+==Makrolidler, kloramfenikol ve linkozamidler (klindamisin) 50S'de aynı bölge için yarışır; bu yüzden birlikte kullanılmamalıdırlar.==
+
+Makrolidler ==**lökositlerde etkin olarak birikir**==: bu hem hücre içi etkenlere karşı üstünlük sağlar hem de aşağıdaki bağışıklık düzenleyici etkinin temelidir.
+
+### Bağışıklık düzenleyici (immünomodülatör) etki
+Asya'da daha sık görülen **diffüz panbronşiyolitte (DPB)** uzun süreli makrolid tedavisi etkilidir, ama bunun nedeni antibakteriyel etki değildir. Makrolid tedavisi nötrofil ağırlıklı iltihabı azaltır, lenfosit etkinliğini düşürür ve hava yollarında tıkaç yapan yoğun salgıyı azaltır; sonuçta bronşiyollerdeki iltihap ve doku hasarı geriler. Bunun antibakteriyel etkiden bağımsız olduğunun iki kanıtı vardır: kullanılan dozlar etkin enfeksiyon tedavisi için çoğu kez yetersizdir ve makrolide dirençli *Pseudomonas* çıksa bile yarar sürer.
+
+### Direnç
+|= Makrolid direnci
+|% 26 74
+| Mekanizma | Açıklama
+| ==**erm (ermA/B/C) metilasyonu**== | ==**En sık kazanılmış mekanizmadır:** 23S rRNA'daki adenin kalıntıları metillenir, ilacın 50S'e bağlanması azalır. Yüksek düzey direnç yapar ve sıklıkla klindamisin direnci de eşlik eder (**MLS(B) çapraz direnci**)==
+| **msrA / msrB** | Efluks pompaları; düşük-orta düzey direnç
+| ==**İntrinsik (doğal) direnç**== | ==Enterobacterales, *Pseudomonas* ve *Acinetobacter*'de dış zar geçirgenliğinin düşük olması==
+| **Kromozomal mutasyon** | Seyrektir, çünkü rRNA genlerinin çok sayıda kopyası vardır
+
+Azitromisin ve klaritromisin direnç mekanizmaları benzerdir; gram pozitiflerde **tam çapraz direnç** görülebilir.
+
+## 14.8 Makrolidlerin farmakokinetiği
+@SEKIL makrolid_dagilim | Makrolidlerin doku ve hücre içi birikimi.
+
+- **Biyoyararlanım %25-85 arasında değişir.** ==Eritromisinin biyoyararlanımı düşüktür (~%25) ve mide asidinde bozulur;== bu yüzden enterik kaplı biçimleri ve tuz/ester türevleri geliştirilmiştir.
+- ==**Eritromisin tuzları:** en iyi emilen ama **en çok yan etki yapan** biçim **estolat** tuzudur; tek kas içi kullanımı olan biçim **etil süksinat** esteridir.==
+- ==**Azitromisin ve klaritromisin mide pH'ında kararlıdır**==, enterik kaplamaya gerek yoktur ve yiyecekle birlikte ya da aç alınabilirler. Klaritromisinin hızlı salıveren tabletlerinin biyoyararlanımı ~%50'dir (12 saatte bir 500 mg sonrası kararlı durum zirve düzeyi 2-3 µg/mL).
+- ==Makrolidler seruma kıyasla **hava yoluna mükemmel biçimde yoğunlaşır.**== Geniş doku dağılımı ve yüksek hücre içi yoğunluk nedeniyle serum düzeyleri düşük, görünür dağılım hacimleri yüksektir.
+- Akciğerde klaritromisin düzeyi plazmanın **6-8 katıdır**; azitromisinin balgam ve akciğerdeki düzeyi plazmanın **10-100 katına** ulaşır, alveolar makrofaj ve nötrofil içindeki düzeyler daha da yüksektir.
+- ==**Azitromisinin hücre içi yarı ömrü 40-68 saattir; makrolidler içinde eliminasyon yarı ömrü en uzun olan üyedir.**== Bu yüzden günde tek doz, 5 günlük rejim, öteki makrolidlerin 10 günlük tedavisi kadar etkilidir. Uzun doku düzeyleri uyumu kolaylaştırır ama direnç gelişimini de kolaylaştırabilir.
+- **Atılım:** Genellikle karaciğerden metabolize olurlar; ==klaritromisin dışında idrarla atılım sınırlıdır.==
+- ==**Böbrek yetmezliği:** Kreatinin klirensi 30 mL/dk altındaysa **klaritromisin dozu yarıya indirilir** ya da doz aralığı iki katına çıkarılır; **azitromisinde hiçbir düzeyde doz ayarı gerekmez.**==
+
+## 14.9 Makrolidlerin kullanım alanları
+|= Makrolidlerin kullanım alanları
+|% 26 74
+| Alan | Açıklama
+| **Solunum yolu** | ==Pnömoni, sinüzit, farenjit, tonsilit==; atipik pnömoni (*Mycoplasma, Chlamydophila, Legionella*)
+| **Pediatri** | Komplike olmayan deri enfeksiyonları, ==otitis media== (*H. influenzae, M. catarrhalis, S. pneumoniae*)
+| ==**Klamidyal enfeksiyonlar**== | ==**Gebelerde ve çocuklarda ilk tercih azitromisindir;** gebede klamidyada eritromisin de kullanılabilir==
+| ==**Boğmaca ve difteri**== | ==*Bordetella pertussis*, *Corynebacterium diphtheriae*==
+| ==***H. pylori***== | ==**Klaritromisin**, eradikasyon rejimlerinin temel antibiyotiklerindendir==
+| **Gonore** | *N. gonorrhoeae* (azitromisin; 3.3)
+| **Mikobakteriler** | ==Tüberküloz dışı mikobakteriler: *Mycobacterium avium* kompleks, duyarlıysa *M. abscessus* (azitromisin)==
+| **CYBE** | *Mycoplasma genitalium, Haemophilus ducreyi, Klebsiella granulomatis, C. trachomatis* (azitromisin)
+| ==**Penisilin alerjisi**== | ==Makrolidler penisilin alerjisi olanlarda **alternatiftir, kontrendike değildir**==
+| **Kistik fibroz** | Seçilmiş *P. aeruginosa* enfeksiyonlarında azitromisin denenir; etkisi antibakteriyelden çok iltihabı baskılama ve biyofilme etki üzerinden açıklanır
+
+### Etki alanının sınırları
+Makrolidler **gram pozitifler ve atipik (hücre içi) etkenler** üzerinde güçlüdür; ==**aerobik gram negatif bakterilerin çoğunda güçlü etkinlik göstermezler.**== Gram negatifler içinde *N. gonorrhoeae, M. catarrhalis, B. pertussis, Legionella* ve *H. influenzae* (özellikle azitromisin) duyarlıdır, ama Enterobacterales, *Pseudomonas* ve *Acinetobacter* doğal olarak dirençlidir.
+
+- ==***Pseudomonas aeruginosa* enfeksiyonunun tedavisinde makrolidlerin terapötik etkinliği yoktur**== (kistik fibrozdaki kullanım bir tedavi değil, iltihabı baskılama amaçlıdır).
+- ==Anaerop *Bacteroides fragilis* eritromisine **doğal (intrinsik) dirençli** kabul edilir.==
+- ==**Azitromisin ve klaritromisin eritromisinden daha geniş etki alanlıdır;** azitromisin *H. influenzae* gibi gram negatiflerde eritromisinden **daha etkilidir**== (sınavda bunun tersi yanlış ifade olarak sorulur).
+
+## 14.10 Makrolidlerin yan etkileri ve etkileşimleri
+### Yan etkiler
+- **Sindirim:** En sık yakınmalardır. ==Eritromisin **motilin reseptörünü uyarır**: bağırsak hareketi ve mide boşalması hızlanır.== Bu etki yan etki olduğu kadar gastroparezide tedavi amacıyla da kullanılır. Azitromisin ve klaritromisin eritromisinden daha iyi tolere edilir; ==**en iyi tolere edilen makrolid azitromisindir.**== Tat bozukluğu klaritromisinde daha sıktır.
+- **Karaciğer:** ==**Kolestatik hepatit**== (klasik olarak eritromisin estolat ile), karaciğer işlev bozukluğu, kolestatik sarılık, karaciğer nekrozu. Daha önce azitromisine bağlı kolestatik sarılık öyküsü olan hastada ilaç kontrendikedir; hepatit bulgusu çıkarsa ilaç hemen kesilir.
+- **Kalp:** ==**QT uzaması ve torsades de pointes riski.**== Bu yüzden ==QT'yi uzatan başka ilaçlarla (kinidin ve öteki antiaritmikler, bazı antipsikotikler) birlikte kullanılmamalıdır;== uzun QT öyküsü, elektrolit bozukluğu ve ileri yaş riski artırır.
+- **Kulak:** ==**Geri dönüşümlü işitme kaybı**== (yüksek dozda); azitromisinle geri dönüşümsüz olgular bildirilmiştir.
+- **Seyrek ama ciddi:** Anafilaksi, Stevens-Johnson sendromu, DRESS, psödomembranöz kolit, miyastenia gravis alevlenmesi.
+
+### İlaç etkileşimleri
+==**Eritromisin ve klaritromisin karaciğerde ve bağırsak hücrelerinde CYP3A4'ü inhibe eder.**== Aynı enzimle yıkılan ilaçların kan düzeyi yükselir ve toksisite görülebilir: ==karbamazepin, siklosporin, terfenadin, astemizol, teofilin==, ayrıca alfentanil, oral antikoagülanlar, digoksin, disopiramid, ergot alkaloitleri, felodipin, glibenklamid, levodopa-karbidopa, lovastatin, metilprednizolon, fenitoin, rifabutin-rifampisin, triazolam-midazolam, valproat, zidovudin. Ek olarak bağırsak florasını değiştirmeleri ve motilin benzeri etkileri de emilimi değiştirebilir.
+
+==**Azitromisin, diritromisin, spiramisin ve rokitamisin CYP3A4'ü inaktive etmez;** bu yüzden klinik olarak anlamlı ilaç etkileşimi riskleri belirgin biçimde düşüktür.== ==**Azitromisin 15 üyeli lakton halkasına sahiptir ve sitokrom P450 ile inaktive edilmez.**==
+
+**Gebelik:** Makrolidler gebelikte sık kullanılan antibiyotiklerdir. Bazı çalışmalar makrolid kullanımı ile konjenital anomaliler arasında olası bir ilişki bildirmiş, başka çalışmalar bunu gösterememiştir.
+
+## 14.11 Spiramisin ve diritromisin
+### Spiramisin
+Etki alanı gram pozitif kok ve basilleri, gram negatif kokları, *Legionella*, mikoplazmalar, klamidyalar, bazı spiroketleri, ==*Toxoplasma gondii*== ve *Cryptosporidium*'u kapsar. Etkisi esas olarak bakteriyostatiktir; duyarlı suşlarda bakterisidal olabilir.
+
+In vitro eritromisinden 5-20 kat daha zayıf görünmesine karşın ==**dokularda serumdan çok daha yüksek düzeylere biriktiği için in vivo etkinliği daha iyi olabilir.**== İlacın dokudan yavaş salınması uzun süren bir **postantibiyotik etki** sağlar. En büyük üstünlüğü ==sindirim sistemi toleransının çok iyi olmasıdır.== Ağızdan ve parenteral kullanılabilir.
+
+==**Sınavdaki yeri:** gebede **toksoplazmoz** tedavisinde **enfeksiyonun fetüse geçmesini önlemek** amacıyla ve koksidiyozda kullanılır; ayrıca **rifampisinin kontrendike olduğu durumlarda meningokok profilaksisinde** yer alır.== Plasentada yüksek yoğunluğa ulaşıp plasentayı geçmemesi, onu fetal koruma için uygun kılar.
+
+### Diritromisin
+==Uzun eliminasyon süresi nedeniyle **günde bir kez** kullanılır.== Eritromisine göre daha yüksek bir hücre içi/hücre dışı yoğunluk oranı sağlar; antibakteriyel etki alanı eritromisininkine benzerdir. Solunum yolu ile deri ve yumuşak dokunun komplike olmayan bakteriyel enfeksiyonlarında eritromisine benzer etkinliktedir. Dokulara iyi geçer, safra yoluyla ve yavaş atılır, iyi tolere edilir ve ==CYP3A4'ü inaktive etmez.==
+
+## 14.12 Ketolidler: telitromisin
+**Ketolidler,** 14 üyeli makrolid halkasındaki ==**kladinoz şekerinin keto grubuyla değiştirilmesiyle**== elde edilen türevlerdir. Bu değişiklik iki şey sağlar: ribozoma ilgi artar ve erm metilasyonuyla oluşan dirençten daha az etkilenir.
+
+==**Telitromisin**==:
+- ==**Penisiline ve eritromisine dirençli pnömokoklar dahil solunum yolu patojenlerine, ayrıca hücre içi ve atipik etkenlere (klamidya, mikoplazma) etkilidir.**==
+- ==Öteki MLS(B) ajanlarına göre **direnç gelişimi potansiyeli daha düşüktür.**==
+- ==**Solunum yollarına penetrasyonu çok iyidir:**== bronkopulmoner dokuya, tonsile, sinüse ve orta kulak doku-sıvılarına hızla geçer, enfeksiyon bölgelerinde yüksek yoğunluk yapar ve PMN lökositlerde yoğunlaşır.
+- ==**Ağızdan kullanılır;** toplum kökenli pnömonide günde tek doz 800 mg verilebilir.==
+- Genellikle iyi tolere edilir; en sık yan etkiler ishal (%13,3) ve bulantı (%8,1), ayrıca baş dönmesi ve kusmadır. Eritromisin gibi QT'yi uzatabilir.
+- Bakterisid etkili sayılır (eritromisin ve öteki makrolidler bakteriyostatiktir).
+
+Ağır karaciğer toksisitesi bildirimleri nedeniyle kullanımı birçok ülkede kısıtlanmıştır; sınav bilgisi yukarıdaki özellikler üzerinedir.
+
+@KLINIK Reçete ederken | Tetrasiklin yazarken hastaya söyle: bol suyla, dik otururken, sütten ve antasitten 2 saat ayrı al, güneşten korun.;; 8 yaş altı çocukta ve gebede tetrasiklinden kaçın; zorunluysa doksisiklin ve kısa süre.;; Böbrek yetmezliğinde tetrasiklin değil doksisiklin seç.;; Makrolid başlamadan önce EKG ve ilaç listesine bak: QT uzatan ilaç ya da elektrolit bozukluğu varsa dikkat.;; Statin, varfarin, karbamazepin ya da siklosporin kullanan hastada klaritromisin yerine azitromisin düşün.;; Gebede klamidya: azitromisin. Gebede toksoplazmoz: spiramisin.
+
+@AKILDA Beş satırda ayrım | 30S-A noktası = tetrasiklin; 50S-translokasyon = makrolid. Lyme, riketsiyoz, bruselloz, sıtma profilaksisi = doksisiklin. Gebe-çocukta klamidya = azitromisin. Gebede toksoplazmoz = spiramisin. *H. pylori* = klaritromisin.
+
+@MIT
+"Tetrasiklinlerin emilimi süt ve antasitle artar." | Kalsiyum, alüminyum ve magnezyum ilacı şelatlar; emilim azalır.
+"Doksisiklin ve minosiklin ağırlıkla böbrekten atılır." | Ana yol safra-bağırsaktır; bu yüzden böbrek yetmezliğinde tercih edilirler.
+"Vestibüler yan etki doksisiklinindir." | İç kulakta birikip baş dönmesi yapan minosiklindir.
+"Anti-ADH etkili tetrasiklin metasiklindir." | Demeklosiklindir; SIADH tedavisinde kullanılır.
+"Doksisiklin gebede ve emzirende güvenle kullanılır." | Kural gebelikte kaçınmaktır; riski en düşük tetrasiklindir ama "güvenli" denmez.
+"Makrolidler penisilin alerjisinde kontrendikedir." | Tam tersine, penisilin alerjisinde alternatif olarak kullanılırlar.
+"Makrolidler gram negatif basillerin çoğunda güçlüdür." | Enterobacterales, Pseudomonas ve Acinetobacter doğal dirençlidir.
+"Azitromisin CYP3A4 ile inaktive olur ve çok etkileşir." | 15 üyeli halkası vardır, CYP3A4'ü inaktive etmez; etkileşim riski düşüktür.
+"Eritromisin BOS'a geçip merkezî sinir sisteminde birikir." | BOS'a geçişi kötüdür.
+"Klaritromisin böbrek yetmezliğinde doz ayarı istemez." | CrCl < 30 mL/dk ise doz yarıya indirilir; doz ayarı gerekmeyen azitromisindir.
+@/MIT
+
+İki ailenin yan yana konması, sınavda en çok karıştırılan noktaları tek bakışta ayırır.
+
+|= Ayırt etme tablosu: tetrasiklinler ve makrolidler
+|% 22 39 39
+| Özellik | Tetrasiklinler | Makrolidler
+| **Ribozom hedefi** | ==**30S**, A noktası== | ==**50S**, 23S rRNA, translokasyon==
+| **Etki** | Bakteriyostatik | Bakteriyostatik (ketolidler bakterisid)
+| **Güçlü olduğu alan** | Riketsiya, brusella, Lyme, klamidya, atipik pnömoni | Gram pozitifler, atipikler, boğmaca, difteri, *H. pylori*
+| **Etkisiz olduğu** | MRSA (tigesiklin dışında) | ==*Pseudomonas*, Enterobacterales, *B. fragilis*==
+| **Emilim sorunu** | ==Katyonlarla şelasyon== | Eritromisin mide asidinde bozulur
+| **Gebelik** | ==Kontrendike (doksisiklin en düşük riskli)== | ==Kullanılabilir; klamidyada ilk tercih azitromisin==
+| **Çocuk** | ==8 yaş altında diş renk değişikliği== | Güvenli; otitis media ve deri enfeksiyonlarında kullanılır
+| **Ana yan etki** | Diş-kemik, fotosensitivite, özofagus ülseri, vestibüler (minosiklin) | ==QT uzaması==, kolestatik hepatit, sindirim yakınmaları
+| **Etkileşim** | Oral kontraseptif etkinliği azalır; penisilinle antagonizma | ==CYP3A4 inhibisyonu (azitromisin hariç)==
+| **Böbrek yetmezliği** | ==Doksisiklin ve tigesiklin güvenli== | ==Azitromisin doz ayarı istemez; klaritromisin yarıya iner==
+
+@YENISORULAR
+@YENISORU
+T: 14.2 · mekanizma
+S: Tetrasiklinlerin seçici toksisitesini sağlayan etken aşağıdakilerden hangisidir?
+A) İnsan ribozomunun 70S olması
+B) Bakteride bulunan, memeli hücresinde bulunmayan aktif taşıma sistemiyle hücre içine pompalanmaları
+C) Yalnız hücre dışında etki göstermeleri
+D) Bakteri hücre duvarına bağlanmaları
+E) Karaciğerde metabolize edilmemeleri
+D: B
+X: Tetrasiklin bakteri zarından pasif difüzyonla geçer, ardından sitoplazma zarındaki enerjiye bağımlı taşıyıcıyla içeri pompalanır. Bu taşıyıcı memeli hücresinde yoktur, bu yüzden ilaç bakteride yoğunlaşır.
+X: İnsan ribozomu 80S'dir (A). İlaç hücre içinde etki eder (C). Hedefi ribozomdur, hücre duvarı değil (D). Metabolizma seçiciliği açıklamaz (E).
+
+T: 14.4 · farmakokinetik
+S: Böbrek yetmezliği olan bir hastada riketsiyoz düşünülmüştür. Hangi tetrasiklin doz ayarı gerektirmeden kullanılabilir?
+A) Tetrasiklin
+B) Oksitetrasiklin
+C) Doksisiklin
+D) Klortetrasiklin
+E) Demeklosiklin
+D: C
+X: Doksisiklin ağırlıklı olarak bağırsak ve safra yoluyla atılır (dozun ~%90'ına kadarı); böbrek işlevi bozulsa bile birikmez. Tigesiklin de aynı nedenle güvenlidir.
+X: Öteki tetrasiklinler böbrekten atılır ve böbrek yetmezliğinde kullanılmamalıdır; ayrıca var olan yetmezliği ağırlaştırabilirler (A, B, D, E).
+
+T: 14.5 · etkileşim
+S: Penisilin ile tetrasiklinin birlikte verilmesinden neden kaçınılır?
+A) İkisi de aynı enzimle metabolize olur
+B) Tetrasiklin penisilini şelatlar
+C) Tetrasiklin çoğalmayı durdurduğu için penisilinin bakterisidal etkisi azalır
+D) İkisi de ribozoma bağlanır
+E) Penisilin tetrasiklinin emilimini azaltır
+D: C
+X: Penisilin yalnız çoğalan ve duvar yapan bakteriye etki eder. Bakteriyostatik tetrasiklin çoğalmayı durdurunca penisilinin vuracağı hedef kalmaz; beklenen sonuç antagonizmadır.
+X: Metabolizma yolları farklıdır (A). Şelasyon çok değerlikli katyonlarla olur, penisilinle değil (B). Penisilin hücre duvarını hedefler (D). Emilim etkileşimi tanımlanmamıştır (E).
+
+T: 14.7 · direnç
+S: Makrolidlere karşı kazanılmış yüksek düzey direncin en sık mekanizması hangisidir?
+A) msr efluks pompaları
+B) 23S rRNA'daki adeninin erm geniyle metilasyonu
+C) Beta-laktamaz üretimi
+D) Ribozomun 30S alt birimindeki mutasyon
+E) Dış zar geçirgenliğinin azalması
+D: B
+X: erm genleri 23S rRNA'da adenin kalıntılarını metilleyerek ilacın 50S'e bağlanmasını engeller. Direnç yüksek düzeydedir ve sıklıkla klindamisini de kapsar (MLS(B) çapraz direnci).
+X: msr pompaları düşük-orta düzey direnç yapar (A). Beta-laktamaz beta-laktamları yıkar (C). Makrolidin hedefi 50S'tir (D). Dış zar geçirgenliğinin düşüklüğü kazanılmış değil, intrinsik dirençtir (E).
+
+T: 14.9 · etki alanı
+S: Yoğun bakımda *Pseudomonas aeruginosa* üreyen bir hastada klaritromisin başlanması neden uygun değildir?
+A) Klaritromisin yalnız damar içine verilir
+B) *P. aeruginosa* makrolidlere doğal olarak dirençlidir
+C) Klaritromisin bakterisid değildir, bu yüzden hiçbir gram negatifte kullanılmaz
+D) Klaritromisin akciğere geçmez
+E) Klaritromisin yalnız çocukta kullanılır
+D: B
+X: *Pseudomonas*, Enterobacterales ve *Acinetobacter* dış zar geçirgenliklerinin düşüklüğü nedeniyle makrolidlere doğal (intrinsik) dirençlidir; makrolidlerin bu etkende terapötik etkinliği yoktur.
+X: Klaritromisin ağızdan kullanılır (A). Bazı gram negatiflerde (H. influenzae, M. catarrhalis, B. pertussis) etkilidir (C). Akciğer dokusuna plazmanın 6-8 katı yoğunlukta geçer (D). Her yaşta kullanılır (E).
+
+T: 14.10 · yan etki
+S: Varfarin, simvastatin ve karbamazepin kullanan yaşlı bir hastada pnömoni için makrolid gerekiyorsa hangisi tercih edilir?
+A) Eritromisin
+B) Klaritromisin
+C) Azitromisin
+D) Telitromisin
+E) Diritromisin yerine eritromisin
+D: C
+X: Azitromisin 15 üyeli lakton halkasına sahiptir ve CYP3A4'ü inaktive etmez; bu enzimle yıkılan varfarin, statin ve karbamazepinin düzeyini belirgin biçimde yükseltmez.
+X: Eritromisin ve klaritromisin güçlü CYP3A4 inhibitörleridir (A, B). Telitromisin de etkileşim ve QT açısından risklidir (D). E seçeneği, etkileşimi düşük olan diritromisin yerine eritromisini önerdiği için yanlıştır.
+@/YENISORU
+
+@SORULAR
+
+@OZET
+- Bakteri ribozomu **70S** (30S + 50S), insanınki 80S'tir. **Tetrasiklin → 30S**, aminoaçil-tRNA'nın **A noktasına** bağlanmasını engeller. **Makrolid → 50S / 23S rRNA**, peptidil-tRNA'nın **A'dan P'ye translokasyonunu** engeller. İkisi de **bakteriyostatik** ve geri dönüşümlüdür; ketolidler bakterisiddir.
+- Tetrasiklin üyeleri: doğal (tetrasiklin, klortetrasiklin, **oksitetrasiklin = yalnız topikal**, demeklosiklin = **anti-ADH**), yarı sentetik (**doksisiklin, minosiklin = en lipofilik**), glisilsiklin (**tigesiklin**), yeni (eravasiklin, omadasiklin, saresiklin). **Kısa etkili (6-9 sa):** tetrasiklin, oksitetrasiklin, klortetrasiklin; **uzun etkili:** doksisiklin, minosiklin; tigesiklin 15-36 saat.
+- **Minosiklin:** *N. meningitidis* ve *Nocardia*'ya etkili, BOS'a iyi geçer, **vestibüler** yan etki. **MRSA'da tetrasiklinler etkisizdir;** tigesiklin MRSA ve VRE'ye etkilidir, **antipsödomonal etkinliği yoktur**, yalnız IV, safrayla atılır, FDA kara kutu uyarısı.
+- **Direnç:** girişin azalması (sunumda en önemli), **efluks (Tet(AE))**, ribozom koruyucu protein, enzim. **Tigesiklin ribozom koruyucu proteinlerden ve Tet(AE) pompasından etkilenmez.**
+- **Farmakokinetik:** Ca, Al, Mg, Fe ile **şelasyon → emilim azalır**; tetrasiklinin biyoyararlanımı yiyecekle %50 azalır, doksisiklininki etkilenmez. **Doksisiklin ve tigesiklin böbrek yetmezliğinde güvenli**, ötekiler kullanılmaz. Proteine **en çok doksisiklin**, en az oksitetrasiklin bağlanır. Diyalizle atılmaz.
+- **Kullanım:** **riketsiyoz, bruselloz (rifampisin/streptomisinle), tularemi, Lyme, klamidya, atipik pnömoni, sıtma profilaksisi, *H. pylori* dörtlüsü, akne.** Antimikrobiyal dışı etki: **MMP inhibisyonu.** **Penisilinle birlikte verilince antagonizma.**
+- **Yan etki:** **8 yaş altı diş renk değişikliği ve kemikte birikme**, fotosensitivite, özofagus ülseri, hepatotoksisite, böbrek yetmezliğini ağırlaştırma, **minosiklin → vestibüler**, oral kontraseptif etkinliğinde azalma. **Gebelikte kontrendike**; doksisiklin en düşük riskli, AAP her yaşta ≤21 gün izin verir.
+- **Makrolidler:** eritromisin (1952, *Saccharopolyspora erythraea*), klaritromisin, **azitromisin (15 üyeli, CYP3A4'ü inaktive etmez, yarı ömrü en uzun: 40-68 saat)**, spiramisin, diritromisin, roksitromisin, telitromisin (ketolid). **Direnç: erm metilasyonu (MLS(B)), msr efluks, intrinsik (Enterobacterales, Pseudomonas, Acinetobacter).**
+- **Farmakokinetik:** eritromisin **estolat** en iyi emilen ama en çok yan etkili tuz; **etil süksinat** tek IM biçim. Azitromisin/klaritromisin mide asidine dayanıklı. **Klaritromisin CrCl < 30'da doz yarıya; azitromisinde doz ayarı gerekmez.** Dokuda ve lökositte yüksek yoğunluk.
+- **Kullanım:** solunum yolu, otitis media, **gebe ve çocukta klamidya → azitromisin**, boğmaca, difteri, Legionella, **H. pylori → klaritromisin**, MAC, penisilin alerjisinde alternatif. **Pseudomonas'ta etkinlik yok; *B. fragilis* intrinsik dirençli.**
+- **Yan etki-etkileşim:** **QT uzaması**, kolestatik hepatit, geri dönüşümlü işitme kaybı, eritromisinde **motilin** etkisi. **Eritromisin ve klaritromisin CYP3A4 inhibitörüdür** (karbamazepin, siklosporin, teofilin, terfenadin, statinler yükselir).
+- **Spiramisin:** gebede **toksoplazmozda fetüse geçişi önlemek** için; koksidiyoz; rifampisin kontrendikeyse **meningokok profilaksisi**; dokuda birikir, sindirim toleransı çok iyi. **Diritromisin:** günde tek doz, safrayla atılır. **Telitromisin:** ketolid; **penisiline ve eritromisine dirençli pnömokoklara etkili**, solunum yoluna penetrasyonu çok iyi, oral 800 mg/gün.
+@/OZET
