@@ -1,0 +1,220 @@
+# 9 | HIV immünopatogenezi | s9
+@KANCA HIV enfeksiyonunun en şaşırtıcı yanı, bağışıklık sisteminin çalışmaması değil, **durmadan çalışmasıdır.** Enfekte CD4+ hücrelerin oranı düşüktür, antikorlar vardır, sitotoksik T hücreleri çoğalmıştır; yine de hasta yıllar içinde bağışıklığını yitirir. Bu bölüm, güçlü bir yanıtın neden yenilgiyle sonuçlandığını adım adım açıklar. || HIV immünopatogenez sunumu
+@KAVRAMLAR
+GALT | Bağırsakla ilişkili lenfoid doku. Vücudun en büyük lenfoid organıdır.
+Mikrobiyal translokasyon | Bağırsak bakterilerinin ya da parçalarının kana sızması.
+Th17 hücresi | IL-17 salgılayan yardımcı T hücresi; mukozayı korur ve nötrofil çağırır.
+Treg (düzenleyici T hücresi) | Bağışıklık yanıtını frenleyen T hücresi.
+Plazmasitoid dendritik hücre | Tip I interferonun başlıca kaynağı olan hücre.
+TLR | Toll benzeri reseptör: mikroba özgü kalıpları tanıyan algılayıcı.
+Tip I interferon | IFN-α ve IFN-β. Hücrelerde antiviral programı açar.
+Apoptoz | Hücrenin programlı ölümü.
+ADCC | Antikora bağımlı hücresel sitotoksisite: antikorla kaplanmış hücrenin NK hücresince öldürülmesi.
+Nötralizan antikor | Virüsü hücreye girmeden etkisizleştiren antikor.
+Sitotoksik T lenfosit (CTL) | CD8+ T hücresi; enfekte hücreyi tanıyıp öldürür.
+MHC-I | Her çekirdekli hücrenin yüzeyinde bulunan ve içerideki proteinleri CD8+ T hücresine gösteren molekül.
+Kaçış (escape) mutantı | Bağışıklık yanıtının tanıdığı bölgesi değişmiş virüs.
+Elit kontrolör | Tedavisiz olduğu hâlde virüsü yıllarca baskılayabilen kişi.
+Defensin | Mukozada salgılanan, mikroplara karşı etkili küçük protein.
+@/KAVRAMLAR
+
+## 9.1 İlk günler: mukozadan lenf düğümüne ve bağırsağa
+**Hedef hücreler yüzeyinde CD4 taşıyanlardır:** yardımcı T lenfositler, makrofajlar, monositler, mikroglia hücreleri ve az oranda dendritik hücreler (8.3).
+
+### Mukozadaki ilk engeller
+@SEKIL mukozal_direnc | Mukozanın doğal direnci. Bu engeller virüsü her zaman durduramaz, ama geçen virüs miktarını azaltır.
+
+==Mukozadaki **defensinler ve laktoferrin,** duyarlı hücrelerin yüzeyindeki heparan sülfat proteoglikanları ve **koreseptörleri (CCR5, CXCR4) tanır** ve gp120 ile yarışarak onun **bağlanmasını engeller.**== Bu moleküller bağlanmayı **artırmaz;** tersine, girişi sınırlar. ==Bol miktarda alfa defensin üreten kişilerde virüsün hücre içine girişi kısıtlanır== ve enfeksiyon daha yavaş ilerler.
+
+Öteki engeller: müsinler viryonları kümeleştirir ve bazıları gp120'yi zarftan söker; immünoglobulinler, trombospondin ve prolinden zengin proteinler gp120'ye bağlanarak CD4 ile etkileşmesini önler; interferonlar CXCR4'ü azaltıp APOBEC3G'yi artırır (8.6).
+
+### Taşınma ve yerleşme
+Engelleri aşan virüs, mukozanın Langerhans ve dendritik hücrelerince bölgesel lenf düğümüne taşınır. Dendritik hücre virüsü iki yolla aktarır: kendisi enfekte olup çoğaltır (**cis**-enfeksiyon) ya da viryonu yutup bozmadan T hücresine sunar (**trans**-enfeksiyon). Foliküler dendritik hücreler akut dönemde çok sayıda viryon yakalar ve lenfoid dokuda, duyarlı CD4+ hücrelerin yanı başında bir **depo** oluşturur.
+
+Patogenez dört basamakta özetlenir: **bulaş → yayılım (disseminasyon) → viremi ve CD8+ T hücreleriyle kısmi kontrol → serokonversiyon** (antikorların ortaya çıkması).
+
+### Bağırsak: erken ve kalıcı yıkım
+@SEKIL cd4_kaybi | CD4+ hücre kaybının yolları ve bağırsağın merkezî rolü.
+
+==**Enfeksiyonun erken döneminde en büyük CD4+ hücre kaybı bağırsak mukozasında (GALT) olur.**== Nedeni, buradaki hücrelerin çoğunun **CCR5 taşıyan hafıza CD4+ T hücreleri** olmasıdır: virüsün ilk bulaşan suşları tam olarak bu hücreleri hedefler. Kayıp haftalar içinde gerçekleşir, tedaviyle bile tam olarak geri gelmez.
+
+Sonuçları zincirleme ilerler:
+1. ==**Th17 hücreleri erken dönemde azalır.**== Bu hücreler bağırsak epitelinin onarımını ve nötrofil çağrılmasını sağlar; azalmaları *E. coli* bakteriyemisine yatkınlık yaratır.
+2. Epitel bütünlüğü bozulunca ==**mikrobiyal translokasyon artar:**== bakteri ürünleri (lipopolisakkarit gibi) kana sızar.
+3. Kana geçen bu ürünler bağışıklık sistemini sürekli uyarır: **kronik immün aktivasyon.**
+4. Sürekli uyarı, enfekte olmayan hücrelerin de tükenmesine, lenf düğümlerinin bağ dokusuyla dolmasına ve hastalığın ilerlemesine yol açar.
+
+==**Erken dönemde proinflamatuar sitokinler azalmaz, artar:**== interferon-α, IL-6, IL-8, IL-1, TNF-α yükselir. Anti-inflamatuar sitokinler (IL-4, IL-10, IL-13) de artar; ==**IL-10 hastalığın ilerlemesini hızlandırır.**==
+
+## 9.2 Doğuştan bağışıklık ve iki yüzlü interferon
+Doğal direncin parçaları: mannoz bağlayan lektin ve kompleman, alfa defensinler, kemokinler, sitokinler, TLR'ler, interferonlar, NK hücreleri, dendritik hücreler ve makrofajlar.
+
+@SEKIL interferon_iki_yuz | Tip I interferonun iki yüzü. Kısa süreli yanıt koruyucu, sürekli yanıt yıpratıcıdır.
+
+### İnterferon nasıl üretilir ve ne yapar?
+==**HIV'in RNA'sı, endozomdaki TLR-7 ve TLR-8'i doğrudan uyarır;**== bunun ardından ==**plazmasitoid dendritik hücreler tip I interferon salgılar.**== (Viral nükleik asitleri tanıyan TLR3, 7, 8 ve 9 aynı yola çıkar.) ==**Tip I interferonun temel kaynağı CD4+ T hücrelerinin etkinleşmesi değildir.**==
+
+Beklenen etki koruyucudur: hücrelerde antiviral genler açılır, APOBEC3G artar, CXCR4 azalır, NK hücresi güçlenir. Ancak HIV'de interferon salgısı **sürekli** hâle gelir ve üç zararlı sonuç doğurur:
+1. ==**Koreseptör CCR5'in yüzeydeki ifadesini artırır**== ve CCR5'e bağlanan kemokinlerin üretimini uyarır; sonuçta virüse **daha çok hedef hücre** oluşur.
+2. ==**CD4+ T hücrelerinde apoptozu tetikler**== ve antijene özgül CD4+ ile CD8+ yanıtları sınırlar.
+3. Baskılayıcı bir enzim olan **indolamin 2,3-dioksijenazı (IDO)** uyarır; işlevsiz ve baskılayıcı **Treg** hücreleri ortaya çıkar.
+
+==**HIV'de Treg işlevi artmaz;**== Treg sayısı kademeli olarak azalır ve kalanlar işlevsizdir. Treg'lerin varlığı hızlı ilerlemeyle ilişkili bulunmuştur.
+
+### NK hücreleri, dendritik hücreler ve makrofajlar
+**NK hücreleri** enfekte hücreyi hızla öldürebilir, IFN-γ salgılar ve koreseptörü bloke eden kemokinlerin üretimine katkıda bulunur. **Dendritik hücrelerde** TLR2'nin tetiklenmesi, ilginç biçimde, CD4+ hücrelere bulaşı **artırır.** **Makrofajlar** (alveoler, peritoneal, plasental ve mikroglia) hem hedef hem depodur; enfekte makrofajda antijen sunumu, kemotaksi, IL-1 salınımı ve T hücresini uyarma bozulur.
+
+## 9.3 CD4+ T hücreleri neden azalır?
+Enfekte CD4+ hücrelerin oranı, kaybı tek başına açıklamayacak kadar düşüktür. Kayıp hem doğrudan hem dolaylı yollarla olur.
+
+**Doğrudan yollar:** Çoğalan virüs hücre zarının bütünlüğünü bozar (sitopatik etki); enfekte hücre sitotoksik T hücresince öldürülür; kemik iliğindeki öncü hücreler ve destek dokusu zarar gördüğü için yerine yenisi yapılamaz.
+
+**Dolaylı yollar:**
+- **Apoptoz:** Enfekte olmayan komşu hücreler de ölür. Sürekli etkinleşme ve tip I interferon bunu tetikler.
+- ==**Sinsityum oluşumu:** Enfekte hücrenin yüzeyindeki gp120, komşu CD4+ hücrelere yapışır ve hücreler kaynaşır. Kaynaşan dev hücreler ölür; bu **CD4+ hücre kaybını azaltmaz, artırır.**== Sinsityum oluşumu en çok beyinde görülür.
+- ==**Antikora bağımlı sitotoksisite:** gp120'ye karşı oluşan antikorlar, yüzeyinde gp120 bulunan hücrelere bağlanır ve NK hücrelerine hedef gösterir.== Böylece bağışıklık yanıtının kendisi CD4+ hücreleri öldürür. Ayrıca serbest gp120 enfekte olmayan CD4+ hücrelerin yüzeyine de yapışabilir.
+- **Otoimmünite** ve **kronik aktivasyona bağlı tükenme.**
+- **Lenf düğümünün yapısının bozulması:** Zamanla foliküler dendritik hücre ağı yıkılır, doku fibrozla dolar ve yeni T hücrelerinin olgunlaşıp dolaşıma katılması güçleşir.
+
+**Hücresel ve sıvısal değişikliklerin özeti:** CD4 lenfopeni ve saf (naif) fenotipte azalma; monositlerde fagositoz, kemotaksi ve hücre içi öldürmede bozulma; nötropeni; NK hücre aracılı sitotoksisitede azalma. Sıvısal yanda B hücre sayısı azalır, poliklonal etkinleşme olur, özgül olmayan IgG ve IgA üretimi artarken özgül antikor yanıtları kaybolur.
+
+## 9.4 Sitotoksik T hücresi ve virüsün kaçışı
+==**HIV'e özgül CD8+ sitotoksik T lenfosit (CTL) yanıtı, hastalığın erken döneminde virüsün çoğalmasını denetlemede rol oynar.**== Akut dönemdeki viremi tepesinin düşmesi, antikorlardan çok bu yanıtla açıklanır. Ancak denetim kalıcı olmaz; beş neden sayılır:
+
+1. ==**CD4+ yardımı azalır.**== CD8+ hücrelerin iş görmeyi sürdürebilmesi için yardımcı T hücresinin desteği gerekir; CD4 sayısı düştükçe CTL yanıtı zayıflar.
+2. ==**Nef ve Tat, MHC-I'i azaltır (downregülasyon).**== Enfekte hücre içindeki virüsü yüzeyinde gösteremez olur; CTL hedefini bulamaz. ==Nef, MHC-I'i **artırmaz.**==
+3. **Kaçış mutantları:** Revers transkriptazın hataları sayesinde CTL'nin tanıdığı kısa dizi değişir; yeni suşu tanıyan T hücre klonu bulunmaz ve virüs denetimsiz çoğalır.
+4. **Mutant MHC-I molekülleri** sunum yapamaz.
+5. **Tükenme:** PD-1, TIM-3, LAG-3 ve CTLA-4 gibi frenleyici moleküller sürekli uyarılan CD8+ hücrelerde birikir ve hücreyi işlevsizleştirir.
+
+**Bunun tersini gösteren doğal örnek:** ==***nef* geni bozuk (mutant) virüsle enfekte kişilerde MHC-I azalmaz; CTL yanıtı korunur ve hastalık hızlı değil, **yavaş** ilerler.== Bu kişilerin bir bölümü **elit kontrolör**dür. Elit kontrolörlerin öteki özellikleri: belirli HLA alelleri (HLA-B*57, B*27, B*13), APOBEC3 tipi, kemokin reseptörü mutasyonları ve yüksek alfa defensin üretimi.
+
+## 9.5 Antikor yanıtı ve B hücresi
+HIV'e karşı antikorlar oluşur; serokonversiyon tanıda kullanılır (11.1). Ne var ki ==**nötralizan antikorlar viral replikasyonu sınırlamakta yetersizdir.**== Nedenleri:
+- gp120'nin antikora açık yüzeyleri şeker zincirleriyle (glikan kalkanı) örtülüdür ve çok değişkendir.
+- CD4'e bağlanan bölge, ancak bağlanma sırasında kısa süre açığa çıkar.
+- Virüs sürekli mutasyona uğrar; antikor yetişemez.
+- Antikorlar virüsü yok etmez; ==**anti-HIV antikorların varlığı bağışıklığın değil, enfeksiyonun sürdüğünün (persistansın) göstergesidir.**==
+
+Dahası, antikor yanıtı kısmen **zararlıdır:** gp120'ye karşı antikorların aracılık ettiği hücresel sitotoksisite CD4+ hücre kaybına katkıda bulunur (9.3).
+
+**B hücresindeki bozukluklar:** Dolaşımdaki B hücre sayısı azalır ve düzenlenmesi bozulur. HIV, B hücrelerini doğrudan uyararak ==**hipergamaglobulinemiye**== yol açar: çok miktarda, ama işe yaramayan antikor üretilir. Sonuç şudur: hastada immünoglobulin düzeyi yüksek olmasına karşın sık görülen bakterilere (pnömokok gibi) karşı **yeterli özgül yanıt oluşmaz.** Otoantikorlar gelişebilir. ==**HIV ile yaşayan kişilerde B hücre lenfoması riski artmıştır**== (10.5).
+
+## 9.6 Kalıcılık, kronik aktivasyon ve hastalığın seyri
+**Lenfoid doku merkezdedir.** ==Kalıcı (persistan) dönemde lenf düğümlerindeki viral yük, periferik kandakinden **5-10 kat fazladır.**== Virüs burada çoğalmayı sürdürür; zamanla foliküler dendritik hücre ağı yıkılır ve lenf düğümünde tutulan virüs yeniden dolaşıma geçerek **ikinci bir viremi** dalgası yaratır. Bu nedenle kandaki viral yükün düşük olması, virüsün durduğu anlamına gelmez.
+
+**Virüs neden kalıcıdır?** Altı başlıkta toplanır: CD4+ T hücresi kaybı ve işlev bozukluğu; B hücresi işlev bozukluğu; CTL yetersizliği; lenfoid dokuda **latensi** (provirüs sessiz bekler, 8.4); yüksek mutasyon hızı ve nötralizan antikor sorunu; ilaçların bazı dokulara (beyin, lenf düğümü, testis) yeterince ulaşamaması.
+
+**Sitokin dengesi.** Hastalık ilerledikçe yanıt Th1'den Th2'ye kayar: ==**AIDS evresinde Th1 yanıtı Th2 yönünde değişir**== (tersi değil). ==**Th1 yanıtı baskın olan kişiler daha uzun yaşar,**== çünkü hücresel bağışıklık hem HIV'e hem fırsatçı etkenlere karşı korur.
+
+**Kronik aktivasyonun bedeli.** Sürekli iltihap yalnız bağışıklığı değil bütün vücudu yıpratır: kardiyovasküler olaylar, alkole bağlı olmayan karaciğer yağlanması, böbrek bozukluğu, osteoporoz, insülin direnci, metabolik sendrom ve nörobilişsel bozukluk sıklığı artar. Bugün tedavi edilen hastalarda görülen sorunların bir bölümü bu kronik iltihaptan kaynaklanır.
+
+**Kür arayışı.** Latent rezervuar nedeniyle ilaçlar virüsü temizleyemez. Denenen yaklaşımlar: CCR5Δ32/Δ32 vericiden kök hücre nakli (Berlin, Boston ve Oslo hastaları), ZFN, CRISPR-Cas9 ve TALEN ile **CCR5 geninin susturulması,** latent virüsü uyandırıp öldürme, latensi kalıcı kılma ve PD-1 ile CTLA-4 inhibitörleriyle bağışıklığın yeniden etkinleştirilmesi. Aşı çalışmalarında RV144 denemesi yaklaşık %31 koruma sağlamış, sonraki büyük denemeler (HVTN 702, Imbokodo, Mosaico) etkili bulunmamıştır.
+
+@KLINIK İmmünopatogenezin klinik karşılıkları | Bağırsaktaki erken kayıp, ishal ve beslenme sorunlarının bir nedenidir.;; Hipergamaglobulinemiye karşın bakteriyel enfeksiyonlar sıktır: antikorlar işlevsizdir.;; Kronik iltihap, tedavi edilen hastalarda bile kalp-damar ve böbrek hastalığı riskini artırır.;; Elit kontrolörlerde bile virüs vardır; tedavi kararı kılavuzlara göre verilir.
+
+@AKILDA Dört paradoks | Enfekte hücre **az,** hasar **çok.** Bağışıklık yanıtı **güçlü,** sonuç **yetmezlik.** Antikor **var,** koruma **yok.** Tip I interferon **antiviral,** ama sürekli salgılandığında virüse **hedef hücre** hazırlıyor.
+
+@MIT
+"Defensinler ve laktoferrin gp120'nin bağlanmasını artırır." | Tersine, koreseptörleri tanıyıp gp120 ile yarışır ve bağlanmayı engeller.
+"Sinsityum oluşumu CD4+ hücre kaybını azaltır." | Kaynaşan hücreler ölür; kayıp artar.
+"Erken dönemde Th17 hücreleri artar." | Erken dönemde azalırlar; bağırsak savunması bozulur.
+"Nef, MHC-I'i artırır." | Azaltır; böylece enfekte hücre CTL'den gizlenir.
+"*nef* mutantıyla enfekte kişilerde hastalık hızlı ilerler." | Tersine yavaş ilerler: MHC-I korunur, CTL yanıtı güçlüdür.
+"AIDS evresinde Th2 yanıtı Th1'e döner." | Yön tersidir: Th1'den Th2'ye kayar.
+"Erken dönemde proinflamatuar sitokinler azalır." | Artarlar; kronik aktivasyonun temeli budur.
+@/MIT
+
+Sık karıştırılan üç hücre grubunun HIV'deki davranışı aşağıdadır.
+
+|= Ayırt etme tablosu: hücre gruplarının HIV'deki davranışı
+|% 22 30 48
+| Hücre | Enfeksiyon sırasında | Sonucu
+| **CD4+ T hücresi** | Hem hedef hem kayıp | Sayı ve işlev azalır; hastalığın ölçütü budur
+| **Th17** | Erken dönemde azalır | Bağırsak bütünlüğü bozulur, mikrobiyal translokasyon
+| **Treg** | Sayıca azalır, işlevi bozulur | Artmaz; kalanlar hızlı ilerlemeyle ilişkilidir
+| **CD8+ T hücresi** | Erken dönemde etkili, sonra tükenir | Kaçış mutantları ve MHC-I azalmasıyla yetersiz kalır
+| **B hücresi** | Poliklonal uyarılır, sayıca azalır | Hipergamaglobulinemi, özgül yanıt kaybı, lenfoma riski
+| **Plazmasitoid dendritik hücre** | TLR-7/8 ile uyarılır | Sürekli tip I interferon: hem koruyucu hem zararlı
+
+@YENISORULAR
+@YENISORU
+T: 9.1 · bağırsak
+S: HIV enfeksiyonunun erken döneminde en büyük CD4+ hücre kaybının bağırsak mukozasında olmasının nedeni hangisidir?
+A) Bağırsakta virüsün çoğalmasını kolaylaştıran pH bulunması
+B) GALT hücrelerinin çoğunun CCR5 taşıyan hafıza CD4+ T hücreleri olması
+C) Bağırsakta interferon üretilmemesi
+D) Mukozada antikor bulunmaması
+E) Th17 hücrelerinin virüsü çoğaltması
+D: B
+X: İlk bulaşan suşlar çoğunlukla CCR5 kullanır ve GALT bu koreseptörü taşıyan hafıza hücreleriyle doludur. Bu yüzden kayıp ilk haftalarda ve en çok burada olur.
+X: pH (A), interferon yokluğu (C) ve antikor yokluğu (D) belirleyici değildir. Th17 hücreleri virüsü çoğaltmaz; erken dönemde azalırlar (E).
+
+T: 9.2 · interferon
+S: HIV enfeksiyonunda tip I interferonun zararlı etkisi hangisidir?
+A) APOBEC3G'yi baskılaması
+B) CCR5 ifadesini artırarak virüse daha çok hedef hücre yaratması
+C) NK hücrelerini yok etmesi
+D) Antikor üretimini tümüyle durdurması
+E) MHC-I'i azaltması
+D: B
+X: Sürekli salgılanan tip I interferon koreseptör CCR5'in yüzeydeki miktarını artırır, CD4+ hücrelerde apoptozu tetikler ve IDO yoluyla baskılayıcı Treg'lere yol açar.
+X: Interferon APOBEC3G'yi artırır (A). NK hücrelerini yok etmez, güçlendirir (C). Antikor üretimi sürer (D). MHC-I'i azaltan viral Nef proteinidir (E).
+
+T: 9.3 · sinsityum
+S: Sinsityum oluşumunun HIV immünopatogenezindeki sonucu hangisidir?
+A) Enfekte hücrelerin bağışıklıktan gizlenmesini sağlar ve CD4 kaybını azaltır
+B) Komşu CD4+ hücrelerin kaynaşıp ölmesine yol açar, kaybı artırır
+C) Virüsün kan-beyin engelini geçmesini engeller
+D) Antikor üretimini artırır
+E) Yalnız CCR5 kullanan suşlarda görülür
+D: B
+X: Enfekte hücrenin yüzeyindeki gp120 komşu CD4+ hücrelere yapışır; kaynaşan çok çekirdekli dev hücreler ölür. Bu, CD4+ hücre kaybına katkıda bulunan dolaylı mekanizmalardan biridir.
+X: Kaybı azaltmaz (A). Kan-beyin engeliyle ilgisi yoktur; sinsityum en çok beyinde görülür (C). Antikor üretimini artırmaz (D). Sinsityumu CXCR4 kullanan suşlar oluşturur (E).
+
+T: 9.4 · MHC-I ve CTL
+S: *nef* geni bozuk HIV suşuyla enfekte kişilerde hastalığın yavaş ilerlemesinin nedeni hangisidir?
+A) Virüsün CD4'e bağlanamaması
+B) MHC-I azalmadığı için sitotoksik T hücre yanıtının korunması
+C) Antikor yanıtının güçlenmesi
+D) Revers transkriptazın çalışmaması
+E) Virüsün bağırsağa yerleşememesi
+D: B
+X: Nef normalde MHC-I'i azaltarak enfekte hücreyi CD8+ T hücresinden gizler. Nef yoksa bu gizlenme olmaz, CTL enfekte hücreleri tanıyıp öldürür ve virüs baskılanır.
+X: CD4'e bağlanmayı gp120 sağlar ve Nef'ten bağımsızdır (A). Antikor yanıtı belirleyici değildir (C). Revers transkriptaz çalışır (D). Bağırsak yerleşimi Nef'e bağlı değildir (E).
+
+T: 9.5 · B hücresi
+S: HIV ile yaşayan hastada hipergamaglobulinemi bulunmasına karşın bakteriyel enfeksiyonların sık görülmesinin nedeni hangisidir?
+A) Üretilen antikorların çoğunun etkene özgül olmaması
+B) Antikorların karaciğerde hemen yıkılması
+C) Komplemanın hiç bulunmaması
+D) Nötrofil sayısının her zaman normal olması
+E) IgE düzeyinin düşük olması
+D: A
+X: HIV, B hücrelerini doğrudan ve düzensiz biçimde uyarır (poliklonal aktivasyon). Çok miktarda immünoglobulin üretilir, ama etkene özgül ve koruyucu yanıt oluşmaz.
+X: Antikorların hızla yıkılması (B), kompleman yokluğu (C) ve IgE düzeyi (E) tabloyu açıklamaz. Nötrofil sayısı da düşebilir (D).
+
+T: 9.6 · lenfoid doku
+S: HIV enfeksiyonunun kalıcı (persistan) döneminde lenf düğümleri için hangisi doğrudur?
+A) Viral yük periferik kandakinden düşüktür
+B) Viral yük periferik kandakinden 5-10 kat fazladır
+C) Virüs lenf düğümüne hiç ulaşmaz
+D) Foliküler dendritik hücreler virüsü tümüyle yok eder
+E) Lenf düğümündeki virüs dolaşıma geri dönmez
+D: B
+X: Lenfoid doku virüsün çoğaldığı ve tutulduğu ana yerdir; buradaki yük kandakinin 5-10 katıdır. Zamanla doku yıkıldıkça tutulan virüs dolaşıma geçer ve ikinci bir viremi dalgası oluşur.
+X: Yük kandan yüksektir (A), virüs lenf düğümüne erkenden ulaşır (C), foliküler dendritik hücreler virüsü yok etmez, yakalayıp depolar (D) ve dokunun bozulmasıyla virüs perifere geçer (E).
+@/YENISORU
+
+@SORULAR
+
+@OZET
+- Hedef: CD4 taşıyan hücreler (yardımcı T, monosit, makrofaj, mikroglia, az oranda dendritik hücre). Dört basamak: bulaş, yayılım, viremi ve CD8 ile kontrol, serokonversiyon.
+- Mukozal direnç: müsin, antikor, trombospondin; **defensin ve laktoferrin koreseptörleri tanır ve gp120'nin bağlanmasını ENGELLER**; interferon CXCR4'ü azaltır, APOBEC3G'yi artırır.
+- Erken dönemde en büyük kayıp GALT'tadır; Th17 azalır, mikrobiyal translokasyon ve kronik immün aktivasyon başlar. Proinflamatuar sitokinler **artar**; IL-10 ilerlemeyi hızlandırır.
+- Tip I IFN: HIV RNA'sı TLR-7 ve TLR-8'i uyarır, plazmasitoid dendritik hücreler üretir. CCR5'i artırır, CD4+ apoptozunu tetikler, IDO ile işlevsiz Treg'lere yol açar. Treg işlevi **artmaz.**
+- CD4 kaybı: doğrudan (sitopatik etki, CTL ile öldürülme, kemik iliği) ve dolaylı (apoptoz, **sinsityum**, gp120'ye karşı antikorlarla ADCC, otoimmünite, kronik aktivasyon).
+- CTL erken dönemde etkilidir; sonra CD4 yardımının azalması, **Nef ve Tat ile MHC-I azalması**, kaçış mutantları ve tükenme yüzünden yetersiz kalır. *nef* mutantıyla enfekte kişilerde hastalık **yavaş** ilerler (elit kontrolör).
+- Antikorlar koruyucu değildir; varlıkları persistansın göstergesidir. B hücresi: poliklonal aktivasyon, hipergamaglobulinemi, özgül yanıt kaybı, otoantikor, **lenfoma riskinde artış.**
+- Lenf düğümünde viral yük kandakinin 5-10 katıdır. AIDS evresinde **Th1 → Th2** kayması olur; Th1 baskın olanlar daha uzun yaşar.
+@/OZET

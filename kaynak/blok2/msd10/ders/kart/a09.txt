@@ -1,0 +1,27 @@
+=== 2019-33
+E: Erken dönemde GALT'ta (bağırsak) AŞIRI CD4 hücre kaybı olur.
+B doğru. Bağırsakla ilişkili lenfoid doku vücudun en büyük lenfoid organıdır ve hücrelerinin çoğu CCR5 taşıyan hafıza CD4+ T hücresidir; ilk bulaşan suşlar bu hücreleri hedefler, kayıp ilk haftalarda olur ve kalıcıdır. Tip I interferonun temel kaynağı CD4+ T hücrelerinin etkinleşmesi değil, TLR-7/8 ile uyarılan plazmasitoid dendritik hücrelerdir (A). Erken dönemde Th17 hücreleri artmaz, azalır (C). Proinflamatuar sitokinler azalmaz, artar (D). AIDS evresinde yön Th2'den Th1'e değil, Th1'den Th2'ye doğrudur (E).
+
+=== 2024-25-37
+E: Defensinler ve laktoferrin gp120'nin bağlanmasını ARTIRMAZ, ENGELLER.
+A doğru (yanlış olan ifade). Defensinler ve laktoferrin, hücre yüzeyindeki heparan sülfat proteoglikanlarını ve koreseptörleri (CCR5, CXCR4) tanır; gp120 ile yarışarak bağlanmayı engeller. Öteki ifadeler doğrudur: sürekli salgılanan tip I interferon CD4+ T hücrelerinde apoptozu tetikler (B); CD8+ sitotoksik yanıt erken dönemde replikasyonu denetlemede rol alır (C); Nef, MHC-I'i azaltarak enfekte hücreyi CTL'den gizler (D); nötralizan antikorlar replikasyonu sınırlamakta yetersizdir (E).
+
+=== 2022-23-63
+E: Tip I interferon koreseptör CCR5'in ifadesini ARTIRIR (virüse daha çok hedef hücre).
+B doğru. Tip I interferon CCR5'i ve CCR5 ligandlarının üretimini artırarak duyarlı hücre sayısını çoğaltır; ayrıca CD4+ apoptozunu tetikler ve IDO yoluyla işlevsiz Treg'lere yol açar. HIV'de Treg işlevi artmaz, azalır ve bozulur (A). AIDS evresinde Th1 yanıtı Th2 yönünde değişir, tersi değil (C). Erken dönemde mikrobiyal translokasyon baskılanmaz, artar (D). Th17 hücreleri erken dönemde azalır (E).
+
+=== 2021-11
+E: Sinsityum CD4+ hücre kaybını AZALTMAZ, ARTIRIR.
+Yanlış olan ifade budur. Enfekte hücrenin yüzeyindeki gp120 komşu CD4+ hücrelere yapışır; kaynaşan çok çekirdekli dev hücreler ölür. Bu, doğrudan sitopatik etki, apoptoz, antikora bağımlı sitotoksisite ve kronik aktivasyonun yanında CD4+ hücre kaybına katkıda bulunan dolaylı mekanizmalardan biridir. Sinsityum CXCR4 kullanan (lenfotropik) suşların özelliğidir ve en çok beyinde görülür. Dosyada sorunun öteki seçenekleri verilmemiştir.
+
+=== 2026-33
+E: Nef MHC-I'i UPREGÜLE ETMEZ; AZALTIR (downregülasyon) → CTL yanıtı zayıflar.
+2026 S33 C ve 2019 S35 C aynı noktayı sorar. Nef (ve Tat) MHC-I'i azaltır; enfekte hücre içindeki virüsü yüzeyinde gösteremez ve sitotoksik T hücresinden gizlenir. Bunun doğal kanıtı şudur: *nef* geni mutant virüsle enfekte kişilerde MHC-I korunur, CTL yanıtı güçlüdür ve hastalık **yavaş** ilerler; bu kişilerin bir bölümü elit kontrolördür. 2026'daki öteki ifadeler doğrudur: kalıcı dönemde lenf nodundaki viral yük periferden fazladır (A); en büyük bağırsak CD4 kaybı erken dönemdedir (B); defensin ve laktoferrin koreseptöre bağlanmayı engeller (D); HIV RNA'sı TLR-7 ve TLR-8'i uyarıp tip I interferon salınımına yol açar (E). 2019'daki öteki ifadeler de doğrudur: CD8+ yanıt erken dönemde etkilidir (A), gp120 aracılı sitotoksisite CD4 kaybına katkıda bulunur (B), yüksek alfa defensin üretimi girişi sınırlar (D), APOBEC3G Vif mutantlarından enfektif olmayan viryonlar oluşmasına yol açar (E).
+
+=== 2023-24-37
+E: gp120'ye karşı ANTİKORLARIN aracılık ettiği sitotoksisite CD4+ hücre kaybına katkıda bulunur.
+E doğru. Yüzeyinde gp120 bulunan (ya da serbest gp120 yapışmış) hücrelere bağlanan antikorlar, bu hücreleri NK hücrelerine hedef gösterir; bağışıklık yanıtının kendisi CD4+ hücreleri öldürür. Yanlış olan seçenekler: CD8+ yanıt **erken** dönemde etkilidir, geç dönemde tükenir (A); sinsityum kaybı azaltmaz, artırır (B); *nef* mutantıyla enfekte kişilerde CTL yanıtı azalmaz, korunur (C); defensin ve laktoferrin gp120'nin koreseptöre bağlanmasını sağlamaz, engeller (D).
+
+=== 2021-22-20
+E: HIV ile yaşayan kişilerde B HÜCRE LENFOMASI riski artmıştır.
+Doğru ifade budur. HIV, B hücrelerini doğrudan ve düzensiz biçimde uyarır: sayıları azalırken poliklonal etkinleşme ve hipergamaglobulinemi görülür, özgül antikor yanıtları kaybolur, otoantikorlar gelişir ve lenfoma riski artar. Bu nedenle immünoglobulin düzeyi yüksek olan hastada bile pnömokok gibi sık görülen bakterilere karşı koruma yetersizdir. Dosyada sorunun öteki seçenekleri verilmemiştir.
