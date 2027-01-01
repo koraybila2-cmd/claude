@@ -1,0 +1,317 @@
+# 15 | Etik ilkelerin çatışması ve dört kutu yöntemi | s15
+@KANCA Bir hastanın eşi, "o böyle yaşamak istemiyordu" diyerek beslenmesinin durdurulmasını istiyor; çocukları tedavinin sürmesini. Hekim ikisine birden uyamaz. Tıbbın öteki bölümlerinde cevabı laboratuvar verir; burada cevabı veren bir yöntemdir. Bu bölüm o yöntemi — dört kutuyu — ve onun dayandığı dört ilkeyi, adım adım kullanılabilecek biçimde anlatır. || Etik İlkeler Etik Sorunlar sunumu
+@KAVRAMLAR
+Etik | Felsefenin, eylemlerin iyi-kötü ve doğru-yanlış açısından değerlendirilmesiyle uğraşan dalı; doğrunun *teorisi*.
+Ahlak | Bu teorinin günlük yaşamdaki uygulaması; belli bir toplumun fiilen izlediği davranış kuralları.
+İlke | Çok sayıda olgudan süzülmüş, sağduyuyu yansıtan genel ve temel kural (Eski Yunanca *arkhe* = başlangıç).
+Kural | İlkenin belirli bir duruma uyarlanmış, daha dar ve somut biçimi (örneğin "sır saklama").
+Özerklik | Kişinin kendi değerlerine göre düşünüp özgürce karar verme ve buna uygun davranma yetkinliği.
+Aydınlatılmış onam | Hastanın, seçenekleri ve sonuçları anlayacak biçimde bilgilendirildikten sonra özgürce verdiği izin.
+Paternalizm | Hekimin, hastanın iyiliği için olduğunu düşünerek onun yerine karar vermesi ("babacıl" tutum).
+Etik sorun | En doğru davranışın ne olduğunun belirsizleştiği, uyulacak net bir kuralın bulunmadığı durum.
+Etik ikilem | İki seçeneğin de lehine ve aleyhine kanıt bulunan, kanıtların birbirine üstünlük sağlayamadığı durum.
+Malpraktis | İhmal, dikkatsizlik, acemilik ya da kurallara uymama sonucu hastaya zarar veren tıbbi uygulama hatası.
+Kırılgan grup | Karar verme ya da kendini koruma gücü azalmış kişiler (çocuk, yaşlı, engelli, gebe, ruhsal hastalığı olan, tutuklu).
+Yetkilendirme bildirimi | Kişinin, karar veremeyecek duruma düşerse istediği ve istemediği tedavileri önceden yazılı olarak bildirmesi (*advance directive*).
+Vekil karar verici | Hasta karar veremediğinde onun adına karar veren yakını ya da yasal temsilcisi.
+Palyatif bakım | Hastalığı ortadan kaldırmayı değil, acıyı ve belirtileri azaltmayı amaçlayan bakım.
+@/KAVRAMLAR
+
+## 15.1 Etik, ahlak ve ilke
+### Etik neyi inceler?
+Etik, felsefenin bir koludur. Bu alandaki çalışmalar davranışlarımızın, tutumlarımızın ve eylemlerimizin insani değerlerimiz açısından **iyi, doğru ve kabul edilebilir** olup olmadığını araştırır. **Etiğin ana konusu eylemdir:** eylemin içinde yapıldığı koşullar, eylemin yöneldiği kişi, eylemin sonuçları ve eylemin doğruluğu-yanlışlığı etiğin alanını oluşturur.
+
+Etik, "iyi nedir?" sorusuna cevap bulmak için **ilkeler oluşturma** sürecine odaklanır. Burada önemli bir nokta vardır: **her etik teoride "iyi"nin anlamı farklı olabilir.** Bir teoriye göre iyi haz verendir, bir başkasına göre mutlu edendir, bir üçüncüsüne göre ödevi yerine getirmektir. Bu yüzden iki kişi aynı olayda farklı sonuca varabilir ve ikisi de tutarlı olabilir; tartışma çoğu kez "hangi gerçek?" değil "hangi iyi?" tartışmasıdır.
+
+### Etik ile ahlak arasındaki fark
+Billington'a göre **etik, doğru ile yanlışın, iyi ile kötünün teorisidir; ahlak ise onun pratiğidir.** Yani etik "neden doğru?" sorusunun gerekçelerini kurar, ahlak bu gerekçelerin bir toplumda fiilen yaşanan karşılığıdır. Bir davranış bir toplumda ahlaki kabul edilip başka bir toplumda edilmeyebilir; etik tartışması tam da burada, gerekçeler düzeyinde yürür.
+
+### Tıpta etik öğrenimi ne işe yarar?
+Etik öğrenimi, tıp profesyonellerini **güç durumları tanımaya** ve sorunlarla **akla yatkın, ilkeli bir tutumla** baş etmeye hazırlar. Amaç her soruya hazır cevap vermek değildir; amaç, cevabı ararken hangi değerlerin çarpıştığını görebilmek ve kararı savunulabilir bir gerekçeye bağlayabilmektir.
+
+### İlke nedir?
+==**Etik ilkeler,** olgu kümeleri göz önüne alınarak ulaşılmış, **sağduyuyu yansıtan genel ve temel kurallardır.**== "İlke" sözcüğü Eski Yunan düşünürlerinin *arkhe* (başlangıç, ilk) terimiyle dile getirdiği bir kavramdır; sözlük anlamı ilk madde, öge, temel fikir, öncül davranış kuralıdır.
+
+İlkelerin üç işlevi vardır:
+1. **Genel niteliktedirler;** tek tek olaylara değil, olay türlerine uyarlar.
+2. **Etik ikilemlerde yol gösterirler;** hangi değerlerin tartıldığını adlandırırlar.
+3. **Tutum ve davranışlara yön verirken uyulması gereken koşulları bildirirler.** Tıp etiğinde sorunları çözümlemede, değerleri ortaya çıkarmada ve ikilemlerde işlevsel rol oynarlar.
+
+## 15.2 Dört temel ilke
+Tıp etiğinde yaygın olarak kabul edilen ilkeler ==**Beauchamp ve Childress**== tarafından önerilen dört ilkedir: ==**yarar sağlama, zarar vermeme, özerkliğe saygı ve adaletli olma.**== Dördü eşit ağırlıktadır; hiçbirinin ötekiler üzerinde peşinen üstünlüğü yoktur. Bir olguda hangisinin ağır basacağı, o olgunun ayrıntısına bakılarak tartışılır.
+
+### Yarar sağlama (beneficence)
+Sağlık çalışanının temel amacı hastaya **elinden gelen yararın tümünü** sağlamaktır. Tıp etiğinde yararlı olma ilkesi dört şeyi kapsar: zararın **önlenmesi** ya da hafifletilmesi, oluşmuş zararın **giderilmesi-azaltılması**, yaşam seviyesinin **yükseltilmesi**, yani iyiliğin **artırılması.**
+
+**Yararı azaltan durumlar:** maddi imkânsızlıklar, kurumda yeterli personel olmaması, bilgi ve beceri eksikliği. Bunlar soyut engeller değildir; bir hastaya sağlanabilecek yararın sınırını fiilen çizerler ve bu yüzden kurumsal sorumluluk da etik bir konudur.
+
+İki kavram burada ayrılır: **"mutlak yararlı olmak"** (elden gelenin tamamını yapmak) ile **"yarar ve zararın dengelenmesi"** (her girişimin bedeli olduğunu hesaba katmak). İkinci yaklaşım, tek başına yarar peşinde koşmanın hastaya zarar verebileceğini kabul eder.
+
+**Paternalizm (babacıl davranış):** En üst düzeyde yararlı olma kaygısıyla davranmak bazen hastanın kendisi hakkında karar verme hakkını ortadan kaldırır. ==Bu durumda **yararlı olma ile özerklik ilkesi arasında çatışma** doğar.== Hekim "onun iyiliği için" diyerek karar verdiğinde, hastanın kendi yaşamına ilişkin tercihini görünmez kılmış olur.
+
+Yarar sağlama ilkesi kendi içinde çözülmemiş sorular barındırır:
+- Hangi yarar sağlamalar hekimin ödevidir?
+- Yarar sağlanamadığında bir etik ihlali var mıdır?
+- Yarar sağlama yükümlülüğü ne zaman sona erer, buna kim karar verir?
+- Hasta fazla şey istiyor ya da bekliyorsa hekim ne yapmalıdır?
+- Görev dışındaki bir hekim hastaya yardımcı olmalı mıdır?
+- Hastanın iyileşme ümidi azsa tedaviye devam etme yükümlülüğü sürer mi?
+
+Bu sorulara verilen cevaplar bağlama göre değişir: kurumlar polikliniğe gelen hastalara hangi yararları sağlayacaklarını önceden taahhüt eder; özel hekimlik müdahale açısından daha seçici davranmaya uygundur; hekimler görev saatleri dışında da **acil durumlarda** yardıma hazır olmalıdır. ==**Kırılgan gruplarda** (çocuk, yaşlı, engelli, gebe, ruhsal hastalığı olan kişiler) yarar sağlama ilkesi daha belirgin biçimde **hekimin kararıyla** gerçekleşir==, çünkü bu kişilerin kendi yararlarını savunma gücü azalmıştır.
+
+### Zarar vermeme (non-maleficence, *primum non nocere*)
+"Önce zarar verme" ilkesi, yarar sağlamanın aynası değil, ondan ayrı bir yükümlülüktür: yarar sağlayamasanız bile zarar vermemekle yükümlüsünüz.
+
+**Zarar yalnız fiziksel değildir:**
+- Hastaya **fiziksel zarar** verme, sakat bırakma, ağrıya neden olma ya da **psikolojik bozukluğa** yol açma.
+- **Hasta haklarını ihlal etme:** özgürlüğünden ya da bir fırsattan yoksun bırakma, adil olmama, ününe ya da malına zarar verme, **sırrını saklamama**, güvenilir olmayan yöntemlerle tedavi yapma, gereksiz kaygıya neden olma.
+
+**Zararın değerlendirilmesi gerekir,** çünkü zarar ve yarar kavramları bazen belirsiz ve görecelidir. Üç ölçüt kullanılır: zararın **yarara oranı ve derecesi**, zararın **süresi** ve **sürekliliği** (geçici mi, kalıcı mı). Burada hastanın bilgilendirilmesi ve onamı belirleyici olabilir: aynı girişim, hasta bedelini bilerek kabul ettiğinde etik olarak farklı bir yere oturur.
+
+==**Malpraktis (tıbbi uygulama hatası),** istenmeden ortaya çıkan, uygulamaya bağlı zarardır. Nedenleri: **ihmal, dikkatsizlik, meslekte acemilik ve emir-yönetmeliklere uymama.** Hukuki yaptırımları vardır.== Malpraktisi komplikasyondan ayıran şey budur: komplikasyon, kurallara uygun davranılmasına karşın ortaya çıkan istenmeyen sonuçtur; malpraktiste kurala aykırı bir davranış vardır.
+
+### Özerkliğe saygı (respect for autonomy)
+==**Özerklik,** kişinin kendi başına düşünme, değerlendirme, **özgür biçimde kendi hakkında karar verme** ve eylemde bulunabilme yetkinliğidir.== Özerk birey, kendi değer, inanç ve yaşam hedeflerini koruyarak koşullara uygun, akılcı ve özgür seçim yapabilen bireydir.
+
+==Özerkliğe saygı ilkesi klinikte **"aydınlatılmış onam" (bilgilendirilmiş rıza)** süreci olarak karşımıza çıkar.== Dikkat edilmesi gereken sözcük **süreçtir**: onam, imzalanan bir kâğıt değil, bilgilendirme, anlama, soru sorma ve karar aşamalarından oluşan bir akıştır.
+
+**Bireyin özerkliğinin etkilendiği dört durum:**
+1. **İsteklerini ya da eylemlerini denetim altına alma yeteneğindeki kusurlar** (alkol, uyuşturucu ve benzeri madde etkisi).
+2. **Muhakemesindeki kusurlar** (ruhsal bozukluk, bilinç bulanıklığı).
+3. **Tercihini dayandıracağı bilgilerdeki kusurlar** (eksik ya da yanlış bilgi) — bu madde hekimin doğrudan sorumluluğundadır; eksik bilgilendirilen hasta özgürce karar vermiş sayılmaz.
+4. **Kendi isteklerinde kararlı olma konusundaki kusurlar.**
+
+Bu dört durumdan biri varsa karar "özerk karar" sayılmaz; o zaman yetkinliğin değerlendirilmesi ve gerekirse vekil karar verici devreye girer.
+
+### Adalet (justice)
+==Adalet ilkesinin tıptaki karşılığı, **tıbbi kaynakların gereksinimler doğrultusunda eşit ve dürüstçe kullanılmasıdır.**== Kaynakların sınırlı, talebin fazla olduğu durumlar sık karşılaşılır; burada en doğru davranış herkese eşit davranmak ve kaynakları eşit paylaştırmaktır.
+
+Toplumdaki her birey; yaşı, cinsiyeti, siyasal ve sosyal durumu, inançları ne olursa olsun, ihtiyacı olduğunda gereken bakımı alabileceğini bilmelidir. ==**Adalet, ihtiyaç duyulduğunda belirginleşir.**==
+
+Önemli bir ayrım vardır: **yaşam için elzem olan ihtiyaçlar eşit dağıtılmalıdır; lüks ihtiyaçlarda eşitliği hasta belirler.** Örnek: aynı anda aynı kana ihtiyaç duyan hastalara eşit dağıtım yapılırken, hastanede özel oda ücretini ödeyen hasta daha çok konfora sahip olabilir. Konfor farkı adaletsizlik değildir; yaşamsal kaynaktaki fark adaletsizliktir.
+
+==**Kırılgan grupların tıbbi uygulama ve araştırmalarda suistimal edilmesi adalet ilkesiyle bağdaşmaz.**== Bu kişiler hem yarar sağlamada öncelikli, hem de istismara karşı korunmada özel konumdadır.
+
+|= Dört ilke bir bakışta
+|% 20 32 28 20
+| İlke | Ne der? | Klinikteki karşılığı | Tipik çatıştığı ilke
+| ==**Yarar sağlama**== | Hastaya elden gelen yararı sağla | Tedavi hedefleri, yarar-zarar dengesi | ==Özerklik (paternalizm)==
+| ==**Zarar vermeme**== | Önce zarar verme | Girişimin bedelini hesapla, malpraktisten kaçın | Yarar sağlama (riskli tedavi)
+| ==**Özerkliğe saygı**== | Kararı hastaya bırak | ==Aydınlatılmış onam== | Yarar sağlama, adalet
+| ==**Adalet**== | Kaynakları eşit ve dürüst paylaştır | Sıra, öncelik, kırılgan grupların korunması | Yarar sağlama (tek hastaya azami yarar)
+
+## 15.3 Dört ilkeden türeyen kurallar
+Dört ilke soyuttur; klinikte karşımıza **kurallar** biçiminde çıkarlar. Kural, ilkenin belirli bir duruma uyarlanmış, daha dar ve denetlenebilir biçimidir. Sunumda sayılan kurallar ve hangi ilkeden türedikleri:
+
+|= İlkelerden türeyen kurallar
+|% 26 30 44
+| Kural | Türediği ilke | Ne demek?
+| ==**Yaşama saygı**== | Zarar vermeme, yarar sağlama | İnsan yaşamının kendisinin bir değer olarak korunması
+| ==**Aydınlatma ve onam alma**== | Özerkliğe saygı | Hastanın anlayacağı dilde bilgilendirilip izninin alınması
+| **Dürüstlük** | Özerkliğe saygı | Hastaya gerçeği söylemek; bilgiyi saklamamak
+| **Asla yalan söylememe** | Özerkliğe saygı, zarar vermeme | Kötü haberi yumuşatmak yalan söylemeyi meşru kılmaz
+| ==**Mahremiyete saygı**== | Zarar vermeme, özerklik | Bedenin, bilginin ve özel alanın korunması
+| ==**Sır saklama**== | Zarar vermeme | Hastadan öğrenilen bilginin izni olmadan paylaşılmaması
+| **Sadakat** | Yarar sağlama | Hastaya verilen sözün ve üstlenilen bakımın sürdürülmesi
+| **Özgecilik** | Yarar sağlama | Kendi çıkarını hastanın yararının önüne koymamak
+| **İhtisasa hürmet** | Zarar vermeme | Kendi yetkinlik alanının dışına çıkmamak, gerekirse yönlendirmek
+| **Dayanışma(cılık)** | Adalet | Sağlık çalışanlarının ve toplumun ortak sorumluluğu
+| ==**Ayrımcılıktan kaçınma**== | Adalet | Hastayı kimliğine, hastalığına ya da yaşam biçimine göre ayırmamak
+
+Bu kuralların bir kısmı bu kitabın öteki bölümlerinde zaten karşımıza çıktı: cinsel yolla bulaşan enfeksiyonlarda **partner bildirimi** sır saklama ile zarar vermemenin kesiştiği yerdedir (2.6); HIV testinde **rıza, mahremiyet ve danışmanlık** koşulları özerkliğe saygının klinik karşılığıdır (11.1).
+
+@BIL Ayrımcılıktan kaçınma neden bu modülde özellikle önemli? | Bu modülün konuları — HIV, sifiliz ve öteki cinsel yolla bulaşan enfeksiyonlar — damgalanmanın en yoğun olduğu alanlardır. Damgalanmanın tıbbi bir sonucu vardır: kişi test yaptırmaktan, tanısını açıklamaktan ve tedaviye başlamaktan kaçınır; tanı gecikir, bulaş sürer. Bu yüzden ayrımcılıktan kaçınma burada yalnız bir nezaket kuralı değil, bulaşı azaltan bir halk sağlığı aracıdır.
+
+## 15.4 Etik sorun, etik ikilem ve ilke çatışması
+### Etik sorun
+==**Etik sorun,** tıbbi eylemi en etik biçimde sürdürme yolunun ne olduğunun **belirsizleştiği**, seçeneklerden birini ötekine tercih etmenin güçleştiği durumdur. Etik kurallara tam anlamıyla uyulamaması ya da uyulacak bir etik kuralın bulunamaması halinde ortaya çıkar.==
+
+İki özelliği vardır: ==**etik sorunlar için mutlak bir çözümden söz edilemez**==; bunlar **açık uçlu** sorunlardır ve taraflar her zaman seçme olanağına sahiptir. "Tek doğru cevap" aramak, etik sorunu tıbbi bir soruya benzetmek olur ki yanlış yoldur.
+
+### Etik ikilem
+==**Etik ikilem,** eylemi yapanı haklı çıkarma ve düşünme sürecine iten belirsiz durumdur.== Ayırt edici özelliği şudur: belirli bir eylemde bulunmanın etik açıdan **doğru** olduğunu gösteren kanıtların yanında, aynı eylemin etik açıdan **yanlış** olduğunu gösteren kanıtlar da vardır. Her iki yöndeki kanıtların hiçbiri kararı belirlemeye yetmez; kanıtlar birbirine üstünlük sağlayamaz. Sonuçta ortaya bir **değer çatışması** çıkar.
+
+Sorun ile ikilem arasındaki fark pratikte şudur: sorunda "ne yapmalı?" belirsizdir; ikilemde iki yol da savunulabilirdir ve hangisini seçerseniz seçin bir değeri feda edersiniz.
+
+### Etik akıl yürütme neye dayanır?
+Etik, yüzyıllar süren bir zaman süzgecinden geçmiş, güçlü ve uygulanabilir ilkelerden oluşan **rasyonel bir girişimdir.** Etik akıl yürütme dört dayanak kullanır: **emin olunabilir gerçekler**, gerçeklerden yola çıkan **mantık**, genel kabul görmüş ve **paylaşılan deneyimler**, **içgüdüler.** Belirli bir deneyim ve çabayla birçok insan etik değerlendirme konusunda yetenek kazanabilir; bu, doğuştan gelen bir sezgi değil, öğrenilebilir bir beceridir.
+
+Etik analiz **açık, net bir soruyla** başlar: hangi etkinlikler doğru ya da yanlıştır, iyi ya da kötüdür, takdiri ya da suçlamayı gerektirir? "Etkinliklerin" sorgulanması rol alan aktörleri, kişisel etkileşimleri, ilişkileri ve koşulları içerir. Bu soru hemen ikinci bir soruyu doğurur: **bir etkinliğin iyi ya da kötü olduğuna hangi ölçütlerle karar vereceğiz?** Dört kutu yöntemi (15.5) tam olarak bu ikinci soruya verilmiş bir cevaptır.
+
+### İlke çatışmasında beş basamak
+@SEKIL ilke_catismasi | Bir ilkeyi çiğnemek zorunda kalındığında izlenecek basamaklar.
+
+==Olası ilke çatışması durumlarında şu beş koşul aranır:==
+1. ==**Etik ilkenin çiğnenmesinde gerçekçi bir neden bulunmalıdır.**==
+2. ==**Başka bir seçeneğin olmadığından emin olunmalıdır.**==
+3. ==**İlke ihlal edilirken, eylemin amacı doğrultusunda ilkeye en az zarar verecek biçimde yapılmalıdır.**==
+4. ==**Kişi ihlalin etkilerini en aza indirmeye çalışmalıdır.**==
+5. ==**Hastanın bilgilendirilmesi, ihlal edilecek değer konusunda yardımcı olabilir.**==
+
+**Örnek — hastanın bilgisi dışında HIV testi.** Hekim hastaya yarar sağlamak (erken tanı, tedavi) ve başkalarına zararı önlemek isteyebilir; ama test, kişinin onamı olmadan yapıldığında özerkliğe saygı ilkesi çiğnenir. Beş basamak şöyle işletilir: gerçekçi bir neden var mı (örneğin bilinci kapalı hastada tedaviyi değiştirecek acil bir gereklilik)? Onam alınabilecek başka bir yol, bekleyebilecek bir zaman ya da vekil karar verici var mı? Varsa ilke çiğnenmez. Çiğnenmek zorunda kalınırsa test sonucunun dolaşımı en dar çevreyle sınırlanır (mahremiyet zararı azaltılır), hasta kendine geldiğinde sonuç kendisine açıklanır ve danışmanlık verilir. Dünya Sağlık Örgütü'nün 5C kuralı (11.1) bu basamakların kurumsallaşmış biçimidir.
+
+### Bir ilkenin ağırlığını ne belirler?
+Herhangi bir ilkenin ağırlığı, onun **ahlaki bir konudaki kültürel çekim gücünden** kaynaklanır. Bu çekim, bir düşüncenin bir ahlaki gelenek içinde yaşayan sosyal grup üzerinde yarattığı toplu etkilenmeden ve o gelenek içinde gelişen ahlaki nitelikten ileri gelir. Pratik sonucu şudur: eğer bir toplumun tarihi ya da sosyal yapısı belirli bir düşünceyi destekliyorsa, o düşünce **kamusal tartışma ortamına çıkar**; gereksiz ya da marjinal görülüyorsa görünmez olur ya da sessiz kalır. Aynı ikilem iki ülkede aynı ilkelerle tartışılsa bile farklı sonuçlanabilmesinin nedeni budur.
+
+## 15.5 Dört kutu yöntemi
+@SEKIL dort_kutu | Klinik etik karar vermede dört kutu.
+
+**Dört kutu yöntemi,** bir olgudaki bilgiyi dört başlık altında toplayıp sonra birlikte tartmaya yarayan bir çözümleme aracıdır. Her kutu, dört ilkeden birine ya da birkaçına karşılık gelir; böylece "hangi değer çatışıyor?" sorusu tahminle değil, doldurulmuş bir çerçeveyle cevaplanır.
+
+### 1. Tıbbi belirleyiciler — yararlı olma ve zarar vermeme
+Sorular: Tıbbi sorun nedir? Akut mu, kronik mi, kritik mi, acil mi, geri dönüşümlü mü? Tedavinin hedefleri nelerdir? Başarı şansı nedir? Başarısız olursa ne olacak? Hastaya nasıl yararlı olunur ve zarar nasıl engellenir?
+
+Bu kutu "ne yapabiliriz?" sorusunun cevabıdır. Tıbbi olarak **yararsız** bir girişim tartışmaya bile açılmaz; bu yüzden ilk kutu öteki üçünün zeminini kurar.
+
+### 2. Hasta tercihleri — özerkliğe saygı
+Sorular: Hastanın karar verme **yeterliği** var mı? Tedavi konusundaki kararı nedir? **Aydınlatılmış onamı** alındı mı? Yeterli değilse yerine kim karar verecek? Daha önce yazılı bir **yetkilendirme bildirimi** (*advance directive*) yapmış mı? Hakları korunuyor mu?
+
+Bu kutunun sırası rastlantı değildir: tıbben yapılabilir olan şey, hastanın istemediği bir şeyse yapılamaz.
+
+### 3. Yaşam kalitesi — yararlı olma, zarar vermeme ve özerklik
+Sorular: Normal yaşama dönme beklentisi nedir? Yetersizlik (kalıcı sakatlık) riski nedir? Değerlendirmede **önyargı** var mı? Tedaviyi kesmek için bir plan var mı? **Palyatif bakım** planı nedir?
+
+"Önyargı" sorusu bu kutunun en kritik maddesidir: yaşam kalitesini değerlendiren kişi hekimse, kendi yaşam beklentilerini hastanınkinin yerine koyma riski vardır. Ağır engelli yaşayan kişilerin kendi bildirdikleri yaşam kalitesi, hekimlerin onlar adına tahmin ettiğinden düzenli olarak yüksek çıkar.
+
+### 4. Çevresel özellikler — adalet
+Sorular: Ailenin ve sağlık çalışanlarının kararı etkileyen konuları nelerdir? Dinî ve kültürel etkenler? Ekonomik durum ve kaynaklara ulaşım? **Çıkar çatışması** var mı? Hukuki sınırlar nelerdir?
+
+### Yöntem nasıl kullanılır?
+1. Dört kutuyu **ayrı ayrı ve eksiksiz** doldurun; bir kutuyu boş bırakmak, orada sorun olmadığı anlamına gelmez.
+2. Her kutuda **hangi ilkenin** tehlikede olduğunu adlandırın.
+3. Kutular arasında **çatışan** maddeleri işaretleyin.
+4. Çatışma varsa 15.4'teki beş basamağı uygulayın.
+5. Kararı ve **gerekçesini** yazın; etik kararın niteliği sonucundan çok gerekçesinin açıklığıyla ölçülür.
+
+## 15.6 Olgu: yaşam uzatıcı tedavi istemeyen hasta
+### Olgu
+70 yaşında, evli ve iki çocuk sahibi erkek hasta. Öz geçmişinde **böbrek nakli** ve **iki kalp krizi** öyküsü var; buna karşın yaşamını etkin biçimde sürdürüyor.
+
+Eşiyle konuşurken, sağlık durumunun bozulması ve ölümün kaçınılmaz görülmesi durumunda **çektiği acının uzatılmasını istemediğini** ve yaşamını uzatmaya yönelik tıbbi girişimleri istemediğini kararlı biçimde ifade ediyor.
+
+Bu konuşmadan kısa süre sonra hastada **kardiyak arrest** gelişiyor; zor bir resüsitasyon sürecinin ardından **kalıcı bitkisel hayata** giriyor. Sekiz haftalık tedavinin sonunda durumunda değişiklik olmuyor; sürekli bakıma, **trakeostomiye** ve **gastrik-duodenal tüple beslenmeye** gereksinim duyuyor.
+
+Yoğun bakımda yapılacak başka bir şey olmadığı eşine söylendikten sonra aile hastayı yaşlı bakım merkezine götürmek istiyor; hekim bu talebi olumlu karşılayıp hastayı taburcu ediyor. Bakım merkezinde **hematemez** gelişiyor ve hasta aynı hastaneye geri getiriliyor. Değerlendiren hekim **endoskopi** öneriyor.
+
+Hastanın eşi endoskopi yapılmasını istemiyor; eşinin bu durumda acısını uzatacak tedavileri istemediği yönündeki vasiyetini hatırlatarak ayrıca **verilen ilaçların kesilmesini, sıvı ve besin desteğinin durdurulmasını** talep ediyor. Mühendis ve öğretmen olan iki çocuk ise **tedaviye devam edilmesini** istiyor.
+
+### Dört kutuyla çözümleme
+|= Olgunun dört kutusu
+|% 22 78
+| Kutu | Olgudaki veriler
+| **1 · Tıbbi belirleyiciler** | Kalıcı bitkisel hayat; sekiz haftada değişiklik yok, yani durum **geri dönüşümsüz** kabul ediliyor. Akut sorun üst sindirim sistemi kanaması (hematemez) ve bu **geri dönüşümlü, tedavi edilebilir** bir durumdur. Endoskopinin hedefi kanamayı bulmak ve durdurmaktır; başarı şansı yüksektir, ancak hastayı bitkisel hayattan çıkarmaz. Zarar tarafı: girişim riski, sedasyon, aspirasyon.
+| **2 · Hasta tercihleri** | Hastanın **karar verme yeterliği yok.** Ancak yeterliyken, **kararlı biçimde** yaşam uzatıcı girişimleri istemediğini belirtmiş; bu sözlü bir yetkilendirme bildirimidir (yazılı değildir ve tanığı eştir). Vekil karar verici kim olacaktır: eş mi, çocuklar mı? Aile içinde **anlaşmazlık** vardır.
+| **3 · Yaşam kalitesi** | Normal yaşama dönme beklentisi **yoktur.** Mevcut durum sürekli bakım, trakeostomi ve tüple beslenmeyi gerektirir. Değerlendirmede önyargı riski yüksektir. Tedaviyi sınırlama kararı alınacaksa **palyatif bakım planı** (ağrı ve salgı kontrolü, ağız bakımı, aileye destek) mutlaka yapılmalıdır.
+| **4 · Çevresel özellikler** | Eş ile çocukların talepleri çatışmaktadır; eşin tanıklığı ile çocukların duygusal konumu arasındaki fark karara yansımaktadır. Dinî ve kültürel etkenler, bakım merkezinin olanakları, yoğun bakım kaynağının kullanımı ve **hukuki sınırlar** (aşağıda) bu kutudadır.
+
+### Çatışan değerler
+Bu olguda çatışma **özerkliğe saygı** (hastanın önceden açıkladığı iradesi) ile **yaşama saygı / zarar vermeme** (tedavi edilebilir bir kanamayı tedavisiz bırakmak) arasındadır. Ayrıca **kim karar verecek** sorusu, vekil karar vericiler arasındaki anlaşmazlık nedeniyle kendi başına bir etik sorundur.
+
+Çözümlemeyi kolaylaştıran bir ayrım vardır: **yaşamı uzatmaya yönelik girişim** ile **hâlihazırdaki akut ve geri dönüşümlü sorunun tedavisi** aynı şey değildir. Hastanın reddettiği şey, ölümü kaçınılmaz olduğunda acısının uzatılmasıdır. Kanamanın durdurulması ise acıyı azaltan, semptom gideren bir girişim olarak da okunabilir. Benzer biçimde **sıvı ve besin desteğinin kesilmesi** ile **bir girişimi hiç başlatmamak** farklı ağırlıkta kararlardır ve ayrı ayrı tartışılmaları gerekir.
+
+### Hukuki çerçeve
+Türkiye'de **ötanazi yasaktır** ve yaşamı sonlandırmaya yönelik etkin bir girişim suç oluşturur. Yetkinliği olan hastanın tedaviyi reddetme hakkı vardır; buna karşılık, yetkinliğini yitirmiş bir hastanın **önceden açıkladığı iradesi** hukuken bağlayıcı sayılmaz, ancak kararın gerekçelendirilmesinde **kuvvetli bir etik veri** olarak kullanılır. Aile içinde anlaşmazlık sürüyorsa ve karar ertelenemiyorsa, uygulamada izlenen yol **hastane etik kuruluna** başvurmak, gerekirse yargı yoluna gitmektir. Bu, sorumluluğu dağıtmak için değil, kararın denetlenebilir bir gerekçeye bağlanması içindir.
+
+### Savunulabilir bir karar örneği
+Beş basamak uygulandığında makul bir sonuç şudur: **akut kanama için endoskopi yapılır** (geri dönüşümlü sorun, acıyı azaltan girişim, hastanın reddettiği "yaşam uzatıcı" kategoriye tam oturmuyor); **sıvı ve besin desteği sürdürülür** (kesilmesi hukuken ve etik olarak en ağır karardır ve aile içinde görüş birliği yoktur); buna karşılık **yeni bir arrest durumunda resüsitasyon uygulanmaması** kararı, hastanın açıkça ifade ettiği iradesine dayanarak ailenin tümüyle konuşularak ve yazılı olarak planlanır; **palyatif bakım planı** baştan devreye alınır; anlaşmazlık sürerse **etik kurul** görüşü istenir. Bu karar "doğru cevap" değildir — dört kutunun verileriyle gerekçelendirilmiş, savunulabilir bir karardır. Etik sorunların niteliği gereği başka bir gerekçelendirme de savunulabilir olabilir; sınanan şey gerekçenin açıklığı ve tutarlılığıdır.
+
+@KLINIK Klinikte etik karar alırken | Kararı tek başına alma: hastayı, varsa vekil karar vericiyi ve ekibi konuşmaya dahil et.;; "Hastanın yararı" dediğin şeyin hastanın kendi tanımı mı yoksa senin tanımın mı olduğunu sor.;; Yeterlik değerlendirmesini tanıya göre değil, karar verme becerisine göre yap: ruhsal hastalığı olan her hasta yetersiz değildir.;; Tedaviyi sınırlama kararı alındığında bakım bitmez: palyatif plan aynı toplantıda yazılır.;; Kararın gerekçesini dosyaya yaz; gerekçesiz karar, sonradan savunulamaz.;; Anlaşmazlık çözülmüyorsa etik kurula başvurmak zayıflık değil, yöntemdir.
+
+@AKILDA Dört ilke, dört kutu | Dört ilke: yarar sağlama, zarar vermeme, özerkliğe saygı, adalet (Beauchamp-Childress). Dört kutu: tıbbi belirleyiciler (yarar-zarar), hasta tercihleri (özerklik), yaşam kalitesi (yarar-zarar-özerklik), çevresel özellikler (adalet). İlke çiğnenecekse: gerçekçi neden, başka seçenek yok, en az zarar, etkiyi azalt, hastayı bilgilendir.
+
+@MIT
+"Etik ile ahlak aynı şeydir." | Etik doğru-yanlışın teorisi, ahlak onun pratiğidir (Billington).
+"Etik sorunların tek bir doğru cevabı vardır." | Etik sorunlar açık uçludur; mutlak bir çözümden söz edilemez, gerekçe tartışılır.
+"Hastanın iyiliği için onun yerine karar vermek etik olarak sorunsuzdur." | Bu paternalizmdir ve özerkliğe saygı ilkesiyle çatışır.
+"Zarar vermeme yalnız fiziksel zararı kapsar." | Psikolojik zarar, hak ihlali, sır ifşası ve gereksiz kaygı da zarardır.
+"Adalet herkese her şeyi eşit vermektir." | Yaşamsal kaynaklar eşit dağıtılır; lüks ihtiyaçlarda eşitliği hasta belirler.
+"Komplikasyon ile malpraktis aynı kapıya çıkar." | Malpraktiste ihmal, dikkatsizlik, acemilik ya da kurala aykırılık vardır; komplikasyon kurallara uyulmasına karşın ortaya çıkar.
+"Ruhsal hastalığı olan hastanın kararı hiçbir zaman geçerli değildir." | Yeterlik tanıya göre değil, o karara ilişkin anlama ve muhakeme becerisine göre değerlendirilir.
+"Dört kutu yöntemi kararı kendiliğinden verir." | Yöntem veriyi düzenler; kararı ve gerekçesini hekim ile taraflar birlikte kurar.
+@/MIT
+
+@YENISORULAR
+@YENISORU
+T: 15.2 · ilkeler
+S: Hekimin, hastanın iyiliği için olduğunu düşünerek tedavi kararını hastaya sormadan vermesi hangi iki ilke arasında çatışma yaratır?
+A) Adalet – zarar vermeme
+B) Yarar sağlama – özerkliğe saygı
+C) Sır saklama – dürüstlük
+D) Yaşama saygı – adalet
+E) Zarar vermeme – sadakat
+D: B
+X: Bu tutum paternalizmdir. Hekim yarar sağlama ilkesini en üst düzeyde uygulamak isterken hastanın kendi hakkında karar verme hakkını ortadan kaldırır; çatışma yarar sağlama ile özerkliğe saygı arasındadır.
+X: Kaynak paylaşımı söz konusu olmadığı için adalet devreye girmez (A, D). Bilginin saklanması ya da yanlış verilmesi anlatılmamaktadır (C). Sadakat, üstlenilen bakımın sürdürülmesiyle ilgilidir (E).
+
+T: 15.2 · adalet
+S: Adalet ilkesi açısından aşağıdakilerden hangisi doğrudur?
+A) Hastanede özel oda ücretini ödeyen hastanın daha konforlu koşullarda kalması adalet ilkesine aykırıdır
+B) Aynı anda aynı kana gereksinim duyan hastalara eşit dağıtım yapılması gerekir
+C) Kırılgan gruplara araştırmalarda öncelik verilmesi adaletin gereğidir
+D) Adalet yalnız kaynaklar yeterli olduğunda gündeme gelir
+E) Kaynak kıtlığında öncelik, tedaviden en çok gelir sağlanacak hastaya verilir
+D: B
+X: Yaşam için elzem olan kaynaklar (kan, organ, yoğun bakım yatağı) gereksinim doğrultusunda eşit dağıtılmalıdır; adalet ilkesinin tıptaki ilk karşılığı budur.
+X: Lüks ihtiyaçlarda eşitliği hasta belirler, konfor farkı adaletsizlik değildir (A). Kırılgan gruplar araştırmalarda suistimale karşı korunur, öncelikli denek yapılmaz (C). Adalet tam tersine kaynak kıt olduğunda belirginleşir (D). Gelir ölçütü adalet ilkesiyle bağdaşmaz (E).
+
+T: 15.2 · özerklik
+S: Aşağıdakilerden hangisi hastanın özerkliğini etkileyen kusurlar arasında sayılmaz?
+A) Alkol ya da madde etkisi altında olmak
+B) Ruhsal bozukluğa bağlı muhakeme kusuru
+C) Eksik ya da yanlış bilgilendirilmiş olmak
+D) Kendi isteklerinde kararlı olamamak
+E) Hekimin önerisini reddetmek
+D: E
+X: Özerkliği etkileyen dört durum isteklerin denetimindeki kusur, muhakeme kusuru, bilgideki kusur ve kararlılık kusurudur. Öneriyi reddetmek bunlardan biri değildir; tam tersine özerkliğin kullanılmasıdır.
+X: A, B, C ve D sunumda sayılan dört kusurdur. Üçüncüsü hekimin doğrudan sorumluluğundadır: eksik bilgilendirilen hasta özgürce karar vermiş sayılmaz.
+
+T: 15.4 · ilke çatışması
+S: Bir etik ilkenin çiğnenmesi kaçınılmaz olduğunda aşağıdakilerden hangisi aranan koşullardan biri değildir?
+A) İhlal için gerçekçi bir neden bulunması
+B) Başka bir seçeneğin olmadığından emin olunması
+C) İhlalin ilkeye en az zarar verecek biçimde yapılması
+D) İhlalin hastadan gizlenmesi
+E) İhlalin etkilerinin en aza indirilmeye çalışılması
+D: D
+X: Beşinci koşul tam tersidir: hastanın bilgilendirilmesi, ihlal edilecek değer konusunda yardımcı olur. Gizlemek ihlali ikiye katlar, çünkü dürüstlük kuralını da çiğner.
+X: A, B, C ve E sunumda sayılan koşullardır ve hepsi ihlalin kapsamını daraltmaya yöneliktir.
+
+T: 15.5 · dört kutu
+S: Dört kutu yönteminde "normal yaşama dönme beklentisi, yetersizlik riski, değerlendirmede önyargı ve palyatif bakım planı" hangi kutuda sorgulanır?
+A) Tıbbi belirleyiciler
+B) Hasta tercihleri
+C) Yaşam kalitesi
+D) Çevresel özellikler
+E) Hukuki belirleyiciler
+D: C
+X: Bu sorular yaşam kalitesi kutusuna aittir ve yararlı olma, zarar vermeme ile özerklik ilkelerini birlikte ilgilendirir. Önyargı maddesi, hekimin kendi yaşam beklentisini hastanınkinin yerine koyma riskine karşı konmuştur.
+X: Tıbbi belirleyiciler tanı, tedavi hedefi ve başarı şansını sorar (A). Hasta tercihleri yeterlik, onam ve yetkilendirme bildirimini sorar (B). Çevresel özellikler aile, kültür, ekonomi, çıkar çatışması ve hukuku kapsar (D). "Hukuki belirleyiciler" diye ayrı bir kutu yoktur (E).
+
+T: 15.6 · olgu
+S: Kalıcı bitkisel hayattaki bir hastada gelişen üst sindirim sistemi kanaması için endoskopi tartışılırken, hastanın daha önce "yaşamımı uzatacak girişimleri istemiyorum" demiş olması kararı nasıl etkiler?
+A) Karar tümüyle bu sözle belirlenir, hiçbir girişim yapılamaz
+B) Söz hukuken bağlayıcı olmadığı için hiç dikkate alınmaz
+C) Geri dönüşümlü ve acıyı azaltan bir girişim ile yaşam uzatıcı girişim ayrımı yapılarak değerlendirilir
+D) Karar yalnız çocukların isteğine bırakılır
+E) Hasta yeterli olmadığı için etik tartışma gereksizdir
+D: C
+X: Hastanın reddettiği şey, ölümü kaçınılmaz olduğunda acısının uzatılmasıdır. Kanamanın durdurulması geri dönüşümlü bir sorunun tedavisi ve semptom giderici bir girişimdir; bu yüzden reddedilen kategoriye doğrudan oturmaz ve ayrı değerlendirilir.
+X: Önceden açıklanan irade kararı tek başına belirlemez ama yok da sayılmaz (A, B). Vekil karar vericiler arasında anlaşmazlık varsa karar tek tarafa bırakılamaz (D). Hastanın yeterli olmaması tartışmayı gereksiz kılmaz, tam tersine vekil karar verme sorununu doğurur (E).
+@/YENISORU
+
+@SORULAR
+
+@OZET
+- **Etik** doğru-yanlışın, iyi-kötünün **teorisi**; **ahlak** onun **pratiğidir** (Billington). Etiğin konusu **eylemdir**. Her etik teoride "iyi"nin anlamı farklı olabilir.
+- **İlke** (*arkhe* = başlangıç), olgu kümelerinden süzülmüş, sağduyuyu yansıtan genel ve temel kuraldır; etik ikilemlerde yol gösterir.
+- **Beauchamp ve Childress'in dört ilkesi: yarar sağlama, zarar vermeme, özerkliğe saygı, adalet.**
+- **Yarar sağlama:** zararı önleme-hafifletme, oluşan zararı giderme, yaşam seviyesini yükseltme. Yararı azaltanlar: maddi imkânsızlık, personel yetersizliği, bilgi-beceri eksikliği. **Paternalizm**, yarar sağlama ile **özerkliği çatıştırır.** Kırılgan gruplarda yarar sağlama daha çok hekim kararıyla gerçekleşir.
+- **Zarar vermeme (*primum non nocere*):** fiziksel ve psikolojik zarar, hak ihlali, sır ifşası, güvenilmez yöntem. Zarar değerlendirilirken **yarara oranı, derecesi, süresi ve sürekliliği** ölçülür. **Malpraktis** nedenleri: **ihmal, dikkatsizlik, acemilik, emir-yönetmeliklere uymama**; hukuki yaptırımı vardır.
+- **Özerklik:** kendi hakkında özgürce karar verme yetkinliği; klinikte **aydınlatılmış onam** olarak görünür. Özerkliği bozan dört kusur: **istek-eylem denetimi** (alkol, madde), **muhakeme** (ruhsal bozukluk), **bilgi** (eksik/yanlış), **kararlılık**.
+- **Adalet:** kaynakların gereksinime göre **eşit ve dürüst** kullanımı; **ihtiyaç duyulduğunda belirginleşir**. **Yaşamsal ihtiyaçlar eşit**, lüks ihtiyaçlarda eşitliği hasta belirler. Kırılgan grupların suistimali adaletle bağdaşmaz.
+- **Kurallar:** yaşama saygı, aydınlatma ve onam, dürüstlük, asla yalan söylememe, mahremiyet, sır saklama, sadakat, özgecilik, ihtisasa hürmet, dayanışma, ayrımcılıktan kaçınma.
+- **Etik sorun:** en etik yolun belirsizleştiği durum; **açık uçludur, mutlak çözümü yoktur. Etik ikilem:** her iki yönde de kanıt bulunan, kanıtların birbirine üstünlük sağlayamadığı **değer çatışması**.
+- **İlke çiğnenecekse beş koşul:** gerçekçi neden, başka seçeneğin olmaması, en az zarar verecek biçimde yapma, etkileri en aza indirme, hastayı bilgilendirme.
+- **Dört kutu: (1) tıbbi belirleyiciler** (yarar-zarar: sorun, hedef, başarı şansı), **(2) hasta tercihleri** (özerklik: yeterlik, onam, yetkilendirme bildirimi, vekil), **(3) yaşam kalitesi** (normal yaşama dönüş, yetersizlik riski, önyargı, palyatif plan), **(4) çevresel özellikler** (adalet: aile, kültür, ekonomi, çıkar çatışması, hukuk).
+- **Olgu:** kalıcı bitkisel hayat + önceden bildirilmiş irade + aile içi anlaşmazlık. Ayrım: **yaşam uzatıcı girişim** ile **geri dönüşümlü akut sorunun tedavisi** aynı şey değildir; **bir girişimi başlatmamak** ile **sıvı-besin desteğini kesmek** aynı ağırlıkta değildir. Türkiye'de ötanazi yasaktır; önceden açıklanan irade bağlayıcı değil ama güçlü etik veridir; anlaşmazlıkta **etik kurul**.
+@/OZET
