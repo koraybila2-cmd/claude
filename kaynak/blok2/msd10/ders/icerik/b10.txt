@@ -1,0 +1,362 @@
+# 10 | HIV enfeksiyonu ve AIDS | s10
+@KANCA 1981'de Amerika'da birkaç genç erkekte, yalnız bağışıklığı çökmüş kişilerde görülen bir akciğer enfeksiyonu bildirildi. Hastaların ortak yanı bulunamadı; iki yıl sonra nedeni bulundu. Bugün dünyada 38 milyondan çok insan bu virüsle yaşıyor ve düzenli ilaç alanların çoğunda virüs kanda bile saptanamıyor. Bu bölüm, bulaştan AIDS'e uzanan yolu ve bu yolun hangi noktasında ne yapıldığını anlatır. || AIDS klinik sunumu
+@KAVRAMLAR
+AIDS | Edinilmiş (akkiz) bağışıklık yetmezliği sendromu: HIV enfeksiyonunun ileri evresi.
+Fırsatçı enfeksiyon | Sağlam bağışıklıkta hastalık yapmayan, yalnız savunma çökünce hastalık yapan etkenin yaptığı enfeksiyon.
+AIDS tanımlayıcı (indikatör) hastalık | Varlığı tek başına AIDS evresi tanısı koyduran hastalık listesi.
+Akut retroviral sendrom | Bulaştan birkaç hafta sonra görülen, grip benzeri ilk hastalık tablosu.
+Serokonversiyon | Antikorların kanda saptanabilir duruma gelmesi.
+Viral set point | Akut dönemden sonra viral yükün oturduğu düzey; seyri belirler.
+Persistan jeneralize lenfadenopati (PGL) | En az iki ayrı bölgede, en az üç ay süren lenf düğümü büyümesi.
+Viral yük | Plazmadaki HIV RNA kopya sayısı.
+ART | Antiretroviral tedavi: virüsün çoğalmasını durduran ilaç birleşimi.
+Profilaksi | Hastalık ortaya çıkmadan önce koruyucu amaçla ilaç verilmesi.
+PrEP / PEP | Temastan önce (PrEP) ya da sonra (PEP) koruyucu ilaç.
+U=U | Saptanamayan viral yük = bulaştırmaz (undetectable = untransmittable).
+Servikal ektopi | Serviks kanalının silindirik epitelinin dış yüzeye taşması.
+Lökositospermi | Menide lökosit sayısının artması.
+Hizmet kaskadı | Tanı, tedavi ve viral baskılanma basamaklarındaki kişi oranları.
+@/KAVRAMLAR
+
+## 10.1 Tarihçe, köken ve epidemiyoloji
+### Hastalık nasıl tanındı?
+1970'lerin sonu ve 1980'lerin başında genç erkeklerde, Haiti kökenlilerde, eroin kullananlarda ve hemofili hastalarında ancak bağışıklığı çökmüş kişilerde beklenen enfeksiyonlardan ölümler görüldü. İlk olgu **1981'de** tanımlandı; CDC tabloya **AIDS** adını verdi. Etken **HIV-1 1983'te,** **HIV-2 ise 1986'da** Batı Afrika'dan bildirildi.
+
+Geriye dönük incelemeler virüsün daha eski olduğunu gösterdi: 1959 ve 1960 Kongo örnekleri, 1969'da Amerika'da ölen bir genç, 1976'da ölen Norveçli bir denizci. Virüsün, maymunlardaki SIV'den 1930'lardan sonra evrimleşerek insana geçtiği ve Afrika'dan dünyaya yayıldığı düşünülmektedir.
+
+### Dünyada bugün
+- 2021'de **38,4 milyon** kişi HIV ile yaşıyordu; **1,5 milyon** yeni enfeksiyon ve **650 bin** ölüm bildirildi. Günde yaklaşık **4000** yeni enfeksiyon demektir.
+- Küresel erişkin prevalansı **%0,7;** sekiz ülkede %10'un üzerindedir. Yükün üçte ikisi (25,6 milyon) Afrika bölgesindedir.
+- Eğilim iki yönlüdür: 2000'e göre yeni enfeksiyonlar %49, ölümler %61 azaldı; buna karşılık Doğu Avrupa-Orta Asya'da %48, Kuzey Afrika-Orta Doğu'da %33 **arttı.**
+- **Hizmet kaskadı (2021):** HIV ile yaşayanların %85'i durumunu biliyor, bilenlerin %88'i tedavi alıyor, tedavi alanların %92'sinde virüs baskılanmış. Hedef 2030 için **95-95-95**'tir. Zincirin en zayıf halkası **tanıdır:** her altı kişiden biri durumunu bilmiyor.
+- Risk, kimin nerede yaşadığına göre değişir: erkeklerle cinsel ilişkide bulunan erkeklerde 28 kat, damar içi madde kullananlarda 35 kat, seks işçilerinde 30 kat, trans kadınlarda 14 kat, kapalı ortamlarda 2-10 kat yüksektir. Yeni enfeksiyonların %70'i bu gruplarda ve eşlerindedir.
+- Genç kadınlar ayrı bir yük taşır: her hafta 15-24 yaş arası yaklaşık 4900 genç kadın enfekte olmaktadır.
+
+### Türkiye
+==İlk olgu **1985**'te görüldü; aynı yıl **bildirimi zorunlu hastalık** kapsamına alındı.== 1986'da kan ve kan ürünlerinin taranması, 1994'te kodlu bildirim sistemi, 1996'da Ulusal AIDS Komisyonu geldi.
+
+Sayılar hızla artmaktadır: 1985'te 3, 2005'te 292, 2015'te 2184, 2021'de 3924 yeni olgu; toplam 34 453. 2010'dan 2021'e artış yaklaşık **7,4 kat**tır. Prevalans %0,04'tür. Olguların %81,2'si erkek, %18,8'i kadındır; en çok artış 25-34 yaş aralığındadır.
+
+Bildirilen bulaş yolları içinde en büyük dilim ==**"bilinmiyor" (%55, 2022'de %67)**==dir. Bunun nedeni virüsün başka bir yolla bulaşması değil, bildirim formlarının eksik doldurulmasıdır; bu yüzden Türkiye verisinde heteroseksüel (%30) ve eşcinsel/biseksüel (%13,8) bulaş oranları gerçeğin altında kalır.
+
+### Tipler ve alt tipler
+HIV hızla mutasyona uğrar ve rekombinasyon yapar (8.4). HIV-1 dört gruba ayrılır (M, O, N, P); pandemiyi yapan **grup M**'dir ve A'dan K'ya alt tiplere bölünür. İki alt tipin genomu aynı viryonda birleşirse **CRF** (dolaşımdaki rekombinant form) oluşur.
+
+|= Alt tiplerin dağılımı ve önemi
+|% 20 40 40
+| Alt tip | Nerede baskın? | Özelliği
+| ==**C**== | ==Afrika ve Hindistan başta olmak üzere **dünyada en sık**== | ==**Klinik seyri hızlı ve bulaştırıcılığı yüksek**==
+| ==**B**== | ==ABD ve Batı Avrupa== | ==Bulaş riski **C'den düşüktür**==
+| HIV-2 (A-G) | Batı Afrika | Bulaştırıcılığı düşük, AIDS'e ilerleme yavaş
+
+HIV-1'de AIDS'e ilerleme ortalama **10 yıl,** HIV-2'de çok daha uzundur.
+
+### Virüs dışarıda ne kadar yaşar?
+Kuru havada enfektivite 24 saatte **%99 azalır.** 56 °C'de 30 dakika, %10 çamaşır suyu ya da %70 alkol, pH 6'nın altı veya 10'un üstü virüsü etkisizleştirir. Bu yüzden günlük temas, ortak eşya kullanımı ve çevresel bulaş söz konusu değildir.
+
+## 10.2 Bulaş
+@SEKIL bulas_carpani | Cinsel bulaş riskini artıran enfeksiyonlar ve ilişki biçimi.
+
+### Üç yol
+1. **Cinsel ilişki** (dünyada ve Türkiye'de en sık).
+2. **Kan yoluyla:** enfekte kan ve kan ürünleri, organ-doku nakli, ortak kullanılan enjektör, iğne ve steril olmayan aletler (dövme, piercing).
+3. **Anneden çocuğa:** gebelikte, doğumda ve **anne sütüyle.**
+
+**Hangi sıvı bulaştırır?** Kan, semen, vajinal salgı, beyin omurilik sıvısı, sinovyal, plevral, peritoneal, perikardiyal ve amniyon sıvısı. ==**Bulaştırmayanlar:** dışkı, idrar, burun salgısı, tükürük, balgam, ter, kusmuk== (kan bulaşmadıkça). Bu liste, hastayla aynı evde yaşamanın, sarılmanın ve aynı tuvaleti kullanmanın neden güvenli olduğunu açıklar.
+
+### Temas başına risk
+|= Temas biçimine göre yaklaşık bulaş riski
+|% 46 22 32
+| Temas | Risk | Not
+| Enfekte kanla iğne batması | ==%0,2-0,5== | Derin yaralanmada 15 kat, gözle görülür kan varsa 6,2 kat artar
+| Mukozaya sıçrama | ==%0,09== | Göz, ağız, açık yara
+| Anneden bebeğe (önlem alınmazsa) | ==%13-40== | En yüksek risk; tedaviyle %1'in altına iner
+| Cinsel ilişki (tek temas) | Binde birler düzeyinde | Kadına bulaş erkeğe bulaştan yüksektir
+
+Tek temasta risk düşük görünür, ama iki şey bunu yanıltıcı kılar: risk her temasta yeniden doğar ve aşağıdaki etkenlerle kat kat artar.
+
+### Riski artıran ve azaltan etkenler
+Bulaş üç şeye bağlıdır: **bulaş yolu, inokulum** (bulaşan materyalin miktarı ve virüs titresi) ve **maruz kalan kişinin bağışıklık yanıtı.**
+
+|= Cinsel bulaş riskini değiştiren etkenler
+|% 50 50
+| **Riski artıranlar** | **Riski azaltanlar**
+| ==Başka bir cinsel yolla bulaşan enfeksiyon: **genital herpes 25×, sifiliz 7×, gonore ve klamidya 3×**== | Kondom kullanımı
+| ==**Anal ilişki (8×),**== kanamalı ilişki, âdet sırasında ilişki | Sünnet olma
+| ==**Erkeğin sünnetsiz olması**== | Eşin etkili tedavi alması (saptanamayan viral yük: **U=U**)
+| ==**Servikal ektopi**== (kolay zedelenen silindirik epitelin dışa taşması) | ==**Vücutta beta kemokin düzeyinin yüksek olması**== (CCR5'i kapatır, 8.3)
+| ==**Lökositospermi**== (menide lökosit: virüs taşıyan hücre sayısı artar) | ==**CCR5 geninde homozigot delta-32 mutasyonu**==
+| ==**Sinsityum oluşturan (CXCR4 kullanan) suşlar**== ve ==**bulaştırıcılığı yüksek alt tip C**== | Temas sonrası profilaksi (PEP), temas öncesi profilaksi (PrEP)
+| ==**Kaynak kişinin akut HIV enfeksiyonu döneminde olması**== (viral yük çok yüksek) ya da tedavi almaması | Vitamin A eksikliğinin giderilmesi
+
+==**CCR5 geninde homozigot mutasyon taşımak bulaş riskini artırmaz, azaltır.**== Sınavda bu madde "riski artırmayan" seçenek olarak dört kez sorulmuştur. Nedeni 8.3'te anlatıldı: koreseptör yüzeye çıkmazsa R5 suşları hücreye giremez. Kuzey Avrupa kökenlilerin yaklaşık %13'ü bu delesyonu tek kopya, beyaz nüfusun %1-2'si iki kopya hâlinde taşır.
+
+==**Cinsel bulaş riskinin en çok arttığı hastalık genital herpestir (25 kat).**== Nedeni yalnız ülser değildir: herpes ülserinin tabanında virüsün hedefi olan **CD4+ T hücreleri ve dendritik hücreler** yoğunlaşır; üstelik herpes tekrarlayıcı olduğu için bu kapı sık sık yeniden açılır. Sifilizde (7×) açık şankr, gonore ve klamidyada (3×) iltihaplı akıntı benzer ama daha zayıf bir etki yapar.
+
+### Anneden bebeğe bulaşı artıran etkenler
+Annede ilerlemiş hastalık ya da akut enfeksiyon, yüksek servikovajinal viral yük, **vajinal doğum,** koryoamniyonit, erken doğum, düşük doğum ağırlığı, anne sütü, başka cinsel yolla bulaşan enfeksiyon, A vitamini eksikliği ve doğum sırasında anne kanının bebeğe geçmesi.
+
+### Virüs vücutta nasıl yayılır?
+Virüs mukozadan girdikten sonra deri ve mukozadaki **doku makrofajları ve dendritik hücrelerde** çoğalır; **48-72 saat** içinde bölgesel lenf düğümlerine, **3-5 gün** sonra kan dolaşımına ulaşır. Bu pencere, temas sonrası profilaksinin (PEP) neden saatler içinde başlaması gerektiğini açıklar: ilaç, virüs henüz lenf düğümüne yerleşmeden verilirse işe yarar.
+
+**Sığınaklar (rezervuarlar):** lenfoid organlar, mukozaya bağlı lenfoid doku, sinir sistemi ve beyin omurilik sıvısı, genital organlar; hücre düzeyinde **istirahat hâlindeki bellek CD4+ T hücreleri,** makrofajlar, mikroglia ve Langerhans hücreleri.
+
+## 10.3 Akut retroviral sendrom (primer HIV enfeksiyonu)
+@SEKIL hiv_seyir | Doğal seyir. Akut dönemdeki viremi tepesi ile CD4'teki geçici çöküş aynı anda olur.
+
+==Temastan **1-6 (ortalama 2-4) hafta** sonra başlar==, birkaç günden on haftaya kadar sürebilir, genellikle iki haftadan kısadır. ==**Olguların yaklaşık %70'i semptomatiktir;** yani asemptomatik seyir kuraldışıdır.== Tablo "ağır bir grip" ya da "enfeksiyöz mononükleoz benzeri" diye tanımlanır ve çoğu zaman başka bir virüs enfeksiyonu sanılarak geçiştirilir.
+
+|= Akut retroviral sendromun bulguları (%)
+|% 40 14 46
+| Bulgu | Sıklık | Açıklama
+| ==Ateş== | 96 | Neredeyse her hastada vardır
+| ==Lenfadenopati== | 74 | Birden çok bölgede, ağrısız
+| ==**Farenjit**== | ==**70**== | ==**Sık görülür; "nadirdir" demek yanlıştır**==
+| ==**Döküntü**== | ==**70**== | ==Gövdede yaygın, makülopapüler; **beklenen bir bulgudur**==
+| Miyalji ve artralji | 54 | Kas ve eklem ağrısı
+| Trombositopeni | 45 | Kanamadan önce laboratuvarda görülür
+| Lökopeni | 38 | Erken dönemde lenfopeniyle birliktedir
+| İshal | 32 | Bağırsak tutulumu erken başlar (9.1)
+| Baş ağrısı, bulantı-kusma | 32 / 27 | Aseptik menenjit eşlik edebilir
+| Karaciğer enzimlerinde yükselme | 21 | Hepatit sanılabilir
+| Hepatosplenomegali | 14 | —
+| ==Ağız ve genital ülser== | 5-20 | ==**Ağrılı penil ülser görülebilir**==; ülserli hastada HIV akla gelmelidir (5.8)
+| Ağız kandidozu | 12 | Erken dönemde bile görülebilir
+
+### Laboratuvarın zaman çizelgesi
+Bu dönemin soruları hep aynı ayrıntıyı sorar: **hangi değişiklik ne zaman?**
+1. ==**5-10. günlerde lenfopeni**== görülür: virüs CD4+ hücreleri hızla tüketir.
+2. ==**2-3. haftalarda lenfositoz**== gelişir: CD8+ sitotoksik T hücreleri çoğalır ve vireminin düşmesini sağlar.
+3. ==**CD8+ T hücresi arttığı, CD4+ azaldığı için CD4/CD8 oranı 1'in altına iner**== ve bu dönemde **değişmeden kalmaz.**
+4. Antikorlar henüz yoktur; **serokonversiyon 14-45 gün** sürer (11.1).
+
+==**Bu dönemde bulaştırıcılık düşük değil, en yüksektir:**== plazma viral yükü milyonlarla ölçülür. Eşlerin önemli bir bölümü virüsü bu dönemdeki kişiden alır.
+
+**Tanı nasıl konur?** Antikor henüz çıkmadığı için tarama testi negatif olabilir. Temas öyküsü varsa **p24 antijeni** ya da **plazma HIV RNA'sı (>10 000 kopya/mL)** istenir (11.2).
+
+**Prognoz:** Akut sendromun **14 günden uzun sürmesi,** ağır belirtiler ve sinir sistemi tutulumu kötü gidiş göstergesidir. Sinsityum oluşturmayan (R5) suşlarda ilerleme daha yavaştır. Viral set point 3-6 ayda oturur ve kronik dönemdeki bu düzey hastalığın hızını belirler.
+
+## 10.4 Kronik dönem ve evreleme
+Akut dönemden sonra **kronik asemptomatik evre** başlar ve ortalama **8-10 yıl** sürer. Hasta kendini iyi hisseder, ama virüs lenfoid dokuda çoğalmayı sürdürür (9.6) ve CD4 sayısı yılda ortalama 50-80 hücre düşer. Bu evrenin tek bulgusu ==**persistan jeneralize lenfadenopati**== olabilir: iki ya da daha çok bölgede, üç aydan uzun süren, ağrısız lenf düğümü büyümesi. CD4 genellikle 500'ün üzerindedir.
+
+**Doğal seyrin dört tipi:** tipik ilerleyiciler %60-70 (8-10 yıl), hızlı ilerleyiciler %10-20 (2-5 yıl), yavaş ilerleyiciler %5-15, uzun süreli ilerlemeyenler %1 (elit kontrolörler, 9.4).
+
+### CDC 1993 evrelemesi
+İki eksen birleştirilir: **klinik kategori (A, B, C)** ve **CD4 aralığı (1: ≥500, 2: 200-499, 3: <200).**
+
+|= Klinik kategoriler
+|% 12 88
+| Kategori | İçeriği
+| **A** | Asemptomatik HIV, persistan jeneralize lenfadenopati, akut retroviral sendrom
+| **B** | Ne A'ya ne C'ye giren, HIV'le ilişkili durumlar: ==basiller anjiyomatoz; **orofarengeal (ağız) ya da yineleyen vulvovajinal kandidoz**; servikal displazi ya da karsinoma in situ; bir aydan uzun ateş veya ishal; oral saçlı lökoplaki; **herpes zoster (en az iki atak ya da birden çok dermatom)**; immün trombositopenik purpura; **listeriyoz**; pelvik inflamatuar hastalık (özellikle tuboovaryan apse); periferik nöropati==
+| **C** | AIDS tanımlayıcı hastalıklar (10.5)
+
+==**AIDS evresi: A3, B3 ve C1-C3.**== Yani **CD4 200'ün altındaysa** klinik ne olursa olsun, ya da **C listesinden bir hastalık varsa** CD4 kaç olursa olsun hasta AIDS evresindedir.
+
+## 10.5 AIDS tanımlayıcı hastalıklar
+Bu liste sınavda en çok sorulan konudur ve soru hep aynı biçimdedir: "hangisinin varlığı AIDS tanısı **koydurmaz?**" Mantığı şudur: listedeki hastalıklar ancak ağır hücresel bağışıklık yetmezliğinde görülür; kategori B'dekiler ise bağışıklığı görece korunmuş kişilerde de çıkabilir.
+
+|= AIDS tanımlayıcı (kategori C) hastalıklar
+|% 26 74
+| Grup | Hastalıklar
+| **Mantar** | ==***Pneumocystis jirovecii* pnömonisi**==; ==**özofagus kandidozu**==; bronş, trakea ya da akciğer kandidozu; ekstrapulmoner kriptokokkoz; yaygın histoplazmoz; yaygın koksidioidomikoz
+| **Parazit** | ==**Beyin toksoplazmozu**==; ==**bir aydan uzun süren kronik intestinal kriptosporidiyoz**==; kronik izosporiyaz
+| **Bakteri** | ==***Mycobacterium tuberculosis* (akciğer ya da akciğer dışı)**==; ==**yaygın ya da akciğer dışı MAC**==; yineleyen nontifoidal *Salmonella* septisemisi; yineleyen bakteriyel pnömoni
+| **Virüs** | ==**CMV hastalığı** (karaciğer, dalak ve lenf düğümü dışı) ve **CMV retiniti**==; bir aydan uzun süren HSV ülseri, HSV bronşiti, pnömonisi ya da özofajiti; ==**progresif multifokal lökoensefalopati (PML)**==
+| **Tümör** | ==**Kaposi sarkomu**==; ==**immünoblastik lenfoma**==; Burkitt lenfoma; ==**primer beyin (SSS) lenfoması**==; ==**invaziv serviks kanseri**==
+| **HIV'in kendisi** | ==**HIV ensefalopatisi (AIDS demansı)**==; tükenme (wasting) sendromu
+
+### Sınavda ayırt edilmesi istenen sınır
+|= AIDS tanımlar mı?
+|% 42 14 44
+| Durum | AIDS? | Neden
+| ==**Vajinal (vulvovajinal) kandidoz**== | ==**Hayır**== | ==Kategori B. Bağışıklığı normal kadınlarda da çok sık görülür (4.4)==
+| ==**Ağız (orofarengeal) kandidozu**== | ==**Hayır**== | ==Kategori B; ilerleyişin habercisidir ama tanı koydurmaz==
+| ==**Özofagus kandidozu**== | ==**Evet**== | ==Yutma güçlüğü ve ağrısı; ağır yetmezlik gerektirir==
+| ==**Herpes zoster (zona)**== | ==**Hayır**== | ==Kategori B; CD4 ~400'de bile görülür==
+| Bir aydan uzun süren HSV ülseri | **Evet** | Kategori C
+| ==**Listeriyoz**== | ==**Hayır**== | ==Kategori B==
+| ==**Servikal displazi / karsinoma in situ**== | ==**Hayır**== | ==Kategori B==
+| ==**İnvaziv serviks kanseri**== | ==**Evet**== | ==Kategori C==
+| ==**Tüberküloz (vertebra, akciğer, lenf düğümü: her yerleşim)**== | ==**Evet**== | ==Akciğer ve akciğer dışı tüberkülozun ikisi de kategori C'dir==
+| ==**İmmünoblastik lenfoma, PML, beyin toksoplazmozu, CMV retiniti, Kaposi**== | ==**Evet**== | ==Kategori C==
+
+==**CD4 sayısı yüksek olsa bile (örneğin 1400/mm³) kategori C'den bir hastalık varsa tanı AIDS'tir;**== çünkü evreleme "C1" kutusunu da AIDS sayar. Tersi de geçerlidir: ==**CD4 200'ün altındaysa hiçbir fırsatçı hastalık olmasa da hasta AIDS evresindedir (A3).**==
+
+### AIDS'te tümörler
+- ==**Kaposi sarkomu:** En sık görülen tümördür.== Etkeni **HHV-8**'dir; erkeklerle cinsel ilişkide bulunan erkeklerde daha sıktır. Deride mor-kırmızı, ağrısız plak ve nodüller yapar; ağız, akciğer ve bağırsakta da çıkar.
+- **Sistemik non-Hodgkin lenfoma:** İkinci sıklıktadır; lenf dışı organ tutulumu sıktır (9.5).
+- **Primer sinir sistemi lenfoması,** Hodgkin lenfoma, serviks kanseri (HPV ile; servikal intraepitelyal neoplazi çok sıktır, 2.6), anal kanser ve leiomiyosarkom.
+
+## 10.6 CD4 düştükçe hangi enfeksiyon gelir?
+@SEKIL cd4_esikleri | CD4 eşikleri ve beklenen fırsatçı enfeksiyonlar.
+
+Fırsatçı enfeksiyonların sırası rastgele değildir: her etken, kendisini tutan savunma kolu belli bir düzeyin altına indiğinde ortaya çıkar. Bu yüzden CD4 sayısı hem neyin beklendiğini hem hangi profilaksinin başlayacağını söyler.
+
+- ==**~400:** Herpes zoster.== Hücresel bağışıklıktaki ilk gedik; genç bir hastada zona HIV testi nedenidir.
+- ==**~350:** Tüberküloz.== HIV, dünyada tüberkülozu yeniden büyüten en güçlü etkendir: ==HIV ile yaşayan bir kişide latent tüberkülozun etkinleşme riski yılda yaklaşık **%10'dur;** HIV'i olmayan bir kişide bu risk ömür boyu %10 kadardır.== Yani HIV, ömür boyu olan riski her yıla sığdırır.
+- **~300:** Ağız kandidozu ve saçlı lökoplaki.
+- ==**200:** *Pneumocystis jirovecii* pnömonisi.== AIDS eşiğidir; bu düzeyde profilaksi başlanır.
+- **~150:** Özofagus kandidozu, mukokutanöz herpes.
+- **~100:** Beyin toksoplazmozu, kriptokok menenjiti, koksidioidomikoz.
+- **<50:** MAC, CMV (özellikle retinit), kriptosporidiyoz, PML. Bu dönemde görme kaybı ve yaygın hastalık beklenir.
+
+**Organ organ bakıldığında:** deride ilaç döküntüleri, kaşıntılı folikülit, dev molluskum ve dirençli herpes (5.6, 5.7); ağızda kandidoz, saçlı lökoplaki, yineleyen aft, Kaposi; sindirim sisteminde kandida ve CMV özofajiti, enterokolit, kronik hepatit; akciğerde bakteriyel pnömoni, *P. jirovecii,* tüberküloz ve MAC; kalpte kardiyomiyopati ve perikardit; kanda anemi, trombositopeni, lenfopeni; böbrekte HIV ilişkili nefropati; sinir sisteminde toksoplazmoz, kriptokok menenjiti, PML, primer SSS lenfoması, nöropati ve AIDS demansı.
+
+**Sıradan bakteriler de tehlikeli olur:** *S. pneumoniae, H. influenzae, S. aureus, P. aeruginosa* ve *Salmonella* pnömoni, idrar yolu enfeksiyonu, menenjit ve selülit yapar. Nedeni 9.5'te anlatıldı: hastada immünoglobulin çoktur ama özgül ve koruyucu antikor yoktur.
+
+1996'dan sonra etkili tedavinin yaygınlaşmasıyla fırsatçı enfeksiyon ve tümör sıklığı belirgin biçimde düşmüştür; bugün görülen olguların çoğu **tanı almamış ya da tedaviyi sürdürmeyen** kişilerdir.
+
+## 10.7 Kimden HIV testi istenir?
+Testin amacı iki yönlüdür: kişiyi erken tedaviye almak ve bulaş zincirini kesmek. Türkiye'de testin ==**kişinin bilgisi ve onamı ile**== yapılması, sonucun gizli tutulması esastır; ==**zorunlu tarama yalnız kan ve organ vericileri ile kayıtlı seks çalışanları içindir.**== Tüberküloz tanısı alan herkese HIV testi önerilmesi 2011 tarihli genelgeyle düzenlenmiştir.
+
+### Davranış ve maruziyet nedeniyle
+HIV ile yaşayan biriyle cinsel temas; erkeklerle cinsel ilişkide bulunan erkekler; çok eşlilik; para karşılığı cinsellik; damar içi madde kullanımı; denetimsiz kan ürünü; cinsel saldırı; HIV pozitif kişinin iğnesiyle yaralanma; annesi HIV pozitif olan çocuk; yaralanan sağlık çalışanı; kişinin kendi isteği.
+
+### Hastalık nedeniyle
+==**Her cinsel yolla bulaşan enfeksiyon tanısı bir HIV testi nedenidir:** sifiliz, gonore, klamidya, genital herpes.== Ayrıca: nedeni bilinmeyen ateş, tüberküloz (akciğer ya da lenf düğümü), kronik hepatit B ve C, ve **AIDS tanımlayıcı hastalıkların tümü** (örneğin primer beyin lenfoması).
+
+==**Vulvovajinal kandidoz tek başına HIV testi nedeni değildir:**== çok yaygındır, bağışıklığı normal kadınların dörtte üçünde yaşam boyu en az bir kez görülür (4.4) ve cinsel yolla bulaşan bir hastalık değildir. Ancak **yineleyen** ya da tedaviye yanıtsız kandidoz, hele ağız kandidozuyla birlikteyse, test gerektirir.
+
+|= Test isteme kararı
+|% 52 48
+| **Test iste** | **Tek başına test nedeni değil**
+| ==Sifiliz, gonore, klamidya, genital herpes== | ==Vulvovajinal kandidoz==
+| ==Tüberküloz (her yerleşim), tüberküloz lenfadeniti== | Bakteriyel vajinoz (tek başına)
+| ==Kronik hepatit B ve C== | Tek bir genital siğil öyküsü olmayan kişi
+| ==AIDS tanımlayıcı hastalıklar (primer beyin lenfoması, PML, Kaposi...)== | —
+| Nedeni bilinmeyen ateş, kilo kaybı, ishal | —
+| Gebelik (her gebeye önerilir), donörler | —
+
+## 10.8 Tedavi ve korunma
+### Antiretroviral tedavi
+Tedavi, virüsün döngüsündeki ayrı noktaları aynı anda kapatan en az üç ilaçla yapılır (8.5). Altı sınıf vardır:
+1. **Nükleozid/nükleotid revers transkriptaz inhibitörleri (NRTI)** — zidovudin, tenofovir, lamivudin: yanlış yapı taşı olarak zincire girer ve uzamayı durdurur.
+2. **Non-nükleozid revers transkriptaz inhibitörleri (NNRTI)** — efavirenz, rilpivirin: enzimin kendisine bağlanıp biçimini bozar.
+3. **Proteaz inhibitörleri** — olgunlaşmayı engeller (8.5).
+4. **İntegraz inhibitörleri** — dolutegravir, bictegravir: provirüs oluşmasını engeller; bugün çoğu ilk basamak şemasının omurgasıdır.
+5. **Füzyon inhibitörleri** — enfuvirtid: gp41'i bloke eder.
+6. **CCR5 inhibitörleri** — maravirok: yalnız R5 tropik virüste işe yarar.
+
+Tedavinin hedefleri: viral yükü uzun süre **saptanamayan** düzeyde tutmak, bağışıklığı korumak ve onarmak, yaşam kalitesini yükseltmek, ölüm ve hastalık yükünü azaltmak. Tedavi **tanı konur konmaz,** CD4 sayısına bakılmaksızın başlanır. İlaçlar virüsü temizlemez (8.4); kesilirse viral yük haftalar içinde geri döner.
+
+==**U=U:** Viral yükü en az altı aydır saptanamayan kişi, virüsü cinsel yolla **bulaştırmaz.**== Bu, hem tedavinin hem damgalamayla mücadelenin dayanağıdır.
+
+### Korunma
+- **Kondom** (cinsel yolla bulaşan öteki enfeksiyonlardan da korur, 2.6).
+- **PrEP:** Yüksek riskli kişide, temastan önce düzenli ilaç.
+- **PEP:** Temastan sonra, tercihen ilk saatler içinde başlanıp 28 gün sürdürülen ilaç. Sağlık çalışanında zidovudin içeren profilaksinin riski yaklaşık beşte bire indirdiği gösterilmiştir.
+- **Anneden bebeğe bulaşın önlenmesi:** gebede tarama, ART, gereğinde sezaryen, bebeğe profilaksi ve ==**anne sütü verilmemesi**==. Bu paketle risk %13-40'tan %1'in altına iner (11.4).
+- **Kan ve organ güvenliği,** steril enjektör erişimi, **tanı oranının yükseltilmesi** (kaskadın en zayıf halkası).
+- Aşı henüz yoktur: RV144 denemesi yaklaşık %31 koruma sağlamış, sonraki büyük denemeler etkisiz bulunmuştur (9.6).
+
+@KLINIK Pratikte karar anları | Akut, grip benzeri tablo + döküntü + farenjit + riskli temas → antikor değil, **p24 ya da HIV RNA** iste.;; Genç hastada zona, ağız kandidozu ya da tüberküloz → HIV testi.;; Herhangi bir cinsel yolla bulaşan enfeksiyon → HIV testi, sifiliz serolojisi ve hepatit taraması birlikte.;; İğne batması → kaynağı değerlendir, saatler içinde PEP başla, 4. kuşak testle 30. ve 45. günde izle.
+
+@AKILDA AIDS mi, değil mi? | Kandida **ağızda ve vajinada** kategori B'dir, **özofagusta** kategori C'dir. **Zona** ve **listeriyoz** kategori B, **tüberküloz** her yerleşimiyle kategori C'dir. **Servikal displazi** B, **invaziv serviks kanseri** C'dir. CD4 200'ün altındaysa klinik ne olursa olsun AIDS evresidir.
+
+@MIT
+"Akut HIV enfeksiyonunun çoğu sessizdir." | Olguların yaklaşık %70'i semptomatiktir.
+"Akut dönemde bulaştırıcılık düşüktür." | En yüksek olduğu dönemdir: viral yük milyonlarla ölçülür.
+"Akut dönemde farenjit ve döküntü beklenmez." | İkisi de olguların yaklaşık %70'inde vardır.
+"CCR5 mutasyonu bulaş riskini artırır." | Koreseptör yüzeye çıkmadığı için riski azaltır.
+"Vajinal kandidoz AIDS tanısı koydurur." | Kategori B'dir; özofagus kandidozu kategori C'dir.
+"CD4 yüksekse AIDS denemez." | Kategori C'den bir hastalık varsa CD4 1400 bile olsa tanı AIDS'tir.
+"Alt tip B, alt tip C'den daha bulaştırıcıdır." | Tersi doğrudur: alt tip C daha bulaştırıcıdır ve daha hızlı seyreder.
+"Tükürük ve terle bulaşır." | Bu sıvılar bulaştırıcı kabul edilmez.
+@/MIT
+
+Akut HIV ile karışan iki tablo ve ayırt edici noktaları aşağıdadır.
+
+|= Ayırt etme tablosu: akut retroviral sendrom ve benzerleri
+|% 24 26 26 24
+| Özellik | Akut HIV | Enfeksiyöz mononükleoz (EBV) | Sekonder sifiliz
+| **Döküntü** | Gövdede makülopapüler, %70 | Genellikle yok (ampisilin verilirse çıkar) | Avuç içi ve ayak tabanında, 3-12 hafta sonra
+| **Farenjit** | Sık (%70), eksüdasız | Sık, eksüdalı, tonsiller büyük | Yok
+| **Ülser** | Ağız ve genital, ağrılı olabilir | Yok | Ağrısız, mukoz plaklar
+| **Lenf düğümü** | Yaygın, ağrısız | Özellikle arka servikal | Yaygın, ağrısız
+| **Laboratuvar** | 5-10. gün lenfopeni, 2-3. hafta lenfositoz, CD4/CD8 <1 | Atipik lenfositoz, heterofil antikor + | VDRL ve TPHA yüksek titrede +
+| **Doğrulayan test** | p24 antijeni, HIV RNA | EBV serolojisi | Treponemal test (7.3)
+
+@YENISORULAR
+@YENISORU
+T: 10.2 · bulaşı belirleyen etkenler
+S: HIV ile yaşayan bir kişiden eşine cinsel yolla bulaş riskini aşağıdakilerden hangisi azaltır?
+A) Eşte servikal ektopi bulunması
+B) Kaynak kişinin akut HIV enfeksiyonu döneminde olması
+C) Kaynak kişinin viral yükünün altı aydır saptanamaz düzeyde olması
+D) Eşte genital herpes bulunması
+E) Kaynak kişinin sünnetsiz olması
+D: C
+X: Etkili tedaviyle viral yükü saptanamaz düzeyde kalan kişi virüsü cinsel yolla bulaştırmaz (U=U). Bulaş için gereken inokulum oluşmaz.
+X: Servikal ektopi (A), akut enfeksiyon dönemi (B), genital herpes (D) ve sünnetsizlik (E) riski artıran etkenlerdir.
+
+T: 10.3 · akut dönem laboratuvarı
+S: Riskli temastan on gün sonra ateş, döküntü ve farenjitle başvuran hastada beklenen laboratuvar bulgusu hangisidir?
+A) Lenfositoz ve CD4/CD8 oranında artış
+B) Lenfopeni ve pozitif HIV antikor testi
+C) Lenfopeni ve yüksek plazma HIV RNA düzeyi
+D) Normal lenfosit sayısı ve pozitif Western blot
+E) Eozinofili ve düşük viral yük
+D: C
+X: İlk 5-10 günde CD4+ hücreler hızla tükendiği için lenfopeni görülür; viral yük ise en yüksek düzeyindedir. Tanı bu dönemde p24 antijeni ya da HIV RNA ile konur.
+X: Lenfositoz 2-3. haftada gelişir ve CD4/CD8 oranı 1'in altına iner (A). Antikorlar 14-45 günde çıkar; onuncu günde antikor testi ve Western blot negatiftir (B, D). Eozinofili beklenmez ve viral yük düşük değildir (E).
+
+T: 10.5 · AIDS tanımlayıcı hastalık
+S: HIV ile yaşayan bir hastada aşağıdakilerden hangisinin varlığı AIDS tanısı koydurur?
+A) Ağız (orofarengeal) kandidozu
+B) Yineleyen vulvovajinal kandidoz
+C) İki dermatomu tutan herpes zoster
+D) Özofagus kandidozu
+E) Servikal karsinoma in situ
+D: D
+X: Özofagus kandidozu kategori C (AIDS tanımlayıcı) hastalıklardandır; ancak ağır hücresel bağışıklık yetmezliğinde, genellikle CD4 150'nin altında görülür.
+X: Ağız ve vulvovajinal kandidoz (A, B), herpes zoster (C) ve servikal karsinoma in situ (E) kategori B'dedir; bağışıklığı görece korunmuş kişilerde de görülürler.
+
+T: 10.4 · evreleme
+S: CD4 sayısı 150/mm³ olan, hiçbir fırsatçı enfeksiyonu bulunmayan asemptomatik HIV hastası hangi evrededir?
+A) Kategori A1, AIDS değil
+B) Kategori A3, AIDS evresi
+C) Kategori B2, AIDS değil
+D) Kategori C1, AIDS evresi
+E) Evreleme yapılamaz
+D: B
+X: CDC 1993 evrelemesinde CD4 200'ün altı "3" grubudur ve A3, B3 ile C1-C3 kutuları AIDS evresi sayılır. Klinik bulgu olmasa bile bu hasta AIDS evresindedir.
+X: A1 CD4 500 ve üzeri içindir (A). B2 için hem kategori B hastalığı hem 200-499 CD4 gerekir (C). C1 kategori C hastalığı gerektirir (D). Evreleme iki eksenle her zaman yapılabilir (E).
+
+T: 10.6 · CD4 eşikleri
+S: CD4 sayısı 45/mm³ olan hastada görme bulanıklığı ve görme alanı kaybı gelişmiştir. En olası tanı hangisidir?
+A) Herpes zoster oftalmikus
+B) CMV retiniti
+C) Ağız kandidozunun yayılması
+D) Tüberküloz koroidit
+E) Bakteriyel konjonktivit
+D: B
+X: CMV retiniti CD4 50'nin altında beklenen, görme kaybına yol açan AIDS tanımlayıcı hastalıktır. Bu düzeyde MAC, kriptosporidiyoz ve PML de beklenir.
+X: Herpes zoster CD4 ~400'de görülür (A). Kandidoz bu tabloyu yapmaz (C). Tüberküloz ~350'de beklenir ve bu klinik seyrek görülür (D). Bakteriyel konjonktivit görme alanı kaybı yapmaz (E).
+
+T: 10.1 · epidemiyoloji
+S: Türkiye'de bildirilen HIV olgularında bulaş yolu dağılımı için hangisi doğrudur?
+A) Olguların yarısından çoğunda bulaş yolu bilinmiyor olarak bildirilmiştir
+B) En sık bildirilen yol damar içi madde kullanımıdır
+C) Transfüzyon en sık ikinci yoldur
+D) Anneden bebeğe bulaş olguların dörtte birini oluşturur
+E) Bildirimi zorunlu değildir
+D: A
+X: Bulaş yolu olguların %55'inden çoğunda (2022'de %67) "bilinmiyor" olarak bildirilmiştir. Bunun nedeni bildirim formlarının eksik doldurulmasıdır; gerçek cinsel bulaş oranı verilenden yüksektir.
+X: Damar içi madde (%0,91) ve transfüzyon (%0,29) çok küçük dilimlerdir (B, C). Anneden bebeğe bulaş %0,59'dur (D). HIV 1985'ten beri bildirimi zorunlu hastalıktır (E).
+@/YENISORU
+
+@SORULAR
+
+@OZET
+- İlk olgu 1981; HIV-1 1983, HIV-2 1986. Türkiye'de ilk olgu ve bildirim zorunluluğu 1985. 2021: 38,4 milyon kişi, 1,5 milyon yeni olgu; kaskad %85-%88-%92, hedef 95-95-95.
+- Alt tip **C** dünyada en sık, hızlı seyirli ve **daha bulaştırıcı**; alt tip B Amerika-Batı Avrupa'da. HIV-1 pandemik, HIV-2 Batı Afrika ve yavaş.
+- Bulaştıran sıvılar: kan, semen, vajinal salgı, BOS ve vücut boşluğu sıvıları. **Tükürük, ter, idrar, dışkı bulaştırmaz.** İğne batması %0,2-0,5; mukoza %0,09; perinatal %13-40.
+- Riski artıranlar: **genital herpes 25×, anal ilişki 8×, sifiliz 7×, gonore-klamidya 3×**, servikal ektopi, sünnetsizlik, lökositospermi, sinsityum yapan suş, akut enfeksiyon dönemi. **CCR5 homozigot mutasyonu ve yüksek beta kemokin riski azaltır.**
+- Akut retroviral sendrom: 2-4 hafta sonra, **%70 semptomatik**; ateş %96, LAP, **farenjit %70, döküntü %70**, ağrılı ülser olabilir. **5-10. gün lenfopeni, 2-3. hafta lenfositoz, CD4/CD8 <1.** Bulaştırıcılık en yüksek. Tanı: p24 ya da HIV RNA.
+- Kronik evre 8-10 yıl, PGL; CDC 1993: A/B/C × 1/2/3; **AIDS = A3, B3, C1-3.**
+- Kategori B: ağız ve vajinal kandidoz, zona, listeriyoz, servikal displazi, ITP, PİH, saçlı lökoplaki. Kategori C: özofagus kandidozu, PCP, tüberküloz (her yerleşim), MAC, CMV retiniti, toksoplazmoz, PML, kriptosporidiyoz >1 ay, Kaposi, immünoblastik ve primer SSS lenfoması, invaziv serviks kanseri, HIV ensefalopatisi.
+- CD4 eşikleri: ~400 zona, ~350 tüberküloz, ~300 ağız kandidozu, **200 PCP**, ~150 özofagus kandidozu, ~100 toksoplazmoz ve kriptokokkoz, <50 MAC-CMV-PML. En sık tümör **Kaposi sarkomu (HHV-8).**
+- Test: her cinsel yolla bulaşan enfeksiyon, tüberküloz, kronik hepatit, AIDS tanımlayıcı hastalık, gebelik, riskli davranış. **Vulvovajinal kandidoz tek başına test nedeni değildir.** Zorunlu tarama yalnız donörler ve kayıtlı seks çalışanları içindir.
+- Tedavi: NRTI, NNRTI, proteaz, integraz, füzyon ve CCR5 inhibitörleri; tanı konunca hemen başlanır. **U=U.** Korunma: kondom, PrEP, PEP, anneden bebeğe bulaşın önlenmesi (anne sütü verilmez).
+@/OZET
