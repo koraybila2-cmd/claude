@@ -1,0 +1,92 @@
+=== 2024-25-19
+E: Mutajen + teratojen + karsinojen etkisi en güçlü mikotoksin: AFLATOKSİN B1.
+E doğru. Aflatoksinler *Aspergillus flavus* ve *A. parasiticus* tarafından hububat, kuruyemiş, baharat ve kakao gibi besinlerde üretilir. Aile içinde etkinlik sıralaması B1 > G1 > B2 > G2 biçimindedir: B1 hem mutajen hem teratojen hem karsinojen etkide en yüksek basamaktadır ve karaciğer kanseriyle ilişkilendirilmiştir. Aflatoksin M1, B1'i yiyen hayvanın sütüne geçen metabolitidir ve daha zayıftır. Karşılaştırma için: sterigmatosistin karsinojen etkisi güçlü ama mutajen-teratojen etkisi sınırlı bir toksindir; okratoksin A teratojendir, karsinojen etkisi zayıftır ve mutajen değildir.
+
+=== 2024-25-27
+E: Amfoterisin B ergosterole İRREVERSİBL bağlanır (reversibl değil).
+D yanlış olduğu için doğru seçenektir. Polienler zardaki hazır ergosterole geri dönüşümsüz bağlanır, yan yana dizilip por oluşturur ve iyon kaçışıyla hücreyi öldürür; bağlanma geri dönüşümlü olsaydı etki fungisidal olmazdı. Öteki seçenekler doğrudur: ilaç ağırlıklı olarak böbrekten atıldığı için karaciğer yetmezliğinde doz ayarlaması gerekmez (A); merkezî sinir sistemine geçişi zayıf olduğundan kriptokok menenjitinde intratekal verilebilir (B); serum proteinlerine %90'dan fazla bağlanır (C); nefrotoksisiteye bağlı hipokalemi ve hipomagnezemi en önemli yan etkilerindendir (E).
+
+=== 2019-3
+E: Nistatin sindirim kanalından EMİLMEZ; sistemik kullanılamaz, yalnız topikaldir.
+C yanlış olduğu için doğru seçenektir. Nistatin amfoterisin B ile aynı polien makrolid yapıdadır ve aynı biçimde zarda por açar, ama deriden, vajenden ve bağırsaktan emilmez; pomat, vajinal ovül ve ağız süspansiyonu olarak yalnız temas ettiği yüzeyde etki eder. Öteki seçenekler doğrudur: griseofulvin tübüline bağlanıp mikrotübül işlevini bozarak fungistatik etki yapar (A); terbinafin de keratofiliktir ama griseofulvinden farklı olarak fungisidaldir (B); terbinafin skualen epoksidazı inhibe ederek ergosterol sentezini engeller (D); itrakonazol ve terbinafin gibi yeni ilaçlar büyük ölçüde griseofulvinin yerini almıştır (E).
+
+=== 2026-24
+E: Tinea pedis gibi yüzeyel mantar enfeksiyonunda FLUSİTOZİN kullanılmaz.
+2026 S24 E ve 2024-25 S23 D aynı soruyu sorar (şıkların yeri değişmiştir). Flusitozin dar etki alanlı, sistemik toksisitesi yüksek (kemik iliği baskılanması) bir ilaçtır; dermatofitlere etkisi yoktur ve yeri ciddi *Candida* enfeksiyonları ile kriptokokkozdur, orada da amfoterisin B ile birlikte verilir. Yüzeyel dermatofitozda kullanılan ilaçlar şunlardır: terbinafin (allilamin, oral ve topikal), mikonazol ve ketokonazol (topikal azoller), tolnaftat (skualen epoksidazı inhibe ettiği düşünülen topikal ajan).
+
+=== 2023-24-19
+E: Amfoterisin B ile sinerjik, timidilat sentaz inhibitörü antifungal: FLUSİTOZİN.
+D doğru. Flusitozin mantara özgü sitozin permeazla hücreye alınır, içeride 5-florourasile ve ardından FdUMP'ye dönüşür; FdUMP timidilat sentazı inhibe eder, timidin yapılamaz ve DNA sentezi durur. Amfoterisin B zarda por açtığı için flusitozinin hücre içine girişi artar: etki sinerjiktir ve tek başına kullanımda hızla gelişen direnç azalır. Çeldiriciler başka mekanizmalara sahiptir: nistatin polien (por açar), itrakonazol azol (14-α-demetilaz), griseofulvin mikrotübül, butenafin allilamin (skualen epoksidaz).
+
+=== 2026-25
+E: Posakonazolle birlikte verildiğinde etkilenen ilaçlar CYP3A4 üzerinden işlenenlerdir: fenitoin, efavirenz, takrolimus, siklosporin.
+2026 S25'te yanıt fenitoin (A), 2024-25 S25'te efavirenz (C). Posakonazol güçlü bir CYP3A4 inhibitörüdür ve P-glikoprotein substratıdır; bu enzimle yıkılan ilaçların kan düzeyi yükselir, etki süresi uzar. Fenitoin ve efavirenz bu yolu kullanır; ayrıca proton pompası inhibitörleri ve H2 blokerleri mide asidini değiştirerek posakonazolün kendi emilimini bozar. Çeldiricilerin hiçbiri CYP3A4 ile anlamlı etkileşmez: penisilin G ve seftriakson büyük ölçüde değişmeden böbrekten atılır, metformin metabolize edilmeden atılır, sotalol da karaciğerde yıkılmaz.
+
+=== 2023-24-17
+E: Yalnız oral + invazif aspergilloz ve mukormikoz + P-gp substratı + CYP3A4 inhibitörü + triazol = POSAKONAZOL.
+E doğru. Dört ipucunun birleştiği tek ilaç posakonazoldür: en geniş etki alanlı azoldür, yalnız ağızdan kullanılır (tablet ve süspansiyon), yağlı yemekle emilimi artar ve mukormikoz etkenlerine karşı önemli etkinliği olan tek azoldür. Çeldiriciler başka sınıflardandır: rezafungin ve mikafungin ekinokandindir (yalnız damar içi), butenafin topikal allilamindir, albakonazol ise yeni bir triazol olmakla birlikte mukormikoz etkinliğiyle tanımlanmaz.
+
+=== 2023-24-20
+E: Onikomikozda oral kullanılan, karaciğerde aktif biçimine dönüşen ön ilaç: FOSRAVUKONAZOL.
+B doğru. "Fos-" öneki, suda çözünürlüğü artırmak için fosfat eklenmiş ön ilaç biçimini gösterir; fosravukonazol vücutta ravukonazole dönüşerek etki eden bir triazoldür ve tırnak mantarında ağızdan kullanılır. Öteki seçeneklerdeki adlar (fosanidilafungin, foskaspofungin, fosvorikonazol, fosposakonazol) bu biçimde kullanılan ilaçlar değildir; ekinokandinler (anidulafungin, kaspofungin) zaten yalnız damar içine verilir ve ön ilaç biçimleri onikomikoz tedavisinde yer almaz.
+
+=== 2019-4
+E: Gonadal hormon sentezini inhibe ederek libido kaybı, menstrüasyon düzensizliği ve jinekomasti yapan antifungal: KETOKONAZOL.
+2019 S4 B ve 2021 S41 aynı ilacı sorar. Azoller mantarın 14-α-demetilazını inhibe eder; bu enzim sitokrom P450 ailesindendir. Ketokonazolün seçiciliği düşük olduğu için insanın gonadal ve adrenal steroid sentezindeki P450 enzimlerini de bloke eder: testosteron ve kortizol yapımı azalır, sonuçta libido kaybı, impotans, adet düzensizliği ve erkeklerde jinekomasti görülür. Yeni triazoller bu yan etkiyi taşımaz; itrakonazol ve flukonazol steroid sentezini etkilemez. Çeldiriciler ayrı sınıflardandır: flusitozinin yan etkisi kemik iliği baskılanması, amfoterisin B'ninki nefrotoksisite, kaspofunginin elektrolit düşüklüğü, naftifin ise topikal bir allilamindir.
+
+=== 2021-45
+E: En geniş terapötik indeksli, BOS'a iyi geçen, steroid sentezini etkilemeyen azol: FLUKONAZOL.
+Flukonazolün üç özelliği birlikte verildiğinde başka bir azol uymaz. Terapötik indeksi en geniş olan azoldür (toksik doz ile etkili doz arasındaki açıklık fazladır); BOS/serum oranı 0,7'nin üzerindedir, oysa ketokonazolde 0,1'in, itrakonazolde 0,01'in altındadır; testosteron, östrojen ve kortizol sentezini inhibe etmez. Ek olarak karaciğer mikrozomal enzimlerine en az dokunan azoldür ve %90'ı böbrekten atılır. Ağızdan biyoyararlanımı yüksektir ve besinden ya da mide asidinden etkilenmez.
+
+=== 2019-7
+E: Kandidiyazis ile kriptokok ve koksidioid menenjit tedavisinde ilk tercih: FLUKONAZOL.
+Sorudaki üç tablonun ortak noktası merkezî sinir sistemi ve *Candida*'dır: flukonazol BOS'a iyi geçtiği ve bu etkenlere etkili olduğu için ilk tercih olabilir. Mukokutanöz kandidozda da en yaygın kullanılan ajandır. Kriptokok menenjitinde başlangıç tedavisi amfoterisin B + flusitozin kombinasyonudur; flukonazol idame (ve koksidioid menenjitte uzun süreli) tedavide kullanılır. İtrakonazol ve ketokonazol BOS'a geçmediği için menenjitte yeri yoktur.
+
+=== 2019-5
+E: Ekinokandinler EN YENİ antifungal sınıftır ve YALNIZ damar içine verilir.
+E yanlış olduğu için doğru seçenektir; iki hata birden içerir. Ekinokandinler (kaspofungin, mikafungin, anidulafungin, rezafungin) 2000'li yıllarda kullanıma girmiştir, oysa amfoterisin B 1950'lerden beri kullanılmaktadır; ayrıca sindirim kanalından emilmedikleri için yalnız damar içine infüzyonla verilirler. Öteki seçenekler doğrudur: amfoterisin B ergosterole irreversibl bağlanarak geçirgenliği artırır (A); flusitozin DNA ve RNA sentezini inhibe eder ve amfoterisin B ile sinerjiktir (B); azoller ergosterol sentezini inhibe ederek seçici etki gösterir (C); azoller CYP450 ile etkileşir ve siklosporin, fenitoin gibi ilaçların düzeyini yükseltir (D).
+
+=== 2023-24-18
+E: Oral (tablet) ve topikal (krem) kullanılabilen allilamin: TERBİNAFİN.
+C doğru. Terbinafin allilamin yapısındadır, skualen epoksidazı inhibe ederek ergosterol sentezini engeller ve griseofulvinden farklı olarak fungisidaldir. Keratofiliktir: deri, tırnak ve yağ dokusunda birikir, bu yüzden onikomikozun tedavisinde öne çıkar; terminal yarı ömrü 200-400 saat olacak kadar uzundur, çünkü dokudan yavaş yavaş yeniden salınır. Çeldiriciler başka sınıflardandır: nistatin polien, klotrimazol imidazol, tolnaftat kendine özgü topikal bir ajan, rezafungin ise ekinokandindir. Naftifin ve butenafin de allilamindir ama yalnız topikal kullanılır.
+
+=== 2021-40
+E: Griseofulvin FUNGİSTATİKTİR ve karaciğer enzimlerini İNDÜKLER (inhibe etmez).
+Sorudaki yanlış ifade iki hata içerir. Griseofulvin tübüline bağlanıp mikrotübül işlevini bozarak mantar mitozunu durdurur; bu fungistatik bir etkidir, hücreyi öldürmez. İkincisi, griseofulvin güçlü bir CYP3A4 indükleyicisidir: fenobarbital, statinler, takrolimus, klaritromisin, eritromisin, nifedipin, midazolam ve varfarin gibi ilaçların yıkımını hızlandırıp kan düzeylerini düşürür. Ayrıca alkolle disülfiram benzeri tepki yapar, karaciğer yetmezliğinde kontrendikedir ve gebelik kategorisi X'tir. Buna karşılık terbinafin fungisidaldir ve ketokonazol enzim inhibitörüdür; karıştırılan noktalar bunlardır.
+
+=== 2022-23-32
+C: @Şıklar soru dosyasında yok
+E: İlaçlar kan-beyin bariyerini yağda çözünürlük, küçük molekül ağırlığı ve serbest (proteine bağlanmamış) olma koşullarıyla geçer; dışa atım pompaları geçişi azaltır.
+Sorunun şıkları çıkmış soru dosyasında yer almadığı için anahtar belirlenemiyor; konu Notlar'da kaydedilmiştir. Bilinmesi gerekenler şunlardır: beyin kılcallarının endoteli sıkı bağlantılarla perçinlidir ve pencerelenme (fenestra) yoktur, bu yüzden küçük ve yağda çözünen maddeler pasif difüzyonla geçer. Glukoz ve aminoasitler özgül taşıyıcılarla (kolaylaştırılmış difüzyon) taşınır. Proteine bağlı ilaç geçemez; yalnız serbest kısım geçer. P-glikoprotein gibi dışa atım pompaları geçen ilacı kana geri atar. İltihapta bariyer gevşediği için geçiş artar. Antifungallerde karşılığı: flukonazol, flusitozin ve vorikonazol geçer; itrakonazol, ketokonazol ve ekinokandinler geçmez; amfoterisin B zayıf geçtiği için kriptokok menenjitinde intratekal verilebilir.
+
+=== 2022-23-48
+E: BOS'un osmolaritesi plazmayla EŞİTTİR; sodyum yüksekliğine bağlı bir osmolarite artışı yoktur.
+A yanlış olduğu için doğru seçenektir. BOS plazmanın basit bir süzüntüsü değildir; koroid pleksusta etkin taşımayla üretilir ve bileşimi öngörülebilir biçimde farklıdır. Sodyum yoğunluğu plazmayla hemen hemen aynıdır ve osmotik basınç plazmanınkine eşittir (D seçeneği bunu söyler, A ile çelişir; soruda birbirini dışlayan iki ifadenin bulunması da ipucudur). Doğru farklar şunlardır: klor plazmadan yaklaşık %15 yüksek (B), potasyum yaklaşık %40 düşük (C), glukoz yaklaşık %30 düşük (E). Protein düzeyi de çok düşüktür; bu nedenle BOS'a geçen ilaç büyük ölçüde serbest hâlde bulunur.
+
+=== 2026-26
+E: β-glukan sentezi = KASPOFUNGİN; lanosterol → ergosterol bloğu = İTRAKONAZOL; mikrotübül inhibisyonu = GRİSEOFULVİN.
+E doğru. Üç boşluk üç ayrı hedefi sorar. β(1-3)-glukan sentaz hücre duvarının enzimidir ve ekinokandinlerin (kaspofungin, mikafungin, anidulafungin, rezafungin) hedefidir. Lanosterolün ergosterole dönüşümünü sağlayan 14-α-demetilaz azollerin hedefidir; itrakonazol bir triazoldür. Mikrotübül işlevini bozarak mitozu durduran tek antifungal griseofulvindir. Çeldiricilerdeki eşleştirmeler yanlıştır: amfoterisin B ve nistatin hazır ergosterole bağlanır (glukan sentezine dokunmaz), flusitozin timidilat sentazı inhibe eder, terbinafin skualen epoksidazı inhibe eder, ketokonazol ve mikonazol de azoldür ama mikrotübülle ilgileri yoktur.
+
+=== 2026-27
+E: Triazol = İTRAKONAZOL; imidazol = KETOKONAZOL; allilamin = NAFTİFİN.
+B doğru. Azoller iki alt gruba ayrılır: imidazoller (ketokonazol, mikonazol, klotrimazol, tiokonazol) ve triazoller (itrakonazol, flukonazol, vorikonazol, posakonazol ve yeni olanlar: fosravukonazol, ravukonazol, albakonazol, efinakonazol). Allilaminler ayrı bir sınıftır ve skualen epoksidazı inhibe eder: terbinafin, naftifin, butenafin. Çeldiricilerin yanlışları şunlardır: flukonazol ve vorikonazol triazoldür, imidazol değildir; tiokonazol imidazoldür, triazol değildir; nistatin polien bir antifungaldir, allilamin değildir; butenafin allilamindir ama A seçeneğindeki ilk iki eşleştirme yanlıştır.
+
+=== 2022-23-30
+E: En geniş etki alanlı azol POSAKONAZOL; mukormikoza etkili tek azol posakonazol; SSS'ye geçişi çok iyi olan FLUKONAZOL.
+A doğru. Üç boşluk posakonazol ve flukonazolün ayırt edici özelliklerini sorar. Posakonazol yağlı yemekle birlikte alındığında emilimi artan, yalnız ağızdan kullanılan ve etki alanı en geniş olan azoldür; mukormikoz (Rhizopus, Mucor) etkenlerine karşı önemli etkinliği olan tek azoldür. Flukonazol ise BOS/serum oranı 0,7'nin üzerinde olduğu için fungal menenjitte kullanılır. Çeldiricilerdeki hatalar: amfoterisin B bir azol değildir, itrakonazol ve ketokonazol BOS'a geçmez, psöriyazis ve akne vulgaris mantar hastalığı değildir.
+
+=== 2022-23-31
+E: Griseofulvin ve terbinafin, mukokutanöz enfeksiyonlarda ağızdan kullanılan sistemik antifungallerdir.
+B doğru. Her ikisi de keratine yerleşir ve deri, saç, tırnak enfeksiyonlarında ağızdan verilir; farkları mekanizma (mikrotübül / skualen epoksidaz) ve etki biçimidir (fungistatik / fungisidal). Öteki seçenekler yanlıştır: amfoterisin B yaşamı tehdit eden sistemik mikozlarda damar içine verilir, yalnız topikal bir ilaç değildir (A); amfoterisin B serum proteinlerine %90'dan fazla, yani yüksek oranda bağlanır (C); flusitozin sitozin permeazı inhibe etmez, bu enzim sayesinde hücreye girer ve etkisi timidilat sentaz inhibisyonuyla, fungistatik biçimdedir (D); flusitozin ağırlıklı olarak böbrekten atıldığı için böbrek işlev bozukluğunda doz ayarlaması zorunludur, bu bir üstünlük değil kısıtlılıktır (E).
+
+=== 2022-23-33
+E: Flukonazol 14-α-demetilaz inhibisyonu ile ergosterol sentezini engeller.
+B doğru. Bütün azollerin ortak mekanizması budur; flukonazol bir triazoldür. Öteki seçeneklerin yanlışları şunlardır: azoller amfoterisin B ile birlikte kullanılmamalıdır, çünkü ergosterol yapımını durdurup polienin bağlanacağı hedefi azaltırlar, yani antagonizma beklenir (A); lipozomal amfoterisin B'nin amacı zaten yan etkileri azaltmaktır, en sık sorun kemik iliği toksisitesi değil standart biçimdeki nefrotoksisitedir (C); atılım yolları terstir, ketokonazol karaciğerden, flukonazolün %90'ı böbrekten atılır (D); itrakonazol ve posakonazol CYP450'yi güçlü biçimde etkiler, bu yüzden fenitoin ve varfarin kullananlarda tercih edilmez, tam tersi dikkat gerektirir (E).
+
+=== 2022-23-45
+E: Doğru olanlar I ve II'dir: ergosterol mantara özgü bir hedeftir ve terbinafin skualen epoksidazı inhibe eder.
+C doğru. I doğrudur: ergosterol mantar zarının ana sterolüdür, memeli zarında kolesterol bulunur; bu fark antifungal ilaçların en çok kullanılan hedefidir. II doğrudur: terbinafin bir allilamindir ve ergosterol yolunun erken basamağındaki skualen epoksidazı bloke eder. III yanlıştır: ketokonazol ve flukonazol gibi azoller β-glukan sentazı değil, 14-α-demetilazı inhibe eder. IV yanlıştır: kaspofungin ve anidulafungin gibi ekinokandinler 14-α-demetilazı değil, β(1-3)-glukan sentazı inhibe eder. III ve IV'teki hata aynıdır: azollerle ekinokandinlerin hedefleri birbiriyle değiştirilmiştir.
+
+=== 2021-35
+E: Azoller β(1-3)-glukan sentezini değil, 14-α-demetilaz üzerinden ERGOSTEROL sentezini inhibe eder.
+Sorudaki yanlış ifade, azollerle ekinokandinlerin hedeflerini birbirine karıştırır. β(1-3)-glukan hücre duvarının polisakkaritidir ve onu ören enzimi bloke eden sınıf ekinokandinlerdir (kaspofungin, mikafungin, anidulafungin, rezafungin); insanda hücre duvarı bulunmadığı için bu sınıf en seçici antifungallerdir. Azoller ise hücre zarına yöneliktir: lanosterolü ergosterole çeviren 14-α-demetilazı inhibe ederler, zar geçirgenliği bozulur ve üreme durur. Bu eşleştirme hatası sınavda birden çok yıl sorulmuştur (2021 S35, 2022-23 S45'in III. öncülü).

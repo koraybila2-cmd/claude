@@ -1,0 +1,380 @@
+# 13 | Antifungal ilaçlar | s13
+@KANCA Bakteriyi öldürmek görece kolaydır: bakteri hücresi bizimkine hiç benzemez. Mantar ise bizim gibi ökaryottur; çekirdeği, mitokondrisi, ribozomu bizimkine benzer. Bu yüzden antifungal ilaç geliştirmek, aynı evin içinde yalnız bir odayı yakmaya benzer. Bu bölüm, hangi küçük farkların ilaç hedefi yapıldığını ve her ilacın bu farkı nasıl kullandığını anlatır. || Antifungal ilaçlar sunumu
+@KAVRAMLAR
+Mikoz | Mantar enfeksiyonu.
+Fungisidal | Mantarı öldüren etki.
+Fungistatik | Mantarın çoğalmasını durduran, ama öldürmeyen etki.
+Ergosterol | Mantar hücre zarının ana sterolü; insanda karşılığı kolesteroldür.
+Lanosterol | Ergosterolün son basamaktan bir önceki öncülü.
+14-α-demetilaz | Lanosterolü ergosterole çeviren, sitokrom P450 ailesinden mantar enzimi.
+Skualen epoksidaz | Skualeni skualen epoksite çeviren, ergosterol yolunun erken enzimi.
+β(1-3)-glukan | Mantar hücre duvarının ana polisakkariti; insanda yoktur.
+Keratofilik | Deri, saç ve tırnaktaki keratine yerleşme eğilimi.
+Terapötik indeks | Toksik doz ile etkili doz arasındaki açıklık; genişse ilaç güvenlidir.
+Biyoyararlanım | Ağızdan alınan ilacın dolaşıma değişmeden geçen oranı.
+Ön ilaç (pro-drug) | Vücutta etkin biçime dönüşen, kendisi etkisiz ilaç.
+CYP450 | Karaciğerde ilaçları metabolize eden enzim ailesi; inhibisyonu öteki ilacın kan düzeyini yükseltir, indüksiyonu düşürür.
+P-glikoprotein | Hücreden ilaç dışarı atan pompa; substratı olan ilaçların emilimini ve dokuya geçişini azaltır.
+İntratekal | İlacın doğrudan beyin-omurilik sıvısına verilmesi.
+Mikotoksin | Mantarların besinlerde ürettiği, insana zehirli ikincil metabolit.
+@/KAVRAMLAR
+
+## 13.1 Mantar enfeksiyonları ve ilacın hedefi
+### Neden antifungaller antibakteriyellerden daha toksik?
+Bakteri prokaryottur: çekirdeği yoktur, ribozomu farklıdır, hücre duvarı peptidoglikandan yapılıdır. Bu yapıların hiçbiri insanda bulunmaz, bu yüzden antibakteriyel ilaç "yalnız onda olan"ı vurabilir.
+
+Mantar ise insan gibi ökaryottur. ==Bu yüzden antifungal ilaçlar **antibakteriyellere göre daha az seçici ve genellikle daha toksiktir.**== Elde kalan fark azdır ve ilaçların tamamı bu birkaç farkı kullanır:
+
+|= Mantar ile insan hücresi arasındaki kullanılabilir farklar
+|% 30 35 35
+| Yapı | Mantarda | İnsanda
+| **Hücre duvarı** | ==Kitin + **β(1-3)-glukan**== | ==**Yoktur**==
+| **Zar sterolü** | ==**Ergosterol**== | ==**Kolesterol**==
+| **Sitozin permeaz** | ==Vardır (flusitozini içeri alır)== | ==**Yoktur**==
+| **Mikrotübül duyarlılığı** | Griseofulvine duyarlı | Duyarlı değil
+
+@SEKIL antifungal_hedef | İlaç sınıflarının mantar hücresindeki hedefleri.
+
+### Mantar enfeksiyonları neden artıyor?
+Mantar hastalıkları kronik seyreder ve ==**antibakteriyel ilaçlardan etkilenmez.**== Son yıllarda artışlarının nedeni mantarın değişmesi değil, konağın değişmesidir: kanser tedavisi, organ nakli, HIV enfeksiyonu ve uzun süreli geniş etkili antibiyotik kullanımı bağışıklığı baskılayarak kriptokok menenjiti ve aspergilloz gibi fırsatçı enfeksiyonların önünü açar.
+
+Sağlam deride doğal bir antifungal bulunur: ==**sebum**, asidik yağ yapısıyla mantar üremesini baskılar.==
+
+### Üç enfeksiyon derinliği, üç ilaç yaklaşımı
+1. **Yüzeyel (dermatofitoz):** deri, saç, tırnak. Etkenler *Trichophyton, Epidermophyton, Microsporum,* *Malassezia furfur* (pitiriyazis versikolor) ve *Candida*. Çoğunlukla topikal, gerekirse oral sistemik ilaç (griseofulvin, terbinafin).
+2. **Subkutan:** travmayla bulaşır; *Sporothrix schenckii* (sporotrikoz), kromoblastomikoz ve miçetoma etkenleri.
+3. **Sistemik:** bağışıklığı baskılanmış hastada ya da solunum yoluyla; *Histoplasma, Blastomyces, Coccidioides, Aspergillus, Cryptococcus, Candida* ve mukormikoz etkenleri (*Rhizopus, Mucor*). Damardan ya da ağızdan sistemik ilaç gerekir.
+
+## 13.2 Mikotoksinler
+Mikotoksin, mantarların **besin üzerinde** ürettiği ve insanı ilaçla değil yemekle zehirleyen ikincil metabolittir. Enfeksiyon değil, zehirlenmedir; bu yüzden antifungal tedavisi yoktur, korunma besin denetimiyle olur.
+
+|= Önemli mikotoksinler
+|% 22 26 52
+| Toksin | Üreten küf | Etkisi
+| ==**Aflatoksin B1**== | *Aspergillus flavus, A. parasiticus* | ==**Mutajen + teratojen + karsinojen etkisi en güçlü olan mikotoksindir**==; karaciğer kanseri, akut aflatoksikoz. Hububat, kuruyemiş, baharat
+| Aflatoksin M1 | Aynı küflerin B1'inin hayvanda dönüşmüş biçimi | Sütte bulunur; B1'den daha zayıf etkilidir
+| Sterigmatosistin | *A. versicolor, A. nidulans* | Karsinojen etkisi güçlü
+| Okratoksin A | *A. ochraceus, Penicillium viridicatum* | Balkan endemik nefropatisi; teratojen (+), karsinojen (+), mutajen (−)
+| Patulin | *P. patulum* | Meyve suyunda; karaciğer hasarı, karsinogenez
+| Trikotesenler | *Fusarium* türleri | Alimenter toksik alöki, akut toksikoz
+| Zearalenon | *Fusarium graminearum* | Östrojenik etki
+| Ergot alkaloidleri | *Claviceps purpurea* | Ergotizm (damar büzülmesi, gangren)
+| Sitreoviridin | *P. citreoviride* | Kardiyak beriberi
+
+==Aflatoksin B1'in sınavdaki yeri nettir: mutajen, teratojen ve karsinojen etki **üçünde birden** en yüksek olan mikotoksindir;== B2, G1, G2 ve M1 aynı ailedendir ama etkileri daha zayıftır.
+
+## 13.3 Polienler: amfoterisin B ve nistatin
+### Etki mekanizması
+Polienler ergosterol **sentezini** engellemez; ==**zarda hazır bulunan ergosterole doğrudan ve geri dönüşümsüz (irreversibl) bağlanır.**== Bağlanan ilaç molekülleri yan yana dizilip zarda bir **por (delik)** oluşturur. Delikten potasyum ve öteki iyonlar dışarı kaçar, hücre içi dengesi bozulur ve mantar ölür. Etkinin hızlı ve **fungisidal** olmasının nedeni budur: sentezin durmasını beklemek gerekmez.
+
+İnsan zarındaki kolesterol ergosterole benzer; ilaç ona da bir miktar bağlanır. ==Amfoterisin B'nin yüksek toksisitesinin kaynağı tam olarak budur.==
+
+### Amfoterisin B
+*Streptomyces nodosus*'tan elde edilen polien makroliddir.
+
+- ==**En geniş etki alanlı fungisidal ilaçtır**==: *Aspergillus, Candida, Cryptococcus neoformans, Histoplasma capsulatum.* Doza ve türün duyarlılığına göre fungistatik ya da fungisidal davranır. Dermatofitlere etkisi yoktur; yüzeyel tinea tedavisinde yeri yoktur.
+- **Veriliş:** Yavaş damar içi infüzyonla. ==Sindirim kanalından az emilir;== ağızdan verilişi yalnız sindirim kanalındaki mantar için işe yarar.
+- ==**Serum proteinlerine %90'dan fazla bağlanır**== ve yarılanma ömrü ~15 gündür.
+- ==**Atılımı ağırlıklı olarak böbrektendir; karaciğer yetmezliğinde doz ayarlaması gerekmez.**==
+- ==**Merkezî sinir sistemine geçişi zayıftır; kriptokok menenjitinde intratekal kullanımı vardır.**== (13.10)
+- **Lipozomal biçim:** İlacın lipit örtüyle kaplanmış hâlidir; nefrotoksisite ve infüzyon tepkileri azalır, doku geçişi iyileşir.
+
+**Yan etkiler:** ==**Nefrotoksisite en sık görülenidir**== (glomerül filtrasyon hızında düşüş, ==**hipokalemi**== ve hipomagnezemi). Akut infüzyon tepkisi (ateş, titreme, hipotansiyon, baş ağrısı), anemi, bulantı-kusma-ishal görülür. ==Günlük toplam doz **1,5 mg/kg**'ı aştığında ölümcül kardiyak ya da kardiyorespiratuvar arrest riski vardır.==
+
+**Etkileşimler:** Aminoglikozit ve siklosporin gibi nefrotoksik ilaçlarla böbrek hasarı riski artar; kortikosteroid ve diüretikler elektrolit bozukluğunu derinleştirir; flusitozinle sinerjiktir ama onun toksisitesini artırabilir.
+
+**Direnç:** Zar ergosterol yoğunluğunun düşmesi (*Candida lusitaniae,* *Pseudallescheria boydii*) ya da ilacın hedefe ilgisini azaltan yapısal değişiklik.
+
+### Nistatin
+Aynı polien makrolid yapıdadır ve aynı biçimde por açar. Farkı eczacılıkta değil, emilimindedir: ==**sindirim kanalından, deriden ve vajenden emilmez.**== Bu yüzden ==**sistemik olarak kullanılamaz;**== yalnız temas ettiği yüzeyde etki eder. Pomat, vajinal ovül ve ağız süspansiyonu biçiminde bulunur; ağız pamukçuğu, vajinal kandidoz ve deri kandidozunda kullanılır.
+
+## 13.4 Flusitozin
+@SEKIL flusitozin_yolu | Flusitozinin mantar hücresi içinde etkin biçime dönüşmesi.
+
+Flusitozin (5-florositozin, 5-FC) dolaşımda zararsızdır. Seçiciliği tek bir ayrıntıya dayanır: ==**mantarda bulunan, insan hücresinde bulunmayan sitozin permeaz enzimi ilacı hücre içine alır.**== İçeride sitozin deaminaz onu **5-florourasile (5-FU)** çevirir, 5-FU da **FdUMP**'ye dönüşür. ==**FdUMP timidilat sentazı inhibe eder;**== timidin yapılamayınca DNA sentezi durur; ayrıca RNA'ya yanlış baz girerek protein yapımı bozulur. Etki **fungistatiktir.**
+
+Sınavda sık karışan nokta şudur: ==flusitozin sitozin permeazı **inhibe etmez**; tam tersine bu enzim sayesinde hücreye **girer.**==
+
+**Özellikleri:**
+- Etki alanı amfoterisin B'den çok daha dardır: ciddi *Candida* enfeksiyonları ve kriptokokkoz (amfoterisin B ile birlikte), kromomikoz.
+- Ağızdan iyi emilir (>%90), damar içine de verilebilir. ==**Proteine az bağlanır ve BOS dahil bütün sıvı bölmelerine iyi geçer.**==
+- Yarılanma ömrü 3-4 saattir; ==**ağırlıklı olarak böbrekten atılır, bu yüzden böbrek yetmezliğinde doz ayarlaması gerekir**== (yoksa düzeyi yükselir ve toksisite görülür).
+- **Yan etkileri:** ==**kemik iliği baskılanması (miyelosupresyon)**==, iştahsızlık, ishal, kusma, psikoz.
+
+==**Amfoterisin B ile neden birlikte verilir?**== Amfoterisin B zarda por açınca flusitozin hücreye daha kolay girer: etki **sinerjiktir** ve tek başına hızla gelişen flusitozin direnci azalır.
+
+==**Flusitozin yüzeyel mantar enfeksiyonunda kullanılmaz.**== Tinea pedis gibi bir dermatofitozda terbinafin, mikonazol, ketokonazol ve tolnaftat kullanılır; flusitozinin dermatofitlere etkisi yoktur ve sistemik toksisitesi yüzeyel bir hastalık için kabul edilemez.
+
+## 13.5 Azoller: ortak özellikler
+@SEKIL ergosterol_yolu | Ergosterol sentez yolu ve ilaçların bloke ettiği basamaklar.
+
+### Mekanizma
+Azoller mantarın ==**14-α-demetilaz**== enzimini bloke eder. Bu enzim lanosterolü ergosterole çevirir. Bloke edilince ==**ergosterol yapılamaz**==, zarın geçirgenliği bozulur ve hücre büyümesi durur. Enzim sitokrom P450 ailesindendir; azollerin mantar enzimine ilgisi insan enzimine olandan yüksektir, seçicilik buradan gelir — ama bu ilgi tam değildir ve aşağıdaki etkileşimlerin kaynağıdır.
+
+==Azoller β(1-3)-glukan sentazı **inhibe etmez**; o ekinokandinlerin hedefidir.== Bu, sınavda en sık kurulan yanlış eşleştirmedir.
+
+### İki alt grup
+- ==**İmidazoller:** ketokonazol, mikonazol, klotrimazol, tiokonazol.==
+- ==**Triazoller:** itrakonazol, flukonazol, vorikonazol, posakonazol; ön ilaç olan fosravukonazol, ravukonazol, albakonazol, efinakonazol.==
+
+Ayrım ezber gibi görünür ama işe yarar: triazoller daha yeni, daha seçici ve insan P450'sini daha az etkileyen ilaçlardır.
+
+### Etki alanı, direnç, yan etkiler
+**Etki alanı:** *Candida, Cryptococcus neoformans,* endemik mikozlar (blastomikoz, koksidioidomikoz, histoplazmoz), dermatofitler ve *Aspergillus.* Amfoterisin B'ye dirençli etkenlerde de kullanılabilirler.
+
+**Direnç:** 14-α-demetilaz geninde mutasyon, enzimin aşırı üretimi ya da ilacın hücreden dışarı atımının (efflux) artması.
+
+**Yan etkiler:** Azoller görece az toksiktir. En sık görülen yakınmalar sindirim sistemine aittir. Tümü karaciğer enzimlerinde bozukluk, seyrek olarak hepatit yapar. ==**CYP450 enzimlerini etkiledikleri için siklosporin, fenitoin ve varfarin gibi ilaçların serum düzeyini yükseltip toksisiteye yol açarlar.**== Antiandrojenik etkiler (impotans, jinekomasti, libido kaybı) özellikle ketokonazolde belirgindir.
+
+==**Azoller amfoterisin B ile birlikte kullanılmamalıdır.**== Nedeni mekanizmanın kendisidir: azol ergosterol yapımını durdurur, amfoterisin B ise bağlanacak ergosterol arar. Hedef azalınca polienin etkisi düşer; yani sinerji değil **antagonizma** beklenir.
+
+## 13.6 Azoller: tek tek ilaçlar
+|= Azollerin farmakokinetiği (sunumdaki tablo)
+|% 20 20 20 20 20
+| İlaç | BOS/serum | Yarı ömür | Atılım | Veriliş
+| Ketokonazol | ==< 0,1== | 7-10 saat | Karaciğer | Oral
+| İtrakonazol | ==< 0,01== | 24-42 saat | Karaciğer | Oral, IV
+| Flukonazol | ==> 0,7== | 22-31 saat | ==Böbrek== | Oral, IV
+| Vorikonazol | İyi | 6 saat | Karaciğer | Oral, IV
+| Posakonazol | Düşük | 25 saat | Karaciğer (feçes) | ==Yalnız oral==
+
+### Ketokonazol (imidazol)
+Geniş etki alanlıdır; histoplazmoz, koksidioidomikoz, blastomikoz ve kandida enfeksiyonlarında kullanılmıştır. Ayırt edici özelliği yan etkisidir: ==**insandaki steroid sentez enzimlerini de inhibe eder; menstrüasyon düzensizliği, libido kaybı, impotans ve erkeklerde jinekomasti yapar.**== Bunun nedeni, 14-α-demetilaz inhibisyonunun insanın gonadal ve adrenal steroid sentezindeki P450 enzimlerine taşmasıdır. Ayrıca hepatotoksiktir, ==**güçlü CYP3A4 inhibitörüdür**==, torsade de pointes yapabilir (terfenadin ve astemizolle birlikte kontrendikedir) ve gebelikte kontrendikedir.
+
+### İtrakonazol (triazol)
+Geniş etki alanlıdır. ==**BOS'a geçişi çok zayıftır**== (BOS/serum < 0,01), bu yüzden fungal menenjitte kullanılmaz. ==Steroid sentezini etkilemez, antiandrojenik etki yapmaz;== ilaç metabolizmasına etkisi ketokonazolden çok daha azdır. Plazma proteinlerine %99'dan fazla bağlanır. ==**Histoplazma ve blastomikozda seçilecek azoldür**==; dermatofitoz ve onikomikozda yaygın kullanılır. Karaciğerden atıldığı için böbrek yetmezliğinde doz ayarı gerekmez.
+
+### Flukonazol (triazol)
+Sınavda en çok sorulan azoldür, çünkü bir dizi "en" taşır:
+- ==**Azoller arasında en geniş terapötik indekse sahiptir.**==
+- ==**BOS'a ötekilere göre iyi geçer**== (BOS/serum > 0,7); ==**kandidiyazis ile kriptokok ve koksidioid menenjitlerinde ilk tercih olabilir.**== Mukokutanöz kandidozda en yaygın kullanılan ajandır.
+- ==**Testosteron, östrojen ve kortizol sentezini inhibe etmez**== (ketokonazolün tersine).
+- ==**Hepatik mikrozomal enzimler üzerinde en az etkisi olan azoldür**== ve ==**%90'ı böbrekten atılır.**==
+- Ağızdan biyoyararlanımı yüksektir ve besinden, mide asidinden etkilenmez.
+- Uzun süreli kullanımda geri dönüşümlü saç dökülmesi yapabilir.
+
+### Vorikonazol (triazol)
+Ağızdan emilimi iyidir. ==***Candida* ve invazif aspergillozda tercih edilir; invazif aspergillozda amfoterisin B'den daha etkili ve daha az toksiktir.**== CYP2C9, CYP3A4 ve CYP2C19'u inhibe eder (CYP2C19 polimorfizmi nedeniyle bazı hastalarda düzeyi değişir); varfarin, metotreksat, siklosporin ve takrolimus dozları azaltılır. Kemik iliği baskılanması, tiroit bozuklukları ve QT uzaması yapabilir.
+
+### Posakonazol (triazol)
+- ==**En geniş etki alanlı azoldür.**==
+- ==**Yalnız ağızdan kullanılır; yağlı yemekle alındığında emilimi artar.**==
+- ==**Mukormikoz etkenlerine karşı önemli etkinliği olan tek azoldür.**== Ayrıca invazif aspergilloz, koksidioidomikoz ve orofaringeal kandidozda kullanılır.
+- ==**Güçlü CYP3A4 inhibitörüdür ve P-glikoprotein substratıdır.**== Birlikte verildiğinde etkisi ve metabolizması önemli ölçüde değişen ilaçlar: ==**fenitoin, efavirenz**==, proton pompası inhibitörleri, H2 reseptör blokerleri, fluoksetin, sertralin, takrolimus, siklosporin. Bu liste rastgele değildir: hepsi CYP3A4 üzerinden işlenir ya da mide asidini değiştirerek posakonazolün emilimini bozar. Penisilin G, seftriakson, metformin ve sotalol bu yoldan geçmez, bu yüzden etkilenmez.
+- Çoğunlukla dışkıyla atılır; karaciğer ve böbrek yetmezliğinde doz ayarı gerekmez. Yan etkileri: nötropeni, hipomagnezemi, hipokalemi, parestezi, hipertansiyon, karaciğer enzim yüksekliği.
+
+### Ön ilaç triazoller
+==**Fosravukonazol**, onikomikozda ağızdan kullanılan bir **ön ilaçtır**: kendisi etkisizdir, karaciğerde ravukonazole dönüşerek etki eder.== Adının başındaki "fos-" fosfat ekini, yani suda çözünürlüğü artıran ön ilaç biçimini gösterir. Albakonazol ve efinakonazol de yeni triazollerdir. (Soruda geçen "fosanidilafungin, foskaspofungin, fosvorikonazol, fosposakonazol" adları bu biçimde kullanılan ilaçlar değildir.)
+
+## 13.7 Ekinokandinler
+==**Kaspofungin, mikafungin, anidulafungin ve rezafungin**== antifungal sınıfların ==**en yenisidir**== ve ==**yalnız damar içine infüzyonla**== kullanılır.
+
+**Mekanizma:** ==**β(1-3)-glukan sentazı inhibe ederler.**== Bu enzim hücre duvarının ana iskeletini örer; bloke edilince duvar dayanıklılığını yitirir, hücre iç basıncına dayanamaz ve patlar. ==**İnsanda hücre duvarı bulunmadığı için bu sınıf en seçici ve en az toksik antifungallerdir.**==
+
+**Kullanım:** Sıklıkla *Candida* ve *Aspergillus* enfeksiyonlarında.
+
+- **Kaspofungin:** Proteine yüksek oranda bağlanır, sindirim kanalından emilmez, yarı ömrü 9-11 saattir. Dar etki alanlı ama güçlü fungisidaldir. Ateşli nötropenik hastada, özofagus kandidozunda ve öteki ilaçların yetersiz kaldığı invazif aspergillozda onaylıdır. Potasyum ve magnezyum düzeyini düşürebilir, siklosporin düzeyini yükseltir.
+- **Mikafungin:** Derin invazif kandidoz tedavisinde; nötropenik hastalarda, kök hücre nakli alıcılarında ve AIDS hastalarında özofagus kandidozu tedavisi ile invazif kandidoz profilaksisinde onaylıdır. *Aspergillus*'a etkilidir. Nifedipin, siklosporin ve sirolimus düzeylerini yükseltebilir.
+
+==Sınavda iki yanlış ifade dolaşır: ekinokandinlerin amfoterisin B'den **önce** kullanılmaya başlandığı (tersi doğrudur, en yeni sınıftır) ve **ağızdan** kullanıldığı (yalnız damar içidir).==
+
+## 13.8 Griseofulvin ve terbinafin
+Bu iki ilaç, deri-saç-tırnak enfeksiyonlarında **ağızdan** verilen sistemik ilaçlardır. Ortak noktaları keratine yerleşmeleri, ayrıldıkları nokta ise mekanizmaları ve öldürücülükleridir.
+
+|= Griseofulvin ile terbinafin
+|% 22 39 39
+| Özellik | Griseofulvin | Terbinafin
+| **Mekanizma** | ==**Tübüline bağlanır, mikrotübül işlevini bozarak mantar mitozunu durdurur**== | ==**Skualen epoksidazı inhibe eder, ergosterol sentezini engeller**==
+| **Etki** | ==**Fungistatik**== | ==**Fungisidal**==
+| **Yapı** | Kendine özgü ("diğer" grubu) | ==**Allilamin**==
+| **Veriliş** | Yalnız oral | ==**Oral (tablet) ve topikal (krem)**==
+| **Keratin** | ==Keratin öncü hücrelerinde birikir== | ==Keratofilik; deri, tırnak ve yağ dokusunda birikir==
+| **Yarı ömür** | ~24 saat | Başlangıç 30 saat, terminal 200-400 saat (dokudan yeniden salınır)
+| **Enzim etkisi** | ==**Güçlü CYP3A4 İNDÜKLEYİCİSİ**== (fenobarbital, statinler, takrolimus, makrolidler, varfarin, midazolam düzeyini düşürür) | Belirgin indüksiyon yok
+| **Özel uyarı** | ==Alkolle disülfiram benzeri tepki; karaciğer yetmezliğinde kontrendike; **gebelik kategorisi X**== | Gebelik kategorisi B
+| **Yeri** | Dermatofitozun sistemik tedavisi; ==itrakonazol ve terbinafin büyük ölçüde yerini almıştır== | Dermatofitoz, özellikle **onikomikoz**
+
+İki noktaya dikkat: ==griseofulvin **fungistatiktir** (fungisidal değil) ve karaciğer enzimlerini **indükler** (inhibe etmez).== Bu iki kelimenin tersine çevrilmesi, sınavda "yanlış olanı seçin" sorusunun tam kalıbıdır.
+
+### Gebelikte antifungaller
+|= Gebelik kategorileri
+|% 25 75
+| Kategori | İlaçlar
+| ==**B**== | ==Amfoterisin B, terbinafin==
+| **C** | Azoller (itrakonazol, vorikonazol, posakonazol, ketokonazol), ekinokandinler (kaspofungin, mikafungin, anidulafungin), flusitozin
+| **D** | Flukonazol (yüksek doz / uzun süreli kullanım)
+| ==**X (kesin kontrendike)**== | ==**Griseofulvin**==
+
+## 13.9 Topikal ilaçlar ve tırnak mantarı
+**Topikal azoller:** En sık kullanılanlar ketokonazol, klotrimazol ve mikonazoldür. ==Klotrimazol ve mikonazol genellikle vulvovajinal kandidozda (4.4) kullanılır;== krem biçimleri tinea corporis, pedis ve cruris gibi dermatofitozlarda işe yarar. Ketokonazolün topikal ve şampuan biçimleri seboreik dermatit ve pitiriyazis versikolorda kullanılır.
+
+**Topikal allilaminler:** ==**Terbinafin, naftifin ve butenafin**== krem biçiminde bulunur; tinea cruris, tinea corporis, onikomikoz ve deri kandidozunda etkilidir. Hepsi skualen epoksidazı inhibe eder.
+
+**Tolnaftat:** Etki mekanizması tam bilinmemekle birlikte skualen epoksidazı inhibe ettiği düşünülür; yüzeyel dermatofitozlarda kullanılır.
+
+**Nistatin:** Topikal polien; ağız, vajina ve deri kandidozunda (13.3).
+
+**Tırnak mantarında kullanılan topikal ajanlar:**
+- **Siklopiroks:** Hidroksipiridon türevidir. ==Ergosterol sentezini **doğrudan** inhibe etmez;== demir ve alüminyum iyonlarını şelatlayarak mantarın enerji üretimini, elektron taşıma sistemini ve peroksidaz-katalaz gibi enzimlerini bozar. Dermatofitlere, *Candida*'ya ve küflere etkilidir.
+- **Tavaborol:** Hücre içi protein sentezini bozarak etki eder.
+- **Amorolfin:** Morfolin türevidir; Δ14-sterol redüktaz ve kolestenol Δ-izomerazı inhibe eder. Ergosterol azalır, yerine ignosterol birikir.
+- **Undesilenik asit:** Çinko tuzu biçiminde, dermatofit enfeksiyonlarında.
+
+## 13.10 Beyne ulaşan antifungal: BOS ve kan-beyin bariyeri
+@SEKIL bos_gecisi | Antifungallerin merkezî sinir sistemine geçişi ve BOS'un plazmadan farkları.
+
+### Bariyer neden bir engel?
+Vücudun çoğu kılcalında endotel hücreleri arasında aralıklar ve pencerelenmeler (fenestra) vardır; ilaç buradan kolayca dokuya sızar. Beyin kılcallarında ise endotel hücreleri ==**sıkı bağlantılarla (tight junction)**== birbirine perçinlidir, pencerelenme yoktur ve dışarıdan perisitler ile astrosit ayakçıkları sarar. Bu yapıya **kan-beyin bariyeri** denir.
+
+Bir ilacın beyne geçişini belirleyen dört etken vardır:
+1. **Yağda çözünürlük:** Zar lipit yapıdadır; yağda çözünen ilaç pasif difüzyonla geçer, iyonize ve suda çözünen ilaç geçemez.
+2. **Molekül büyüklüğü:** Küçük moleküller geçer; ekinokandinler gibi büyük moleküller geçemez.
+3. **Proteine bağlanma:** Yalnız **serbest** ilaç geçer. Proteine %99 bağlanan itrakonazolün BOS'ta bulunmamasının bir nedeni budur.
+4. **Dışa atım pompaları:** P-glikoprotein gibi taşıyıcılar geçen ilacı geri kana atar.
+
+Ayrıca bazı maddeler özgül taşıyıcılarla (glukoz, aminoasitler) taşınır; iltihap varlığında bariyer gevşediği için geçiş artar.
+
+### BOS'un bileşimi plazmadan nasıl ayrılır?
+BOS plazmanın basit bir süzüntüsü değildir; koroid pleksus onu etkin taşımayla üretir. Bu yüzden bileşimi öngörülebilir biçimde farklıdır:
+
+|= BOS ile plazmanın karşılaştırılması
+|% 26 74
+| Özellik | BOS'ta
+| ==**Osmolarite**== | ==**Plazmanınkine yaklaşık eşittir**==
+| ==**Sodyum**== | ==Plazmayla hemen hemen aynıdır; BOS'un osmolaritesini yükselten bir sodyum fazlalığı **yoktur**==
+| ==**Klor**== | ==Plazmadan yaklaşık **%15 yüksek**==
+| ==**Potasyum**== | ==Plazmadan yaklaşık **%40 düşük**==
+| ==**Glukoz**== | ==Plazmadan yaklaşık **%30 düşük**==
+| **Protein** | Çok daha düşük (bu yüzden BOS'a geçen ilaç büyük ölçüde serbest hâldedir)
+
+### Hangi antifungal BOS'a geçer?
+- ==**İyi geçenler:** flukonazol (BOS/serum > 0,7), flusitozin (bütün sıvı bölmelerine), vorikonazol.==
+- ==**Geçişi zayıf olan ama özel yolla verilebilen:** amfoterisin B — kriptokok menenjitinde **intratekal** kullanılabilir.==
+- ==**Geçmeyenler:** itrakonazol (< 0,01), ketokonazol (< 0,1), ekinokandinler.==
+
+Bu sıralama, kriptokok menenjitinde tedavinin neden amfoterisin B + flusitozin ile başlayıp flukonazolle sürdürüldüğünü açıklar: ikisi de ya doğrudan BOS'a geçer ya da oraya verilebilir.
+
+## 13.11 Hangi hastada hangi ilaç?
+|= Sınıfların tek bakışta karşılaştırılması
+|% 16 20 16 22 26
+| Sınıf | Hedef | Etki | Veriliş | Tipik kullanım
+| ==**Polienler**== (amfoterisin B, nistatin) | ==Hazır **ergosterole** bağlanıp por açar== | Fungisidal | AmB: IV (nistatin yalnız topikal) | Yaşamı tehdit eden sistemik mikoz; nistatin: pamukçuk, vajinit
+| ==**Azoller**== | ==**14-α-demetilaz**== | Çoğunlukla fungistatik | Oral / IV / topikal | Kandidoz, kriptokokkoz, aspergilloz, dermatofitoz
+| ==**Allilaminler**== (terbinafin, naftifin, butenafin) | ==**Skualen epoksidaz**== | ==Fungisidal== | Oral ve topikal | Dermatofitoz, onikomikoz
+| ==**Ekinokandinler**== | ==**β(1-3)-glukan sentaz**== | Fungisidal | ==Yalnız IV== | İnvazif kandidoz, aspergilloz
+| ==**Flusitozin**== | ==**Timidilat sentaz** (DNA/RNA)== | Fungistatik | Oral / IV | Kriptokokkoz ve ciddi kandidozda AmB ile
+| ==**Griseofulvin**== | ==**Mikrotübül**== | ==Fungistatik== | Oral | Dermatofitozun sistemik tedavisi
+
+|= Klinik tabloya göre ilk akla gelen ilaç
+|% 34 66
+| Tablo | İlaç
+| ==Kriptokok menenjiti== | ==Amfoterisin B + flusitozin, ardından flukonazol; AmB intratekal verilebilir==
+| ==Kandidiyazis, koksidioid menenjit== | ==Flukonazol==
+| ==İnvazif aspergilloz== | ==Vorikonazol (AmB'den daha etkili ve daha az toksik); posakonazol de etkili==
+| ==Mukormikoz== | ==Amfoterisin B; azoller içinde **yalnız posakonazol** etkilidir==
+| Histoplazmoz, blastomikoz | ==İtrakonazol==
+| ==Özofagus kandidozu, ateşli nötropeni== | ==Kaspofungin (ya da mikafungin)==
+| ==Onikomikoz== | ==Terbinafin (oral); fosravukonazol; topikal siklopiroks, amorolfin, tavaborol==
+| ==Tinea pedis/corporis/cruris== | ==Topikal terbinafin, mikonazol, ketokonazol, tolnaftat; gerekirse oral terbinafin ya da griseofulvin==
+| Ağız ve vajina kandidozu | Nistatin ya da topikal klotrimazol/mikonazol; yaygınsa flukonazol
+| Seboreik dermatit, pitiriyazis versikolor | Topikal ketokonazol (şampuan)
+
+@KLINIK Reçete yazarken durup düşünülecek noktalar | Amfoterisin B başlanan hastada kreatinin, potasyum ve magnezyumu izle; günlük doz 1,5 mg/kg'ı aşmasın.;; Flusitozin veriyorsan tam kan sayımını izle ve böbrek işlevine göre doz ayarla.;; Azol başlamadan önce hastanın ilaç listesine bak: varfarin, fenitoin, siklosporin ve statinler etkilenir.;; Griseofulvin yazacaksan gebelik olasılığını sor (kategori X) ve alkol uyarısı yap.;; Yüzeyel bir mantar için sistemik toksisitesi yüksek ilaç (flusitozin, amfoterisin B) yazma.
+
+@AKILDA Hedefi hatırlamanın kısa yolu | Duvar → ekinokandin (glukan sentaz). Zar → polien (hazır ergosterol). Zarın yapımı → azol (14-α-demetilaz) ve allilamin (skualen epoksidaz). Çekirdek → flusitozin (timidilat sentaz). İskelet → griseofulvin (mikrotübül).
+
+@MIT
+"Azoller β-glukan sentezini inhibe eder." | Azoller 14-α-demetilazı inhibe eder; β-glukan sentaz ekinokandinlerin hedefidir.
+"Ekinokandinler ağızdan verilebilir ve eski bir sınıftır." | Yalnız damar içine verilir ve en yeni sınıftır.
+"Amfoterisin B ergosterole geri dönüşümlü bağlanır." | Bağlanma irreversibldir.
+"Nistatin bağırsaktan emilip sistemik etki gösterir." | Emilmez; yalnız temas ettiği yüzeyde etkilidir.
+"Flusitozin sitozin permeazı inhibe eder." | Bu enzim ilacı hücreye alır; inhibe edilen enzim timidilat sentazdır.
+"Griseofulvin fungisidaldir ve karaciğer enzimlerini inhibe eder." | Fungistatiktir ve güçlü bir CYP3A4 indükleyicisidir.
+"Flukonazol karaciğerden atılır, ketokonazol böbrekten." | Tersidir: flukonazolün %90'ı böbrekten, ketokonazol karaciğerden atılır.
+"Azol ile amfoterisin B birlikte verilirse sinerji olur." | Azol hedefi (ergosterolü) azalttığı için antagonizma beklenir.
+"BOS'un osmolaritesi yüksek sodyumu nedeniyle plazmadan yüksektir." | Osmolarite plazmayla eşittir; BOS'ta klor yüksek, potasyum ve glukoz düşüktür.
+@/MIT
+
+@YENISORULAR
+@YENISORU
+T: 13.3 · polienler
+S: Amfoterisin B'nin fungisidal etkisini hangi mekanizma açıklar?
+A) Ergosterol sentezini 14-α-demetilaz üzerinden durdurması
+B) Zardaki hazır ergosterole geri dönüşümsüz bağlanıp por oluşturması
+C) β(1-3)-glukan sentazı inhibe etmesi
+D) Mikrotübül işlevini bozması
+E) Timidilat sentazı inhibe etmesi
+D: B
+X: Polienler sentezi beklemeden doğrudan zarda delik açar; iyonların kaçmasıyla hücre hızla ölür. Etkinin hızlı ve fungisidal olmasının nedeni budur.
+X: 14-α-demetilaz azollerin (A), glukan sentaz ekinokandinlerin (C), mikrotübül griseofulvinin (D), timidilat sentaz flusitozinin (E) hedefidir.
+
+T: 13.5 · etkileşim
+S: Amfoterisin B ile bir azolün birlikte verilmesi neden önerilmez?
+A) İkisi de nefrotoksiktir
+B) Azol amfoterisin B'nin emilimini azaltır
+C) Azol ergosterol yapımını durdurduğu için amfoterisin B'nin bağlanacağı hedef azalır
+D) İkisi de aynı enzimi inhibe eder
+E) Azol amfoterisin B'yi karaciğerde yıkar
+D: C
+X: Amfoterisin B hazır ergosterole bağlanarak etki eder. Azol bu sterolün yapımını durdurunca hedef molekül azalır ve polienin etkisi düşer; beklenen sonuç sinerji değil antagonizmadır.
+X: Azoller nefrotoksik değildir (A). Amfoterisin B ağızdan emilmez, emilim etkileşimi konu dışıdır (B). Hedef enzimleri farklıdır (D). Azol polieni metabolize etmez (E).
+
+T: 13.6 · flukonazol
+S: Aşağıdakilerden hangisi flukonazolün ketokonazolden ayrılan özelliklerinden biri DEĞİLDİR?
+A) Testosteron ve kortizol sentezini inhibe etmemesi
+B) BOS'a iyi geçmesi
+C) Ağırlıklı olarak böbrekten atılması
+D) Hepatik mikrozomal enzimlere en az etki eden azol olması
+E) Mukormikoz etkenlerine etkili tek azol olması
+D: E
+X: Mukormikoz etkenlerine karşı önemli etkinliği olan tek azol posakonazoldür. Flukonazolün etki alanında mukormikoz yoktur.
+X: Öteki dört seçenek flukonazolün bilinen özellikleridir: steroid sentezini etkilemez (A), BOS/serum oranı 0,7'nin üzerindedir (B), %90'ı böbrekten atılır (C) ve karaciğer enzimlerine en az dokunan azoldür (D).
+
+T: 13.7 · ekinokandinler
+S: Ekinokandinlerin antifungaller içinde en az toksik sınıf sayılmasının nedeni hangisidir?
+A) Yalnız topikal kullanılmaları
+B) Hedefledikleri yapının insan hücresinde bulunmaması
+C) Proteine bağlanmamaları
+D) Böbrekten atılmamaları
+E) Fungistatik etkili olmaları
+D: B
+X: Hedefleri hücre duvarındaki β(1-3)-glukan sentazdır. İnsan hücresinin duvarı yoktur; ilacın vuracağı bir insan yapısı bulunmadığı için seçicilik çok yüksektir.
+X: Yalnız damar içine verilirler (A). Kaspofungin proteine yüksek oranda bağlanır (C). Atılım yolu toksisiteyi açıklamaz (D). Fungisidaldirler (E).
+
+T: 13.8 · griseofulvin
+S: Griseofulvin kullanan bir hastada hangi ilacın kan düzeyinde DÜŞME beklenir?
+A) Varfarin
+B) Amfoterisin B
+C) Flusitozin
+D) Nistatin
+E) Terbinafin
+D: A
+X: Griseofulvin güçlü bir CYP3A4 indükleyicisidir: bu enzimle yıkılan ilaçların metabolizmasını hızlandırır ve kan düzeylerini düşürür. Varfarin bu ilaçlardandır, bu yüzden antikoagülan etki zayıflar.
+X: Amfoterisin B ve nistatin karaciğer mikrozomal enzimleriyle anlamlı ölçüde yıkılmaz (B, D). Flusitozin böbrekten atılır (C). Terbinafin bu etkileşimin klasik örneği değildir (E).
+
+T: 13.10 · BOS
+S: Beyin omurilik sıvısının plazmayla karşılaştırılmasında hangisi yanlıştır?
+A) Osmolaritesi plazmanınkine yaklaşık eşittir
+B) Klor yoğunluğu plazmadan yaklaşık %15 yüksektir
+C) Potasyum yoğunluğu plazmadan yaklaşık %40 düşüktür
+D) Glukoz yoğunluğu plazmadan yaklaşık %30 düşüktür
+E) Yüksek sodyum nedeniyle osmolaritesi plazmadan yüksektir
+D: E
+X: BOS'un sodyumu plazmayla hemen hemen aynıdır ve osmolarite eşittir. "Sodyum yüksek, osmolarite yüksek" ifadesi hem ölçümle hem A seçeneğiyle çelişir.
+X: Klorun yüksek, potasyum ve glukozun düşük olması BOS'un koroid pleksusta etkin taşımayla üretildiğini gösteren bilinen farklardır (B, C, D).
+@/YENISORU
+
+@SORULAR
+
+@OZET
+- Mantar ökaryottur; antifungaller antibakteriyellere göre **daha az seçici ve daha toksiktir.** Kullanılabilir farklar: hücre duvarı (**β(1-3)-glukan**), zar steroli (**ergosterol**), **sitozin permeaz**, mikrotübül duyarlılığı. Sebum derinin doğal antifungalidir.
+- **Mikotoksin:** besinle alınan zehir. ==**Aflatoksin B1**== mutajen + teratojen + karsinojen etkisi en güçlü olandır; okratoksin A Balkan endemik nefropatisi, zearalenon östrojenik etki, ergot alkaloidleri ergotizm.
+- **Polienler:** hazır **ergosterole irreversibl** bağlanıp por açar → fungisidal. **Amfoterisin B:** en geniş etki alanlı; IV; proteine >%90 bağlanır; **böbrekten atılır, Kc yetmezliğinde doz ayarı gerekmez**; SSS geçişi zayıf, kriptokok menenjitinde **intratekal**; en sık yan etki **nefrotoksisite + hipokalemi**; >1,5 mg/kg/gün kardiyak arrest. **Nistatin** emilmez, yalnız topikal.
+- **Flusitozin:** **sitozin permeazla** hücreye girer → 5-FU → FdUMP → **timidilat sentaz** inhibisyonu; fungistatik; BOS'a iyi geçer; **böbrekten atılır**; **kemik iliği baskılanması**; AmB ile **sinerjik**, direnci azaltır. Yüzeyel mantarda **kullanılmaz.**
+- **Azoller:** **14-α-demetilaz** inhibisyonu. İmidazol (ketokonazol, mikonazol, klotrimazol, tiokonazol) / triazol (itrakonazol, flukonazol, vorikonazol, posakonazol, fosravukonazol). **CYP450** etkileşimi (siklosporin, fenitoin, varfarin yükselir). AmB ile birlikte **kullanılmaz.**
+- **Ketokonazol:** steroid sentezini inhibe eder → libido kaybı, jinekomasti, menstrüasyon düzensizliği; güçlü CYP3A4 inhibitörü; gebelikte kontrendike. **İtrakonazol:** BOS'a geçmez, antiandrojenik değil, histoplazmoz-blastomikozda seçilir. **Flukonazol:** **en geniş terapötik indeks**, BOS'a iyi geçer, **%90 böbrek**, steroid sentezini etkilemez, kandidiyazis ve kriptokok-koksidioid menenjitte **ilk tercih.** **Vorikonazol:** invazif aspergillozda tercih. **Posakonazol:** **en geniş etki alanlı azol**, yalnız oral, yağlı yemekle emilim artar, **mukormikoza etkili tek azol**, güçlü CYP3A4 inhibitörü (fenitoin, efavirenz). **Fosravukonazol:** onikomikozda oral **ön ilaç.**
+- **Ekinokandinler** (kaspofungin, mikafungin, anidulafungin, rezafungin): **β(1-3)-glukan sentaz**; **en yeni sınıf**, **yalnız IV**, en az toksik; *Candida* ve *Aspergillus*.
+- **Griseofulvin:** **mikrotübül**, **fungistatik**, yalnız oral, **CYP3A4 İNDÜKLEYİCİSİ**, alkolle disülfiram benzeri etki, **gebelik kategorisi X**. **Terbinafin:** **skualen epoksidaz**, **fungisidal**, **allilamin**, oral + topikal, keratofilik, onikomikoz.
+- **Topikal:** klotrimazol-mikonazol (vulvovajinal kandidoz), ketokonazol şampuan (seboreik dermatit, pitiriyazis versikolor), tolnaftat, naftifin, butenafin; tırnakta siklopiroks (demir şelasyonu, ergosterolü doğrudan etkilemez), tavaborol (protein sentezi), amorolfin (Δ14-sterol redüktaz).
+- **BOS:** osmolarite ve sodyum plazmayla **eşit**, klor **%15 yüksek**, potasyum **%40 düşük**, glukoz **%30 düşük**. BOS'a iyi geçen antifungaller: **flukonazol, flusitozin, vorikonazol**; geçmeyenler: itrakonazol, ketokonazol, ekinokandinler.
+@/OZET
