@@ -119,6 +119,8 @@ Tetrasiklinler dokulara ve vücut sıvılarına genel olarak iyi geçer; geçiş
 Bağlanma oranı üyeden üyeye değişir; ==**en yüksek bağlanma doksisiklinde, en düşük bağlanma oksitetrasiklindedir.**== Sınavda bu ilişki ters çevrilmiş biçimde ("en az bağlanan doksisiklin, en fazla bağlanan oksitetrasiklin") verilip **yanlış** olarak işaretlenir.
 
 ## 14.5 Tetrasiklinlerin kullanım alanları
+Tetrasiklinler bugün sıradan enfeksiyonlarda değil, iki durumda seçilir: hücre içinde yaşayan ya da hücre duvarı bulunmayan etkenler (riketsiya, klamidya, mikoplazma) — çünkü bu etkenlere hücre duvarını hedefleyen ilaçlar işlemez ve tetrasiklin hücre içine girer — ve penisilinin kullanılamadığı ya da yetmediği özel tablolar. Tablo bu alanları etkene göre toplar.
+
 |= Tetrasiklinlerin başlıca kullanım alanları
 |% 26 74
 | Alan | Açıklama
@@ -127,7 +129,7 @@ Bağlanma oranı üyeden üyeye değişir; ==**en yüksek bağlanma doksisiklind
 | ==**Solunum yolu**== | Atipik pnömoni etkenleri: ==*Mycoplasma pneumoniae, Chlamydophila pneumoniae*==, bazı durumlarda *Legionella*
 | ==**Lyme hastalığı**== | ==***Borrelia burgdorferi* enfeksiyonunda doksisiklin yaygın olarak kullanılır ve ilk tercihtir**==
 | ==**Sıtma profilaksisi**== | ==Endemik bölgeye seyahat edenlerde **doksisiklin**==
-| ==***H. pylori* eradikasyonu**== | Dörtlü tedavi rejimlerinde (bizmut subsitrat + metronidazol + PPİ ile birlikte)
+| ==***H. pylori* eradikasyonu**== | Dörtlü tedavi rejimlerinde (bizmut subsitrat + metronidazol + proton pompası inhibitörü ile birlikte)
 | ==**Akne**== | ==**Doksisiklin ve minosiklin**==, inflamatuvar aknede tercih edilir; hem bakteriyostatik hem **antiinflamatuvar** etkileri vardır
 | **Kolera, veba** | *V. cholerae, Y. pestis*
 
@@ -141,6 +143,8 @@ Bu etki nedeniyle tetrasiklinler şu tablolarda da denenmiştir: rozasea, büll�
 - ==**Penisilin + tetrasiklin birlikte verilirse penisilinin bakterisidal etkisi azalabilir.**== Nedeni basittir: penisilin yalnız **çoğalan** bakterinin duvarını bozar; bakteriyostatik tetrasiklin çoğalmayı durdurunca penisilinin vuracağı hedef kalmaz. Mümkünse bu birliktelikten kaçınılır.
 
 ## 14.6 Tetrasiklinlerin yan etkileri, gebelik ve çocuk
+Tetrasiklinlerin yan etkilerinin çoğu tek bir kimyasal özellikten doğar: kalsiyumla şelat yapmaları. Kalsiyumun biriktiği yerler diş ve kemik olduğu için ilaç da oraya çöker; geri kalan yan etkiler doğrudan doku etkisi (yemek borusu, deri, karaciğer) ya da bağırsak florasının bozulmasıyla açıklanır.
+
 |= Tetrasiklinlerin yan etkileri
 |% 26 74
 | Sistem | Yan etki
@@ -190,6 +194,8 @@ Asya'da daha sık görülen **diffüz panbronşiyolitte (DPB)** uzun süreli mak
 Azitromisin ve klaritromisin direnç mekanizmaları benzerdir; gram pozitiflerde **tam çapraz direnç** görülebilir.
 
 ## 14.8 Makrolidlerin farmakokinetiği
+Makrolidlerin ayırt edici yanı şudur: kanda az, dokuda ve hücre içinde çok bulunurlar. Bu yüzden kan düzeyine bakarak etkinliklerini değerlendirmek yanıltıcıdır; solunum yolu enfeksiyonlarında ve hücre içi etkenlerde tercih edilmelerinin nedeni de budur. Aşağıdaki maddeler önce emilimi (hangi biçim neden geliştirildi), sonra dağılımı ve atılımı ele alır.
+
 @SEKIL makrolid_dagilim | Makrolidlerin doku ve hücre içi birikimi.
 
 - **Biyoyararlanım %25-85 arasında değişir.** ==Eritromisinin biyoyararlanımı düşüktür (~%25) ve mide asidinde bozulur;== bu yüzden enterik kaplı biçimleri ve tuz/ester türevleri geliştirilmiştir.
@@ -202,6 +208,8 @@ Azitromisin ve klaritromisin direnç mekanizmaları benzerdir; gram pozitiflerde
 - ==**Böbrek yetmezliği:** Kreatinin klirensi 30 mL/dk altındaysa **klaritromisin dozu yarıya indirilir** ya da doz aralığı iki katına çıkarılır; **azitromisinde hiçbir düzeyde doz ayarı gerekmez.**==
 
 ## 14.9 Makrolidlerin kullanım alanları
+Makrolidlerin kullanım alanı iki kaynaktan gelir: hücre içine girdikleri için hücre içi etkenlerde (klamidya, Legionella, mikoplazma) etkilidirler, ve beta-laktam alerjisi olan hastada gram pozitif enfeksiyonlarda yedek seçenektirler. Hangi üyenin seçileceğini ise etki alanı farkları belirler.
+
 |= Makrolidlerin kullanım alanları
 |% 26 74
 | Alan | Açıklama
@@ -244,7 +252,7 @@ Etki alanı gram pozitif kok ve basilleri, gram negatif kokları, *Legionella*, 
 
 In vitro eritromisinden 5-20 kat daha zayıf görünmesine karşın ==**dokularda serumdan çok daha yüksek düzeylere biriktiği için in vivo etkinliği daha iyi olabilir.**== İlacın dokudan yavaş salınması uzun süren bir **postantibiyotik etki** sağlar. En büyük üstünlüğü ==sindirim sistemi toleransının çok iyi olmasıdır.== Ağızdan ve parenteral kullanılabilir.
 
-==**Sınavdaki yeri:** gebede **toksoplazmoz** tedavisinde **enfeksiyonun fetüse geçmesini önlemek** amacıyla ve koksidiyozda kullanılır; ayrıca **rifampisinin kontrendike olduğu durumlarda meningokok profilaksisinde** yer alır.== Plasentada yüksek yoğunluğa ulaşıp plasentayı geçmemesi, onu fetal koruma için uygun kılar.
+==**Klinikteki yeri:** gebede **toksoplazmoz** tedavisinde **enfeksiyonun fetüse geçmesini önlemek** amacıyla ve koksidiyozda kullanılır; ayrıca **rifampisinin kontrendike olduğu durumlarda meningokok profilaksisinde** yer alır.== Plasentada yüksek yoğunluğa ulaşıp plasentayı geçmemesi, onu fetal koruma için uygun kılar.
 
 ### Diritromisin
 ==Uzun eliminasyon süresi nedeniyle **günde bir kez** kullanılır.== Eritromisine göre daha yüksek bir hücre içi/hücre dışı yoğunluk oranı sağlar; antibakteriyel etki alanı eritromisininkine benzerdir. Solunum yolu ile deri ve yumuşak dokunun komplike olmayan bakteriyel enfeksiyonlarında eritromisine benzer etkinliktedir. Dokulara iyi geçer, safra yoluyla ve yavaş atılır, iyi tolere edilir ve ==CYP3A4'ü inaktive etmez.==
@@ -260,7 +268,7 @@ In vitro eritromisinden 5-20 kat daha zayıf görünmesine karşın ==**dokulard
 - Genellikle iyi tolere edilir; en sık yan etkiler ishal (%13,3) ve bulantı (%8,1), ayrıca baş dönmesi ve kusmadır. Eritromisin gibi QT'yi uzatabilir.
 - Bakterisid etkili sayılır (eritromisin ve öteki makrolidler bakteriyostatiktir).
 
-Ağır karaciğer toksisitesi bildirimleri nedeniyle kullanımı birçok ülkede kısıtlanmıştır; sınav bilgisi yukarıdaki özellikler üzerinedir.
+Ağır karaciğer toksisitesi bildirimleri nedeniyle kullanımı birçok ülkede kısıtlanmıştır; sunumda bu kısıtlama yer almaz (Notlar).
 
 @KLINIK Reçete ederken | Tetrasiklin yazarken hastaya söyle: bol suyla, dik otururken, sütten ve antasitten 2 saat ayrı al, güneşten korun.;; 8 yaş altı çocukta ve gebede tetrasiklinden kaçın; zorunluysa doksisiklin ve kısa süre.;; Böbrek yetmezliğinde tetrasiklin değil doksisiklin seç.;; Makrolid başlamadan önce EKG ve ilaç listesine bak: QT uzatan ilaç ya da elektrolit bozukluğu varsa dikkat.;; Statin, varfarin, karbamazepin ya da siklosporin kullanan hastada klaritromisin yerine azitromisin düşün.;; Gebede klamidya: azitromisin. Gebede toksoplazmoz: spiramisin.
 
@@ -279,7 +287,7 @@ Ağır karaciğer toksisitesi bildirimleri nedeniyle kullanımı birçok ülkede
 "Klaritromisin böbrek yetmezliğinde doz ayarı istemez." | CrCl < 30 mL/dk ise doz yarıya indirilir; doz ayarı gerekmeyen azitromisindir.
 @/MIT
 
-İki ailenin yan yana konması, sınavda en çok karıştırılan noktaları tek bakışta ayırır.
+İki aile aynı hedefi (ribozom) vurduğu için birbirine karışır; aşağıdaki tablo ikisini satır satır ayırır.
 
 |= Ayırt etme tablosu: tetrasiklinler ve makrolidler
 |% 22 39 39

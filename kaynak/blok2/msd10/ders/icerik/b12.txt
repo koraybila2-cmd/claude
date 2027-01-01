@@ -173,6 +173,8 @@ Derin kandidozda çoğu kez önce **sindirim kanalında kolonizasyon** vardır; 
 **Kandida skoru,** ağır sepsisli hastada invazif kandidoz olasılığını değerlendirir: ağır sepsis 2 puan, total parenteral beslenme 1, her cerrahi girişim 1, çok odaklı Candida kolonizasyonu 1 puan (santral venöz kateter hesaba katılmaz). Karın cerrahisi geçirmiş, kolonize ve skoru 3'ün üzerinde olan hastada tedaviden daha iyi sonuç alınır. Skor **tek başına yetmez** (12.10).
 
 ## 12.8 Türler: aynı cinsin farklı davranışları
+*Candida* cinsi tek bir mikroorganizma değildir. Türler hangi hastada çıktıkları, hangi antifungale yanıt verdikleri ve laboratuvarda nasıl tanındıkları bakımından birbirinden ayrılır; bu yüzden "kandidoz" tanısı tek başına tedaviyi belirlemez, tür de bilinmelidir. Aşağıdaki tablo her türü kendisini ötekilerden ayıran tek özellikle verir.
+
 |= Türlerin ayırt edici özellikleri
 |% 20 26 26 28
 | Tür | Morfoloji | Direnç | Klinik özellik
@@ -355,5 +357,5 @@ X: Bu yüzden yalnız endojen değildir (A). Yalancı hif oluşturmama *C. glabr
 - Derin: özofajit, endokardit, endoftalmit, menenjit, hepatosplenik. **Kateter ve parenteral beslenmede en sık *C. parapsilosis*.** Kandida skoru: sepsis 2, TPN 1, cerrahi 1, çok odaklı kolonizasyon 1.
 - Türler: **glabrata** yalancı hif yapmaz, azol direnci; **krusei** ağaca benzer dizilim, intrinsik flukonazol direnci; **dubliniensis** germ tüp (+) ama 42-45 °C'de üremez; **parapsilosis** dev hücreli maya, kateter; lusitaniae-guilliermondii AmB direnci.
 - **C. auris:** 2009 Japonya (dış kulak), **yüksek tuz ve yüksek sıcaklıkta ürer**, standart yöntemlerle yanlış tanımlanır (MALDI-TOF/PCR gerekir), çoklu direnç, **kişiden kişiye bulaşır**, ölüm %30-60.
-- Tanı: doğrudan tanı esastır. KOH %15/kalkoflor, Gram, antibiyotikli SDA, mısır unu-Tween 80. **Balgam-dışkı tanı koydurmaz; BOS'ta Candida menenjit kanıtıdır.** Germ tüp → albicans/dubliniensis. Beta-D-glukan NPV yüksek; mannan+anti-mannan duyarlılık %83, özgüllük %86; hiçbiri tek başına tanı koydurmaz.
+- Tanı: doğrudan tanı esastır. KOH %15/kalkoflor, Gram, antibiyotikli SDA, mısır unu-Tween 80. **Balgam-dışkı tanı koydurmaz; BOS'ta Candida menenjit kanıtıdır.** Germ tüp → albicans/dubliniensis. Beta-D-glukan negatifse dışlamaya yarar (negatif öngörü değeri yüksek); mannan+anti-mannan duyarlılık %83, özgüllük %86; hiçbiri tek başına tanı koydurmaz.
 @/OZET

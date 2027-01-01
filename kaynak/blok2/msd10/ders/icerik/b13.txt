@@ -61,7 +61,7 @@ Mikotoksin, mantarların **besin üzerinde** ürettiği ve insanı ilaçla deği
 | Ergot alkaloidleri | *Claviceps purpurea* | Ergotizm (damar büzülmesi, gangren)
 | Sitreoviridin | *P. citreoviride* | Kardiyak beriberi
 
-==Aflatoksin B1'in sınavdaki yeri nettir: mutajen, teratojen ve karsinojen etki **üçünde birden** en yüksek olan mikotoksindir;== B2, G1, G2 ve M1 aynı ailedendir ama etkileri daha zayıftır.
+Bu ailenin en tehlikeli üyesi aflatoksin B1'dir: ==mutajen, teratojen ve karsinojen etkinin **üçünde birden** en güçlü olan mikotoksindir;== B2, G1, G2 ve M1 aynı ailedendir ama etkileri daha zayıftır.
 
 ## 13.3 Polienler: amfoterisin B ve nistatin
 ### Etki mekanizması
@@ -93,7 +93,7 @@ Aynı polien makrolid yapıdadır ve aynı biçimde por açar. Farkı eczacılı
 
 Flusitozin (5-florositozin, 5-FC) dolaşımda zararsızdır. Seçiciliği tek bir ayrıntıya dayanır: ==**mantarda bulunan, insan hücresinde bulunmayan sitozin permeaz enzimi ilacı hücre içine alır.**== İçeride sitozin deaminaz onu **5-florourasile (5-FU)** çevirir, 5-FU da **FdUMP**'ye dönüşür. ==**FdUMP timidilat sentazı inhibe eder;**== timidin yapılamayınca DNA sentezi durur; ayrıca RNA'ya yanlış baz girerek protein yapımı bozulur. Etki **fungistatiktir.**
 
-Sınavda sık karışan nokta şudur: ==flusitozin sitozin permeazı **inhibe etmez**; tam tersine bu enzim sayesinde hücreye **girer.**==
+Burada bir ayrıntı sık karıştırılır: ==flusitozin sitozin permeazı **inhibe etmez**; tam tersine bu enzim sayesinde hücreye **girer.**== İlaç enzimin ürünü değil, yolcusudur.
 
 **Özellikleri:**
 - Etki alanı amfoterisin B'den çok daha dardır: ciddi *Candida* enfeksiyonları ve kriptokokkoz (amfoterisin B ile birlikte), kromomikoz.
@@ -111,7 +111,7 @@ Sınavda sık karışan nokta şudur: ==flusitozin sitozin permeazı **inhibe et
 ### Mekanizma
 Azoller mantarın ==**14-α-demetilaz**== enzimini bloke eder. Bu enzim lanosterolü ergosterole çevirir. Bloke edilince ==**ergosterol yapılamaz**==, zarın geçirgenliği bozulur ve hücre büyümesi durur. Enzim sitokrom P450 ailesindendir; azollerin mantar enzimine ilgisi insan enzimine olandan yüksektir, seçicilik buradan gelir — ama bu ilgi tam değildir ve aşağıdaki etkileşimlerin kaynağıdır.
 
-==Azoller β(1-3)-glukan sentazı **inhibe etmez**; o ekinokandinlerin hedefidir.== Bu, sınavda en sık kurulan yanlış eşleştirmedir.
+==Azoller β(1-3)-glukan sentazı **inhibe etmez**; o ekinokandinlerin hedefidir.== İki hedef birbirine karıştırılmamalıdır: azol **zarın** yapıtaşını, ekinokandin **duvarın** yapıtaşını keser.
 
 ### İki alt grup
 - ==**İmidazoller:** ketokonazol, mikonazol, klotrimazol, tiokonazol.==
@@ -129,6 +129,8 @@ Ayrım ezber gibi görünür ama işe yarar: triazoller daha yeni, daha seçici 
 ==**Azoller amfoterisin B ile birlikte kullanılmamalıdır.**== Nedeni mekanizmanın kendisidir: azol ergosterol yapımını durdurur, amfoterisin B ise bağlanacak ergosterol arar. Hedef azalınca polienin etkisi düşer; yani sinerji değil **antagonizma** beklenir.
 
 ## 13.6 Azoller: tek tek ilaçlar
+Azoller aynı enzimi (14-α-demetilaz) bloke ettiği hâlde birbirinin yerine geçmez: hangisini seçeceğiniz ilacın nereye ulaştığına (özellikle BOS'a), nasıl atıldığına ve hangi mantara etkili olduğuna bağlıdır. Önce bu üç özelliği bir tabloda karşılaştırıyor, sonra her ilacı tek tek ele alıyoruz.
+
 |= Azollerin farmakokinetiği (sunumdaki tablo)
 |% 20 20 20 20 20
 | İlaç | BOS/serum | Yarı ömür | Atılım | Veriliş
@@ -145,7 +147,7 @@ Geniş etki alanlıdır; histoplazmoz, koksidioidomikoz, blastomikoz ve kandida 
 Geniş etki alanlıdır. ==**BOS'a geçişi çok zayıftır**== (BOS/serum < 0,01), bu yüzden fungal menenjitte kullanılmaz. ==Steroid sentezini etkilemez, antiandrojenik etki yapmaz;== ilaç metabolizmasına etkisi ketokonazolden çok daha azdır. Plazma proteinlerine %99'dan fazla bağlanır. ==**Histoplazma ve blastomikozda seçilecek azoldür**==; dermatofitoz ve onikomikozda yaygın kullanılır. Karaciğerden atıldığı için böbrek yetmezliğinde doz ayarı gerekmez.
 
 ### Flukonazol (triazol)
-Sınavda en çok sorulan azoldür, çünkü bir dizi "en" taşır:
+Flukonazol bir dizi "en" taşıdığı için ötekilerden ayrılır:
 - ==**Azoller arasında en geniş terapötik indekse sahiptir.**==
 - ==**BOS'a ötekilere göre iyi geçer**== (BOS/serum > 0,7); ==**kandidiyazis ile kriptokok ve koksidioid menenjitlerinde ilk tercih olabilir.**== Mukokutanöz kandidozda en yaygın kullanılan ajandır.
 - ==**Testosteron, östrojen ve kortizol sentezini inhibe etmez**== (ketokonazolün tersine).
@@ -255,6 +257,8 @@ BOS plazmanın basit bir süzüntüsü değildir; koroid pleksus onu etkin taş�
 Bu sıralama, kriptokok menenjitinde tedavinin neden amfoterisin B + flusitozin ile başlayıp flukonazolle sürdürüldüğünü açıklar: ikisi de ya doğrudan BOS'a geçer ya da oraya verilebilir.
 
 ## 13.11 Hangi hastada hangi ilaç?
+Bu bölümde dört sınıf gördünüz: polienler zarı deler, flusitozin DNA sentezini durdurur, azoller ergosterol sentezini keser, ekinokandinler hücre duvarını keser. Seçim bu mekanizmalardan değil, hastanın durumundan çıkar: enfeksiyon nerede (beyin mi, kan mı, tırnak mı), böbrek ve karaciğer nasıl, hasta başka hangi ilaçları alıyor. Aşağıdaki iki tablo önce sınıfları, sonra klinik durumları karşılaştırır.
+
 |= Sınıfların tek bakışta karşılaştırılması
 |% 16 20 16 22 26
 | Sınıf | Hedef | Etki | Veriliş | Tipik kullanım

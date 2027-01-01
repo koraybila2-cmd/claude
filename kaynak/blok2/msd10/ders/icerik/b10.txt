@@ -154,7 +154,7 @@ Akut dönemden sonra **kronik asemptomatik evre** başlar ve ortalama **8-10 yı
 ==**AIDS evresi: A3, B3 ve C1-C3.**== Yani **CD4 200'ün altındaysa** klinik ne olursa olsun, ya da **C listesinden bir hastalık varsa** CD4 kaç olursa olsun hasta AIDS evresindedir.
 
 ## 10.5 AIDS tanımlayıcı hastalıklar
-Bu liste sınavda en çok sorulan konudur ve soru hep aynı biçimdedir: "hangisinin varlığı AIDS tanısı **koydurmaz?**" Mantığı şudur: listedeki hastalıklar ancak ağır hücresel bağışıklık yetmezliğinde görülür; kategori B'dekiler ise bağışıklığı görece korunmuş kişilerde de çıkabilir.
+Listeye bir hastalığın girip girmemesi tek bir ölçüye dayanır: o hastalık **ancak ağır hücresel bağışıklık yetmezliğinde** ortaya çıkıyor mu? Çıkıyorsa kategori C'dedir ve varlığı tek başına AIDS tanısı koydurur. Bağışıklığı görece korunmuş kişilerde de görülebiliyorsa kategori B'dedir; HIV enfeksiyonunun ilerlediğini düşündürür ama AIDS tanımlamaz. Aşağıdaki iki tabloyu bu ölçüyü akılda tutarak okuyun.
 
 |= AIDS tanımlayıcı (kategori C) hastalıklar
 |% 26 74
@@ -166,7 +166,7 @@ Bu liste sınavda en çok sorulan konudur ve soru hep aynı biçimdedir: "hangis
 | **Tümör** | ==**Kaposi sarkomu**==; ==**immünoblastik lenfoma**==; Burkitt lenfoma; ==**primer beyin (SSS) lenfoması**==; ==**invaziv serviks kanseri**==
 | **HIV'in kendisi** | ==**HIV ensefalopatisi (AIDS demansı)**==; tükenme (wasting) sendromu
 
-### Sınavda ayırt edilmesi istenen sınır
+### Aynı etken, farklı yerleşim: sınır nerede?
 |= AIDS tanımlar mı?
 |% 42 14 44
 | Durum | AIDS? | Neden
@@ -355,7 +355,7 @@ X: Damar içi madde (%0,91) ve transfüzyon (%0,29) çok küçük dilimlerdir (B
 - Riski artıranlar: **genital herpes 25×, anal ilişki 8×, sifiliz 7×, gonore-klamidya 3×**, servikal ektopi, sünnetsizlik, lökositospermi, sinsityum yapan suş, akut enfeksiyon dönemi. **CCR5 homozigot mutasyonu ve yüksek beta kemokin riski azaltır.**
 - Akut retroviral sendrom: 2-4 hafta sonra, **%70 semptomatik**; ateş %96, LAP, **farenjit %70, döküntü %70**, ağrılı ülser olabilir. **5-10. gün lenfopeni, 2-3. hafta lenfositoz, CD4/CD8 <1.** Bulaştırıcılık en yüksek. Tanı: p24 ya da HIV RNA.
 - Kronik evre 8-10 yıl, PGL; CDC 1993: A/B/C × 1/2/3; **AIDS = A3, B3, C1-3.**
-- Kategori B: ağız ve vajinal kandidoz, zona, listeriyoz, servikal displazi, ITP, PİH, saçlı lökoplaki. Kategori C: özofagus kandidozu, PCP, tüberküloz (her yerleşim), MAC, CMV retiniti, toksoplazmoz, PML, kriptosporidiyoz >1 ay, Kaposi, immünoblastik ve primer SSS lenfoması, invaziv serviks kanseri, HIV ensefalopatisi.
+- Kategori B: ağız ve vajinal kandidoz, zona, listeriyoz, servikal displazi, immün trombositopenik purpura, pelvik inflamatuvar hastalık, saçlı lökoplaki. Kategori C: özofagus kandidozu, PCP, tüberküloz (her yerleşim), MAC, CMV retiniti, toksoplazmoz, PML, kriptosporidiyoz >1 ay, Kaposi, immünoblastik ve primer SSS lenfoması, invaziv serviks kanseri, HIV ensefalopatisi.
 - CD4 eşikleri: ~400 zona, ~350 tüberküloz, ~300 ağız kandidozu, **200 PCP**, ~150 özofagus kandidozu, ~100 toksoplazmoz ve kriptokokkoz, <50 MAC-CMV-PML. En sık tümör **Kaposi sarkomu (HHV-8).**
 - Test: her cinsel yolla bulaşan enfeksiyon, tüberküloz, kronik hepatit, AIDS tanımlayıcı hastalık, gebelik, riskli davranış. **Vulvovajinal kandidoz tek başına test nedeni değildir.** Zorunlu tarama yalnız donörler ve kayıtlı seks çalışanları içindir.
 - Tedavi: NRTI, NNRTI, proteaz, integraz, füzyon ve CCR5 inhibitörleri; tanı konunca hemen başlanır. **U=U.** Korunma: kondom, PrEP, PEP, anneden bebeğe bulaşın önlenmesi (anne sütü verilmez).
