@@ -1,0 +1,267 @@
+# 8 | HIV: yapı, genom ve replikasyon | s8
+@KANCA Bir virüsün genomu RNA ise, konak hücrenin DNA'sına karışması beklenmez. HIV bu kuralı tersine çevirir: kendi RNA'sını DNA'ya çevirip hücrenin kromozomuna yazdırır. Hücre o andan sonra virüsü "kendi geni" gibi taşır. Bugün kullanılan ilaçların hastalığı durdurup yok edememesinin nedeni de budur. Bu bölüm, virüsün hücre içindeki dokuz adımını ve konağın her adımda kurduğu tuzakları anlatır. || HIV replikasyon sunumu
+@KAVRAMLAR
+Retrovirüs | Genomu RNA olan, ama çoğalmak için önce bu RNA'yı DNA'ya çeviren virüs ailesi.
+Ters transkripsiyon | RNA'dan DNA yapılması. Hücrenin olağan akışı (DNA → RNA) bunun tersidir.
+Provirüs | Konak hücrenin kromozomuna yerleşmiş viral DNA.
+Pozitif polariteli RNA | Dizilimi mRNA ile aynı olan, doğrudan okunabilecek RNA.
+Kapsid | Genomu saran protein kılıf.
+Matriks | Zarfın hemen altında yer alan protein katmanı.
+Zarf (envelop) | Virüsün hücreden ayrılırken üzerine aldığı lipit örtü.
+Glikoprotein | Üzerinde şeker zincirleri bulunan protein; gp120 ve gp41 gibi.
+Koreseptör | Virüsün hücreye girmesi için ana reseptörün yanında gereken ikinci molekül.
+Tropizm | Virüsün hangi hücre türünü tercih ettiği.
+Sinsityum | Birden çok hücrenin kaynaşmasıyla oluşan, çok çekirdekli dev hücre.
+Poliprotein | Birden çok proteini tek parça hâlinde taşıyan uzun zincir; sonradan kesilerek ayrılır.
+Kısıtlama faktörü | Konak hücrenin virüsün çoğalmasını engellemek için taşıdığı protein.
+Hipermutasyon | Genomda çok sayıda nokta değişikliğinin birden oluşması.
+Ubikuitinleme | Bir proteine "yıkılacak" etiketi takılması; etiketli protein proteazomda parçalanır.
+@/KAVRAMLAR
+
+## 8.1 HIV: aile, tipler ve virion yapısı
+**HIV (insan bağışıklık yetmezliği virüsü), *Retroviridae* ailesinin *Lentivirus* cinsindendir.** "Lenti" yavaş demektir: bu cinsin virüsleri uzun kuluçka döneminden sonra, yıllar içinde ilerleyen hastalık yapar.
+
+@SEKIL hiv_virion | HIV viryonu. Her yapı, replikasyonun belirli bir adımında iş görür.
+
+### Virionun yapısı
+- **Zarf:** Çift katlı lipit tabakadır ve virüs hücreden ayrılırken konak zarından alınır. Üzerinde **gp120** (dışarı bakan, CD4'e tutunan) ve **gp41** (zara gömülü, kaynaşmayı sağlayan) bulunur. İkisi de **gp160** öncül proteininin kesilmesiyle oluşur.
+- **Matriks (p17):** Zarfın iç yüzünü döşer; hedef hücreye **füzyon ve penetrasyonda** rol alır ve daha sonra viral DNA'nın çekirdeğe taşınmasına katılır.
+- **Kapsid (p24):** Genomu saran kor proteinidir. Kanda erken dönemde ölçülebildiği için tanıda kullanılır (11.1).
+- **Genom:** ==**İki adet, pozitif polariteli, tek iplikli RNA.**== İki kopya bulunması ("dual"), iki farklı virüsten gelen RNA'lar aynı viryona girdiğinde **rekombinasyon** olanağı verir; HIV'in çeşitliliğinin bir nedeni budur. RNA'lar **nükleokapsid (p7)** proteiniyle paketlenir.
+- **Enzimler:** Viryonun içinde hazır bulunur: **revers transkriptaz, integraz ve proteaz.** Virüs hücreye girer girmez çalışabilmesi için bunları yanında taşır.
+
+==**HIV, negatif polariteli bir RNA virüsü değildir.**== Genomunun dizilimi mRNA ile aynı yöndedir. Ancak pozitif polariteli öteki virüslerden farklı olarak RNA'sı doğrudan protein yapımında kullanılmaz; önce DNA'ya çevrilir. Retrovirüsleri ayıran özellik budur.
+
+**Kapsidin biçimi.** Dersin sunumunda nükleokapsidin **ikozahedral** (yirmi yüzlü) olduğu belirtilir ve sınavda bu ifade doğru kabul edilmiştir. Elektron mikroskobu çalışmalarında olgun HIV kapsidi **koni biçimindedir;** ikozahedral simetri olgunlaşmamış viryona daha yakındır. Sınav için sunumdaki ifade geçerlidir; ayrıntı Notlar'dadır.
+
+### Tipler
+|= HIV-1 ve HIV-2
+|% 22 39 39
+| Özellik | HIV-1 | HIV-2
+| **Yaygınlık** | Dünyanın her yerinde; salgının büyük bölümü | ==**Batı Afrika'da endemik**==
+| **Alt tipler** | ==**B: Amerika ve Avrupa; C: Sahra altı Afrika**== | A ve B başlıca
+| **Seyir** | Daha hızlı ilerler | Daha yavaş ilerler, bulaşıcılığı düşüktür
+| **Gen farkı** | ==**vpu vardır, vpx yoktur**== | ==**vpx vardır, vpu yoktur**==
+
+## 8.2 Genom: dokuz gen ve ürünleri
+@SEKIL hiv_genom | HIV genomu. İki uçtaki LTR dizileri gen değildir; çoğalmayı başlatan düzenleyici bölgelerdir.
+
+Genomun iki ucunda **LTR** (uzun uç tekrarları) bulunur; bunlar virüsün kendi "açma düğmesi"dir, konak hücrenin transkripsiyon düzeneği buraya bağlanır. Aradaki dokuz gen üç gruba ayrılır.
+
+### Yapısal genler: gag, pol, env
+|= Yapısal genler ve ürünleri
+|% 16 30 54
+| Gen | Ürün | İşlev
+| ==**gag**== | ==**p17 (matriks)**== | Hedef hücreye füzyon ve penetrasyon; çekirdeğe taşınma
+| ==**gag**== | ==**p24 (kapsid)**== | Korun hidrofobik yapı taşı
+| ==**gag**== | **p7 (nükleokapsid)** | Viral RNA'yı paketler
+| ==**pol**== | ==**Proteaz, revers transkriptaz, integraz**== | Üç viral enzim
+| ==**env**== | ==**gp160 → gp120 + gp41**== | Zarf glikoproteinleri: tutunma ve kaynaşma
+
+==**gag** kapsid ve matriks proteinlerini kodlar; revers transkriptazı kodlayan gen **pol**'dür.== ==**env** zarf proteinlerinin sentezinden sorumludur ve **gp120** onun ürünüdür.== Sık karıştırılan eşleştirmeler şunlardır: gag → p17, p24, p7 (gp41 değil); pol → enzimler (p24 değil); tat ve rev protein değil **düzenleyici** genlerdir.
+
+### Replikasyonda görev alan düzenleyici genler: tat ve rev
+- ==**tat:** Viral **transkripsiyonu başlatır ve uyarır;** başlayan RNA zincirinin uzamasını sağlar.== Tat olmadan LTR'den başlayan transkripsiyon birkaç nükleotitte durur. Ayrıca hücre dışına salındığında **sitotoksik ve nörotoksiktir** ve yapışma moleküllerinin artmasına yol açar; HIV'in sinir sistemi hasarına katkısı bundandır (10.6).
+- ==**rev:** Viral **mRNA üretimini düzenler.**== Kesilmemiş (tam boy) ve kısmen kesilmiş RNA'ların çekirdekten sitoplazmaya çıkmasını sağlar. Rev olmadan hücre yalnız tümüyle kesilmiş küçük RNA'ları dışarı alır; yapısal proteinler yapılamaz.
+
+Bu ikisi ==**"esansiyel olmayan" değil, replikasyon için zorunlu düzenleyici genlerdir.**==
+
+### Aksesuar genler: nef, vif, vpr, vpu (ve vpx)
+|= Aksesuar genler
+|% 14 86
+| Gen | İşlev
+| ==**nef**== | Replikasyonu ve ==**enfektiviteyi artırır**==; ==**MHC-I, MHC-II ve CD4 ekspresyonunu azaltır.**== MHC-I'in azalması, enfekte hücrenin sitotoksik T hücresine görünmez olmasını sağlar (9.4)
+| ==**vif**== | ==**Enfektiviteyi artırır;**== viral DNA sentezine ve virüsün toplanmasına katkıda bulunur; ==**APOBEC3G'yi yıktırır**== (8.6)
+| **vpr** | Replikasyon hızını artırır; ==**entegrasyon (preintegrasyon) kompleksini çekirdeğe taşır**==; apoptoza ve T hücre azalmasına yol açar
+| **vpu** | Virüsün hücreden salınmasını sağlar (tetherini bozar), CD4'ü yıktırır, MHC-I ve II'yi azaltır; ==**yalnız HIV-1'de**==
+| **vpx** | SAMHD1'i bozar; ==**yalnız HIV-2'de**==
+
+==**Viryonun enfektivitesinden sorumlu tutulan iki gen ürünü Nef ve Vif'tir.**==
+
+### Üç boy mRNA
+Provirüsten tek bir transkript çıkar, hücrenin kesme (splicing) düzeneği bunu üç boya ayırır:
+- **9,1 kb (kesilmemiş):** hem yeni viryonun genomik RNA'sı olur hem gag ve pol'ü kodlar.
+- **4,3 kb:** env, vif, vpr, vpu.
+- **1,8 kb (tümüyle kesilmiş):** tat, rev, nef.
+
+Sıra da bunu izler: önce küçük transkriptler (**tat, rev, nef**) çıkar, Rev birikince büyük transkriptler çekirdekten çıkabilir ve yapısal proteinler yapılır. Yani virüs önce kendi düzenleyicilerini, sonra gövdesini üretir.
+
+## 8.3 Tutunma, koreseptör ve giriş
+**Hedef hücreler yüzeyinde CD4 taşıyanlardır:** ==yardımcı T hücreleri, monositler, makrofajlar ve beyindeki **mikroglia hücreleri.**==
+
+### Üç adımlı giriş
+1. ==**Tutunma: gp120, CD4'e bağlanır.**== CD4 tek başına yeterli değildir.
+2. **Koreseptör bağlanması:** CD4'e bağlanan gp120'nin biçimi değişir (konformasyon değişikliği) ve gizli duran koreseptör bağlanma yüzeyi açığa çıkar. ==**Koreseptör olarak kemokin reseptörleri CCR5 ya da CXCR4 kullanılır.**== ==Bu nedenle bir hücrenin enfekte olabilmesi için yüzeyinde **CD4 ve bir kemokin koreseptörünün (CCR5 ya da CXCR4)** birlikte bulunması gerekir==; MHC-II, CD16, CD20 ya da CD8 bu işi görmez.
+3. ==**Füzyon (penetrasyon): gp41.**== Koreseptör bağlanınca gp41 açığa çıkar, ucundaki füzyon peptidi hücre zarına saplanır ve gp41 katlanarak iki zarı birbirine çeker; zarlar kaynaşır, kapsid sitoplazmaya girer.
+
+Sınavda ==**"hücreye penetrasyonda rol alan protein gp41'dir"**== kabul edilmiştir; p24 ya da gp120 değildir. Gerçekte gp120'deki biçim değişikliği bu zincirin tetikleyicisidir, ama zarları kaynaştıran protein gp41'dir (Notlar).
+
+### İki tropizm, iki davranış
+|= Koreseptöre göre HIV suşları
+|% 20 40 40
+| Özellik | **CCR5 kullananlar (R5)** | **CXCR4 kullananlar (X4)**
+| **Adı** | ==Makrofaj / monosit tropik== | ==Lenfotropik==
+| **Sinsityum** | ==**Oluşturmaz**== | ==**Oluşturur**==
+| **Mikroglia** | ==Replike olur== | ==Replike olmaz==
+| **Ne zaman baskın?** | Bulaşın ilk dönemi ve uzun süre | Hastalığın ileri döneminde ortaya çıkar; CD4 düşüşü hızlanır
+
+**Dual tropik suşlar** her iki koreseptörü de kullanabilir; bazen CCR3 ve CCR2b'yi de koreseptör olarak kullanırlar.
+
+**Sinsityum neden önemlidir?** X4 suşlarının enfekte ettiği hücrenin yüzeyinde gp120 belirir; bu protein komşu CD4+ hücrelere yapışır ve hücreler kaynaşarak çok çekirdekli dev hücreler oluşturur. Kaynaşan hücreler ölür; bu, CD4 sayısının düşmesine katkıda bulunur (9.3).
+
+**Koreseptör yoksa ne olur?** CCR5 genindeki **delta-32** adlı silinmeyi iki kopya hâlinde taşıyan kişilerin hücrelerinde CCR5 yüzeye çıkmaz; bu kişiler R5 suşlarına karşı büyük ölçüde dirençlidir. Aynı mantık, CCR5'i bloke eden maravirok adlı ilacın temelidir.
+
+## 8.4 Ters transkripsiyon, çekirdeğe giriş ve integrasyon
+**Soyulma.** Kapsid sitoplazmada açılır ve genom ile enzimler serbest kalır. Soyulmanın tam olarak nerede gerçekleştiği (hemen zarın altında mı, sitoplazmada mı, çekirdek porunda mı) hâlâ tartışılmaktadır.
+
+### Revers transkriptazın üç etkinliği
+Tek bir enzim üç iş yapar ve bunları ==**belirli bir sırayla**== yapar:
+1. ==**RNA bağımlı DNA polimeraz:**== Viral RNA'yı kalıp alıp ona eş bir DNA zinciri (cDNA) sentezler. Ortaya RNA-DNA melezi çıkar.
+2. ==**RNaz H:**== Melezdeki **RNA'yı parçalar.** Geriye tek iplikli DNA kalır.
+3. ==**DNA bağımlı DNA polimeraz:**== Kalan tek ipliği kalıp alarak ikinci DNA ipliğini yapar; **çift iplikli viral DNA** oluşur.
+
+**Neden bu kadar çok mutasyon olur?** Revers transkriptazın yanlış eklediği nükleotidi düzeltme (proofreading) yeteneği yoktur. Her çoğalmada birkaç hata birikir; bu, ilaç direncinin ve bağışıklıktan kaçışın temel nedenidir (9.4).
+
+### Preintegrasyon kompleksi ve çekirdeğe taşınma
+Yeni yapılan çift iplikli DNA, tek başına değil bir protein topluluğuyla birlikte taşınır. ==Çekirdeğe taşınmada rol alan yapılar **matriks proteini (p17), Vpr ve integraz**dır.== Bu topluluğa **preintegrasyon kompleksi** denir.
+
+Bu ayrıntının klinik karşılığı vardır: kompleks çekirdek zarındaki gözeneklerden **etkin biçimde** taşındığı için HIV, bölünmeyen hücreleri de (makrofaj, mikroglia) enfekte edebilir. Çoğu retrovirüs bunu yapamaz, hücrenin bölünüp çekirdek zarının dağılmasını bekler. Makrofajın uzun ömürlü bir virüs deposu olmasının nedeni budur.
+
+### İntegrasyon
+==**Çift iplikli viral DNA'yı konak hücrenin DNA'sına yerleştiren enzim integrazdır.**== Yerleşen viral DNA'ya **provirüs** denir. Provirüs artık hücrenin kendi geni gibi davranır: hücre bölündükçe kopyalanır ve yavru hücrelere geçer.
+
+İntegrasyonun iki sonucu vardır. Birincisi, hücre etkinleşmediği sürece provirüs sessiz kalabilir; bu **latent rezervuardır** ve ilaçlar ona ulaşamaz. İkincisi, bu yüzden bugünkü tedavi virüsü vücuttan temizleyemez, yalnızca çoğalmasını durdurur (10.8).
+
+## 8.5 Transkripsiyon, toplanma, tomurcuklanma ve olgunlaşma
+**Transkripsiyon.** Provirüsün LTR bölgesi bir promotordur. Hücre etkinleştiğinde (örneğin başka bir enfeksiyon nedeniyle) NF-κB gibi konak transkripsiyon etkenleri LTR'ye bağlanır ve viral RNA yapımı başlar. ==**Viral mRNA sentezini yapan enzim konağın RNA polimeraz II'sidir;** bu iş **pol geninin ürünlerine ait değildir.**== Pol ürünleri yalnız ters transkripsiyon, RNA-DNA melezinin yıkımı, integrasyon ve poliproteinlerin kesilmesinde görev alır.
+
+Yapımı **Tat** hızlandırır (kendi yapımını da artıran bir geri besleme), **Rev** büyük transkriptleri çekirdekten çıkarır.
+
+**Translasyon ve toplanma.** Ribozomlarda uzun poliproteinler yapılır: gag'dan **pr55Gag,** gag-pol'den **pr160Gag-Pol.** Env'in ürünü gp160 ise Golgi'de konak enzimiyle kesilerek gp120 ve gp41'e ayrılır ve hücre zarına yerleşir. Yeni genomik RNA ile poliproteinler zarın iç yüzünde toplanır.
+
+**Tomurcuklanma.** Viryon, hücre zarından bir parça kopararak dışarı çıkar; zarfını böyle edinir.
+
+**Olgunlaşma.** Tomurcuklanan viryon henüz bulaştırıcı değildir. ==**Viral proteaz, öncül (poliprotein) zincirleri keserek p17, p24, p7 ve enzimleri ayırır;**== kapsid konisini ancak bundan sonra oluşturur. ==Kesim olmazsa viryon olgunlaşmaz ve enfeksiyon yapamaz==; proteaz inhibitörü ilaçların dayandığı nokta budur.
+
+## 8.6 Konağın kısıtlama faktörleri ve virüsün yanıtı
+İnsan hücresi HIV karşısında savunmasız değildir. **Kısıtlama faktörleri,** hücrede sürekli bulunan ve virüsün belirli bir adımını bozan proteinlerdir. Virüs de her birine karşı bir gen geliştirmiştir.
+
+@SEKIL hiv_dongu | Replikasyonun dokuz adımı ve konağın dört kısıtlama faktörü. Her faktör ayrı bir adımı hedef alır.
+
+|= Kısıtlama faktörleri, etki yerleri ve virüsün karşı hamlesi
+|% 18 16 40 26
+| Faktör | Etki yeri | Nasıl engeller? | Virüsün yanıtı
+| ==**TRIM5α**== | ==**Kapsidin soyulması**== | Kapsid proteinine bağlanıp kapsidi zamansız ve düzensiz biçimde dağıtır | İnsan TRIM5α'sı HIV-1'e zayıf etkilidir
+| ==**APOBEC3G**== | ==**Ters transkripsiyon**== | Bir sitidin deaminazdır: yeni yapılan cDNA'daki **sitozinleri urasile** çevirir; karşı iplikte ==**G→A hipermutasyonu**== oluşur ve viryon işlevsizleşir | ==**Vif**==: APOBEC3G'yi ubikuitinletip proteazomda yıktırır
+| ==**SAMHD1**== | ==**Ters transkripsiyon**== | ==**Hücredeki dNTP havuzunu boşaltır;**== yapı taşı kalmayınca DNA sentezi yürümez (bölünmeyen hücrelerde etkilidir) | **Vpx** (HIV-2) SAMHD1'i yıktırır; HIV-1'in vpx'i yoktur
+| ==**Tetherin**== | ==**Salınım**== | ==Tomurcuklanan viryonu hücre yüzeyine bağlı tutar==, ayrılmasını engeller | **Vpu** (HIV-1) tetherini yüzeyden uzaklaştırır
+
+**Yeni tanımlanan faktörler:** **IFITM** (zarların kaynaşmasını güçleştirir), **MX2** (preintegrasyon kompleksinin çekirdeğe girişini engeller), **SLFN11** (viral proteinlerin yapımını baltalar).
+
+**Vif ve APOBEC3G ilişkisi ayrıntılı bakıldığında şöyledir:** APOBEC3G, yeni viryonun içine paketlenir ve bir sonraki hücrede ters transkripsiyon sırasında iş görür. Vif bulunan virüslerde bu olmaz, çünkü Vif enzimi daha viryona girmeden yıktırır. ==**Vif'i bulunmayan ya da vif geninde mutasyon taşıyan suşlarda** APOBEC3G serbest kalır ve **enfektivitesi azalmış, hipermutant viral partiküller** oluşur.==
+
+@KLINIK Replikasyon adımlarının ilaç karşılıkları | Tutunma ve koreseptör: maravirok (CCR5).;; Füzyon: enfuvirtid (gp41).;; Ters transkripsiyon: NRTI ve NNRTI grubu ilaçlar.;; İntegrasyon: integraz inhibitörleri (dolutegravir gibi).;; Olgunlaşma: proteaz inhibitörleri.;; Hiçbiri gizli (latent) provirüse etki etmez; tedavi kesilirse virüs geri döner.
+
+@AKILDA Üç gen, üç iş | **gag** gövdeyi (p17, p24, p7), **pol** enzimleri (proteaz, RT, integraz), **env** zarfı (gp120, gp41) yapar. Düzenleyiciler **tat** (transkripsiyonu başlatır) ve **rev** (mRNA'yı dışarı taşır); enfektiviteyi artıranlar **nef** ve **vif**'tir.
+
+@MIT
+"HIV negatif polariteli bir RNA virüsüdür." | Genomu pozitif polariteli ve iki kopyadır.
+"gp120 hücreye girişi sağlar." | gp120 tutunur; zarları kaynaştıran gp41'dir.
+"Revers transkriptaz yalnız RNA'dan DNA yapar." | Ayrıca RNaz H ile melezdeki RNA'yı yıkar ve ikinci DNA ipliğini sentezler.
+"Viral mRNA'yı pol ürünü bir enzim yapar." | mRNA'yı konağın RNA polimeraz II'si yapar.
+"HIV yalnız bölünen hücreleri enfekte eder." | Preintegrasyon kompleksi çekirdeğe taşındığı için makrofaj ve mikroglia da enfekte olur.
+"Tedavi virüsü vücuttan temizler." | Provirüs latent hücrelerde kalır; ilaçlar ona ulaşmaz.
+@/MIT
+
+Enzimlerin hangi adımda çalıştığı sık karıştırılır.
+
+|= Ayırt etme tablosu: viral enzimler ve konak enzimi
+|% 26 20 54
+| Enzim | Kaynağı | Görevi
+| **Revers transkriptaz** | pol | RNA → cDNA; RNaz H ile RNA'yı yıkma; çift iplikli DNA yapımı
+| **İntegraz** | pol | Viral DNA'yı konak DNA'sına yerleştirme
+| **Proteaz** | pol | Poliproteinleri kesip olgun viryonu oluşturma
+| **RNA polimeraz II** | **Konak hücre** | Provirüsten viral mRNA yapımı
+| **Furin benzeri proteaz** | Konak hücre | gp160'ı gp120 ve gp41'e ayırma
+
+@YENISORULAR
+@YENISORU
+T: 8.2 · gen-ürün eşleşmesi
+S: HIV genleri ve ürünleri için hangi eşleştirme doğrudur?
+A) gag: revers transkriptaz
+B) pol: gp41
+C) env: gp160
+D) tat: p24
+E) nef: integraz
+D: C
+X: env geni zarf glikoproteinlerinin öncülü olan gp160'ı kodlar; gp160 kesilerek gp120 ve gp41'e ayrılır.
+X: Revers transkriptaz ve integraz pol ürünüdür (A, E). gp41 env ürünüdür (B). p24 gag ürünüdür; tat düzenleyici bir gendir ve yapısal protein kodlamaz (D).
+
+T: 8.3 · koreseptör ve tropizm
+S: Sinsityum oluşturan ve mikroglia hücrelerinde çoğalmayan HIV suşları için hangisi doğrudur?
+A) CCR5 kullanırlar, makrofaj tropiktirler
+B) CXCR4 kullanırlar, lenfotropiktirler
+C) CD4 olmadan hücreye girerler
+D) Koreseptör olarak MHC-II kullanırlar
+E) gp41 yerine p24 ile tutunurlar
+D: B
+X: CXCR4 kullanan (X4) suşlar lenfotropiktir, komşu CD4+ hücrelerle kaynaşarak sinsityum yapar ve mikroglia hücrelerinde çoğalmaz. CCR5 kullananlar bunun tersidir.
+X: CCR5 kullananlar sinsityum oluşturmaz ve mikrogliada çoğalır (A). CD4 her iki grup için zorunludur (C). MHC-II koreseptör değildir (D). Tutunmayı gp120 sağlar (E).
+
+T: 8.4 · enzim sırası
+S: Revers transkriptazın etkinlikleri hangi sırayla iş görür?
+A) RNaz H → RNA bağımlı DNA polimeraz → DNA bağımlı DNA polimeraz
+B) RNA bağımlı DNA polimeraz → RNaz H → DNA bağımlı DNA polimeraz
+C) DNA bağımlı DNA polimeraz → RNaz H → RNA polimeraz
+D) RNA polimeraz → RNaz H → integraz
+E) RNA bağımlı DNA polimeraz → DNA bağımlı DNA polimeraz → RNaz H
+D: B
+X: Önce viral RNA kalıp alınarak cDNA yapılır; oluşan melezdeki RNA RNaz H ile yıkılır; kalan tek iplik kalıp alınarak ikinci DNA ipliği sentezlenir.
+X: Melez oluşmadan RNaz H'nin yıkacağı RNA yoktur (A). İkinci iplik yapılmadan melez yıkılmazsa kalıp kalmaz (E). RNA polimeraz ve integraz bu enzimin etkinlikleri değildir (C, D).
+
+T: 8.5 · olgunlaşma
+S: Proteaz inhibitörü verilen hastada üretilen viryonlar neden enfeksiyon yapamaz?
+A) Hücreye hiç tutunamazlar
+B) Genomları eksik kalır
+C) Poliproteinler kesilmediği için olgun kapsid oluşmaz
+D) Zarfları yoktur
+E) Konak DNA'sına entegre olamazlar
+D: C
+X: Tomurcuklanan viryon olgunlaşmamıştır; viral proteaz pr55Gag ve pr160Gag-Pol zincirlerini keserek yapı proteinlerini ve enzimleri ayırır. Kesim olmazsa kapsid düzgün oluşmaz ve partikül enfeksiyöz olmaz.
+X: Tutunma gp120 ile sağlanır ve proteazdan etkilenmez (A). Genom paketlenir (B). Zarf tomurcuklanmayla edinilir (D). İntegrasyon bir sonraki hücredeki adımdır ve integrazın işidir (E).
+
+T: 8.6 · kısıtlama faktörleri
+S: Vif geni bozulmuş bir HIV suşunun enfektivitesi neden azalır?
+A) gp120 üretilemediği için tutunamaz
+B) APOBEC3G yıkılamadığı için cDNA'da G→A hipermutasyonu oluşur
+C) Tetherin virüsü yüzeyde tutar
+D) SAMHD1 dNTP havuzunu boşaltır
+E) TRIM5α kapsidi dağıtır
+D: B
+X: Vif'in görevi APOBEC3G'yi ubikuitinletip yıktırmaktır. Vif yoksa APOBEC3G yeni viryona paketlenir ve sonraki hücrede yeni yapılan cDNA'daki sitozinleri urasile çevirir; sonuç hipermutant, işlevsiz partiküllerdir.
+X: Vif zarf proteinini kodlamaz (A). Tetherine karşı gelen Vpu'dur (C), SAMHD1'e karşı gelen Vpx'tir (D). TRIM5α kapsid soyulmasında etkilidir ve Vif ile ilgisi yoktur (E).
+
+T: 8.4 · bölünmeyen hücre
+S: HIV'in makrofaj ve mikroglia gibi bölünmeyen hücreleri de enfekte edebilmesinin nedeni hangisidir?
+A) Bu hücrelerde CD4 bulunmaması
+B) Preintegrasyon kompleksinin matriks proteini, Vpr ve integrazla çekirdeğe taşınması
+C) Provirüsün sitoplazmada kalabilmesi
+D) Revers transkriptazın çekirdek içinde çalışması
+E) Kapsidin soyulmaması
+D: B
+X: Çoğu retrovirüs, çekirdek zarının bölünme sırasında dağılmasını bekler. HIV'in preintegrasyon kompleksi çekirdek gözeneklerinden etkin biçimde taşındığı için bölünmeyen hücrelerde de integrasyon gerçekleşir.
+X: Bu hücrelerde CD4 vardır (A). Provirüs tanımı gereği konak DNA'sına yerleşmiştir (C). Ters transkripsiyon sitoplazmada başlar (D). Kapsid soyulmazsa replikasyon ilerlemez (E).
+@/YENISORU
+
+@SORULAR
+
+@OZET
+- HIV: *Retroviridae*, *Lentivirus*; iki adet pozitif polariteli tek iplikli RNA; çift katlı lipit zarf; gp120 tutunur, gp41 kaynaştırır; p17 matriks, p24 kapsid, p7 nükleokapsid. Viryonda RT, integraz ve proteaz hazır bulunur.
+- HIV-1 dünya geneli (B: Amerika-Avrupa, C: Sahra altı Afrika), HIV-2 Batı Afrika'da endemik; vpu yalnız HIV-1'de, vpx yalnız HIV-2'de.
+- gag → p17, p24, p7; pol → proteaz, RT, integraz; env → gp160 (gp120 + gp41).
+- tat transkripsiyonu başlatır ve uzamayı sağlar; rev mRNA üretimini düzenler. Nef MHC-I, MHC-II ve CD4'ü azaltır; **enfektiviteden sorumlu ikili Nef ve Vif'tir.** Vpr kompleksi çekirdeğe taşır.
+- Giriş: gp120-CD4 → koreseptör (CCR5 ya da CXCR4) → gp41 ile füzyon. R5 = makrofaj tropik, sinsityum yapmaz, mikrogliada çoğalır; X4 = lenfotropik, sinsityum yapar, mikrogliada çoğalmaz.
+- RT sırası: RNA bağımlı DNA polimeraz → RNaz H → DNA bağımlı DNA polimeraz. Preintegrasyon kompleksini çekirdeğe taşıyanlar: matriks p17, Vpr, integraz. Entegrasyonu integraz yapar.
+- Viral mRNA'yı konağın RNA polimeraz II'si yapar; pol ürünleri bu adımda görev almaz. Olgunlaşmayı proteaz sağlar.
+- Kısıtlama faktörleri: TRIM5α (soyulma), APOBEC3G (G→A hipermutasyon; Vif yıktırır), SAMHD1 (dNTP havuzunu boşaltır; Vpx), tetherin (salınım; Vpu). Yeniler: IFITM, MX2, SLFN11.
+@/OZET

@@ -1,0 +1,76 @@
+=== 2019-38
+N: gp120'deki konformasyon değişikliği gerçekte füzyonu tetikleyen adımdır; anahtar, penetrasyonu gp41'e bağlar (Notlar).
+E: Penetrasyonu (zarların kaynaşmasını) sağlayan protein gp41'dir.
+C doğru (yanlış olan ifade). Tutunmadan sonra gp120'nin biçimi değişir ve koreseptör bağlanma yüzeyi açılır; ancak zarları kaynaştıran protein gp41'dir. Öteki ifadeler doğrudur: tutunma CD4 ile gp120 arasındadır (A); CCR5 ve CXCR4 koreseptör işlevi görür (B); makrofaj tropik suşlar CCR5 kullanır ve sinsityum oluşturmaz (D); lenfotropik suşlar CXCR4 kullanır ve sinsityum oluşturur (E).
+
+=== 2026-35
+L: env → gp120; gag → p17, p24, p7
+E: gag = matriks p17, kapsid p24, nükleokapsid p7; pol = proteaz, RT, integraz; env = gp160 → gp120 + gp41.
+2026 S35 D, 2022-23 S67 A, 2019 S36 B: üçü de gen-ürün eşleştirmesini sorar ve doğru yanıt env ile ilgilidir. Yanlış eşleştirmeler: gag gp41'i değil p17, p24 ve p7'yi kodlar (A); revers transkriptaz rev'in değil pol'ün ürünüdür (B); p24 pol'ün değil gag'ın ürünüdür (C); p17 tat'ın değil gag'ın ürünüdür (E). Ayrıca pol transkripsiyonu denetlemez, gag viral mRNA transkripsiyonunu başlatmaz, tat kapsid soyulmasıyla ilgili değildir ve rev ters transkripsiyon yapmaz; bu işler sırasıyla konak RNA polimerazına, tat'a, hücresel etkenlere ve revers transkriptaza aittir.
+
+=== 2021-14
+E: Kapsid ve matriks proteinlerini GAG geni kodlar; revers transkriptazı POL kodlar.
+2021 S14'ün yanıtı gag'dır; 2021 S15'te yanlış olan ifade "Gag geni revers transkriptaz enzimini kodlar" biçimindedir. gag üç yapı proteinini verir: p17 matriks (füzyon ve penetrasyon, çekirdeğe taşınma), p24 kapsid (kor), p7 nükleokapsid (RNA'yı paketler). Üç viral enzimin tümü (proteaz, revers transkriptaz, integraz) pol ürünüdür.
+
+=== 2026-36
+E: Viral mRNA sentezini konağın RNA polimeraz II'si yapar; POL ürünleri bu adımda görev almaz.
+D doğru (aranan: pol ürünlerinin rol almadığı süreç). Pol geninin ürünleri revers transkripsiyon (A), RNA-DNA melezindeki RNA'nın RNaz H ile yıkılması (B), çift iplikli DNA'nın konak DNA'sına entegrasyonu (C) ve poliproteinlerin kesilerek olgun viryonun oluşması (E) adımlarında çalışır. Transkripsiyonu konak hücrenin enzimi yapar; virüs bunu yalnız Tat ile hızlandırır.
+
+=== 2024-25-36
+E: TAT ve REV replikasyonda görev alan DÜZENLEYİCİ genlerdir; vif, vpr, vpu, vpx, nef aksesuar genlerdir.
+E doğru. Tat transkripsiyonu başlatır ve RNA zincirinin uzamasını sağlar; Rev kesilmemiş transkriptlerin çekirdekten çıkmasını düzenler. İkisi olmadan replikasyon yürümez. Vif, Vpu, Vpr ve Vpx aksesuar (esansiyel olmayan) genlerdir; enfektiviteyi ve konak kısıtlama faktörlerine karşı direnci etkilerler. 2021 S13'te "viral mRNA transkripti tat geni tarafından kontrol edilir" ifadesi doğru kabul edilmiştir.
+
+=== 2021-22-16
+N: 2021-13'te aynı işlev tat'a, burada rev'e bağlanmıştır; ikisi de doğru kabul edilmiştir (Notlar).
+E: Viral mRNA üretimini REV düzenler (kesilmemiş transkriptleri çekirdekten çıkarır).
+Rev, RRE adı verilen bir diziye bağlanarak kesilmemiş ve kısmen kesilmiş RNA'ların çekirdekten sitoplazmaya taşınmasını sağlar. Rev birikmeden hücre yalnız tümüyle kesilmiş küçük transkriptleri (tat, rev, nef) dışarı alır; yapısal proteinler bu nedenle "geç" üretilir. Dosyada sorunun öteki seçenekleri verilmemiştir.
+
+=== 2024-25-35
+E: Enfektiviteden sorumlu tutulan gen ürünleri NEF ve VİF'tir.
+A doğru. Nef replikasyonu ve enfektiviteyi artırır, ayrıca MHC-I, MHC-II ve CD4 ekspresyonunu azaltır. Vif enfektiviteyi artırır, viral DNA sentezine ve virüsün toplanmasına katkıda bulunur ve APOBEC3G'yi yıktırır. Vpx yalnız HIV-2'de bulunur ve SAMHD1'i hedefler (B, C). gp120 ve gp41 env ürünleridir; yapısal proteinlerdir, aksesuar gen ürünü değildir (D, E).
+
+=== 2019-40
+E: MHC-I, MHC-II ve CD4 ekspresyonunu azaltan gen ürünü NEF'tir.
+D doğru. MHC-I'in azaltılması, enfekte hücrenin sitotoksik T hücresi tarafından tanınmasını güçleştirir; CD4'ün azaltılması ise yeni yapılan gp120'nin hücre içinde CD4'e yapışmasını önler ve viryonun salınmasını kolaylaştırır. Rev mRNA taşınmasını (A), Gag yapı proteinlerini (B), Vif APOBEC3G yıkımını (C), Tat transkripsiyonu (E) ilgilendirir.
+
+=== 2026-34
+N: Sunumda nükleokapsidin "ikozahedral" olduğu belirtilir ve anahtar bunu doğru sayar; olgun HIV kapsidi gerçekte koni biçimindedir (Notlar).
+E: HIV: iki adet pozitif polariteli RNA; gp41 penetrasyon; Vif mutantları DAHA AZ enfektif.
+E doğru (I, III ve IV). I: sunuma göre ikozahedral yapıda, iki (dual) tek iplikli RNA içerir. III: gp41 zarların kaynaşmasını sağlar. IV: vif bozuksa APOBEC3G yıkılamaz, hipermutant ve enfektivitesi azalmış partiküller oluşur. II yanlıştır: monosit/makrofaj tropik suşlar CXCR4 değil **CCR5** kullanır. 2024-25 S32'de aynı mantıkla doğru olanlar "ikozahedral dual tek iplikli RNA" ve "lenfotropik suşlar CXCR4 kullanır" ifadeleridir; HIV negatif polariteli değildir, penetrasyonda p24 rol almaz ve Nef mutantları daha **az** enfektiftir.
+
+=== 2023-24-36
+E: Enfeksiyon için hücrede CD4 + kemokin koreseptörü (CCR5 ya da CXCR4) birlikte bulunmalıdır.
+B doğru. gp120 önce CD4'e bağlanır; biçim değişikliğiyle açığa çıkan yüzey koreseptöre tutunur ve ancak bundan sonra gp41 füzyonu başlatır. MHC-II, CD16, CD20 ve CXCR5 koreseptör işlevi görmez (A, C, E); CD8 taşıyan sitotoksik T hücreleri HIV'in hedef hücresi değildir (D). 2021-22 S21'de de "CXCR4 lenfotropik suşlar için koreseptördür" ifadesi doğru kabul edilmiştir.
+
+=== 2024-25-33
+E: RT sırası: RNA bağımlı DNA polimeraz → RNaz H → DNA bağımlı DNA polimeraz.
+D doğru. Önce viral RNA kalıp alınarak cDNA yapılır (RNA bağımlı DNA polimeraz), oluşan RNA-DNA melezindeki RNA yıkılır (RNaz H), kalan tek iplik kalıp alınarak ikinci DNA ipliği sentezlenir (DNA bağımlı DNA polimeraz). Öteki seçenekler ya sırayı bozar ya da enzimin sahip olmadığı RNA polimeraz etkinliğini ekler.
+
+=== 2021-12
+E: Preintegrasyon kompleksini çekirdeğe taşıyanlar: MATRİKS proteini (p17), VPR ve İNTEGRAZ.
+Bu taşınma, çekirdek zarındaki gözenekler üzerinden etkin biçimde yapılır; bu yüzden HIV bölünmeyen hücreleri (makrofaj, mikroglia) de enfekte edebilir ve bu hücreler uzun ömürlü virüs deposu olur. Çoğu retrovirüs çekirdek zarının bölünme sırasında dağılmasını beklemek zorundadır. Dosyada sorunun öteki seçenekleri verilmemiştir.
+
+=== 2023-24-33
+E: Viral DNA'yı konak DNA'sına yerleştiren enzim İNTEGRAZDIR (sonuç: provirüs).
+D doğru. RNA bağımlı DNA polimeraz ve revers transkriptaz aynı enzimin etkinlikleridir ve ters transkripsiyon adımında çalışır (A, B). Proteaz olgunlaşmadan sorumludur (C). HIV'in endonükleaz adlı ayrı bir enzimi yoktur; integrazın kesme etkinliği bu işi görür (E).
+
+=== 2022-23-62
+E: Öncül (poliprotein) proteinleri kesip olgunlaştıran enzim PROTEAZDIR.
+B doğru. Tomurcuklanan viryon, pr55Gag ve pr160Gag-Pol zincirleri kesilene kadar enfeksiyöz değildir; proteaz bu zincirleri keserek p17, p24, p7 ile enzimleri ayırır ve koni biçimli kapsid oluşur. Revers transkriptaz (A) ve integraz (E) erken adımlarda çalışır; HIV'in endonükleazı (C) ve RNA bağımlı RNA polimerazı (D) yoktur.
+
+=== 2026-37
+E: TRIM5α kapsidin SOYULMASI aşamasında etki eder.
+B doğru. TRIM5α kapsid proteinine bağlanarak kapsidi zamansız ve düzensiz biçimde dağıtır. Tetherin virüsün salınımını engeller (A); SAMHD1 (slaytta SHAMD1) dNTP havuzunu boşaltır (C); APOBEC3G ters transkripsiyon sırasında hipermutasyon yapar (D); IFITM zarların kaynaşmasını güçleştirir (E).
+
+=== 2022-23-64
+E: SAMHD1 dNTP havuzunu boşaltır (ters transkripsiyonun yapı taşı kalmaz).
+2022-23 S64 B, 2019 S32 E. dNTP'ler DNA sentezinin yapı taşıdır; SAMHD1 bunları parçalayarak havuzu boşaltır ve özellikle bölünmeyen hücrelerde ters transkripsiyonu durdurur. HIV-2'nin Vpx'i bu proteini yıktırır, HIV-1'in böyle bir geni yoktur. 2019 S32'deki yanlış ifadeler: tetherin soyulmaya değil salınıma etki eder (A); TRIM5α salınımı değil soyulmayı etkiler (B, D); APOBEC3G preintegrasyon kompleksinin çekirdeğe girişini değil ters transkripsiyonu hedef alır (C).
+
+=== 2023-24-32
+E: TETHERİN virüsün hücreden SALINIMINI engeller (Vpu onu bozar).
+2023-24 S32 E, 2021-22 S17 aynı ifadeyi doğru seçenek olarak verir. Tetherin, tomurcuklanan viryonu hücre zarına bağlı tutar ve ayrılmasını engeller. SAMHD1 dNTP havuzunu azaltır (A), TRIM5α kapsid soyulmasına etki eder (B), APOBEC3G hipermutasyon yapar (C), IFITM füzyonu güçleştirir (D).
+
+=== 2023-24-35
+L: Vif yoksa APOBEC3G hipermutasyon yapar
+E: VİF yokluğunda APOBEC3G yıkılamaz → G→A hipermutant, enfektivitesi azalmış partiküller.
+Dört sınavda sorulmuştur: 2023-24 S35 C, 2022-23 S66 D, 2021 S21, 2021-22 S19. APOBEC3G bir sitidin deaminazdır: viryona paketlenir ve sonraki hücrede yeni yapılan cDNA'daki sitozinleri urasile çevirir; karşı iplikte G→A hipermutasyonu oluşur ve virüs işlevini yitirir. Vif'in tek görevi bu enzimi ubikuitinletip proteazomda yıktırmaktır. Env zarf proteinlerini (A), Nef MHC ve CD4 azalmasını (B), Vpr çekirdeğe taşınmayı (D), Vpu tetherini (E) ilgilendirir.
