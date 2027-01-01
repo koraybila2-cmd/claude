@@ -1,0 +1,368 @@
+# 6 | Sifiliz: etken, evreler ve tedavi | s6
+@KANCA Sifilize "büyük taklitçi" denir. Hiçbir bulgusu yalnız ona ait değildir: döküntüsü ilaç döküntüsünü, boğaz ağrısı anjini, saç dökülmesi alopesi areatayı, gomu tümörü, demansı Alzheimer'ı taklit eder. Üstelik bulgular kendiliğinden geçer, hasta iyileştiğini sanır ve hastalık yıllarca sessizce ilerler. Bu bölümün amacı, taklitçiyi her kılığında tanımaktır. || Sifiliz klinik sunumu
+@KAVRAMLAR
+Spiroket | Uzun, ince, sarmal biçimli bakteri grubu. *Treponema*, *Borrelia* ve *Leptospira* bu gruptandır.
+Endoflagellum | Hücrenin dışında değil, dış membranla hücre duvarı arasındaki (periplazmik) boşlukta bulunan kamçı. Döndüğünde bakteriyi burgu gibi ilerletir.
+Karanlık alan mikroskobu | Işığı örnekten yana veren düzenek. Görüntü siyah zeminde parlar; boyanamayan ince bakteriler böyle görülür.
+Bakteriyemi | Bakterinin kana geçmesi.
+Latent | Gizli. Belirti yoktur, ama enfeksiyon sürer.
+Poliadenopati | Birden çok bölgede lenf düğümünün büyümesi.
+Epitroklear lenf düğümü | Dirseğin iç yanında, kolun iç kısmının lenfini alan düğüm. Normalde ele gelmez.
+İntertriginöz bölge | Birbirine değen iki deri yüzeyi arasındaki nemli alan: koltuk altı, kasık, meme altı, kalça arası.
+Skuam | Deri yüzeyinden kalkan pul. Kolleret (yakacık) skuam, lezyonun kenarında yaka gibi duran pul halkasıdır.
+Endarterit | Atardamarın iç katmanının kalınlaşması; damar daralır ve beslediği doku iskemik kalır.
+Granülom | Makrofaj ve lenfositlerin yok edemedikleri etkeni çevreleyerek oluşturduğu düğümcük.
+Gom | Sifilizin geç döneminde görülen, ortası yumuşayıp ülserleşen granülom.
+Transplasental | Plasenta yoluyla anneden bebeğe geçen.
+Desensitizasyon | Alerjisi olan hastaya ilacın çok küçük dozlardan başlayarak, tepkisiz hâle getirecek biçimde verilmesi.
+@/KAVRAMLAR
+
+## 6.1 Treponema pallidum
+Sifilizin etkeni ***Treponema pallidum*** alt tür *pallidum*'dur. Bakterinin bütün davranışı iki özelliğinden doğar: **çok incedir** ve **çok yavaş ürer.**
+
+@SEKIL treponema_yapisi | *T. pallidum*'un yapısı. Endoflagellumlar dışarıda değil, periplazmik boşluktadır; bu yüzden bakteri kendi ekseni çevresinde burgu gibi döner.
+
+### Yapısı
+==**6-20 µm uzunluğunda, 0,1-0,2 µm kalınlığında, 6-14 kıvrımı olan sarmal bir bakteridir.**== Sıradan bir çomak bakterinin kalınlığı 0,5-1 µm'dir; *T. pallidum* bunun beşte biri kadardır. ==**Hareketlidir ve hareket sırasında kıvrımlarının sayısı ile aralığı değişmez.**== Hareketi ==**periplazmik boşluktaki endoflagellumlar**== sağlar: kamçılar hücrenin içinde döndüğü için bakteri tirbuşon gibi ilerler ve yoğun dokuya kolayca girer. ==**Sporu ve kapsülü yoktur.**==
+
+Hücre zarfı dıştan içe şöyledir: ==**dış membran, altında peptidoglikan yapıda hücre duvarı,**== en içte sitoplazma zarı. Yani Gram-negatif bakterilerdeki gibi **bir dış membranı da, bir peptidoglikan duvarı da vardır.** (Duvarsız olan bakteriler mikoplazmalardır; 3.7.)
+
+### Neden boyanmaz, neden üretilemez?
+Bakteri ışık mikroskobunun ayırt edebileceği kalınlığın altındadır ve boya tutacak yeterli madde içermez: ==**Gram ve Giemsa ile iyi boyanmaz; karanlık alan mikroskobuyla görülür.**== Dokuda gösterilmesi gerekiyorsa gümüşleme (Warthin-Starry) ile kalınlaştırılır.
+
+==**Cansız besiyerinde ve hücre kültüründe üretilemez.**== Genomunun küçük olması nedeniyle birçok biyosentez yolağını yitirmiştir ve gereksindiklerini konaktan alır; tavşan epitel hücresi kültüründe yalnız sınırlı çoğalma sağlanabilmiştir. Bu yüzden tanıda kültür yeri yoktur (7.1). Buna karşılık ==**ağız ve genital mukozada normal flora üyesi olan treponemaların kültürü yapılabilir**==; üretilemeyen, patojen olan *T. pallidum*'dur.
+
+**Bölünme süresi 30-33 saattir.** Çoğu bakteri 20-30 dakikada bölünür. Bu yavaşlık üç sonuç doğurur: kuluçka uzundur (haftalar), hastalık yavaş ilerler ve tedavide ilacın kanda **uzun süre** kalması gerekir (6.8).
+
+### Dış ortamda dayanıklılığı
+==**Enfekte kanda 3 gün canlı kalabilir**== (25 °C'de 36 saat, 4 °C'de en az 24 saat). Bu nedenle taze kan transfüzyonu bulaştırabilir; kan bankasında bekletilen kanda bakteri ölür. ==**Kuruluğa, sıcağa ve dezenfektanlara dayanıksızdır;**== 42 °C'de kısa sürede ölür. Dolayısıyla havlu, klozet ya da havuz yoluyla bulaşmaz.
+
+### Türler, alt türler ve konak
+|= *Treponema* türleri ve yaptıkları hastalıklar
+|% 34 30 36
+| Tür / alt tür | Hastalık | Bulaş
+| ==***T. pallidum* subsp. *pallidum***== | ==Veneryal sifiliz== | Cinsel temas, plasenta
+| *T. pallidum* subsp. *endemicum* | Bejel (endemik sifiliz) | Çocukluk çağında yakın temas
+| *T. pallidum* subsp. *pertenue* | Yaws (frambezi) | Deri teması
+| *T. carateum* | Pinta | Deri teması
+| ==***T. denticola***== ve en az 5 tür | ==Hastalık etkeni değil: ağız florası üyesi== | Diş eti hastalığıyla ilişkili bulunur
+
+==***T. denticola* "ağızdaki sifiliz etkeni" değildir**==; ağız florasının bir üyesidir ve periodontal hastalıkta sayısı artar. Ağızdaki sifiliz lezyonunun etkeni de *T. pallidum*'dur.
+
+==**Bilinen hayvan rezervuarı yoktur;**== zorunlu insan parazitidir. Deneysel olarak tavşan ve maymun enfekte edilebilir, ama ==**primatlar doğal konak değildir.**== Hayvan rezervuarının olmaması, hastalığın kuramsal olarak yeryüzünden silinebileceği anlamına gelir: bulaş zincirini kıran tedavi yeterlidir.
+
+### Konak savunmasından nasıl kaçar?
+1. ==**Dış membranında lipopolisakkarit yoktur ve gösterilebilen protein antijeni çok azdır.**== Antikorun tutunacağı hedef az olduğu için opsonizasyon (bakterinin antikorla işaretlenmesi) zayıf kalır, makrofajlar da onu yutmakta zorlanır.
+2. ==**Yüzeyi konağın kendi fibronektini ile kaplanır;**== bağışıklık sistemi onu "kendinden" sanır.
+3. ==**Yüzeydeki sialik asit, kompleman sisteminin alternatif yoldan etkinleşmesini engeller.**==
+4. Membran proteinleri lipitlere bağlıdır; bu bağlanma onları bağışıklık sisteminden gizler.
+5. ==**Hyalüronidaz enzimi**==, dokular arasındaki hiyalüronik asidi parçalar. Bakteri dokuya yayılır ve ==**damar çevresine (perivasküler) sızması kolaylaşır.**==
+
+==Buna karşılık *T. pallidum*'un **IgA proteazı yoktur.**== IgA proteaz, mukozadaki IgA'yı parçalayan bir enzimdir ve gonokok, meningokok, *H. influenzae* gibi bakterilerde bulunur (3.2).
+
+**Genomu neden önemli?** Genomda yer değiştiren genetik öğeler (transpozonlar) yoktur ve genom kuşaklar boyunca korunmuştur. Direnç genleri bu öğelerle taşındığı için ==bakteri **70 yıldır penisiline duyarlı kalmıştır.**==
+
+## 6.2 Bulaş, yayılım ve evrelerin mantığı
+**Bulaş yolları.** Başlıca yol **cinsel temastır;** etken sağlam mukozadan ya da küçük sıyrıkları olan deriden girer. Öteki yollar: **transplasental** geçiş, aktif lezyonla yakın temas (öpüşme dahil), **taze kan transfüzyonu** ve dövme gibi işlemlerde kontamine aletle delinme.
+
+**Yayılım.** Bakteri giriş yerinden birkaç saat içinde bölgesel lenf düğümlerine ulaşır ve oradan kana geçer. Yani ==sifiliz, daha şankr ortaya çıkmadan **sistemik** bir hastalıktır.== Bu nedenle tedavi edilmeyen hastada ileride beyin, aort ve kemik gibi uzak organlar tutulur.
+
+**Bulaştırıcılık.** En yüksek olduğu dönemler ==**primer, sekonder ve erken latent** dönemlerdir;== bu dönemlerin yüzeyel lezyonları bakteriden zengindir. Sekonder dönemde ==**en bulaştırıcı lezyonlar mukoza lezyonları (plak muköz) ve kondiloma latadır.**== Tedavi edilmemiş enfeksiyonun 2-3. yılından sonra cinsel bulaş seyrekleşir, ama **gebe kadın 4 yıla kadar bebeğine bulaştırabilir.**
+
+@SEKIL sifiliz_zaman | Sifilizin evreleri ve bulaştırıcılık. Belirtisiz dönemler hastalığın durduğu değil, sessizce sürdüğü dönemlerdir.
+
+**Evreler neden böyle sıralanır?** Sifilizin evrelerini bakteri ile bağışıklık sistemi arasındaki dengenin değişmesi belirler:
+1. **Primer:** Bakteri giriş yerinde çoğalır, orada yoğun bir iltihap oluşur (şankr). Bağışıklık yanıtı yerel olarak üstünlük kurunca ülser kapanır.
+2. **Sekonder:** Kana karışmış olan bakteriler çoğalıp deriye, mukozaya ve organlara yayılır. Döküntü, bu dağılmış bakterilere karşı oluşan damar çevresi iltihabıdır.
+3. **Latent:** Bağışıklık yanıtı bakteri sayısını belirti vermeyecek düzeye indirir, ama tümünü yok edemez.
+4. **Geç:** Yıllar içinde bakteriye karşı gelişmiş hücresel aşırı duyarlılık, az sayıda bakterinin bulunduğu yerlerde doku yıkımına yol açar.
+
+**Sifiliz bildirimi zorunlu bir hastalıktır;** tanı konan her olgu sağlık müdürlüğüne bildirilir (2.4).
+
+## 6.3 Primer sifiliz: şankr
+**Şankr,** etkenin girdiği yerde oluşan tek, ağrısız, sert tabanlı ülserdir.
+
+**Kuluçka ==10-90 gündür (ortalama 3 hafta).==** Süre alınan bakteri sayısına göre değişir: lezyon, dokuda milimetrekübe yaklaşık on milyon bakteri birikince görünür hâle gelir.
+
+**Gelişimi.** Giriş yerinde önce bir **makül,** sonra bir **papül** oluşur; papülün yüzeyi açılarak ülsere dönüşür. Yerleşim yeri temasın biçimine göre değişir: dış genital bölge, vajina, serviks, anüs, ağız boşluğu ve arka farinks. ==**Ekstragenital yerleşim olabilir**== (dudak, dil, parmak); hekimin eldivensiz muayenesiyle parmakta şankr gelişen olgular bildirilmiştir.
+
+### Şankrın özellikleri
+- ==**Ağrısızdır.**== İltihap hücreleri damar çevresinde toplanır, sinir uçlarını tahriş eden irinli bir yıkım olmaz.
+- ==**Tabanı serttir (indürasyon).**== Sertlik, dermisteki yoğun plazma hücresi infiltrasyonundan ve ödemden gelir. Muayenede ülser iki parmak arasında sıkıldığında kıkırdak gibi hissedilir.
+- **Tabanı temizdir:** ==**pürülan (irinli) akıntı yoktur**==; üzeri seröz, berrak bir sıvıyla kaplıdır. Bu sıvı spiroketten zengindir, karanlık alan incelemesi buradan yapılır (7.1).
+- **Kenarı düzgün ve keskindir;** ==şankroiddeki gibi **oyuk kenar** yoktur.==
+- ==**Çok bulaştırıcıdır.**==
+- Genellikle **tektir.** ==**HIV ile yaşayanlarda birden fazla şankr**== görülebilir.
+- ==**Tedavisiz, 4-6 haftada iz bırakmadan iyileşir;**== yerinde soluk (hipopigmente) bir leke kalabilir. İyileşmesi hastalığın geçtiği anlamına gelmez.
+
+**Bölgesel lenf düğümü.** Şankrdan ==**7-10 gün sonra**== kasıkta lenfadenopati gelişir: ==**sert, hareketli (mobil), ağrısız, süpürasyon göstermez**==, tek ya da iki taraflı olabilir, içinde spiroket bulunur ve aylarca sürebilir. Süpürasyonun olmaması, şankroidden ayıran en kullanışlı bulgudur (5.3).
+
+==**Şankr her sifilizde bulunmaz:**== kan transfüzyonuyla ya da plasenta yoluyla bulaşan sifilizde bakteri doğrudan kana geçtiği için giriş kapısı yoktur, şankr oluşmaz.
+
+### Şankrın ayırıcı tanısı
+|= Genital ülserde şankrı taklit eden durumlar
+|% 30 70
+| Tanı | Ayıran özellik
+| **Genital herpes** | Ağrılı, yüzeyel, küme yapan, coğrafi desenli ülserler
+| **Şankroid** | Ağrılı, oyuk kenarlı, yumuşak ve irinli taban; düğüm irinleşir
+| **Behçet hastalığı** | Ağrılı, yineleyen, zımbayla delinmiş gibi keskin sınırlı ülser
+| **Sabit ilaç erüpsiyonu** | Aynı ilaçla aynı yerde yinelemiş oral-genital ülser öyküsü
+| **Skabiyes (uyuz)** | Çok kaşıntılı genital papüller, gece artan kaşıntı
+| **Fronkül** | Kıl folikülü iltihabı; ağrılı, sıcak, kızarık
+| **Yassı hücreli karsinom** | Uzun süreli, vejetan ya da verüköz görünümlü ülser
+| **Travmatik ülser** | Öykü; birkaç günde düzelir
+
+## 6.4 Sekonder sifiliz
+Sekonder sifiliz, kana yayılmış bakterilerin deride, mukozada ve organlarda yaptığı **yaygın** dönemdir. Tedavi edilmeyen hemen her hastada görülür.
+
+**Zamanlama.** ==Bulaştan **4-12 hafta** sonra başlar==, yani şankrın iyileşmesinden birkaç hafta sonra. Hastaların bir bölümünde şankr fark edilmemiş ya da hiç olmamıştır; bu nedenle "yara olmadı" diyen hastada sekonder sifiliz dışlanamaz. HIV ile yaşayanlarda şankrla aynı anda görülebilir. Lezyonlar birkaç hafta ya da birkaç ay içinde **iz bırakmadan kendiliğinden geriler.**
+
+### Genel belirtiler ve lenf düğümleri
+İlk belirtiler özgül değildir: halsizlik, kas ağrısı, boğaz ağrısı, baş ağrısı ve hafif ateş. Hepatosplenomegali, hepatit ve nefrotik sendrom eklenebilir.
+
+==**Poliadenopati hemen her olguda vardır:**== düğümler yaygın, simetrik, ==**ağrısız ve hareketlidir (mobil).**== ==**Epitroklear lenf düğümünün büyümesi sifiliz için oldukça tipiktir**==, çünkü bu düğüm başka hastalıklarda seyrek büyür.
+
+### Deri belirtileri
+Üç ana biçim vardır; hepsinin ortak paydası damar çevresindeki plazma hücresi infiltrasyonudur.
+
+**1. Sifiliz maküloza (sifilitik rozeol).** ==**Rozeoller maküldür**==, yani deriden kabarık değildir, yalnızca renk değişikliğidir (1.5). Gövdede ve kol-bacaklarda, **simetrik,** birbiriyle birleşmeyen, ==**şeftali çiçeği renginde**==, **skuamsız ve kaşıntısız** lekelerdir. Solgun oldukları için ancak iyi ışıkta fark edilirler ve kendiliğinden geçerler.
+
+**2. Sifiliz papüloza.** Sert papüllerdir; ==**bakır kırmızısı rengi tanıya yardımcı olur.**== Gövde ve ekstremitelerde simetrik yerleşir, kenarında **kolleret (yakacık) skuam** bulunur. Boyutuna göre üçe ayrılır:
+
+|= Papüler sifilizin biçimleri
+|% 26 22 52
+| Biçim | Çap | Özellik
+| **Miliaris** | Toplu iğne başı | Foliküler yerleşimli, skuamlı, küme yapar
+| **Lentikülaris** | 0,5 cm | Kahverengi-kırmızı, skuamlı; vücudun her yerinde
+| **Numularis** | 1 cm | İntertriginöz bölgelerde; bir araya gelince **kondiloma lata**
+
+==**Kondiloma lata,** kıvrım yerlerinde (anüs çevresi, vulva, koltuk altı) birleşen papüllerin oluşturduğu **üzeri düz, sulantılı, ağrısız, yumuşak, geniş gri-beyaz plaklardır.**== Nemli ortamda yüzeyi aşınır, bol spiroket içerir ve ==**sekonder dönemin en bulaştırıcı lezyonlarındandır.**== Karnabahar görünümlü, kuru ve pürtüklü olan kondiloma aküminatumdan (HPV siğili) bu özellikleriyle ayrılır (5.6).
+
+**3. Sifiliz püstüloza.** Seyrektir, genellikle papüllerden gelişir; ==püstülün altındaki papül **serttir.**== Üç tipi vardır: küçük püstüllü **akne sifilitika,** büyük püstüllü **variola sifilitika** ve **sifiliz ülseroza.** İstiridye kabuğu gibi üst üste binmiş krutlar **rupia sifilitika,** kabarık ve hipertrofik ülserler **sifiliz frambaziformis** olarak adlandırılır.
+
+**Papüllerin özel dizilimleri.** Alın ile saçlı deri sınırında halka yapan papüller **korona veneris;** yüzün köşe bölgelerindekiler **köşe papülü;** burun kenarındakiler **certificat d'verol;** büyük bir papülün çevresini saran küçük uydu lezyonlar **corymbose** dizilimdir.
+
+**Malign sifiliz.** Ateş, eklem ağrısı ve kilo kaybının eşlik ettiği, nekrotik ve krutlu ülserlerle giden ağır tablodur. Çoğunlukla ==**HIV enfeksiyonu ya da bağışıklık baskılanması**== varken görülür ve öldürücü olabilir.
+
+### Mukoza, avuç-taban, saç ve tırnak
+**Ağız mukozası (plak muköz).** Yakınma yapmayan, 0,5-1 cm'lik, yuvarlak, beyazımsı zarla kaplı, soluk mavimsi (**opalin plak**) lezyonlardır. Dilde papillaların silinmesiyle **plak fouches** ve coğrafi dil görünümü oluşur; farinkste ağrısız iltihap (**sifilitik anjin**), tonsilde ==**ağrısız,** gri-sarı, tek taraflı tonsillit==, epiglot tutulduğunda boğuk ses görülür. Bu lezyonlar bol spiroket içerir ve **çok bulaştırıcıdır.** Ayırıcı tanıda liken planus, aft, el-ayak-ağız hastalığı ve herpanjina bulunur.
+
+**Avuç içi ve ayak tabanı.** ==Sert, kahverengi-kırmızı, üzeri skuamlı papüller (**sifiliz psoriaziformis palmaris et plantaris**).== Döküntülerin çoğu avuç içi ve tabanı tutmaz; bu iki bölgenin tutulması sifilizi güçlü biçimde düşündürür.
+
+**Saç dökülmesi (alopesia sifilitika).** Seyrektir, sekonder dönemin başlamasından 3-4 hafta sonra çıkar. Dökülme kalıcı değildir: iltihap kıl kökünü çevreleyen damarlardadır, kökü yok etmez.
+- ==**Güve yeniği (moth-eaten) görünümü: en sık biçim**==; parietal ve oksipital bölgede küçük, düzensiz sınırlı dökülme alanları.
+- **Diffüz ya da bölgesel seyrelme.**
+- ==**Omnibus fenomeni: kaşların dış 1/3'ünün dökülmesi.**==
+- ==**Sabouraud belirtisi: şakak bölgesi saçlarının kolayca ele gelmesi.**==
+
+**Pigment bozuklukları.** Sekonder dönemin başlamasından 4-6 hafta sonra, ==**iyileşen lezyonların yerinde yuvarlak hipopigmente lekeler (lökoderma sifilitikum)**== görülür. Boyunda toplanırsa **Venüs gerdanlığı** (lökoderma sifilitikum kolli) adını alır. Bazen tersi, hiperpigmentasyon olur.
+
+### Döküntünün önemi
+Sekonder sifiliz, "iki ay önce geçen bir yara" öyküsü veren hastada aranacak tablodur. ==İyileşmiş şankrı olan hastada beklenen bulgu, **gövdede, avuç içi ve ayak tabanında da bulunan makülopapüler döküntüdür.**== Aynı hastada gom (geç dönem) ya da irinleşecek izlenimi veren lenf düğümü (şankroid, LGV) beklenmez; sifilizin lenf düğümü **hareketli ve ağrısızdır,** hareketsiz ve sert düğüm kanser metastazını düşündürür.
+
+## 6.5 Latent sifiliz
+**Latent sifiliz, serolojik testlerin pozitif olduğu ama hiçbir klinik bulgunun bulunmadığı dönemdir.** Sekonder belirtilerin kendiliğinden gerilemesinden (3-12 hafta) sonra başlar; tedavi edilmeyen sekonder sifilizlerin yaklaşık **üçte biri** bu döneme girer.
+
+**Sonrası ne olur?** Latent hastaların ==**%60-70'inde durum yaşam boyu sürer;**== hiçbir belirti çıkmaz. ==**%30-40'ında geç dönem bulguları gelişir.**==
+
+**Erken ve geç latent ayrımı.** Dersin sunumunda sınır **sekonder dönemden sonraki 2 yıldır** (Dünya Sağlık Örgütü ölçütü); ABD'deki CDC ölçütünde sınır bulaştan sonraki **1 yıldır.** Ayrım üç nedenle önemlidir:
+1. **Bulaştırıcılık:** Erken latent dönemde hastaların yaklaşık dörtte birinde sekonder belirtiler yeniden ortaya çıkar; bu sırada hasta bulaştırıcıdır. Geç latentte cinsel bulaş zordur.
+2. **Tedavi süresi:** Erken dönemde tek doz benzatin penisilin yeterlidir, geç latentte üç haftalık tedavi gerekir (6.8).
+3. **Eş taraması:** Erken latent hastanın son bir yıldaki eşleri araştırılır.
+
+==**Gebelikte durum ayrıdır:** geç latent dönemdeki kadın bile **4 yıla kadar** bebeğine bulaştırabilir==; bu yüzden gebede latent sifiliz her zaman tedavi edilir.
+
+## 6.6 Geç (tersiyer) sifiliz
+Geç sifiliz, tedavi edilmeyen hastaların yaklaşık ==**üçte birinde**== ortaya çıkan, yıllar süren doku yıkımı dönemidir. Günümüzde tedavi yaygınlaştığı için çok seyrek görülür.
+
+### Neden yıkıcı?
+==**Geç dönem lezyonlarında spiroket bulunmaz**== ya da çok azdır. Hasarı bakterinin kendisi değil, ona karşı gelişmiş **hücresel bağışıklık** (gecikmiş tip, tip IV aşırı duyarlılık) yapar: T hücreleri ve makrofajlar az sayıdaki bakteriyi çevreler, granülom oluşur ve çevre doku yıkılır. Buna **endarteritis obliterans** eklenir: küçük atardamarların iç katmanı kalınlaşır, damar tıkanır ve beslediği doku **iskemik infarkt** ile ölür. Kemik, göz, testis, dalak, kalp-damar sistemi, akciğer, karaciğer ve sinir sistemi tutulabilir.
+
+Lezyonda bakteri bulunmaması iki sonuç doğurur: ==geç dönem lezyonları **bulaştırıcı değildir**== ve karanlık alan incelemesinin tanıda yeri yoktur.
+
+### Deri ve kemik bulguları
+**Nodüler lezyonlar:** Çok sayıda, 2-5 cm, sert, bakır kırmızısı, ağrısız nodüllerdir; üzerlerinde muma benzeyen skuam ya da krut bulunur. Küme yapar ve **ortadan çevreye doğru iyileşerek** halka ya da böbrek biçimi alır.
+
+**Gom:** Geç sifilizin en tipik lezyonudur.
+- **Az sayıda, çoğunlukla tektir** ve nodül olarak başlar.
+- Ortası yumuşar, ==tepeden **zımbayla delinmiş gibi keskin ve dik kenarlı ülsere** döner.==
+- ==**İyileşirken skar (nedbe) bırakır.**== Bu, gomu sekonder dönemin iz bırakmadan geçen lezyonlarından ayırır.
+- Yerleşim: ==**%70 deri, %10 ağız boşluğu, %10 kemik;**== damakta delinme, kemikte ağrı ve kırık yapabilir.
+- Dermiste ve daha derinde yerleşir; **epidermiste yerleşik değildir** ve ödemle değil granülomla oluşur.
+
+Bir elementer lezyonun "olgunlaşma → ortada yumuşama → ülserleşme → skarla iyileşme" sırasını izlemesi **goma** özgüdür (1.6).
+
+### Kardiyovasküler sifiliz
+Tedavi edilmeyen olguların ==**%10-15'inde, enfeksiyondan 15-30 yıl sonra**== görülür. Temel patoloji **endarteritis obliterans**'tır: aortun duvarını besleyen küçük damarlar (vasa vasorum) tıkanır, duvarın orta katmanı beslenemez ve zayıflar. ==En sık **çıkan (assendan) aorta**== tutulur; sonuç anevrizma ve aort kapağı yetmezliğidir. Grafide ==aort duvarında **kalsifikasyon**== görülür.
+
+### Nörosifiliz
+Sinir sistemi tutulumu **primer enfeksiyondan sonra herhangi bir zamanda** başlayabilir; HIV ile yaşayanlarda sıktır.
+- **Erken nörosifiliz** (haftalar-birkaç yıl): çoğu kez belirtisizdir, yalnız beyin omurilik sıvısında (BOS) bulgu vardır; menenjit olabilir.
+- **Meningovasküler nörosifiliz** (5-12 yıl): damar tutulumuyla inme, menenjit, ensefalit, psikiyatrik belirtiler.
+- **Parankimal nörosifiliz** (18-25 yıl): beyin dokusunun kendisi etkilenir. **Genel parezi** (kişilik değişikliği, demans) ve **tabes dorsalis** görülür. Tabes dorsaliste omuriliğin arka kordonları yıkılır: ataksi, parestezi, refleks kaybı, şimşek çakar gibi ağrılar, iç organ krizleri ve **Argyll Robertson pupillası** (ışığa yanıt vermeyen ama yakına bakarken daralan gözbebeği).
+
+Nörosifiliz depresyon, psikoz, mani, deliryum ve demansı taklit edebilir. Açıklanamayan psikiyatrik ve nörolojik tablolarda sifiliz serolojisi istenmesinin nedeni budur.
+
+## 6.7 Konjenital sifiliz
+**Konjenital sifiliz, etkenin anneden bebeğe plasenta yoluyla geçmesiyle oluşur** ve gebeliklerin ==**%30-40'ı ölümle sonuçlanır.**==
+
+@SEKIL konjenital_sifiliz | Konjenital sifiliz. Risk annenin hastalığının dönemine bağlıdır; bulgular doğumdan sonra iki ayrı zaman penceresinde ortaya çıkar.
+
+**Ne zaman geçer?** Geçiş her dönemde olabilir, ama bulgular çoğunlukla ==**gebeliğin 5-6. ayından sonra**== başlar. Bunun nedeni fetüsün bağışıklık sisteminin olgunlaşmasıdır: daha önce fetüs yeterli iltihap yanıtı veremez, iltihap plasentada kalır ve plasenta **kalın, sert ve soluk** görünür, göbek kordonu mavimsi olur.
+
+**Riski ne belirler?** Annenin hastalığı ne kadar yeniyse kanındaki bakteri yükü o kadar yüksektir:
+
+|= Annenin dönemine göre bebeğe geçiş riski ve sonuçları
+|% 26 16 58
+| Annenin dönemi | Risk | Olası sonuç
+| **Primer / sekonder** | %70-100 | Rahim içinde ölüm, doğumda bulgu, yalnız seropozitiflik ya da sağlam bebek
+| **Erken latent** | %40 | Erken doğum, ölü doğum, doğum öncesi ölüm
+| **Geç latent** | %10 | Ölü doğum ya da erken doğum
+
+### Erken konjenital sifiliz (ilk 2 yıl)
+Belirtiler çoğunlukla doğumdan sonraki **ilk 3 ayda** görülür:
+- ==**Rinit: genellikle 2-3. haftada ortaya çıkan en erken bulgudur.**== Burun akıntısı bol spiroket içerir ve bulaştırıcıdır.
+- ==**Palmoplantar bül (pemfigus sifilitikus):**== avuç içi ve ayak tabanında içi sıvı dolu kabarcıklar; **çok bulaştırıcıdır.** Erişkin sifilizinde bül görülmez; bu bulgu yenidoğana özgüdür.
+- Ağız çevresinde, avuç içinde ve tabanda **bakır kırmızısı makül, papül, püstül ve ragatlar** (çatlaklar).
+- ==**Deride buruşma**== (yaşlı görünümlü bebek), düşük doğum ağırlığı, zayıf ağlama, huzursuzluk.
+- Anemi, trombositopeni, hepatosplenomegali, hidrops fetalis, solunum sıkıntısı, nörolojik bulgular.
+- ==**Parrot psödoparalizisi:**== kemik-kıkırdak iltihabı (osteokondrit) ağrı yaptığı için bebek kolunu ya da bacağını hareket ettirmez. Felç yoktur, bu yüzden "yalancı" paralizidir.
+
+### Geç konjenital sifiliz (2 yaşından sonra)
+Deri ve mukoza bulguları edinsel geç sifilize benzer (yıkım dönemi). Ayrıca kalıcı şekil bozuklukları kalır:
+- **İskelet:** ==**semer burun**== (burun kemiğinin çökmesi), Parrot'un frontal çıkıntısı, buldog çenesi, skafoid skapula, **Higoumenakis belirtisi** (köprücük kemiğinin iç ucunda kalınlaşma), ==**kılıç kını tibia**== (kaval kemiğinin öne doğru eğilmesi), **Clutton eklemi** (iki dizde ağrısız şişlik).
+- **Diş:** dut biçimli azı dişleri; kalıcı dişlerde çok sayıda dilimlenme.
+- ==**Hutchinson üçlüsü: Hutchinson dişleri** (kısa, ayrık, ortası çentikli kalıcı üst ön kesiciler), **interstisyel keratit** (korneanın iltihabı; görme kaybı) ve **8. sinir tutulumuna bağlı sağırlık.**==
+
+==**Konjenital sifilizde şankr görülmez**==: bakteri kana doğrudan geçtiği için deride bir giriş kapısı ve orada oluşan ülser yoktur.
+
+**Korunma:** Her gebeye ilk başvuruda sifiliz taraması yapılır; riskli gebede üçüncü trimesterde ve doğumda yinelenir. Annenin tedavisi bebeği de tedavi eder.
+
+## 6.8 Tedavi ve izlem
+**Penisilin, 70 yıldır sifilizin ilk seçenek ilacıdır** ve direnç bildirilmemiştir (6.1). Bakteri çok yavaş böldüğü için ilacın kanda **uzun süre** bulunması gerekir; bu yüzden kas içine verilen, kandan yavaş salınan **benzatin penisilin G** kullanılır.
+
+|= Sifilizde tedavi
+|% 30 36 34
+| Dönem | Tedavi | Neden
+| **Erken sifiliz** (primer, sekonder, erken latent) | Benzatin penisilin G 2,4 milyon ünite, tek doz, kas içine | Bakteri yükü yüksek ama yüzeyel; tek doz yeterli etki süresi sağlar
+| **Geç latent, süresi bilinmeyen, gom ve kardiyovasküler sifiliz** | Benzatin penisilin G 2,4 milyon ünite, haftada bir, **3 hafta** | Bakteri yavaş bölünür ve dokuda derindedir; daha uzun etki gerekir
+| **Nörosifiliz** | Kristalize penisilin G, damar içine, 10-14 gün | Benzatin penisilin beyin omurilik sıvısına yeterli geçmez
+| **Gebe** | Dönemine uygun penisilin; alerjisi varsa **desensitizasyon** | Tek güvenli ilaç penisilindir; doksisiklin gebede verilmez (14.6)
+| **Konjenital sifiliz** | Kristalize penisilin G, 10 gün | Yenidoğanda sinir sistemi tutulumu varsayılır
+| **Penisilin alerjisi** (gebe değilse) | Doksisiklin 14 gün (geç dönemde 28 gün) ya da seftriakson | İkinci seçeneklerdir; izlem daha sıkı yapılır
+
+**Jarisch-Herxheimer reaksiyonu.** Tedavinin ilk 24 saatinde ateş, titreme, baş ağrısı ve döküntüde geçici artış olur. Nedeni alerji değildir: hızla ölen spiroketlerden açığa çıkan maddeler yaygın bir iltihap yanıtı başlatır. Erken sifilizde sıktır, kendiliğinden geçer, ateş düşürücüyle izlenir; **tedavi kesilmez.** Gebede erken doğum eylemini tetikleyebileceği için hasta uyarılır.
+
+**İzlem.** Tedavi, titresi ölçülebilen nontreponemal testle izlenir (7.2): RPR ya da VDRL titresi 3., 6. ve 12. ayda bakılır; ==titrede **dört kat (iki dilüsyon) düşme**== beklenir. Titre düşmüyor ya da yeniden yükseliyorsa yetersiz tedavi, yeniden enfeksiyon ya da nörosifiliz düşünülür.
+
+**Eş tedavisi.** Hastanın ==**son 90 gün içindeki cinsel eşleri, testleri negatif olsa bile**== tedavi edilir; çünkü kuluçka dönemindeki kişide test henüz pozitifleşmemiş olabilir. Daha önceki eşler test edilerek değerlendirilir.
+
+**Her sifiliz hastasına HIV testi yapılır** (10.7) ve hasta bildirilir.
+
+@KLINIK Sifilizde atlanmaması gerekenler | İyileşmiş ağrısız yara öyküsü, sifilizi dışlamaz; tersine, düşündürür.;; Avuç içi ve ayak tabanını tutan döküntüde sifiliz ilk sıradadır.;; Açıklanamayan görme kaybı, sağırlık, demans ya da psikiyatrik tabloda sifiliz serolojisi istenir.;; Gebede latent sifiliz her zaman tedavi edilir.;; Penisilin alerjisi olan gebe, desensitizasyon yapılarak yine penisilinle tedavi edilir.
+
+@AKILDA Sifilizin beş kuralı | Şankr **ağrısız ve serttir,** kendiliğinden iyileşir. Sekonder dönem **avuç içi ve tabanı** tutar, lenf düğümleri **ağrısız ve hareketlidir.** Latent dönemde yalnız test pozitiftir. Geç dönemde lezyonda **bakteri yoktur,** hasarı bağışıklık yanıtı yapar. Konjenital sifilizde **şankr olmaz.**
+
+@MIT
+"Yara ağrımıyorsa ciddi değildir." | Sifilizin ağrısızlığı, iltihabın biçiminden gelir; hastalık sistemiktir.
+"Şankr geçtiyse hastalık bitti." | Şankr 4-6 haftada kapanır, enfeksiyon sürer.
+"Gom bulaştırıcıdır." | Geç dönem lezyonlarında spiroket bulunmaz.
+"Sifiliz klozetten, havuzdan bulaşır." | Bakteri kurumaya dayanıksızdır; bulaş yakın temas, plasenta ve taze kandır.
+"Penisiline direnç geliştiği için artık başka ilaç gerekir." | Direnç bildirilmemiştir; penisilin hâlâ ilk seçenektir.
+"*T. denticola* ağız sifilizi yapar." | Ağız florasının bir üyesidir; ağızdaki sifiliz lezyonunun etkeni de *T. pallidum*'dur.
+@/MIT
+
+Evreleri karıştırmamak için tek bir tabloya bakmak yeterlidir.
+
+|= Ayırt etme tablosu: sifilizin evreleri
+|% 16 17 17 17 16 17
+| Özellik | Primer | Sekonder | Latent | Geç | Konjenital
+| **Zaman** | 10-90 gün | 4-12 hafta | Sekonderden sonra | Yıllar | Doğumdan önce
+| **Tipik bulgu** | Şankr | Döküntü, kondiloma lata | Yok | Gom, aort, sinir sistemi | Rinit, bül, Hutchinson
+| **Lenf düğümü** | Bölgesel, sert, ağrısız | Yaygın, ağrısız, mobil | Yok | Yok | Yaygın
+| **Lezyonda spiroket** | Bol | Bol | Yok (kanda var) | **Yok** | Bol
+| **Bulaştırıcılık** | Yüksek | Yüksek | Erken latentte sürer | Yok | Rinit ve bül bulaştırır
+| **Tedavi** | Tek doz benzatin penisilin | Tek doz benzatin penisilin | Erken: tek doz; geç: 3 hafta | 3 hafta; nörosifilizde IV | Kristalize penisilin 10 gün
+
+@YENISORULAR
+@YENISORU
+T: 6.1 · üreme ve boyanma
+S: *Treponema pallidum* için aşağıdakilerden hangisi doğrudur?
+A) Çikolata agarda 33 °C'de ürer
+B) Gram boyamada ince Gram-negatif spiral olarak görülür
+C) Cansız besiyerinde üretilemez, canlı hâlde karanlık alan mikroskobunda izlenir
+D) Sporu ısıya dayanıklıdır
+E) Hücre duvarı bulunmaz
+D: C
+X: Bakteri biyosentez yolaklarının çoğunu yitirmiştir ve cansız besiyerinde üretilemez; çok ince olduğu için ışık mikroskobunda boyanarak değil, karanlık alanda hareketiyle görülür.
+X: Çikolata agar *H. ducreyi* ve *Haemophilus* türleri içindir (A). Gram boyası tutmaz (B). Sporu yoktur (D). Peptidoglikan hücre duvarı vardır; duvarsız olanlar mikoplazmalardır (E).
+
+T: 6.3 · şankrın özellikleri
+S: Primer şankrı şankroid ülserinden ayıran özellik hangisidir?
+A) Ağrılı olması
+B) Tabanının sert olması
+C) Kenarının oyuk olması
+D) İrinli akıntısının bulunması
+E) Kasıkta irinleşen lenf düğümü yapması
+D: B
+X: Şankrın tabanındaki sertlik, dermisteki yoğun plazma hücresi infiltrasyonundan gelir ve muayenede kolayca hissedilir.
+X: Ağrı (A), oyuk kenar (C), irinli akıntı (D) ve irinleşen lenf düğümü (E) şankroidin özellikleridir.
+
+T: 6.4 · epitroklear LAP
+S: Sekonder sifilizde epitroklear lenf düğümünün büyümesi neden tanıya yardımcıdır?
+A) Yalnız sifilizde ağrılı olduğu için
+B) Bu düğümün başka hastalıklarda seyrek büyümesi nedeniyle
+C) İçinde spiroket bulunmadığı için
+D) Büyüdüğünde irinleştiği için
+E) Şankrın yerini gösterdiği için
+D: B
+X: Dirseğin iç yanındaki epitroklear düğüm başka hastalıklarda pek büyümez; sekonder sifilizde ise yaygın lenfadenopatinin parçası olarak büyür. Bu nedenle bulunması tanıyı güçlü biçimde destekler.
+X: Sifilizin lenfadenopatisi ağrısızdır (A) ve irinleşmez (D). Sekonder dönemde düğümde spiroket bulunur (C). Yaygın tutulum olduğu için şankrın yerini göstermez (E).
+
+T: 6.6 · geç dönemin mekanizması
+S: Geç sifilizde doku yıkımının temel nedeni hangisidir?
+A) Bakterinin saldığı ekzotoksin
+B) Lezyondaki yoğun spiroket çoğalması
+C) Hücresel aşırı duyarlılık ve endarteritis obliterans
+D) Nötrofillerin yaptığı irinli iltihap
+E) Bakterinin hyalüronidazı
+D: C
+X: Geç dönem lezyonlarında spiroket yok denecek kadar azdır. Hasarı, az sayıdaki bakteriye karşı gelişmiş gecikmiş tip hücresel yanıt (granülom) ve damar iç katmanının kalınlaşmasıyla oluşan iskemi yapar.
+X: *T. pallidum* ekzotoksin salmaz (A). Lezyonda bakteri çoğalmaz (B). İrinli iltihap şankroidin özelliğidir (D). Hyalüronidaz erken dönemde yayılmayı sağlar, geç dönem yıkımını açıklamaz (E).
+
+T: 6.7 · konjenital sifiliz
+S: Üç haftalık bebekte bol akıntılı burun tıkanıklığı, avuç içi ve ayak tabanında büller ve uzun kemiklerde ağrı nedeniyle kolunu hareket ettirmeme saptanıyor. Bu tablo için hangisi yanlıştır?
+A) Rinit akıntısı bulaştırıcıdır
+B) Palmoplantar bül erken konjenital sifiliz bulgusudur
+C) Kolunu hareket ettirmemesi Parrot psödoparalizisidir
+D) Bebekte ayrıca şankr aranmalıdır
+E) Annenin tedavisi bebeği de korurdu
+D: D
+X: Konjenital sifilizde bakteri plasentadan doğrudan kana geçer; deride giriş kapısı olmadığı için şankr oluşmaz.
+X: Rinit akıntısı bol spiroket içerir (A), palmoplantar bül (pemfigus sifilitikus) erken dönem bulgusudur (B), kemik ağrısına bağlı hareketsizlik Parrot psödoparalizisidir (C) ve gebelikte yapılan tedavi bebeği de tedavi eder (E).
+
+T: 6.8 · tedavi
+S: Primer sifiliz tanısı konan hastaya tek doz benzatin penisilin G yapıldıktan 6 saat sonra ateş, titreme ve döküntüde artış oluyor. En uygun yaklaşım hangisidir?
+A) Penisilin alerjisi kabul edip tedaviyi kesmek ve doksisiklin başlamak
+B) Tabloyu Jarisch-Herxheimer reaksiyonu olarak değerlendirip ateş düşürücüyle izlemek
+C) Adrenalin yapıp yoğun bakıma almak
+D) Tedaviyi yineleyip doz artırmak
+E) Yeni bir cinsel yolla bulaşan enfeksiyon aramak
+D: B
+X: Hızla ölen spiroketlerden açığa çıkan maddeler ilk 24 saatte geçici bir iltihap yanıtı başlatır. Kendiliğinden geçer; tedavi kesilmez.
+X: Tablo alerjik değildir (A, C). Doz artırmak gerekmez (D). Yeni bir enfeksiyon aramak, saatler içinde ortaya çıkan bu tabloyu açıklamaz (E).
+@/YENISORU
+
+@SORULAR
+
+@OZET
+- *T. pallidum*: 6-20 µm, 0,1-0,2 µm, 6-14 kıvrım; endoflagellum; peptidoglikan duvar + dış membran; sporsuz, kapsülsüz; hareket sırasında kıvrımlar değişmez.
+- Gram ve Giemsa ile boyanmaz, karanlık alanda görülür; cansız besiyerinde ve hücre kültüründe üretilemez (flora treponemaları üretilebilir); enfekte kanda 3 gün canlı; kuruluğa ve ısıya dayanıksız.
+- Kaçış: LPS'siz ve antijeni az dış membran, fibronektin örtüsü, sialik asit; yayılma: hyalüronidaz. IgA proteazı **yoktur.** Hayvan rezervuarı yoktur. *T. denticola* ağız florasıdır.
+- Şankr: 10-90 gün; tek, ağrısız, sert tabanlı, temiz, bulaştırıcı; 4-6 haftada iz bırakmadan iyileşir; LAP sert, mobil, ağrısız, süpüre olmaz. Transfüzyon ve konjenital bulaşta şankr yoktur.
+- Sekonder: 4-12 hafta; rozeol **maküldür**; kondiloma lata (düz, ıslak, yumuşak, çok bulaştırıcı); avuç-taban tutulumu; poliadenopati ve epitroklear LAP; güve yeniği alopesi; **omnibus fenomeni = kaşların dış 1/3'ü**; lökoderma (Venüs gerdanlığı); malign sifiliz HIV'de.
+- Latent: test pozitif, bulgu yok; %60-70 ömür boyu, %30-40 geç dönem; erken-geç sınırı 2 yıl (CDC'de 1 yıl); gebede 4 yıla kadar bulaş.
+- Geç: üçte bir; lezyonda spiroket **yok**; gom skar bırakır (%70 deri), nodüler lezyon, endarteritis obliterans, çıkan aorta, nörosifiliz (tabes dorsalis, genel parezi).
+- Konjenital: 5-6. aydan sonra; erken = rinit (en erken), palmoplantar bül, buruşuk deri, Parrot psödoparalizisi; geç = Hutchinson üçlüsü, semer burun, kılıç kını tibia; **şankr olmaz.**
+- Tedavi: benzatin penisilin G 2,4 milyon Ü tek doz (erken), 3 hafta (geç latent, gom, kardiyovasküler), nörosifilizde IV kristalize penisilin; gebede desensitizasyon; Jarisch-Herxheimer ilk 24 saatte; izlemde titrede 4 kat düşüş; son 90 gündeki eşler tedavi edilir.
+@/OZET
