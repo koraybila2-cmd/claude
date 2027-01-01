@@ -1,0 +1,445 @@
+# 3 | Üretrit, servisit ve pelvik inflamatuvar hastalık | s3
+@KANCA Gonokok, laboratuvarda yaşatılması en zor bakterilerden biridir: kuruyunca ya da soğuyunca ölür, sıradan besiyerinde üremez. Klamidya ise canlı hücre dışında hiç çoğalamaz. Bu kadar kırılgan iki bakteri nasıl oluyor da dünyanın en yaygın enfeksiyonlarını yapabiliyor? İkisi de dış ortama hiç çıkmadan bir mukozadan ötekine geçer ve enfekte ettiği kadınların en az yarısında belirti vermez. || Genel yaklaşım sunumu
+@KAVRAMLAR
+Üretrit | Üretranın (idrar kanalının) iltihabı.
+Servisit | Serviksin (rahim ağzının) iltihabı.
+Pürülan, seröz, mukoid akıntı | Sırasıyla irinli (sarı-yeşil, koyu), su gibi berrak ve sümüksü akıntı. İrinin rengini çok sayıda ölü nötrofil verir.
+Dizüri | İdrar yaparken yanma ya da ağrı.
+Gram boyama | Bakterileri hücre duvarına göre ayıran boya. Kalın peptidoglikanı olan mor (Gram-pozitif), ince olan pembe-kırmızı (Gram-negatif) görünür.
+Peptidoglikan | Bakteri hücre duvarının iskeleti olan şeker-peptit ağı. Penisilin ve sefalosporinler (beta-laktam ilaçlar) bu ağın örülmesini durdurur.
+Diplokok | İkişerli duran yuvarlak bakteri.
+PNL | Polimorfonükleer lökosit, yani nötrofil. Yaymada iltihabın işaretidir.
+Virülans faktörü | Bakterinin hastalık yapmasını sağlayan yapı ya da madde.
+Duyarlılık, özgüllük | Duyarlılık: testin, gerçekten hasta olanların yüzde kaçını yakaladığı. Özgüllük: hasta olmayanların yüzde kaçını doğru olarak negatif verdiği.
+NAAT | Nükleik asit çoğaltma testi (PCR gibi). Etkenin DNA ya da RNA'sını çoğaltarak arar.
+Seçici besiyeri | İçine, aranan bakteri dışındakileri durduran antibiyotikler eklenmiş besiyeri.
+Serovar | Aynı türün, yüzey proteinindeki farkla ayrılan alt tipi.
+İnklüzyon | Klamidyanın hücre içinde çoğaldığı, zarla çevrili kesecik.
+@/KAVRAMLAR
+
+## 3.1 Üretrit: gonokoksik ve nongonokoksik ayrımı
+**Üretrit,** üretranın iltihabıdır. Erkekte cinsel yolla bulaşan bakterilerin en sık verdiği tablodur; kadında aynı etkenler daha çok servikste yerleşir ve servisit yapar. Yakınmalar iltihabın üretrada yarattığı değişikliklerden gelir: iltihaplı mukozadan sızan sıvı ve nötrofiller **akıntıyı** oluşturur, asit idrar bu yüzeye değince **yanma (dizüri)** olur, uyarılan üretra ve mesane boynu **sık idrara çıkma, sıkışma** ve idrarını tutamama hissi verir. İlişki sırasında ağrı da görülebilir.
+
+Üretrit ikiye ayrılır: etken gonokok ise **gonokoksik üretrit,** gonokok dışındaki etkenlerin hepsi için **nongonokoksik üretrit (NGÜ).** NGÜ'nün en sık etkeni *Chlamydia trachomatis*'tir. Ayırım önemlidir, çünkü ikisinin kuluçka süresi, akıntısı ve ilacı farklıdır.
+
+|= Gonokoksik ve nongonokoksik üretrit
+|% 24 38 38
+| Özellik | Gonokoksik | Nongonokoksik
+| **Etken** | *N. gonorrhoeae* | *C. trachomatis* (en sık), *Ureaplasma urealyticum*, *Mycoplasma genitalium*, *Trichomonas vaginalis*, herpes simpleks virüs, adenovirüs
+| **Kuluçka** | ==2-7 gün== | Daha uzun; klamidyada 1-3 hafta
+| **Başlangıç** | Akut | Subakut (günler içinde, yavaş)
+| **Akıntı** | ==Bol ve pürülan== | ==Az, berrak ya da seröz==
+| **Meatus (idrar deliği)** | ==Kızarık== | Genellikle kızarık değil
+| **Gram boyama** | PNL içinde Gram-negatif diplokok | PNL var, diplokok yok
+
+**Gonokok neden irin yapar da klamidya yapmaz?** Gonokok mukozanın yüzeyinde ve hemen altında çoğalır; yüzeyinden bol miktarda endotoksin parçası salar. Bu madde güçlü bir alarmdır ve bölgeye çok sayıda nötrofil çağırır. Klamidya ise epitel hücresinin içinde, bir keseciğin içinde saklanır; bağışıklık sistemi onu geç ve zayıf fark eder. Bu fark klamidyanın neden daha sessiz seyrettiğini de açıklar.
+
+**Üretrit nasıl doğrulanır?** Önce iltihabın varlığı gösterilir: muayenede akıntı görülmesi, akıntı yaymasında PNL ya da sabah ilk idrarının ilk bölümünde lökosit bulunması yeterlidir. Ardından etken aranır: Gram boyama ve direkt (boyasız) inceleme, kültür, nükleik asit testleri, antijen arayan ELISA ve floresan antikor testleri kullanılır.
+
+### Hangi etken üretrit yapmaz?
+Cinsel yolla bulaşan her etken akıntı yapmaz. ==***Treponema pallidum*** (sifiliz) ve ***Klebsiella granulomatis*** (donovanoz) üretrit ve servisit yapmaz;== bunlar sıyrılmış deri ve mukozadan girer, dermiste çoğalır ve **ülser** oluşturur. *Haemophilus ducreyi* de ülser etkenidir. Akıntı yapanlar ise silindirik epitel hücresine tutunanlar (gonokok, klamidya, mikoplazmalar) ve epitel yüzeyinde yaşayan *Trichomonas*'tır. Kural şudur: **epitel hücresine yerleşen akıntı, dermise inen ülser yapar.** İstisna herpestir: epitel hücresini öldürdüğü için ülser yapar, üretranın içine yerleşirse akıntıya da yol açabilir.
+
+### Kadındaki karşılığı: servisit
+Servisitin etkenleri erkekteki üretrit etkenleriyle aynıdır; bunlara herpes simpleks virüs ve HPV eklenir. Epstein-Barr virüsü, adenovirüs, amip, *Enterobius vermicularis* (kıl kurdu), grup B streptokok ve *Mycobacterium tuberculosis* seyrek etkenlerdir. Çoğu hastada yakınma yoktur, çünkü serviksin ağrı siniri azdır ve akıntı olağan akıntı sanılır. Görünüm etkeni düşündürebilir:
+
+|= Servisitte muayene bulgusu ve düşündürdüğü etken
+|% 50 50
+| Bulgu | Etken
+| **Pürülan ya da mukopürülan akıntı** | Gonokok, klamidya
+| **Hipertrofik (şişmiş, kabarık) serviks** | Klamidya
+| **Kolay kanayan, ülserli ya da nekrozlu serviks** | Herpes simpleks virüs
+| **İlişki sonrası kanama** | Herhangi bir servisit; serviks kanseri de dışlanmalıdır
+
+## 3.2 Neisseria gonorrhoeae: yapı ve virülans
+*Neisseria gonorrhoeae* (gonokok), ==**hareketsiz, sporsuz, Gram-negatif bir diplokoktur.**== İki bakteri, düz yüzleri birbirine bakan kahve çekirdekleri gibi yan yana durur. ==**Oksidaz pozitiftir**== (havadaki oksijeni kullanan solunum zincirinde sitokrom c oksidaz taşır). ==Doğal konağı yalnız **insandır;** kuruluğa, sıcaklık değişikliğine ve soğuğa **dayanıksızdır.**== Bu kırılganlığın iki sonucu vardır: havlu ve klozet gibi yüzeylerden bulaşması pratikte beklenmez, alınan örnek de buzdolabına konmadan hemen ekilmelidir.
+
+Gonokok mukozada dört sorunla karşılaşır: tutunmak, nötrofilden kurtulmak, antikor ve komplemandan kaçmak, penisiline dayanmak. Her virülans faktörü bu sorunlardan birini çözer.
+
+@SEKIL gonokok_yuzeyi | Gonokokun yüzeyi ve virülans faktörleri. Beta-laktamaz dış membranda değil, iki zar arasındaki periplazmik aralıktadır.
+
+1. **Tutunma.** ==**Pili (fimbria),** yüzeyden uzanan ince protein iplikçikleridir ve epitel hücresine **ilk tutunmayı** sağlar.== Bu tutunma olmazsa bakteri idrar ve mukus akışıyla sürüklenip gider. Ardından bakteri hücreye yaklaşır ve **Opa** proteinleriyle sıkıca yapışıp hücreye girer.
+2. **Nötrofil içinde hayatta kalma.** **Por** (porin) proteini, nötrofilin bakteriyi içine aldığı keseciğin sindirici enzim taşıyan lizozomla birleşmesini engeller. Bu yüzden Gram boyamada bakteriler nötrofilin **içinde** ve sağlam görülür.
+3. **Antikordan ve komplemandan kaçma.** **IgA1 proteaz,** mukozayı koruyan IgA1 antikorunu ikiye keser. **Rmp** proteinine karşı oluşan antikorlar, öldürücü antikorların bağlanmasını önler ve kompleman saldırısını boşa çıkarır. Pili ve Opa genleri sürekli yeniden düzenlendiği için yüzeyin görünümü değişir; bugün oluşan antikor yarınki bakteriyi tanımaz.
+4. **İltihap ve hasar.** **Lipooligosakkarit (LOS)** endotoksin etkisi gösterir; nötrofil çağırır ve tubanın silyalı hücrelerini öldürür. Salpenjit ve tuba hasarının temelinde bu etki vardır (3.9).
+5. **Penisiline direnç.** Gonokok, penisilini parçalayan **beta-laktamaz** enzimini plazmidle kazanmıştır. Ayrıca penisilinin bağlandığı proteinleri (PBP) değiştirerek ve ilacı dışarı pompalayarak da direnç geliştirir.
+
+Yüzeyin sürekli değişmesinin klinik karşılığı önemlidir: gonore **kalıcı bağışıklık bırakmaz,** aynı kişi defalarca hastalanabilir ve gonokoka özgü etkili bir aşı yoktur.
+
+### İki yanlış ifadenin açıklaması
+**"Polisakkarit kapsüllerine göre serotiplere ayrılır" yanlıştır,** çünkü ==**gonokokun gerçek bir polisakkarit kapsülü yoktur;** kalın polisakkarit kapsül onun virülans faktörlerinden değildir.== Kapsül, akrabası olan **meningokokta** (*N. meningitidis*) bulunur; A, B, C, W, Y gibi serogruplar bu kapsüle göre adlandırılır. Gonokok ise yüzey proteinlerine (Por) göre tiplendirilir.
+
+**"Dış membrandaki beta-laktamazlarla penisiline direnç geliştirmiştir" yanlıştır,** çünkü ==beta-laktamaz dış membranda değil, dış ve iç zar arasındaki **periplazmik aralıkta** bulunur.== Gram-negatif bakteride penisilinin hedefi olan PBP'ler iç zarın dış yüzündedir. Dış membrandaki porin kanallarından giren penisilin, hedefine varmadan periplazmada bu enzimle karşılaşır ve parçalanır.
+
+|= Gonokokun virülans faktörleri
+|% 24 38 38
+| Faktör | İşi | Sonucu
+| ==**Pili (fimbria)**== | ==Epitel hücresine ilk tutunma== | Akıntı ve idrarla sürüklenmez
+| **Opa** | Sıkı tutunma ve hücreye giriş | Epitelin altına ulaşır
+| **Por (porin)** | Fagozom-lizozom birleşmesini engeller | Nötrofil içinde canlı kalır
+| **Rmp** | Öldürücü antikoru engelleyen antikor oluşturur | Kompleman etkisiz kalır
+| **IgA1 proteaz** | IgA1'i keser | Mukoza savunması zayıflar
+| **LOS** | Endotoksin etkisi | İltihap, tubada silya kaybı
+| **Demir bağlayan proteinler** | Transferrin ve laktoferrinden demir alır | İnsan dokusunda çoğalabilir
+| **Beta-laktamaz** | Penisilini parçalar (**periplazmada**) | Penisilin direnci
+
+## 3.3 Gonore kliniği
+Gonore, *N. gonorrhoeae*'nin yaptığı hastalıktır. Cinsel temasla ve doğum sırasında anneden bebeğe bulaşır. Erkek ve kadında tablo belirgin biçimde farklıdır.
+
+### Erkekte
+Kuluçka **2-7 gündür.** Akıntı önce az ve mukoiddir, birkaç gün içinde **bol ve pürülan** olur; dizüri ve meatusta kızarıklık eşlik eder. Olguların yaklaşık **%10'u asemptomatiktir.** Belirti bu kadar gürültülü olduğu için erkek çoğunlukla erken başvurur ve komplikasyon azdır. Tedavi edilmezse bakteri dört yöne ilerleyebilir:
+- **Yukarı, üreme kanalları boyunca:** epididimit, prostatit, seminal vezikülit. Epididimitte testis ağrılı ve şiştir; iki taraflı olursa infertilite gelişebilir.
+- **Çevre dokuya:** periüretral apse, lenfanjit, penil ödem.
+- **İyileşirken:** üretrada yapışıklık ve darlık.
+- **Kana:** dissemine gonokok enfeksiyonu.
+
+### Kadında
+Kuluçka yaklaşık **10 gündür** ve kadınların **%50'si asemptomatiktir.** Belirti varsa servisit ön plandadır: pürülan akıntı, dizüri ve âdetler arasında kanama. Alt karın ve pelvik ağrı enfeksiyonun tubaya çıktığını (salpenjit) gösterir. Kadınların **%10-20'sinde** endometrit, salpenjit, tuboovaryen apse ya da pelvik peritonit gelişir; bu tablonun ortak adı **pelvik inflamatuvar hastalıktır** ve en önemli sonucu infertilitedir (3.9).
+
+Kadında belirtinin az olması bir çelişki yaratır: hastalık daha hafif görünür, ama **kalıcı hasar daha sıktır.** Erkek akıntıyı görüp tedavi olur; kadın fark etmez, bakteri haftalarca yukarı ilerler.
+
+### Genital bölge dışında
+**Anorektal gonore.** Başlıca anal ilişkiyle bulaşır; kadında enfekte vajina akıntısının anüse ulaşmasıyla da gelişebilir. ==Kaşıntı, rektal ağrı, kabızlık, mukopürülan akıntı ve **rektal kanama** yapar; **asemptomatik** de seyredebilir.== ==Yalnız kadınlarda görüldüğü **yanlıştır;**== kadınlarda ve erkeklerle ilişkiye giren erkeklerde görülür.
+
+**Faringeal gonore** oral ilişkiyle bulaşır ve çoğunlukla belirtisizdir. Antibiyotiğin boğaz dokusuna geçişi zayıf olduğu için genital gonoreden zor temizlenir. Jinjivit (diş eti iltihabı) de bildirilmiştir.
+
+**Perihepatit** (Fitz-Hugh-Curtis sendromu), bakterinin karın boşluğundan karaciğerin kapsülüne ulaşmasıdır. Pelvik enfeksiyonu olan genç bir kadında nefes almakla artan **sağ üst kadran ağrısı** yapar ve safra kesesi hastalığıyla karışır; karaciğer hücresi tutulmadığı için karaciğer testleri genellikle normaldir.
+
+**Dissemine gonokok enfeksiyonu,** bakterinin kana karışmasıdır. Kadında, âdet döneminde, gebelikte ve kompleman sisteminin son bileşenleri (C5-C9) eksik olanlarda daha kolay gelişir, çünkü *Neisseria* kanda başlıca bu bileşenlerin oluşturduğu delici kompleksle öldürülür. İki biçimde görülür:
+- **Poliartrit-dermatit sendromu:** ateş, gezici eklem ve tendon ağrısı, kol ve bacaklarda az sayıda, kızarık zeminli püstül.
+- **Septik artrit:** tek bir eklemde, en sık dizde, irinli artrit. Cinsel olarak etkin gençlerde septik artritin önemli nedenidir.
+
+Menenjit, osteomiyelit, infektif endokardit ve Waterhouse-Friderichsen sendromu (kanama sonucu iki böbreküstü bezinin ani yetmezliği) çok seyrektir; son tablo asıl meningokokla ilişkilidir.
+
+**Oftalmiya neonatorum,** bebeğin gözüne doğumda bakteri bulaşmasıyla 2-5 gün içinde çıkan şiddetli, irinli konjonktivittir. Gonokok sağlam korneayı delebildiği için tedavi edilmezse **körlük** yapar. Klamidya konjonktivitinden farkı 3.7'dedir.
+
+### Soru kökünden etkene: gün hesabı
+Üretrit olgularında etkeni iki gün sayısı ve iki bulgu belirler. Kuluçka süresi, **temas gününden akıntının sürdüğü gün sayısı çıkarılarak** bulunur:
+
+|= Olgudaki bilgiden etkene
+|% 30 20 24 26
+| Olgu | Kuluçka | Akıntı ve meatus | Sonuç
+| ==İlişki **6 gün** önce, akıntı 3 gündür== | 6 − 3 = 3 gün | ==Pürülan, kızarık== | ==**Gonokok**==
+| ==İlişki **4 gün** önce, akıntı 3 gündür== | 4 − 3 = 1 gün (en az) | ==Pürülan, kızarık== | ==**Gonokok**==
+| ==İlişki **14 gün** önce, akıntı 3 gündür== | 14 − 3 = 11 gün | ==Az, seröz, kızarıklık yok== | ==Gonokok **beklenmez**;== klamidya, ureaplazma, herpes ya da trikomonas
+| İlişki **10 gün** önce, akıntı 3 gündür | 10 − 3 = 7 gün | Az, seröz, kızarıklık yok | Gonokok beklenmez
+
+Son satırda süre tek başına sınırdadır; gonokoku uzaklaştıran, akıntının seröz olması ve kızarıklığın bulunmamasıdır. Dört günlük ilk örnekte ise süre çok kısadır, ama pürülan akıntı ve kızarıklık gonokoku gösterir; klamidya bu kadar kısa sürede belirti vermez.
+
+## 3.4 Gonore tanısı
+Tanı dört araca dayanır: Gram boyama, kültür, floresan antikor ve nükleik asit testi. Hangisinin seçileceği hastanın cinsiyetine ve örneğin alındığı yere bağlıdır.
+
+### Gram boyama: erkekte yeterli, kadında yetersiz
+@GORSEL gram_gonokok.jpg | 0.42 | Gram boyamada bir nötrofilin içinde çok sayıda Gram-negatif diplokok (Genel yaklaşım sunumu). Çevredeki nötrofillerde bakteri yoktur.
+
+==Erkekte üretra akıntısının Gram boyamasında **PNL içinde Gram-negatif diplokok** görülmesi gonore tanısını koydurur.== Duyarlılığı yaklaşık ==**%90-95, özgüllüğü %99'dur.**== Erkek üretrasında normalde bu görünümü veren başka bakteri bulunmaz.
+
+**Kadında aynı yöntemin duyarlılığı yaklaşık %50'dir.** Bunun iki nedeni vardır: servikste bakteri sayısı daha azdır ve vajina florası yaymayı kalabalıklaştırır. Florada başka Gram-negatif kokobasiller ve hastalık yapmayan *Neisseria* türleri de bulunabilir. Bu yüzden ==kadın için "duyarlılığı %95, özgüllüğü %99" demek **yanlıştır;**== kadında kültür ya da NAAT gerekir.
+
+### Kültür: besiyerinin seçimi
+Gonokok besin yönünden titizdir; kanlı agarda bile zayıf ürer. **Çikolata agar,** kanın ısıtılıp alyuvarların parçalanmasıyla hazırlanır; açığa çıkan hem ve NAD bakteriyi besler. Ancak çikolata agarda yalnız gonokok değil, flora da ürer. Erkek üretrası gibi florası az olan yerde bu sorun olmaz; serviks, rektum ve boğazda ise hızlı üreyen bakteriler gonokoku örter.
+
+Çözüm **seçici besiyeridir:** çikolata agara, florayı durduran ilaçlar eklenir. ==**Thayer-Martin,** modifiye Thayer-Martin ve **New York City** besiyerleri bu amaçla kullanılır.== İçlerinde vankomisin (Gram-pozitifleri), kolistin (öteki Gram-negatifleri), nistatin (mayaları) ve trimetoprim (*Proteus*'u) durdurur. Kültür 35-37 °C'de, %5 karbondioksitli ortamda 24-48 saat bekletilir.
+
+==**McCoy hücre kültürü gonokok için kullanılmaz.**== McCoy canlı bir hücre dizisidir ve yalnız canlı hücre içinde çoğalabilen klamidya için gereklidir (3.7). Gonokok, besini yeterli olan cansız besiyerinde ürer.
+
+### Üreyen bakteri gerçekten gonokok mu?
+Seçici besiyerinde üremek yetmez, çünkü meningokok ve *N. lactamica* da aynı besiyerinde ürer. Katalaz pozitifliği ve saydam, hemolizsiz koloni de ayırt ettirmez. Kesin tanıyı iki test birlikte koydurur:
+1. **Oksidaz testi:** pozitifse bakteri *Neisseria* cinsindendir.
+2. **Şeker testi:** ==**yalnız glukozu** kullanıyorsa gonokoktur;== maltozu da kullanıyorsa meningokoktur.
+
+|= *Neisseria* türlerinin şeker testi
+|% 34 22 22 22
+| Tür | Glukoz | Maltoz | Laktoz
+| ==***N. gonorrhoeae***== | ==+== | − | −
+| ***N. meningitidis*** | + | + | −
+| ***N. lactamica*** | + | + | +
+| ***Moraxella catarrhalis*** | − | − | −
+
+?? **G**onokok yalnız **G**lukoz; **M**enin**G**okok **M**altoz ve **G**lukoz kullanır.
+
+### Floresan antikor ve NAAT
+==Akıntıda floresan boyalı antikorla bakteriyi doğrudan gösteren mikroskopi (direkt floresan antikor) kadında da kullanılabilir.== **NAAT** bugün en duyarlı yöntemdir; idrar ya da vajina sürüntüsüyle yapılabilir ve aynı örnekte klamidyayı da arar. Eksiği, antibiyotik duyarlılığını göstermemesidir. Bu yüzden tedaviye yanıt vermeyen hastada **kültür** hâlâ gereklidir.
+
+## 3.5 Gonore tedavisi ve eşin tedavisi
+Tedavinin üç ilkesi vardır: direnç gelişmemiş ilacı seçmek, eşlik eden klamidyayı da tedavi etmek, eşi unutmamak.
+
+**Birinci ilke: seftriakson.** Gonokok sırasıyla sülfonamide, penisiline, tetrasikline ve kinolonlara direnç geliştirmiştir. Bugün ilk seçenek üçüncü kuşak sefalosporin olan **seftriaksondur: kas içine 500 mg, tek doz.** Tek dozun sağlık kuruluşunda uygulanması, hastanın ilacı yarıda bırakma olasılığını da ortadan kaldırır. Seftriakson beta-laktamdır, ama gonokokun yaygın beta-laktamazı onu parçalayamaz. Aralık 2025'te ABD'de iki yeni ağız yolu ilacı (zoliflodasin ve gepotidasin) onaylanmıştır; bunlar direnç arttıkça seçenek olabilecek ilaçlardır.
+
+**İkinci ilke: klamidyayı da kapsamak.** *N. gonorrhoeae* ve *C. trachomatis* sık olarak **birlikte** bulunur. Seftriakson klamidyaya etki etmez. Yalnız gonokok tedavi edilirse irinli akıntı kesilir, ama kuluçkası daha uzun olan klamidya iki üç hafta sonra az ve berrak bir akıntıyla kendini gösterir; buna **postgonokoksik üretrit** denir. Bu nedenle klamidya testle dışlanmadıysa tedaviye **doksisiklin** (günde iki kez 100 mg, 7 gün) eklenir. Gebede doksisiklin verilmez (14.6), yerine tek doz **azitromisin** 1 g kullanılır.
+
+**Üçüncü ilke: eş.** Son 60 gün içindeki cinsel eşler, belirtileri olmasa da değerlendirilir ve **aynı biçimde tedavi edilir.** Hasta ve eş tedaviden sonra 7 gün ilişkiden kaçınır. Yineleme sık olduğu için üç ay sonra yeniden test yapılır. Boğaz gonoresinde tedaviden 7-14 gün sonra bakterinin temizlendiği kontrol edilir.
+
+|= Gonore ve eşlik eden klamidyada tedavi
+|% 38 34 28
+| Durum | İlaç | Gerekçe
+| **Komplikasyonsuz gonore** | Seftriakson 500 mg, kas içine, tek doz | Direnç en az bu ilaca
+| **Klamidya dışlanmadıysa** | + Doksisiklin 2×100 mg, 7 gün | Seftriakson klamidyaya etkisiz
+| **Gebede klamidya için** | Azitromisin 1 g, tek doz | Doksisiklin fetal diş ve kemiğe birikir
+| **Dissemine enfeksiyon** | Seftriakson 1 g/gün, hastanede | Kanda ve eklemde yüksek düzey gerekir
+| **Yenidoğan gonokok konjonktiviti** | Seftriakson, tek doz, kas içine ya da damardan | Kornea delinmesi günler içinde olur
+
+@DIKKAT Gonorede sık yapılan hatalar | Yalnız akıntıya bakıp eşi sormamak: hasta iki hafta sonra yeniden enfekte olur.;; Klamidyayı kapsamamak: berrak akıntı geri gelir, "ilaç işe yaramadı" sanılır.;; Kinolon ya da penisilin vermek: direnç yaygındır.;; Kadında Gram boyama negatif diye gonoreyi dışlamak: testin duyarlılığı yaklaşık yarıdır.
+
+## 3.6 Chlamydia trachomatis: yapı ve yaşam döngüsü
+### Virüs sanılan bakteri
+Klamidya uzun süre virüs sanılmıştır, çünkü bakteri süzgeçlerinden geçecek kadar küçüktür ve yalnız canlı hücre içinde çoğalır. Oysa aşağıdaki özellikler onun bakteri olduğunu gösterir:
+
+|= Klamidya virüs mü, bakteri mi?
+|% 34 30 36
+| Özellik | Virüs | Klamidya
+| **Nükleik asit** | DNA **ya da** RNA | ==DNA **ve** RNA birlikte==
+| **Ribozom** | Yok | ==**Prokaryotik ribozomu var**==
+| **Protein ve nükleik asit yapımı** | Konak hücreye yaptırır | ==Kendisi yapar==
+| **Enerji (ATP)** | Konaktan | ==Konaktan alır: **enerji paraziti**==
+| **Çoğalma** | Parçalar üretilip birleştirilir | İkiye bölünme
+| **Zorunlu hücre içi mi?** | Evet | ==Evet==
+| **Antibiyotik** | Etkisiz | Etkili (tetrasiklin, makrolid)
+
+Klamidyayı virüse benzeten tek temel özellik, **zorunlu hücre içi** yaşamasıdır. Kendi proteinini ve nükleik asidini yapabilir, ama bunun için gereken ATP'yi yeterince üretemez ve konak hücreden alır. Bu yüzden "kendi protein ve nükleik asitlerini sentezleyemez" ifadesi yanlış, ==**"zorunlu hücre içi enerji paraziti"** ifadesi doğrudur.==
+
+### Hücre duvarı var mı, yok mu?
+Bu konuda sorulan iki ifade ilk bakışta çelişir: "Hücre duvarına sahip değildir" **yanlış,** "Peptidoglikan tabakası taşımaz" **doğru** kabul edilmiştir. İkisi birlikte doğrudur, çünkü hücre duvarı peptidoglikandan ibaret değildir:
+- ==Klamidyanın **Gram-negatif tipte bir hücre duvarı vardır:**== iç zar, dış membran ve dış membranda lipopolisakkarit bulunur.
+- Gram-negatif bakteride bu iki zarın arasında duran ince ==**peptidoglikan tabakası klamidyada bulunmaz.**== Sertliği, dış membrandaki sistein zengin proteinlerin disülfit bağlarıyla birbirine kilitlenmesi sağlar.
+
+Mikoplazmada hücre duvarının **hiçbir** bileşeni yoktur; yalnız hücre zarı vardır (3.8). Son yıllarda klamidyanın bölünme sırasında çok az miktarda peptidoglikan yaptığı gösterilmiştir, ama klasik anlamda bir tabaka oluşturmaz.
+
+@SEKIL hucre_zarflari | Dört bakteri tipinin zarfı. "Hücre duvarı yok" yalnız mikoplazmalar için, "peptidoglikan tabakası yok" hem klamidya hem mikoplazmalar için doğrudur.
+
+### İki biçim, tek döngü
+Klamidya hücreden hücreye geçerken ve hücre içinde çoğalırken iki farklı biçim alır. Bir tohum ile bitki arasındaki ilişkiye benzer: tohum dayanıklıdır ve taşınır ama büyümez; bitki büyür ama taşınamaz.
+
+|= Elementer ve retiküler cisim
+|% 28 36 36
+| Özellik | Elementer cisim (EB) | Retiküler cisim (RB)
+| **Büyüklük** | Küçük (yaklaşık 0,3 µm) | Büyük (yaklaşık 1 µm)
+| **Bulaştırıcılık** | ==**Enfeksiyöz biçim budur**== | ==Enfeksiyöz değil==
+| **Metabolizma** | ==İnaktif== | ==Etkin==
+| **Çoğalma** | Çoğalmaz | ==Hücre içinde ikiye bölünerek çoğalır==
+| **Dış ortama dayanıklılık** | ==Dayanıklı== | Dayanıksız
+
+@SEKIL klamidya_dongusu | Klamidyanın yaşam döngüsü. Döngü 48-72 saat sürer; bu süre, kuluçkanın gonokoktan uzun olmasını açıklar.
+
+1. **Tutunma ve giriş:** Elementer cisim silindirik epitel hücresine bağlanır ve hücreyi kendisini içeri almaya zorlar.
+2. **Saklanma:** İçinde bulunduğu keseciğin lizozomla birleşmesini engeller; sindirilmekten kurtulur.
+3. **Dönüşüm (6-8 saat):** Disülfit bağları çözülür, elementer cisim büyüyüp retiküler cisme dönüşür.
+4. **Çoğalma:** Retiküler cisim konağın ATP'sini kullanarak bölünür. Kesecik büyür ve mikroskopta **inklüzyon** olarak görülür.
+5. **Geri dönüş ve çıkış (48-72 saat):** Retiküler cisimler yeniden elementer cisme dönüşür, hücre parçalanır ve yüzlerce yeni elementer cisim komşu hücrelere dağılır.
+
+Bu döngü iki klinik gerçeği açıklar. Birincisi, beta-laktam gibi yalnız çoğalan ve duvar yapan bakteriye etkili ilaçlar yerine **hücre içine girip protein yapımını durduran** ilaçlar (doksisiklin, azitromisin) seçilir. İkincisi, döngü uzun olduğu için ilacın ya 7 gün verilmesi ya da hücrede uzun süre kalması (azitromisin) gerekir.
+
+### Serovarlar: aynı tür, üç farklı hastalık
+*C. trachomatis*'in iki biyovarı (biyolojik alt tipi) vardır: **trakoma biyovarı** ve **lenfogranüloma venereum (LGV) biyovarı.** Bunlar da serovarlara ayrılır:
+
+|= *C. trachomatis* serovarları
+|% 22 40 38
+| Serovar | Hastalık | Tutulan yer
+| ==**A, B, Ba, C**== | ==**Trahom**== | Göz; tekrarlayan enfeksiyon kirpiği içe döndürür, körlük yapar
+| ==**D-K**== | ==**Okülogenital enfeksiyon:** üretrit, servisit, PİH; yenidoğanda ve erişkinde **inklüzyon konjonktiviti**== | Genital mukoza ve göz
+| **L1, L2, L3** | Lenfogranüloma venereum (5.4) | Lenf düğümü; makrofaj içinde çoğalır, yayılır
+
+?? **A, B, C** göz (trahom); **D-K** genital mukoza ve göz; **L** lenf düğümü.
+
+## 3.7 Klamidya enfeksiyonu: klinik, tanı ve tedavi
+*C. trachomatis,* **cinsel yolla bulaşan hastalıkların en sık bakteriyel etkenidir.** Kuluçka 1-3 haftadır ve belirtiler genellikle hafiftir; kadınların yaklaşık dörtte üçü, erkeklerin yarısı hiçbir yakınma bildirmez. Bu sessizlik, hem en yaygın bakteriyel CYBE olmasını hem de infertilitenin önde gelen nedenlerinden sayılmasını açıklar.
+
+**Erkekte** az miktarda berrak ya da mukoid akıntı ve hafif dizüri (üretrit), testis ağrısı (epididimit), rektal ağrı ve akıntı (proktit) ya da balanit (glans iltihabı) görülür. **Kadında** serviks şiş ve kolay kanar; mukopürülan akıntı, ilişkide ağrı, ilişki sonrası kanama ve karın ağrısı olabilir. Tedavi edilmeyen servisit PİH'ye ilerler (3.9).
+
+**Reaktif artrit.** Klamidya üretritinden 1-4 hafta sonra, özellikle HLA-B27 taşıyan genç erkeklerde **üretrit, konjonktivit ve artrit** üçlüsü gelişebilir. Eklemde canlı bakteri üremez; tablo bağışıklık yanıtının eklemi de hedef almasıdır.
+
+### Yenidoğanda göz ve akciğer
+Enfekte annenin doğum kanalından geçen bebekte iki tablo gelişebilir: **inklüzyon konjonktiviti** ve yaşamın 1-3. ayında ortaya çıkan, ateşsiz, kesik kesik öksürükle giden **pnömoni.** Konjonktivit gonokokunkiyle karışır; ayırımı gün sayısı yapar:
+
+|= Yenidoğan konjonktivitinde iki etken
+|% 30 35 35
+| Özellik | Gonokok | Klamidya (D-K)
+| **Başlangıç** | Doğumdan 2-5 gün sonra | Doğumdan 5-14 gün sonra
+| **Akıntı** | Çok bol, irinli; göz kapağı şiş | Daha az, mukopürülan
+| **Tehlike** | Kornea delinmesi, körlük | Genellikle iz bırakmaz; pnömoni eşlik edebilir
+| **Tedavi** | Seftriakson | Ağızdan makrolid (damla yetmez, boğaz da enfektedir)
+
+### Tanı
+**NAAT ilk seçenektir;** erkekte ilk akım idrar, kadında vajina ya da serviks sürüntüsü kullanılır. Öteki yöntemler hücre kültürü, floresan boyalı antikorla doğrudan mikroskopi ve antijen arayan ELISA'dır. Kandaki antikora bakmak (seroloji) genital enfeksiyonda işe yaramaz, çünkü eski enfeksiyonu yenisinden ayıramaz; yalnız LGV'de yardımcıdır.
+
+**Kültür yapılır mı?** Yapılır, ama **cansız besiyerinde değil, canlı hücrede.** Zorunlu hücre içi olduğu için agar üzerinde üremez; ==**McCoy** ya da HeLa gibi hücre dizilerine ekilir== ve iki üç gün sonra hücre içinde inklüzyon aranır. İnklüzyonun glikojeni iyotla kahverengi boyanır ya da floresan antikorla gösterilir. Bundan üç sonuç çıkar:
+- ==Thayer-Martin ve New York City besiyeri **klamidya için kullanılmaz;**== ikisi de gonokok besiyeridir.
+- ==**"Kültürü yapılmaz" ifadesi yanlıştır;**== rutin bakteri kültüründe üremez, hücre kültüründe ürer.
+- ==Hücre kültüründe **koloni oluşmaz;** "sahanda yumurta" görünümü klamidyanın değil **mikoplazmanın** özelliğidir== (3.8).
+
+**Bildirim.** ==*C. trachomatis*, 2005-2019 arasındaki sistemde laboratuvarların bildirdiği **D grubundaydı**== (2.7).
+
+### Tedavi
+İlk seçenek **doksisiklin** 2×100 mg, 7 gündür. Gebede **azitromisin** 1 g tek doz verilir; rektal enfeksiyonda doksisiklin daha etkilidir. Son 60 gündeki eşler tedavi edilir, 7 gün ilişkiden kaçınılır ve üç ay sonra test yinelenir. Gebede tedaviden dört hafta sonra iyileşme testle doğrulanır, çünkü kalan enfeksiyon bebeğe geçer.
+
+## 3.8 Mycoplasma ve Ureaplasma
+Mikoplazmalar, hücre dışında kendi başına çoğalabilen **en küçük bakterilerdir.** Ayırt edici özellikleri tek bir eksiklikten doğar: ==**hücre duvarları yoktur.**==
+
+**Duvarın olmaması neleri değiştirir?**
+1. **İlaç:** ==Penisilin, sefalosporin ve vankomisin hücre duvarı yapımını durdurur. Yapılacak duvar olmadığı için mikoplazma bunlara **doğal dirençlidir;** penisilin G'ye duyarlı olduğu ifadesi yanlıştır.== Hedefi ribozom olan tetrasiklinler ve makrolidler kullanılır.
+2. **Boya:** Gram boyayı tutacak duvar yoktur; Gram boyamada görünmez.
+3. **Biçim:** Sabit bir şekli yoktur; bazen yuvarlak, bazen ipliksidir ve süzgeçten geçer.
+4. **Zar:** Zarı, başka bakterilerde bulunmayan **sterolle** sağlamlaşmıştır. Sterolü kendisi yapamaz, besiyerinden ya da konaktan alır.
+
+Klamidyadan farkı hücre içi zorunluluğunun olmamasıdır: ==**hücresiz ortamda,** uygun (sterol içeren) besiyerinde ürer.== Merkezdeki bakteriler agarın içine gömüldüğü, kenardakiler yüzeye yayıldığı için koloninin ortası koyu, çevresi açık görünür; bu görünüme ==**sahanda yumurta**== denir. Öteki bakteriler gibi ==hem DNA hem RNA taşır ve memeli hücre zarına yüksek **afinitesi** (bağlanma eğilimi) vardır.== Yüzeydeki tutunma proteinleriyle epitel hücresine yapışır ve hücreye hasar veren oksijen ürünleri salar.
+
+|= Genital mikoplazmalar
+|% 30 40 30
+| Tür | Yaptığı hastalık | Ayırt edici özellik
+| ==***Ureaplasma urealyticum***== | ==Nongonokoksik üretrit;== gebelikte koryoamniyonit, erken doğum | Üreyi parçalar (üreaz)
+| ***Mycoplasma genitalium*** | Üretrit, servisit, PİH; yineleyen NGÜ | Makrolid direnci yaygındır, moksifloksasin gerekebilir
+| ==***Mycoplasma hominis***== | PİH, doğum sonrası ateş, piyelonefrit; bakteriyel vajinozda artar | Eritromisine dirençlidir
+
+Çıkmış sorularda *M. hominis* üretrit ve servisit etkenleri arasında sayılmıştır; güncel kaynaklarda üretritle ilişkisi *M. genitalium* ve *U. urealyticum* kadar güçlü değildir. "Hücre duvarı olmayan üretrit etkeni" tanımı hem *Ureaplasma*'ya hem *Mycoplasma*'ya uyar.
+
+## 3.9 Pelvik inflamatuvar hastalık
+**Pelvik inflamatuvar hastalık (PİH),** serviksin üstündeki organların, yani uterus, tuba, over ve komşu pelvik yapıların enfeksiyonudur. Tek bir hastalık değil klinik bir sendromdur: **endometrit, salpenjit, tuboovaryen apse ve pelvik peritonitten bir ya da birkaçının** bulunması yeterlidir.
+
+@SEKIL pih_yolu | Enfeksiyonun serviksten karın boşluğuna ilerlemesi. Her basamak yeni bir bulgu ekler.
+
+### Nasıl gelişir?
+1. **Kapı açılır.** Serviks kanalını dolduran mukus tıkacı normalde vajina bakterilerini durdurur. Gonokok ya da klamidya servisiti bu engeli bozar; âdet sırasında tıkaç zaten açıktır ve kan bakteriler için besindir.
+2. **Bakteri yukarı çıkar.** Önce endometriyuma, sonra tubaya ulaşır.
+3. **Flora peşinden gelir.** Hasarlı dokuya vajinanın anaerop ve Gram-negatif bakterileri yerleşir. Bu yüzden PİH başladığında tek etkenli olsa bile kısa sürede **çok etkenli (polimikrobiyal)** olur.
+4. **Tuba hasar görür.** Endotoksin ve bağışıklık yanıtı, yumurtayı uterusa süpüren **silyalı hücreleri** öldürür. Tuba içinde irin toplanır, over ile birleşip tuboovaryen apse oluşturabilir.
+5. **İyileşme iz bırakır.** Tubanın ince kıvrımları birbirine yapışır. ==***N. gonorrhoeae* fallop tüplerinde tıkanmaya neden olabilir;**== *C. trachomatis* de aynı hasarı, çoğunlukla daha sessiz yapar.
+
+Son basamak PİH'nin üç geç sonucunu açıklar: sperm geçemezse **infertilite,** sperm geçer ama döllenmiş yumurta geçemezse **ektopik gebelik,** yapışıklıklar organları gererse **kronik pelvik ağrı** (2.3).
+
+### Etkenler
+Başlatan etkenler *N. gonorrhoeae,* *C. trachomatis* ve *M. genitalium*'dur. Ardından *Gardnerella vaginalis,* anaeroblar, *Haemophilus influenzae,* enterik Gram-negatif çomaklar, *Streptococcus agalactiae,* *M. hominis,* *U. urealyticum* ve sitomegalovirüs eklenebilir.
+
+### Kimde daha sık?
+Çok eşlilik, son 30 gün içinde yeni cinsel eş ve sık ilişki, CYBE alma olasılığını artırır. Bakteriyel vajinoz, yukarı taşınacak anaerop sayısını artırır. Âdet döneminde mukus engeli açıktır. Sigara servikal mukusun savunmasını ve tubanın silyalarını bozar. Uyuşturucu kullanımı korunmasız ilişki olasılığını yükseltir.
+
+### Bulgular ve tanı
+Hastada alt karın ağrısı, vajinal ya da servikal akıntı, ateş ve ilişki sırasında ağrı olabilir; klamidyaya bağlı PİH ise çok hafif geçebilir. Muayenede üç hassasiyet aranır: **uterusta, adnekslerde** (tuba ve over bölgesi) ve **serviks hareket ettirilince.** Serviks oynatılınca iltihaplı periton gerildiği için ağrı olur; bu bulgu PİH'yi düşündüren en değerli işarettir.
+
+|= PİH tanısında basamaklar
+|% 24 44 32
+| Basamak | Bulgu | Anlamı
+| **Tedaviye başlatan** | Cinsel olarak etkin genç kadında alt karın ağrısı + üç hassasiyetten en az biri | Başka neden bulunamıyorsa beklenmez
+| **Destekleyen** | Ateş, mukopürülan akıntı, yaymada bol lökosit, CRP ve sedimantasyon yüksekliği, gonokok ya da klamidya pozitifliği | Tanı olasılığını artırır
+| **Kesinleştiren** | Ultrasonda kalın duvarlı, sıvı dolu tuba ya da apse; laparoskopide kızarık, irinli tuba; endometriyum biyopsisinde iltihap (patoloji) | Şüpheli ya da yanıt vermeyen olguda
+
+**Neden kesin tanı beklenmez?** Tedavideki her günlük gecikme tuba hasarını ve infertilite olasılığını artırır. Gereksiz birkaç gün antibiyotiğin zararı, kaçırılmış PİH'nin zararından azdır.
+
+### Ayırıcı tanı
+Aynı ağrıyı yapan acil durumlar önce dışlanır: **ektopik gebelik** (bu yüzden her hastada gebelik testi yapılır), **akut apandisit,** over kisti torsiyonu ya da rüptürü, idrar yolu enfeksiyonu ve böbrek taşı.
+
+### Tedavi
+Tedavi üç grubu birden kapsar: gonokok, klamidya ve anaeroblar.
+
+|= PİH tedavisinin mantığı
+|% 34 30 36
+| İlaç | Hedefi | Süre
+| **Seftriakson** | Gonokok, enterik Gram-negatifler | Ayaktan tedavide kas içine tek doz
+| **Doksisiklin** | Klamidya, mikoplazmalar | 14 gün
+| **Metronidazol** | Anaeroblar, bakteriyel vajinoz florası | 14 gün
+
+Hasta 72 saat içinde yeniden görülür; düzelme yoksa tanı gözden geçirilir ve ultrasonla apse aranır. **Hastaneye yatırma gerekçeleri:** apandisit gibi cerrahi bir acilin dışlanamaması, tuboovaryen apse, gebelik, ağır hastalık (yüksek ateş, kusma) ve ayaktan tedaviye uyamama ya da yanıt vermeme. Son 60 gündeki eşler gonokok ve klamidya için tedavi edilir.
+
+@KLINIK PİH'yi düşünün | Cinsel olarak etkin genç kadında alt karın ağrısı varsa serviksi oynatarak muayene edin ve gebelik testi isteyin.;; Alt karın ağrısına sağ üst kadran ağrısı eklenirse perihepatiti düşünün.;; Rahim içi araç, yalnız takıldıktan sonraki ilk üç haftada riski artırır; PİH gelişirse çoğu zaman çıkarılmadan tedavi edilir.;; "Hafif" tablo tuba hasarının hafif olduğunu göstermez.
+
+@BIL "Bel soğukluğu" ve "gonore" adları nereden gelir? | Gonore sözcüğü Yunanca *gonos* (tohum, meni) ve *rhoia* (akma) sözcüklerinden gelir; Antik Çağ hekimi Galenos irinli akıntıyı istemsiz meni akması sanmıştı. Etkeni 1879'da Albert Neisser gösterdi; cins adı ondan gelir. Halk arasındaki "bel soğukluğu" adı da üşütmeyle ilgisi olmayan bu hastalık için kullanılır.
+
+@MIT
+"Akıntı kesildiyse gonore iyileşmiştir." | Belirti kendiliğinden azalabilir, bakteri kalır ve bulaşmayı sürdürür. Ayrıca eşlik eden klamidya sonradan belirti verir.
+"Gonoreyi bir kez geçiren bağışık olur." | Yüzey proteinleri sürekli değiştiği için kalıcı bağışıklık oluşmaz.
+"Klamidya virüs gibi küçük olduğundan antibiyotik işe yaramaz." | Klamidya bakteridir; doksisiklin ve azitromisin etkilidir.
+"Hücre duvarı olmayan etken klamidyadır." | Duvarı olmayan mikoplazmadır. Klamidyanın duvarı vardır, peptidoglikan tabakası yoktur.
+"Kadında Gram boyama negatifse gonore yoktur." | Kadında duyarlılık yaklaşık %50'dir; kültür ya da NAAT gerekir.
+@/MIT
+
+Akıntı yapan etkenlerin duvar, besiyeri ve görünüm özellikleri birbirine kolay karışır. Aşağıdaki tablo her etkenin yalnız kendine ait özelliklerini yan yana verir.
+
+|= Ayırt etme tablosu: akıntı yapan etkenler
+|% 17 22 21 20 20
+| Etken | Hücre duvarı | Nerede üretilir? | Görünüm | İlk ilaç
+| **Gonokok** | Gram-negatif; peptidoglikan ince; kapsül yok | Thayer-Martin, New York City, çikolata agar | PNL içinde diplokok | Seftriakson
+| **Klamidya** | Gram-negatif tipte; peptidoglikan tabakası yok | McCoy, HeLa **hücre** kültürü | Hücre içinde inklüzyon | Doksisiklin
+| **Mikoplazma, Ureaplasma** | Hiç yok; zarında sterol | Sterollü, **hücresiz** besiyeri | Sahanda yumurta koloni | Doksisiklin, makrolid
+| ***Trichomonas vaginalis*** | Ökaryot protozoon | Diamond besiyeri | Taze yaymada hareketli (4.3) | Metronidazol
+| **Herpes simpleks virüs** | Virüs; zarflı | Hücre kültürü | Veziküller, ağrılı ülser (5.2) | Asiklovir
+
+@YENISORULAR
+@YENISORU
+T: 3.3 · kuluçka hesabı
+S: Yirmi beş yaşındaki erkek, 16 gün önceki korunmasız ilişkiden sonra 2 gündür süren az miktarda berrak üretral akıntıyla başvuruyor. Meatusta kızarıklık yok; akıntının Gram boyamasında bol PNL görülüyor, bakteri görülmüyor. En olası etken hangisidir?
+A) *Neisseria gonorrhoeae*
+B) *Chlamydia trachomatis*
+C) *Treponema pallidum*
+D) *Haemophilus ducreyi*
+E) *Klebsiella granulomatis*
+D: B
+X: Kuluçka 16 − 2 = 14 gündür ve klamidyanın 1-3 haftalık aralığına uyar. PNL iltihabı gösterir; diplokok bulunmaması gonokoku uzaklaştırır. Klamidya hücre içinde olduğu için Gram boyamada görünmez.
+X: Gonokokta (A) kuluçka 2-7 gün, akıntı bol ve pürülandır. Öteki üç etken (C, D, E) akıntı değil ülser yapar.
+
+T: 3.2 · gonokokta bağışıklık
+S: Gonore geçiren bir kişinin aynı bakteriyle yeniden enfekte olabilmesinin başlıca nedeni hangisidir?
+A) Bakterinin kalın polisakkarit kapsülünün antikoru engellemesi
+B) Pili ve Opa proteinlerinin sürekli yapı değiştirmesi
+C) Bakterinin sinir gangliyonunda gizli kalması
+D) Bakterinin hücre duvarı taşımaması
+E) Bakterinin spor oluşturması
+D: B
+X: Pili ve Opa genleri yeniden düzenlendikçe bakterinin yüzeyi değişir; önceki enfeksiyonda oluşan antikor yeni yüzeyi tanımaz. Bu yüzden kalıcı bağışıklık ve etkili aşı yoktur.
+X: Gonokokun polisakkarit kapsülü yoktur (A). Gangliyonda gizlenme (C) herpes virüslerine özgüdür. Gonokokun Gram-negatif hücre duvarı vardır (D) ve spor oluşturmaz (E).
+
+T: 3.5 · postgonokoksik üretrit
+S: Gonore tanısıyla yalnız tek doz seftriakson alan erkeğin irinli akıntısı üç günde geçiyor. Üç hafta sonra, yeni ilişkisi olmadığı hâlde az miktarda berrak akıntı başlıyor. En olası açıklama ve uygun tedavi hangisidir?
+A) Seftriakson direnci; seftriakson dozu artırılır
+B) Birlikte bulunan klamidya; doksisiklin verilir
+C) Penisilin alerjisi; antihistaminik verilir
+D) Kandida balaniti; flukonazol verilir
+E) Herpes yinelemesi; asiklovir verilir
+D: B
+X: Gonokok ve klamidya sık birlikte bulunur. Seftriakson klamidyaya etki etmez; kuluçkası uzun olan klamidya gonore geçtikten sonra belirti verir. Bu tabloya postgonokoksik üretrit denir.
+X: Dirençte (A) irinli akıntı başından beri sürerdi. Alerji (C) akıntı yapmaz. Kandida (D) glansta kızarıklık ve beyaz plak, herpes (E) ağrılı veziküller yapar.
+
+T: 3.6 · klamidyanın biçimleri
+S: Klamidyanın hangi biçimi dış ortamda dayanıklıdır ve yeni hücreyi enfekte eder?
+A) Retiküler cisim
+B) Elementer cisim
+C) İnklüzyon
+D) Merozoit
+E) Amastigot
+D: B
+X: Elementer cisim küçük, metabolik olarak durgun ve disülfit bağlarıyla serttir; hücreden hücreye taşınan biçim budur.
+X: Retiküler cisim (A) hücre içinde çoğalır ama bulaştırıcı değildir. İnklüzyon (C) bu cisimlerin bulunduğu keseciktir. Merozoit (D) sıtma parazitinin, amastigot (E) layşmanyanın biçimidir.
+
+T: 3.8 · ilaç seçimi
+S: Aşağıdaki antibiyotiklerden hangisinin *Mycoplasma genitalium*'a etkili olması **beklenmez**?
+A) Doksisiklin
+B) Azitromisin
+C) Moksifloksasin
+D) Seftriakson
+E) Minosiklin
+D: D
+X: Seftriakson hücre duvarı yapımını durdurur. Mikoplazmanın hücre duvarı olmadığı için hedefi yoktur ve doğal dirençlidir.
+X: Doksisiklin ve minosiklin (A, E) 30S, azitromisin (B) 50S ribozoma, moksifloksasin (C) DNA girazına bağlanır; bu hedefler mikoplazmada bulunur. Azitromisine sonradan direnç gelişebilir, ama bu doğal direnç değildir.
+
+T: 3.9 · PİH'de ilk adım
+S: Yirmi yaşındaki kadında iki gündür alt karın ağrısı, 38,4 °C ateş ve serviks hareketlerinde belirgin ağrı var. Tedaviye başlamadan önce **mutlaka** yapılması gereken inceleme hangisidir?
+A) Laparoskopi
+B) Gebelik testi
+C) HPV testi
+D) Endometriyum biyopsisi
+E) Histerosalpingografi
+D: B
+X: Aynı ağrıyı yapan ve yaşamı tehdit eden ektopik gebelik dışlanmalıdır; gebelik ayrıca ilaç seçimini (doksisiklin verilmez) ve yatış kararını değiştirir.
+X: Laparoskopi (A) ve biyopsi (D) yalnız tanı belirsizse gerekir, tedavi bunlar için geciktirilmez. HPV testi (C) ağrıyı açıklamaz. Histerosalpingografi (E) aktif pelvik enfeksiyonda kontrendikedir.
+@/YENISORU
+
+@SORULAR
+
+@OZET
+- Gonokoksik üretrit: kuluçka 2-7 gün, akut, bol pürülan akıntı, kızarık meatus. Nongonokoksik: en sık klamidya, kuluçka 1-3 hafta, az ve berrak akıntı. *T. pallidum* ve *K. granulomatis* akıntı değil ülser yapar.
+- Gonokok: hareketsiz, oksidaz pozitif Gram-negatif diplokok; yalnız glukozu kullanır (meningokok maltozu da). Kapsülü yoktur. İlk tutunma piliyle olur. Beta-laktamaz periplazmik aralıktadır.
+- Kadınların %50'si, erkeklerin %10'u asemptomatik. Anorektal gonore erkekte de görülür, asemptomatik olabilir, kanama yapabilir.
+- Gram boyama erkekte %90-95 duyarlı, %99 özgül; kadında duyarlılık yaklaşık %50. Kültür: Thayer-Martin, New York City (seçici). McCoy klamidya içindir.
+- Tedavi: seftriakson tek doz + klamidya dışlanmadıysa doksisiklin 7 gün; eş de tedavi edilir.
+- Klamidya: zorunlu hücre içi enerji paraziti; DNA ve RNA birlikte, prokaryotik ribozom, Gram-negatif tipte duvar var, peptidoglikan tabakası yok. Elementer cisim enfeksiyöz, retiküler cisim çoğalan biçim. Kültürü hücrede yapılır.
+- Serovar: A, B, Ba, C trahom; D-K okülogenital (inklüzyon konjonktiviti); L1-L3 LGV.
+- Mikoplazma ve Ureaplasma: hücre duvarı yok, beta-laktama doğal dirençli, hücresiz besiyerinde sahanda yumurta koloni.
+- PİH: serviksin üstündeki organların çok etkenli enfeksiyonu. Serviks hareketinde ağrı; gebelik testi yapılır, kesin tanı beklenmeden seftriakson + doksisiklin + metronidazol başlanır. Geç sonuç: tuba tıkanması, infertilite, ektopik gebelik.
+@/OZET

@@ -1,0 +1,391 @@
+# 2 | Cinsel yolla bulaşan enfeksiyonlara genel yaklaşım | s2
+@KANCA Bir erkek hasta idrar yaparken yanma ve akıntıyla gelir. Doğru antibiyotik doğru dozda verilir, yakınması birkaç günde geçer. İki hafta sonra aynı yakınmayla geri döner. İlaç işe yaramamış mıdır? Hayır. Tedavi edilmeyen ikinci bir kişi vardır: cinsel eşi. Cinsel yolla bulaşan bir enfeksiyon tek bir hastanın değil, birbirine temasla bağlı en az iki kişinin hastalığıdır; bu bölümdeki her kural bu cümleden çıkar. || Genel yaklaşım ve birinci basamak sunumları
+@KAVRAMLAR
+CYBE | Cinsel yolla bulaşan enfeksiyon. Eski kaynaklarda CYBH (cinsel yolla bulaşan hastalık) olarak geçer.
+Asemptomatik | Enfekte olduğu hâlde hiçbir belirtisi bulunmayan kişi. Belirtisi yoktur ama bulaştırabilir.
+Üretrit, servisit, vajinit | Sırasıyla üretranın (idrar kanalı), serviksin (rahim ağzı) ve vajinanın iltihabı.
+PİH | Pelvik inflamatuvar hastalık: etkenin serviksten yukarı çıkıp uterus, tuba ve overleri iltihaplandırması (3.9).
+Mukoza | Vajina, üretra, rektum ve ağız gibi vücut boşluklarını döşeyen ince, nemli, keratinsiz örtü.
+Kuluçka (inkübasyon) süresi | Etkenin vücuda girmesiyle ilk belirtinin çıkması arasında geçen süre.
+İndeks olgu | Bir bulaş zincirinde ilk saptanan hasta. Öteki enfekte kişilere onun eşleri araştırılarak ulaşılır.
+Dikey bulaş | Etkenin anneden bebeğe gebelikte, doğumda ya da emzirirken geçmesi.
+Servikal ektopi | Serviks kanalının içini döşeyen tek sıralı silindirik hücrelerin serviksin dış yüzüne taşması. Genç kadında normaldir.
+Sendromik yaklaşım | Laboratuvar sonucu beklenmeden, belirti grubuna (akıntı, ülser gibi) bakıp en olası etkenlerin hepsini birlikte tedavi etmek.
+Tarama | Yakınması olmayan kişilerde hastalığı testle aramak.
+Sürveyans | Hastalık verisinin sürekli ve düzenli toplanıp incelenmesi ve sonucun ilgililere bildirilmesi.
+Sekel | Hastalık geçtikten sonra geride kalan kalıcı hasar.
+@/KAVRAMLAR
+
+## 2.1 Tanım, etkenler ve bulaş yolları
+**Cinsel yolla bulaşan enfeksiyon (CYBE),** başlıca bulaşma yolu kondom gibi koruyucu bir engel olmadan yapılan vajinal, anal ya da oral cinsel ilişki olan enfeksiyonlardır. Etken bakteri, virüs, mantar ya da parazit olabilir.
+
+Tanımdaki "başlıca" sözcüğü önemlidir. Aynı etkenlerin bir bölümü kanla, anneden bebeğe ya da yakın deri temasıyla da geçer. Bu yüzden sifiliz testi pozitif bir bebek cinsel temas olmadan, hepatit B'li bir kişi ortak enjektörle enfekte olmuş olabilir.
+
+**Neden "hastalık" yerine "enfeksiyon" deniyor?** Çünkü enfekte kişilerin büyük bölümünde belirti yoktur. Gonoresi olan kadınların yaklaşık yarısı, klamidyası olanların çoğu kendini sağlıklı sanır. "Hastalık" sözcüğü bu kişileri görünmez kılar; oysa zinciri sürdüren çoğunlukla onlardır.
+
+### Etken neden mukozadan girer?
+Etkenlerin giriş kapısı vajina, serviks, üretra, rektum ve farenks gibi **mukozayla kaplı yüzeylerdir.** Derinin aksine mukozada üç koruma eksiktir ya da zayıftır:
+1. **Keratin tabakası yoktur.** Derinin üstünü örten ölü, kuru tabaka mikroba karşı en iyi engeldir. Mukoza yüzeyi canlı ve nemlidir; etken canlı hücreye doğrudan değer.
+2. **Bazı bölgelerde hücre tek sıradır.** Serviks kanalı, üretra ve rektum tek sıra silindirik hücreyle kaplıdır. Gonokok ve klamidya tam bu hücrelere tutunur.
+3. **Sürtünme küçük sıyrıklar açar.** Gözle görülmeyen bu sıyrıklardan sifiliz, herpes ve insan papilloma virüsü (HPV) gibi sağlam yüzeyi kolay geçemeyen etkenler girer.
+
+### Dört bulaş yolu
+Etkenin hangi yolla geçtiğini bilmek, korunmanın neden bazı enfeksiyonlarda daha iyi, bazılarında daha zayıf olduğunu açıklar.
+
+|= Dört bulaş yolu ve korunma için anlamı
+|% 20 29 26 25
+| Yol | Nasıl? | Örnek etkenler | Korunma için anlamı
+| **Genital salgı** | Semen ya da vajina sıvısı karşı tarafın mukozasına değer | Gonokok, klamidya, *Trichomonas*, HIV, hepatit B | Kondom iyi korur
+| **Deri ve mukoza teması** | Lezyon ya da enfekte yüzey karşı tarafa sürtünür | HPV, herpes, sifiliz, molluskum, uyuz, kasık biti | Kondom yalnız örttüğü bölgeyi korur
+| **Kan** | Transfüzyon, ortak enjektör, steril olmayan dövme ve piercing gereci | HIV, hepatit B ve C, sifiliz | Kan ürünü taraması, steril gereç
+| **Anneden bebeğe** | Gebelikte plasentadan, doğumda kanaldan, doğumdan sonra sütle | Plasenta: HIV, sifiliz; kanal: gonore, klamidya, herpes; süt: HIV | Gebelikte tarama ve tedavi
+
+### Etkenler ve kitaptaki yerleri
+|= Cinsel yolla bulaşan etkenler
+|% 40 36 24
+| Etken | Yaptığı hastalık | Kitaptaki yeri
+| ***Neisseria gonorrhoeae*** (bakteri) | Gonore: üretrit, servisit, PİH | Bölüm 3
+| ***Chlamydia trachomatis*** D-K (bakteri) | Üretrit, servisit, PİH | Bölüm 3
+| ***C. trachomatis*** L1-L3 (bakteri) | Lenfogranüloma venereum (LGV) | 5.4
+| ***Haemophilus ducreyi*** (bakteri) | Şankroid (yumuşak şankr) | 5.3
+| ***Klebsiella granulomatis*** (bakteri; eski adı *Calymmatobacterium*) | Granüloma inguinale (donovanoz) | 5.5
+| ***Treponema pallidum*** (bakteri) | Sifiliz | Bölüm 6 ve 7
+| **HIV-1, HIV-2** (virüs) | HIV enfeksiyonu ve AIDS | Bölüm 8-11
+| **Herpes simpleks virüs 1, 2** | Genital herpes | 5.2
+| **İnsan papilloma virüsü** (HPV) | Genital siğil, serviks kanseri | 5.6
+| **Molluskum kontagiozum virüsü** | Molluskum | 5.7
+| **Hepatit A, B, C, D virüsleri; HTLV-1; Epstein-Barr virüsü; sitomegalovirüs** | Hepatit, lösemi, mononükleoz | Korunma yönüyle 2.6
+| ***Trichomonas vaginalis*** (parazit) | Trikomoniyaz | 4.3
+| ***Candida albicans*** (mantar) | Vajinit; çoğunlukla cinsel yolla **bulaşmaz** | 4.4, Bölüm 12
+| **Uyuz böceği, kasık biti** (ektoparazit) | Uyuz, kasık biti | Modül 8 kitabı
+| ***Entamoeba histolytica, Mycobacterium tuberculosis*** | Amipli dizanteri, genital tüberküloz | Cinsel bulaş nadir
+
+**Listede neden tüberküloz, amip ve hepatit A var?** Bu etkenlerin asıl yolu cinsel temas değildir; tüberküloz solunumla, amip ve hepatit A dışkı-ağız yoluyla bulaşır. Cinsel temas sırasında da geçebildikleri için listeye alınırlar: amip ve hepatit A'da oral-anal temas, tüberkülozda genital sistem tüberkülozu olan eş kaynaktır.
+
+***Candida* neden listede, ama "çoğunlukla bulaşmaz" notuyla?** *Candida* sağlıklı kadınların bir bölümünde vajinada zaten bulunur. Vajinit, çoğunlukla eşten gelen yeni bir mantarla değil, kişinin kendi mantarının çoğalmasıyla olur. Bu nedenle eşin rutin tedavisi gerekmez (4.4).
+
+## 2.2 Sıklık, risk grupları ve bulaşı artıran etkenler
+### Ne kadar sık?
+CYBE, bulaşıcı hastalıkların en sık görülen gruplarından biridir. Sunumlardaki sayılar şunlardır:
+- Dünyada 15-49 yaş grubunda her yıl yaklaşık **400 milyon** kişi klamidya, gonore, sifiliz ya da trikomoniyazdan biriyle enfekte olur. Olguların %90'dan fazlası gelir düzeyi düşük ülkelerdedir.
+- 417 milyon kişide genital herpes, 291 milyondan fazla kadında HPV enfeksiyonu vardır.
+- Her gün 5600 kişi HIV ile enfekte olur; yarıya yakını kadın, üçte biri 15-24 yaşındadır. 2005-2013 arasında AIDS'e bağlı ölümler genel olarak azalırken ergenlerde %50 artmıştır.
+- ABD'de yılda yaklaşık 19 milyon yeni enfeksiyon gelişir; bunların yaklaşık yarısı 15-24 yaş grubundadır. 2007'deki maliyeti 15 milyar doları aşmıştır.
+- Türkiye'de çalışmalar belirli risk gruplarında ve az sayıda kişiyle yapılmıştır; **toplumu temsil eden araştırma yetersizdir.** Yani Türkiye'deki gerçek sıklık bilinmemektedir.
+
+**Neden artıyor?** Artışın dört ayrı kaynağı vardır. Temas artmıştır: ilk ilişki yaşı küçülmüş, evlilik öncesi ilişki, eş sayısı ve seyahat artmıştır. Korunma azalmıştır: cinsel eğitim yetersizdir, kondom dışı doğum kontrol yöntemlerinin kullanımı artmıştır; hap ve rahim içi araç gebelikten korur, enfeksiyondan korumaz. Tedavi zorlaşmıştır: antibiyotik direnci gelişmiştir. Bir bölümü ise **görünen artıştır:** tanı olanakları arttığı için eskiden fark edilmeyen olgular da sayılmaktadır.
+
+### Tek bir temasta risk ne kadar?
+|= Tek korunmasız heteroseksüel ilişkide yaklaşık bulaşma olasılığı
+|% 44 24 32
+| Etken ve yön | Olasılık | Açıklaması
+| **Gonore, erkekten kadına** | %50-70 | Akıntıda çok sayıda canlı bakteri vardır; geniş mukoza yüzeyine bırakılır
+| **Gonore, kadından erkeğe** | %20 | Temas yüzeyi (meatus) küçük, temas süresi kısadır
+| **Klamidya** | Gonoreden biraz düşük | Salgıdaki bakteri sayısı daha azdır
+| **HIV** | Yaklaşık binde 1 ya da altı | Salgıdaki virüs genellikle azdır ve belirli hücreleri bulması gerekir
+| **Hepatit C** | %0-0,06 | Başlıca kanla bulaşır; cinsel bulaş çok seyrektir
+
+HIV için "tek temasta risk düşüktür" cümlesi yanlış anlaşılmamalıdır. Risk her temasta yeniden alınır ve birikir. Eşin yeni enfekte olması, genital ülser bulunması ya da ilişkinin anal olması riski kat kat yükseltir (10.2). Sunumda HIV için "%0.001" yazılıdır; bu sayı binde 1 düzeyindeki gerçek riskten çok düşüktür (Notlar).
+
+### Kadın neden daha kolay enfekte olur?
+Erkekten kadına bulaş, kadından erkeğe bulaştan daha olasıdır. Bunun biyolojik ve toplumsal nedenleri birlikte çalışır:
+1. **Geniş yüzey:** Vajina, erkek üretrasının küçük açıklığından çok daha geniş bir mukoza yüzeyi sunar.
+2. **Uzun temas:** Semen ilişki bittikten sonra da saatlerce vajinada kalır.
+3. **Servikal ektopi:** Genç kadında serviks kanalının tek sıralı silindirik hücreleri dışarı taşmıştır. Gonokok ve klamidyanın tutunduğu hücre budur; yani hedef hücre korunaklı kanalın içinde değil, temas yüzeyindedir. Yaşla birlikte bu alan çok katlı yassı epitele dönüşür.
+4. **Toplumsal cinsiyet rolleri:** Erken evlilik, ekonomik bağımlılık ve kondom konusunda söz hakkının azlığı, kadının korunma kararını kendisinin almasını güçleştirir.
+
+### Erkekte sünnet derisinin etkisi
+Sünnetsiz erkekte CYBE riski daha yüksektir. **Prepisyumun** (sünnet derisi) iç yüzü keratinsizdir ve sürtünmeyle kolay zedelenir; altında kalan nemli boşluk etkenler için depo görevi görür. Sünnet bu yüzeyi azaltarak koruyucu olabilir. Yine de gözlemsel çalışmaların sonucu dikkatle yorumlanmalıdır: sünnetli ve sünnetsiz erkekler din, etnik köken, gelir ve cinsel davranış bakımından da farklı olabilir. Aradaki farkın bir bölümü sünnetten değil bu özelliklerden gelebilir; araştırmada buna **karıştırıcı etken** denir.
+
+### Davranış ve koşullar
+|= Riski artıran durumlar ve nedenleri
+|% 42 58
+| Durum | Neden artırır?
+| **Birden fazla ya da yeni cinsel eş; eşin başka eşlerinin olması** | Kişi yalnız eşiyle değil, eşinin bütün temas ağıyla bağlantılıdır.
+| **Son bir yılda geçirilmiş CYBE** | Davranış ve temas ağı aynı kalmıştır; eş tedavi edilmemiş olabilir.
+| **Kondom kullanmamak** | Salgılar doğrudan mukozaya değer.
+| **Belirtisi olan eşle ilişkiyi sürdürmek** | Akıntı ve ülserde etken en yoğun düzeydedir.
+| **Para, mal ya da madde karşılığı ilişki** | Eş sayısı fazladır, kondom isteme gücü azdır.
+| **İlişkide alkol ya da uyuşturucu etkisi** | Kondom kararını bozar; damar içi maddede ortak enjektör kan yolunu da ekler.
+| **Vajinal duş ve kurutucu maddeler** | Koruyucu laktobasiller azalır, pH yükselir, kuruyan mukoza kolay sıyrılır (4.1).
+| **Âdet sırasında ilişki, ilişkide kanama** | Kan HIV ve hepatit B taşıyabilir; mukoza bütünlüğü bozulmuştur.
+| **Başka bir CYBE'nin varlığı** | Ülser ve iltihap, yeni etkene giriş kapısı açar.
+| **Steril olmayan piercing, dövme, transfüzyon** | Kan yoluyla bulaş.
+
+**Özel önem verilmesi gereken gruplar** gençler (özellikle cinsel bakımdan etkin genç kadınlar), birden fazla eşi olanlar, seks işçileri ve müşterileri, işi nedeniyle eşinden uzun süre ayrı kalanlar (uzun yol şoförü, asker, turizm çalışanı), sokak çocukları, madde bağımlıları ve eşleri, mahkûmlardır. Bu liste kimlik değil **koşul** listesidir: riski artıran, kişinin kim olduğu değil hangi koşullarda korunmasız temas yaşadığıdır. Üstelik **kendisi hiçbir riskli davranışta bulunmayan kişi de eşinin davranışı nedeniyle enfekte olabilir.** "Hastam evli, bu olasılığı sormama gerek yok" düşüncesi bu yüzden tanı kaçırtır.
+
+## 2.3 Tedavi edilmezse: komplikasyonlar
+CYBE'lerin çoğu ilk dönemde hafif seyreder ya da hiç belirti vermez. Zararı sonradan ortaya çıkar ve beş ayrı yoldan gelir.
+
+@SEKIL cybe_sonuclari | Tedavi edilmeyen enfeksiyonun beş sonucu. İlk iki yol doğrudan üreme sağlığını etkiler.
+
+**1. Etken yukarı tırmanır.** Serviksteki gonokok ya da klamidya uterusa ve tubalara ilerler. Tuba iltihaplanır, iyileşirken içinde yapışıklık ve daralma kalır; bu tabloya **pelvik inflamatuvar hastalık (PİH)** denir (3.9). Kalıcı hasarın üç sonucu vardır:
+- **İnfertilite:** Sperm ve yumurta karşılaşamaz. Sunuma göre tedavi edilmemiş PİH'li kadınların %55-85'inde gelişir.
+- **Ektopik gebelik:** Sperm daralmış tubadan geçer, ama döllenmiş yumurta uterusa taşınamayıp tubaya yerleşir. PİH geçirenlerde risk 7-10 kat artar.
+- **Kronik pelvik ağrı:** Yapışıklıklar organları gerer. PİH geçirenlerin %18'inde, geçirmemişlerin %5'inde görülür.
+
+Erkekte aynı olay epididimde yaşanır: sperm kanalı tıkanır. Tedavi edilmemiş klamidya ve gonoresi olan erkeklerin %20-40'ında infertilite gelişebilir. Dünyadaki 60-80 milyon infertilite olgusunun %30-60'ından CYBE sorumlu tutulur.
+
+**2. Bebeğe geçer.** Sifiliz ve HIV plasentayı geçebilir; gonokok, klamidya ve herpes bebek doğum kanalından geçerken bulaşır. Sonuçlar prematürite, düşük doğum ağırlığı, ölü doğum, yenidoğanda göz enfeksiyonu (körlüğe kadar gidebilir), zatürre ve merkezi sinir sistemi enfeksiyonudur.
+
+**3. Kansere yol açar.** HPV'nin yüksek riskli tipleri, ilk enfeksiyondan **5-30 yıl** sonra serviks kanserine neden olabilir. Aradaki bu uzun süre, tarama testinin (HPV testi, smear) neden işe yaradığını da açıklar: kanserden yıllar önce bulunan öncü lezyon tedavi edilebilir. Hepatit B ve C virüsleri karaciğer kanserine yol açabilir.
+
+**4. Vücuda yayılır ya da kronikleşir.** HIV bağışıklığı yıllar içinde çökertir (Bölüm 9). Hepatit B ve C siroza gidebilir. Tedavi edilmemiş sifiliz yıllar sonra beyni, aortu ve kemikleri tutabilir (6.6). Gonokok kana karışıp eklem ve deri tutulumu yapabilir (3.3).
+
+**5. HIV'e kapı açar.** Ülser, HIV'in aşması gereken mukoza engelini ortadan kaldırır. İltihap ise bölgeye CD4+ T hücrelerini toplar; bunlar HIV'in hedef hücreleridir. HIV pozitif kişide de ülser ve akıntı, salgıdaki virüs miktarını artırır. Böylece CYBE hem HIV almayı hem bulaştırmayı kolaylaştırır.
+
+Bunlara ruhsal ve toplumsal yük eklenir: utanç, damgalanma, eşler arası çatışma ve infertiliteye yüklenen toplumsal baskı. CYBE'nin halk sağlığı sorunu sayılmasının gerekçesi bu tablodur: sıktır, hızlı bulaşır, çoğu sessizdir, sekel bırakır, öldürebilir ve **önlenebilir.**
+
+## 2.4 Başvuruda yaklaşım: öykü, muayene, sendromik sınıflama
+Hasta çoğu zaman utanır ve sorununu dolaylı anlatır: "Biraz yanmam var" ya da "Bir arkadaşım için soruyorum". İlk iş güven sağlamaktır: görüşme kapalı odada yapılır, söylenenlerin gizli kalacağı açıkça belirtilir ve sorular herkese aynı sırayla, yargılamadan sorulur.
+
+### Öyküde her sorunun bir nedeni vardır
+|= CYBE öyküsü
+|% 40 60
+| Soru | Neden sorulur?
+| **Korunmasız ilişki oldu mu, ne zaman?** | Temas ile belirti arasındaki gün sayısı kuluçka süresini verir; etken listesi buna göre daralır.
+| **Son dönemde yeni cinsel eş var mı? Eşte belirti var mı?** | Kaynağı ve tedavi edilmesi gereken kişileri gösterir.
+| **İlişki biçimi (vajinal, oral, anal) ve eşlerin cinsiyeti** | Örneğin nereden alınacağını belirler: üretra, serviks, boğaz, rektum.
+| **Daha önce CYBE geçirdi mi?** | Yineleme, tedavi edilmemiş eş ya da eski sifilizin kalıcı antikoru akla gelir (7.4).
+| **Seyahat** | Şankroid, LGV ve donovanoz bazı tropik bölgelerde sıktır; dirençli gonokok başka ülkeden gelebilir.
+| **Son dönemde antibiyotik kullandı mı?** | Az miktarda antibiyotik belirtiyi bastırır, kültürü ve Gram boyamayı negatifleştirir.
+| **Gebelik olasılığı** (kadında) | Tetrasiklin gibi bazı ilaçlar verilemez (14.6); bebek de risk altındadır.
+
+@SEKIL kulucka_sureleri | Temas ile ilk belirti arasındaki süre. Üç gün önceki temastan sonra çıkan akıntı gonoreyi, üç hafta önceki temastan sonra çıkan ağrısız ülser sifilizi düşündürür.
+
+### Muayene ve sendrom
+Muayenede beş soru yanıtlanır: Akıntı var mı, rengi ve kıvamı nasıl? Ülser var mı, ağrılı mı, kaç tane? Siğil ya da papül var mı? Lenf düğümü büyümüş mü, ağrılı mı? Ateş, döküntü, eklem ya da göz bulgusu gibi **sistemik** bir belirti var mı? Genital bölgenin yanında ağız, boğaz, göz, deri (avuç içi ve ayak tabanı dahil) ve anal bölge de değerlendirilir.
+
+Bulgular hastayı bir **sendroma** yerleştirir. Sendrom, aynı yakınmayı yapan etkenlerin ortak adıdır ve bu kitabın bölümleri de buna göre sıralanmıştır.
+
+@SEKIL sendrom_agaci | Yakınmadan sendroma, sendromdan olası etkene. Sayılar konunun kitaptaki yeridir.
+
+### Sendromik tedavi: sonucu beklemeden başlamak
+Birinci basamakta çoğu zaman sonuç günler sonra çıkar ve hasta bir daha gelmeyebilir. Bu nedenle hekim, o sendromu en sık yapan etkenlerin **hepsini** kapsayan tedaviyi ilk görüşmede verebilir. Örneğin üretrit akıntısı olan erkekte gonokok ve klamidya birlikte sık bulunduğu için ikisine birden etkili tedavi verilir (3.5).
+
+Bu yöntemin yararı hızdır: hasta hemen tedavi alır, zincir aynı gün kırılır. İki zayıf yanı vardır. Belirtisi olmayan enfekte kişileri **hiç yakalamaz;** onlar ancak taramayla bulunur. Bazı hastalara da gerekmeyen antibiyotik verilmiş olur. Bu yüzden olanak varsa tedaviden önce örnek alınır.
+
+@KLINIK Bir CYBE saptanınca yapılacaklar | Örneği antibiyotikten önce alın, tedaviyi geciktirmeyin.;; Öteki enfeksiyonları da arayın: HIV, sifiliz, hepatit B, gonore ve klamidya testi isteyin; bulaş yolları aynıdır ve birlikte bulunmaları sıktır.;; Cinsel eşi ya da eşleri belirtisi olmasa da değerlendirin ve gerekirse tedavi edin.;; Tedavi bitene kadar cinsel ilişkiden kaçınmasını söyleyin, kondom kullanımını gösterin.;; Hepatit B aşısı ve uygunsa HPV aşısını önerin.;; Bildirimi zorunlu hastalıkları bildirin ve kontrol randevusu verin.
+
+## 2.5 Danışmanlık ve güvenli cinsellik
+**Danışmanlık eğitimden farklıdır.** Eğitimde bilgi herkese aynı biçimde aktarılır. Danışmanlıkta ise karşıdaki kişinin kendi riski, kaygısı ve koşulları konuşulur ve ona uygun bir plan birlikte yapılır. Bu yüzden bilgi, görüşme becerisi ve **zaman** gerektirir; yoğun kliniklerde bu iş için ayrı bir kişi görevlendirilmesi uygundur. İki vazgeçilmez ilkesi vardır: **yargılayıcı olmamak ve empati.** Yargılandığını hisseden hasta gerçeği söylemez, eşini getirmez ve bir daha gelmez.
+
+Danışmanlığın dört bileşeni vardır: kişinin riskini değerlendirmek, o riske özgü bilgi vermek, hastalık şüphesinde tanı ve tedavi için doğru merkeze yönlendirmek, gereken kişiye ruhsal destek sağlamak. Bir görüşme şu sırayla yürür:
+1. **Gizliliği açıkla.** "Burada konuştuklarımız aramızda kalacak" demek öykünün doğruluğunu artırır.
+2. **Yargısız sor.** "Hiç riskli ilişkiniz oldu mu?" yerine "Son üç ayda kaç kişiyle ilişkiniz oldu, kondom kullanabildiniz mi?" diye sorulur. İlk soru suçlar, ikincisi bilgi ister.
+3. **Riski birlikte belirle.** Kişinin hangi temasının hangi enfeksiyona yol açabileceği söylenir.
+4. **Plan yap.** Hangi test, ne zaman yinelenecek, kondom nasıl sağlanacak, eş nasıl haberdar edilecek?
+5. **İzle.** Randevu verilir, gerekiyorsa psikiyatriye yönlendirilir.
+
+### Hangi davranış ne kadar riskli?
+Kural tektir: semen, vajina sıvısı ve kan karşı tarafın mukozasına ya da zedelenmiş derisine değiyorsa risk vardır.
+- **En yüksek risk: korunmasız anal ilişki.** Rektum mukozası tek sıralı ve incedir, kendiliğinden kayganlaşmaz ve kolay yırtılır.
+- **Yüksek risk:** korunmasız vajinal ilişki.
+- **Daha düşük ama sıfır olmayan risk:** oral-genital ve oral-anal temas. Gonore, sifiliz, herpes ve hepatit A bu yolla bulaşabilir.
+- **Düşük risk:** dokunma, sürtünme, masaj ve öpüşme. Tükürük sunumda salgılar arasında sayılır, ama HIV tükürükle bulaşmaz; öpüşmeyle geçebilen başlıca etkenler herpes ve Epstein-Barr virüsüdür. HPV, sifiliz ve molluskum deri temasıyla geçebildiği için "düşük" sözcüğü bu lezyonların bulunmadığı durum için geçerlidir.
+
+### Hastanın sık yanlış düşünceleri
+Danışmanlığın önemli bir bölümü, hastanın tedaviyi ya da eşini haberdar etmeyi geciktiren düşüncelerini düzeltmektir:
+
+|= Danışmanlıkta sık duyulan cümleler ve yanıtları
+|% 42 58
+| Hastanın düşüncesi | Danışmanın açıklaması
+| **"Eşimin hiçbir şikâyeti yok, ona söylememe gerek yok."** | Bazı enfeksiyonlar hiç belirti vermez. Belirtisiz eş hem bulaştırır hem de ileride komplikasyon yaşar; onun da değerlendirilmesi gerekir.
+| **"Bir kez geçirdim, artık bağışığım."** | Bu enfeksiyonların çoğu kalıcı bağışıklık bırakmaz. Aynı kişi aynı etkenle ya da başka bir etkenle yeniden enfekte olabilir.
+| **"Biraz bekleyeyim, belki geçer."** | Belirti kendiliğinden geçebilir, enfeksiyon sürer (sifiliz şankrı en iyi örnektir). Geç tanı hastalığı ve ölümü artırır; HIV'de erken tedavi hem AIDS'i hem bulaştırmayı önler.
+| **"Adım devlete bildirilecek, gitmeyeyim."** | Bildirim cezalandırmak için değil, başkalarını korumak ve zinciri kırmak için yapılır; sırf bu nedenle tanı ve tedaviden kaçınmak doğru değildir.
+| **"Param yok, tedavi olamam."** | Ücretsiz hizmet alınabilecek kurumlar söylenir ve hasta oraya yönlendirilir.
+| **"Utanıyorum, herkes beni ayıplar."** | Utanç, suçluluk ve damgalanma korkusu sık duyulan, anlaşılır duygulardır. Danışmanlık yetmezse ya da ruhsal belirti ağırsa psikiyatriye yönlendirilir.
+
+## 2.6 Korunma: kondom, eş tedavisi, aşı, tarama, sürveyans
+Korunma üç düzeyde düşünülür. **Birincil korunma** enfeksiyonun hiç alınmamasını, **ikincil korunma** enfeksiyonun erken bulunup tedavi edilmesini, **üçüncül korunma** gelişmiş hastalığın sekel bırakmamasını amaçlar.
+
+|= Korunma düzeyleri ve araçları
+|% 20 44 36
+| Düzey | Araçlar | Zincirin hangi halkasını kırar?
+| **Birincil** | Eğitim, kondom, HPV ve hepatit B aşısı, güvenli kan, ilişkide alkol ve maddeden kaçınma | Etkenin sağlam kişiye geçişi
+| **İkincil** | Belirtisi olanda erken tanı, belirtisiz kişide tarama, eşin bulunup tedavisi, gebede sifiliz ve HIV testi | Kaynağın bulaştırma süresi
+| **Üçüncül** | PİH'nin erken tedavisi, HIV'de ömür boyu tedavi, ruhsal destek | Kalıcı hasar
+
+### Kondom
+Kondom, salgıyla bulaşan enfeksiyonlarda en etkili koruyucu engeldir. Hekimin görevi "kondom kullanın" demekle bitmez: önerir, **doğru kullanımı gösterir** ve olanak varsa verir. Koruması kullanıma bağlıdır:
+- Her birleşmede ve baştan sona kullanılır.
+- Ambalajı hasarlı, son kullanma tarihi geçmiş ya da ölçüsü uygun olmayan kondom kullanılmaz.
+- Uzun süre uygunsuz koşulda (arabada, cüzdanda, sıcakta) kalmış kondom, **tarihi geçmemiş olsa bile** kullanılmaz; ısı ve sürtünme lateksi zayıflatır.
+- Yağ bazlı kayganlaştırıcı lateksi eritir; su bazlı olan seçilir.
+
+Kondom gonore, klamidya, trikomoniyaz ve HIV'e karşı iyi korur. HPV, herpes, sifiliz ve molluskumda koruması **kısmidir,** çünkü lezyon kondomun örtmediği bölgede olabilir.
+
+### Eşin bulunması ve tedavisi
+Bölümün başındaki hastanın yeniden enfekte olmasını önleyen adım budur. Hangi enfeksiyonda eşin tedavi edileceği, etkenin bulaşma biçimine göre değişir:
+
+|= Eş tedavisi gerekir mi?
+|% 30 24 46
+| Hastalık | Eş tedavi edilir mi? | Neden?
+| **Gonore, klamidya, öteki üretritler, PİH** | Evet | Belirtisiz taşıyıcı eş hastayı yeniden enfekte eder.
+| **Trikomoniyaz** | Evet | Erkekte çoğunlukla belirtisizdir.
+| **Sifiliz** | Evet | Son 90 gündeki eşe, testi negatif olsa da koruyucu tedavi verilir (6.8).
+| **Şankroid, LGV, donovanoz** | Evet | Belirtisiz dönemde bulaştırabilir.
+| **Bakteriyel vajinoz** | Rutin olarak hayır | Yeni bir etken değil, flora dengesinin bozulması söz konusudur (4.2).
+| **Kandida vajiniti** | Rutin olarak hayır | Kaynak çoğunlukla kişinin kendi florasıdır; eşte balanit varsa o tedavi edilir.
+| **Genital herpes, HPV** | Yalnız belirtisi varsa | Virüsü yok eden tedavi yoktur; eş bilgilendirilir, aşı ve muayene önerilir.
+
+### Aşı
+Cinsel yolla bulaşan iki enfeksiyon aşıyla önlenebilir:
+
+**Hepatit B aşısı,** aşılanmamış herkese önerilir.
+
+**HPV aşısı,** virüsün dış kabuk proteininden yapılır; içinde virüs genomu yoktur ve hastalık yapamaz. Aşının ürettirdiği antikor, virüsü hücreye girmeden önce bağlar. Bundan iki sonuç çıkar:
+1. Aşı **ilk bulaştan önce,** yani cinsel yaşam başlamadan yapılırsa en çok yarar sağlar.
+2. Aşı yeni enfeksiyonu önler; hücreye girmiş virüsü yok etmez, yani **var olan enfeksiyonu, siğili ya da öncü lezyonu tedavi etmez.**
+
+|= Sunumdaki HPV aşıları
+|% 26 24 20 30
+| Aşı | Kapsadığı tipler | Şema | Neye karşı?
+| **Kuadrivalan** (Gardasil) | 6, 11, 16, 18 | 0, 2, 6. ay | 6 ve 11: genital siğil; 16 ve 18: serviks kanseri
+| **Bivalan** (Cervarix) | 16, 18 | 0, 1, 6. ay | Serviks kanseri
+
+**Kime?** ABD Hastalık Kontrol ve Önleme Merkezleri (CDC), yeterince aşılanmamış herkese **26 yaşına kadar** önerir. 26 yaşından büyük herkese rutin olarak önerilmez, çünkü bu yaşta çoğu kişi virüsle karşılaşmıştır ve yarar azalır. 27-45 yaş arasında karar, hekimle birlikte kişiye göre verilir. Her yaşta yeni bir cinsel eş yeni bir HPV enfeksiyonu riskidir; uzun süreli ve karşılıklı tek eşli ilişkide bu risk düşüktür.
+
+Sunumdan sonraki gelişmeler: bugün birçok ülkede dokuz tipi kapsayan aşı (6, 11, 16, 18, 31, 33, 45, 52, 58) kullanılır ve 15 yaşından önce başlanırsa iki doz yeterli sayılır. Bu kitap hazırlanırken HPV aşısı Türkiye'nin ulusal aşı takviminde yer almıyordu; 30-65 yaş kadınlara beş yılda bir ücretsiz HPV taraması yapılıyordu. Güncel durum Sağlık Bakanlığı duyurularından izlenir.
+
+### Tarama ve yenidoğanı koruma
+Belirtisiz kişiler ancak **taramayla** bulunur. Öncelik sonucun en ağır olduğu gruplardadır: gebeler (sifiliz, HIV, hepatit B), risk grupları ve kan bağışçıları. Gebede sifiliz ve HIV'in saptanıp tedavi edilmesi bebeğe geçişi büyük ölçüde önler (6.7, 11.4).
+
+Gonokok, doğum sırasında bebeğin gözüne bulaşırsa günler içinde korneayı delip körlük yapabilir. Bunu önlemek için her yenidoğanın gözüne doğumdan hemen sonra koruyucu damla ya da pomad uygulanır. Sunumda bu amaçla gümüş nitrat yazılıdır; bugün gözü daha az tahriş eden eritromisin pomadı kullanılır.
+
+### Sürveyans
+Sürveyans veri toplamaktan ibaret değildir; dört adımlı bir döngüdür: **sistematik veri toplama → analiz → yorumlama → geri bildirim.** Son adım atlanırsa veri dosyada kalır ve hiçbir önlemi değiştirmez.
+
+### Mücadeleyi zorlaştıran engeller
+|= CYBE ile mücadelede engeller ve çözümler
+|% 44 56
+| Engel | Çözüm
+| **Koruyucu hizmete yeterli önem ve para ayrılmaması** | Sağlık politikasında öncelik; tanı ve tedavinin ücretsiz olması
+| **Halkın bilgi eksikliği, konunun tabu sayılması** | Önce risk gruplarından başlayan halk eğitimi; sorumlu cinsel davranışın geliştirilmesi
+| **Kadının ekonomik güçsüzlüğü** | Geç başvuru, geç tedavi, güvencesizlik ve para karşılığı ilişkiyi azaltmak için ekonomik destek; kadınların hedef grup alınması
+| **Sağlık çalışanının bilgi eksikliği** | Mezuniyet sonrası ve hizmet içi eğitim
+| **Laboratuvarın zor, pahalı ve az yaygın olması** | Sevk zincirinin işletilmesi, hızlı testlerin yaygınlaştırılması
+| **Eşe ve indeks olguya ulaşma güçlüğü** | Gizliliğe dayalı eş bildirimi ve danışmanlık
+| **Güvenilir veri olmaması** | Sürveyans ve toplumu temsil eden örneklemle araştırma
+| **Antibiyotik direnci, pahalı ya da olmayan tedavi** | Direnç izlemi, doğru ilaç ve doz; kondoma erişimin kolaylaştırılması
+
+CYBE hizmetinin aile planlaması ve kadın sağlığı hizmetleriyle **birleştirilmesi** (entegrasyon) özellikle önerilir. Kadın doğum kontrolü için geldiğinde enfeksiyon açısından da değerlendirilir; yalnız CYBE için açılmış bir polikliniğe gelmek ise damgalanma korkusu yaratır.
+
+## 2.7 Türkiye'de durum: tarihçe, bildirim ve kurumlar
+### Frengiyle mücadele
+Cinsel ilişki ile bazı hastalıklar arasındaki bağı Antik Yunan, Roma ve Arap hekimleri de fark etmişti. Antik Çin'de ilişkiden 3-5 gün sonra akıntı yapan bir hastalık tarif edilir ve bu süre gonorenin kuluçka süresine uyar.
+
+Sifiliz Türkçede **frengi** (Frenk hastalığı) adını almıştır. Aynı hastalığa İtalyanlar ve Almanlar "Fransız hastalığı", Fransızlar "Napoli hastalığı" demiştir. Her toplum hastalığı bir başkasına mal etmiştir; sunumdaki, hastalığı 15. yüzyılda İspanya'dan sürülen Yahudi kadınların Doğu limanlarına taşıdığı anlatısı da bu tür bir aktarımdır ve kanıtlanmış bilgi sayılmaz. Yayılmayı asker, denizci ve tüccar hareketleri açıklar. Bu ayrıntı bugünkü hekim için de anlamlıdır: hastalığı bir gruba yüklemek damgalanma yaratır, damgalanma da hastayı hekimden uzaklaştırır.
+
+Osmanlı topraklarında ilk büyük salgın Kırım ve Osmanlı-Rus savaşlarından sonra özellikle **Bolu ve Kastamonu** çevresinde görülmüştür. Mücadelenin basamakları şunlardır:
+- **1800'lerin sonu:** Zührevi (cinsel yolla bulaşan) hastalıklarla düzenli mücadele başlar. Çankırı, Bartın ve Düzce'de frengi hastaneleri açılır; cıva buharıyla tütsüleme gibi yöntemler bırakılır.
+- **Frengiyle Mücadele Nizamnamesi:** Hekimler, ebeler, aile reisleri, iş yeri sahipleri, imam, papaz ve muhtarlar bildikleri hastaları haber vermekle yükümlü tutulur.
+- **1921:** Büyük Millet Meclisi, frenginin yayılmasını önlemeye yönelik yasayı çıkarır; bütün hastalar devlet kurumlarında **parasız** tedavi edilir.
+- **1925:** Frengi Tedavi Talimatnamesi yayımlanır; ilaç ve yöntemde birlik sağlanır.
+
+### Bildirim
+Gonore, sifiliz, HIV enfeksiyonu/AIDS ve hepatitler Türkiye'de **bildirimi zorunlu** hastalıklardır. 2005-2019 arasındaki sistemde bunlar bütün sağlık kuruluşlarından bildirilen A grubunda, *C. trachomatis* ise laboratuvarın bildirdiği D grubunda yer alıyordu; 2019'dan beri gruplar yerine tek bir liste vardır. HIV bildiriminde hastanın adı açık yazılmaz, **kodlanır;** amaç, damgalanma korkusunun teste engel olmasını önlemektir.
+
+### Nereye başvurulur?
+|= CYBE hizmeti veren kurumlar
+|% 22 78
+| Basamak | Kurumlar
+| **Birinci** | Aile sağlığı merkezleri, deri ve zührevi hastalıklar dispanserleri, ana çocuk sağlığı merkezleri
+| **İkinci** | Devlet hastaneleri, özel hastaneler
+| **Üçüncü** | Üniversite hastaneleri, özel dal hastaneleri ve merkezleri
+
+Sivil toplum kuruluşları bilgi, danışmanlık ve anonim destek sağlar: Cinsel Yolla Bulaşan Hastalıklarla Savaşım Derneği, Cinsel Sağlık Eğitim ve Danışma Merkezi, AIDS ile Mücadele Derneği, AIDS Savaşım Derneği, Türkiye Aile Planlaması Derneği ve Vakfı, Hacettepe AIDS Merkezi (HATAM), İnsan Kaynağını Geliştirme Vakfı ve tıp öğrencileri birlikleri sunumda adı geçen kuruluşlardır.
+
+@BIL Neden "zührevi" deniyor? | Zührevi sözcüğü, aşk tanrıçası Venüs'ün Arapçadaki karşılığı olan Zühre yıldızından gelir. Batı dillerindeki "veneryen hastalık" (Latince *Venus*) ve lenfogranüloma **venereum** adı da aynı köktendir.
+
+@MIT
+"Kondom bütün cinsel yolla bulaşan enfeksiyonlardan tam korur." | Salgıyla bulaşanlarda koruma yüksektir; deri temasıyla bulaşan HPV, herpes ve sifilizde kısmidir.
+"Belirti yoksa bulaş da yoktur." | Gonoreli kadınların yaklaşık yarısı, klamidyalı kadınların çoğu belirtisizdir ve bulaştırır.
+"HPV aşısı siğili ve öncü lezyonu iyileştirir." | Aşı yalnız yeni enfeksiyonu önler, var olanı tedavi etmez.
+"Doğum kontrol hapı hastalıktan da korur." | Hap ve rahim içi araç yalnız gebelikten korur.
+"Evli ve tek eşli kişide CYBE düşünülmez." | Risk, kişinin eşinin temaslarından da gelebilir.
+@/MIT
+
+@AKILDA Genel yaklaşımın beş adımı | Yargısız öykü, sendromu belirleme, örnek alıp tedaviye başlama, **öteki CYBE'leri tarama, eşi tedavi etme.** Son iki adım en sık atlananlardır.
+
+@YENISORULAR
+@YENISORU
+T: 2.2 · biyolojik duyarlılık
+S: On dokuz yaşındaki bir kadının *Chlamydia trachomatis* ile enfekte olma olasılığının, aynı koşullardaki 40 yaşındaki bir kadından yüksek olmasını en iyi açıklayan biyolojik özellik hangisidir?
+A) Vajina pH'ının daha yüksek olması
+B) Servikal ektopinin bulunması
+C) Vajina epitelinin keratinize olması
+D) Laktobasillerin bulunmaması
+E) Servikal mukusun hiç üretilmemesi
+D: B
+X: Genç kadında serviks kanalının tek sıralı silindirik hücreleri dış yüze taşmıştır. Klamidya ve gonokok bu hücrelere tutunduğu için hedef hücre temas yüzeyinde bulunur. Yaşla birlikte alan çok katlı yassı epitele dönüşür ve duyarlılık azalır.
+X: Üreme çağında her iki kadında da laktobasiller bulunur ve pH asittir (A, D). Vajina epiteli keratinize değildir (C). Genç kadında servikal mukus üretilir (E).
+
+T: 2.1 · kondomun sınırı
+S: Kondomun doğru ve sürekli kullanılması aşağıdaki enfeksiyonlardan hangisine karşı en **az** koruma sağlar?
+A) Gonore
+B) Klamidya
+C) Trikomoniyaz
+D) HIV enfeksiyonu
+E) İnsan papilloma virüsü enfeksiyonu
+D: E
+X: HPV deri ve mukoza temasıyla bulaşır; lezyon ya da enfekte epitel kondomun örtmediği skrotum, vulva ve perianal bölgede bulunabilir. Bu yüzden koruma kısmidir.
+X: Gonore, klamidya, trikomoniyaz ve HIV başlıca semen ve vajina sıvısıyla bulaşır; kondom bu sıvıların mukozaya değmesini önler.
+
+T: 2.3 · pelvik inflamatuvar hastalığın sonucu
+S: Daha önce pelvik inflamatuvar hastalık geçiren bir kadında, geçirmemiş olana göre riskin 7-10 kat arttığı durum hangisidir?
+A) Ektopik gebelik
+B) Plasenta previa
+C) Serviks kanseri
+D) Çoğul gebelik
+E) Gestasyonel trofoblastik hastalık
+D: A
+X: İyileşen tubada yapışıklık ve daralma kalır. Sperm bu darlıktan geçebilir, ama döllenmiş yumurta uterusa taşınamayıp tubaya yerleşir.
+X: Plasenta previa (B) uterusun, serviks kanseri (C) HPV'nin sorunudur. Çoğul gebelik (D) ve trofoblastik hastalık (E) tuba hasarıyla ilgili değildir.
+
+T: 2.6 · HPV aşısı
+S: HPV aşısı için aşağıdakilerden hangisi **doğrudur**?
+A) Var olan genital siğilleri tedavi eder
+B) En büyük yararı cinsel yaşam başlamadan yapıldığında sağlar
+C) 26 yaşından büyük herkese rutin olarak önerilir
+D) Yalnız kadınlarda etkilidir
+E) Canlı zayıflatılmış virüs içerir
+D: B
+X: Aşının oluşturduğu antikor, virüsü hücreye girmeden bağlar. Bu nedenle ilk temastan önce yapılırsa yarar en yüksektir.
+X: Hücreye girmiş virüse etki etmediği için siğili ve öncü lezyonu tedavi etmez (A). 26 yaşından sonra rutin önerilmez, 27-45 yaşta kişiye göre karar verilir (C). Erkeklerde de siğil ve anal kanseri önler (D). Virüsün kabuk proteininden yapılır, genom içermez (E).
+
+T: 2.6 · eş tedavisi
+S: Aşağıdaki hastalıkların hangisinde cinsel eşin belirtisi olmasa da **rutin olarak tedavi edilmesi gerekmez**?
+A) Gonore
+B) Trikomoniyaz
+C) Kandida vajiniti
+D) Klamidya servisiti
+E) Primer sifiliz
+D: C
+X: Kandida vajiniti çoğunlukla kişinin kendi florasındaki mantarın çoğalmasıyla oluşur; kaynak eş değildir. Eşte balanit varsa yalnız o zaman tedavi edilir.
+X: Öteki dördünde etken eşte belirtisiz bulunabilir ve hasta yeniden enfekte olur; bu yüzden eş belirtisi olmasa da tedavi edilir.
+
+T: 2.6 · sürveyans
+S: Bir il sağlık müdürlüğü gonore bildirimlerini topluyor, tablolara döküyor ve mahalle bazında yorumluyor; ancak sonuçlar aile hekimlerine ulaştırılmıyor. Sürveyans döngüsünün hangi adımı eksiktir?
+A) Sistematik veri toplama
+B) Analiz
+C) Yorumlama
+D) Geri bildirim
+E) Filyasyon
+D: D
+X: Sürveyansın dört adımı veri toplama, analiz, yorumlama ve geri bildirimdir. Sonuç, önlemi alacak kişilere dönmezse döngü tamamlanmaz.
+X: İlk üç adım (A, B, C) soruda yapılmıştır. Filyasyon (E) kaynağı ve temaslıları araştırmaktır; sürveyansın adımı değil, ona dayanan bir eylemdir.
+@/YENISORU
+
+@SORULAR
+
+@OZET
+- CYBE, başlıca yolu korunmasız cinsel ilişki olan enfeksiyonlardır; kanla, anneden bebeğe ve deri temasıyla da bulaşabilir. Etken mukozadan girer.
+- Kadın daha kolay enfekte olur: geniş mukoza, semenin uzun süre kalması, genç yaşta servikal ektopi ve toplumsal roller. Tek temasta gonore erkekten kadına %50-70, kadından erkeğe %20 bulaşır.
+- Tedavi edilmezse: PİH yoluyla infertilite, ektopik gebelik (7-10 kat), kronik pelvik ağrı; bebeğe geçiş; kanser (HPV 5-30 yıl sonra); kronik hastalık; HIV bulaşında kolaylaşma.
+- Sendromik yaklaşım belirti grubuna göre en olası etkenlerin hepsini birlikte tedavi eder; belirtisiz kişileri yakalamaz.
+- Bir CYBE bulunan hastada HIV, sifiliz, hepatit B, gonore ve klamidya aranır; eş tedavi edilir (bakteriyel vajinoz ve kandida hariç).
+- Kondom salgıyla bulaşanlarda iyi, deri temasıyla bulaşanlarda kısmi korur. HPV aşısı ilk temastan önce yapılır, var olan enfeksiyonu tedavi etmez; 26 yaşına kadar önerilir.
+- Sürveyans: veri toplama, analiz, yorumlama, geri bildirim. Türkiye'de gonore, sifiliz ve HIV bildirimi zorunludur; HIV bildirimi kodlanarak yapılır.
+@/OZET
