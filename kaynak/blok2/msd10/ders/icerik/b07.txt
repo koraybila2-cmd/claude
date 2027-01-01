@@ -1,0 +1,285 @@
+# 7 | Sifilizin laboratuvar tanısı | s7
+@KANCA Sifilizin etkeni üretilemez. Kültürün olmadığı bir hastalıkta tanı, bakteriyi doğrudan görmeye ya da vücudun ona verdiği yanıtı ölçmeye kalır. Ölçülen yanıt da iki türlüdür: biri hastalığın **o anda etkin olup olmadığını,** öteki kişinin bakteriyle **hiç karşılaşıp karşılaşmadığını** gösterir. Laboratuvar sonucunu doğru okumak, hangi testin hangi soruyu yanıtladığını bilmekle başlar. || Sifiliz tanı testleri sunumu
+@KAVRAMLAR
+Serolojik test | Kanda antikor arayan test.
+Antijen | Bağışıklık sisteminin tanıyıp antikor ürettiği madde.
+Kardiyolipin | Hücre zarlarında (özellikle mitokondride) bulunan bir yağ. Sifilizde yıkılan konak hücrelerinden açığa çıkar.
+Reagin | Kardiyolipin gibi lipitlere karşı oluşan, bakteriye özgül olmayan antikor. (Alerjideki "reaginik IgE" ile ilgisi yoktur.)
+Nontreponemal test | Reagini ölçen test: VDRL, RPR.
+Treponemal test | Doğrudan *T. pallidum* antijenlerine karşı antikoru ölçen test: TPHA, TPPA, FTA-ABS, EIA.
+Titre | Antikorun ölçüsü. Serum ikişer kat sulandırılır; pozitiflik veren en yüksek sulandırma titredir (1/2, 1/4, 1/8 …).
+Flokülasyon | Antijen tanecikleriyle antikorların birleşip gözle görülür kümecikler oluşturması.
+Duyarlılık | Hasta olanları yakalama oranı. Düşükse yalancı negatif çoktur.
+Özgüllük | Hasta olmayanları doğru biçimde negatif bulma oranı. Düşükse yalancı pozitif çoktur.
+Prozon fenomeni | Antikorun aşırı çok olduğu serumda kümelenmenin oluşmaması; test yalancı negatif çıkar.
+DFA | Direkt floresan antikor: örnekteki bakteriyi, ona özgül işaretli antikorla boyayıp mikroskopta gösterme.
+NAAT / PCR | Etkenin genetik maddesini çoğaltarak arayan yöntem.
+Kommensal | Konakta hastalık yapmadan yaşayan mikroorganizma.
+@/KAVRAMLAR
+
+## 7.1 Etkeni doğrudan göstermek
+Doğrudan yöntemlerin amacı, alınan örnekte bakterinin kendisini görmektir. Kültür bu yöntemler arasında **yoktur,** çünkü *T. pallidum* üretilemez (6.1).
+
+### Karanlık alan mikroskopisi
+Sıradan ışık mikroskobunda örnek alttan aydınlatılır ve bakteri zemine göre koyu görünür; *T. pallidum* bunun için fazla incedir. Karanlık alan düzeneğinde ışık örneğe yandan verilir: göze yalnız bakteriden **saçılan** ışık ulaşır, siyah zeminde parlayan hareketli spiraller görülür.
+
+- **Nerede kullanılır?** ==Primer, sekonder ve konjenital sifilizin **deri ve genital mukoza lezyonlarında.**== Örnek, lezyonun temizlenip hafifçe sıkılmasıyla çıkan berrak sıvıdır; bu sıvı spiroketten zengindir.
+- ==**Ağız ve rektum lezyonlarında kullanılmaz.**== Nedeni basittir: ağızda ve rektumda hastalık yapmayan kommensal treponemalar yaşar; karanlık alanda bunlar *T. pallidum*'dan ayırt edilemez ve sonuç yanıltıcı olur.
+- **Geç (tersiyer) sifilizde kullanılmaz:** lezyonda spiroket bulunmaz (6.6).
+- **Kanda kullanılmaz:** bakteri kanda serbest ve bol değildir; kan örneğinde aranan şey antikordur.
+- Örnek hemen incelenmelidir; bakteri kuruyunca ölür ve hareketi kaybolur.
+
+### Direkt floresan antikor (DFA)
+Örnek, *T. pallidum*'a özgül, floresan boyayla işaretlenmiş antikorla boyanır. ==Antikor yalnız *T. pallidum*'a bağlandığı için **ağız ve rektum örnekleri de incelenebilir**==: kommensal treponemalar boyanmaz. Karanlık alanın kullanılamadığı her yerde akla gelmesi gereken yöntem budur. Bakterinin canlı olması gerekmez, bu yüzden örnek uzak bir laboratuvara gönderilebilir.
+
+### Gümüşleme ve PCR
+**Warthin-Starry gümüş boyaması** dokuda bakteriyi gümüşle kaplayıp kalınlaştırır; biyopsi örneklerinde kullanılır. **PCR** duyarlıdır, özellikle konjenital sifilizde ve nörosifilizde yararlıdır, ama her laboratuvarda bulunmaz.
+
+|= Doğrudan yöntemlerin kullanıldığı ve kullanılmadığı durumlar
+|% 30 34 36
+| Örnek / durum | Karanlık alan | DFA
+| **Genital şankr** | ==Uygun== | Uygun
+| **Sekonder dönem deri lezyonu** | ==Uygun== | Uygun
+| ==**Ağız içi lezyon**== | ==Uygun **değil** (kommensal treponemalar)== | ==Uygun==
+| ==**Rektal lezyon**== | ==Uygun **değil**== | ==Uygun==
+| **Geç (tersiyer) lezyon** | Uygun değil (spiroket yok) | Uygun değil
+| **Kan** | Uygun değil | Uygun değil
+
+## 7.2 Nontreponemal testler: VDRL ve RPR
+**Nontreponemal testler, bakterinin kendisine değil, yıkılan konak hücrelerinden açığa çıkan lipitlere karşı oluşan antikorları (reagin) ölçer.** Kullanılan antijen üç maddenin karışımıdır: ==**kardiyolipin, kolesterol ve lesitin.**== Hastanın serumundaki reagin bu taneciklere bağlanınca gözle görülür kümecikler oluşur (flokülasyon).
+
+==Ölçülen antikorlar **IgM ve IgG yapısındadır**== ve hem hasarlanan hücre lipitlerine hem kısmen treponemanın lipitlerine karşı gelişir. Bakteriye özgül olmadıkları için bu testlere "nonspesifik" de denir.
+
+**Testler.** ==**VDRL**== (Venereal Disease Research Laboratory) flokülasyon deneylerinin en iyi standardize edilmiş olanıdır; mikroskopta okunur. ==**RPR**== (hızlı plazma reagini) aynı antijenin karbon tanecikleriyle birleştirilmiş biçimini kullanır, kümelenme **çıplak gözle** görülür ve ısıtılmamış serum ya da plazmayla çalışılabilir; bu yüzden taramaya uygundur. TRUST, USR ve RST aynı ilkeye dayanan öteki testlerdir. Eski **Wassermann** ve **Kolmer** deneyleri de kardiyolipin antijeniyle çalışan kompleman birleşmesi testleridir.
+
+### Güçlü yanları
+- ==**Kantitatif sonuç verir**==: titre bildirilir. Bu, hastalığın **etkinliğini** ve **tedaviye yanıtı** izlemeyi sağlar (6.8).
+- Ucuz, hızlı ve kolaydır; ==**taramaya uygundur.**==
+- ==Reagin antikorları bulaştan **2-3 hafta sonra** ortaya çıkar, **sekonder dönemde en yüksek titreye** ulaşır.== BOS'ta 4-8 hafta içinde saptanabilir.
+- Tedaviden sonra titre **3 ay içinde düşer,** 6-18 ayda (çoğunlukla 3 yıl içinde) negatifleşir. Geç dönemde yeniden pozitifleşmesi ==**etkisiz tedaviyi ya da yeniden enfeksiyonu**== gösterir.
+
+### Zayıf yanları
+==**Özgüllüğü düşüktür**== (yaklaşık %98; yani her yüz sağlam kişiden ikisinde pozitif çıkabilir). ==Hastalığın az görüldüğü bir toplumda taranan kişilerin çoğu sağlam olduğu için **yalancı pozitiflerin oranı artar.**== Bu nedenle pozitif sonuç her zaman treponemal testle doğrulanır.
+
+|= Nontreponemal testlerde yanlış sonuç nedenleri
+|% 24 76
+| Durum | Nedenleri
+| ==**Yalancı pozitif**== | Viral enfeksiyonlar, romatoid artrit, SLE, akut ateşli hastalıklar, **gebelik**, yakın zamanda aşılama, damar içi madde kullanımı, lepra, sıtma, tüberküloz, ileri yaş, çok sayıda kan transfüzyonu
+| ==**Yalancı negatif**== | Çok **erken** dönem (antikor henüz yok), **geç** dönem (titre düşer), ==**prozon fenomeni**==, HIV ile birlikte olan olgular
+
+### Prozon fenomeni
+@SEKIL prozon | Prozon fenomeni. Kümelenmenin oluşması için antikor ile antijen oranının uygun olması gerekir.
+
+Flokülasyon, bir antikorun iki ayrı antijen taneciğine bağlanıp onları birbirine **köprülemesiyle** oluşur. ==Antikor aşırı çoksa her antijen tanesi ayrı ayrı antikorlarla kaplanır, köprü kurulamaz ve kümelenme görülmez: test **yalancı negatif** çıkar.== Bu duruma **prozon fenomeni** denir.
+
+Ne zaman akla gelir? ==Antikor titresinin en yüksek olduğu **sekonder sifilizde.**== Klinik olarak sifiliz düşünülen hastada VDRL negatif geldiyse ==**serum sulandırılarak test yinelenir**==; sulandırma antikor sayısını azaltır, oran uygun hâle gelir ve test pozitifleşir.
+
+### Hangi durumda kullanılmaz?
+|= Nontreponemal testin uygun ve uygun olmadığı kullanımlar
+|% 42 58
+| Kullanım | Değerlendirme
+| Tarama | ==Uygun==
+| Kantitatif sonuç ve hastalık etkinliği | ==Uygun==
+| Tedavi yanıtını izleme | ==Uygun==
+| ==Nörosifiliz tanısında **BOS incelemesi**== | ==Uygun: seçilecek test **VDRL**'dir== (7.6)
+| Ağız ya da rektum lezyonu olan hasta | ==Uygun: bu kısıtlama karanlık alan içindir, **serolojiyi etkilemez**==
+| ==**Geç sifiliz**== | ==Uygun **değil**: duyarlılık düşer, negatif çıkabilir==
+| ==**Geçirilmiş, iyileşmiş sifilizde antikorun gösterilmesi**== | ==Uygun **değil**: tedaviden sonra negatifleşir; bu soruyu treponemal test yanıtlar==
+
+## 7.3 Treponemal testler: FTA-ABS, TPHA, TPPA, EIA
+**Treponemal testler, doğrudan *T. pallidum*'un antijenlerine karşı oluşmuş özgül antikorları (IgM ve IgG) arar.**
+
+|= Treponemal testler
+|% 22 78
+| Test | İlke
+| ==**FTA-ABS**== | İndirekt immünofloresan. Lama tutturulmuş *T. pallidum* üzerine hastanın 1/5 sulandırılmış serumu konur, sonra floresan işaretli anti-insan globülin eklenir. **ABS (absorbsiyon):** serum önce **Reiter treponemalarıyla** karıştırılır; böylece kommensal treponemalara karşı antikorlar tutulur ve yalnız *T. pallidum*'a özgü olanlar kalır. Bu adım testi özgül kılar; erken tanıda değerlidir
+| ==**TPHA / MHA-TP**== | *T. pallidum* antijenleriyle kaplanmış koyun ya da tavuk alyuvarları hastanın serumuyla karıştırılır; antikor varsa alyuvarlar birbirine bağlanıp ağ oluşturur (hemaglütinasyon). Kolay uygulanır; en çok kullanılan özgül testtir. **HATTS** kuş alyuvarı kullanan biçimidir
+| **TPPA** | Aynı ilke, alyuvar yerine jelatin parçacıklarıyla
+| ==**EIA / CIA**== | Enzim ya da kemilüminesans işaretli antikorla, otomatik cihazda. Duyarlılık ve özgüllüğü FTA-ABS ve TP-PA ile benzerdir; çok sayıda örneğin taranmasına elverişlidir
+| **İmmünoblot (Western blot)** | Antikorların hangi antijenlere karşı geliştiğini ayrı ayrı gösterir; doğrulamada kullanılır
+
+### Davranışı
+- ==Şankr oluştuktan **1-2 hafta sonra** pozitifleşir==; nontreponemal testten biraz önce pozitifleşebilir.
+- Sonuç **reaktif / nonreaktif** olarak bildirilir; titre izlenmez.
+- ==**Pozitiflik ömür boyu sürer.**== Tedavi edilmiş hastada da pozitif kalır.
+- Bu yüzden ==**tedaviye yanıtı izlemekte kullanılmaz**== ve ==**etkin enfeksiyon ile geçirilmiş enfeksiyonu ayırt edemez.**==
+- ==**Sekonder sifilizde duyarlılığı %100'dür;**== bu dönemde yalancı negatif vermez.
+- ==Yaklaşık **%1 oranında yalancı pozitiflik**== görülür: tiroidit, SLE, skleroderma, romatoid artrit, psoriyazis, genital herpes, eritema multiforme, gebelik, siroz, ileri yaş, hipergamaglobulinemi ve bazı enfeksiyonlar (bruselloz, leptospiroz, Lyme hastalığı, sıtma, derin mantar enfeksiyonları). Leptospira ve Borrelia'nın da spiroket olması, ortak antijenler yüzünden çapraz tepkimeye yol açar.
+
+### Evrelere göre duyarlılık
+|= Testlerin evrelere göre duyarlılığı (%)
+|% 28 18 18 18 18
+| Test | Primer | Sekonder | Latent | Geç
+| **VDRL** | 78 | 100 | 95 | ==71==
+| **RPR** | 86 | 100 | 99 | ==73==
+| ==**FTA-ABS**== | 84 | 100 | 100 | ==96==
+
+Tablo iki şeyi gösterir: sekonder dönemde **bütün** testler pozitiftir; ==geç dönemde nontreponemal testler negatifleşebilirken treponemal testler pozitif kalır.== Bu yüzden geç sifiliz kuşkusunda tanı treponemal testle konur.
+
+## 7.4 İki testi birlikte okumak
+@SEKIL antikor_egrileri | Nontreponemal ve treponemal antikorların zaman içindeki seyri. İki eğrinin farkı, sonuçların yorumunu belirler.
+
+İki testin dört birleşimi vardır ve her biri ayrı bir klinik durumu anlatır:
+
+|= İki testin birlikte yorumu
+|% 18 18 64
+| Nontreponemal | Treponemal | Yorum
+| **Pozitif** | **Pozitif** | Etkin sifiliz ya da yakın zamanda tedavi edilmiş sifiliz. Titre ve öykü ayırt eder
+| ==**Negatif**== | ==**Pozitif**== | ==**Geçirilmiş ve başarıyla tedavi edilmiş sifiliz**== (en sık). Ayrıca çok geç dönem ya da çok erken primer dönem olabilir
+| **Pozitif** | **Negatif** | Çoğunlukla nontreponemal testin yalancı pozitifliği; seyrek olarak çok erken dönem
+| ==**Negatif**== | ==**Negatif**== | ==Sifiliz yok== ya da kuluçka dönemi. Klinik kuşku sürüyorsa 2-4 hafta sonra yinelenir
+
+**Tedavi edilmiş hastada beklenen tablo budur:** yıllar önce sifiliz geçirip tedavi olan kişide ==**treponemal test (TPHA, TPPA, EIA) pozitif, nontreponemal test (VDRL, RPR) negatif**== bulunur. Bu, tedavinin başarılı olduğunu gösterir; ==hasta yeniden tedavi edilmez.== Aynı sonuç gebede de böyle yorumlanır: bebek konjenital sifiliz açısından yüksek risk altında değildir.
+
+==**Treponemal testin negatif bulunması, kişinin *T. pallidum* ile karşılaşmadığını gösterir.**== Tek istisna, antikorun henüz oluşmadığı çok erken primer dönemdir; klinik kuşku varsa test yinelenir. Prozon fenomeni nontreponemal testlerin sorunudur, treponemal testlerde beklenmez.
+
+**Klinik kuşku ile negatif sonuç çelişiyorsa ne yapılır?** Üç olasılık sırayla düşünülür: (1) test çok erken yapılmıştır, (2) prozon fenomeni vardır (serum sulandırılarak yinelenir), (3) hastanın bağışıklık durumu yanıtı değiştirmiştir (HIV). ==Hiçbir durumda hasta "sifiliz açısından negatif" kabul edilip gönderilmez.==
+
+## 7.5 Geleneksel ve ters algoritma
+@SEKIL algoritmalar | İki algoritma. Hangisinin kullanıldığı laboratuvarın olanaklarına ve taranan topluluğa bağlıdır.
+
+**Geleneksel algoritma** ucuz testle başlar: önce kantitatif RPR ya da VDRL yapılır, pozitifse TPHA/TP-PA ile doğrulanır. Mantığı, çok sayıda kişiyi ucuz bir testle elemektir. ==Zayıf yanı, erken primer dönemde nontreponemal testin henüz negatif olabilmesi ve bu olguların kaçmasıdır.==
+
+**Ters algoritma** otomatik treponemal testle (EIA/CIA) başlar. Pozitif çıkanlarda kantitatif RPR yapılır; RPR de pozitifse sifiliz tanısı konur. ==RPR negatifse **ikinci ve farklı bir treponemal testle (TP-PA)** doğrulanır:== pozitifse geçirilmiş ya da tedavi edilmiş sifiliz, negatifse sifiliz olası değildir.
+
+|= İki algoritmanın karşılaştırılması
+|% 26 37 37
+| Özellik | Geleneksel | Ters
+| **Başlangıç testi** | Nontreponemal (RPR, VDRL) | ==Treponemal (EIA, CIA)==
+| **Erken dönem duyarlılığı** | Düşük: erken primer olguları kaçırabilir | ==Yüksek: **klasik algoritmaya göre daha duyarlıdır**==
+| **Geçirilmiş enfeksiyon** | Saptanmaz (titre düşmüştür) | ==Saptanır; bu nedenle pozitif sonuç sayısı fazladır==
+| **Yalancı pozitiflik** | Nontreponemal testin özgüllüğüne bağlı | ==Yüksek düzeyde yalancı pozitif görülebilir==
+| **Hastalık etkinliği** | Doğrudan görülür | ==Görülmez: **nontreponemal teste gereksinim vardır**==
+| **Maliyet ve iş yükü** | Düşük, elle çalışılır | Otomatik cihaz gerekir, çok örnekte ucuzlar
+
+==**Pozitif bir EIA sonucundan sonra aynı testi aynı yöntemle yinelemek doğrulama sayılmaz.**== Doğrulama, **farklı ilkeyle** çalışan bir testle yapılmalıdır: önce nontreponemal test (RPR ya da VDRL), o negatifse ikinci bir treponemal test (TPHA ya da TPPA). İki farklı treponemal testin birlikte kullanıldığı üçüncü bir algoritma da vardır.
+
+## 7.6 Gebelik, konjenital sifiliz ve nörosifiliz
+### Gebede tarama ve yorum
+Her gebeye ilk başvuruda sifiliz serolojisi yapılır. İki sonucun yorumu bebeğin riskini belirler:
+- ==**VDRL pozitif + TPHA pozitif**== (tedavi öyküsü yok, son trimesterde ilk kez saptanmış): annede **etkin sifiliz** vardır; ==**bebek konjenital sifiliz açısından yüksek risk altındadır** ve doğumdan sonra **doğrudan yöntemlerle** (PCR, DFA, karanlık alan) incelenmelidir.== Anne hemen tedavi edilir.
+- **VDRL negatif + TPHA/EIA pozitif,** geçmişte tedavi öyküsü var: tedavi başarılıdır, yeniden tedavi gerekmez.
+- **VDRL düşük titrede pozitif + TPHA pozitif,** tedavi öyküsü var: yeniden enfeksiyon ya da yetersiz tedavi düşünülür; gebede kuşku varsa tedavi yinelenir.
+
+Serolojik testler **kanla** yapılır; serviks sürüntüsünde VDRL çalışılmaz.
+
+### Yenidoğanda tanı neden zordur?
+Annenin **IgG yapısındaki** antikorları plasentadan geçer. Enfekte olmayan bebeğin kanında da bu antikorlar bulunur; dolayısıyla ==**bebekte tek bir testin pozitifliği tanı koydurmaz.**== Kordon kanıyla çalışmak da bu sorunu çözmez; ayrıca kordon kanı anne kanıyla kirlenebilir. Çözüm yolları:
+1. ==**Bebeğin nontreponemal titresi annenin titresinden dört kat (iki dilüsyon) yüksekse**== enfeksiyon lehinedir. Ancak ==**nontreponemal testlerin yenidoğandaki duyarlılığı düşüktür**==; negatiflik enfeksiyonu dışlamaz.
+2. ==**Özgül anti-treponemal IgM**== aranır (IgM capture ELISA, FTA-ABS 19S IgM, IgM immünoblot). **IgM plasentadan geçmez;** bebekte bulunması onun kendi ürettiğini, yani enfekte olduğunu gösterir. ==Pozitifse tedavi başlanır.==
+3. Lezyon varsa doğrudan yöntemler (PCR, DFA) kullanılır.
+4. Anne antikorları 6-18 ayda kaybolur; şüpheli bebekte titre izlenir. ==**Uygun tedaviden sonra VDRL 6 ay içinde negatifleşir.**==
+
+### Nörosifiliz
+Sinir sistemi tutulmasından kuşkulanıldığında **beyin omurilik sıvısı (BOS)** incelenir. ==**BOS'ta bakılacak test VDRL'dir**==: özgüllüğü yüksektir, pozitifliği nörosifilizi doğrular. Duyarlılığı düşüktür, bu yüzden negatif sonuç tanıyı dışlamaz; o zaman BOS'ta hücre sayısı, protein düzeyi ve FTA-ABS birlikte değerlendirilir. ==**Belirtisi olan konjenital sifilizli bebekte de nörosifiliz doğrulamasında BOS VDRL kullanılır.**==
+
+RPR, karbon tanecikleri içerdiği için BOS'ta kullanılmaz; BOS'un testi VDRL'dir.
+
+@KLINIK Laboratuvar sonucunu okurken | Pozitif nontreponemal test tek başına tanı değildir; doğrulanmalıdır.;; Klinik sifilizi düşündürüyor ama VDRL negatifse serumu sulandırarak yineleyin (prozon).;; Treponemal testin pozitifliği ömür boyu sürer; "hâlâ hasta" anlamına gelmez.;; Ağız ve rektum lezyonunda karanlık alan değil DFA kullanılır; serolojiye bu kısıtlama uygulanmaz.;; HIV ile yaşayan hastada serolojik yanıt beklenmedik olabilir; kuşkuda testi yineleyin.
+
+@AKILDA İki test, iki soru | Nontreponemal test "hastalık **şu anda etkin mi?**" sorusunu yanıtlar: titre verir, tedaviyle düşer, yalancı pozitifliği çoktur. Treponemal test "bu kişi bakteriyle **karşılaştı mı?**" sorusunu yanıtlar: ömür boyu pozitif kalır, tedavi izleminde kullanılmaz.
+
+@MIT
+"VDRL negatifse sifiliz yoktur." | Erken dönem, geç dönem ve prozon fenomeni yalancı negatif yapar.
+"Treponemal test pozitifse hasta tedavi edilmemiş demektir." | Pozitiflik ömür boyu sürer; tedavi edilmişte de pozitiftir.
+"Karanlık alan her lezyonda kullanılır." | Ağız, rektum ve geç dönem lezyonlarında kullanılmaz.
+"Pozitif ELISA, aynı ELISA yinelenerek doğrulanır." | Doğrulama farklı ilkeyle çalışan bir testle yapılır.
+"Yenidoğanda pozitif seroloji konjenital sifilizi kanıtlar." | Anneden geçen IgG pozitiflik yapar; IgM aranır.
+@/MIT
+
+Testleri karıştırmamak için iki grubun farkını tek tabloda görmek yeterlidir.
+
+|= Ayırt etme tablosu: nontreponemal ve treponemal testler
+|% 26 37 37
+| Özellik | Nontreponemal (VDRL, RPR) | Treponemal (TPHA, TPPA, FTA-ABS, EIA)
+| **Ölçtüğü antikor** | Lipitlere karşı reagin | *T. pallidum* antijenlerine özgül antikor
+| **Antijeni** | Kardiyolipin + kolesterol + lesitin | *T. pallidum*'un kendisi ya da antijenleri
+| **Sonuç** | Titre (kantitatif) | Reaktif / nonreaktif
+| **Tedaviyle** | Titre düşer, negatifleşir | Ömür boyu pozitif kalır
+| **Tedavi izlemi** | **Uygun** | Uygun değil
+| **Yalancı pozitif** | Sık (gebelik, otoimmün, enfeksiyonlar) | Seyrek (~%1)
+| **Geç sifilizde** | Negatifleşebilir (%71-73) | Pozitif kalır (%96)
+| **BOS'ta** | **VDRL kullanılır** | Destekleyici (FTA-ABS)
+
+@YENISORULAR
+@YENISORU
+T: 7.1 · örnek seçimi
+S: Anüs çevresinde gri-beyaz, ıslak plakları olan hastada etkeni doğrudan göstermek için hangisi uygundur?
+A) Karanlık alan mikroskopisi
+B) Direkt floresan antikor (DFA) incelemesi
+C) Lezyondan kültür
+D) Kanda karanlık alan incelemesi
+E) Gram boyama
+D: B
+X: Rektum ve ağızda hastalık yapmayan kommensal treponemalar bulunur; karanlık alanda bunlar *T. pallidum*'dan ayırt edilemez. DFA özgül antikor kullandığı için bu bölgelerde de geçerlidir.
+X: Karanlık alan bu bölgede yanıltır (A). *T. pallidum* üretilemez (C). Kanda bakteri aranmaz (D). Gram boyası tutmaz (E).
+
+T: 7.2 · prozon
+S: Avuç içi ve tabanını da tutan yaygın döküntüsü olan hastada VDRL negatif, TPHA pozitif bulunuyor. En olası açıklama ve yapılacak işlem hangisidir?
+A) Yalancı pozitif TPHA; test yinelenmemeli
+B) Prozon fenomeni; serum sulandırılarak VDRL yinelenmeli
+C) Geç latent sifiliz; tedavi gerekmez
+D) Tedavi edilmiş eski sifiliz; izlem yeterli
+E) Nörosifiliz; BOS incelenmeli
+D: B
+X: Klinik sekonder sifilizle uyumludur ve bu dönemde antikor titresi en yüksektir. Aşırı antikor köprü kurulmasını engelleyerek VDRL'yi yalancı negatif yapar; serum sulandırılınca test pozitifleşir.
+X: TPHA'nın sekonder dönemde duyarlılığı %100'dür, yalancı pozitiflik beklenmez (A). Yaygın döküntü latent dönemle bağdaşmaz (C) ve eski, tedavi edilmiş enfeksiyonla açıklanamaz (D). Nörosifiliz bu tabloyu açıklamaz (E).
+
+T: 7.3 · FTA-ABS
+S: FTA-ABS testinde serumun önce Reiter treponemalarıyla karıştırılmasının amacı nedir?
+A) Antikor titresini yükseltmek
+B) Kommensal treponemalara karşı antikorları tutarak testi özgül kılmak
+C) Floresan boyayı etkinleştirmek
+D) IgM'i IgG'den ayırmak
+E) Prozon fenomenini önlemek
+D: B
+X: İnsanda ağız ve bağırsak florasında treponemalar bulunur ve bunlara karşı antikorlar *T. pallidum* antijenleriyle çapraz tepkime verebilir. Absorbsiyon adımı bu antikorları uzaklaştırır, geriye yalnız özgül olanlar kalır.
+X: Absorbsiyon titreyi yükseltmez (A), boyayla (C) ya da antikor sınıflarının ayrılmasıyla (D) ilgisi yoktur. Prozon nontreponemal testlerin sorunudur (E).
+
+T: 7.4 · sonuçların yorumu
+S: Belirtisi olmayan bir kişide RPR negatif, TP-PA pozitif bulunuyor. Bu sonuç en sık hangi durumu gösterir?
+A) Etkin erken sifiliz
+B) Geçirilmiş ve tedavi edilmiş sifiliz
+C) Nontreponemal testin yalancı pozitifliği
+D) Kişinin bakteriyle hiç karşılaşmamış olması
+E) Prozon fenomeni
+D: B
+X: Treponemal testler ömür boyu pozitif kalır, nontreponemal testler tedaviden sonra negatifleşir. Bu birleşim en sık geçirilmiş ve başarıyla tedavi edilmiş enfeksiyonu gösterir.
+X: Etkin erken sifilizde nontreponemal test çoğunlukla pozitiftir (A). Yalancı pozitiflik nontreponemal testte olur, burada o negatiftir (C). Karşılaşmamış kişide treponemal test negatiftir (D). Prozon treponemal testi etkilemez (E).
+
+T: 7.5 · algoritma
+S: Ters algoritma ile ilgili hangisi yanlıştır?
+A) EIA ya da CIA ile başlanır
+B) Erken dönemde geleneksel algoritmadan daha duyarlıdır
+C) Geçirilmiş enfeksiyonlarda da pozitif sonuç verir
+D) Hastalık etkinliğini belirlemek için nontreponemal teste gerek yoktur
+E) Yalancı pozitif sonuç oranı daha yüksektir
+D: D
+X: Treponemal testler titre vermez ve tedaviyle değişmez; hastalığın o anda etkin olup olmadığını göstermek için kantitatif nontreponemal test gerekir.
+X: Ters algoritma otomatik treponemal testle başlar (A), erken dönemde daha duyarlıdır (B), tedavi edilmiş eski enfeksiyonları da yakalar (C) ve bu nedenle yalancı pozitif oranı yüksektir (E).
+
+T: 7.6 · yenidoğan
+S: Tedavi görmemiş, VDRL ve TPHA pozitif anneden doğan bebekte tanıyı en iyi hangisi destekler?
+A) Kordon kanında TPHA pozitifliği
+B) Bebekte özgül anti-treponemal IgM saptanması
+C) Bebekte IgG yapısındaki treponemal antikor pozitifliği
+D) Annenin titresiyle aynı düzeyde bebek VDRL titresi
+E) Bebekte nontreponemal testin negatif olması
+D: B
+X: IgG plasentadan geçtiği için sağlam bebekte de pozitiflik yapar; IgM geçmez. Bebekte özgül IgM bulunması, antikorun bebeğin kendi yanıtı olduğunu, yani enfeksiyonu gösterir.
+X: Kordon kanı ve IgG pozitifliği anneden geçen antikorla açıklanır (A, C). Anneyle aynı titre tanı koydurmaz; dört kat yükseklik aranır (D). Nontreponemal testin duyarlılığı yenidoğanda düşüktür, negatiflik enfeksiyonu dışlamaz (E).
+@/YENISORU
+
+@SORULAR
+
+@OZET
+- Kültür yoktur. Doğrudan yöntemler: karanlık alan (deri ve genital lezyon), DFA (ağız ve rektumda da), gümüşleme, PCR. Karanlık alan ağız, rektum, geç dönem lezyonu ve kanda kullanılmaz.
+- Nontreponemal (VDRL, RPR): antijen kardiyolipin-kolesterol-lesitin; reagin (IgM+IgG) ölçer; kantitatif; tarama, etkinlik ve tedavi izlemi; 2-3 haftada çıkar, sekonderde en yüksek; özgüllüğü düşük.
+- Yalancı pozitif: gebelik, otoimmün hastalıklar, viral enfeksiyon, lepra, sıtma, tüberküloz, ileri yaş. Yalancı negatif: erken, geç, **prozon**, HIV.
+- Prozon: antikor fazlalığı köprü kurulmasını engeller; serum sulandırılarak test yinelenir.
+- Treponemal (TPHA, TPPA, FTA-ABS, EIA): özgül antikor; şankrdan 1-2 hafta sonra pozitif; **ömür boyu pozitif**; titre izlenmez, tedavi izleminde kullanılmaz; sekonderde duyarlılık %100; yalancı pozitiflik ~%1.
+- FTA-ABS'te Reiter treponemalarıyla absorbsiyon özgüllüğü sağlar. Geç dönemde VDRL %71, RPR %73, FTA-ABS %96.
+- Nontreponemal negatif + treponemal pozitif = tedavi edilmiş sifiliz; yeniden tedavi gerekmez. Treponemal negatif = karşılaşmamış.
+- Geleneksel algoritma nontreponemalle, ters algoritma EIA/CIA ile başlar; ters algoritma erken dönemde daha duyarlıdır, yalancı pozitifi ve geçirilmiş enfeksiyon yakalaması daha çoktur; etkinlik için yine nontreponemal test gerekir. Aynı ELISA'yı yinelemek doğrulama değildir.
+- Gebede VDRL + TPHA pozitif ve tedavisiz ise bebek yüksek risklidir, doğumdan sonra doğrudan yöntem uygulanır. Yenidoğanda anne IgG'si geçtiği için özgül IgM aranır; BOS VDRL nörosifiliz doğrulamasında kullanılır; uygun tedaviden sonra VDRL 6 ayda negatifleşir.
+@/OZET
