@@ -82,10 +82,10 @@ P = [
  ("4.1", "Vajinanın normal florası ve pH",
   [["2024-25-41", "2022-23-90", "2023-24-44", "2021-22-22"]], "yok", "Flora sunumlarda yok"),
  ("4.2", "Bakteriyel vajinoz",
-  [["2026-44", "2024-25-46", "2022-23-86"], ["2023-24-50"], ["2021-36", "2021-22-27"], ["2019-37"]], "kismen", "Akıntı ve ölçütler kısaca var"),
- ("4.3", "Trikomoniyaz", [], "kismen", "Klinik ve tedavi kısaca var"),
+  [["2026-44", "2024-25-46", "2022-23-86"], ["2023-24-50"], ["2021-36", "2021-22-27"], ["2019-37"]], "kismen", "Yalnız etken adları var; tanı ve tedavi yok"),
+ ("4.3", "Trikomoniyaz", [], "kismen", "Yalnız adı geçiyor"),
  ("4.4", "Kandida vajiniti", [["2026-38"]], "var", f"{CYBE}; {KAND}"),
- ("4.5", "Akıntılı hastada ayırım", [], "var", CYBE),
+ ("4.5", "Akıntılı hastada ayırım", [], "kismen", "Yalnız yakınmalar var; ayırım yok"),
  # ---------------------------------------------------------------- 5
  ("5.1", "Genital ülsere yaklaşım",
   [["2023-24-42", "2019-41", "2021-23", "2021-22-24"]], "var", CYBE),

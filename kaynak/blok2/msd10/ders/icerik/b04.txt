@@ -1,0 +1,284 @@
+# 4 | Vajinal flora ve vajinitler | s4
+@KANCA Vajinal akıntının en sık nedeni olan bakteriyel vajinozda ortada yeni bir mikrop yoktur: suçlu bakteriler sağlıklı kadınların çoğunda da bulunur. Aynı nedenle bu hastalıkta bakteri kültürü yapmak işe yaramaz, akıntıda iltihap hücresi de görülmez. Bir enfeksiyonun kültürde kanıtlanamaması ve iltihap yapmaması nasıl açıklanır? || Genel yaklaşım sunumu
+@KAVRAMLAR
+Flora (mikrobiyota) | Bir bölgede hastalık yapmadan sürekli yaşayan mikroorganizmaların tümü.
+Laktobasil | Şekeri laktik aside çeviren, Gram-pozitif, ince uzun çomak. Yoğurt bakterilerinin akrabasıdır.
+pH | Asitlik ölçüsü. 7 nötrdür; sayı küçüldükçe ortam asitleşir. Ölçek logaritmiktir: pH 4, pH 5'ten on kat daha asittir.
+Glikojen | Hücrede depolanan şeker zinciri. Vajina epitelinde miktarını östrojen artırır.
+Östrojen | Yumurtalığın salgıladığı hormon. Ergenlikten menopoza kadar yüksektir.
+Vajinit | Vajinanın iltihabı; akıntı, kaşıntı ve yanma yapar. Akıntıda nötrofil (PNL) görülür.
+Vajinoz | Vajinada floranın bozulması. Sonundaki "-oz" eki, iltihabın ("-it") ön planda olmadığını belirtir.
+Anaerop | Oksijensiz ya da oksijeni çok az ortamda çoğalan bakteri.
+Biyofilm | Bakterilerin yüzeye yapışıp salgıladıkları yapışkan madde içinde oluşturduğu tabaka.
+Taze yayma | Akıntının bir damla serum fizyolojikle karıştırılıp boyanmadan, hemen mikroskopta incelenmesi.
+KOH | Potasyum hidroksit. Güçlü bir bazdır; hücreleri eritir, mantarı ise eritemez.
+İpucu hücresi (clue cell) | Yüzeyi bakteriyle kaplanmış vajina epitel hücresi; kenarı silik ve granüllü görünür.
+Trofozoit | Protozoonun beslenen ve hareket eden biçimi.
+Protozoon | Tek hücreli, çekirdekli (ökaryot) parazit.
+Disparoni | İlişki sırasında ağrı.
+@/KAVRAMLAR
+
+## 4.1 Vajinanın normal florası ve pH
+Vajina steril değildir. Sağlıklı bir kadının vajinasında mililitrede on milyonlarca bakteri yaşar ve bunların büyük bölümü **laktobasildir.** Bu kalabalık zararlı olmadığı gibi, vajinanın başlıca savunmasıdır.
+
+### Laktobasil vajinayı nasıl korur?
+1. **Östrojen epiteli kalınlaştırır.** Vajina çok katlı yassı epitelle kaplıdır. Östrojen bu epiteli kalınlaştırır ve hücrelerin içine **glikojen** depolatır.
+2. **Dökülen hücreler besin olur.** Yüzeydeki hücreler sürekli dökülür; içlerindeki glikojen enzimlerle küçük şekerlere parçalanır.
+3. **Laktobasil bu şekeri laktik aside çevirir.** Asit, vajina pH'ını **3,8-4,5** düzeyine indirir.
+4. **Asit öteki mikropları baskılar.** Gonokok, *Gardnerella,* anaeroplar ve *Trichomonas* bu asitlikte iyi çoğalamaz. Laktobasiller ayrıca bakteriyosin adı verilen öldürücü maddeler ve hidrojen peroksit üretir, epitel yüzeyindeki tutunma yerlerini de doldurur.
+
+@SEKIL flora_denge | Solda laktobasilin egemen olduğu dengeli flora, sağda bakteriyel vajinoz. Hastalıkta eklenen yeni bir mikrop değil, sayıları değişen eski üyeler vardır (4.2).
+
+Zincirin ilk halkası östrojendir. Bu yüzden östrojenin düşük olduğu dönemlerde, yani **ergenlikten önce ve menopozdan sonra** glikojen azalır, laktobasil azalır ve pH 5'in üstüne çıkar.
+
+|= Dengeyi bozan etkenler
+|% 30 40 30
+| Etken | Ne yapar? | Kolaylaştırdığı tablo
+| **Geniş spektrumlu antibiyotik** | Laktobasilleri öldürür | Kandida vajiniti (4.4)
+| **Vajinal duş** | Laktobasili ve asidi yıkar | Bakteriyel vajinoz (4.2)
+| **Semen, âdet kanı** | İkisi de hafif baziktir, pH'ı yükseltir | Bakteriyel vajinoz, trikomoniyaz
+| **Menopoz** | Östrojen ve glikojen azalır | Atrofik vajinit (4.5)
+| **Gebelik, östrojenli hap** | Glikojen artar | Kandida vajiniti
+
+### Florada kim vardır, kim yoktur?
+Florada bulunmak, o mikrobun sağlıklı kişide de görülebilmesi demektir. ==Cinsel olarak etkin sağlıklı bir kadının vajinasında **laktobasiller** yanında ***Gardnerella vaginalis,*** **mikoplazma ve ureaplazmalar, mayalar** (*Candida albicans*)== ve hastalık yapmayan *Neisseria* türleri (*N. lactamica* gibi) bulunabilir. Grup B streptokok, enterokok, *E. coli* ve az sayıda anaerop da bu listededir.
+
+==***Trichomonas vaginalis*** ve ***Neisseria gonorrhoeae*** **normal florada bulunmaz.**== *Chlamydia trachomatis,* *Haemophilus ducreyi* ve *Treponema pallidum* da bulunmaz. Bunlar cinsel temasla dışarıdan gelen hastalık etkenleridir. Ayrımın pratik sonucu tedavidedir:
+
+|= Flora üyesi ile dışarıdan gelen etken arasındaki fark
+|% 28 36 36
+| Özellik | Flora üyesi | Dışarıdan gelen etken
+| **Örnekler** | Laktobasil, *G. vaginalis*, *Candida*, mikoplazmalar, *N. lactamica* | ==*T. vaginalis*, *N. gonorrhoeae*==, *C. trachomatis*
+| **Sağlıklı kişide bulunması** | Olağandır | Enfeksiyon demektir
+| **Yakınması olmayan kişide üremesi** | Tedavi gerektirmez | Tedavi gerektirir
+| **Eş** | Rutin olarak tedavi edilmez | Tedavi edilir
+| **Hastalık nasıl olur?** | Denge bozulup sayıları artınca | Bulaşınca
+
+Listedeki en kafa karıştıran üye *N. lactamica*'dır. Adı gonokoka benzer, ama boğazda ve seyrek olarak vajinada zararsız yaşar. Şeker testinde laktozu kullanmasıyla gonokoktan ayrılır (3.4).
+
+## 4.2 Bakteriyel vajinoz
+**Bakteriyel vajinoz (BV),** laktobasillerin yerini anaerop ağırlıklı karışık bir bakteri topluluğunun almasıdır. Doğurganlık çağındaki kadınlarda anormal akıntının **en sık** nedenidir; bu yaştaki kadınların yaklaşık üçte birinde görülür.
+
+**Etkenler.** Tek bir etken yoktur. *Gardnerella vaginalis,* *Mobiluncus* türleri, *Mycoplasma hominis* ve *Prevotella* gibi anaerop bakteriler birlikte çoğalır. *Gardnerella* duvarı ince, Gram boyamada kimi kez mor kimi kez pembe görünen (Gram-değişken) küçük bir çomaktır. *Mobiluncus* ise hareketli, **kıvrık** bir anaerop çomaktır.
+
+**Kimde sık?** Yeni ya da birden çok cinsel eş, kondom kullanmama, vajinal duş, sigara ve rahim içi araç riski artırır. Cinsel ilişkisi hiç olmamış kadında seyrektir. Cinsel yaşamla bu kadar ilişkili olduğu hâlde klasik anlamda bir CYBE sayılmaz, çünkü tek bir etken bulaşmaz ve aynı bakteriler sağlıklı kadında da vardır.
+
+### Nasıl gelişir ve bulguları neden böyledir?
+Dört bulgunun hepsi aynı zincirden çıkar:
+1. **Laktobasil azalır, asit azalır.** ==Laktobasiller azalmış ya da kaybolmuştur;== ==pH **4,5'in üstüne** çıkar.==
+2. ***Gardnerella* epitele yapışır.** Hücrenin yüzeyinde bir biyofilm oluşturur, öteki anaeroplar bu tabakaya yerleşir. Yüzeyi bakteriyle kaplanan bu epitel hücresine ==**ipucu hücresi (clue cell)**== denir; kenarları seçilemez, üstü granüllü görünür.
+3. **Anaeroplar amin üretir.** Protein parçalandıkça trimetilamin gibi kokulu aminler birikir. Bu aminler bazik ortamda gaz hâline geçer. Akıntıya ==**%10 KOH** damlatıldığında **balık kokusu** yayılması== bundandır; bu işleme **koku (whiff) testi** denir. Koku, bazik olan semenle karşılaşınca da, yani ilişkiden sonra artar.
+4. **Mukus sıvılaşır.** Bakterilerin enzimleri (sialidaz) mukusu parçalar. ==Akıntı ince, **homojen,** beyaz-gri ve vajina duvarına **yapışıktır.**==
+
+**Neden iltihap hücresi yoktur?** Bu bakteriler epitelin yüzeyinde kalır, dokuya girmez ve konağın alarm sistemini güçlü uyarmaz. Anaeropların salgıladığı kısa zincirli asitler nötrofillerin gelişini de baskılar. Bu yüzden ==**akıntıda bol PNL görülmez.**== Bol PNL görülüyorsa tanı gözden geçirilmeli, trikomoniyaz ya da servisit eklenmiş olabileceği düşünülmelidir. Adının vajinit değil **vajinoz** olması da bu nedenledir; kaşıntı ve kızarıklık da belirgin değildir.
+
+### Tanı: Amsel ölçütleri
+Dört ölçütten **en az üçü** varsa bakteriyel vajinoz tanısı konur:
+
+|= Amsel ölçütleri ve ardındaki neden
+|% 46 54
+| Ölçüt | Nedeni
+| ==**Duvara yapışık, ince, homojen akıntı**== | Mukusun enzimlerle parçalanması
+| ==**pH 4,5'in üstünde**== | Laktik asidin azalması
+| ==**%10 KOH ile balık kokusu**== (koku testi) | Aminlerin bazik ortamda gaz hâline geçmesi
+| ==**İpucu hücresi**== (epitel hücrelerinin en az %20'si) | *Gardnerella* biyofilminin hücreyi kaplaması
+
+Ölçütlerin içinde **en özgülü ipucu hücresidir;** taze yaymada da Gram boyamada da görülür. Akıntı, pH ve koku testi trikomoniyazda da bozulabilir, ipucu hücresi ise BV'ye özgüdür. Araştırmalarda ve laboratuvarda **Nugent puanı** kullanılır: Gram boyamada laktobasil, *Gardnerella* ve *Mobiluncus* sayılır; 0-3 normal, 4-6 ara, 7-10 bakteriyel vajinozdur.
+
+### Kültür neden işe yaramaz?
+==**Vajina kültürü bakteriyel vajinoz tanısında faydalı değildir.**== *G. vaginalis* sağlıklı kadınların yarısından çoğunda ürer; kültürün pozitif çıkması "bu bakteri vajinada var" der, "hastalık var" demez. BV'de sorulan soru bakterinin varlığı değil, laktobasile oranıdır ve bunu Gram boyama gösterir. Anaerop kültürde *Mobiluncus* ya da başka küçük çomakların üremesi de aynı nedenle tanı koydurmaz. ==Serviksten alınan örneğin çikolata agara ekilmesi de bakteriyel vajinozu değil== gonoreyi araştırmaya yarar (3.4).
+
+### Sonuçları ve tedavi
+Laktobasil engeli kalkan vajinada gonore, klamidya, herpes ve HIV daha kolay yerleşir. Aynı bakteriler serviksten yukarı çıkarsa **pelvik inflamatuvar hastalığa** katılır (3.9). Gebelikte erken membran rüptürü, erken doğum ve doğum sonrası endometrit riski artar.
+
+Tedavinin hedefi anaeroplardır; laktobasili mümkün olduğunca korumak istenir. **Metronidazol** bu iki koşulu karşılar: yalnız anaerop ortamda etkin maddeye dönüştüğü için laktobasile az dokunur.
+
+|= Bakteriyel vajinoz tedavisi
+|% 40 32 28
+| İlaç | Doz | Süre
+| **Metronidazol tablet** | 2×500 mg, ağızdan | 7 gün
+| **Metronidazol jel %0,75** | Günde bir kez, vajinaya | 5 gün
+| **Klindamisin krem %2** | Gece bir kez, vajinaya | 7 gün
+
+**Kim tedavi edilir?** Yakınması olan her kadın, gebeler dahil. Rastlantıyla saptanan, yakınmasız BV genellikle tedavi edilmez.
+
+**Neden sık yineler?** Antibiyotik bakteriyi azaltır, biyofilmi tümüyle kaldıramaz ve laktobasil her zaman geri gelmez. Bir yıl içinde kadınların yarısından çoğunda tablo yineler.
+
+**Eş tedavi edilir mi?** İlk atakta eşin tedavisi **rutin değildir.** 2025'te yayımlanan bir çalışmada, erkek eşe aynı anda hem ağızdan metronidazol hem penis derisine klindamisin kremi verilince yineleme belirgin azalmıştır. Bundan sonra bazı kılavuzlar, **yineleyen** BV'de eşin bu ikili tedaviyle birlikte tedavi edilmesini seçenek olarak eklemiştir.
+
+## 4.3 Trikomoniyaz
+**Trikomoniyaz,** *Trichomonas vaginalis*'in yaptığı vajinit ve üretrittir. Viral olmayan cinsel yolla bulaşan hastalıkların dünyada **en sık** görülenidir.
+
+**Etken.** *T. vaginalis* **kamçılı bir protozoondur.** Armut biçimindedir, nötrofilden biraz büyüktür ve dört ön kamçısı ile dalgalı zarı sayesinde titreşerek döner. Yaşam döngüsünde **yalnız trofozoit** biçimi vardır, dayanıklı **kist biçimi yoktur.** Bu nedenle dış ortamda uzun yaşayamaz ve hemen her zaman doğrudan cinsel temasla bulaşır.
+
+**Patogenez.** Parazit yassı epitel hücresine yapışır ve onu parçalar. Laktobasilleri içine alıp sindirir, glikojeni de tüketir; laktik asit azalır ve pH yükselir. Hasarlı epitel bölgeye çok sayıda nötrofil çağırır. Bakteriyel vajinozdan farkı buradadır: **trikomoniyazda gerçek iltihap vardır,** akıntıda bol PNL görülür, mukoza kızarır ve kaşınır.
+
+**Kadında klinik.** Kadınların yarısından çoğu belirtisizdir. Belirti varsa akıntı **bol, sarı-yeşil, köpüklü** ve kötü kokuludur; kaşıntı, dizüri ve disparoni eşlik eder. Servikste küçük noktasal kanamalar oluşabilir; kırmızı zemin üzerindeki bu noktalara **çilek serviks** denir. Çıplak gözle kadınların ancak %2 kadarında görülür, ama görülürse trikomoniyaza çok özgüdür.
+
+**Erkekte klinik.** Erkeklerin çoğu belirtisizdir ve bu yüzden enfeksiyonu taşıyıp bulaştırır. Belirti varsa hafif bir nongonokoksik üretrit (3.1) ya da prostatit vardır.
+
+**Sonuçları.** Gebelikte erken doğum ve düşük doğum ağırlığıyla ilişkilidir. Epitel hasarı ve bölgede toplanan CD4 hücreleri HIV'in alınmasını kolaylaştırır.
+
+### Tanı
+- **Taze yayma:** Akıntı serum fizyolojikle karıştırılıp **hemen** incelenir; titreşerek hareket eden parazit aranır. Duyarlılığı %50-65'tir ve dakikalar geçtikçe düşer, çünkü soğuyan parazit durur ve nötrofilden ayırt edilemez.
+- **Kültür:** ***Modifiye Diamond*** besiyeri kullanılır. Bu besiyeri parazit içindir; *Mobiluncus* ya da gonokok için kullanılmaz.
+- **NAAT:** En duyarlı yöntemdir ve bugün ilk seçenektir.
+- **pH ve koku testi:** pH 4,5'in üstündedir, koku testi pozitif olabilir; ikisi de tek başına BV'den ayırt ettirmez.
+
+### Tedavi
+İlk seçenek **metronidazoldür.** Parazitin mitokondri yerine taşıdığı hidrojenozom adlı organel ilacı etkin hâline çevirir; oluşan ürün parazitin DNA'sını kırar. **Kadında** 2×500 mg, 7 gün; **erkekte** tek doz 2 g verilir. Tinidazol tek doz 2 g seçenektir. **Vajinal jel yeterli olmaz,** çünkü parazit üretrada ve idrar yolu çevresindeki bezlerde de yaşar.
+
+**Eş, belirtisi olmasa da tedavi edilir** ve iki taraf da iyileşene kadar ilişkiden kaçınılır. Yeniden enfeksiyon sık olduğu için kadında üç ay sonra test yinelenir.
+
+@DIKKAT Trikomoniyaz ve bakteriyel vajinoz neden karışır? | İkisinde de pH 4,5'in üstündedir, ikisinde de koku testi pozitif olabilir ve ikisinin de ilacı metronidazoldür.;; Ayıran mikroskoptur: bakteriyel vajinozda ipucu hücresi vardır ve PNL yoktur; trikomoniyazda hareketli parazit ve bol PNL vardır.;; Ayırım gereklidir, çünkü trikomoniyazda eş tedavi edilmezse hastalık yineler.
+
+## 4.4 Kandida vajiniti
+**Kandida vajiniti** (vulvovajinal kandidoz), vajina ve vulvanın *Candida* mantarıyla oluşan iltihabıdır. Bakteriyel vajinozdan sonra vajinal yakınmaların ikinci sık nedenidir; her dört kadından üçü yaşamında en az bir kez geçirir. Mantarın yapısı, virülansı ve vücudun öteki yerlerindeki hastalıkları 12. bölümdedir; burada yalnız vajinit anlatılır.
+
+**Etken.** Olguların %80-90'ında ***Candida albicans,*** geri kalanında çoğunlukla *C. glabrata*'dır. İkinci türün önemi, flukonazole daha az duyarlı olmasıdır.
+
+### Kaynak dışarıda değil, florada
+*Candida* kadınların %10-20'sinde vajinada belirti vermeden yaşar. Hastalık, mantarı az sayıda tutan denge bozulunca ortaya çıkar:
+
+|= Kandida vajinitini kolaylaştıran durumlar
+|% 36 64
+| Durum | Neden
+| **Antibiyotik kullanımı** | Laktobasil azalır, mantar boşalan yere yayılır
+| **Gebelik, doğum kontrol hapı** | Östrojen glikojeni, yani mantarın besinini artırır
+| **Diyabet** | Salgıda glukoz artar, nötrofil iyi çalışmaz
+| **Kortikosteroid, bağışıklık baskılanması** | T hücresi yanıtı zayıflar
+| **Sıkı, nemli giysi** | Nem ve sıcaklık artar
+
+Denge bozulunca mantar yuvarlak **maya** biçiminden uzayan **hif** biçimine geçer, epitele girer ve hücreye zarar verir. Kaşıntı ve kızarıklığın asıl kaynağı bu hasara gelen nötrofiller ve saldıkları maddelerdir.
+
+### Klinik ve tanı
+En belirgin yakınma **şiddetli kaşıntıdır.** Yanma, idrarın kızarık vulvaya değmesiyle oluşan dizüri ve disparoni eklenir. Vulva kızarık ve şiştir. ==Akıntı beyaz, pütürlü, **süt kesiği** gibidir== ve duvara yapışık plaklar hâlindedir; **kokusuzdur.**
+
+==**pH normaldir (4,5 ya da altı).**== *Candida,* laktobasilin yaptığı aside dayanır ve asidi azaltmaz. Kadında süt kesiği görünümlü akıntı ile pH 4,2 birlikteyse bu iki bulgu kandidayı gösterir; bakteriyel vajinoz ve trikomoniyazda pH yükselmiş olurdu.
+
+**Mikroskopi:** Akıntıya %10 KOH damlatılır. KOH epitel hücrelerini ve nötrofilleri eritir, mantar duvarı dayanır; **tomurcuklanan maya, yalancı hif ve hif** ortaya çıkar. Koku testi **negatiftir.** Yineleyen ya da tedaviye yanıt vermeyen olguda türü belirlemek için kültür yapılır. Yakınması olmayan kadında kültürün pozitif olması hastalık göstermez ve tedavi edilmez.
+
+### Tedavi
+|= Kandida vajinitinde tedavi
+|% 32 40 28
+| Durum | Tedavi | Gerekçe
+| **Komplikasyonsuz** | Vajinal azol (klotrimazol, mikonazol) 1-7 gün **ya da** flukonazol 150 mg tek doz | İkisi eşit etkilidir
+| **Gebe** | Yalnız **vajinal azol,** 7 gün | Ağızdan flukonazol gebede önerilmez
+| **Ağır** | Flukonazol 150 mg, 72 saat arayla 2-3 doz | Yaygın ödem ve kızarıklık
+| **Yineleyen** (yılda 3 ya da çok) | Uzatılmış başlangıç, ardından haftada bir flukonazol, 6 ay | Florayı baskı altında tutmak
+| ***C. glabrata*** | Vajinal borik asit 600 mg, 14 gün ya da nistatin | Azole duyarlılığı az
+
+**Eş.** Kandidoz cinsel ilişkiyle de bulaşabilir; erkekte balanit (glans iltihabı) ve hafif üretrit yapabilir. Kandida sunumunda "eş tedavisi önemlidir" denir. Güncel kılavuzlar eşi **rutin olarak tedavi etmez;** yalnız balaniti olan eş topikal azolle tedavi edilir.
+
+## 4.5 Akıntılı hastada ayırım
+Her akıntı hastalık değildir. Yumurtlama döneminde, gebelikte ve cinsel uyarıda artan berrak ya da beyaz, **kokusuz ve kaşıntısız** akıntı fizyolojiktir. Hastalıktan kuşkulanılınca dört soru sırayla yanıtlanır.
+
+1. **Akıntı nereden geliyor?** Spekulumla bakılır. Serviks ağzından gelen pürülan akıntı servisittir (3.1); gonokok ve klamidya için NAAT yapılır.
+2. **pH kaç?** Kâğıt, vajinanın **yan duvarına** değdirilir. Serviks mukusu, semen ve kan baziktir ve sonucu yanlış yükseltir.
+3. **KOH damlatınca koku var mı?**
+4. **Mikroskopta ne var?** Serum fizyolojikli preparatta ipucu hücresi, hareketli parazit ve PNL; KOH'lu preparatta maya ve hif aranır.
+
+@SEKIL mikroskop_dort | Dört durumda mikroskop görünümü. Ayırt ettiren, hücrenin yüzeyi ile PNL'nin bulunup bulunmamasıdır.
+
+@SEKIL akinti_algoritma | Anormal akıntıda basamaklı yaklaşım. pH ilk ayırımı yapar.
+
+Dört hastalığın dışında kalan durumlar da vardır:
+- **Atrofik vajinit:** Menopozda ya da emzirirken östrojen azaldığı için epitel incelir; kuruluk, yanma ve ilişkide ağrı olur, pH yükselir. Tedavisi antibiyotik değil, vajinal östrojendir.
+- **Yabancı cisim:** Unutulmuş tampon kötü kokulu, kahverengi akıntı yapar. Çocukta akıntının önemli nedenidir.
+- **Alerji ve tahriş:** Sabun, ped, parfüm ve vajinal duş kaşıntı yapar; mikroskopide etken görülmez.
+- **Serviks ya da endometriyum kanseri:** Kanlı ve sulu akıntı, özellikle menopozdan sonra.
+
+Hekimin laboratuvarı yoksa sendrom yaklaşımı uygulanır: bakteriyel vajinoz ve trikomoniyaza birlikte etkili metronidazol verilir, kaşıntı ve süt kesiği akıntı varsa kandida tedavisi eklenir (2.4).
+
+@AKILDA Dört bulgu, üç hastalık | **Kandida:** pH 4,5 ya da altı, kokusuz, kaşıntılı. **Bakteriyel vajinoz:** pH yüksek, balık kokusu, PNL yok. **Trikomoniyaz:** pH yüksek, köpüklü akıntı, bol PNL.
+
+@MIT
+"Kültürde *Gardnerella* ürediyse tedavi gerekir." | Sağlıklı kadınların yarısından çoğunda ürer. Tedaviyi yakınma ve Amsel ölçütleri belirler.
+"Vajinal duş akıntıyı temizler." | Laktobasilleri uzaklaştırıp pH'ı yükseltir; bakteriyel vajinoz ve PİH riskini artırır.
+"Kandida vajiniti eşten bulaşmıştır." | Çoğunlukla kişinin kendi florasındaki mantarın çoğalmasıdır.
+"Akıntı varsa iltihap vardır." | Bakteriyel vajinozda akıntı vardır, PNL yoktur.
+"Trikomonas klozetten bulaşır." | Kist biçimi olmadığı için dış ortamda yaşayamaz; bulaş cinsel temasladır.
+@/MIT
+
+Üç vajinal hastalığın bulguları ve normal akıntının özellikleri aşağıda yan yanadır. Son satır, eşe ne yapılacağını gösterir.
+
+|= Ayırt etme tablosu: vajinal akıntı
+|% 16 18 22 22 22
+| Özellik | Normal | Bakteriyel vajinoz | Trikomoniyaz | Kandida vajiniti
+| **Yakınma** | Yok | Balık kokusu; kaşıntı az | Kaşıntı, dizüri, koku | **Şiddetli kaşıntı,** yanma
+| **Akıntı** | Beyaz, topaklı, az | İnce, homojen, gri-beyaz, yapışık | Bol, sarı-yeşil, köpüklü | Süt kesiği, kokusuz
+| **Mukoza** | Normal | Normal | Kızarık; seyrek olarak çilek serviks | Kızarık ve şiş vulva
+| **pH** | 3,8-4,5 | **> 4,5** | **> 4,5** | **≤ 4,5**
+| **Koku testi** | Negatif | **Pozitif** | Pozitif olabilir | Negatif
+| **PNL** | Az | **Yok** | **Bol** | Değişken
+| **Mikroskopi** | Laktobasil | **İpucu hücresi** | **Hareketli trofozoit** | **Maya, yalancı hif**
+| **İlaç** | Gerekmez | Metronidazol | Metronidazol | Azol
+| **Eş** | Gerekmez | Rutin değil | **Tedavi edilir** | Balanit varsa
+
+@YENISORULAR
+@YENISORU
+T: 4.1 · laktobasil ve asit
+S: Menopoz sonrası kadında vajina pH'ının yükselmesinin ilk nedeni hangisidir?
+A) *Gardnerella vaginalis*'in dışarıdan bulaşması
+B) Östrojenin azalmasıyla epitel glikojeninin azalması
+C) Laktobasillerin hidrojen peroksit üretmesi
+D) Nötrofil sayısının artması
+E) Mantarın asidi tüketmesi
+D: B
+X: Zincir östrojenle başlar: östrojen azalınca epitelde glikojen azalır, laktobasil besinsiz kalır, laktik asit üretimi düşer ve pH yükselir.
+X: *Gardnerella* florada zaten bulunabilir (A). Hidrojen peroksit (C) laktobasilin koruyucu ürünüdür. Nötrofil (D) iltihabı gösterir, pH'ı belirlemez. *Candida* (E) asidi tüketmez; kandida vajinitinde pH normaldir.
+
+T: 4.2 · Amsel ölçütleri
+S: Akıntısı olan kadında vajina duvarına yapışık homojen akıntı ve pH 5,2 saptanıyor. Koku testi negatif. Bakteriyel vajinoz tanısı için bunlara ek olarak hangisinin bulunması gerekir?
+A) Kültürde *Gardnerella* üremesi
+B) Epitel hücrelerinin en az %20'sinin ipucu hücresi olması
+C) Yaymada bol PNL
+D) KOH'lu preparatta yalancı hif
+E) Servikste noktasal kanamalar
+D: B
+X: Amsel'e göre dört ölçütten üçü gerekir. Hastada iki ölçüt (akıntı, pH) vardır; ipucu hücresi üçüncüyü tamamlar.
+X: Kültür (A) sağlıklı kadında da pozitif olabilir. Bol PNL (C) BV'ye karşıdır. Yalancı hif (D) kandidayı, noktasal kanama yani çilek serviks (E) trikomoniyazı gösterir.
+
+T: 4.3 · bulaş
+S: *Trichomonas vaginalis*'in klozet ya da havluyla bulaşmasının pratikte beklenmemesinin başlıca nedeni hangisidir?
+A) Yalnız hücre içinde çoğalması
+B) Kist biçiminin bulunmaması
+C) Asit ortamda daha iyi çoğalması
+D) Spor oluşturması
+E) Hareketsiz olması
+D: B
+X: Kist, parazitin kuruluğa dayanıklı biçimidir. *T. vaginalis*'te yalnız trofozoit vardır ve vücut dışında kısa sürede ölür; bulaş doğrudan cinsel temasladır.
+X: Parazit hücre dışında yaşar (A), asit ortamı sevmez (C), spor oluşturmaz (D) ve kamçılarıyla hareket eder (E).
+
+T: 4.3 · tedavi
+S: Trikomoniyazda metronidazolün vajinal jel olarak değil ağızdan verilmesinin nedeni hangisidir?
+A) Jelin laktobasilleri öldürmesi
+B) Parazitin üretra ve çevresindeki bezlerde de bulunması
+C) Jelin pH'ı düşürmesi
+D) Parazitin kana karışması
+E) Jelin gebelikte yasak olması
+D: B
+X: Jel yalnız vajinada yüksek düzey oluşturur. Üretra ve paraüretral bezlerdeki parazitler hayatta kalır ve hastalık yineler; ağızdan verilen ilaç bu bölgelere de ulaşır.
+X: Jel laktobasili belirgin etkilemez (A). pH'ı düşürmesi (C) engel olmazdı. Parazit kana geçmez (D). Jel gebede de kullanılabilir (E).
+
+T: 4.4 · gebede tedavi
+S: Yirmi haftalık gebede kaşıntı, süt kesiği akıntı ve pH 4,0 saptanıyor. En uygun tedavi hangisidir?
+A) Ağızdan flukonazol 150 mg, tek doz
+B) Ağızdan metronidazol, 7 gün
+C) Vajinal klotrimazol, 7 gün
+D) Ağızdan doksisiklin, 7 gün
+E) Tedavi gerekmez
+D: C
+X: Bulgular kandida vajinitidir. Gebede ağızdan flukonazol önerilmediği için vajinal azol 7 gün kullanılır; vajinadan emilim çok azdır.
+X: Metronidazol (B) mantara etkisizdir. Doksisiklin (D) hem mantara etkisizdir hem gebede verilmez. Yakınma olduğu için tedavi gerekir (E).
+@/YENISORU
+
+@SORULAR
+
+@OZET
+- Normal vajina pH'ı 3,8-4,5'tir: östrojen → glikojen → laktobasil → laktik asit.
+- Florada bulunabilenler: laktobasil, *G. vaginalis,* mikoplazma ve ureaplazma, *Candida,* *N. lactamica.* Bulunmayanlar: *T. vaginalis,* *N. gonorrhoeae,* *C. trachomatis.*
+- Bakteriyel vajinoz: laktobasil azalır, *Gardnerella* ve anaeroplar çoğalır. Yapışık homojen akıntı, pH > 4,5, KOH ile balık kokusu, ipucu hücresi (dördün üçü). Bol PNL görülmez. Kültür faydasızdır. Metronidazol; eş rutin tedavi edilmez.
+- Trikomoniyaz: kist biçimi olmayan kamçılı protozoon; köpüklü sarı-yeşil akıntı, bol PNL, çilek serviks, pH > 4,5. Modifiye Diamond besiyeri, NAAT. Ağızdan metronidazol; eş tedavi edilir.
+- Kandida vajiniti: kaşıntı, süt kesiği akıntı, pH ≤ 4,5, koku testi negatif, KOH'ta maya ve yalancı hif. Topikal azol ya da flukonazol 150 mg; gebede yalnız topikal azol.
+@/OZET
